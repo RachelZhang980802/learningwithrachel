@@ -1,5 +1,5 @@
 // Handout-verified January 2026 external readings. Source PDFs are user-provided.
-export type JanuaryMoreVocabulary = { form: string; pos: string; meaning: string; definition: string; zh: string; ipa?: string };
+export type JanuaryMoreVocabulary = { form: string; headword?: string; pos: string; meaning: string; definition: string; zh: string; ipa?: string };
 export type JanuaryMoreExerciseOption = { label: string; text: string; marked: readonly string[]; zh?: string };
 export type JanuaryMoreArticle = { key: string; date: string; period: string; folder: string; titleZh: string; title: string; topicEn: string; topicZh: string; byline: string; paragraphs: readonly string[]; paragraphTranslations: readonly string[]; vocabulary: readonly JanuaryMoreVocabulary[]; exerciseVocabularyPrompts: readonly string[]; exerciseChoicePrompt: string; exerciseChoiceMarked: readonly string[]; exerciseOptions: readonly JanuaryMoreExerciseOption[]; exerciseTranslationPrompt: string; answerVocabularyList: readonly string[]; answerChoice: string; answerTranslation: string };
 export const januaryMoreArticles: readonly JanuaryMoreArticle[] = [
@@ -39,9 +39,9 @@ export const januaryMoreArticles: readonly JanuaryMoreArticle[] = [
       {
         "form": "logline",
         "pos": "n.",
-        "meaning": "影视）剧情梗概；简介",
-        "definition": "",
-        "zh": "影视）剧情梗概；简介",
+        "meaning": "（影视）剧情梗概；简介",
+        "definition": "a synopsis of a script or screenplay",
+        "zh": "（影视）剧情梗概；简介",
         "ipa": "/ˈlɒɡˌlaɪn/"
       },
       {
@@ -603,9 +603,9 @@ export const januaryMoreArticles: readonly JanuaryMoreArticle[] = [
       {
         "form": "enterprise",
         "pos": "n.",
-        "meaning": "达到顶峰我",
-        "definition": "",
-        "zh": "达到顶峰我",
+        "meaning": "企业，公司（通常指规模较大的）",
+        "definition": "an organization, a company, or a business",
+        "zh": "企业，公司（通常指规模较大的）",
         "ipa": "/ˈentəpraɪz/"
       }
     ],
@@ -873,7 +873,7 @@ export const januaryMoreArticles: readonly JanuaryMoreArticle[] = [
       "'Most people are other people,' wrote Oscar Wilde. This was obviously meant as a criticism, but what exactly is the criticism? If I make a dress for the first time, I am wise to follow a pattern. This is (as far as I know) my first time living as a human being, so why wouldn't it be wise for me to emulate a successful model of living?",
       "When Wilde was writing, literary culture had reached the pinnacle of Romantic individualism. In that culture, it was obvious what's wrong with being other people: doing so is a betrayal of your true self. Each of us was thought to possess a unique, individual identity, sewn into the very fabric of our being.",
       "But popular culture has by and large responded by retreating uncritically to the old Romanticism. Apple's Steve Jobs advised a graduating class to 'follow your heart and intuition', which 'somehow already know what you truly want to become'. Advertisements advise you to dig deep inside and find the True You.",
-      "How would things look, philosophically, if we cleared this Romantic notion out of the picture? I think we can get a sense of it by looking at the great philosophical tradition that flourished before the formation of the Qin dynasty in what is now China. The most wellknown philosopher from this tradition is Confucius. For Confucius, being 'other people' is precisely what you should be aiming at—as long as you emulate praiseworthy people. The idea that we each have an individual, inborn, true identity doesn't seem to appear in this tradition.",
+      "How would things look, philosophically, if we cleared this Romantic notion out of the picture? I think we can get a sense of it by looking at the great philosophical tradition that flourished before the formation of the Qin dynasty in what is now China. The most well-known philosopher from this tradition is Confucius. For Confucius, being 'other people' is precisely what you should be aiming at—as long as you emulate praiseworthy people. The idea that we each have an individual, inborn, true identity doesn't seem to appear in this tradition.",
       "What the tradition does recognise is role-identities. Confucius was concerned that these were being lost in his time. To the question 'Who am I?', Confucius would like you to reply with your traditionally defined social role.",
       "Confucius's philosophy was opposed in his era, but not by Romantic individualists. On the other side was Zhuangzi, perhaps the strangest philosopher of any culture. Zhuangzi rejected Confucian roleconformism. He argued that you shouldn't aim to be a sage-king, or an exemplary mother, or any other predetermined role-identity. You shouldn't aim, in Wilde's terms, to be other people. In our highly individualistic culture, we can't help but expect this line of thinking to continue: just be yourself! But this is not what Zhuangzi says. Instead, he says: 'the Consummate Person has no fixed identity'. The ethical ideal is not to replace a conformist identity with an individual one. It is to get rid of identity altogether.",
       "Zhuangzi's view is that when we seek a definite identity, we betray our true nature as fundamentally fluid and indeterminate. One story in the Zhuangzi tells of a welcoming and benevolent but faceless emperor, Hundun. Hundun has a face drilled into him by two other emperors who already have faces of their own. As a result, he dies. The story suggests that fixed identity always comes to us from the outside, from others who have already attached themselves to fixed identities and drive us to do the same. This peer-driven attachment to identity kills our fundamental nature, which is formless and fluid like Hundun. Our true Hundun-nature is the capacity to take on many forms without being finally defined by any of them.",
@@ -915,12 +915,13 @@ export const januaryMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/ˈpɪnəkl/"
       },
       {
-        "form": "sew",
+        "form": "sewn",
         "pos": "v.",
         "meaning": "缝，缝制，缝补，缝合",
         "definition": "to make, repair or attach sth. using a needle and thread",
         "zh": "缝，缝制，缝补，缝合",
-        "ipa": "/səʊ/"
+        "ipa": "/səʊ/",
+        "headword": "sew (sewn)"
       },
       {
         "form": "conformist",
@@ -1109,9 +1110,9 @@ export const januaryMoreArticles: readonly JanuaryMoreArticle[] = [
       {
         "form": "pathway",
         "pos": "n.",
-        "meaning": "反常态地暖和",
-        "definition": "",
-        "zh": "反常态地暖和",
+        "meaning": "路径，通道",
+        "definition": "a path",
+        "zh": "路径，通道",
         "ipa": "/ˈpɑːθweɪ/"
       },
       {
@@ -1586,7 +1587,7 @@ export const januaryMoreArticles: readonly JanuaryMoreArticle[] = [
       "China is Venezuela's largest buyer of crude and biggest creditor. It consistently backed Maduro's government, offering support against US sanctions and isolation. China could now be forced to recalibrate its approach to Latin America, though it's likely to stop short of direct confrontation with the US.",
       "The Trump administration's intervention in Venezuela could influence China's strategy elsewhere, too. There have been suggestions that the US strikes could be used as a template for China in TW — a selfgoverning island that Beijing sees as a breakaway province.",
       "What is China's relationship with Venezuela?",
-      "China upgraded its relationship with Venezuela to an \"all-weather strategic partnership,\" the second-highest tier it uses to describe bilateral ties, during Maduro's state visit to China in 2023. This underscored China's position as an ally and offered the thenVenezuelan leader an opportunity to increase oil sales, which represent about 95% of his country's overseas revenue. Venezuela has consistently backed China's position on TW and HK. Chinese President X told Maduro during a meeting in Moscow last year that their countries have forged an \"ironclad friendship\" and said China would \"firmly support Venezuela in safeguarding state sovereignty, national dignity and social stability.\"",
+      "China upgraded its relationship with Venezuela to an \"all-weather strategic partnership,\" the second-highest tier it uses to describe bilateral ties, during Maduro's state visit to China in 2023. This underscored China's position as an ally and offered the then-Venezuelan leader an opportunity to increase oil sales, which represent about 95% of his country's overseas revenue. Venezuela has consistently backed China's position on TW and HK. Chinese President X told Maduro during a meeting in Moscow last year that their countries have forged an \"ironclad friendship\" and said China would \"firmly support Venezuela in safeguarding state sovereignty, national dignity and social stability.\"",
       "The two nations have traditionally had strong economic and military ties. China is Venezuela's second-largest trading partner after the US — annual trade flows topped $7.1 billion in 2024, based on the latest data from the International Monetary Fund. Meanwhile, Venezuela is among the biggest buyers of Chinese weapons in Latin America. It purchased $495 million of arms in the decade ending 2020, according to the Center for Strategic and International Studies, which cited data from the Stockholm International Peace Research Institute.",
       "What are China's financial ties to Venezuela?",
       "China became a key lender to Venezuela in 2007, during the regime of late President Hugo Chavez, when it first provided funds for infrastructure and oil projects. China's support filled a vacuum left by the decades-long estrangement between the US and Venezuela. Areas of collaboration included highways, bridges, power plants and food processing factories, although many were never finished or are no longer in use.",
@@ -1601,7 +1602,7 @@ export const januaryMoreArticles: readonly JanuaryMoreArticle[] = [
       "中国是委内瑞拉最大的原油买家，也是其最大的债权国。多年来，中国始终支持马杜罗政府，在其面对美国制裁和外交孤立时提供支援。如今，中国可能不得不重新调整其拉美政策，不过不太可能与美国正面冲突。",
       "特朗普政府对委内瑞拉的干预，也可能影响中国在其他地区的战略。外界有人提出，美国此次行动或许会成为中国对待 TW 的一个模板。TW 是一个自治岛屿，北京将其视为分裂出去的省份。",
       "中国与委内瑞拉的关系如何？",
-      "2023 年，马杜罗对中国进行国事访问期间，中国将两国关系提升为“全天候战略伙伴关系”，这是中国对双边关系使用的第二高等级。这一举动凸显了中国作为盟友的地位，也为当时的委内瑞拉领导人提供了扩大石油出口的机会。石油出口约占委内瑞拉海外收入\n\n委内瑞拉长期支持中国在 TW 和 HK 问题上的立场。X 去年在莫斯科与马杜罗会晤时表示，两国已建立起“铁杆友谊”，并称中国将“坚定支持委方维护国家主权、民族尊严、社会稳定”。",
+      "2023 年，马杜罗对中国进行国事访问期间，中国将两国关系提升为“全天候战略伙伴关系”，这是中国对双边关系使用的第二高等级。这一举动凸显了中国作为盟友的地位，也为当时的委内瑞拉领导人提供了扩大石油出口的机会。石油出口约占委内瑞拉海外收入的 95%。\n\n委内瑞拉长期支持中国在 TW 和 HK 问题上的立场。X 去年在莫斯科与马杜罗会晤时表示，两国已建立起“铁杆友谊”，并称中国将“坚定支持委方维护国家主权、民族尊严、社会稳定”。",
       "两国在经济和军事领域一直保持紧密联系。中国是委内瑞拉仅次于美国的第二大贸易伙伴。根据国际货币基金组织的最新数据， 2024 年双边年贸易额超过 71 亿美元。与此同时，委内瑞拉也是拉丁美洲最大的中国武器买家之一。根据战略与国际问题研究中心的数据，该机构引用了斯德哥尔摩国际和平研究所的资料，委内瑞拉在截至 2020 年的 10 年间采购了 4.95 亿美元的中国武器。",
       "中国与委内瑞拉的金融联系有多深？",
       "2007 年，在已故总统乌戈·查韦斯执政期间，中国成为委内瑞拉的重要贷款方，首次为其基础设施和石油项目提供资金。中国的支持填补了美委两国数十年疏远留下的空白。双方合作的领域包括高速公路、桥梁、电站和食品加工厂，但其中许多项目未能完工，或已停止使用。",
@@ -2743,9 +2744,9 @@ export const januaryMoreArticles: readonly JanuaryMoreArticle[] = [
       {
         "form": "conduct",
         "pos": "v.",
-        "meaning": "披露开展研究处理业务",
-        "definition": "",
-        "zh": "披露开展研究处理业务",
+        "meaning": "组织，实施，开展",
+        "definition": "(formal) to organize and/or do a particular activity",
+        "zh": "组织，实施，开展",
         "ipa": "/kənˈdʌkt/"
       },
       {
@@ -3047,12 +3048,13 @@ export const januaryMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/ɡraɪm/"
       },
       {
-        "form": "ripple effect",
+        "form": "ripple effects",
         "pos": "n.",
         "meaning": "连锁反应",
         "definition": "a situation in which an event or action has an effect on something, which then has an effect on something else",
         "zh": "连锁反应",
-        "ipa": "/ˈrɪpl ɪfekt/"
+        "ipa": "/ˈrɪpl ɪfekt/",
+        "headword": "ripple effect (ripple effects)"
       },
       {
         "form": "relish",
@@ -3189,7 +3191,7 @@ export const januaryMoreArticles: readonly JanuaryMoreArticle[] = [
       "The island of Hainan—a province of China off the country's southern coast 50 times the size of Singapore—last month scrapped tariffs on most imports, slashed corporate and individual taxes and declared itself the world's largest \"free trade port.\" China declared it an emblem of its readiness for two-way trade with the world.",
       "X, China's top leader, called Hainan \"a significant gateway leading China's opening up in the new era.\"",
       "As portrayed by Beijing, Hainan's experiment with tariff-free trade recalls the spirit of China's early reform era after the death of M in 1976. The Communist Party ditched socialist dogma and began testing bold free-market policies in certain areas. Those that worked were rolled out more widely.",
-      "China's place in global trade is very different now. The country has grown into the world's unrivaled manufacturing power and secondlargest economy. Mr. X has repeatedly called for self-reliance and worked to ensure that China is never dependent on anything foreign. He has shown little interest in altering the high tariffs and exportfocused policies that helped give China a gargantuan $1 trillion trade surplus last year.",
+      "China's place in global trade is very different now. The country has grown into the world's unrivaled manufacturing power and second-largest economy. Mr. X has repeatedly called for self-reliance and worked to ensure that China is never dependent on anything foreign. He has shown little interest in altering the high tariffs and export-focused policies that helped give China a gargantuan $1 trillion trade surplus last year.",
       "A port in Haikou, the capital of China's Hainan Province.",
       "Most foreign goods can enter Hainan freely, but restrictions govern their movement to the rest of China",
       "\"There is no sign that Hainan is a forerunner for a broader and more systematic opening up of the national economy,\" said Richard McGregor, a senior fellow for East Asia at the Lowy Institute, an Australian research center. \"At a time of record trade surpluses,\" he added, Hainan's new role as a free trade entrepôt \"has a strong whiff of bait and switch about it in political and P.R. terms.\"",
@@ -3681,7 +3683,7 @@ export const januaryMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/dɪˈtætʃt/"
       },
       {
-        "form": "stand-offish",
+        "form": "standoffish",
         "pos": "adj.",
         "meaning": "冷淡的，疏远的，不友善的",
         "definition": "(informal) not friendly towards other people",
@@ -3927,9 +3929,9 @@ export const januaryMoreArticles: readonly JanuaryMoreArticle[] = [
       {
         "form": "downfall",
         "pos": "n.",
-        "meaning": "性丑闻最终导致了他的垮台",
-        "definition": "",
-        "zh": "性丑闻最终导致了他的垮台",
+        "meaning": "垮台，衰败",
+        "definition": "complete loss of your money, moral standards, social position, etc., or the sudden failure of an organization",
+        "zh": "垮台，衰败",
         "ipa": "/ˈdaʊnfɔːl/"
       },
       {

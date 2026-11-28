@@ -1860,7 +1860,7 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/ˈɡʌvn/",
         "pos": "v.",
         "meaning": "支配，影响，控制",
-        "definition": "A context-specific term meaning “governed”.",
+        "definition": "to control or influence sb./sth. or how sth. happens, functions, etc.",
         "zh": "支配，影响，控制"
       },
       {
@@ -2660,20 +2660,13 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "假说，假设"
       },
       {
-        "form": "nucleus",
+        "form": "nuclei",
         "ipa": "/ˈnjuːkliəs/",
         "pos": "n.",
         "meaning": "核心，中心",
         "definition": "the central part of sth. around which other parts are located or collected",
-        "zh": "核心，中心"
-      },
-      {
-        "form": "around",
-        "ipa": "/əˈraʊnd/",
-        "pos": "adv./prep.",
-        "meaning": "这 些画作将构成一个新收藏系列的核心。",
-        "definition": "A context-specific term meaning “around”.",
-        "zh": "这 些画作将构成一个新收藏系列的核心。"
+        "zh": "核心，中心",
+        "headword": "nucleus (nuclei)"
       },
       {
         "form": "deflected",
@@ -3132,7 +3125,7 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
     "byline": "By Tiffany Ap, Bloomberg, Published October 16, 2026",
     "paragraphs": [
       "KFC turned a pastry with Portuguese roots into a Chinese fast-food phenomenon. Now McDonald’s and Portuguese bakers are piling in.",
-      "Gregoire Michaud didn’t fully grasp what he’d created until a pregnant woman fainted outside Bakehouse, his HK bakery. It was 2018, and the former Four Seasons Hotel pastry chef had a line of hundreds outside the shop, which had just opened a few months earlier. Michaud can still picture the flashing lights of the ambulance and police vehicles that arrived on the narrow Wan Chai street. “I remember being in the kitchen in the back and I looked like this.” He pauses to pull his eyebrows up in shock. “I told my colleague, ‘What have we done? What is this?'” The cause of the commotion was Michaud’s dainty sourdough –crust egg tart, his spin on the Macanese treat, which had grown so popular that long lines formed outside his bakery every day. Neighbors fed up with blocked sidewalks frequently called the police. The shop next door blared an automated recording on repeat at the crowds: “Please leave.”",
+      "Gregoire Michaud didn’t fully grasp what he’d created until a pregnant woman fainted outside Bakehouse, his HK bakery. It was 2018, and the former Four Seasons Hotel pastry chef had a line of hundreds outside the shop, which had just opened a few months earlier. Michaud can still picture the flashing lights of the ambulance and police vehicles that arrived on the narrow Wan Chai street. “I remember being in the kitchen in the back and I looked like this.” He pauses to pull his eyebrows up in shock. “I told my colleague, ‘What have we done? What is this?'” The cause of the commotion was Michaud’s dainty sourdough-crust egg tart, his spin on the Macanese treat, which had grown so popular that long lines formed outside his bakery every day. Neighbors fed up with blocked sidewalks frequently called the police. The shop next door blared an automated recording on repeat at the crowds: “Please leave.”",
       "Today, Bakehouse is planning a ninth store in HK and sells roughly 30,000 tarts a day. Lines still form regularly outside, though they tend to be short and move quickly. As for the pregnant woman, she turned out OK. “She’s a regular,” says Michaud. “She keeps coming back today with her kid.” Bakehouse is just one player in China’s lucrative egg tart market, a booming business with a surprisingly tangled history. Almost 40 years ago, Portugal’s pastel de nata, a custard tart, was adapted for Macau’s Portuguese community. The localized version eventually became a mass-market hit across China, thanks in large part to KFC, which today generates over 3 billion yuan ($448 million) in annual revenue from the sweet treat. Everyone from McDonald’s Corp. to artisanal bakers is now fighting for a piece of the action, making the egg tart a case study in how globalization and localization feed off each other.",
       "A Happy Accident",
       "The Portuguese-style tart wasn’t the first egg tart to take root in southern China. The Cantonese egg tart, or daan tat, emerged in 1920s Guangzhou, adapted from English custard tarts, and quickly became a fixture in HK. In a culinary tradition dominated by steamed, subtle desserts like sweet soups and rice cakes, it offered a comforting egg profile that felt indulgent without alienating the Chinese palate.",
@@ -3142,7 +3135,7 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
     "paragraphTranslations": [
       "肯德基将一种具有葡萄牙渊源的糕点变成了中国的快餐品牌。现在，麦当劳和葡萄牙烘焙师们也纷纷加入这一行列。",
       "格雷瓜尔·米肖直到一位孕妇在HK地区的Bakehouse面包店外昏倒时，才完全意识到自己创造了什么。那是2018年，这位前四季酒店的法式糕点师在几个月前刚刚开业的面包店外排起了数百人的长队。米肖仍然能记得救护车和警车的灯光在狭窄的湾仔街上闪烁的情景。“我记得当时我在厨房的后面，看起来就像这样。”他停下来，惊讶地挑起眉毛。“我告诉同事：‘我们到底做了什么？这是怎么回事？’”引发这场骚动的原因是米肖发明的这款精致的酸面包点心——这款点心非常受欢迎，每天都有人排着长队等待购买。对交通堵塞感到不满的邻居们经常报警。隔壁的商店播放着重复的自动播报音效，内容为：“请离开。”",
-      "如今，Bakehouse正在香港开设第九家门店，每天销售约30,000个蛋挞。尽管排队等候的队伍通常都很短且流动较快，但排队现象仍然普遍存在。对于那位怀孕的顾客来说，她成为了Bakehouse的常客。“她经常光顾，今天还带着她的孩子一起来了。”Michaud说道。Bakehouse只是中国这个利润丰厚的蛋挞市场中的一家参与者而已。这一市场发展迅速，但其历史却相当复杂。近40年前，葡萄牙的“pastel de nata”蛋挞被改编为适合澳门葡萄牙社区的版本。这一本地化版本最终在中国成为畅销产品，这主要得益于KFC的贡献——KFC从这一甜点中获得了超过30亿元人民币的年收入。从麦当劳公司到手工烘焙师，现在都有人争夺这一市场的份额，这使得蛋挞成为全球化与本地化如何相互影响的典型案例。",
+      "如今，Bakehouse正在香港开设第九家门店，每天销售约30,000个蛋挞。尽管排队等候的队伍通常都很短且流动较快，但排队现象仍然普遍存在。对于那位怀孕的顾客来说，她成为了Bakehouse的常客。“她经常光顾，今天还带着她的孩子一起来了。”Michaud说道。Bakehouse只是中国这个利润丰厚的蛋挞市场中的一家参与者而已。这一市场发展迅速，但其历史却相当复杂。近40年前，葡萄牙的“pastel de nata”蛋挞被改编为适合澳门葡萄牙社区的版本。这一本地化版本最终在中国成为畅销产品，这主要得益于KFC的贡献——KFC从这一甜点中获得了超过 30 亿元人民币（约 4.48 亿美元）的年收入。从麦当劳公司到手工烘焙师，现在都有人争夺这一市场的份额，这使得蛋挞成为全球化与本地化如何相互影响的典型案例。",
       "一次幸运的意外",
       "这种具有葡萄牙风格的蛋塔并不是第一个在中国南方流行的蛋塔品种。粤式蛋塔，又称“daan tat”，诞生于20世纪20年代的广州，其原型是英国式的蛋奶冻蛋塔，很快成为香港的流行食品。在以蒸制、清淡的甜点如甜汤和米果为主的饮食传统中，这种蛋塔以其浓郁的蛋香而受到欢迎，既满足了人们的味蕾需求，又不会让中国人感到不适。",
       "粤式蛋挞是一种口感顺滑、颜色鲜艳的奶油冻，包裹在黄油制成的酥脆外壳中。1989年，从英国药剂师转型为面包师的安德鲁·斯托在他的澳门面包店——斯托勋爵面包店，尝试制作一种类似“pastel de nata”的面包。当时他的妻子玛格丽特·王说，起初人们并不喜欢这种新口味的食物。因为面包表面有气泡和焦糖化的痕迹，看起来很陌生，人们以为面包烤焦了。",
@@ -3211,7 +3204,8 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "pos": "n.",
         "meaning": "酸面团，天然发酵面团，酸种面团",
         "definition": "a mixture of flour and water that is left to ferment and then used to make bread",
-        "zh": "酸面团，天然发酵面团，酸种面团"
+        "zh": "酸面团，天然发酵面团，酸种面团",
+        "headword": "sourdough (sourdough-crust)"
       },
       {
         "form": "spin",
@@ -3999,7 +3993,7 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "现在，每个人都想要尝试这种产品。3月份，麦当劳开始在中国大陆的多个城市试水“蛋挞”产品，这一与竞争对手紧密相关的产品让顾客感到惊喜。像Bakehouse这样的手工面包店越来越多，这一趋势甚至吸引了葡萄牙的糕点制造商重新进入这个市场——这些糕点正是由Bakehouse所创造的。6月，著名的里斯本面包店Manteigaria在香港开设了第一家分店，并计划在该市再开设五家分店。这是该品牌在欧洲各地约20家分店中的一项重要扩展计划。另一个“蛋挞”的竞争对手Santa Nata也在7月份在香港开设了第一家亚洲分店。",
       "Manteigaria HK的总经理Fabio Pombo承认了这种讽刺的情节：这家葡萄牙面包店进入了一个市场，在这个市场中，数十年的本土化进程已经改变了顾客对蛋挞口味的期望。虽然Manteigaria可以从KFC所创造的市场影响力中受益，但他也指出：“这对我们来说可能是不利的，因为人们期望我们也能像KFC那样提供高质量的蛋挞。”他补充说：“你会在谷歌上的评论中看到这样的评价：‘我原本期望蛋挞的口味能更浓郁一些。’”",
       "传统的葡萄牙Pastéis de Nata口感更浓稠，馅料以奶油为主，通常还会撒上肉桂粉。这与许多中国顾客所期望的更清淡的口味有所不同。在葡萄牙，一些面包店已经推出了一些创新口味，如Biscoff、提拉米苏和焦糖布丁。但Manteigaria则坚持传统的口味。“这就像在披萨上放意大利式的菠萝一样可笑，”Pombo一脸惊恐地说。这家香港的店铺只是对当地口味做出了一点调整：它使用的糖分比在葡萄牙销售的塔斯干要少一半。",
-      "到目前为止，这种调整似乎已经取得了成效。Pombo说：“从一开始，我们就取得了巨大的成功。”目前的制约因素在于产量，而不是需求：这家店每天最多只能生产5000个果馅饼，而且已经有几位房东联系他，希望他能够扩大生产规模。",
+      "到目前为止，这种调整似乎已经取得了成效。Pombo说：“从一开始，我们就取得了巨大的成功。”目前的制约因素在于产量，而不是需求：这家店每天最多只能手工压制并填馅 5,000 个蛋挞，而且已经有几位房东联系他，希望他能够扩大生产规模。",
       "“很多时候，我会走到外面，问顾客：‘这些食物和KFC的怎么样吗？’”波莫说。“而人们总是会笑。”"
     ],
     "vocabulary": [
@@ -6531,9 +6525,9 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "entitlement",
         "ipa": "/ɪnˈtaɪtlmənt/",
         "pos": "n.",
-        "meaning": "",
-        "definition": "A context-specific term meaning “entitlement”.",
-        "zh": "结合本文语境理解为“entitlement”"
+        "meaning": "（拥有某物或做某事的）权利，资格",
+        "definition": "the feeling of having a right to the good things in life without necessarily having to work for them",
+        "zh": "（拥有某物或做某事的）权利，资格"
       },
       {
         "form": "privilege",
@@ -6776,7 +6770,7 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/əˈdʒɪləti/",
         "pos": "n.",
         "meaning": "灵活，敏捷",
-        "definition": "A context-specific term meaning “agility”.",
+        "definition": "the ability to move quickly and easily",
         "zh": "灵活，敏捷"
       },
       {
@@ -6855,9 +6849,9 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "sprawl",
         "ipa": "/sprɔːl/",
         "pos": "v.",
-        "meaning": "四肢摊开、懒洋洋地躺 坐",
-        "definition": "A context-specific term meaning “sprawl”.",
-        "zh": "四肢摊开、懒洋洋地躺 坐"
+        "meaning": "四肢摊开、懒洋洋地躺或坐",
+        "definition": "to sit, lie or fall with your arms and legs spread out in a relaxed or careless way",
+        "zh": "四肢摊开、懒洋洋地躺或坐"
       }
     ],
     "exerciseVocabularyPrompts": [

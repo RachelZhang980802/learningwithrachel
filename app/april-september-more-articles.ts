@@ -169,16 +169,16 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "cardiac",
         "ipa": "/ˈkɑːdiæk/",
         "pos": "adj.",
-        "meaning": "",
-        "definition": "cardiac /ˈkɑːdiæk/ adj. g ○ connected with the heart or heart disease",
-        "zh": "结合本文语境理解为“cardiac”"
+        "meaning": "心脏的，心脏病相关的",
+        "definition": "connected with the heart or heart disease",
+        "zh": "心脏的，心脏病相关的"
       },
       {
         "form": "prompted",
         "ipa": "/prɒmpt/",
         "pos": "v.",
         "meaning": "促使，引发，激起",
-        "definition": "A context-specific term meaning “prompted”.",
+        "definition": "to make sb. decide to do sth., or to cause sth. to happen",
         "zh": "促使，引发，激起"
       }
     ],
@@ -369,9 +369,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "predominantly",
         "ipa": "/prɪˈdɒmɪnəntli/",
         "pos": "adv.",
-        "meaning": "主要地，占主导地位",
-        "definition": "A context-specific term meaning “predominantly”.",
-        "zh": "主要地，占主导地位"
+        "meaning": "主要地，占主导地位，绝大部分地",
+        "definition": "mostly; mainly",
+        "zh": "主要地，占主导地位，绝大部分地"
       },
       {
         "form": "unblemished",
@@ -430,11 +430,11 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "后面的，后部的"
       },
       {
-        "form": "l- palanquin",
+        "form": "palanquin",
         "ipa": "/ˌpælənˈkiːn/",
         "pos": "n.",
         "meaning": "轿子，肩舆，抬轿",
-        "definition": "(formerly in India, East and South-East Asia) a covered, e box-like vehicle for one person, carried on two long poles by four or six men.",
+        "definition": "(formerly in India, East and South-East Asia) a covered, box-like vehicle for one person, carried on two long poles by four or six men.",
         "zh": "轿子，肩舆，抬轿"
       },
       {
@@ -876,7 +876,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "溢出，泄漏，（尤指石油等的）泄漏事故"
       },
       {
-        "form": "weigning in",
+        "form": "weighing in",
         "ipa": "",
         "pos": "phr.",
         "meaning": "就……发表意见，介入，参与讨论",
@@ -1123,9 +1123,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "trouble-free",
         "ipa": "/'trʌbl'fri:/",
         "pos": "adj.",
-        "meaning": "没有困难的，没有问题的，没 有忧虑的",
-        "definition": "A context-specific term meaning “trouble-free”.",
-        "zh": "没有困难的，没有问题的，没 有忧虑的"
+        "meaning": "没有困难的，没有问题的，没有忧虑的",
+        "definition": "without any problems",
+        "zh": "没有困难的，没有问题的，没有忧虑的"
       },
       {
         "form": "causeways",
@@ -1195,9 +1195,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "espoused",
         "ipa": "/ɪˈspaʊz/",
         "pos": "v.",
-        "meaning": "支持，拥护，赞成（信仰、",
-        "definition": "A context-specific term meaning “espoused”.",
-        "zh": "支持，拥护，赞成（信仰、"
+        "meaning": "支持，拥护，赞成（信仰、政策等）",
+        "definition": "to give your support to a belief, policy, etc.",
+        "zh": "支持，拥护，赞成（信仰、政策等）"
       }
     ],
     "exerciseVocabularyPrompts": [
@@ -1379,9 +1379,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "fascinated",
         "ipa": "/ˈfæsɪneɪtɪd/",
         "pos": "adj.",
-        "meaning": "入迷的，极感兴趣的，被深深 吸引的",
-        "definition": "A context-specific term meaning “fascinated”.",
-        "zh": "入迷的，极感兴趣的，被深深 吸引的"
+        "meaning": "入迷的，极感兴趣的，被深深吸引的",
+        "definition": "very interested",
+        "zh": "入迷的，极感兴趣的，被深深吸引的"
       },
       {
         "form": "accouterments",
@@ -1858,7 +1858,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/reɪs/",
         "pos": "v.",
         "meaning": "快速移动，飞速前进，急速赶往",
-        "definition": "A context-specific term meaning “raced”.",
+        "definition": "to move very fast; to move sb./sth. very fast",
         "zh": "快速移动，飞速前进，急速赶往"
       },
       {
@@ -1921,9 +1921,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "contingencies",
         "ipa": "/kənˈtɪndʒənsi/",
         "pos": "n.",
-        "meaning": "突发事件， 应急情况，意外状况",
-        "definition": "A context-specific term meaning “contingencies”.",
-        "zh": "突发事件， 应急情况，意外状况"
+        "meaning": "突发事件，应急情况，意外状况",
+        "definition": "an event or situation that might happen in the future, especially one that could cause problems",
+        "zh": "突发事件，应急情况，意外状况"
       }
     ],
     "exerciseVocabularyPrompts": [
@@ -2137,9 +2137,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "unprecedented",
         "ipa": "/ʌnˈpresɪdentɪd/",
         "pos": "adj.",
-        "meaning": "前所未有的；空前的； 没有先例的",
-        "definition": "A context-specific term meaning “unprecedented”.",
-        "zh": "前所未有的；空前的； 没有先例的"
+        "meaning": "前所未有的；空前的；没有先例的",
+        "definition": "that has never happened, been done or been known before",
+        "zh": "前所未有的；空前的；没有先例的"
       }
     ],
     "exerciseVocabularyPrompts": [
@@ -3112,7 +3112,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     "byline": "By Vivian Wang, The New York Times, PublishedMarch 12, 2026",
     "paragraphs": [
       "When the Chinese government gathered this month for its biggest political meeting of the year, it laid out big ambitions. It will keep boosting military spending. It will work to dominate artificial intelligence. It will reinforce its manufacturing prowess. But when it comes to some of the country's most vulnerable citizens, the plan is decidedly less lofty. The government said it would increase the minimum basic pension for rural residents by 20 yuan a month, or less than $3, to a grand total of about $24 a month.",
-      "The promised increase is so meager that it has prompted widespread calls for more—even from representatives to China's rubber-stamp legislature who usually spend their annual meeting praising Beijing's plans. \"This is just too unfair to farmers,\" Guo Fenglian, a representative and village leader who was once praised by Mao as a model worker, told a Chinese reporter at the weeklong legislative meeting in Beijing that ended Thursday. Ms. Guo described seeing farmers in their 80s or 90s still working in the fields, sometimes with canes or stooped backs. \"They're already very old and don't have the physical ability to work anymore. But the cost of living is high,\" she said, according to the Workers' Daily, a Communist Party publication. The paltriness of the pension is one of the clearest examples of the vast inequalities in China's economy, and the deep-rooted challenges that are often overshadowed by its much-touted progress in hightech fields. While the country leads the world in sectors like robotics or electric vehicles, many of the workers who powered China's economic rise, such as farmers and workers in low-end manufacturing, are suffering from stagnating wages and cutthroat competition.",
+      "The promised increase is so meager that it has prompted widespread calls for more—even from representatives to China's rubber-stamp legislature who usually spend their annual meeting praising Beijing's plans. \"This is just too unfair to farmers,\" Guo Fenglian, a representative and village leader who was once praised by Mao as a model worker, told a Chinese reporter at the weeklong legislative meeting in Beijing that ended Thursday. Ms. Guo described seeing farmers in their 80s or 90s still working in the fields, sometimes with canes or stooped backs. \"They're already very old and don't have the physical ability to work anymore. But the cost of living is high,\" she said, according to the Workers' Daily, a Communist Party publication. The paltriness of the pension is one of the clearest examples of the vast inequalities in China's economy, and the deep-rooted challenges that are often overshadowed by its much-touted progress in high-tech fields. While the country leads the world in sectors like robotics or electric vehicles, many of the workers who powered China's economic rise, such as farmers and workers in low-end manufacturing, are suffering from stagnating wages and cutthroat competition.",
       "For many, though, the main argument was more moral than pragmatic. China's farmers had helped build the country, they said, when Mao-era policies required them to sell their crops for artificially low prices, turn their land over to the state and pay agricultural taxes. They acknowledged that urban residents pay more into the pension system than rural residents do, but said the system did not account for the farmers' historic contributions. \"These contributions cannot be measured by simple payment records,\" a commentary in China Business Network, a Shanghai-based media outlet, said. \"Increasing farmers' pensions is not about providing them with welfare, but rather about paying back a debt.\""
     ],
     "paragraphTranslations": [
@@ -3362,14 +3362,6 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "洞；腔"
       },
       {
-        "form": "the abdominal",
-        "ipa": "/ chest /",
-        "pos": "n",
-        "meaning": "腹 胸 鼻腔",
-        "definition": "A context-specific term meaning “the abdominal”.",
-        "zh": "腹 胸 鼻腔"
-      },
-      {
         "form": "neutron",
         "ipa": "/ˈnjuːtrɒn/",
         "pos": "n.",
@@ -3394,12 +3386,13 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "科研数据中的）假象，人为误差"
       },
       {
-        "form": "supernova",
+        "form": "supernovae",
         "ipa": "/ˈsuːpənəʊvə/",
         "pos": "n.",
         "meaning": "超新星",
         "definition": "a star that suddenly becomes much brighter because it is exploding",
-        "zh": "超新星"
+        "zh": "超新星",
+        "headword": "supernova (supernovae)"
       },
       {
         "form": "linger",
@@ -3889,9 +3882,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "chiselled",
         "ipa": "/ˈtʃɪzld/",
         "pos": "adj.",
-        "meaning": "",
-        "definition": "A context-specific term meaning “chiselled”.",
-        "zh": "结合本文语境理解为“chiselled”"
+        "meaning": "轮廓分明的，棱角硬朗的，雕刻般精致的",
+        "definition": "(of a person's face) having clear, strong features",
+        "zh": "轮廓分明的，棱角硬朗的，雕刻般精致的"
       }
     ],
     "exerciseVocabularyPrompts": [
@@ -4028,12 +4021,13 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "拆毁，推倒，毁掉"
       },
       {
-        "form": "mothball (mothballed)",
+        "form": "mothballed",
         "ipa": "/ˈmɔːθbɔːl/",
         "pos": "v.",
-        "meaning": "旧 ， 封存停用， 暂 ○ 时to 搁sto置p ，usi留ng待 a 日pie后ce重 o启f equipment but keep it in good con- 燃煤电厂正在被关闭或封存。",
-        "definition": "A context-specific term meaning “mothball (mothballed)”.",
-        "zh": "结合本文语境理解为“mothball (mothballed)”"
+        "meaning": "封存停用，暂时搁置，留待日后重启",
+        "definition": "to stop using a piece of equipment but keep it in good condition so that it can easily be used again",
+        "zh": "封存停用，暂时搁置，留待日后重启",
+        "headword": "mothball (mothballed)"
       },
       {
         "form": "thermal",
@@ -4076,12 +4070,13 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "缓解，减轻，纾解"
       },
       {
-        "form": "bottleneck (bottlenecks)",
+        "form": "bottlenecks",
         "ipa": "/ˈbɑːtlnek/",
         "pos": "n.",
-        "meaning": "过 ， 瓶颈，阻 塞 ○ 点an，yth卡in点g that delays development or progress, particularly 总会出现瓶颈，因为 只有两个人负责审核所有申请。",
-        "definition": "A context-specific term meaning “bottleneck (bottlenecks)”.",
-        "zh": "结合本文语境理解为“bottleneck (bottlenecks)”"
+        "meaning": "瓶颈，阻塞点，卡点",
+        "definition": "anything that delays development or progress, particularly in business or industry",
+        "zh": "瓶颈，阻塞点，卡点",
+        "headword": "bottleneck (bottlenecks)"
       },
       {
         "form": "flattery",
@@ -4092,12 +4087,13 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "奉承，恭维，阿谀"
       },
       {
-        "form": "dodge (dodging)",
+        "form": "dodging",
         "ipa": "/dɑːdʒ/",
         "pos": "v.",
-        "meaning": "",
-        "definition": "A context-specific term meaning “dodge (dodging)”.",
-        "zh": "结合本文语境理解为“dodge (dodging)”"
+        "meaning": "躲开，规避，逃避",
+        "definition": "to avoid doing sth., especially in a dishonest way",
+        "zh": "躲开，规避，逃避",
+        "headword": "dodge (dodging)"
       },
       {
         "form": "blowback",
@@ -5291,7 +5287,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "事件平息后，特朗普在白宫表示，枪击发生后，他看到了“巨大的爱与团结”。",
       "“这是一场致敬言论自由的盛会，本意是让两党人士与媒体聚首。在某种程度上，目的达到了，”他说道，“我看到全场高度一致，那场面确实很动人。”",
       "特朗普还称赞了周六坐在他身边的记者协会主席、CBS 新闻记者姜伟嘉。尽管特朗普曾多次与她发生言语冲突，但他评价姜伟嘉为晚宴做了“出色的工作”，并在新闻发布会上把第一个提问机会给了她。",
-      "在周日晚播出的《60 分钟》节目中，特朗普告诉主持人诺拉·奥唐奈：“我希望晚宴能重办。诺拉，转告他们动起来，咱们 30 天内见。到时我们会加强安保，扩大外围警戒线，一切都会好起来的。”",
+      "在周日晚播出的《60 分钟》节目中，特朗普对哥伦比亚广播公司主持人诺拉·奥唐奈说：“我希望晚宴能重办。诺拉，转告他们动起来，咱们 30 天内见。到时我们会加强安保，扩大外围警戒线，一切都会好起来的。”",
       "然而，好斗的特朗普依然出现在《60 分钟》的镜头前。当奥唐奈引用嫌疑人信息中的一句话时，总统反击道：“你不该在节目中读那个。你真是个耻辱。”"
     ],
     "vocabulary": [
@@ -5970,7 +5966,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "实行；执行；实施"
       },
       {
-        "form": "i- compliance",
+        "form": "compliance",
         "ipa": "/kəmˈplaɪəns/",
         "pos": "n.",
         "meaning": "遵守；服从；听从",
@@ -6121,9 +6117,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "maverick",
         "ipa": "/ˈmævərɪk/",
         "pos": "adj.",
-        "meaning": "特立独行的，标新立异的，不随 波逐流的； 特立独行的人，标新立异者，不随波逐流",
-        "definition": "A context-specific term meaning “maverick”.",
-        "zh": "特立独行的，标新立异的，不随 波逐流的； 特立独行的人，标新立异者，不随波逐流"
+        "meaning": "特立独行的，标新立异的，不随波逐流的；特立独行的人",
+        "definition": "(of a person) independent, with unusual opinions",
+        "zh": "特立独行的，标新立异的，不随波逐流的；特立独行的人"
       },
       {
         "form": "cult",
@@ -6137,17 +6133,18 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "sulky",
         "ipa": "/ˈsʌlki/",
         "pos": "adj.",
-        "meaning": "",
-        "definition": "A context-specific term meaning “sulky”.",
-        "zh": "结合本文语境理解为“sulky”"
+        "meaning": "闷闷不乐的，生闷气赌气不理人的，阴郁寡言的",
+        "definition": "(disapproving) in a bad mood or not speaking because you are angry about sth.",
+        "zh": "闷闷不乐的，生闷气赌气不理人的，阴郁寡言的"
       },
       {
-        "form": "hoodie",
+        "form": "hoodie-wearing",
         "ipa": "/ˈhʊdi/",
         "pos": "n.",
-        "meaning": "",
-        "definition": "A context-specific term meaning “hoodie”.",
-        "zh": "结合本文语境理解为“hoodie”"
+        "meaning": "连帽卫衣，带帽运动衫",
+        "definition": "a sweatshirt (= cotton clothing for the upper body) that has a hood to cover the head",
+        "zh": "连帽卫衣，带帽运动衫",
+        "headword": "hoodie (hoodie-wearing)"
       },
       {
         "form": "attribute",
@@ -6309,113 +6306,105 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "immense",
         "ipa": "/ɪˈmens/",
         "pos": "adj.",
-        "meaning": "",
+        "meaning": "巨大的，极大的",
         "definition": "extremely large",
-        "zh": "结合本文语境理解为“immense”"
+        "zh": "巨大的，极大的"
       },
       {
         "form": "aftermath",
         "ipa": "/ˈɑːftəmæθ/",
         "pos": "n.",
-        "meaning": "",
+        "meaning": "后果，余波，事后时期",
         "definition": "the situation that exists as a result of an important and usually unpleasant event, especially a war, an accident, etc.",
-        "zh": "结合本文语境理解为“aftermath”"
+        "zh": "后果，余波，事后时期"
       },
       {
         "form": "incident",
         "ipa": "/ˈɪnsɪdənt/",
         "pos": "n.",
-        "meaning": "",
+        "meaning": "事件，事端",
         "definition": "an event that is either unpleasant or unusual",
-        "zh": "结合本文语境理解为“incident”"
+        "zh": "事件，事端"
       },
       {
         "form": "foment",
         "ipa": "/fəʊˈment/",
         "pos": "v.",
-        "meaning": "",
+        "meaning": "煽动，挑起，激起",
         "definition": "to cause trouble and make people start fighting each other or opposing the government",
-        "zh": "结合本文语境理解为“foment”"
+        "zh": "煽动，挑起，激起"
       },
       {
         "form": "discord",
         "ipa": "/ˈdɪskɔːd/",
         "pos": "n.",
-        "meaning": "",
-        "definition": "disagreement or arguing between people d ○ e.g. The contrasts between rich and poor nations are a",
-        "zh": "结合本文语境理解为“discord”"
+        "meaning": "不和，纷争，分歧",
+        "definition": "disagreement or arguing between people",
+        "zh": "不和，纷争，分歧"
       },
       {
         "form": "spans",
         "ipa": "/spæn/",
         "pos": "v.",
-        "meaning": "",
+        "meaning": "跨越（时间或空间），持续，贯穿",
         "definition": "to last all through a period of time or to cover a particular area",
-        "zh": "结合本文语境理解为“spans”"
+        "zh": "跨越（时间或空间），持续，贯穿"
       },
       {
         "form": "sovereigns",
         "ipa": "/ˈsɒvrɪn/",
         "pos": "n.",
-        "meaning": "关 British sovereign. 这些岛屿由一名代表英国君主的总督统 治。",
-        "definition": "A context-specific term meaning “sovereigns”.",
-        "zh": "关 British sovereign. 这些岛屿由一名代表英国君主的总督统 治。"
+        "meaning": "君主，国王，女王",
+        "definition": "a king or queen",
+        "zh": "君主，国王，女王"
       },
       {
         "form": "citadel",
         "ipa": "/ˈsɪtədəl/",
         "pos": "n.",
-        "meaning": "",
+        "meaning": "堡垒，要塞，坚强据点",
         "definition": "a castle on high ground in or near a city, where people could go when the city was being attacked",
-        "zh": "结合本文语境理解为“citadel”"
+        "zh": "堡垒，要塞，坚强据点"
       },
       {
         "form": "sacred",
         "ipa": "/ˈseɪkrɪd/",
         "pos": "adj.",
-        "meaning": "",
+        "meaning": "神圣的，极受尊重的，不可侵犯的",
         "definition": "very important and treated with great respect",
-        "zh": "结合本文语境理解为“sacred”"
-      },
-      {
-        "form": "sacred vow",
-        "ipa": "/ˌseɪkrɪd ˈvaʊ/",
-        "pos": "n. phr.",
-        "meaning": "",
-        "definition": "A context-specific term meaning “sacred vow”.",
-        "zh": "结合本文语境理解为“sacred vow”"
+        "zh": "神圣的，极受尊重的，不可侵犯的"
       },
       {
         "form": "renowned",
         "ipa": "/rɪˈnaʊnd/",
         "pos": "adj.",
-        "meaning": "",
+        "meaning": "著名的，享有盛誉的",
         "definition": "famous and respected",
-        "zh": "结合本文语境理解为“renowned”"
+        "zh": "著名的，享有盛誉的"
       },
       {
         "form": "chamber",
         "ipa": "/ˈtʃeɪmbə/",
         "pos": "n.",
-        "meaning": "",
+        "meaning": "会议厅，议事厅",
         "definition": "a hall in a public building that is used for formal meeting",
-        "zh": "结合本文语境理解为“chamber”"
+        "zh": "会议厅，议事厅"
       },
       {
         "form": "deliberation",
         "ipa": "/dɪˌlɪbəˈreɪʃən/",
         "pos": "n.",
-        "meaning": "",
+        "meaning": "审议，商议，慎重考虑",
         "definition": "careful consideration or discussion of sth.",
-        "zh": "结合本文语境理解为“deliberation”"
+        "zh": "审议，商议，慎重考虑"
       },
       {
         "form": "afforded",
         "ipa": "/əˈfɔːd/",
         "pos": "v.",
-        "meaning": "",
-        "definition": "A context-specific term meaning “afforded”.",
-        "zh": "结合本文语境理解为“afforded”"
+        "meaning": "提供，给予",
+        "definition": "to provide sth. or allow sth. to happen",
+        "zh": "提供，给予"
       }
     ],
     "exerciseVocabularyPrompts": [
@@ -6476,10 +6465,10 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     "byline": "By Yunpeng Zhang, The China Academy, Published May 6, 2026",
     "paragraphs": [
       "The story of a scholar of Chinese poetry who loved China, and whom Chinese readers loved back.",
-      "Stephen Owen once called himself a \"stranger in the kingdom of Tang poetry.\" It was exactly this self-chosen otherness, this refusal to take anything for granted, that let him notice what familiarity can sometimes make invisible. Rarely has a foreign scholar of Chinese literature been mourned in China not merely as a respected researcher, but as a genuine inheritor of its lineage. In 1960, Stephen Owen was a teenager who had just moved to Baltimore. One afternoon he wandered into the city's public library and happened upon an anthology of Chinese poetry in translation. Among the poems was Li He's \"The Grave of Su Xiaoxiao\": Dew on the hidden\n\n\"sadness,\" a recognition that this distant, ancient language could speak intimately across thirteen centuries. That encounter planted the seed of a question that drove his entire career: what exactly is it, in the words themselves, that makes a poem move someone who does not share its world?",
-      "From that point, Owen placed his trust in a method that would eventually distinguish him from many Western Sinologists: the conviction that a poem can be understood only through sustained, line-by-line reading aloud, in the original. He would read over ten thousand Tang poems across his lifetime, becoming perhaps the most thorough reader of classical Chinese poetry the West had ever produced. Decades later, the boy who met Li He had become a Harvard professor, and he set himself a monumental task: to translate the complete poetic works of Du Fu — all 1,400 surviving poems — into English. The project took eight years. The result, The Poetry of Du Fu, stretches across six volumes and three thousand pages, the first complete English-language edition of China's greatest poet. What sets Owen's translation apart is how he reads the whole Du Fu, not just the anthology pieces that every schoolchild knows. He shows us the Du Fu who writes of his thatched hut being torn apart by an autumn gale, and finds in the famously heroic poet a mixture of selfpity and self-mockery that feels startlingly modern. Owen's Du Fu is not a saint on a pedestal, but a fully human being, someone \"who could live among us,\" as one Chinese scholar put it.",
+      "Stephen Owen once called himself a \"stranger in the kingdom of Tang poetry.\" It was exactly this self-chosen otherness, this refusal to take anything for granted, that let him notice what familiarity can sometimes make invisible. Rarely has a foreign scholar of Chinese literature been mourned in China not merely as a respected researcher, but as a genuine inheritor of its lineage. In 1960, Stephen Owen was a teenager who had just moved to Baltimore. One afternoon he wandered into the city's public library and happened upon an anthology of Chinese poetry in translation. Among the poems was Li He's \"The Grave of Su Xiaoxiao\": Dew on the hidden orchid, like weeping eyes (幽兰露，如啼眼) / Nothing ties the heart-knot, mist-flowers that cannot be gathered (无物结同心，烟花不堪剪). The young Owen felt a tug that he later called a \"sadness,\" a recognition that this distant, ancient language could speak intimately across thirteen centuries. That encounter planted the seed of a question that drove his entire career: what exactly is it, in the words themselves, that makes a poem move someone who does not share its world?",
+      "From that point, Owen placed his trust in a method that would eventually distinguish him from many Western Sinologists: the conviction that a poem can be understood only through sustained, line-by-line reading aloud, in the original. He would read over ten thousand Tang poems across his lifetime, becoming perhaps the most thorough reader of classical Chinese poetry the West had ever produced. Decades later, the boy who met Li He had become a Harvard professor, and he set himself a monumental task: to translate the complete poetic works of Du Fu — all 1,400 surviving poems — into English. The project took eight years. The result, The Poetry of Du Fu, stretches across six volumes and three thousand pages, the first complete English-language edition of China's greatest poet. What sets Owen's translation apart is how he reads the whole Du Fu, not just the anthology pieces that every schoolchild knows. He shows us the Du Fu who writes of his thatched hut being torn apart by an autumn gale, and finds in the famously heroic poet a mixture of self-pity and self-mockery that feels startlingly modern. Owen's Du Fu is not a saint on a pedestal, but a fully human being, someone \"who could live among us,\" as one Chinese scholar put it.",
       "What set Owen apart was his fundamental orientation. He was uninterested in using Chinese poetry to illustrate fashionable Western theories. He insisted that Chinese poems be read as literature in the fullest sense — works that deserve to sit beside Shakespeare — but also as irreducibly Chinese artefacts that speak on their own terms. \"Some people care too much about what is 'Chinese' and what is 'Western,'\" he once said. \"The important thing is to find a way to keep the Chinese literary tradition alive, and to carry it forward.\" This resonated deeply in China at a moment when the country was questioning how its own classics could survive modernity. Chinese scholars found in Owen a confrère who treated Tang poems not as museum relics but as living speech. Professor Chen Pingyuan of Peking University credited Owen with a profound poetic heart that allowed him to \"converse with them as equals.\" Chinese readers were also drawn to the intellectual partnership between Owen and Tian Xiaofei, who had been a prodigy in China: composing classical poetry at five, publishing a book at ten, entering Peking University at thirteen. After she received her doctorate in 1998, teacher and former student married and became intellectual partners. In the Chinese cultural imagination, this was a marriage between two people who met inside the world of Tang poetry and never really left it.",
-      "In his final years, Owen was planning a trip to the Du Fu Thatched Cottage in Chengdu — a pilgrimage he had always intended to make. He never got there. Yet in a deeper sense he had been inhabiting Du Fu's cottage all along, through every one of those 1,400 poems that he tapped out night after night, listening across a millennium for a voice he had first heard when he was fourteen. The Confucian text from which he drew his Chinese name, 宇文\n\nrests. Stephen Owen rested in Chinese poetry. He once explained the name as partly a self-conscious joke: the surname 宇文 belonged to a northern nomadic people, and he often wondered aloud whether he was \"a barbarian who had become Chinese, or a Chinese who had become a barbarian.\" Chinese readers answered the question for him. They recognized him as something far more intimate than either — a man who had strayed into a kingdom not his own, sat down, and lived inside its cadences long enough to change how they heard them."
+      "In his final years, Owen was planning a trip to the Du Fu Thatched Cottage in Chengdu — a pilgrimage he had always intended to make. He never got there. Yet in a deeper sense he had been inhabiting Du Fu's cottage all along, through every one of those 1,400 poems that he tapped out night after night, listening across a millennium for a voice he had first heard when he was fourteen. The Confucian text from which he drew his Chinese name, 宇文所安, includes the line \"察其所安\" — observe where a person rests. Stephen Owen rested in Chinese poetry. He once explained the name as partly a self-conscious joke: the surname 宇文 belonged to a northern nomadic people, and he often wondered aloud whether he was \"a barbarian who had become Chinese, or a Chinese who had become a barbarian.\" Chinese readers answered the question for him. They recognized him as something far more intimate than either — a man who had strayed into a kingdom not his own, sat down, and lived inside its cadences long enough to change how they heard them."
     ],
     "paragraphTranslations": [
       "这是一个关于中国诗歌研究者的故事：他热爱中国，而中国读者也同样深爱着他。",
@@ -7094,12 +7083,13 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "武器库，军火库"
       },
       {
-        "form": "annex (annexed)",
+        "form": "annexed",
         "ipa": "/əˈneks/",
         "pos": "v.",
-        "meaning": "",
-        "definition": "A context-specific term meaning “annex (annexed)”.",
-        "zh": "结合本文语境理解为“annex (annexed)”"
+        "meaning": "吞并，兼并",
+        "definition": "(formal) to take control of a country, region, etc., especially by force",
+        "zh": "吞并，兼并",
+        "headword": "annex (annexed)"
       },
       {
         "form": "stall",
@@ -7175,9 +7165,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     "topicZh": "政治",
     "byline": "By King Charles III, The Royal Family, Published 28 April 2026",
     "paragraphs": [
-      "This is by no means my first visit to Washington, D.C. – the capital of this great Republic. It is in fact my 20th visit to the United States, and my first as King and Head of the Commonwealth. This is a city which symbolises a period in our shared history, or what Charles Dickens might have called ‘A Tale of Two Georges’: the first President, George Washington, and my five-times Great Grandfather, King George III. King George never set foot in America and, please rest assured, I am not here as part of some cunningrearguard action!",
+      "This is by no means my first visit to Washington, D.C. – the capital of this great Republic. It is in fact my 20th visit to the United States, and my first as King and Head of the Commonwealth. This is a city which symbolises a period in our shared history, or what Charles Dickens might have called ‘A Tale of Two Georges’: the first President, George Washington, and my five-times Great Grandfather, King George III. King George never set foot in America and, please rest assured, I am not here as part of some cunning rearguard action!",
       "The Founding Fathers were bold and imaginative rebels with a cause. 250 years ago (or, as we say in the United Kingdom, just the other day….) they declared Independence. By balancing contending forces and drawing strength in diversity, they united thirteen disparate colonies to forge a Nation on the revolutionary idea of ‘life, liberty and the pursuit of happiness’. They carried with them, and carried forward, the great inheritance of the British Enlightenment – as well as the ideals which had an even deeper history in English Common Law and Magna Carta.",
-      "These roots run deep, and they are still vital. Our Declaration of Rights of 1689 was not only the foundation of our constitutional Monarchy, but also provided the source of so many of the principles reiterated – often verbatim – in the American Bill of Rights of 1791. And those roots go even further back in our history: the U.S. Supreme Court Historical Society has calculated that Magna Carta is cited in at least 160 Supreme Court cases since 1789, not least as the foundation of the principle that executive power is subject tochecks and balances. This is the reason why there stands a stone, by the River Thames at Runnymede where Magna Carta was signed in the year 1215. This stone records that an acre of that ancient and historic site was given to the U.S.A. by the people of the United Kingdom, to symbolise our shared resolve in support of liberty, and in memory of President John F. Kennedy.",
+      "These roots run deep, and they are still vital. Our Declaration of Rights of 1689 was not only the foundation of our constitutional Monarchy, but also provided the source of so many of the principles reiterated – often verbatim – in the American Bill of Rights of 1791. And those roots go even further back in our history: the U.S. Supreme Court Historical Society has calculated that Magna Carta is cited in at least 160 Supreme Court cases since 1789, not least as the foundation of the principle that executive power is subject to checks and balances. This is the reason why there stands a stone, by the River Thames at Runnymede where Magna Carta was signed in the year 1215. This stone records that an acre of that ancient and historic site was given to the U.S.A. by the people of the United Kingdom, to symbolise our shared resolve in support of liberty, and in memory of President John F. Kennedy.",
       "Distinguished members of the 119th Congress, it is here in these very halls that this spirit of liberty and the promise of America’s Founders is present in every session and every vote cast. Not by the will of one, but by the deliberation of many, representing the living mosaic of the United States. In both of our countries, it is the very fact of our vibrant, diverse and free societies that gives us our collective strength, including to support victims of some of the ills that, so tragically, exist in both our societies today."
     ],
     "paragraphTranslations": [
@@ -7538,7 +7528,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "无意义的话语、文字，莫名其妙的话"
       },
       {
-        "form": "h- flair",
+        "form": "flair",
         "ipa": "/fleə(r)/",
         "pos": "n.",
         "meaning": "才情，独特格调",
@@ -7880,12 +7870,13 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "规定，指定，明令要求"
       },
       {
-        "form": "boardroom (boardrooms)",
+        "form": "boardrooms",
         "ipa": "/ˈbɔːdrʊm/",
         "pos": "n.",
-        "meaning": "",
-        "definition": "A context-specific term meaning “boardroom (boardrooms)”.",
-        "zh": "结合本文语境理解为“boardroom (boardrooms)”"
+        "meaning": "董事会议室，公司高层会议室",
+        "definition": "a room in which the meetings of the board of a company are held",
+        "zh": "董事会议室，公司高层会议室",
+        "headword": "boardroom (boardrooms)"
       },
       {
         "form": "intensification",
@@ -7964,7 +7955,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/ɡəˈruːləti/",
         "pos": "n.",
         "meaning": "喋喋不休，唠叨，多言",
-        "definition": "A context-specific term meaning “garrulity”.",
+        "definition": "the habit of talking a lot or too much",
         "zh": "喋喋不休，唠叨，多言"
       }
     ],
@@ -8408,7 +8399,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/ɪˈlæbəreɪt/",
         "pos": "v.",
         "meaning": "详述，详细说明",
-        "definition": "A context-specific term meaning “elaborating”.",
+        "definition": "to give more details or new information about sth.",
         "zh": "详述，详细说明"
       },
       {
@@ -8436,7 +8427,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "武器库"
       },
       {
-        "form": "tente",
+        "form": "détente",
         "ipa": "/deɪˈtɒnt/",
         "pos": "n.",
         "meaning": "国际关系缓和，缓和关系",
@@ -8983,7 +8974,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/ˈdɪsəluːt/",
         "pos": "adj.",
         "meaning": "放纵的；放荡的；道德沦丧的",
-        "definition": "A context-specific term meaning “dissolute”.",
+        "definition": "enjoying immoral activities and not caring about behaving in a morally acceptable way",
         "zh": "放纵的；放荡的；道德沦丧的"
       }
     ],
@@ -9132,9 +9123,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "venerable",
         "ipa": "/ˈvenərəbl/",
         "pos": "adj.",
-        "meaning": "",
-        "definition": "A context-specific term meaning “venerable”.",
-        "zh": "结合本文语境理解为“venerable”"
+        "meaning": "（罗马天主教会）对达到一定圣洁程度的已故信徒的尊称，低于福者和圣者",
+        "definition": "(in the Roman Catholic Church) a title given to a deceased person who has attained a certain degree of sanctity but has not been fully beatified or canonized",
+        "zh": "（罗马天主教会）对达到一定圣洁程度的已故信徒的尊称，低于福者和圣者"
       },
       {
         "form": "monk",
@@ -9371,7 +9362,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/əˈlaɪəns/",
         "pos": "n.",
         "meaning": "联盟，同盟，联合",
-        "definition": "A context-specific term meaning “alliance”.",
+        "definition": "an arrangement in which two or more countries, groups, etc. agree to work together to achieve sth.",
         "zh": "联盟，同盟，联合"
       },
       {
@@ -9620,9 +9611,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "sanitization",
         "ipa": "/ˌsænətaɪˈzeɪʃn/",
         "pos": "n.",
-        "meaning": "清洁，消毒；（对内容的） 淡化，粉饰，删减",
-        "definition": "A context-specific term meaning “sanitization”.",
-        "zh": "清洁，消毒；（对内容的） 淡化，粉饰，删减"
+        "meaning": "（对内容的）淡化，粉饰，删减",
+        "definition": "the act of changing a story, report, etc. to remove unpleasant or offensive parts",
+        "zh": "（对内容的）淡化，粉饰，删减"
       }
     ],
     "exerciseVocabularyPrompts": [
@@ -9891,7 +9882,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/veɪp/",
         "pos": "n.",
         "meaning": "电子烟，蒸汽烟，雾化烟",
-        "definition": "A context-specific term meaning “vapes”.",
+        "definition": "an electronic cigarette or similar device that you put in your mouth and use to inhale vapour",
         "zh": "电子烟，蒸汽烟，雾化烟"
       }
     ],
@@ -10307,7 +10298,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/ʌnˈkʌvə(r)/",
         "pos": "v.",
         "meaning": "发现，揭露",
-        "definition": "A context-specific term meaning “uncovering”.",
+        "definition": "to discover sth. that was previously hidden or secret",
         "zh": "发现，揭露"
       },
       {
@@ -10682,9 +10673,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "dive",
         "ipa": "/daɪv/",
         "pos": "n.",
-        "meaning": "",
+        "meaning": "深入分析，深度解析",
         "definition": "dive /daɪv/ n.",
-        "zh": "结合本文语境理解为“dive”"
+        "zh": "深入分析，深度解析"
       },
       {
         "form": "hype",
@@ -11459,7 +11450,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/ˈkæmpi/",
         "pos": "adj.",
         "meaning": "做作夸张的，刻意搞怪滑稽的",
-        "definition": "A context-specific term meaning “campy”.",
+        "definition": "having a style that is exaggerated and not in good taste, especially in a deliberately humorous way",
         "zh": "做作夸张的，刻意搞怪滑稽的"
       },
       {
@@ -11721,12 +11712,13 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "蓬勃发展，繁荣，兴旺"
       },
       {
-        "form": "mandate (mandating)",
+        "form": "mandating",
         "ipa": "/ˌmænˈdeɪt/",
         "pos": "v.",
-        "meaning": "",
-        "definition": "A context-specific term meaning “mandate (mandating)”.",
-        "zh": "结合本文语境理解为“mandate (mandating)”"
+        "meaning": "强制规定",
+        "definition": "(formal) to order sb. to behave, do sth. or vote in a particular way; to order sth. to be done",
+        "zh": "强制规定",
+        "headword": "mandate (mandating)"
       },
       {
         "form": "tripled",
@@ -12839,7 +12831,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/ˌweɪfə ˈθɪn/",
         "pos": "adj.",
         "meaning": "极薄的",
-        "definition": "A context-specific term meaning “wafer-thin”.",
+        "definition": "very thin",
         "zh": "极薄的"
       },
       {
@@ -13021,12 +13013,12 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "营养不良"
       },
       {
-        "form": "swinging",
-        "ipa": "/swɪŋ/",
-        "pos": "v.",
-        "meaning": "",
-        "definition": "swing (swinging) /swɪŋ/ v. to move your arm or sth. you are holding to try and hit sth",
-        "zh": "结合本文语境理解为“swinging”"
+        "form": "came out swinging",
+        "ipa": "",
+        "pos": "v. phr.",
+        "meaning": "一上来就猛烈反击，强势表态",
+        "definition": "(informal) to react to sth. or begin sth. in a strong, forceful way",
+        "zh": "一上来就猛烈反击，强势表态"
       },
       {
         "form": "cow",
@@ -14289,7 +14281,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/twiː/",
         "pos": "adj.",
         "meaning": "故作多愁善感的，甜腻矫情的",
-        "definition": "A context-specific term meaning “twee”.",
+        "definition": "(informal, disapproving) very pretty, in a way that you find unpleasant and silly; appearing sentimental",
         "zh": "故作多愁善感的，甜腻矫情的"
       }
     ],
@@ -15200,9 +15192,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "coercive",
         "ipa": "/kəʊˈɜːsɪv/",
         "pos": "adj.",
-        "meaning": "以 胁迫的，强制的，高压的",
-        "definition": "A context-specific term meaning “coercive”.",
-        "zh": "以 胁迫的，强制的，高压的"
+        "meaning": "胁迫的，强制的，高压的",
+        "definition": "(formal) using force or the threat of force",
+        "zh": "胁迫的，强制的，高压的"
       }
     ],
     "exerciseVocabularyPrompts": [
@@ -16479,11 +16471,11 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "精简（企业、组织等），简化… 使效率更高"
       },
       {
-        "form": "cal inanimate",
+        "form": "inanimate",
         "ipa": "/ɪnˈænɪmət/",
         "pos": "adj.",
         "meaning": "无生命的",
-        "definition": "not alive in the way that people, animals and plants are en ○ e.g. A rock is an inanimate object.",
+        "definition": "not alive in the way that people, animals and plants are",
         "zh": "无生命的"
       }
     ],
@@ -17218,9 +17210,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "indiscretion",
         "ipa": "/ˌɪndɪˈskreʃn/",
         "pos": "n.",
-        "meaning": "",
-        "definition": "indiscretion /ˌɪndɪˈskreʃn/ n. the act of saying or doing sth. without thinking about the effect it may have, especially when this reveals sth. secret or sth. that could be embarrassing or offensive",
-        "zh": "结合本文语境理解为“indiscretion”"
+        "meaning": "轻率言行",
+        "definition": "the act of saying or doing sth. without thinking about the effect it may have, especially when this reveals sth. secret or sth. that could be embarrassing or offensive",
+        "zh": "轻率言行"
       },
       {
         "form": "derail",
@@ -17575,7 +17567,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     ],
     "paragraphTranslations": [
       "几十年来，西非的岛国佛得角可能最著名的还是著名歌手塞萨里娅·埃沃拉的音乐作品。然而，今年夏天，这个大西洋群岛因另一个原因而声名鹊起：足球。作为2026年国际足联世界杯上的一个惊喜，佛得角已经吸引了全球球迷的注意力。",
-      "该队在经历了一系列比赛后，成功晋级淘汰赛阶段。在这些比赛中，他们以0-0战平了欧洲冠军西班牙队。佛得角的守门员沃津哈也成为了本届赛事中最为人们所熟知的球员之一。在西班牙比赛之前，他在Instagram上的粉丝数量约为50,000人，到6月底时已增至超过1740万人。佛得角的人口仅略超过50万，这个国家分布在十个岛屿上（其中九个岛屿有人居住），但佛得角一直擅长挑战困难。16世纪40年代，葡萄牙人来到这里，使这个群岛成为大西洋世界建设中的重要枢纽。在圣扬岛，他们建立了撒哈拉沙漠以南最古老的欧洲定居点——里贝拉格兰德。这座城市现在被称为“老城”，它通过海上贸易、人口迁移，以及悲剧性的跨大西洋奴隶贸易，成为连接各大洲的枢纽。",
+      "该队在经历了一系列比赛后，成功晋级淘汰赛阶段。在这些比赛中，他们以0-0战平了欧洲冠军西班牙队。佛得角的守门员沃津哈也成为了本届赛事中最为人们所熟知的球员之一。在西班牙比赛之前，他在Instagram上的粉丝数量约为50,000人，到6月底时已增至超过1740万人。佛得角的人口仅略超过50万，这个国家分布在十个岛屿上（其中九个岛屿有人居住），但佛得角一直擅长挑战困难。15 世纪 60 年代，葡萄牙人来到这里，使这个群岛成为大西洋世界建设中的重要枢纽。在圣扬岛，他们建立了撒哈拉沙漠以南最古老的欧洲定居点——里贝拉格兰德。这座城市现在被称为“老城”，它通过海上贸易、人口迁移，以及悲剧性的跨大西洋奴隶贸易，成为连接各大洲的枢纽。",
       "由于资源匮乏且频繁遭受干旱的困扰，19世纪中叶奴隶贸易的终结标志着该地区的衰落时期。这一时期一直持续到1975年，当时该群岛通过与几内亚比绍的共同斗争赢得了独立。",
       "这一运动中的关键人物是阿米尔卡尔·卡布拉尔，他出生于几内亚比绍，父母来自佛得角，并在佛得角接受教育。他成为非洲反殖民斗争中最有影响力的领导人之一，凭借其外交才能，获得了欧洲各国的广泛支持。",
       "在获得独立后，佛得角被当时的美国国务卿亨利·基辛格认定为“无法独立生存”的国家，随后一些国际金融机构也持相同看法。他们认为佛得角面积太小、资源匮乏，无法独立生存。然而50年后，这个国家已经从世界上最贫穷的国家之一转变为中上收入国家。",
@@ -18293,12 +18285,12 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "抄袭，剽窃"
       },
       {
-        "form": "almanac (Almanac)",
-        "ipa": "/ˈælmənæk/",
+        "form": "Almanac",
+        "ipa": "/ˈɔːlmənæk/，/ˈælmənæk/",
         "pos": "n.",
-        "meaning": "",
-        "definition": "A context-specific term meaning “almanac (Almanac)”.",
-        "zh": "结合本文语境理解为“almanac (Almanac)”"
+        "meaning": "年鉴",
+        "definition": "a book or digital resource that is released every year giving information for that year about a particular subject or activity",
+        "zh": "年鉴"
       },
       {
         "form": "teased",
@@ -18940,7 +18932,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "有几种显而易见的解释，但单独来看都不足以解释一切。社交媒体是否加剧了政治上的分歧？几乎可以肯定是这样。但英国并非唯一拥有互联网的国家。英国脱欧是否使得该国更难治理？是的。这一变革打破了党派界限，加深了政治认同，并使首相们不仅要处理政策上的分歧，还要面对关于国家应该如何发展的不同观点。然而，正如学者们所指出的，英国的不稳定并非凭空出现。这种不稳定其实是政治体系内部已经存在的压力所加剧的。",
       "难道只是因为英国历届领导人都很糟糕？正如我常提醒我的学生，有些人根本就不适合担任最高领导职务。对于一些近来的首相来说，问题在于他们的能力不足。特蕾莎·梅无法让她的脱欧方案通过议会审议，而莉兹·特拉斯的激进经济政策在刚实施不久就失败了。对于其他人来说，问题在于他们的判断力和道德观念。鲍里斯·约翰逊违反了规则，同时要求国家遵守这些规则，结果还因否认事实而进一步损害了自己的形象。凯尔·斯塔默则试图模糊这些界限：他的政府因政策上的犹豫不决以及严重的判断错误而陷入混乱，其中最严重的就是任命了彼得·曼德尔森。",
       "但是，糟糕的领导方式只能带我们走这么远而已。英国以前也出现过许多无能且失败的政客。更深层次的问题在于首相与他们的议会议员之间的关系发生了变化。任何一位首相都需要议会中的议员们通过投票来支持他们的政策，并在遇到困难时为他们撑腰。在战后的大部分时间里，这种关系还是相对可靠的。然而，自20世纪70年代以来，议员们变得更加倾向于反抗自己的政党，挑战党的领导层，并在必要时帮助罢免他们。借用政治学家乔治·琼斯的著名比喻来说，首相的权力就像橡皮筋一样——它可以拉伸，但只能拉伸到一定的程度而已。",
-      "自20世纪90年代以来，英国政坛上许多重大事件都源于议员与首相之间日益紧张的关系。伊拉克战争严重削弱了布莱尔的权威，其背后的主要推动者是布莱尔自己的政党成员。2003年，许多工党议员强烈反对布莱尔在伊拉克问题上的政策，这使得布莱尔及其周围的人担心这一政策可能会让他失去首相职位。虽然这次抗议活动最终没有成功，但战争及其后果却让布莱尔与许多工党议员之间的关系变得愈发紧张。大卫·卡梅伦通过举行脱欧公投来摆脱困境，因为那些长期反对欧洲的工党议员一直在推动这一议题。当选民选择“脱欧”时，卡梅伦便辞职了。鲍里斯·约翰逊的“党门”丑闻最终导致了他的失败，因为他的工党议员拒绝支持他。凯尔·斯特默对福利政策的削减以及严格的移民政策，迫使他的工党议员在忠诚与原则之间做出选择。",
+      "自20世纪90年代以来，英国政坛上许多重大事件都源于议员与首相之间日益紧张的关系。伊拉克战争严重削弱了布莱尔在本党众多成员中的权威。2003年，许多工党议员强烈反对布莱尔在伊拉克问题上的政策，这使得布莱尔及其周围的人担心这一政策可能会让他失去首相职位。虽然这次抗议活动最终没有成功，但战争及其后果却让布莱尔与许多工党议员之间的关系变得愈发紧张。大卫·卡梅伦举行脱欧公投，是因为他本党那些长期反对欧洲一体化的议员一直在推动这一议题。当选民选择“脱欧”时，卡梅伦便辞职了。鲍里斯·约翰逊在“派对门”事件中的谎言断送了他的首相生涯，因为本党议员拒绝支持他。凯尔·斯特默对福利政策的削减以及严格的移民政策，迫使他的工党议员在忠诚与原则之间做出选择。",
       "这种破坏性的行为使得议员们更愿意反对他们的领导人。在大选之间罢免首相已成为英国现代的一种惯例。上一次在大选获胜后进入唐宁街、并在大选失利后离开唐宁街的首相，是1974年的爱德华·希思。从那时起，领导人更经常是由于党内内部的压力、丑闻、辞职或继任而离职，而不是因为选民通过投票直接罢免他们的首相职位。这种趋势正在加速发展。在最近五位首相中，有四位是在党内内部压力的情况下离职的，而只有里希·萨纳克是在大选中被选民罢免的。",
       "最后一个因素也加剧了混乱：选民群体正在发生变化。英国已不再是一个稳定的两党制国家。在英格兰，选民现在会分散在多个政党之间，不再像过去那样只支持工党和保守党。在苏格兰，对独立的立场分歧仍然影响着政治走向。在北爱尔兰，选举制度受到联合主义、民族主义以及不断壮大的中间力量的影响。在威尔士，工党现在面临着来自威尔士民族党和改革党的强大挑战。",
       "总体而言，领导力的不足、不安定的议员以及分散的投票模式共同构成了一个自我强化的循环。每次总理任期的失败都会让下一个总理的处境更加艰难。新的总理上任时承诺要重新出发，但实际上却继承了同样严重的問題、同样不安定的议员群体，以及更少的公众耐心。每一次领导人的更迭，非但未能恢复稳定，反而使得下一个总理更容易被罢免。"
@@ -19249,7 +19241,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/ˈpɜːmənəns/",
         "pos": "n.",
         "meaning": "永久；持久性",
-        "definition": "A context-specific term meaning “permanence”.",
+        "definition": "the state of lasting for a long time or for all time in the future",
         "zh": "永久；持久性"
       },
       {
@@ -19525,7 +19517,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/ˈhekl/",
         "pos": "v.",
         "meaning": "打断，起哄，责难",
-        "definition": "A context-specific term meaning “heckled”.",
+        "definition": "to interrupt a speaker, performer, etc. by shouting comments, questions, insults, etc.",
         "zh": "打断，起哄，责难"
       },
       {
@@ -19842,9 +19834,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "luxurious",
         "ipa": "/lʌɡˈʒʊəriəs/",
         "pos": "adj.",
-        "meaning": "奢华的，十分舒适的，富丽考",
-        "definition": "A context-specific term meaning “luxurious”.",
-        "zh": "奢华的，十分舒适的，富丽考"
+        "meaning": "奢华的，十分舒适的，富丽考究的",
+        "definition": "very comfortable; containing expensive things that give pleasure",
+        "zh": "奢华的，十分舒适的，富丽考究的"
       }
     ],
     "exerciseVocabularyPrompts": [
@@ -19986,9 +19978,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "lithography",
         "ipa": "/lɪˈθɒɡrəfi/",
         "pos": "n.",
-        "meaning": "光刻技术，平版印刷术，图形印 制技术",
-        "definition": "A context-specific term meaning “lithography”.",
-        "zh": "光刻技术，平版印刷术，图形印 制技术"
+        "meaning": "光刻技术，平版印刷术，图形印制技术",
+        "definition": "a method of printing or producing patterns on a specially prepared surface",
+        "zh": "光刻技术，平版印刷术，图形印制技术"
       },
       {
         "form": "selloff",
@@ -20826,9 +20818,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "omits",
         "ipa": "/əˈmɪt/",
         "pos": "v.",
-        "meaning": "",
-        "definition": "omit /əˈmɪt/ v. (formal) to not include sth./sb., either deliberately or because you have forgotten it/them",
-        "zh": "结合本文语境理解为“omits”"
+        "meaning": "遗漏，漏掉",
+        "definition": "(formal) to not include sth./sb., either deliberately or because you have forgotten it/them",
+        "zh": "遗漏，漏掉"
       },
       {
         "form": "compression",
@@ -20895,12 +20887,13 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "一时兴起，突发奇想，心血来潮"
       },
       {
-        "form": "deity (deities)",
+        "form": "deities",
         "ipa": "/ˈdiːəti/",
         "pos": "n.",
-        "meaning": "",
-        "definition": "A context-specific term meaning “deity (deities)”.",
-        "zh": "结合本文语境理解为“deity (deities)”"
+        "meaning": "神祇，神明",
+        "definition": "a god or goddess",
+        "zh": "神祇，神明",
+        "headword": "deity (deities)"
       },
       {
         "form": "ambience",
@@ -21352,7 +21345,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     "paragraphs": [
       "Nolan's Odyssey mistakes maximalist spectacle for epic depth, flattening Homer's characters, moral complexity, and emotional force into loud, incoherent, ethically compromised cinema.",
       "Christopher Nolan's $250 million action movie version of Homer's ancient Greek poem is an entertaining way to hide from the high temperatures for a few hours. Unlike some of Nolan's other films, The Odyssey is not boring, thanks to the source material, which is impossible to mess up entirely. It is a family-friendly audiovisual spectacle, like an elaborate Fourth of July fireworks display, with about the same level of narrative and emotional depth. I had hoped that Nolan's affinity with these Homeric themes might push him to new creative heights and enable him to conjure more believable characters. Instead, The Odyssey features his usual combination of grandiosity and superficiality. Exposed to the full din of thumping sticks, staffs, swords and clashing armor, thunderbolts, crashing waves, grunts, screams, toppling palaces and burning temples, I gazed at the shipwrecks and bloodbaths without any agony of emotion. My eyes stayed dry, even for Argos the dog. If only the human characters had been treated with such serious attention.",
-      "The film's vision is too confused, its characters too underdeveloped, to deliver what it half-promises in terms of big ideas, although it is very good at conveying big bangs and big giants. There is no restraint in Nolan's version of The Odyssey: every second is jampacked with incident, lights and noise, and nothing is ever at a human scale. Its spectacle threatens to drown out the story, just as the towering waves of the wine-dark sea – more grey than purple – threaten to overwhelm the hero's ship. The film has none of the stylish sparseness of Uberto Pasolini's The Return (2024). Lacking the budget for gods or special effects, that film invited us to wonder what remains of The Odyssey and its hero when stripped down to the sinews and the hungry heart. Nolan gives us an all-inclusive buffet.",
+      "The film's vision is too confused, its characters too underdeveloped, to deliver what it half-promises in terms of big ideas, although it is very good at conveying big bangs and big giants. There is no restraint in Nolan's version of The Odyssey: every second is jam-packed with incident, lights and noise, and nothing is ever at a human scale. Its spectacle threatens to drown out the story, just as the towering waves of the wine-dark sea – more grey than purple – threaten to overwhelm the hero's ship. The film has none of the stylish sparseness of Uberto Pasolini's The Return (2024). Lacking the budget for gods or special effects, that film invited us to wonder what remains of The Odyssey and its hero when stripped down to the sinews and the hungry heart. Nolan gives us an all-inclusive buffet.",
       "The race-neutral casting of Nolan's Odyssey was inevitably deplored in some quarters. There is nothing progressive about it: most of the non-white actors – Zendaya, Lupita Nyong'o, Himesh Patel, Travis Scott – play versions of the Black best friend, whose only role in the drama is to provide aid to the white protagonist. There are more female characters than in most Nolan movies, thanks to the source material, yet none of them has much to say, in contrast to the characterizations in the poem. Nolan's Penelope has no dreams. The script gives her nothing to do except yearn for Matt Damon, for reasons unknown. The couple have no chemistry and nothing in common. Throughout his wanderings, the uxorious Odysseus clings to a little doll figure, intended to represent his wife; the real woman is barely more interesting.",
       "The film wants to have it both ways. There are no gods, yet shipwrecks and death are presented as the inevitable consequence of blinding the son of Poseidon and devouring the Cattle of the Sun. Zeus' law is portrayed as crucially important, yet there is no Zeus. Nolan's vision of the world is not quite big enough to include either real gods or real people who might be different from us. Writing dialogue is not one of Nolan's talents: the language is relentlessly expository, humorless and flat. I would be ashamed to have written any part of this script. Sadly, Damon's Odysseus isn't complicated, wily or artful. He does not have to outwit Polyphemus, because the Cyclops is a puppet who has no wits: Nolan's grunting one-eyed giant is referred to as 'it', barely speaks, doesn't get drunk and has neither neighbors nor a favorite sheep. Any one of these moral contradictions could make for an interesting and generative theme in a movie. Nolan instead lets the fragments of an incomplete set of big ideas spin around in the epic whirlpool, with no plank of solid, specific human experience to which we might cling.",
       "Nolan's Odyssey lacks many of the elements that make the poem great. It has nothing convincing to say about time, memory, history or war, or about the relationship between one warrior's glorious return and the lives of family, adversaries, comrades, friends and neighbors. It lacks psychological, emotional, political and ethical depth. Its narrative structure is gimmicky; the writing is abysmal; none of the characters has convincing motivation for their actions or words. There are no sex scenes, and all the food looks horrible. The most troubling ethical problem concerns the decision to film part of the movie in the occupied territory of Western Sahara, thus normalizing the ongoing violence against the indigenous Sahrawi people. It is particularly galling that Nolan used this land simply as a visually striking backdrop for a film that centers, aggrandizes and redeems the hero of a territorial war on account of his belated and partial acknowledgment of his own guilt."
@@ -21447,7 +21440,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "克制，拘谨"
       },
       {
-        "form": "jampacked",
+        "form": "jam-packed",
         "ipa": "/ˈdʒæmˈpækt/",
         "pos": "adj.",
         "meaning": "挤得满满的，塞得紧紧的",
@@ -21667,12 +21660,13 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "贪得无厌的，无法满足的"
       },
       {
-        "form": "crayon (crayons)",
+        "form": "crayons",
         "ipa": "/ˈkreɪɒn/",
         "pos": "n.",
-        "meaning": "",
-        "definition": "A context-specific term meaning “crayon (crayons)”.",
-        "zh": "结合本文语境理解为“crayon (crayons)”"
+        "meaning": "蜡笔，彩色蜡笔",
+        "definition": "a coloured pencil or stick of soft coloured chalk or wax, used for drawing",
+        "zh": "蜡笔，彩色蜡笔",
+        "headword": "crayon (crayons)"
       },
       {
         "form": "symmetry",
@@ -22108,7 +22102,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "例如，台湾流行音乐天王周杰明与词曲作者方文锦的合作非常出色。方文锦的词作具有丰富的层次感且充满文学气息，甚至被用于台湾和中国大陆的大学入学考试中的阅读理解题目。",
       "在英语中，心碎的感觉往往类似于布鲁诺·玛尔斯的歌曲：“我本应该给你买花，并握着你的手。”方在同样的情感领域里创作，他写道：",
       "菊花凋谢了，悲伤笼罩大地，你的笑容已经变得憔悴不堪。",
-      "方最常引用的同人作家是林熙，她是一位多产的作家，在四十多年间为费雯·罗克和张学礼等歌手创作了超过3000首歌曲。林熙擅长以佛教思想为基调，表达关于爱与失去的主题，其创作风格直接源于11世纪宋朝的诗歌传统。如果你想象一下林熙为路易斯·卡帕尔迪创作的歌曲，并加入一段对乔叟的引用，那么这就形成了一种具有英式风格的诗歌形式。",
+      "方最常提到的同行是林夕。这位多产的词作者在四十年间为王菲、张学友等歌坛名人创作了三千多首歌。林夕擅长以佛教思想为基调，表达关于爱与失去的主题，其创作风格直接源于11世纪宋朝的诗歌传统。如果你想象一下林熙为路易斯·卡帕尔迪创作的歌曲，并加入一段对乔叟的引用，那么这就形成了一种具有英式风格的诗歌形式。",
       "还有Wyman Wong，他犀利深刻的歌词创作为这种音乐形式带来了更现代、更具都市气息的风格。他的影响力非常深远，以至于在2012年，主办方在香港体育馆举办了一场为期六晚的“Concert YY”活动，活动上聚集了40多位粤语流行音乐界的巨星——包括Eason Chan、Sammi Cheng、Miriam Yeung和Denise Ho——共同向他致敬。在这个时代，词作者同样可以成为与歌手一样重要的明星人物。",
       "Wyman Wong在2025年2月的伦敦时装周上参加了Burberry的时装秀。",
       "克里斯托弗·查克坐在香港红磡地区的索尼音乐出版工作室里。他身材高挑、体型瘦削，穿着棒球帽和卡其裤，看起来非常随和友善——而且他似乎正是一些最具挑战性的中国流行音乐旋律的创作者。他与林熙有着长期的合作关系，在过去二十年里，他们合作创作了近30首歌曲，其中包括2006年广受欢迎的粤语歌曲《富士山之下》，这首歌由叶振环演唱。",
@@ -23086,9 +23080,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "leitmotif",
         "ipa": "/ˈlaɪtmoʊˌtiːf/",
         "pos": "n.",
-        "meaning": "",
-        "definition": "A context-specific term meaning “leitmotif”.",
-        "zh": "结合本文语境理解为“leitmotif”"
+        "meaning": "（音乐或文学作品）主题，主旨",
+        "definition": "a recurrent theme throughout a musical or literary composition, associated with a particular person, idea, or situation",
+        "zh": "（音乐或文学作品）主题，主旨"
       }
     ],
     "exerciseVocabularyPrompts": [
@@ -23618,7 +23612,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "增加债务",
       "作为副总理，后来又担任总理的朱镕基先生还负责了许多旨在提高中国效率和竞争力的国内政策。其中两项最重要的政策就是对数千个效率低下国有企业的私有化改革，以及一项具有深远意义的税收改革。",
       "在私有化过程中，数以千万计的工人失去了工作，许多人在40多岁时被迫退休。朱先生通过改革住房市场来减轻这一冲击。大量国有公寓以较低的成本转给现任和退休的员工。国有银行以低利率发放了新住宅的抵押贷款。",
-      "自20世纪90年代以来，许多中国城市的公寓价格上涨了20倍左右。这一变化为许多老年工人提供了可观的储蓄，同时也使他们免受无家可归的困扰。",
+      "从 20 世纪 90 年代到约 2021 年，中国许多城市的公寓价格飙升至原来的近 20 倍。这一变化为许多老年工人提供了可观的储蓄，同时也使他们免受无家可归的困扰。",
       "在朱先生于1994年提出的税收改革方案下，中央政府掌握了地方政府所征收的税收中的更大份额。这些资金被用于支持各种昂贵的计划，比如大规模的工业补贴以及大规模的军事建设。",
       "“如果我们不能适当地将税收集中起来，并加强中央政府的财政实力，我们就无法继续发展下去，”朱先生在1993年访问广州时说道。“最终，整个国家都将受到损失，无法继续发展下去。”",
       "北京允许地方政府从银行和金融市场借款，以换取将更多的税收收入上缴给中央政府。北京还取消了此前限制地方政府资金使用的限制措施。此外，北京还给予地方政府更大的自主权，允许他们将国有土地的长期租赁权出售给开发商。",
@@ -23793,7 +23787,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     "byline": "By Lily Kuo, The New York Times, Published Aug 20, 2026",
     "paragraphs": [
       "A rough, low-budget Chinese animated film becomes a viral Gen Z cult hit because its handmade failures offer audiences a comic, human alternative to algorithmic polish and AI-driven spectacle.",
-      "The movie's animated visuals, pixelated and halting, have been compared to a PowerPoint presentation. The plot is baffling, involving heavy use of a dream sequence. And some say its main characters — a young calf, his mother and a leopard — look more like sponges with eyes and legs attached. Yet this low-budget children's movie, made by a 34-year-old landscape artist and his mother, has become a surprise hit in China where fans are celebrating it as a refreshing dose of authenticity in the age of A.I. \"The Bull is Coming,\" by the firsttime director Xin Yumeng, is a coming-of-age story told through the dream of a young calf named Niu Lai as he learns to walk. The movie, a passion project of Mr. Xin's that took five years to make, was released to almost no publicity. Its poor performance — fewer than 300 tickets were sold during its first 10 days in theaters — was the subject of online discussion, with viewers posting photos of its crudely made animation.",
+      "The movie's animated visuals, pixelated and halting, have been compared to a PowerPoint presentation. The plot is baffling, involving heavy use of a dream sequence. And some say its main characters — a young calf, his mother and a leopard — look more like sponges with eyes and legs attached. Yet this low-budget children's movie, made by a 34-year-old landscape artist and his mother, has become a surprise hit in China where fans are celebrating it as a refreshing dose of authenticity in the age of A.I. \"The Bull is Coming,\" by the first-time director Xin Yumeng, is a coming-of-age story told through the dream of a young calf named Niu Lai as he learns to walk. The movie, a passion project of Mr. Xin's that took five years to make, was released to almost no publicity. Its poor performance — fewer than 300 tickets were sold during its first 10 days in theaters — was the subject of online discussion, with viewers posting photos of its crudely made animation.",
       "Within days, though, the movie's visuals, described by viewers as \"disaster-level,\" had earned it a cult following. Driven mostly by younger fans, people flocked to theaters, making the film one of the year's best performers as it raked in more than 20 million yuan (about $3 million) since opening on Aug. 5. Videos online show moviegoers, some wearing cow masks, talking and laughing uproariously throughout the movie and openly recording it from inside the theater. Businesses have produced Niu Lai plush toys, while fans have made dozens of memes and movie posters to place at theaters. (The film's production company did not release an official poster.) The police in the city of Hefei in eastern China used Niu Lai in a traffic safety announcement. Even commentators from Chinese state media said they did not want to miss out. Hu Xijin, the former editor of the nationalist tabloid Global Times, described going to \"join the fun\" by seeing the film. \"In the theater, all I heard from the beginning to end was laughter,\" he wrote on the social media platform Weibo on Sunday.",
       "\"The Bull is Coming\" may well become China's Generation Z's first cult classic, reminiscent of \"The Room,\" the 2003 Tommy Wiseau film whose gaping plot holes and bizarre performances delighted fans. While several Chinese movies have flopped and been designated as \"chaoji lanpian,\" or super-bad films, few have become popular precisely for being bad. Mr. Xin's film, which he also voiced with his mother, Sun Lifang, features a plodding, often inscrutable plot, stilted dialogue and glitchy animation. Instead of embracing A.I. to create a hyper realistic effect, Mr. Xin appeared to use a low-fi approach reminiscent of 1990s-style animation, according to Michael Berry, a professor of Chinese literature and cinema at the University of California, Los Angeles. \"This almost seems to be a cinematic reaction to the 'lying flat' movement,\" he said, referring to the Chinese trend of doing the bare minimum in protest of a culture of intense competition. The film appears to resist the industry's technological rat race and instead embraces something \"seemingly 'backward,' 'outdated' and 'silly,'\" Professor Berry said. Others interpreted the public's enthusiasm for \"The Bull is Coming\" as a rejection of the more predictable, algorithm-ruled big-budget productions coming out of Hollywood and Chinese studios. The film, which viewers have described as better than most comedies, also offers emotional release for China's youth as they face the pressures of a slowing economy. And it is a source of unexpected and unscripted levity at a time when regulators are censoring the country's entertainment industry, including comedians, even more. Xu Peng, a blogger from Sichuan Province, said the lack of digital enhancement had resulted in a \"clumsy sincerity\" that is increasingly absent in today's movies. \"No matter how polished an A.I. production is, it is still fake. However unrefined 'Niu Lai' may look, it was made by a person,\" he wrote on WeChat, using the film's Chinese name.",
       "Others have gone to see the film for good luck, hoping that it will bring about a \"bull market,\" according to videos posted online of Chinese investors showing off their tickets. The country's A.I. boom, coupled with its push in robotics and other advanced manufacturing, is fueling a wave of stock market listings this year. Mr. Xin, who did not respond to requests for comment, has not made any public statements since his film became a viral success. In a podcast interview before the movie's release, he said he was inspired by cartoons he watched as a child as well as animated films. He did not use A.I. tools, he said, because none were available when he started the project in 2021. Mr. Xin described buying secondhand equipment, arguing over the script with his mother — who also composed the movie's score — and many late nights."
@@ -24291,7 +24285,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/məˈtɜːnl/",
         "pos": "adj.",
         "meaning": "母系的，母方的，母亲一方的",
-        "definition": "A context-specific term meaning “maternal”.",
+        "definition": "related through the mother's side of the family",
         "zh": "母系的，母方的，母亲一方的"
       },
       {
@@ -26085,7 +26079,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/strəʊk/",
         "pos": "n.",
         "meaning": "一笔，一画，一划",
-        "definition": "A context-specific term meaning “strokes”.",
+        "definition": "a mark made by moving a pen, brush, etc. once across a surface",
         "zh": "一笔，一画，一划"
       },
       {
@@ -26296,9 +26290,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "looming",
         "ipa": "/luːm/",
         "pos": "v.",
-        "meaning": "",
-        "definition": "A context-specific term meaning “looming”.",
-        "zh": "结合本文语境理解为“looming”"
+        "meaning": "（通常指不好的事情）迫在眉睫，即将发生",
+        "definition": "(of sth. bad) to appear serious and likely to happen soon",
+        "zh": "（通常指不好的事情）迫在眉睫，即将发生"
       },
       {
         "form": "utter",
@@ -26885,10 +26879,10 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "在荷马史诗中，诸神拥有影响自然的力量。《奥德赛》里，奥德修斯刺瞎独眼巨人波吕斐摩斯之后，巨人的父亲—— 海神波塞冬掀起一连串猛烈风暴，阻挠这位希腊英雄返回家乡伊萨卡。而在《伊利亚特》中，阿波罗神因为希腊人羞辱了他的祭司，射出带疫的箭矢，在希腊军营降下瘟疫。然而约翰霍普金斯大学古典学者玛丽亚·杰罗莱穆提出：这些史诗是已知最早传达出对自然世界运作感到惊奇的希腊文学作品，这个自然世界遵循自身法则运转，完全独立于神圣干预。杰罗莱穆认为，伴随着这份对自然的好奇，一种“早期科学”世界观就此诞生：人们尝试理解自然背后的力量与逻辑，并借助精巧的技术驾驭它们。",
       "《伊利亚特》里工匠之神赫菲斯托斯打造的各类自动装置，正是这种科学探索与神奇技艺相结合的典型例子。在他的工坊中，赫菲斯托斯造出可以自行移动的三脚鼎、自动鼓风的风箱，还有用黄金铸造、样貌和真人少女别无二致的侍女。但这些造物一旦完成，就不再受神明掌控，依靠自身力量运转，如同花朵绽放这类自然现象。赫菲斯托斯的自动装置也为探究自然规律提供了途径。杰罗莱穆说：“通过制造并欣赏模仿、复刻自然力量的器物，赫菲斯托斯把这些自然力量分离出来，视作独立存在的力量，而非神性之物。”",
       "赫菲斯托斯（左）在他的工坊里",
-      "杯上描绘赫菲斯托斯将阿喀琉斯的铠甲交给他的母亲",
+      "杯上描绘赫菲斯托斯将阿喀琉斯的铠甲交给阿喀琉斯的母亲忒提斯",
       "令人震撼的极致盛景",
       "《奥德赛》第三卷记载，英雄奥德修斯的儿子忒勒玛科斯航行至希腊大陆南部的皮洛斯王国，向睿智的国王涅斯托耳寻求建议。当他的船只靠近海岸时，忒勒玛科斯看到多达 4,500 人的人群。他很快得知，众人正在向海神波塞冬献祭 81 头公牛。学者表示，皮洛斯出土约 1,200 块刻有线形文字 B 的泥板，其中 13 块记录了这场献祭。卡尔顿学院古典学者杰克·莫顿，联合印第安纳大学布卢明顿分校考古学家尼古拉斯·布莱克韦尔、斯沃斯莫尔学院的凯尔·马奥尼开展研究，得出结论：这些泥板记录了同一场大型献祭所用的椅子、祭坛、刀具和巨型供桌清单。此前学者认为，皮洛斯泥板记载的巨型桌子与其他器物，都是宴会使用的餐具。但该团队提出，青铜时代的希腊人常常在泥板描述的这种巨型桌台上宰杀献祭牲畜，清单上其他器物对于举办大型献祭仪式同样至关重要。",
-      "皮洛斯出土的泥板，上面刻有祭仪器具清单",
+      "希腊皮洛斯出土的泥板，上面刻有祭仪器具清单",
       "这批泥板出土于皮洛斯王宫的档案库房，旁边还有一堆被焚烧的牛骨。研究人员发现，这些牛骨来自多达 19 头牲畜，死亡年龄约 5 岁；荷马史诗里反复提到，5 岁公牛是献祭的理想牲畜。泥板记载，这套器物用于庆祝一位名叫奥格瓦斯之人的政治任职，也有可能是他的葬礼。研究团队认为，这位青铜时代的官员或许就是《伊利亚特》中涅斯托耳提到的奥革阿斯王的原型。马奥尼说：“如果我们去追溯荷马笔下部分英雄的起源，很多人原本是真实存在的人物，后来被演绎成传说。这场献祭在当年一定是重大事件，奥格瓦斯或许是一位名气极大的人物，因此被融入到史诗故事的多个情节当中。”忒勒玛科斯在皮洛斯海滩目睹的盛大场面，或许就是对当年这座城市为纪念奥格瓦斯这类人物举办献祭活动的艺术化追忆。"
     ],
     "vocabulary": [
@@ -27430,9 +27424,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "predict",
         "ipa": "/prɪˈdɪkt/",
         "pos": "v.",
-        "meaning": "",
-        "definition": "predict /prɪˈdɪkt/ v. to say that sth. will happen in the future",
-        "zh": "结合本文语境理解为“predict”"
+        "meaning": "预言，预测，预料",
+        "definition": "to say that sth. will happen in the future",
+        "zh": "预言，预测，预料"
       },
       {
         "form": "catastrophic",
@@ -28213,12 +28207,13 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "经济衰退，经济萧条，经济低迷"
       },
       {
-        "form": "run up",
+        "form": "ran up",
         "ipa": "",
         "pos": "phr.",
         "meaning": "累积，积欠，使（债务、账单等）增加",
         "definition": "to allow a bill, debt, etc. to reach a large total",
-        "zh": "累积，积欠，使（债务、账单等）增加"
+        "zh": "累积，积欠，使（债务、账单等）增加",
+        "headword": "run up (ran up)"
       },
       {
         "form": "put up",
@@ -28333,12 +28328,13 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "易受影响的，容易改变的，易被左右的"
       },
       {
-        "form": "tone-deaf",
+        "form": "tone deaf",
         "ipa": "/ˌtəʊn ˈdef/",
         "pos": "adj.",
         "meaning": "缺乏敏感度的，不体察他人感受的，不合时宜的",
         "definition": "not noticing or understanding the feelings or opinions of other people",
-        "zh": "缺乏敏感度的，不体察他人感受的，不合时宜的"
+        "zh": "缺乏敏感度的，不体察他人感受的，不合时宜的",
+        "headword": "tone-deaf (tone deaf)"
       }
     ],
     "exerciseVocabularyPrompts": [
@@ -28409,7 +28405,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "In a lengthy passage known as the Catalog of Ships in book 2 of the Iliad, Homer lists the towns from which a Greek armada of more than 1,100 warships set sail to fight at Troy under the leadership of the Mycenaean king Agamemnon. Shipwrecks and goods discovered as far from Greece as Egypt are evidence that the Mycenaeans were indeed intrepid seafarers. \"The Mycenaeans traveled all over the eastern Mediterranean,\" says archaeologist Daniel Pullen of Florida State University. \"That means they had to build, maintain, and man ships that could have been used for trade and war. And they had to launch them from somewhere.\" Although archaeologists have found harbor sites dating to the Late Bronze Age on Crete, from where some of the vessels listed in the Catalog of Ships hailed, they have identified little evidence of harbors or port facilities from this period in mainland Greece.",
       "Pullen and archaeologists Thomas Tartaron of the University of Pennsylvania and Richard Rothaus of Central Michigan University developed a geographic information system model to identify possible ancient harbor sites along the Saronic Gulf coast of southern mainland Greece. Their team conducted surveys on land and underwater to investigate several potential anchorages. One of these was at Kalamianos, a walled site on Cape Trelli, or Cape Madness, some 13 miles east of the site of Mycenae. There, the team has documented standing ruins of about 50 buildings on land that date to a period of expansion in the fourteenth century B.C., possibly by the Mycenaeans. Shortly thereafter, rising sea levels began to submerge part of the ancient coastline. In Kalamianos' two natural harbor basins, the researchers found piles of ballast stones and Late Bronze Age ceramics that indicate spots where ships likely anchored.",
       "Given Kalamianos' strategic location, Pullen believes that it could be the location of Eiones—the only port town on the Saronic Gulf mentioned in the Catalog of Ships that has yet to be identified. Pullen's hypothesis is supported by an account of Eiones by the geographer Strabo, who wrote in the first centuries B.C. and A.D. He describes Eiones as \"a village, which was depopulated by the Mycenaeans and made into a naval station, but later it disappeared from sight and now is not even a naval station.\" Strabo's narrative of Eiones' rise and fall matches what Pullen and his team have learned about Kalamianos' short life as a booming Bronze Age harbor town.",
-      "Aerial view of Kalamianos, Greece\n\nAround the World: Egypt\n\nBy Jason Urbanus, Archaeology Magazine, Published July/August",
+      "Aerial view of Kalamianos, Greece\n\nAround the World: Egypt\n\nBy Jason Urbanus, Archaeology Magazine, Published July/August 2026",
       "One Roman-era Egyptian went to the afterlife 1,600 years ago dreaming of the exploits of Trojan War heroes. When archaeologists opened a tomb in the ancient city of Oxyrhynchus, they noticed a papyrus bundle that had been placed on the mummified individual's abdomen during a mortuary ritual. Analysis revealed that the text is a fragment of Homer's Iliad—specifically, the Catalog of Ships. This is the first time the Greek epic has been found to have been used as part of the ancient mummification process.",
       "Trojan Tourist Trap\n\nBy Ben O'Donnell, Archaeology Magazine, Published May/June",
       "Everyone in the ancient Greek and Roman world knew about the walls of Troy. In the Iliad, Troy's towers stand \"lofty\" and the city is \"walled to heaven.\" Imaginative souls in thrall to Homer's stories wanted to see for themselves, and the town of Ilium in western Anatolia, which had become identified with Troy by the seventh century B.C., obliged the fantasy. \"The fortification walls associated with the citadel of King Priam were repaired a number of times in antiquity,\" says archaeologist C. Brian Rose of the University of Pennsylvania. \"That's the central component of Ilium's tourism industry. You need those walls to be bright and shining.\"",
@@ -28425,7 +28421,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "在《伊利亚特》第二卷著名的长篇段落“战舰目录”中，荷马列举了诸多城镇。一支由 1,100 余艘战舰组成的希腊舰队，正是从这些地方出发，在迈锡尼国王阿伽门农的率领下，扬帆前往特洛伊作战。在远至埃及等远离希腊的地方所发现的沉船残骸与货物，证明迈锡尼人确实是无畏的航海者。“迈锡尼人的航迹遍布整个地中海东部。”佛罗里达州立大学考古学家丹尼尔·普伦说，“这意味着他们必须建造、维护并配备船员驾驶这些既可用于贸易，也能投入战争的舰船，而且需要有地方停靠起航。”考古学家已经在克里特岛上找到青铜时代晚期的港口遗址，“战舰目录”记载的部分船只就来自这里；但在希腊本土，这一时期的港口与码头设施证据却寥寥无几。",
       "普伦、宾夕法尼亚大学考古学家托马斯·塔尔塔伦，以及中央密歇根大学的理查德·罗索，搭建了地理信息系统模型，用来在希腊本土南部的萨罗尼克湾沿岸寻找潜在古港口遗址。他们的团队开展陆上与水下勘查，调查多处可能的锚地。其中一处是卡拉米亚诺斯，位于特雷利角（又称疯狂角）的一处设防遗址，距离迈锡尼遗址以东约 13 英里。考古团队在该处记录下约 50 座建筑的地面残存遗迹；这些建筑的年代可追溯至公元前 14 世纪的扩张时期，建造者很可能是迈锡尼人。此后不久，海平面上升，淹没了部分古海岸线。研究人员在卡拉米亚诺斯的两处天然港池中，发现成堆的压舱石与青铜时代晚期陶器，证明这里可能曾是船只停泊点。",
       "凭借卡拉米亚诺斯的战略位置，普伦认为这里可能就是埃奥尼斯——“战舰目录”中记载的萨罗尼克湾唯一港口城镇，至今尚未确定其位置。地理学家斯特拉波（生活于公元前后）对埃奥尼斯的记载，支撑了普伦的猜想。他描述埃奥尼斯：“本是一座村落，迈锡尼人将当地居民驱逐，把此地改建成海军基地；但后来这座城镇销声匿迹，如今连海军基地都不复存在。”斯特拉波记述的埃奥尼斯兴衰历程，与普伦团队发现的卡拉米亚诺斯这座繁荣青铜时代港口短暂的历史高度吻合。",
-      "希腊卡拉米亚诺斯鸟瞰图\n\n环球见闻：埃及",
+      "希腊卡拉米亚诺斯鸟瞰图\n\n环球见闻：埃及\n\n杰森·厄巴努斯撰文，发表于《考古》杂志 2026 年 7–8 月刊。",
       "1,600 年前，一位罗马时代的埃及人离世，去往来世时，心中还怀揣着特洛伊战争英雄的传奇事迹。考古学家在古城俄克喜林库斯发掘一座墓葬时，注意到木乃伊腹部放置着一卷莎草纸，是丧葬仪式中安放于此。分析显示，文本是荷马《伊利亚特》残篇，正是“战舰目录”的片段。这是首次发现这部希腊史诗被用于古代木乃伊制作流程。",
       "特洛伊：文化圣地还是旅游陷阱？",
       "在古希腊罗马世界，人人都知晓特洛伊城墙。《伊利亚特》中，特洛伊的塔楼“高耸入云”，整座城池“城墙直抵天际”。无数沉醉于荷马故事的人想要亲眼一睹，安纳托利亚西部的伊利昂镇（公元前 7 世纪起，人们将此地认定为特洛伊所在地）满足了这份幻想。 “与普里阿摩斯王城塞相联的防御城墙，在古代历经多次修缮。”宾夕法尼亚大学考古学家 C·布莱恩·罗斯说，“这是伊利昂旅游产业的核心。那些城墙必须看起来光鲜亮眼。”",
@@ -28590,9 +28586,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "bundle",
         "ipa": "/ˈbʌndl/",
         "pos": "n.",
-        "meaning": "一捆，一包，一束，一组捆在一起的东",
-        "definition": "A context-specific term meaning “bundle”.",
-        "zh": "一捆，一包，一束，一组捆在一起的东"
+        "meaning": "一捆，一包，一束，一组捆在一起的东西",
+        "definition": "a number of things tied or wrapped together; sth. that is wrapped up",
+        "zh": "一捆，一包，一束，一组捆在一起的东西"
       }
     ],
     "exerciseVocabularyPrompts": [

@@ -42,9 +42,14 @@ const brooksTerms: VocabularyNoteTerm[] = [
   { key: "register", pattern: "registers?", label: "register", pos: "n.", ipa: "/ˈredʒɪstər/", definition: "A particular range or level of feeling, thought, or expression.", zh: "（情感或思想的）层次；范围" }
 ];
 
-export function VocabularyArticleBody({ paragraphs, terms, idPrefix, leadParagraph, sectionHeadings = [], paragraphClassNames = [], paragraphTranslations = [], afterParagraph }: { paragraphs: readonly string[]; terms: readonly VocabularyNoteTerm[]; idPrefix: string; leadParagraph?: string; sectionHeadings?: readonly string[]; paragraphClassNames?: readonly (string | undefined)[]; paragraphTranslations?: readonly string[]; afterParagraph?: (index: number) => ReactNode }) {
+export function VocabularyArticleBody({ paragraphs, terms, idPrefix, leadParagraph, sectionHeadings = [], paragraphClassNames = [], paragraphTranslations = [], afterParagraph, unicodeWordBoundaries = false }: { paragraphs: readonly string[]; terms: readonly VocabularyNoteTerm[]; idPrefix: string; leadParagraph?: string; sectionHeadings?: readonly string[]; paragraphClassNames?: readonly (string | undefined)[]; paragraphTranslations?: readonly string[]; afterParagraph?: (index: number) => ReactNode; unicodeWordBoundaries?: boolean }) {
   const termsByKey = Object.fromEntries(terms.map((term) => [term.key, term])) as Record<string, VocabularyNoteTerm>;
-  const termPattern = new RegExp(terms.map((term) => `(?<${term.key}>\\b(?:${term.pattern})\\b)`).join("|"), "gi");
+  const wordStart = unicodeWordBoundaries ? "(?<![\\p{L}\\p{N}_])" : "\\b";
+  const wordEnd = unicodeWordBoundaries ? "(?![\\p{L}\\p{N}_])" : "\\b";
+  const termPattern = new RegExp(
+    terms.map((term) => `(?<${term.key}>${wordStart}(?:${term.pattern})${wordEnd})`).join("|"),
+    unicodeWordBoundaries ? "giu" : "gi"
+  );
   const seenTerms = new Set<string>();
   const [openNote, setOpenNote] = useState<{ id: string; term: VocabularyNoteTerm; left: number; top: number } | null>(null);
 

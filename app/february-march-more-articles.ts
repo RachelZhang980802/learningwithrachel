@@ -249,7 +249,9 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
       "Some of them are competitive with Claude 4 Sonnet and GPT-5!",
       "Sadly none of the Chinese labs have released their full training data or the code they used to train their models, but they have been putting out detailed research papers that have helped push forward the state of the art, especially when it comes to efficient training and inference.",
       "Ghosts vs. Animals / Jagged Intelligence",
-      "By Andrej Karpathy, Bear blog of Andrej Karpathy, Published Dec.\n\n2025 is where I (and I think the rest of the industry also) first started to internalize the \"shape\" of LLM intelligence in a more intuitive sense. We're not \"evolving/growing animals\", we are \"summoning ghosts\". Everything about the LLM stack is different (neural architecture, training data, training algorithms, and especially optimization pressure) so it should be no surprise that we are getting very different entities in the intelligence space, which are inappropriate to think about through an animal lens. Supervision bitswise, human neural nets are optimized for survival of a tribe in the jungle but LLM neural nets are optimized for imitating humanity's text, collecting rewards in math puzzles, and getting that upvote from a human on the LM Arena. As verifiable domains allow for RLVR, LLMs \"spike\" in capability in the vicinity of these domains and overall display amusingly jagged performance characteristics - they are at the same time a genius polymath and a confused and cognitively challenged grade schooler, seconds away from getting tricked by a jailbreak to exfiltrate your data.\n\nRelated to all this is my general apathy and loss of trust in benchmarks in 2025. The core issue is that benchmarks are almost by construction verifiable environments and are therefore immediately susceptible to RLVR and weaker forms of it via synthetic data generation. In the typical benchmaxxing process, teams in LLM labs inevitably construct environments adjacent to little pockets of the embedding space occupied by benchmarks and grow jaggies to cover them. Training on the test set is a new art form.",
+      "By Andrej Karpathy, Bear blog of Andrej Karpathy, Published Dec. 20, 2025",
+      "2025 is where I (and I think the rest of the industry also) first started to internalize the \"shape\" of LLM intelligence in a more intuitive sense. We're not \"evolving/growing animals\", we are \"summoning ghosts\". Everything about the LLM stack is different (neural architecture, training data, training algorithms, and especially optimization pressure) so it should be no surprise that we are getting very different entities in the intelligence space, which are inappropriate to think about through an animal lens. Supervision bits-wise, human neural nets are optimized for survival of a tribe in the jungle but LLM neural nets are optimized for imitating humanity's text, collecting rewards in math puzzles, and getting that upvote from a human on the LM Arena. As verifiable domains allow for RLVR, LLMs \"spike\" in capability in the vicinity of these domains and overall display amusingly jagged performance characteristics - they are at the same time a genius polymath and a confused and cognitively challenged grade schooler, seconds away from getting tricked by a jailbreak to exfiltrate your data.",
+      "Related to all this is my general apathy and loss of trust in benchmarks in 2025. The core issue is that benchmarks are almost by construction verifiable environments and are therefore immediately susceptible to RLVR and weaker forms of it via synthetic data generation. In the typical benchmaxxing process, teams in LLM labs inevitably construct environments adjacent to little pockets of the embedding space occupied by benchmarks and grow jaggies to cover them. Training on the test set is a new art form.",
       "What does it look like to crush all the benchmarks but still not get AGI?",
       "I have written a lot more on the topic of this section here: Animals vs. Ghosts Verifiability The Space of Minds"
     ],
@@ -261,12 +263,14 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
       "中国模型的爆发始于 2024 年圣诞节 DeepSeek 3 的发布，据称训练成本仅约 550 万美元。随后在 1 月 20 日，DeepSeek 又推出了 R1 模型，直接引发了 AI 及半导体板块的大幅抛售：随着投资者意识到AI 可能并非美国独占领域，英伟达市值单日蒸发约 5,930 亿美元。",
       "恐慌并未持续多久—— 英伟达股价很快反弹，目前已明显高于 DeepSeek R1 发布前的水平。但那一刻仍然令人震撼。谁能想到一个开源模型的发布能产生如此巨大的市场冲击？",
       "DeepSeek 之后，一批实力强劲的中国 AI 实验室迅速崭露头角。我特别关注的有以下几家：",
-      "阿里巴巴 Qwen (Qwen3) 月之暗面 (Kimi K2) 智谱 AI (GLM-4.5/4.6/4.7)\n\nMetaStone AI (XBai o4)",
+      "DeepSeek、阿里巴巴 Qwen (Qwen3)、月之暗面 (Kimi K2)、智谱 AI (GLM-4.5/4.6/4.7)、MiniMax (M2)、MetaStone AI (XBai o4)",
       "这些模型不仅开放了权重，大多还采用了 OSI 认证的开源协议：Qwen 的多数模型使用 Apache 2.0 协议，DeepSeek 和智谱 AI 则采用 MIT 协议。",
       "其中一些模型的性能已经可以与 Claude 4 Sonnet 和 GPT-5 相媲美！",
       "遗憾的是，这些中国实验室都没有公开完整的训练数据或训练代码，但它们发布的详细研究论文确实推动了技术进步，特别是在高效训练和推理方面。",
       "鬼魂大战动物 / 有尖刺的智慧",
-      "2025 年，我（以及整个行业）开始更直观地理解 LLM 智能的“形状”。我们不是在“进化/ 培育动物”，而是在“召唤幽灵”。 LLM 技术栈的方方面面都截然不同（神经架构、训练数据、训练算法，尤其是优化压力），因此在智能空间里面产生完全不同类型的实体，用动物的视角去理解它们并不恰当。从监督信号来看，人类神经网络是为了部落在丛林中生存而优化的，而 LLM 神经网络则是为了模仿人类文本、在数学题中获得奖励、以及在 LM Arena 上赢得人类好评而优化的。由于可验证领域能够应用 RLVR，LLM 在这些领域的能力会突然飙升，整体表现出很有趣的锯齿状性能特征—— 它们既可能是博学的通才，又可能是困惑的小学生，随时可能被越狱提示欺骗而泄露你的数据。与此相关的是，2025 年我对基准测试普遍存在的冷漠和信任丧失。核心问题在于，基准测试本质上就是可验证环境，因此很容易受到 RLVR 的影响，或通过合成数据生成等较弱形式被攻破。在典型的刷榜过程中，LLM 实验室的团队不可避免地会在基准测试所占据的嵌入空间附近构造环境，针对性地提升能力来覆盖这些测试点。在测试集上训练已经成了一门新的艺术。",
+      "安德烈·卡帕西，发表于他的 Bear 博客，2025 年 12 月 20 日。",
+      "2025 年，我（以及整个行业）开始更直观地理解 LLM 智能的“形状”。我们不是在“进化/ 培育动物”，而是在“召唤幽灵”。 LLM 技术栈的方方面面都截然不同（神经架构、训练数据、训练算法，尤其是优化压力），因此在智能空间里面产生完全不同类型的实体，用动物的视角去理解它们并不恰当。从监督信号来看，人类神经网络是为了部落在丛林中生存而优化的，而 LLM 神经网络则是为了模仿人类文本、在数学题中获得奖励、以及在 LM Arena 上赢得人类好评而优化的。由于可验证领域能够应用 RLVR，LLM 在这些领域的能力会突然飙升，整体表现出很有趣的锯齿状性能特征—— 它们既可能是博学的通才，又可能是困惑的小学生，随时可能被越狱提示欺骗而泄露你的数据。",
+      "与此相关的是，2025 年我对基准测试普遍存在的冷漠和信任丧失。核心问题在于，基准测试本质上就是可验证环境，因此很容易受到 RLVR 的影响，或通过合成数据生成等较弱形式被攻破。在典型的刷榜过程中，LLM 实验室的团队不可避免地会在基准测试所占据的嵌入空间附近构造环境，针对性地提升能力来覆盖这些测试点。在测试集上训练已经成了一门新的艺术。",
       "如果在所有基准测试上都表现出色，但仍未达到 AGI，那会是什么样子？",
       "关于这一部分的话题，我在以下文章中有更详细的讨论：\n\nAnimals vs. Ghosts（动物与幽灵） Verifiability（可验证性） The Space of Minds（心智空间）"
     ],
@@ -596,7 +600,7 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "冷酷无情的，麻木不仁的"
       },
       {
-        "form": "fundraising",
+        "form": "fund-raising",
         "ipa": "/ˈfʌndreɪzɪŋ/",
         "pos": "n.",
         "meaning": "筹款，募捐，资金筹集",
@@ -824,12 +828,12 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "地缘政治的，地缘战略的，国际政治相关的"
       },
       {
-        "form": "haven",
-        "ipa": "/ˈheɪvən/",
-        "pos": "n.",
-        "meaning": "",
-        "definition": "haven /ˈheɪvən/ n. a place where people or animals can live peacefully or go",
-        "zh": "结合本文语境理解为“haven”"
+        "form": "haven assets",
+        "ipa": "",
+        "pos": "n. phr.",
+        "meaning": "避险资产，安全资产，防御性资产",
+        "definition": "an investment that is expected to retain or increase in value during times of market turbulence",
+        "zh": "避险资产，安全资产，防御性资产"
       },
       {
         "form": "nomination",
@@ -1127,7 +1131,7 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
     "paragraphs": [
       "What a Papal warning on artificial intelligence reveals about human cognition.",
       "\"Do not renounce your ability to think.\" That sentence, offered almost in passing in a recent message by Pope Leo XIV on artificial intelligence, deserves to be read as more than a message from a religious leader. For me, it functions as a diagnosis. Not of technology itself, but of a growing human vulnerability—one that has become visible only because artificial systems now speak, listen, persuade, and respond with such ease. The Pope's message is striking for what it does not do. It does not condemn innovation or frame AI as an enemy. Instead, it focuses on something far more fragile and that's the conditions under which human thought still feels necessary. Much of the Pope's concern centers on a specific shift now underway. Artificial intelligence is no longer confined to tools that simply calculate or optimize. It increasingly presents, dare I say counterfeit, itself through faces and voices—speech, empathy, fluency, and continuous availability.",
-      "This is critical because faces and voices aren't just neutral channels. They are the human-to-human interface. When AI mimics these forms, they don't merely transmit information, they enter the psychological and spiritual space where reciprocal trust is formed. The danger the Pope names isn't just that AI deceive us outright, but that they feel right. They respond without demanding effort in return. In doing so, they reposition the human mind from participant to recipient. The Pope warns against this renunciation. Against gradual surrender of the effort required to think. This is not a fall of intelligence, but a curious shift or reconditioning. Large language models don't encounter uncertainty as humans do. They move from point A to point B by completing patterns. When these technocompletions arrive human understanding can begin to feel inefficient if not unnecessary. I believe that this is the cognitive shift at the heart of the Pope's message. Thinking does not disappear but becomes less embodied and less owned.",
+      "This is critical because faces and voices aren't just neutral channels. They are the human-to-human interface. When AI mimics these forms, they don't merely transmit information, they enter the psychological and spiritual space where reciprocal trust is formed. The danger the Pope names isn't just that AI deceive us outright, but that they feel right. They respond without demanding effort in return. In doing so, they reposition the human mind from participant to recipient. The Pope warns against this renunciation. Against gradual surrender of the effort required to think. This is not a fall of intelligence, but a curious shift or reconditioning. Large language models don't encounter uncertainty as humans do. They move from point A to point B by completing patterns. When these techno-completions arrive human understanding can begin to feel inefficient if not unnecessary. I believe that this is the cognitive shift at the heart of the Pope's message. Thinking does not disappear but becomes less embodied and less owned.",
       "A very contemporary part of the Pope's message is his attention to simulated relationships. He notes the rise of systems that imitate engagement and affection with increasing sophistication— particularly through chatbots designed for sustained interaction. Here, the risk is not fantasy. It is substitution. When technologies that don't possess an interior life begin to occupy spaces once reserved for human discourse, the cost of real relationship becomes more apparent. It's key to recognize that people are slower, less affirming, and less predictable. In essence, the human condition. And yet, it is precisely that friction—the often slow and imperfect encounter with another will—that forms the essence of humanity. To lose that friction doesn't yield efficiency, it loses human formation.",
       "Human thinking is rarely tidy. Our voices carry pauses and inflections, our writing shows revision, and faces bring our thoughts to the surface. These imperfections, if we dare call them that, aren't noise around intelligence, but the record of a mind moving through thought and uncertainty. AI offer something very different. Their outputs arrive smooth and nothing in them carries the trace of effort or doubt. There is no residue or by-product of arrival. It's just the cold statistical reality of completion. The essential contrast is that formation leaves marks. When thinking doesn't leave any evidence of struggle, it risks becoming weightless. That's not wrong, it's unearned. The Pope is careful not to call for the suppression of artificial intelligence. I feel that this restraint is important and correct. These technologies are fundamentally transformative and can support learning, expand access, and assist human work in powerful and meaningful ways. But the absence of suppression does not imply the absence of danger. Artificial intelligence is far from neutral and we need to be careful by calling it simply a tool. By simulating understanding, it may reshape what humans expect from thinking itself. Over time, it can erode the habits required for discernment. And this danger is cumulative. It doesn't announce itself as failure. It arrives as convenience.",
       "To \"not renounce our ability to think,\" as the Pope urges, is far from a rejection of technology and AI. It's the refusal to trade effort for ease. Thinking has always required work and those demands are not obstacles to intelligence. They are what give it substance and value. Undoubtedly, AI will continue to evolve. I argue that the more pressing question is whether we will continue to insist on the inner work that makes understanding our own and uniquely human. Tools can assist that work, but they can't replace it without replacing something essential in us. That is the warning embedded in the Pope's message. It's not that we will lose our minds to machines, but that we might surrender them willingly, one convenience at a time."
@@ -1861,9 +1865,9 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "bribes",
         "ipa": "/braɪb/",
         "pos": "n.",
-        "meaning": "",
-        "definition": "bribe /braɪb/ n. a sum of money or sth. valuable that you give or offer to sb. to persuade them to help you, especially by doing sth. dishonest",
-        "zh": "结合本文语境理解为“bribes”"
+        "meaning": "贿赂，贿金，贿赂物",
+        "definition": "a sum of money or sth. valuable that you give or offer to sb. to persuade them to help you, especially by doing sth. dishonest",
+        "zh": "贿赂，贿金，贿赂物"
       },
       {
         "form": "oust",
@@ -3002,7 +3006,7 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
       "查费茨先生并没有建议我们放弃“丝绸之路”这一名称，这一名称最初是由马可·波罗在13世纪所使用的。正如他所说，这一名称“极具感染力”。不过，他确实指出，从大约7世纪开始，中国唐朝的皇帝们将传统的丝绸货币制度替换为马匹作为支付手段。由于贵金属的短缺，他们使用丝绸作为货币，从西部地区的马匹繁殖地区购买成千上万的马匹，将这些马匹引入中国。查费茨先生写道：“没有任何动物对人类历史的影响能像马那样深远。”实际上，这一历史可以追溯到史前时代，当时人类驯化了马匹，学会了骑马和挤奶，后来还掌握了骑马作战的技巧。这一变革彻底改变了战争方式，并改变了征服的进程，使得骑马的战士能够战胜那些驻扎在定居点的步兵。",
       "曾经有一段时间，那些以马匹为生的国家——今天的蒙古、哈萨克斯坦、乌兹别克斯坦、土库曼斯坦、乌克兰和匈牙利——是世界的中心。“这使得那些以马匹为生的民族在历史上扮演了至关重要的角色，”马匹几个世纪以来一直被视为“战略资产”，其重要性可与20世纪石油工业相提并论。在后来的几个世纪里，茶叶取代了丝绸，成为中国人用来满足骑兵对马匹需求的货币。在帝国的鼎盛时期，蒙古人拥有着1000万匹马。在严冬时节，农民们常常不得不割舍自己的庄稼来喂养他们的马群。“每当马匹与人类争夺食物时，马匹总是优先被满足。”然而，对土地的决定可能是成吉思汗最大的帝国失误。在13世纪第二个十年期间，当他征服了华北地区时，他希望将那里的每一寸土地都变成马匹的牧场。他的顾问们——这些人曾统治过该地区——说服他不要干涉这些农场，认为他能够从中获得的税收足以购买足够的饲料来养活他的骑兵部队。查费茨先生写道，这种“暂时性的缓解措施”，实际上“可能决定了蒙古人在中国的命运”。摧毁农田会导致被征服的民众灭绝，或者将他们逼至大规模流亡的境地。",
       "查费茨先生有时可能会过于简化对各种人类活动的解释——无论是战争、联盟还是贸易协议——而将其简单化为与马相关的概念。但他的这本书的吸引力也在于这种简化的手法。书中所有内容都围绕马展开。然而，查费茨先生的文化洞察力总是非常精准。在关于印度马匹的章节中，他将英国人在中亚地区难以获得优质马匹的原因归结为英国人的吝啬态度。他还批评英国人对印度马种的不重视，尽管这些马种非常适合当地的地形，但他也承认，有些马匹可能对于身高较高、体格更壮的英国骑兵来说过于矮小。",
-      "同样引人入胜的是，查菲茨先生对清朝皇帝乾隆皇帝的描述。乾隆对蒙古马人的军事行动与拿破仑对莫斯科的进攻类似，但有一个不同之处：中国军队拥有15万匹战马，他们携带的物资足以在草原上作战两年之久。而法国军队则因饥饿而走向灭亡，无论是人类还是马匹都未能幸免。查菲茨描述说，奥伊拉特人的战役以“历史上第一个大规模、有证据可查的种族灭绝事件”而告终。清朝将天花病毒传播给这个不幸的部落，通过“有组织的屠杀”消灭了那些没有因疾病而死亡的成员。据估计，大约有100万奥伊拉特人因此丧生。但乾隆得到了他想要的——他们的土地和马匹——这或许是人类与那些塑造人类历史的动物之间最残酷的冲突之一。"
+      "同样引人入胜的是，查菲茨先生对清朝乾隆皇帝（1711–1799）的描述。乾隆对蒙古骑马民族的军事行动与拿破仑对莫斯科的进攻类似，但有一个不同之处：中国军队拥有15万匹战马，他们携带的物资足以在草原上作战两年之久。而法国军队则因饥饿而走向灭亡，无论是人类还是马匹都未能幸免。查菲茨描述说，奥伊拉特人的战役以“历史上第一个大规模、有证据可查的种族灭绝事件”而告终。清朝将天花病毒传播给这个不幸的部落，通过“有组织的屠杀”消灭了那些没有因疾病而死亡的成员。据估计，大约有100万奥伊拉特人因此丧生。但乾隆得到了他想要的——他们的土地和马匹——这或许是人类与那些塑造人类历史的动物之间最残酷的冲突之一。"
     ],
     "vocabulary": [
       {
@@ -3419,13 +3423,13 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
     "paragraphTranslations": [
       "遗憾的是，机器人舞者的市场非常有限",
       "春节晚会展示了中国的文化魅力与科技实力。这个时长四小时的电视节目在每届农历新年前夕于北京播出，通常会有手持武器的士兵队伍进行表演。2月16日，节目中的核心环节是由一群挥舞着刀剑的人形机器人表演的复杂武术动作。这是四个以人形机器人为装饰的表演项目中的一项，这些表演让全球观众惊叹不已。",
-      "中国的仿人机器人产业非常活跃。根据公司的报告以及研究公司Omdia的估计，去年全球共交付了14,500台机器人，而2024年时这一数字仅为约3,000台。几乎所有机器人都来自中国（见图表）。国内两家领先的仿人机器人制造商——Agibot和Unitree，占据了总数量的四分之三左右；而埃隆·马斯克的特斯拉公司则只交付了150台Optimus机器人。此外，中国还是全球最完善的仿人机器人供应链基地。",
+      "中国的仿人机器人产业非常活跃。根据公司的报告以及研究公司Omdia的估计，去年全球交付了超过 14,500 台机器人，而2024年时这一数字仅为约3,000台。几乎所有机器人都来自中国（见图表）。国内两家领先的仿人机器人制造商——Agibot和Unitree，占据了总数量的四分之三左右；而埃隆·马斯克的特斯拉公司则只交付了150台Optimus机器人。此外，中国还是全球最完善的仿人机器人供应链基地。",
       "这令西方的某些人感到担忧，他们认为类人机器人最终将成为世界上最大的产业之一。投资银行摩根士坦估计，到2050年，有10亿人可能会使用这类机器人，其年度支出将超过7.5万亿美元。不过，目前从概念到实际应用的道路尚不清楚。大多数被购买的类人机器人，就像那些在展览会上展示的机器人一样，只是用于展示目的，实际上并没有什么实际用途。中国的政府可能会继续成为这类产品的最大需求来源。如果没有地方政府购买这些机器，那么超过100家中国的类人机器人制造商以及成千上万依赖他们的供应商将难以维持下去。这并不是中国第一次在尚未形成成熟市场的情况下投入大量资金发展新技术。但在类人机器人领域，这种投入可能会证明是一种昂贵的浪费。",
       "中国跳舞机器人的背后，是一个不断扩展的供应链体系。以常州武进区为例，这里的商人们自豪地表示，组装人形机器人所需的零部件中，约有90%可以在该地区采购到。特斯拉“擎天柱”机器人的多个主要供应商都来自该区。中国最大的机器人手臂制造商RealMan，在二月份在该地区新建工厂后，其生产能力增加了两倍。在该大型生产设施中，一位经理指出，由于新的机器人工厂的建成，过去一年里可用于生产土地的数量已经变得非常紧张。",
       "吴镇只是一个庞大的仿人机器人供应网络的节点之一。这个网络从上海的沿海地区一直延伸到江苏省的下游地区（包括常州），以及浙江省的上游地区（包括其首都杭州）。这个被称为长江三角洲的地区，是Agibot、Unitree等许多仿人机器人制造商的所在地。在排名前30的中国机器人零部件供应商中，有四分之三的企业的市值都集中在这个地区（见地图）。这个网络还拥有诸如DeepSeek这样的人工智能实验室，该实验室位于杭州。同样位于杭州的还有科技巨头阿里巴巴，该公司本月发布了RynnBrain，这是一种用于驱动机器人的高级人工智能模型。",
       "该地区的成功与其作为电动汽车中心的地位有关，该地区占中国电动汽车产量的五分之二。高扭矩电机、逆变器、电池、激光雷达传感器等组件既用于电动汽车，也用于机器人，尽管它们的尺寸通常有所不同。过去几年中，许多为电动汽车行业提供产品的供应商，由于该行业存在过剩产能的问题，至少部分转向为机器人制造商提供服务。该地区的供应商还投资于那些曾经由外国公司主导的技术领域。齿轮箱制造商Fine Motion Technology在中国市场的份额从2021年的十分之一上升到了2024年的四分之一，从而挤占了日本Nippon Gear等海外竞争对手的市场份额。",
       "展示你的金属制品",
-      "如果去长江三角洲地区，就不必费力寻找机器人了。在杭州市中心的一个亭子旁，就有一个这样的机器人，它提供咖啡和其他饮料。Botshare是一种仿人机器人租赁服务，于12月份在上海推出，为零售商提供机器人，这些机器人会被安置在零售商的入口处，在顾客进入时向他们挥手致意。一个Agibot的价格超过10万元，但租赁价格却低至2200元。",
+      "如果去长江三角洲地区，就不必费力寻找机器人了。在杭州市中心的一个亭子旁，就有一个这样的机器人，它提供咖啡和其他饮料。Botshare是一种仿人机器人租赁服务，于12月份在上海推出，为零售商提供机器人，这些机器人会被安置在零售商的入口处，在顾客进入时向他们挥手致意。一个Agibot的价格超过 10 万元人民币（约 14,500 美元），但租赁价格却低至2200元。",
       "问题在于，要让机器人不仅仅成为娱乐工具，它们还需要被定期部署到那些需要执行与人类相同工作的场景中，从而收集可用于训练的数据。因此，对于机器人行业来说，找到适合人类机器人执行实际工作的场景非常重要。新加坡的机器人手制造商Sharpa的Alicia Veneziani指出，目前售出的机器人中，只有极少数被用于工厂作业，而在工厂中，这些机器人通常只能搬运简单的物品——而且它们的效率大约只有人类的30-40%。",
       "中国的政府非常愿意提供帮助。地方政府已经建立了一些中心，让企业能够使用这些机器人来完成各种任务，并收集相关数据。这些数据随后会被汇总并共享。上海已经建立了一个这样的中心，可以容纳100台类人机器人。一位在杭州的投资者表示，政府的作用至关重要，投资者选择机器人公司时，不仅会考虑其技术能力，还会考虑地方政府提供的资源。",
       "该州还向这一行业提供了补贴。机器人技术已成为全国地方官员的优先领域，他们希望在自己的税收管辖范围内也能分得一杯羹。但迄今为止，政府最重要的角色还是作为买家。据行业人士透露，去年该政府是仿人机器人的最大购买者，今年及明年可能仍会如此。大多数机器人只是被用作华而不实的装饰品。最近，Agibots已成为上海政府活动的常见道具。中国的这一策略存在风险。在机器人技术发展的同时，一些高管和投资者认为，该行业正在走得太快。北京人工智能研究院的王忠元在去年的演讲中表示，如果大规模生产没有现实需求作为支撑，那么公众的热情很快就会消退。他解释说，如果机器人在变得实用之前就广泛普及，那么“仿人机器人”这一市场泡沫就会破裂。"
@@ -4122,7 +4126,7 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
     ],
     "paragraphTranslations": [
       "卫星宏宇宙观测会威胁到基于太空的天文研究",
-      "直到2019年，最大的人造卫星系统还是铱星系统，该系统由75颗卫星组成，这些卫星位于地球低轨道，高度大约在630公里到780公里之间。铱星卫星在1612–1618兆赫频段发出的无线电波，是地面观测站用来处理来自太空的电磁污染信号的最初来源之一。在过去的几年里，人造卫星的数量增加到了大约15,000颗。由于将卫星发射到地球低轨道的成本降低，自2020年以来，人造卫星的数量呈指数级增长。在这一时期，向美国联邦通信委员会和国际电信联盟提交的通信卫星提案数量增加了两个数量级。未来的发射任务将变得更加易于实施，因为下一代重型发射装置（如太空发射系统、新格伦、星舰以及长征9号）的问世很可能会降低发射成本，并增强将更多卫星发射到更高轨道的能力。如果所有向联邦通信委员会提交的申请都获得批准，那么到2030年代末，地球周围将会有50万颗人造卫星在运行。",
+      "直到2019年，最大的人造卫星系统还是铱星系统，该系统由75颗卫星组成，这些卫星位于地球低轨道，高度大约在630公里到780公里之间。铱星卫星在1,621–1,628 兆赫频段发出的无线电波，是地面观测站用来处理来自太空的电磁污染信号的最初来源之一。在过去的几年里，人造卫星的数量增加到了大约15,000颗。由于将卫星发射到地球低轨道的成本降低，自2020年以来，人造卫星的数量呈指数级增长。在这一时期，向美国联邦通信委员会和国际电信联盟提交的通信卫星提案数量增加了两个数量级。未来的发射任务将变得更加易于实施，因为下一代重型发射装置（如太空发射系统、新格伦、星舰以及长征9号）的问世很可能会降低发射成本，并增强将更多卫星发射到更高轨道的能力。如果所有向联邦通信委员会提交的申请最终都转化为实际发射，那么到2030年代末，地球周围将会有50万颗人造卫星在运行。",
       "现在是凌晨4点，地点位于瑞典拉普兰一个被雪覆盖的小山上，距离北极圈以北120英里（200公里）。",
       "倒计时声从扩音器中响起：“三、二、一。”一枚火箭从发射装置中发射出去，飞向天空，照亮了下方昏暗的山谷。",
       "片刻之后，第二枚火箭发动机开始工作，发出震耳欲聋的轰鸣声。",
@@ -6264,7 +6268,7 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
       "本周末，迪拜那些价格高昂的酒店和度假村陷入了混乱。作为对以色列和美国的攻击的报复，伊朗向阿拉伯联合酋长国境内的多个目标发射了数百枚导弹和无人机。",
       "在网上的视频中，可以看到五星级酒店如朱梅拉阿拉伯塔酒店和费尔蒙特迪拜酒店发生火灾的情景。在迪拜国际机场，一名乘客在航站楼发生爆炸后紧急疏散。迪拜国际机场是全球最繁忙的机场之一。爆炸导致四人受伤。",
       "在阿布扎比，一架无人机袭击了扎耶德国际机场，导致1人死亡，7人受伤。",
-      "这些敌对行动对游客来说是一个巨大的惊喜。人们前往阿拉伯联合酋长国，不仅是为了品尝米其林星级餐厅的美食、享受优质的住宿和购物体验，也是因为该地区虽然局势动荡，但这里仍然是一个安全的目的地。根据迪拜经济和旅游部门发布的数据，去年迪拜作为全球十大热门旅游目的地之一，接待了1599万游客，比2024年创下的纪录增加了5%。该地区的机场已成为前往印度、非洲和亚洲的旅客的重要枢纽。2025年，超过3300万旅客通过阿布扎比的三个机场出行，这一数字创下了历史新高。这些袭击事件导致迪拜、阿布扎比和卡塔尔多哈的机场关闭。现在，随着战斗的持续，成千上万的游客和商务旅客正在努力预订返回家园的航班。根据航空数据公司Cirium的报告，自周六以来，中东地区的航班取消数量已达11,000次，目前已有100万名旅客受到此次航班取消的影响。",
+      "战事让游客大为震惊。人们前往阿拉伯联合酋长国，不仅是为了米其林星级餐饮、热情的接待、购物和海滩，也因为阿联酋在局势动荡的地区素有安全目的地之名。根据迪拜经济和旅游部门公布的数据，位列全球十大旅游目的地的迪拜去年接待了 1,959 万名游客，比 2024 年创下的纪录还高 5%。该地区机场已成为往返印度、非洲及亚洲其他地区的重要客运枢纽。2025 年，超过 3,300 万名旅客经由阿布扎比的五座机场出行，创下纪录。空袭迫使迪拜、阿布扎比和卡塔尔多哈的机场关闭。战事仍在持续，数十万游客和商务旅客正设法订到回家的航班。航空数据公司 Cirium 称，自周六以来，往返中东的航班至少有 11,000 班被取消，迄今已有 100 万名旅客受到影响。",
       "周一，有少量航班计划从迪拜和阿布扎比机场起飞。",
       "该地区最大的航空公司——阿联酋航空在社交媒体上表示，将优先处理那些预订已被取消的乘客。这一公告引发了数百名焦急的乘客的回应，他们都在询问如何能够继续乘坐航班。“目前尚不确定”",
       "周一，迪拜国际机场的候机区空无一人。迪拜国际机场是全球国际航班的枢纽，去年接待了超过9500万名乘客。 Atmosphere Research的航空行业分析师亨利·哈特维尔德表示，阿布扎比机场和卡塔尔的哈马德国际机场也是全球最大的国际航空枢纽之一。他提到，这一冲突可能会影响到全球各地的机场，并可能影响到国际航班的安排。",
@@ -6281,7 +6285,7 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
       "“迪拜长期以来以其基础设施的可靠性、治理能力以及应对危机的能力而受到认可，”位于迪拜的旅游公司Turning Point Tourism的总经理阿里·阿斯加尔·侯赛因说道。",
       "“局势依然平静，人们仍在尽可能地继续他们的日常生活，”咨询公司Travel Connections Arabia的董事总经理艾哈迈德·索利曼说道。",
       "周一，迪拜的气氛相当平静。一些游客外出活动，而许多人则选择留在酒店里。有些人依靠私人安保公司，通过私人飞机或商业航班从迪拜前往沙特阿拉伯的利雅得和阿曼的马斯卡特。",
-      "“我们的方法非常简单：使用GPS追踪的地面运输服务，全天候从迪拜运送货物到各个开放边境地区，”全球风险管理公司Sicuro Group的首席执行官Rafal Hyps说。他提到，该公司已经为大约1000人提供了运输服务，“包括大型跨国公司的员工、家族企业主以及个人旅客。”",
+      "“我们的方法非常简单：使用GPS追踪的地面运输服务，全天候从迪拜运送人员前往开放的陆路口岸，”全球风险管理公司Sicuro Group的首席执行官Rafal Hyps说。他提到，该公司已经为大约1000人提供了运输服务，“包括大型跨国公司的员工、家族办公室以及个人旅客。”",
       "他拒绝透露通过陆路出行的费用，但表示该费用“相当于一张国际机票的价格”。周一，一些游客和当地居民在周末的袭击事件后开始踏上旅程。上图是迪拜海滩上，人们在海浪边晒太阳。",
       "周一，只有少数航班从阿拉伯联合酋长国起飞，目前还没有关于周二是否有航班的信息。政府敦促乘客在确认航班后才能前往机场。",
       "“通常情况下，我不会介意被困在迪拜的。这里很美，而且有很多事情可以做，”拉拉·里瓦说。她是一名在迪拜的意大利游客，她的返程航班在周日被取消了。“但这次的情况完全不同。”",
@@ -6913,7 +6917,7 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
       "5. Forward-thinking employers restore humanity to the hiring process.\n\nAI has made modern hiring an arms race. Candidates use AI for easier application; organizations use AI to sift through higher volume; candidates lean more into AI to stand out, leading organizations to implement even more AI to detect genuine, qualified matches and avoid malicious actors.",
       "It's a recipe for low trust and inauthenticity all around: A Q424 Gartner survey of nearly 3,300 candidates found that only one-half think the jobs they're applying to are legitimate. Gartner estimates that by 2028, 25% of job candidates will be fake.",
       "One option is to lean into this race and fully remove human recruiters from the process. This is especially appealing at organizations facing pressure to cut headcount. However, it's hard to imagine a fully automated hiring process that doesn't drastically worsen offer rejection rates and first-day no-show rates.",
-      "The most successful AI-age recruiting strategies will marry \"hightouch\" approaches like in-person events and experiential skills assessments with emerging AI tools (e.g., interview agents) to maintain the quality of candidate pools while also maximizing the impact of recruiter activities. 6. Insider corporate espionage risks increase.",
+      "The most successful AI-age recruiting strategies will marry \"high-touch\" approaches like in-person events and experiential skills assessments with emerging AI tools (e.g., interview agents) to maintain the quality of candidate pools while also maximizing the impact of recruiter activities. 6. Insider corporate espionage risks increase.",
       "The use of AI in the hiring process has increased the risk of insider threats, specifically in the form of corporate espionage.",
       "Gartner's 2025 Cybersecurity Innovations in AI Risk Management and Use Survey suggests organizations are seeing more employee deepfakes at work: 43% of security leaders reported at least one incident involving a deepfake during an audio call with an employee, and 37% of security leaders reported at least one incident of a deepfake during a video call.",
       "High-priority industries, such as technology, energy, manufacturing, and utilities, have already begun hardening their potential targets, by instituting additional identity checks, requiring in-person account recovery for high-risk roles, and increasing technological sovereignty (by shifting to vendors located in the same country or countries as their operations.) In 2026, additional security incidents will lead adjacent industries to do the same.",
@@ -7208,9 +7212,9 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "souring",
         "ipa": "/ˈsaʊə(r)/",
         "pos": "v.",
-        "meaning": "",
-        "definition": "becoming less pleasant, friendly, or positive",
-        "zh": "结合本文语境理解为“souring”"
+        "meaning": "（关系、气氛、态度等）变糟，恶化，变得不友好",
+        "definition": "(of relationships, attitudes, people, etc.) to change so that they become less pleasant or friendly than before; to make sth. do this",
+        "zh": "（关系、气氛、态度等）变糟，恶化，变得不友好"
       },
       {
         "form": "Zionism",
@@ -7264,9 +7268,9 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "swathe",
         "ipa": "/sweɪð/",
         "pos": "n.",
-        "meaning": "",
-        "definition": "a broad strip or area of something",
-        "zh": "结合本文语境理解为“swathe”"
+        "meaning": "（土地、空间等的）一长片，一大片",
+        "definition": "a long piece of land, especially one on which the plants or crops have been cut",
+        "zh": "（土地、空间等的）一长片，一大片"
       },
       {
         "form": "brawl",
@@ -7288,16 +7292,16 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "biblical",
         "ipa": "/ˈbɪblɪkl/",
         "pos": "adj.",
-        "meaning": "",
-        "definition": "relating to the Bible or resembling its language or stories",
-        "zh": "结合本文语境理解为“biblical”"
+        "meaning": "《圣经》中的，有关《圣经》的",
+        "definition": "connected with the Bible; in the Bible",
+        "zh": "《圣经》中的，有关《圣经》的"
       },
       {
         "form": "testy",
         "ipa": "/ˈtesti/",
         "pos": "adj.",
         "meaning": "易怒的，脾气暴躁的，不耐烦的",
-        "definition": "easily annoyed; showing this h ○ e.g. There was a testy exchange of words.",
+        "definition": "easily annoyed; showing this",
         "zh": "易怒的，脾气暴躁的，不耐烦的"
       },
       {
@@ -7562,9 +7566,9 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "criminality",
         "ipa": "/ˌkrɪmɪˈnæləti/",
         "pos": "n.",
-        "meaning": "国 犯罪行为，违法性，罪行",
+        "meaning": "犯罪行为，违法性，罪行",
         "definition": "the fact of being criminal or of behaving in a criminal way",
-        "zh": "国 犯罪行为，违法性，罪行"
+        "zh": "犯罪行为，违法性，罪行"
       },
       {
         "form": "salvage",
@@ -7677,12 +7681,13 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "稀缺，匮乏，短缺"
       },
       {
-        "form": "outrun",
+        "form": "outran",
         "ipa": "/ˌaʊtˈrʌn/",
         "pos": "v.",
         "meaning": "超过，超出，比 跑得更快",
         "definition": "to develop more quickly than sth. else",
-        "zh": "超过，超出，比 跑得更快"
+        "zh": "超过，超出，比 跑得更快",
+        "headword": "outrun (outran)"
       },
       {
         "form": "guzzling",
@@ -8081,7 +8086,10 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
       "Answering these questions was the main reason I was at the table at all. I was writing a book on food and philosophy and felt I needed to experience some of the extremes of food luxury. Of course, I also love eating, so it was a wonderful excuse. But I really don’t think I could have justified the reservation without some rationale other than pure pleasure. After all, this was going to be the most expensive three hours of my life.",
       "Earlier, I had interviewed the head chef Björn Frantzén and he had played down expectations. He told me that he likes eating the sausages sold at football matches. Also that ‘I know there’s so many things wrong with it, but I think McDonald’s is nice’. And that ‘At the end of the day, let’s not forget, it’s a restaurant, you go to a restaurant because normally you’re hungry and it’s just food.’ As it turned out, he could not have been more wrong. This is not just food, and hunger is not the reason to eat it.",
       "Take, for instance, the bone-marrow with caviar and smoked parsley. Delicious but, for all that, you might say it’s just an ephemeral experience. The obvious rejoinder is that of course it’s ephemeral: all experiences are; life itself is. The difference is that unlike, say, opera, when you are eating food you can never forget that fact. Certain aesthetic experiences of high art create a sense of transcendence, a feeling that you are somehow transported beyond the merely mortal realm to taste something of the divine. Indeed, that is precisely why some people believe art is so important.",
-      "I would argue the other way. The problem with art is that it can fool us into forgetting that we are mortal, flesh-and-blood creatures. The culinary arts, on the other hand, remind us that we are creatures of bone and guts. Fine food is about the aesthetic of the immanent, not the transcendent. A mouthful of Frantzén’s diver scallops, truffle purée and bouillons transports you to heaven while never letting you forget it is a perishable place on Earth. Through experiences like these you come to know the potential intensity of being alive, what it means, as Thoreau recommended, to suck out all the marrow of life."
+      "I would argue the other way. The problem with art is that it can fool us into forgetting that we are mortal, flesh-and-blood creatures. The culinary arts, on the other hand, remind us that we are creatures of bone and guts. Fine food is about the aesthetic of the immanent, not the transcendent. A mouthful of Frantzén’s diver scallops, truffle purée and bouillons transports you to heaven while never letting you forget it is a perishable place on Earth. Through experiences like these you come to know the potential intensity of being alive, what it means, as Thoreau recommended, to suck out all the marrow of life.",
+      "Still, there is the nagging question of cost. How could anyone possibly justify the bill? There is at least a financial logic to it. Ingredients such as the top-grade oyster, which came with frozen rhubarb, cream and juniper, cost a fortune. Frantzén’s business partner, the pastry chef Daniel Lindeberg, told me that 40 per cent of the bill is the cost of the ingredients alone. The rest is time. One dish we were served was whole turbot, which was baked for four hours at 55°C (130°F), with white asparagus baked for three hours with pine, lemongrass and mint. It takes longer to prepare a single ingredient of a single dish than it does for us to eat the whole meal. And it takes eight people in the kitchen, and about the same again outside it, to serve a total of 25 guests for dinner. Like an opera that requires an orchestra, a chorus and the world’s best solo voices, it’s this expensive because it costs this much to produce.",
+      "Even if the economics justify the expense there is still, of course, a great deal of conspicuous consumption in high-end dining: showing off, being seen, being served by the servile and paying over the odds to do so. But the same is certainly true of opera. Any expensive art is going to attract a mixture of the true connoisseur and the conning poseur. However, this kind of restaurant is not just for show. Frantzén and Lindeberg define the mood of the restaurant as ‘casual elegance’: focused on the cooking rather than the prestige the customer can glean from being seen there. This is progressive, not decadent.",
+      "So as the bill arrived and, along with it, a wax-sealed brown envelope containing a typewritten copy of the menu with a list of the wines we have drunk, two questions arose. Could I justify the cost? And was it worth it? Despite the case I’ve made, I’m not sure I can confidently answer the first in the affirmative. But to the second, my heart and head both scream yes. It’s a contradiction some will find easier to digest than others."
     ],
     "paragraphTranslations": [
       "我们已经就位了。今晚的演出已经提前数月售罄，现在即将开始。演出节目单是用传统的书写方式写在卷轴上，并用绳子系住的，上面写着会有序幕、两章以及一段尾声，没有中间休息。我虽然紧张而期待，但有些不好意思承认，其实不是因为我在期待一场瓦格纳的歌剧或莎士比亚的戏剧的演出。我其实是在等待吃晚饭。",
@@ -8090,7 +8098,10 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
       "回答这些问题是我参加这次活动的主要原因。我正在写一本关于食物与哲学的书籍，我觉得有必要体验一下最奢华的食物体验。当然，我也非常喜欢美食，所以这当然是一个很好的理由。但实际上，我觉得如果没有其他理由，只是单纯为了享受美食，那就不算是一种合理的理由了。毕竟，这将是我一生中最昂贵的三小时时光。",
       "之前，我采访了主厨比约恩·弗兰岑。他淡化了这种食物的吸引力。他告诉我，他喜欢在足球比赛现场吃的香肠。他还说：“我知道这种食物有很多问题，但我觉得麦当劳还是不错的。”不过，他最后补充说：“归根结底，我们不要忘记，这终究是一家餐厅。人们去餐厅吃饭，通常是因为肚子饿了，而食物本身就是用来充饥的。”结果，他完全错了。这不仅仅是食物的问题，肚子饿并不是人们吃食物的原因。",
       "以骨髓配鱼子酱和烟熏欧芹为例吧。虽然味道美味，但可以说这只是一次短暂的美妙体验而已。显而易见的反驳是，这种体验当然也是短暂的——所有的体验都是如此；生命本身也是如此。不同的是，与歌剧等艺术形式不同，在品尝美食时，你永远无法忘记这一事实。某些高级艺术的美学体验能够创造出一种超越尘世、仿佛能进入神圣领域的感觉。事实上，这正是为什么有些人认为艺术如此重要的原因所在。",
-      "我则认为情况恰恰相反。艺术的问题在于，它可能会让我们忘记自己都是凡人，都是具有血肉之躯的生物。而烹饪艺术则提醒我们，我们终究是有着骨骼和内脏的生物。精美的美食所追求的是对现实世界的美学呈现，而非超脱于现实之外的事物。一口Frantzén餐厅的扇贝、松露浓汤和炖菜，会带您进入天堂般的体验，同时不会让您忘记这里终究是地球上一个易逝的世界。通过这样的体验，人们会意识到活着的生命的真正意义——正如梭罗所建议的那样，要尽情享受生命的每一刻。"
+      "我则认为情况恰恰相反。艺术的问题在于，它可能会让我们忘记自己都是凡人，都是具有血肉之躯的生物。而烹饪艺术则提醒我们，我们终究是有着骨骼和内脏的生物。精美的美食所追求的是对现实世界的美学呈现，而非超脱于现实之外的事物。一口Frantzén餐厅的扇贝、松露浓汤和炖菜，会带您进入天堂般的体验，同时不会让您忘记这里终究是地球上一个易逝的世界。通过这样的体验，人们会意识到活着的生命的真正意义——正如梭罗所建议的那样，要尽情享受生命的每一刻。",
+      "不过，价格这个问题仍挥之不去。这样一张账单，怎么说得过去？至少从成本来算，它自有道理。配着冻大黄、奶油和杜松的顶级生蚝，光是食材就花费不菲。弗朗岑的生意伙伴、糕点主厨丹尼尔·林德贝里告诉我，仅食材成本就占账单的四成。其余的开支是时间。我们吃到的一道菜是整条大菱鲆，在 55 摄氏度（130 华氏度）下烤了四小时，配菜白芦笋则和松枝、香茅、薄荷一起烤了三小时。准备一道菜中的一种食材，比我们吃完整顿饭花的时间还多。要为 25 位客人提供晚餐，厨房里需要八个人，厨房外也需要差不多同样多的人。就像一部需要管弦乐团、合唱团和世界顶尖独唱演员的歌剧，它之所以这么贵，是因为做出来确实要花这么多钱。",
+      "当然，即使这笔开销在经济上说得通，高端餐饮依然不乏炫耀性消费：显摆、让别人看见自己、享受毕恭毕敬的服侍，还为此付出高价。歌剧也同样如此。任何昂贵的艺术都会吸引两种人：真正的鉴赏家和装腔作势的冒牌货。不过，这类餐厅也有实在的追求。弗朗岑和林德贝里把餐厅的氛围称为“随性的优雅”，把注意力放在烹饪上，而非顾客靠现身于此换来的体面。这是一种进步，谈不上颓靡。",
+      "账单送来时，还附着一个用火漆封好的棕色信封，里面是一份打字机打出的菜单，列着我们喝过的酒。于是两个问题浮上心头：这笔开销说得过去吗？这顿饭值得吗？尽管我前面已经给出了理由，对第一个问题，我仍没有把握回答“是”。至于第二个问题，我的理智和感情都在高喊“值得”。这种矛盾，有些人比另一些人更容易消化。"
     ],
     "vocabulary": [
       {
@@ -8443,7 +8454,7 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
       "HK 一直以居住空间逼仄、房价高昂出名。陈先生的住处在一栋 50 年楼龄的楼里，一个小隔间每月要花他 2,700 港元（约 350 美元）。他的一个室友刚搬进自己的床位，之前住得更差—— 在 24 小时营业的麦当劳里过夜。对他们来说，HK 的住房选择少得可怜。",
       "所谓“棺材房”，不过是一块能躺下的空间，住户共用厕所。\n\n约有 100,000 户家庭住在面积稍大的“劏房”里—— 房东在一套房里加隔墙，分割成多个单位出租。",
       "本月生效的新条例为劏房设定了最低标准：",
-      "面积至少 8 平方米；每个单位必须有对外窗户；住户需配备独立厕所。",
+      "1. 面积至少 8 平方米。2. 每个单位应有一扇对外窗户。3. 住户应有独立的卫生间。",
       "HK 大学的黄明欣（Michael Wong）指出，劏房住着各色人群：老人、病患、学生、难民以及低薪打工者。湾仔一处劏房里，一位 67 岁老人只有摆放电水壶、茶壶和一层 DVD 架的空间。他的衬衫挂在床头一颗螺丝上，旁边的日历还停在 2023 年 1 月。对他而言，坏消息是—— 房租不会停在过去。即便在最底层市场，租金也在上涨，原因有二：市场回暖，加上规划政策变化。这两点都与 HK 和中国内地关系的变化有关。",
       "与内地楼市不同，HK 房市终于触底反弹。房价在 2021 年到 2025 年间累计下跌超过四分之一，如今已连续 5 个月同比上涨。租金更早回升，最近已超过 2019 年高点。官方数据显示，截至 11 月，劏房租金中位数同比上涨近 6%。\n\nHK 这一轮回暖，既受益于中国内地，也受益于美国。美联储降息，缓解了 HK 的金融环境—— 港元仍与美元紧密挂钩。按揭成本下降，股市走强，带动金融业回暖，而金融业正是本地最大雇主之一。同时，美国对中国态度趋紧，一些内地大型企业转而选择在 HK 融资，或同时在美、港两地筹资。",
       "跨境而来的不止企业。过去 6 年，超过 300,000 名内地人士通过各类“人才签证”来到 HK，另有 155,000 人通过家庭团聚定居。这些新来者抵消了另一股外流——2020 年实施国家安全法，以及持续到 2023 年的新冠限制，曾让不少人离开。中原地产（房产中介）指出，去年购房者中，带普通话姓名的人接近四分之一。",
@@ -8535,9 +8546,9 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "digs",
         "ipa": "/dɪɡs/",
         "pos": "n.",
-        "meaning": "济 住处，居所，落脚地，栖身处",
+        "meaning": "住处，居所，落脚地，栖身处",
         "definition": "(old-fashioned) a room that you pay rent to live in",
-        "zh": "济 住处，居所，落脚地，栖身处"
+        "zh": "住处，居所，落脚地，栖身处"
       },
       {
         "form": "meagre",
@@ -8599,9 +8610,9 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "occupant",
         "ipa": "/ˈɒkjʊpənt/",
         "pos": "n.",
-        "meaning": "失 居住者，占用者，房客",
+        "meaning": "居住者，占用者，房客",
         "definition": "sb. who lives in a house, room, etc.",
-        "zh": "失 居住者，占用者，房客"
+        "zh": "居住者，占用者，房客"
       }
     ],
     "exerciseVocabularyPrompts": [
@@ -8876,7 +8887,7 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
     "byline": "By Ellie Geranmayeh, The New York Times, Published Mar. 11, 2026",
     "paragraphs": [
       "The United States may once again be poised to turn the Kurds into its foot soldiers in a Middle East war, this time inside Iran. Regime change is seemingly one of the American goals in the latest U.S.-Israeli attack. But the air campaign alone, while devastating, is unlikely to bring that about, so Washington appears to be assessing if it should use Kurdish fighters in Iran.",
-      "This will most likely backfire terribly—both on the Kurds and on other U.S. allies in the region. Although President Trump has flipflopped about supporting the deployment of armed Iranian Kurds, saying on Saturday that he did not want them to go in, several developments suggest that such U.S.-Israeli plans exist. The United States has also made a political push to rally Kurdish factions. On the second day of the war, Mr. Trump spoke to senior Kurdish leaders in the semi-autonomous region of Iraqi Kurdistan, considered U.S. allies. He reportedly pressed them to allow armed Iranian Kurds—long operating out of Iraqi Kurdistan—to cross the border into Iran.",
+      "This will most likely backfire terribly—both on the Kurds and on other U.S. allies in the region. Although President Trump has flip-flopped about supporting the deployment of armed Iranian Kurds, saying on Saturday that he did not want them to go in, several developments suggest that such U.S.-Israeli plans exist. The United States has also made a political push to rally Kurdish factions. On the second day of the war, Mr. Trump spoke to senior Kurdish leaders in the semi-autonomous region of Iraqi Kurdistan, considered U.S. allies. He reportedly pressed them to allow armed Iranian Kurds—long operating out of Iraqi Kurdistan—to cross the border into Iran.",
       "There have also been leaks to the media that the C.I.A. and Israel have increased the arming of Iranian Kurds in recent months. At first glance, it seems plausible that an Iranian Kurdish deployment could help the United States and Israel weaken the regime and possibly bring about its collapse. In Syria, local Kurds, backed by the United States, helped to loosen Mr. Assad's grip, assisted America's fight against ISIS and gained control of oil-rich territory. Iranian Kurds may adopt a similar blueprint regarding Iran's mineral-rich region and use their land as a safe haven to launch ground attacks against Iranian security forces farther afield. If the United States and Israel were to deploy ground troops of their own—as has been broached— they could use Kurdish positions as a buffer zone to operate from.",
       "But short-term gains for the Iranian Kurds risk betrayal. They have no guarantees that Mr. Trump—as he demonstrated in Syria, when he effectively withdrew support from Kurds there—will not discard their aspirations for self-rule. The United States encouraged a Kurdish uprising against Saddam Hussein in Iraq following the 1991 gulf war but failed to help as Hussein crushed the rebellion.",
       "Kurdish militancy is also likely to be met by resistance from other opposition groups and the wider Iranian population. Over the course of Iran's history, central authorities have been viscerally opposed to giving Kurds, as well as Iran's other ethnic minorities, independence or extensive local control. Like all other Iranians, the Kurds rightfully deserve a place in the country's future. However, a U.S.-Israeli move to back them would also no doubt damage the chances of bringing cohesion to a fractured exiled opposition.",
@@ -8921,57 +8932,58 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "bring about",
         "ipa": "/brɪŋ əˈbaʊt/",
         "pos": "v. phr.",
-        "meaning": "",
+        "meaning": "引起",
         "definition": "To bring sth. about means to cause it to happen.",
-        "zh": "结合本文语境理解为“bring about”"
+        "zh": "引起"
       },
       {
         "form": "backfire",
         "ipa": "/ˌbækˈfaɪə(r)/",
         "pos": "v.",
-        "meaning": "果",
-        "definition": "to have the opposite effect to the one intended, with bad o dangerous results",
-        "zh": "果"
+        "meaning": "事与愿违，适得其反，产生反效果",
+        "definition": "to have the opposite effect to the one intended, with bad or dangerous results",
+        "zh": "事与愿违，适得其反，产生反效果"
       },
       {
-        "form": "flip-flop",
+        "form": "flip-flopped",
         "ipa": "/ˈflɪp flɒp/",
         "pos": "v",
         "meaning": "反复无常，出尔反尔",
         "definition": "(informal) to change your opinion about sth., especially when you then hold the opposite opinion",
-        "zh": "反复无常，出尔反尔"
+        "zh": "反复无常，出尔反尔",
+        "headword": "flip-flop (flip-flopped)"
       },
       {
         "form": "rally",
         "ipa": "/ˈræli/",
         "pos": "v.",
-        "meaning": "",
+        "meaning": "团结，召集，支持，声援",
         "definition": "to come together or bring people together in order to help or support sb./sth.",
-        "zh": "结合本文语境理解为“rally”"
+        "zh": "团结，召集，支持，声援"
       },
       {
         "form": "plausible",
         "ipa": "/ˈplɔːzəbl/",
         "pos": "adj.",
-        "meaning": "",
+        "meaning": "貌似合理的，可信的，说得通",
         "definition": "(of an excuse or explanation) reasonable and likely to be true",
-        "zh": "结合本文语境理解为“plausible”"
+        "zh": "貌似合理的，可信的，说得通"
       },
       {
         "form": "safe haven",
         "ipa": "/ˌseɪf ˈheɪvən/",
         "pos": "n. phr.",
-        "meaning": "",
+        "meaning": "避风港，安全地带",
         "definition": "a place where sb. can go to be safe from danger or attack",
-        "zh": "结合本文语境理解为“safe haven”"
+        "zh": "避风港，安全地带"
       },
       {
         "form": "farther afield",
         "ipa": "/ˌfɑːðər əˈfiːld/",
         "pos": "adv. phr.",
-        "meaning": "",
+        "meaning": "去更远的地方，在远处，远离本地",
         "definition": "far away from home; to or in places that are not near",
-        "zh": "结合本文语境理解为“farther afield”"
+        "zh": "去更远的地方，在远处，远离本地"
       },
       {
         "form": "broached",
@@ -8985,65 +8997,67 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "buffer zone",
         "ipa": "/ˈbʌfər zəʊn/",
         "pos": "n. phr.",
-        "meaning": "",
-        "definition": "an area separating opposing groups or regions",
-        "zh": "结合本文语境理解为“buffer zone”"
+        "meaning": "缓冲地带",
+        "definition": "A buffer zone is an area created to separate opposing forces or groups which belongs to neither of them.",
+        "zh": "缓冲地带"
       },
       {
         "form": "discard",
         "ipa": "/dɪˈskɑːd/",
         "pos": "v.",
-        "meaning": "性 ○ (formal) to get rid of sth. that you no longer want or need ○ e.g. He had discarded his jacket because of the heat. 因为 天热，他脱掉了夹克。",
-        "definition": "to throw away or get rid of something unwanted",
-        "zh": "结合本文语境理解为“discard”"
+        "meaning": "丢弃，抛弃，摒弃",
+        "definition": "(formal) to get rid of sth. that you no longer want or need",
+        "zh": "丢弃，抛弃，摒弃"
       },
       {
         "form": "militancy",
         "ipa": "/ˈmɪlɪtənsi/",
         "pos": "n.",
-        "meaning": "的 pressure to achieve your aims, especially to achieve social or",
-        "definition": "the use or readiness to use force or strong pressure for a cause",
-        "zh": "的 pressure to achieve your aims, especially to achieve social or"
+        "meaning": "激进行动，武装斗争倾向",
+        "definition": "the fact of using, or being willing to use, force or strong pressure to achieve your aims, especially to achieve social or political change",
+        "zh": "激进行动，武装斗争倾向"
       },
       {
-        "form": "visceral",
+        "form": "viscerally",
         "ipa": "/ˈvɪsərəl/",
         "pos": "adj.",
-        "meaning": "非理性的 计 ○ e.g. She had a visceral dislike of all things foreign. 她对一 切外国事物都有一种发自内心的反感。",
-        "definition": "arising from deep, instinctive feelings rather than careful thought",
-        "zh": "结合本文语境理解为“visceral”"
+        "meaning": "发自内心的，本能的，非理性的",
+        "definition": "(literary) resulting from strong feelings rather than careful thought",
+        "zh": "发自内心的，本能的，非理性的",
+        "headword": "visceral (viscerally)"
       },
       {
         "form": "cohesion",
         "ipa": "/kəʊˈhiːʒn/",
         "pos": "n.",
-        "meaning": "",
+        "meaning": "凝聚力",
         "definition": "If there is cohesion within a society, organization, or group, the different members fit together well and form a united whole. to stop; to make sb./sth. stop",
-        "zh": "结合本文语境理解为“cohesion”"
+        "zh": "凝聚力"
       },
       {
         "form": "bitter enemy",
         "ipa": "/ˌbɪtər ˈenəmi/",
         "pos": "n. phr.",
-        "meaning": "○ e.g. They have been bitter enemies for years. 他们多年来 的 一直是死敌。",
+        "meaning": "死敌，不共戴天的敌人",
         "definition": "an enemy who is hated and has fought with someone for a long time",
-        "zh": "结合本文语境理解为“bitter enemy”"
+        "zh": "死敌，不共戴天的敌人"
       },
       {
-        "form": "spiral downward",
+        "form": "spirals downward",
         "ipa": "/ˈspaɪrəl ˈdaʊnwərd/",
         "pos": "v. phr.",
-        "meaning": "一 化",
+        "meaning": "急剧下滑，迅速恶化",
         "definition": "to decrease rapidly",
-        "zh": "一 化"
+        "zh": "急剧下滑，迅速恶化",
+        "headword": "spiral downward (spirals downward)"
       },
       {
         "form": "pivot",
         "ipa": "/ˈpɪvət/",
         "pos": "v.",
-        "meaning": "尬、 转型",
+        "meaning": "（重心、方向、策略）突然转变，转向，转型",
         "definition": "to change direction; to change the way in which sth. is done",
-        "zh": "尬、 转型"
+        "zh": "（重心、方向、策略）突然转变，转向，转型"
       }
     ],
     "exerciseVocabularyPrompts": [
@@ -9128,7 +9142,7 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
         "ipa": "/ɪkˈskluːsɪvli/",
         "pos": "adv.",
         "meaning": "仅仅；专门；单独",
-        "definition": "",
+        "definition": "only",
         "zh": "仅仅；专门；单独"
       },
       {
@@ -10349,9 +10363,9 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "replenish",
         "ipa": "/rɪˈplenɪʃ/",
         "pos": "v.",
-        "meaning": "的 ○ (formal) to make sth. full again by replacing what has been ○ e.g. to replenish food and water supplies 补充食物和水的 前 供应",
-        "definition": "to fill or restore a supply that has been used",
-        "zh": "结合本文语境理解为“replenish”"
+        "meaning": "补充，重新装满，补足",
+        "definition": "(formal) to make sth. full again by replacing what has been used",
+        "zh": "补充，重新装满，补足"
       },
       {
         "form": "sustained",
@@ -10397,9 +10411,9 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
         "form": "intercept",
         "ipa": "/ˌɪntəˈsept/",
         "pos": "v.",
-        "meaning": "",
+        "meaning": "拦截，截击，截断",
         "definition": "to stop, catch, or take something before it reaches its destination",
-        "zh": "结合本文语境理解为“intercept”"
+        "zh": "拦截，截击，截断"
       }
     ],
     "exerciseVocabularyPrompts": [

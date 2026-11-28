@@ -1334,13 +1334,16 @@ const januaryVocabularyIpaByArticle: Record<string, Record<string, string>> = {
 };
 
 function vocabularySurfacePattern(form: string) {
-  const escaped = form.replace(/[.*+?^${}()|[\[\]\\]/g, "\\$&");
-  if (!/^[A-Za-z][A-Za-z' -]*$/.test(form) || form.includes(" ")) return escaped;
+  const escaped = form.replace(/[.*+?^${}()|[\[\]\\]/g, "\\$&")
+    .replace(/['’‘]/g, "['’‘]")
+    .replace(/[-‐‑–]/g, "[-‐‑–]")
+    .replace(/\s+/g, "\\s+");
+  if (!/^\p{L}[\p{L}'’‘‐‑–-]*$/u.test(form)) return escaped;
   const variants = new Set([escaped]);
-  if (form.endsWith("y")) variants.add(`${form.slice(0, -1)}(?:ies|ied)`);
-  variants.add(`${form}(?:s|es|ed|ing|ly)`);
-  if (form.endsWith("e")) variants.add(`${form.slice(0, -1)}(?:ed|ing)`);
-  if (/[bcdfghjklmnpqrstvwxyz]$/i.test(form)) variants.add(`${form}${form.slice(-1)}(?:ed|ing)`);
+  if (form.endsWith("y")) variants.add(`${escaped.slice(0, -1)}(?:ies|ied)`);
+  variants.add(`${escaped}(?:s|es|ed|ing|ly)`);
+  if (form.endsWith("e")) variants.add(`${escaped.slice(0, -1)}(?:ed|ing)`);
+  if (/[bcdfghjklmnpqrstvwxyz]$/i.test(form)) variants.add(`${escaped}${form.slice(-1)}(?:ed|ing)`);
   return `(?:${Array.from(variants).join("|")})`;
 }
 
@@ -1354,17 +1357,17 @@ function renderExerciseUnderlines(text: string, marked: readonly string[]) {
 }
 
 function JanuaryExternalArticleBody({ article }: { article: JanuaryMoreArticle }) {
-  const terms: VocabularyNoteTerm[] = article.vocabulary.map((term, index) => ({
+  const terms: VocabularyNoteTerm[] = [...article.vocabulary].sort((a, b) => b.form.length - a.form.length).map((term, index) => ({
     key: `${article.key.replace(/[^A-Za-z0-9_$]/g, "_")}_${index}`,
     pattern: vocabularySurfacePattern(term.form),
-    label: term.form,
+    label: term.headword ?? term.form,
     pos: term.pos,
     ipa: term.ipa || januaryVocabularyIpaByArticle[article.key]?.[term.form] || "",
     definition: term.definition || januaryVocabularyEnglishByArticle[article.key]?.[term.form] || "",
     zh: term.zh || januaryVocabularyZhByArticle[article.key]?.[term.form] || term.meaning,
   }));
   return <div className="more-external-article">
-    <VocabularyArticleBody paragraphs={article.paragraphs} terms={terms} idPrefix={`${article.key}-note`} paragraphTranslations={article.paragraphTranslations} />
+    <VocabularyArticleBody paragraphs={article.paragraphs} terms={terms} idPrefix={`${article.key}-note`} paragraphTranslations={article.paragraphTranslations} unicodeWordBoundaries />
     <section className="january-exercises" aria-labelledby={`${article.key}-exercises-title`}>
       <hr />
       <h2 id={`${article.key}-exercises-title`}>Exercises</h2>
