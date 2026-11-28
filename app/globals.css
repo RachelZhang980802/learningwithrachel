@@ -5657,6 +5657,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--red); outline-o
 .taylor-vocabulary-note-close:hover{color:#8f302a}
 .taylor-vocabulary-note-definition{display:block;margin-top:11px;padding-top:9px;border-top:1px solid rgba(96,77,39,.22);font:15px/1.5 Georgia,"Times New Roman",serif}
 .taylor-vocabulary-note-translation{display:block;margin-top:7px;color:#777050;font:12px/1.45 Arial,sans-serif}
+.taylor-vocabulary-note-example{display:block;margin-top:10px;padding-top:8px;border-top:1px solid rgba(96,77,39,.22);font-size:.92em}
 @media(max-width:820px){.inquire-publication.is-commencement-style .inquire-publication-body{width:100%;max-width:1100px}.inquire-publication.is-commencement-style .inquire-publication-body p{max-width:680px}.taylor-vocabulary-note{padding:21px 22px 19px}}
 @media(max-width:650px){.inquire-publication.is-commencement-style .inquire-publication-body p{max-width:100%}.taylor-vocabulary-note{padding:19px 20px}.taylor-vocabulary-note-heading strong{font-size:18px}.taylor-vocabulary-note-definition{font-size:14px}.taylor-vocabulary-note-translation{font-size:11px}}
 .inquire-publication.is-commencement-style .inquire-publication-body:has(> .inquire-publication-dek){margin-top:34px}

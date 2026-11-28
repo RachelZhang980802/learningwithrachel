@@ -11,6 +11,7 @@ export type VocabularyNoteTerm = {
   ipa: string;
   definition: string;
   zh: string;
+  example?: { en: string; zh?: string; note?: string };
 };
 
 const brooksTerms: VocabularyNoteTerm[] = [
@@ -68,11 +69,16 @@ export function VocabularyArticleBody({ paragraphs, terms, idPrefix, leadParagra
       range.selectNodeContents(textNode);
       for (const rect of Array.from(range.getClientRects())) rightmostTextEdge = Math.max(rightmostTextEdge, rect.right);
     }
+    const viewportWidth = document.documentElement.clientWidth;
+    const noteWidth = Math.min(286, viewportWidth - 44);
+    const sideLeft = rightmostTextEdge + 18;
+    const maxLeft = viewportWidth - noteWidth - 12;
+    const fitsBesideText = sideLeft <= maxLeft;
     setOpenNote({
       id,
       term,
-      left: rightmostTextEdge - bodyRect.left + 18,
-      top: wordRect.top - bodyRect.top - 2
+      left: Math.min(sideLeft, maxLeft) - bodyRect.left,
+      top: (fitsBesideText ? wordRect.top - 2 : wordRect.bottom + 8) - bodyRect.top
     });
   }
 
@@ -112,12 +118,17 @@ export function VocabularyArticleBody({ paragraphs, terms, idPrefix, leadParagra
     </Fragment>;
   }
 
-  return <div className="inquire-publication-body">{leadParagraph && renderParagraph(leadParagraph, "lead", "inquire-publication-dek")}{paragraphs.map((paragraph, paragraphIndex) => renderParagraph(paragraph, paragraphIndex, paragraphClassNames[paragraphIndex]))}{openNote && <span className="taylor-vocabulary-note" id={openNote.id} role="group" aria-label={`Vocabulary note for ${openNote.term.label}`} style={{ left: openNote.left, top: openNote.top, width: 286 }}>
+  return <div className="inquire-publication-body">{leadParagraph && renderParagraph(leadParagraph, "lead", "inquire-publication-dek")}{paragraphs.map((paragraph, paragraphIndex) => renderParagraph(paragraph, paragraphIndex, paragraphClassNames[paragraphIndex]))}{openNote && <span className="taylor-vocabulary-note" id={openNote.id} role="group" aria-label={`Vocabulary note for ${openNote.term.label}`} style={{ left: openNote.left, top: openNote.top }}>
     <span className="taylor-vocabulary-note-tape" aria-hidden="true" />
     <span className="taylor-vocabulary-note-heading"><strong>{openNote.term.label}</strong><span className="taylor-vocabulary-note-pos">{openNote.term.pos}</span>{openNote.term.ipa && <span>{openNote.term.ipa}</span>}</span>
     <button type="button" className="taylor-vocabulary-note-close" aria-label={`Close definition for ${openNote.term.label}`} onClick={() => setOpenNote(null)}>×</button>
     {openNote.term.definition && <span className="taylor-vocabulary-note-definition">{openNote.term.definition}</span>}
     <span className="taylor-vocabulary-note-translation">{openNote.term.zh}</span>
+    {openNote.term.example && <span className="taylor-vocabulary-note-example">
+      <span lang="en">{openNote.term.example.en}</span>
+      {openNote.term.example.zh && <span className="taylor-vocabulary-note-translation" lang="zh-CN">{openNote.term.example.zh}</span>}
+      {openNote.term.example.note && <span className="taylor-vocabulary-note-translation" lang="zh-CN">{openNote.term.example.note}</span>}
+    </span>}
   </span>}</div>;
 }
 
