@@ -278,7 +278,7 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "“Super Intelligence (SI) will be a big topic of discussion, but I want to leave it exactly where it is,” Trump wrote. “That is China’s position also.”",
       "During his comments on Thursday, X said both countries must “ensure that the development of AI is always under human control”.",
       "Analysts say intense competition between the two powers in AI is likely to limit the scope for anything beyond symbolic agreements.",
-      "3.TW andstalled$14bn arms deal",
+      "3. TW and stalled $14bn arms deal",
       "During the afternoon discussion, X urged Trump to oppose “TW independence,” according to a readout from the official Chinese news agency Xinhua. The White House did not immediately provide its own summary.",
       "X was expected to press Trump to halt arms sales to TW. After his visit to China in May, Trump said he was holding in abeyance an arms package to TW worth about $14bn and called it a “very good negotiating chip”—rattling some US allies in Asia.",
       "In a statement signed by at least 19 of 47 members of the Senate Democrats caucus, seen by Reuters, Democrats on Thursday called on Trump to immediately deliver the security assistance package Congress has approved—$1.3bn in funds and the $14bn arms sale.",
@@ -289,30 +289,30 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "Despite the fanfare, Trump and X’s remarks during the trip were not carried live by any US television networks, which refused to provide footage in protest of the White House’s ban of CNN, MS Now and Politico."
     ],
     "paragraphTranslations": [
-      "X的访问充满了象征性意义，但并没有显示出闭门会议能够在人工智能、贸易、台湾问题以及伊朗等棘手问题上取得任何突破。",
+      "X的访问充满了象征性意义，但没有迹象显示闭门会议在人工智能、贸易、台湾问题以及伊朗等棘手问题上取得任何突破。",
       "唐纳德·特朗普在周四欢迎X来到白宫。预计在这次盛大的国事访问中，将会有关于人工智能、贸易以及日益加剧的中美战略竞争的讨论。不过，批评者指出，这次访问虽然形式华丽，但内容却空洞无物。",
       "以下是X在十多年来首次访问华盛顿时的主要收获。",
-      "1. 外交手段还是“表面文章”？",
-      "参议院中的民主党人批评特朗普与X公司的峰会，认为该峰会更注重表面的排场，而非讨论核心问题。没有迹象表明这次简短的闭门会议在人工智能、贸易、跨太平洋伙伴关系协定以及伊朗战争等棘手问题上取得了任何突破。两国同意将暂停贸易战的协议延长至1月10日，但专家表示，除了这一举措之外，几乎没有其他明显的具体成果。",
+      "1. 是外交，还是“外交秀”？",
+      "参议院中的民主党人批评特朗普与X的峰会，认为该峰会更注重表面的排场，而非讨论核心问题。没有迹象表明这次简短的闭门会议在人工智能、贸易、台湾问题以及伊朗战争等棘手问题上取得了任何突破。两国同意将暂停贸易战的协议延长至1月10日，但专家表示，除了这一举措之外，几乎没有其他明显的具体成果。",
       "X再次提到了“修昔底德陷阱”这一学术理论，该理论指出，当一个新兴大国与一个已确立地位的大国发生冲突时，往往会导致战争。X表示这种风险“是可以克服的”，并呼吁进行合作。",
-      "会面结束后，特朗普带X参观了他在白宫南草坪上新建的直升机停机坪。“他非常喜欢用花岗岩来装饰场地，”特朗普对记者说，并补充说两人之间的会面“非常顺利”，但没有进一步详细说明。",
+      "会面结束后，特朗普带X参观了他在白宫南草坪上新建的直升机停机坪。“他喜欢上好的花岗岩，”特朗普对记者说，并补充说两人之间的会面“非常顺利”，但没有进一步详细说明。",
       "丹尼·拉塞尔是一位曾在奥巴马政府任职的前美国外交官，他对两位领导人将更多时间花在社交和仪式性活动上，而不是实际会议上表示担忧。这次会议的持续时间大约为90分钟。",
-      "“礼仪和形式上的讲究并不能带来真正的进步。熊猫虽然可爱，但美国所需要的的是真正有价值的‘稀土’般的东西。”拉塞尔说。“我们所看到的与其说是外交，不如说是‘装饰性活动’；这种活动根本无法解决中美关系中的严重问题。”",
+      "“礼仪和形式上的讲究并不能带来真正的进步。熊猫虽然可爱，但美国需要的是稀土。”拉塞尔说。“我们所看到的与其说是外交，不如说是‘外交秀’；这种活动根本无法解决中美关系中的严重问题。”",
       "2. AI未得到充分控制",
-      "AI分析师不得不仔细阅读双方之间的讨论内容，以了解其真正意图。",
-      "特朗普在周四早间在“Truth Social”平台上发文称，他将与X公司讨论“超级智能”（特朗普自己创造的一个术语，用于指代人工智能）。不过，他表示自己对新法规并不感兴趣，尽管行业领袖们担心人工智能最终可能会对人类构成威胁。",
+      "AI分析师不得不从公开表态的字里行间推测两人就人工智能谈出了什么结果。",
+      "特朗普在周四早间在“Truth Social”平台上发文称，他将与X讨论“超级智能”（特朗普自己创造的一个术语，用于指代人工智能）。不过，他表示自己对新法规并不感兴趣，尽管行业领袖们担心人工智能最终可能会对人类构成威胁。",
       "“超级智能将是重要的讨论话题，但我希望保持现状不变，”特朗普写道。“这也是中国的立场。”",
       "在周四的评论中，X表示，两国必须“确保人工智能的发展始终处于人类的控制之下”。",
       "分析师们表示，这两大势力在人工智能领域的激烈竞争，可能会限制除象征性协议之外的其他合作空间。",
-      "3.土耳其与对方达成的140亿美元武器交易",
-      "根据中国官方新闻机构新华社的报道，在下午的讨论中，X敦促特朗普反对“TW独立”。白宫并未立即发表自己的评论。",
-      "人们预计X会施压特朗普，要求他停止对台湾的武器销售。在5月份访问中国后，特朗普表示，他暂时搁置了向台湾出售价值约140亿美元武器的计划，并称这一举措是“非常有效的谈判筹码”——以此来影响亚洲的美国盟友。",
-      "根据路透社报道，由参议院民主党党团中至少19名成员签署的一份声明中指出，民主党人于周四呼吁特朗普立即交付国会批准的安全援助计划——包括13亿美元的资金和140亿美元的武器销售。",
+      "3. 台湾与搁置的 140 亿美元军售",
+      "根据中国官方新闻机构新华社的报道，在下午的讨论中，X敦促特朗普反对“TW独立”。白宫没有立即发布美方的会谈纪要。",
+      "人们预计X会施压特朗普，要求他停止对台湾的武器销售。在5月份访问中国后，特朗普表示，他暂时搁置了向台湾出售价值约140亿美元武器的计划，并称这一举措是“非常有效的谈判筹码”——这让美国在亚洲的一些盟友感到不安。",
+      "根据路透社报道，由参议院民主党党团 47 名成员中的至少 19 人签署的一份声明中指出，民主党人于周四呼吁特朗普立即交付国会批准的安全援助计划——包括13亿美元的资金和140亿美元的武器销售。",
       "中国声称由民主方式管理的台湾是其领土，并且不排除使用武力来夺取该岛的控制权。",
       "4. 不寻常的机场问候方式",
-      "特朗普在安德鲁斯联合基地的停机坪上用红毯迎接了习近平。这是自2015年巴拉克·奥巴马会见教皇弗朗西斯以来，美国总统首次在如此场合迎接外国领导人。通常情况下，总统会在国事访问的客人抵达白宫后才会举行正式的欢迎仪式。",
+      "特朗普在安德鲁斯联合基地的停机坪上用红毯迎接了 X。这是自2015年巴拉克·奥巴马会见教皇弗朗西斯以来，美国总统首次在如此场合迎接外国领导人。通常情况下，总统会在国事访问的客人抵达白宫后才会举行正式的欢迎仪式。",
       "几个月来，特朗普一直将民主党人称为“共产主义者”，但总统在欢迎X活动时，在椭圆形办公室的屋顶上挂起了中国国旗，与美国国旗并列。",
-      "尽管有那么多宣传报道，但特朗普和X在访问期间的讲话并未在任何美国电视频道中播出。这是美国白宫禁止CNN、MS Now和Politico播出这些节目的抗议行为所导致的。"
+      "尽管这次访问备受关注，美国各家电视网都没有直播特朗普和 X 在访问期间的讲话。为了抗议白宫将 CNN、MS Now 和 Politico 排除在外，这些电视网拒绝提供现场画面。"
     ],
     "vocabulary": [
       {
@@ -546,33 +546,33 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
     "byline": "By Bill Chappell, NPR, Published October 8, 2025",
     "paragraphs": [
       "Pumpkins are the bookends of autumn. Headlines about the arrival of pumpkin spice lattes signal summer’s end. And soon after the last bites of pumpkin pie at the Thanksgiving table, we turn to plans for winter holidays. In between, jack-o’ -lanterns are the stars of Halloween.",
-      "The seasonal gourds also evoke a romanticized ideal of simpler times, according to Cindy Ott, author of Pumpkin: The Curious History of an American Icon. “Pumpkins are more popular than ever,” Ott, an associate professor of history at the University of Delaware, tells NPR. “People are buying these things, even pumpkin spice lattes, because of these attachments, these very old-fashioned ideas about reverence of the small family farm.” As her comment suggests, it wasn’t always like this. Like a gourd growing on a ramblingvine, “pumpkin” took quite a circuitous path before it achieved PSL ubiquity.",
+      "The seasonal gourds also evoke a romanticized ideal of simpler times, according to Cindy Ott, author of Pumpkin: The Curious History of an American Icon. “Pumpkins are more popular than ever,” Ott, an associate professor of history at the University of Delaware, tells NPR. “People are buying these things, even pumpkin spice lattes, because of these attachments, these very old-fashioned ideas about reverence of the small family farm.” As her comment suggests, it wasn’t always like this. Like a gourd growing on a rambling vine, “pumpkin” took quite a circuitous path before it achieved PSL ubiquity.",
       "Where did the word “pumpkin” come from?",
       "The word “pumpkin” has long referred more to an idea than to a specific plant. “Pumpkin itself isn’t exactly a botanical group,” says Logan Kistler, curator of archaeobotany and archaeogenomics at the Smithsonian National Museum of Natural History in Washington, D.C. “It’s more describing the shape of any kind of squash that people have bred to look like what we think of as pumpkins.”",
       "The word “pumpkin” itself began with the Greek word pepon and evolved into the French pompon, according to Fiona McPherson, an executive editor with the Oxford English Dictionary. Pumpkin, she says, is a variant of “pompion,” an English word dating to the 1500s.",
       "While the word’s roots are often linked to Europe, the plant’s roots are firmly in the Americas, with thousands of years of history. “The first example that we have of ‘pumpkin’ is from 1647,” McPherson says, “apparently with reference to the poor diet of early settlers” in the New World. When European settlers reached the present-day Americas, they encountered Indigenous people growing pumpkins—a useful source of food that’s easy to grow and can be stored in cold weather.",
       "“Pumpkin was often used as a general term, similar to how the word “corn” once referred to any grain rather than to a specific foodstuff, says Ott.",
-      "“Pumpkins are part of this genusCucurbita,” according to Kistler, who says the plants were farmed throughout North, Central and South America. “In precolonial times, Indigenous people in the Americas domesticated different types of these sort of pumpkin precursors at least six different times. So, there’s what we recognize as pumpkins originating all throughout the Americas, going back as far as about 10,000 years in Mexico.”",
+      "“Pumpkins are part of this genus Cucurbita,” according to Kistler, who says the plants were farmed throughout North, Central and South America. “In precolonial times, Indigenous people in the Americas domesticated different types of these sort of pumpkin precursors at least six different times. So, there’s what we recognize as pumpkins originating all throughout the Americas, going back as far as about 10,000 years in Mexico.”",
       "Who are you calling a pumpkin?",
       "Shortly after the word was first used in English, “pumpkin” became a way to throw shade. “The most interesting part of calling people pumpkins is it’s been so consistent,” Ott says, citing paintings and stories dating back centuries. “For women, it’s often associated with their body.” Pumpkin imagery was used to suggest that a woman is driven by her natural urges, “instead of being cerebral and mannerly,” Ott adds. “And for the man, it’s always been associated with his head—like an empty-headed person. [It’s] used for politicians for hundreds of years.”",
       "A gourd becomes a symbol for a romanticized past By the late 19th century, Ott says, the rehabilitation of the word “pumpkin” in language was underway. For one thing, it became a term of endearment to call kids pumpkins, she says. And around the same time, the pumpkin became a symbol of old-fashioned ways of living—a touchstone in poems and genre paintings as urbanization took hold in the United States.",
       "“So Americans move out of the country, into the city, but they like to imagine themselves farmers at heart, many of them,” Ott says. “And a pumpkin has been a way to maintain those connections. So that’s when the pumpkin became the pumpkin. It’s a cultural history, and not a botanical one.”",
-      "Today, that history includes a twist. Descendants of the same pumpkins that once sustained Indigenous civilizations and early settlers are now supporting modern small-scale farmers, Ott says. Tapping intonostalgia for our agrarian past, farmers are putting pumpkins front and center as they turn their farms into what Ott calls “agrarian wonderlands” to draw visitors."
+      "Today, that history includes a twist. Descendants of the same pumpkins that once sustained Indigenous civilizations and early settlers are now supporting modern small-scale farmers, Ott says. Tapping into nostalgia for our agrarian past, farmers are putting pumpkins front and center as they turn their farms into what Ott calls “agrarian wonderlands” to draw visitors."
     ],
     "paragraphTranslations": [
-      "南瓜是秋天的象征。关于“南瓜香料拿铁”出现的报道往往意味着夏季的结束。在感恩节餐桌上享用最后一口南瓜派之后，我们很快就会开始为冬季的节日做准备。在这期间，南瓜灯是万圣节的亮点。",
-      "根据《南瓜：一个美国标志性产品的奇妙历史》一书的作者辛迪·奥特的说法，这种季节性出现的南瓜也象征着一种简单年代的浪漫理想。“南瓜比以往任何时候都更受欢迎，”特拉华大学的历史学副教授奥特在NPR节目中说道。“人们购买这些产品，甚至购买带有南瓜风味的拿铁咖啡，都是因为那些古老的观念——对小型家庭农场的崇敬之情。”不过，正如她的评论所表明的那样，情况并不总是如此。就像生长在蜿蜒藤蔓上的南瓜一样，“南瓜”在获得广泛普及之前，经历了相当曲折的发展过程。",
+      "南瓜标记着秋天的开始和结束。关于“南瓜香料拿铁”出现的报道往往意味着夏季的结束。在感恩节餐桌上享用最后一口南瓜派之后，我们很快就会开始为冬季的节日做准备。在这期间，南瓜灯是万圣节的亮点。",
+      "根据《南瓜：一个美国标志性产品的奇妙历史》一书的作者辛迪·奥特的说法，这种季节性出现的南瓜也象征着一种简单年代的浪漫理想。“南瓜比以往任何时候都更受欢迎，”特拉华大学的历史学副教授奥特在NPR节目中说道。“人们购买这些产品，甚至购买带有南瓜风味的拿铁咖啡，都是因为那些古老的观念——对小型家庭农场的崇敬之情。”不过，正如她的评论所表明的那样，情况并不总是如此。就像生长在蜿蜒藤蔓上的南瓜一样，南瓜在南瓜香料拿铁遍地开卖之前，经历了相当曲折的发展过程。",
       "“南瓜”这个词是从哪里来的？",
-      "“南瓜”这个词长期以来更多地指的是一种概念，而非具体的植物种类。华盛顿特区的史密森尼国家自然历史博物馆的考古植物学和考古基因组学策展人洛根·基斯特勒说：“南瓜本身并不属于一个具体的植物分类。它更是指那些人们培育出来、外形类似于我们所认知的南瓜的各类南瓜作物。”",
+      "“南瓜”这个词长期以来更多地指的是一种概念，而非具体的植物种类。华盛顿特区的史密森尼国家自然历史博物馆的考古植物学和考古基因组学策展人洛根·基斯特勒说：“南瓜本身并不属于一个具体的植物分类。它更多是在形容经过选育、外形符合人们心目中“南瓜”形象的各类瓜。”",
       "根据《牛津英语词典》的执行编辑菲奥娜·麦克弗森的说法，“pumpkin”这个词本身源自希腊语“pepon”，并进一步演变成为法语中的“pompon”。她指出，“pumpkin”实际上是“pompion”这一英语词汇的变体，而“pompion”这一词汇可以追溯到16世纪。",
-      "虽然这个词的起源通常与欧洲有关，但这种植物的根源却深深植于美洲，其历史已有数千年之久。“我们最早关于‘南瓜’的记载可以追溯到1647年，”麦克弗森说，“显然，当时人们将其与早期移民在美洲的贫瘠饮食联系起来。当欧洲移民抵达今天的美洲时，他们发现当地原住民正在种植南瓜——一种既实用又易于种植、且能在寒冷天气中保存的粮食作物。”",
+      "虽然这个词的起源通常与欧洲有关，但这种植物的根源却深深植于美洲，其历史已有数千年之久。“我们最早关于‘南瓜’的记载可以追溯到1647年，”麦克弗森说，“显然，当时说的似乎是美洲早期移民过于单调的饮食。”当欧洲移民抵达今天的美洲时，他们发现当地原住民正在种植南瓜——一种既实用又易于种植、且能在寒冷的天气里储存的粮食作物。",
       "奥特说，“Pumpkin”通常是一个通用术语，类似于“corn”这个词曾经用来指代任何谷物，而不是特指某种食物。",
-      "根据Kistler的说法，南瓜属于葫芦属。他提到，这种植物在北美、中美洲和南美洲都有被栽培。“在殖民之前，美洲的土著居民至少在六个不同的时期驯化了不同种类的南瓜。因此，我们熟知的南瓜起源于美洲各地，其历史可以追溯到大约1万年前，在墨西哥就有这种植物的栽培。”",
+      "根据Kistler的说法，南瓜属于南瓜属（Cucurbita）。他提到，这种植物在北美、中美洲和南美洲都有被栽培。“在殖民之前，美洲的土著居民至少有六次各自驯化了不同种类的南瓜祖先。因此，我们熟知的南瓜起源于美洲各地，其历史可以追溯到大约1万年前，在墨西哥就有这种植物的栽培。”",
       "你是在叫谁“南瓜”啊？",
-      "自从这个词语首次被英语使用以来，“pumpkin”便成了一种贬义的用语。奥特说：“将人们称为‘pumpkin’最有趣的地方在于，这一说法一直被反复使用。”他引用了几个世纪前的绘画和故事作为例证。“对于女性来说，这一形象往往与她们的身体联系在一起。”奥特补充说，使用“pumpkin”这一形象是为了暗示女性受到本能欲望的驱使，而不是“理智而举止得体”的女性。而“对于男性来说，这一形象则一直与他们的头脑联系在一起——就像那些头脑空空的人。这一形象已经被用来描述政治家，已经使用了几百年了。”",
-      "在19世纪末，Ott指出，葫芦已成为浪漫化过去的象征。她表示，当时“南瓜”这个词在语言中的使用频率越来越高。例如，人们用“南瓜”来称呼孩子。与此同时，南瓜也成为了传统生活方式的象征——在城市化进程在美国兴起时，南瓜成为诗歌和风俗画中的典型意象。",
+      "自从这个词语首次被英语使用以来，“pumpkin”便成了一种贬义的用语。奥特说：“将人们称为‘pumpkin’最有趣的地方在于，这一说法一直被反复使用。”她引用了几百年来的绘画和故事作为例证。“对于女性来说，这一形象往往与她们的身体联系在一起。”奥特补充说，使用“pumpkin”这一形象是为了暗示女性受到本能欲望的驱使，而不是“理智而举止得体”的女性。而“对于男性来说，这一形象则一直与他们的头脑联系在一起——就像那些头脑空空的人。这一形象已经被用来描述政治家，已经使用了几百年了。”",
+      "在19世纪末，Ott指出，葫芦已成为浪漫化过去的象征。她表示，当时“南瓜”一词的贬义开始消退。比如说，人们开始用“小南瓜”来亲昵地称呼孩子。与此同时，南瓜也成为了传统生活方式的象征——在城市化进程在美国兴起时，南瓜成为诗歌和风俗画中的典型意象。",
       "“所以，美国人会离开乡村，移居到城市里，但他们仍然喜欢想象自己内心是农民。很多人都是这样想的。”奥特说。“而南瓜则是一种保持这种想象的方式。因此，南瓜才成为了象征这种想象的符号。这是一种文化历史，而非植物学上的现象。”",
-      "如今，这段历史发生了一些变化。奥特说，那些曾经支撑着原住民文明和早期定居者的同一种南瓜，现在则成为现代小规模农民的种植作物。通过这种对农业时代的怀旧之情，农民们将南瓜作为农场的主要作物，将农场打造成为奥特所说的“农业仙境”，以吸引游客。"
+      "如今，这段历史发生了一些变化。奥特说，那些曾经支撑着原住民文明和早期定居者的同一种南瓜，它们的后代如今仍支撑着小农户的生计。通过这种对农业时代的怀旧之情，农民们将南瓜作为农场的主要作物，将农场打造成为奥特所说的“农业仙境”，以吸引游客。"
     ],
     "vocabulary": [
       {
@@ -814,13 +814,13 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "Carson’s playfulness, humor, and curiosity—and, above all, her tenderness—make her poetry a powerful antidote to the chilled and coarsened social world of the present, not to mention the worry that history and the classics will lose their audiences. What I find most moving about her work is her ability to turn abstract thought into concrete feeling, and to make this feeling our own. Who has not wondered, as the young Geryon does, what “distance” looks like? Carson writes, “It extends from a spaceless within to the edge of what can be loved.” When I gaze down a path or a road, when I feel the separation from someone I love, or when I think of the gulf between the present and the past, I somehow know exactly what she means."
     ],
     "paragraphTranslations": [
-      "通过保留那些古老而陌生的碎片，并将其转化为现代的、亲密的体验，安妮·卡森让古典的过去重新变得引人注目。",
-      "安妮·卡森今天荣获2026年诺贝尔文学奖。她并不创作那些堪称杰作的经典作品，也不热衷于模仿过去的伟大作品——包括那些获得过诺贝尔奖的作家的作品。尽管她拥有古典文学研究的背景，并且作为翻译家有着出色的技能，但她对于《奥德赛》的电影改编版本的真实性与准确性可能并不感兴趣。卡森实际上是一名诗人，但她更像是一名考古学家，她通过研究文化中的陶器碎片，让属于我们这个时代的光芒照亮这些碎片所蕴含的美丽。卡森更喜欢将碎片作为自己诗歌的素材，而她的歌词和评论文章中所涉及的高文化话题——萨福、塞缪尔·贝克特、弗朗茨·卡夫卡、米开朗基罗·安托尼奥尼、西蒙娜·韦尔——有时会让她的作品显得有些实验性，但一旦阅读起来，就会转化为愉悦与享受。你可能不知道，也不关心赫洛伊斯和阿贝尔拉德是谁。但我可以保证，你一定会喜欢阅读他们之间发生的对话，这些对话发生在她2005年创作的“口语歌剧”《解构》中的一个酒店房间里。",
-      "在大约二十多篇翻译作品和原创书籍中，卡森对古代文献的重新诠释体现了一种“毫不在意”的态度：她的诗歌摒弃了对传统的遵循和文字的忠实再现，而拥抱了创造性的幻想。因此，她的诗歌作品入门门槛其实相当低——令人惊讶的是，对于一个其著作中常常包含一两页脚注的诗人来说，这种门槛确实很低。卡森在1950年出生的城市——多伦多大学，以古代诗人萨福为主题完成了她的博士论文。当我还在大学攻读古典文学专业时，她1998年创作的《红人的自传》这一作品曾一度成为流行文化中的热门作品。她的部分诗歌甚至根本算不上真正的诗歌，而更像是散文、剧本，甚至是某种形式的清唱剧。2010年，她为哥哥创作的挽歌《夜》以盒装形式呈现，打开后便呈现出一种手风琴般的韵律。卡森对古典文学的热爱并不会使其变得呆板无味；相反，他通过作品强调了一个令人惊讶的事实：将文字以有意义的顺序书写在纸张（或纸草纸上）是多么奇妙的事情，以及试图让这些文字捕捉到人类的状态。",
+      "通过保留古代残篇里的陌生感，并将其转化为现代的、亲密的体验，安妮·卡森让古典的过去重新变得引人注目。",
+      "安妮·卡森今天荣获2026年诺贝尔文学奖。她不写所谓的传世杰作，也不写砖头一样厚的大部头，也不热衷于模仿过去的伟大作品——包括那些获得过诺贝尔奖的作家的作品。尽管她拥有古典文学研究的背景，并且作为翻译家有着出色的技能，但她对于《奥德赛》的电影改编版本的真实性与准确性可能并不感兴趣。卡森实际上是一名诗人，但她更像是一名考古学家，她通过研究文化中的陶器碎片，让属于我们这个时代的光芒照亮这些碎片所蕴含的美丽。卡森更喜欢将碎片作为自己诗歌的素材，而她的抒情诗和批评文章中所涉及的高文化话题——萨福、塞缪尔·贝克特、弗朗茨·卡夫卡、米开朗基罗·安托尼奥尼、西蒙娜·韦尔——有时会让她的作品有一种令人望而生畏的实验气息，但一旦阅读起来，就会转化为愉悦与享受。你可能不知道，也不关心赫洛伊斯和阿贝尔拉德是谁。但我可以保证，你一定会喜欢阅读他们之间发生的对话，这些对话发生在她2005年创作的“口语歌剧”《解构》中的一个酒店房间里。",
+      "在大约二十多篇翻译作品和原创书籍中，卡森对古代文献的重新诠释体现了一种“毫不在意”的态度：她的诗歌摒弃了对传统的遵循和文字的忠实再现，而拥抱了创造性的幻想。因此，她的诗歌作品入门门槛其实相当低——令人惊讶的是，对于一个其著作中常常包含一两页脚注的诗人来说，这种门槛确实很低。卡森 1950 年出生于多伦多，后来在当地的多伦多大学完成了关于古代诗人萨福的博士论文。当我还在大学攻读古典文学专业时，她1998年创作的《红人的自传》这一作品曾一度成为流行文化中的热门作品。她的部分诗歌甚至根本算不上真正的诗歌，而更像是散文、剧本，甚至是某种形式的清唱剧。2010年，她为哥哥创作的挽歌《夜》以盒装形式呈现，打开后便像手风琴一样展开。卡森对古典文学的热爱并不会使其变得呆板无味；相反，她通过作品强调了一个令人惊讶的事实：将文字以有意义的顺序书写在纸张（或纸草纸上）是多么奇妙的事情，以及试图让这些文字捕捉到人类的状态。",
       "萨福，卡森早期研究的对象，为我们理解她的作品为何至今仍具有意义提供了重要线索，或许也揭示了她为何能赢得诺贝尔奖的原因。萨福的诗歌仅以零散的形式留存下来，而她的写作风格，以及她对爱与渴望的执着，都启发了卡森在跨文体创作上的创新与探索。然而，卡森并不认同那种认为我们必须从过去寻找与当下直接关联事物的观点。在《巴黎评论》的采访中，她承认自己很少发现“古代事物与现代事物之间的直接关联”；相反，她更看重那些“隐藏在难以置信的异质性中的相似之处”。",
       "这似乎非常准确地定义了诗歌的本质——一种能够将日常物品（如手推车、咖啡勺）融入充满新奇感的创作氛围中的艺术形式。卡森的诗歌之所以能够脱颖而出，成为她这一代最杰出的作品之一，也是因为她的作品以它的独特性和陌生感来吸引我们，而不是用历史的熟悉感来让我们着迷。",
-      "在诺贝尔奖宣布前的那些日子里，我碰巧重新阅读了《红人的自传》一书，这是我24年来的第一次重读。这部“韵文小说”的灵感来源于公元前6世纪的一个故事片段，故事讲述的是小怪物格瑞翁爱上了赫拉克勒斯——但在赫拉克勒斯将其杀死之前。在卡森的改编中，两人以青少年的身份在公交车站相遇，多年后他们在布宜诺斯艾利斯重逢。他们乘飞机前往秘鲁的一座火山，在那里，现在已成为有抱负的摄影师的格瑞翁拍摄着冒泡的熔岩（没有人会因此丧命）。从如此脆弱、奇异且纤细的素材中——我们永远无法忘记这是一个红发、有翼的怪物与神圣英雄之间的邂逅——卡森创作出了一段爱情故事，其中爱情既令人难以置信地陌生，又显得如此真实可感：“在天桥上/夜色无边无际/车灯如海般闪烁。”他站在风中，任由风把身上的污垢吹走。",
-      "卡森的活泼、幽默感和好奇心——最重要的是，她的温柔——使得她的诗歌能够成为对抗当前冷漠而粗俗的社会世界的强大力量。更不用说，人们还担心历史和经典作品会失去读者。我最为感动的是，她能够将抽象的思想转化为具体的情感，并让这些情感成为我们自己的情感。没有人不曾像年轻的格利昂那样，思考过“距离”到底是什么样子。卡森写道：“距离从没有空间的内心世界延伸到可以被爱的边缘。”当我低头看着一条小路或道路时，当我感受到与所爱之人的分离时，或者当我思考到现在与过去之间的差距时，我总能准确地理解她的意思。"
+      "在诺贝尔奖宣布前的那些日子里，我碰巧重新阅读了《红人的自传》一书，这是我24年来的第一次重读。这部“韵文小说”的灵感来源于公元前6世纪的一个故事片段，故事讲述的是小怪物格瑞翁爱上了赫拉克勒斯——后来这位神杀死了他。在卡森的改编中，两人以青少年的身份在公交车站相遇，多年后他们在布宜诺斯艾利斯重逢。他们乘飞机前往秘鲁的一座火山，在那里，现在已成为有抱负的摄影师的格瑞翁拍摄着冒泡的熔岩（没有人会因此丧命）。从如此脆弱、奇异且纤细的素材中——我们永远无法忘记这是一个浑身红色、长着翅膀的怪物与神圣英雄之间的邂逅——卡森创作出了一段爱情故事，其中爱情既令人难以置信地陌生，又显得如此真实可感：“在天桥上/夜色无边无际/车灯如海般闪烁。”他站在风中，任由风把身上的污垢吹走。",
+      "卡森的活泼、幽默感和好奇心——最重要的是，她的温柔——使得她的诗歌能够成为对抗当前冷漠而粗俗的社会世界的强大力量。更不用说，人们还担心历史和经典作品会失去读者。我最为感动的是，她能够将抽象的思想转化为具体的情感，并让这些情感成为我们自己的情感。没有人不曾像年轻的格瑞翁那样，思考过“距离”到底是什么样子。卡森写道：“距离从没有空间的内心世界延伸到可以被爱的边缘。”当我低头看着一条小路或道路时，当我感受到与所爱之人的分离时，或者当我思考到现在与过去之间的差距时，我总能准确地理解她的意思。"
     ],
     "vocabulary": [
       {
@@ -1964,15 +1964,15 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "France’s high school protests turn deteriorating learning conditions and unequal prospects into a broad challenge that the government cannot resolve by simply withdrawing a reform. Having begun as a spontaneous protest in the Paris suburbs, the movement has reached a scale unseen in decades. It expresses a multifaceted anxiety, rooted both in teaching conditions that have measurably deteriorated and in an uncertain future. Unusually, the protests are taking place not in the spring but in the fall, and they are not a reaction to any new reform. In this respect, the 2026 movement resembles that of 1990, which also began in the inner suburbs of Paris a few weeks after the start of the school year. Now, as then, the anger is rooted in teenagers’ daily lives, and its sudden eruption caught everyone off guard. Behind slogans that seem scattershot and are often playful, provocative, or even insolent lies a shared concern for equal opportunity in a country where social background weighs heavily on academic success, along with a set of well-documented problems.",
       "At every blockade, students rattle off their grievances in no particular order: staff shortages, absent teachers who are never replaced, “classes of 35,” overloaded schedules, the Parcoursup university-admissions platform that “decides [their] future,” and run-down buildings. Today’s high schoolers were born around the 2010 birth-rate peak. Their secondary education has been shaped by the thousands of teaching posts cut in middle and high schools during Emmanuel Macron’s two terms. Public secondary schools now have fewer teachers than in 2008, despite serving 250,000 more students. Class sizes have risen steadily in general and technological high schools: in the public sector, more than 70% of classes have over 30 students, and 20% have more than 35.",
       "These students are also paying the price for the worst teacher-recruitment crisis in the history of France’s public school system. As vacancies have risen and the pool of substitute teachers has shrunk over the past 20 years, the number of long-term absences (over 15 days) left uncovered doubled between 2018 and 2024. The problems are especially acute in the Créteil and Versailles school districts, where the movement began. Complaints about schedules in the academic track also echo findings published as early as 2023 by the national education inspectorate in its assessment of the high school reform introduced in 2018. By requiring students to choose combinations from 12 specialty subjects, the reform made scheduling considerably more complex. “[Schedules] appear very dense and, above all, not always well balanced, which makes life outside school much harder, especially for those who depend on school buses,” the inspectors noted.",
-      "The poor state of school buildings is another familiar problem. French high schools are 61 years old on average; vocational schools, 71. Barely 15% of school buildings have been built or renovated since 2015, and more than a third of schools have reached or exceeded capacity. Most school buildings, which are run by local authorities, are poorly equipped to cope with extreme heat, and for several years now, today’s students have sat through classes and exams in heat waves. As for Parcoursup, it is associated with mounting pressure on grades and has become a lightningrod for every concern about academic guidance, a process that “generates a great deal of dissatisfaction and anxiety,” notes sociologist Olivier Galland. In a 2024 study he conducted for the Institut Montaigne, 77% of young people surveyed said Parcoursup stressed them out, and 21% wanted it abolished. “There is a deep unease among secondary school students,” he says more broadly. “This movement may well be linked to the failures of mass education and to increasingly fierce competition among students. Some of these young people feel left behind; they are afraid of being steered into dead-end tracks.”",
+      "The poor state of school buildings is another familiar problem. French high schools are 61 years old on average; vocational schools, 71. Barely 15% of school buildings have been built or renovated since 2015, and more than a third of schools have reached or exceeded capacity. Most school buildings, which are run by local authorities, are poorly equipped to cope with extreme heat, and for several years now, today’s students have sat through classes and exams in heat waves. As for Parcoursup, it is associated with mounting pressure on grades and has become a lightning rod for every concern about academic guidance, a process that “generates a great deal of dissatisfaction and anxiety,” notes sociologist Olivier Galland. In a 2024 study he conducted for the Institut Montaigne, 77% of young people surveyed said Parcoursup stressed them out, and 21% wanted it abolished. “There is a deep unease among secondary school students,” he says more broadly. “This movement may well be linked to the failures of mass education and to increasingly fierce competition among students. Some of these young people feel left behind; they are afraid of being steered into dead-end tracks.”",
       "Politically, this anger and diffuse discontent pose a serious problem for the government. It cannot defuse the movement by withdrawing a bill, as happened with the First Employment Contract (CPE) in 2006 or the baccalaureate reform proposed by then-Education Minister François Fillon in 2005. In 1990, the protests ended when Education Minister Lionel Jospin announced a 4.5-billion-franc “emergency plan.” “This time, the government has little budgetary room to maneuver,” notes historian Claude Lelièvre, drawing the comparison. He believes this context may partly explain the government’s stance: “By portraying high school students as manipulated troublemakers, it spares itself, in the public’s eyes, the need to respond to them.” “It’s a mistake to think young people are stupid. High school protests are social movements that aren’t taken seriously,” says Robi Morder, a specialist in high school and student movements."
     ],
     "paragraphTranslations": [
       "法国的高中抗议活动将学习条件的恶化以及前景的不平等问题转化为一个巨大的挑战，政府无法仅通过取消某项改革措施来解决问题。这场运动最初是巴黎郊区的一场自发抗议活动，如今已发展成为一种几十年来都未曾见过的规模。这种抗议活动表达了多种复杂的焦虑情绪，这些焦虑源于学习条件的显著恶化，以及未来发展的不确定性。不同寻常的是，这些抗议活动并非在春季发生，而是在秋季，而且它们并非是对任何新改革的反应。在这方面，2026年的抗议活动与1990年的抗议活动类似，后者同样是在学年开始几周后，在巴黎的郊区开始的。如今，就像当年一样，这种愤怒情绪源于青少年的日常生活，其突然爆发让所有人措手不及。这些看似夸张、充满幽默感或甚至有些无礼的口号背后，其实都反映着一个共同的关切：在这样一个社会背景对学术成就影响深远的国家里，人们都渴望实现机会平等。不过，与此同时，这个国家也存在着一系列众所周知的问题。",
-      "在每次的抗议活动中，学生们都会毫无顺序地提出他们的不满：教师短缺、长期空缺却无人替换的教室、过于拥挤的课表、大学招生平台“决定”了他们的未来，还有破旧不堪的校舍。如今的高中毕业生出生在2010年人口高峰时期。在埃马纽尔·马克龙的两届执政期间，中学和高中被削减了数千个教学岗位，这影响了他们的中等教育。如今，公立中学的师生比例比2008年还要低，尽管学生数量增加了25万。在技术和综合中学中，班级规模持续扩大：在公立学校中，超过70%的班级学生人数超过30人，而20%的班级学生人数超过35人。",
-      "这些学生也在为法国公立学校系统历史上最严重的教师招聘危机付出代价。在过去20年里，由于空缺职位不断增加，代课教师的数量不断减少，因此，从2018年到2024年间，长期缺课（超过15天）的情况次数翻了一番。这一问题在克雷泰伊和凡尔赛学区尤为严重，这些地区正是问题的发源地。关于课程安排问题的投诉也反映了国家教育监察局在2023年对2018年引入的高中改革评估中的发现。通过要求学生从12个专业科目中选择组合，这项改革使得课程安排变得更加复杂。“课程安排显得非常紧张，而且往往不平衡，这给那些依赖校车上学的学生带来了更大的困难，”监察员指出。",
-      "学校建筑的状况糟糕，这也是一个常见的问题。法国高中的平均建造年限为61年；职业学校的年限则达到71年。自2015年以来，只有大约15%的学校建筑得到了重建或翻新，而超过三分之一的学校已经或正在面临过度拥挤的问题。大多数由地方政府管理的学校建筑都缺乏足够的设施来应对极端高温天气，因此，学生们多年来一直不得不在酷热中上课和参加考试。至于Parcoursup，它加剧了学业压力，成为所有与学术指导相关问题的焦点——社会学家奥利维耶·加兰德指出，这一过程“引发了大量不满和焦虑”。在2024年对蒙田研究所进行的一项研究中，77%的受访年轻人表示Parcoursup让他们感到压力巨大，21%的人希望废除这一制度。“中等教育的学生们普遍感到非常不安，”他进一步说道。“这种趋势很可能与大众教育的失败以及学生之间日益激烈的竞争有关。一些年轻人感到自己被忽视了；他们害怕被引导进入死胡同。”",
-      "从政治角度来看，这种愤怒和普遍的不满给政府带来了严重的问题。政府无法像在2006年通过《第一就业合同》或2005年时任教育部长弗朗索瓦·菲永提出的“毕业考试改革”那样，通过撤回相关法案来平息这场运动。1990年，当教育部长莱昂内尔·约斯潘宣布了一项价值45亿法郎的“紧急计划”时，抗议活动才得以平息。“这一次，政府几乎没有预算上的回旋余地，”历史学家克洛德·莱利耶弗指出。他认为，这一背景可以部分解释政府的立场：“通过将高中生描绘成被操纵的麻烦制造者，政府避免了在公众眼中需要应对这些问题的责任。”罗比·莫德说：“认为年轻人愚蠢是一种错误。高中学生的抗议活动其实是一种社会运动，不应该被忽视。”罗比·莫德是高中学生运动领域的专家。"
+      "每到一处封堵现场，学生就一股脑儿数出种种不满：人员短缺、老师不在岗却一直没人代课、“一班 35 人”、课表排得太满、大学招生平台 Parcoursup “决定他们的未来”，还有破旧的校舍。如今的高中生大多出生在 2010 年前后的出生率高峰期。在埃马纽尔·马克龙的两届执政期间，中学和高中被削减了数千个教学岗位，这影响了他们的中等教育。如今，公立中学的教师比 2008 年还少，尽管学生数量增加了25万。在技术和综合中学中，班级规模持续扩大：在公立学校中，超过70%的班级学生人数超过30人，而20%的班级学生人数超过35人。",
+      "这些学生也在为法国公立学校系统历史上最严重的教师招聘危机付出代价。在过去20年里，由于空缺职位不断增加，代课教师的数量不断减少，因此，从2018年到2024年间，教师长期缺岗（超过 15 天）却没有安排代课的次数翻了一番。这一问题在克雷泰伊和凡尔赛学区尤为严重，这场运动正是从这些学区开始的。关于课程安排问题的投诉也反映了国家教育监察局在2023年对2018年引入的高中改革评估中的发现。通过要求学生从12个专业科目中选择组合，这项改革使得课程安排变得更加复杂。“课程安排显得非常紧张，而且往往不平衡，这给那些依赖校车上学的学生带来了更大的困难，”监察员指出。",
+      "学校建筑的状况糟糕，这也是一个常见的问题。法国高中的平均建造年限为61年；职业学校的年限则达到71年。自2015年以来，只有大约15%的学校建筑得到了重建或翻新，而超过三分之一的学校已经或正在面临过度拥挤的问题。大多数由地方政府管理的学校建筑都缺乏足够的设施来应对极端高温天气，因此，学生们多年来一直不得不在酷热中上课和参加考试。至于Parcoursup，它加剧了学业压力，成为所有与学术指导相关问题的焦点——社会学家奥利维耶·加兰德指出，这一过程“引发了大量不满和焦虑”。在他于 2024 年为蒙田研究所开展的一项研究中，77%的受访年轻人表示Parcoursup让他们感到压力巨大，21%的人希望废除这一制度。“中等教育的学生们普遍感到非常不安，”他进一步说道。“这种趋势很可能与大众教育的失败以及学生之间日益激烈的竞争有关。一些年轻人感到自己被忽视了；他们害怕被引导进入死胡同。”",
+      "从政治角度来看，这种愤怒和普遍的不满给政府带来了严重的问题。政府无法靠撤回法案来平息这场运动，就像撤回 2006 年的《首次就业合同》，或 2005 年由时任教育部长弗朗索瓦·菲永提出的高中毕业会考改革方案那样。1990年，当教育部长莱昂内尔·约斯潘宣布了一项价值45亿法郎的“紧急计划”时，抗议活动才得以平息。“这一次，政府几乎没有预算上的回旋余地，”历史学家克洛德·莱利耶弗指出。他认为，这一背景可以部分解释政府的立场：“通过将高中生描绘成被操纵的麻烦制造者，政府避免了在公众眼中需要应对这些问题的责任。”罗比·莫德说：“认为年轻人愚蠢是一种错误。高中学生的抗议活动其实是一种社会运动，不应该被忽视。”罗比·莫德是高中学生运动领域的专家。"
     ],
     "vocabulary": [
       {
@@ -2105,11 +2105,12 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "vocational schools",
-        "ipa": "",
+        "ipa": "/vəʊˈkeɪ.ʃən.əl ˌskuːl/",
         "pos": "phr.",
         "meaning": "职业学校，技术学校",
         "definition": "a school that teaches skills that are necessary for particular jobs",
-        "zh": "职业学校，技术学校"
+        "zh": "职业学校，技术学校",
+        "headword": "vocational school"
       },
       {
         "form": "renovated",
@@ -2129,7 +2130,7 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "lightning rod",
-        "ipa": "",
+        "ipa": "/ˈlaɪt.nɪŋ ˌrɒd/",
         "pos": "phr.",
         "meaning": "引火烧身的人（或事）",
         "definition": "a person or thing that attracts criticism, especially if the criticism is then not directed at somebody / something else",
@@ -2270,12 +2271,12 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "“It’s almost like it has a life of its own now, beating its own path,” says Burden. “I hear from so many readers every day, all seeing some part of themselves in my book. The outward facing part of it—speaking publicly, being interviewed—has been a growth experience, to say the least. It takes a lot out of me; I have to get in bed after some of these things. But I feel connected to humanity in a way I never have before, and that is a beautiful thing.”"
     ],
     "paragraphTranslations": [
-      "伯登是在事情发生后才写下这些文字的，那时她婚姻中的二元性已经变得显而易见。但即便她参与其中，情况也就像那句谚语所描述的“青蛙在锅里”：随着温度逐渐升高，青蛙原本还能保持安静，但当无法及时逃出时，它便只能束手无策了。随着她丈夫的职业生涯不断取得进展，他越来越多地在曼哈顿工作，而伯登则继续在马萨诸塞州的家中照顾家庭。尽管是伯登为他们的生活方式提供了资金支持，但她的婚姻还是逐渐陷入了传统的性别角色分工中——女主内，男主外。",
-      "“我当初认为他只是个管家而已，觉得这有点浪漫……但随着时间的推移，我越来越确信自己根本无法理解他的财务问题，这简直荒谬，毕竟我是一名企业法律专家。所有事情都变成了关于他的工作和职业发展，而这种情况在男性身上很常见——男性的职业发展往往成为家庭中最重要的事情。而这样一来，人们就会更容易忘记自己的才能和爱好。”",
-      "在婚姻破裂之后，伯登的丈夫从传统的养父角色转变为专横的霸凌者。他放弃了抚养他们三个孩子的责任，并威胁要切断所有的经济支持。他还夺走了伯登用家庭信托基金购买的夫妻共同财产。当这一切发生时，伯登被孤立无援，在封锁期间无法获得任何帮助。“没有人能联系到我，我就像被孤立在岛上一样，根本不认识任何人，”她说。“但另一方面，我也有机会暂时躲起来，不露面。我会独自一人长时间地哭泣。”",
+      "伯登是在事情发生后才写下这些文字的，到那时，她已经看清了婚姻中非此即彼的角色分工。但身在其中时，情况也就像那句谚语所描述的“青蛙在锅里”：随着温度逐渐升高，青蛙原本还能保持安静，但当无法及时逃出时，它便只能束手无策了。随着她丈夫的职业生涯不断取得进展，他越来越多地在曼哈顿工作，而伯登则继续在马萨诸塞州玛莎葡萄园岛的家中照顾家庭。尽管是伯登为他们的生活方式提供了资金支持，但她的婚姻还是逐渐陷入了传统的性别角色分工中——女主内，男主外。",
+      "“我当时把他当作照顾我的人，觉得这有点浪漫……但随着时间的推移，我越来越确信自己根本弄不懂家里的财务，这简直荒谬，毕竟我是一名企业法律专家。所有事情都变成了关于他的工作和职业发展，而这种情况在男性身上很常见——男性的职业发展往往成为家庭中最重要的事情。而这样一来，人们就会更容易忘记自己的才能和爱好。”",
+      "在婚姻破裂之后，伯登的丈夫从家庭的供养者变成了争夺财产的人。他放弃了抚养他们三个孩子的责任，并威胁要切断所有的经济支持。他还试图夺走伯登用家庭信托基金购买的夫妻共同财产。当这一切发生时，伯登被孤立无援，在封锁期间无法获得任何帮助。“没有人能来找我，我住在岛上，根本不认识任何人，”她说。“但另一方面，我也有机会暂时躲起来，不露面。我常常一边走上很久，一边哭。”",
       "这种法律手段持续了数月之久，直到他们即将进入法庭的前一小时，詹姆斯才最终放弃了这种手段。",
       "“我对这一切的责任就是接受这种距离感，”伯登说。“他确实和我以及孩子们保持距离，我没有逼迫他，也从未真正讨论过我们的关系。但他一直说自己很幸福。如果你不告诉别人‘我很痛苦，我讨厌你的这些缺点’，如果你不表达你的感受，就很难知道到底发生了什么。就警示信号而言，这听起来可能很荒谬，但我并没有发现任何这样的迹象。”",
-      "伯登对她著作的巨大影响力感到惊讶，同时也意识到她在婚姻中承受的情感和心理痛苦具有普遍性。她的回忆录部分基于伯登在《纽约时报》上发表的广受欢迎的文章《我是不是嫁给了个陌生人？》，这篇文章成为了那些无法用语言表达离婚带来的巨大创伤的人的情感寄托。",
+      "伯登对她著作的巨大影响力感到惊讶，同时也意识到她在婚姻中承受的情感和心理痛苦具有普遍性。她的回忆录部分基于伯登在《纽约时报》“现代爱情”专栏发表的广受欢迎的文章《我是不是嫁给了个陌生人？》，这部回忆录让原本难以言说突遭离婚之痛的人找到了共鸣。",
       "“现在，它几乎像有生命一样，自行发展着，”伯登说。“每天我都会听到许多读者的反馈，他们都能在我的书中找到自己的影子。无论是公开演讲还是接受采访，这些经历都让我收获颇丰。不过，这些活动确实让我花费了很多精力；做完这些之后，我必须好好休息一下。不过，我感觉到自己与人类的联系比以往任何时候都要紧密，这是一件很美好的事情。”"
     ],
     "vocabulary": [
@@ -2803,22 +2804,22 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
     ],
     "paragraphTranslations": [
       "泰国推出了补贴和减税措施，以鼓励人们使用电动汽车。现在，由于担心对工业领域造成的威胁，泰国正试图重新调整相关政策。",
-      "在泰国汽车制造中心拉yon，中国最大的电动汽车制造商比亚迪在这里建立了其在中国以外的第一个工厂。这个工厂的规模相当于180个足球场那么大。在南方20英里处，曾经由通用汽车公司运营的一个工厂，现在由中国的长城汽车公司拥有。在距离这里10分钟车程的地方，福特从日本汽车制造商铃木手中接手了一个汽车组装工厂。所有这些事件都发生在过去五年里——这证明了该行业正在经历一场变革。",
+      "中国最大的电动汽车制造商比亚迪在泰国汽车制造中心罗勇建起了首座海外工厂。这个工厂的规模相当于180个足球场那么大。在南方20英里处，曾经由通用汽车公司运营的一个工厂，现在由中国的长城汽车公司拥有。在距离这里10分钟车程的地方，福特从日本汽车制造商铃木手中接手了一个汽车组装工厂。所有这些事件都发生在过去五年里——这证明了该行业正在经历一场变革。",
       "几十年来，日本的汽车制造商一直主导着泰国汽车产业。他们在20世纪60年代进入泰国市场，建立了完善的供应链体系，并将泰国变成了“东方的底特律”。",
       "然后，中国的汽车制造商们也加入了进来。",
       "如今，它们占据了泰国电动汽车市场的约85%份额，而四年前这一比例几乎为零。由于对这项技术的接受速度较慢，日本汽车制造商在市场中遇到了困难。2024年和2025年，斯巴鲁和铃木分别关闭了在泰国的工厂，而尼桑和本田则减少了生产规模。",
       "一些依赖日本制造商的泰国汽车零部件供应商破产了，这威胁到了一个雇用约70万名员工的供应链。",
       "“这比我们预期的要快得多，”泰国国家经济和社会发展委员会的主席，即该国的中央经济规划机构负责人，Supavud Saicheua说道。",
-      "“我们没有考虑到整个情况，”他补充说。“对泰国的负面影响比我们想象的要严重得多。”",
-      "对一些人来说，泰国的情况是一个警示故事，揭示了将中国的电动汽车制造商引入市场所带来的意外后果。这一教训在其他地方也可能产生共鸣。尽管存在有效阻止这些企业进入市场的关税，特朗普总统似乎愿意接纳中国的电动汽车品牌在美国进行生产。尽管欧盟实施了关税措施，但欧盟仍在努力限制中国汽车的进入。泰国则试图控制这种负面影响。上个月，泰国总理阿努廷·查尔纳维拉克鲁尔前往东京，向日本汽车制造商保证支持。一个月前，他下令审查那些被日本企业认为使其处于不利地位的政策。",
+      "“我们当时没有看清全局，”他补充说。“对泰国的负面影响比我们想象的要严重得多。”",
+      "对一些人来说，泰国的情况是一个警示故事，揭示了将中国的电动汽车制造商引入市场所带来的意外后果。这一教训在其他地方也可能产生共鸣。尽管存在有效阻止这些企业进入市场的关税，特朗普总统似乎愿意接纳中国的电动汽车品牌在美国进行生产。尽管欧盟实施了关税措施，但欧盟仍在努力限制中国汽车的进入。泰国则试图控制这种负面影响。上个月，泰国总理阿努廷·查尔纳维拉克鲁尔前往东京，安抚日本汽车制造商。一个月前，他下令审查那些被日本企业认为使其处于不利地位的政策。",
       "在泰国，很少有人认为高油耗的汽车是未来的发展方向。2026年前七个月，电动汽车占新车销售量的三分之一。不难看出，中国品牌汽车具有强大的市场吸引力。许多中国品牌汽车都配备了诸如大尺寸显示屏和自动驾驶等功能，且价格相对较低。（阿努廷先生拥有比亚迪的电动SUV——Sealion 7。）",
       "但政策制定者对此现象表示担忧。今年前七个月，泰国售出的电动汽车中，约有三分之二都是进口车辆，主要来自中国。",
       "政府正在努力控制这一危机。上个月，政府推出了三级税收制度：对那些没有本地生产计划、却进口车辆的汽车制造商征收最高的税率；而对那些大量依赖本地零部件供应的汽车制造商则征收最低的税率。",
-      "但泰国塔曼萨特大学供应链管理教授露丝·巴诺永表示，几乎没有证据表明泰国因此受益。他说，中国的汽车制造商所处的“封闭生态系统”使得泰国公司难以进入他们的供应链，因为核心技术仍然在中国。",
+      "但泰国法政大学供应链管理教授 Ruth Banomyong表示，几乎没有证据表明泰国因此受益。他说，中国的汽车制造商所处的“封闭生态系统”使得泰国公司难以进入他们的供应链，因为核心技术仍然在中国。",
       "他和他的同事估计，如果电动车辆在泰国汽车市场中占据主导地位，那么在未来五年内可能会有30万个就业岗位消失。",
-      "“这种‘涓滴效应’非常微弱，”前泰国前商务部长顾问鲁斯先生说。泰国汽车工人工会主席托索福尔·昆斯里表示，中国的电动汽车制造商通常会在短期生产周期中雇佣泰国工人，之后却不给予任何补偿金就解雇他们。",
-      "他说，中国公司拒绝加入工会。相比之下，他表示自己与日本汽车制造商保持着友好的关系，这些制造商愿意就年度工资增长和奖金问题进行谈判。",
-      "托索福尔先生表示，他曾向政府投诉过这些中国公司的劳动方式，并且劳动部长同意对此展开调查。",
+      "“这种‘涓滴效应’非常微弱，”曾担任泰国前商务部长顾问的 Ruth Banomyong说。泰国汽车劳工大会（该国最大的汽车工人工会之一）主席托索福尔·昆斯里表示，中国的电动汽车制造商往往在短期生产任务中与泰国工人签短期合同，之后却不给予任何补偿金就解雇他们。",
+      "他说，中资企业不接受工会。相比之下，他表示自己与日本汽车制造商保持着友好的关系，这些制造商愿意就年度工资增长和奖金问题进行谈判。",
+      "托索福尔先生表示，他曾向政府投诉过这些中国公司的用工做法，并且劳动部长同意对此展开调查。",
       "“我们正站在一个十字路口上，”他说。“我们还会继续作为真正的汽车制造基地，还是只会成为一个销售廉价中国电动汽车的市场呢？”"
     ],
     "vocabulary": [
@@ -3130,16 +3131,16 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "A Happy Accident",
       "The Portuguese-style tart wasn’t the first egg tart to take root in southern China. The Cantonese egg tart, or daan tat, emerged in 1920s Guangzhou, adapted from English custard tarts, and quickly became a fixture in HK. In a culinary tradition dominated by steamed, subtle desserts like sweet soups and rice cakes, it offered a comforting egg profile that felt indulgent without alienating the Chinese palate.",
       "Cantonese egg tarts are a smooth, bright-yellow custard set in a buttery shortcrust shell. So when British pharmacist-turned-baker Andrew Stow improvised a version of pastel de nata at his Macau bakery, Lord Stow’s, in 1989, at first “people didn’t like it,” says his then-wife, Margaret Wong. The blistered, caramelized top looked unfamiliar. “Because [of] the dark spots on the top, they thought it was burnt.”",
-      "Despite the initial hesitation, the couple kept selling the flakier, more deeply caramelized riff onthe Portuguese tart, and it turned into a hit. After the pair divorced, Wong licensed her version of the recipe to a KFC franchisee in 1999. The humble pastry became so emblematic of Macau that the city last year officially added egg-tart-making to its Intangible Cultural Heritage list."
+      "Despite the initial hesitation, the couple kept selling the flakier, more deeply caramelized riff on the Portuguese tart, and it turned into a hit. After the pair divorced, Wong licensed her version of the recipe to a KFC franchisee in 1999. The humble pastry became so emblematic of Macau that the city last year officially added egg-tart-making to its Intangible Cultural Heritage list."
     ],
     "paragraphTranslations": [
-      "肯德基将一种具有葡萄牙渊源的糕点变成了中国的快餐品牌。现在，麦当劳和葡萄牙烘焙师们也纷纷加入这一行列。",
-      "格雷瓜尔·米肖直到一位孕妇在HK地区的Bakehouse面包店外昏倒时，才完全意识到自己创造了什么。那是2018年，这位前四季酒店的法式糕点师在几个月前刚刚开业的面包店外排起了数百人的长队。米肖仍然能记得救护车和警车的灯光在狭窄的湾仔街上闪烁的情景。“我记得当时我在厨房的后面，看起来就像这样。”他停下来，惊讶地挑起眉毛。“我告诉同事：‘我们到底做了什么？这是怎么回事？’”引发这场骚动的原因是米肖发明的这款精致的酸面包点心——这款点心非常受欢迎，每天都有人排着长队等待购买。对交通堵塞感到不满的邻居们经常报警。隔壁的商店播放着重复的自动播报音效，内容为：“请离开。”",
-      "如今，Bakehouse正在香港开设第九家门店，每天销售约30,000个蛋挞。尽管排队等候的队伍通常都很短且流动较快，但排队现象仍然普遍存在。对于那位怀孕的顾客来说，她成为了Bakehouse的常客。“她经常光顾，今天还带着她的孩子一起来了。”Michaud说道。Bakehouse只是中国这个利润丰厚的蛋挞市场中的一家参与者而已。这一市场发展迅速，但其历史却相当复杂。近40年前，葡萄牙的“pastel de nata”蛋挞被改编为适合澳门葡萄牙社区的版本。这一本地化版本最终在中国成为畅销产品，这主要得益于KFC的贡献——KFC从这一甜点中获得了超过 30 亿元人民币（约 4.48 亿美元）的年收入。从麦当劳公司到手工烘焙师，现在都有人争夺这一市场的份额，这使得蛋挞成为全球化与本地化如何相互影响的典型案例。",
+      "肯德基将一种具有葡萄牙渊源的糕点变成了在中国风靡一时的快餐单品。现在，麦当劳和葡萄牙烘焙师们也纷纷加入这一行列。",
+      "格雷瓜尔·米肖直到一位孕妇在HK地区的Bakehouse面包店外昏倒时，才完全意识到自己创造了什么。那是2018年，这位曾在四季酒店工作的糕点师刚把店开起来几个月，店外就排起了数百人的长队。米肖仍然能记得救护车和警车的灯光在狭窄的湾仔街上闪烁的情景。“我记得当时我在厨房的后面，看起来就像这样。”他停下来，惊讶地挑起眉毛。“我告诉同事：‘我们到底做了什么？这是怎么回事？’”引发这场骚动的原因是米肖改良的这款精致澳门蛋挞，用的是酸种面团挞皮——这款点心非常受欢迎，每天都有人排着长队等待购买。受够了人行道被堵的邻居们经常报警。隔壁的商店播放着重复的自动播报音效，内容为：“请离开。”",
+      "如今，Bakehouse正在香港开设第九家门店，每天销售约30,000个蛋挞。尽管排队等候的队伍通常都很短且流动较快，但排队现象仍然普遍存在。那位孕妇后来平安无事，还成了 Bakehouse 的常客。“她经常光顾，今天还带着她的孩子一起来了。”Michaud说道。Bakehouse只是中国这个利润丰厚的蛋挞市场中的一家参与者而已。这一市场发展迅速，但其历史却相当复杂。近40年前，葡萄牙的“pastel de nata”蛋挞被改编为适合澳门葡萄牙社区的版本。这一本地化版本最终在中国成为畅销产品，这主要得益于KFC的贡献——KFC从这一甜点中获得了超过 30 亿元人民币（约 4.48 亿美元）的年收入。从麦当劳公司到手工烘焙师，现在都有人争夺这一市场的份额，这使得蛋挞成为全球化与本地化如何相互影响的典型案例。",
       "一次幸运的意外",
       "这种具有葡萄牙风格的蛋塔并不是第一个在中国南方流行的蛋塔品种。粤式蛋塔，又称“daan tat”，诞生于20世纪20年代的广州，其原型是英国式的蛋奶冻蛋塔，很快成为香港的流行食品。在以蒸制、清淡的甜点如甜汤和米果为主的饮食传统中，这种蛋塔以其浓郁的蛋香而受到欢迎，既满足了人们的味蕾需求，又不会让中国人感到不适。",
-      "粤式蛋挞是一种口感顺滑、颜色鲜艳的奶油冻，包裹在黄油制成的酥脆外壳中。1989年，从英国药剂师转型为面包师的安德鲁·斯托在他的澳门面包店——斯托勋爵面包店，尝试制作一种类似“pastel de nata”的面包。当时他的妻子玛格丽特·王说，起初人们并不喜欢这种新口味的食物。因为面包表面有气泡和焦糖化的痕迹，看起来很陌生，人们以为面包烤焦了。",
-      "尽管最初有所犹豫，这对夫妇还是继续销售这种以更浓郁的焦糖味为特色的葡萄牙式甜点，最终这款甜点成为了畅销产品。在两人离婚后，Wong于1999年将她的配方授权给一家肯德基分店。这款简单而美味的甜点成为了澳门的象征，以至于去年澳门正式将其“蛋塔制作工艺”列入其非物质文化遗产名录中。"
+      "粤式蛋挞是一种口感顺滑、颜色鲜艳的奶油冻，包裹在黄油制成的酥脆外壳中。1989年，从英国药剂师转型为面包师的安德鲁·斯托在他的澳门面包店——斯托勋爵面包店，临场改做了一款葡式蛋挞。当时他的妻子玛格丽特·王说，起初人们并不喜欢这种新口味的食物。因为蛋挞表面鼓起焦糖色的斑点，看起来很陌生，人们以为蛋挞烤焦了。",
+      "尽管最初有所犹豫，这对夫妇还是继续销售这种挞皮更酥、表层焦糖化更深的改良葡式蛋挞，最终这款甜点成为了畅销产品。在两人离婚后，Wong于1999年将她的配方授权给一位肯德基特许经营商。这款简单而美味的甜点成为了澳门的象征，以至于去年澳门正式将其“蛋塔制作工艺”列入其非物质文化遗产名录中。"
     ],
     "vocabulary": [
       {
@@ -3455,14 +3456,14 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "Mathematicians have an important part to play in addressing the risks of powerful, misaligned AI tools that could exploit weaknesses in mathematical models, such as those used by the financial industry, and cause serious disruption. Existing regulatory frameworks for sensitive infrastructure, such as food supply, energy grids and health-care systems, will need to be updated to address such risks. I hope that we have the collective wisdom to ensure that AI deployment never outpaces the ability of human experts to understand and monitor these systems. And that we will always retain the ability to override AI models."
     ],
     "paragraphTranslations": [
-      "随着人工智能使得数学证明变得丰富多样，数学家们必须重新设计激励机制和工具，以加深人类对数学的理解，并确保在实际应用中对人工智能的合理使用。",
-      "先进的人工智能模型正在以惊人的速度改变数学领域。在过去的几个月里，由人工智能辅助的证明——即能够解释为何某个数学结论正确的逻辑论证——已经应用于数百个长期存在的数学问题。数学家可能需要几个月的时间来完全理解这些自动生成的解决方案背后的逻辑和含义。作为一名使用人工智能工具进行研究的数学家，我能够看到这个领域已经发生了根本性的变革。我们现在迫切需要建立一个“数学2.0”时代，在这个时代里，“证明的稀缺性”将不再成为该领域的显著特征。",
-      "这种新的数学研究方法所带来的挑战已经显现出来。许多由人工智能生成的结果描述不够清晰，无法达到发表所需的质量标准。一些使用人工智能工具的研究人员在获得勉强可接受的证明后便直接放弃研究，导致这些结果难以被其他数学家评估。此外，目前仍不清楚人工智能模型在多大程度上借鉴了数学家们之前的研究成果，同时也没有给予适当的引用。由于数学家们越来越担心公开自己的研究方向会导致他们的研究成果被拥有先进人工智能模型的研究者抢走，因此公开分享数学问题的古老传统正面临严重的威胁。过去，研究生和年轻数学家们通过解决这类问题来锻炼自己的技能，并从中获得同行的认可。10月6日，技术公司OpenAI一次性在线上发布了数百种解决此类问题的方案。这一举措瞬间扰乱了无数研究项目。",
-      "或许最出乎意料的后果是，人类对数学的理解正在落后，因为人工智能系统生成结果的速度快于数学家消化和吸收这些结果的速度。如果仅限于纯数学领域，这种“理解能力不足”的问题或许还算次要。但如果在现实世界中使用人工智能生成的数学模型，而人们对其运作机制却缺乏了解，那么后果可能会非常严重。例如，目前已经有一些复杂的人工智能模型被用于判断谁有资格获得银行贷款，以及评估市场中的金融风险。如果这些模型的复杂性超出了人类理解其潜在故障的能力，那么未预见的错误风险就会增加，从而影响到普通民众。这些负面影响并非不可避免。只要运用得当，并给予适当的激励，人工智能工具就能提升人类的理解能力。通过彻底重新评估数学领域的传统激励机制，并引入更负责任的AI使用方式，我们仍然可以改变现状。",
-      "数学家们必须构建一个“数学2.0”的世界，在这个世界里，人工智能工具主要用于辅助人类的知识积累和理解。首先，对数学家的激励机制需要加以改进。传统的“数学1.0”体系强调成为第一个解决某个开放问题的科学家，但在人工智能生成的证明如此丰富的时代，这种体系越来越难以维持。数学家们需要更全面地评价对学科的贡献——例如，除了成果之外，还需要考虑相关的方法和见解。为了解决那些需要多个数学家或人工智能系统共同努力才能解决的复杂问题，可能需要建立大型的国际合作项目。",
-      "其次，人工智能工具能够带来数学研究的新方法，而不仅仅是解决问题的更高效方式。例如，研究人员可以运用人工智能系统来生成并分析包含数百万个具有不同难度级别的数学问题的结构化数据集，从中寻找意想不到的模式，并利用这些模式提出值得研究的新问题。原本只有一种冗长且复杂的证明方法的解数学问题，现在可能有数十种由人工智能辅助得出的解决方案。通过比较各种达到相同结论的方法，可以识别出哪些数学概念是该结果的基础，而哪些只是特定证明方法中的附属特性。",
-      "第三，开发者必须构建适用于数学研究的开源AI模型。显然，我们的行业无法依赖外部的人工智能公司。这种以不可持续的方式挖掘数学模型的竞争——即优先考虑模型的快速应用，而忽视对其原理的深入理解和开发——背后的动机是希望展示最新AI模型的能力。但这并不一定符合该领域长期发展的需求。",
-      "数学家在应对那些可能利用数学模型中的漏洞、从而带来严重破坏的先进且可能出问题的AI工具所带来的风险方面，发挥着重要作用。针对食品供应、能源网络和医疗系统等敏感基础设施的现有监管框架也需要进行更新，以应对这些风险。我希望我们能够凝聚集体智慧，确保AI的部署不会超出人类专家理解和监控这些系统的能力。同时，我们也必须始终保留对AI模型进行干预的能力。"
+      "随着人工智能使得数学证明变得丰富多样，数学家们必须重新设计激励机制和工具，以加深人类对数学的理解，并在现实应用中保留由人负责的控制权。",
+      "先进的人工智能模型正在以惊人的速度改变数学领域。在过去的几个月里，由人工智能辅助的证明——即能够解释为何某个数学结论正确的逻辑论证——已经有数百道由来已久的数学问题的解答借助人工智能完成并对外发布。数学家可能需要几个月的时间来完全理解这些自动生成的解决方案背后的逻辑和含义。作为一名使用人工智能工具进行研究的数学家，我能够看到这个领域已经发生了根本性的变革。我们现在迫切需要建立一个“数学2.0”时代，在这个时代里，“证明的稀缺性”将不再成为该领域的显著特征。",
+      "这种新的数学研究方法所带来的挑战已经显现出来。许多由人工智能生成的结果描述不够清晰，无法达到发表所需的质量标准。一些使用人工智能工具的研究人员在获得勉强可接受的证明后便转去做下一道题，导致这些结果难以被其他数学家评估。此外，目前仍不清楚人工智能模型在多大程度上借鉴了数学家们之前的研究成果，同时也没有给予适当的引用。由于数学家们越来越担心公开自己的研究方向会导致他们的研究成果被拥有先进人工智能模型的研究者抢走，因此公开分享数学问题的古老传统正面临严重的威胁。过去，研究生和年轻数学家们通过解决这类问题来锻炼自己的技能，并从中获得同行的认可。10月6日，技术公司OpenAI一次性在线上发布了数百种解决此类问题的方案。这一举措瞬间扰乱了无数研究项目。",
+      "或许最出乎意料的后果是，人类对数学的理解正在落后，因为人工智能系统生成结果的速度快于数学家消化和吸收这些结果的速度。如果仅限于纯数学领域，这种“证明消化不良”的问题或许还算次要。但如果在现实世界中使用人工智能生成的数学模型，而人们对其运作机制却缺乏了解，那么后果可能会非常严重。例如，目前已经有一些复杂的人工智能模型被用于判断谁有资格获得银行贷款，以及评估市场中的金融风险。如果这些模型的复杂性超出了人类理解其潜在故障的能力，那么未预见的错误风险就会增加，从而影响到普通民众。这些负面影响并非不可避免。只要运用得当，并给予适当的激励，人工智能工具就能提升人类的理解能力。通过彻底重新评估数学领域的传统激励机制，并引入更负责任的AI使用方式，我们仍然可以改变现状。",
+      "数学家们必须构建一个“数学2.0”的世界，在这个世界里，人工智能工具主要用于支持人的专业判断和理解。首先，对数学家的激励机制需要加以改进。传统的“数学1.0”体系强调成为第一个解决某个开放问题的科学家，但在人工智能生成的证明如此丰富的时代，这种体系越来越难以维持。数学家们需要更全面地评价对学科的贡献——例如，除了成果之外，还需要考虑相关的方法和见解。为应对彼此关联且规模超过任何单个数学家或单一人工智能系统能力的问题，可能需要建立大型的国际合作项目。",
+      "其次，人工智能工具能够带来数学研究的新方法，而不仅仅是解决问题的更高效方式。例如，与其让人工智能证明某个特别困难的定理，研究人员可以请它生成并分析包含数百万个具有不同难度级别的数学问题的结构化数据集，从中寻找意想不到的模式，并利用这些模式提出值得研究的新问题。一个原本只有一种冗长且困难的证明的数学结论，现在可能会有几十种人工智能辅助得出的证明。通过比较各种达到相同结论的方法，可以识别出哪些数学概念是该结果的基础，而哪些只是特定证明方法中的附属特性。",
+      "第三，开发者必须构建适用于数学研究的开源AI模型。显然，我们的行业无法依赖外部的人工智能公司。这种以不可持续的方式发掘数学成果的竞赛——把快速求得答案放在首位，挤占了理解和发展这些解法所需的时间——背后的动机是希望展示最新AI模型的能力。但这并不一定符合该领域长期发展的需求。",
+      "数学家在应对那些可能利用数学模型中的漏洞、从而带来严重破坏的先进且可能出问题的AI工具所带来的风险方面，发挥着重要作用。针对食品供应、能源网络和医疗系统等敏感基础设施的现有监管框架也需要进行更新，以应对这些风险。我希望我们能够凝聚集体智慧，确保AI的部署不会超出人类专家理解和监控这些系统的能力。同时，我们也必须始终保留推翻人工智能模型决定的能力。"
     ],
     "vocabulary": [
       {
@@ -3741,16 +3742,16 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
     ],
     "paragraphTranslations": [
       "该王国拥有先进的武器，但也门激进组织证明自己是一个顽强的对手",
-      "胡塞叛军对沙特阿拉伯首都及石油基础设施发动的致命导弹和无人机袭击，暴露了沙特武装力量的局限性，并为利雅得在也门战争中带来了新的风险。",
-      "沙特阿拉伯拥有全球最大的国防预算之一，其武装部队配备了来自美国及其他国家的先进战斗机与防空系统。但胡伊塔派是一个特别顽强的对手，他们拥有数量众多的地面部队，并且拥有自主研发的导弹和无人机，能够有效对抗沙特军队的实力。",
-      "沙特方面依靠那些效忠于利雅得支持的也门政府的武装部队来开展地面作战，而沙特战斗机及攻击直升机则提供空中支援。沙特在防空方面的努力受到阻碍，因为缺乏用于击落胡塞派导弹的拦截机，此外，包括美国在内的沙特主要盟友也不愿提供直接的军事援助。",
-      "伊朗协助胡伊塔派在沙特领土及其也门盟友地区发动了复杂的袭击，包括提供无人机和导弹袭击的相关支持，以及培训、情报和战术指导等方面的协助。",
-      "到目前为止，美国对沙特这一盟友的援助仅限于情报支持和其他形式的协助。周五，特朗普总统敦促沙特阿拉伯接受以色列提供的军事援助，以对抗胡伊特派势力。利雅得与以色列之间存在广泛的幕后安全合作关系，但并未建立正式的外交关系，因此利雅德方面并未公开回应这一建议。",
+      "胡塞叛军对沙特阿拉伯首都及石油基础设施发动的致命导弹和无人机袭击，暴露了沙特武装力量的局限性，并使利雅得在也门的战事进入一个风险更高的新阶段。",
+      "沙特阿拉伯拥有全球最大的国防预算之一，其武装部队配备了来自美国及其他国家的先进战斗机与防空系统。但胡塞武装是一个特别顽强的对手，他们拥有数量众多的地面部队，并且能够自行生产导弹和无人机，能够有效对抗沙特军队的实力。",
+      "沙特方面依靠那些效忠于利雅得支持的也门政府的彼此不和的民兵开展地面作战，而沙特战斗机及攻击直升机则提供空中支援。沙特在防空方面的努力受到阻碍，因为缺乏用于击落胡塞派导弹的拦截弹，此外，包括美国在内的沙特主要盟友也不愿提供直接的军事援助。",
+      "伊朗协助胡塞武装在沙特领土及其也门盟友地区发动了复杂的袭击，包括提供无人机和导弹袭击的相关支持，以及培训、情报和战术指导等方面的协助。",
+      "到目前为止，美国对沙特这一盟友的援助仅限于情报支持和其他形式的协助。周五，特朗普总统敦促沙特阿拉伯接受以色列提供的军事援助，以对抗胡塞武装。利雅得与以色列之间存在广泛的幕后安全合作关系，但并未建立正式的外交关系，利雅得方面并未公开回应这一建议。",
       "相反，利雅得转向土耳其、巴基斯坦以及几个欧洲国家寻求帮助，希望从他们那里获得防空部队和其他军事支援，以抵御胡塞派的攻击。",
       "该王国也在寻求招募外国战士，以协助其也门盟友。",
-      "就在美国努力击败看似不可战胜的伊朗之际，胡伊斯坦派却建立了一支移动式导弹发射装置部队，并埋设了多个导弹生产设施，这些设施帮助他们抵御了来自更强大的邻国的空袭。",
+      "就在美国努力击败看似在实力上落于下风的伊朗之际，胡塞武装却建立了一支移动式导弹发射装置部队，并埋设了多个导弹生产设施，这些设施帮助他们抵御了来自更强大的邻国的空袭。",
       "伊朗支持的胡塞派势力很可能能够承受来自沙特领导的联合军的攻击，同时继续对沙特境内防御薄弱的目标发动打击。",
-      "沙特当局在周日表示，一枚敌方导弹击中了南部的纳杰兰市，导致6人受伤。此次事件还导致3栋房屋和3辆车辆受损。这次袭击发生在胡塞武装对沙特首都国际机场发动袭击之后一周，那次袭击至少造成13人死亡，数百人受伤。这是与伊朗战争相关的冲突中，对美国或其海湾盟友造成的最致命的袭击。"
+      "沙特当局在周日表示，一枚敌方发射物击中了南部的纳杰兰市，导致6人受伤。此次事件还导致3栋房屋和3辆车辆受损。这次袭击发生在胡塞武装对沙特首都国际机场发动袭击之后一周，那次袭击至少造成13人死亡，数百人受伤。这是与伊朗战争相关的冲突中，针对美国或其海湾盟友、死亡人数最多的一次袭击。"
     ],
     "vocabulary": [
       {
@@ -3983,18 +3984,18 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
     ],
     "paragraphTranslations": [
       "肯德基的介入标志着一个重要的转折点。这家美国连锁餐厅在中国早期对西式食物的接触过程中占据了特殊地位。1987年，它在北京开设了第一家大陆分店，成为许多中国人最早接触到的西方食品品牌之一。对于普通工人来说，一顿饭的价格相当于一周的工资，这使得肯德基成为特殊场合的优选去处。在1990年代期间，肯德基的餐厅还举办生日派对甚至婚礼仪式。",
-      "在他的回忆录中，曾担任百胜中国长期首席执行官的苏敬轼回忆说，他发现儿童是促使家庭选择这家连锁餐厅而非更便宜的本地餐馆的关键因素。在独生子女政策下，每个孩子都有两个父母和四个祖父母需要照顾，因此这家连锁餐厅引入了儿童游乐区、配有玩具的儿童餐点，并聘请员工与孩子们一起唱歌跳舞。“孩子们放学后，我们会在餐厅前举办舞蹈活动，”Su写道。“每天下午，在KFC餐厅的入口处，总是一场热闹的欢乐派对，”他补充说。",
+      "在他的回忆录中，曾担任百胜中国长期首席执行官的苏敬轼回忆说，他发现儿童是促使家庭选择这家连锁餐厅而非更便宜的本地餐馆的关键因素。在独生子女政策下，每个孩子都受到父母和祖辈四人的疼爱，因此这家连锁餐厅引入了儿童游乐区、附玩具的儿童餐和公鸡吉祥物 Chicky，还聘请员工与孩子们一起唱歌跳舞。“孩子们放学后，我们会在餐厅前举办舞蹈活动，”Su写道。“每天下午到晚餐时段，肯德基门口总像在开一场热闹的派对，”他补充说。",
       "借助这个平台，蛋挞从一种地方性的美食变成了全国性的特色食品。它与肯德基的关系如此密切，以至于在中国社交媒体上流传着一个笑话：认为肯德基就是一家因为炸鸡而未能充分发展的蛋挞企业。",
-      "“这是第一种在广大中国人群中广泛流行的西式甜点，”詹姆斯·比尔奖得主、快餐文化研究专家加里·赫说。这种甜点原本是一种小巧精致的甜点——适合在特殊场合作为礼物赠送，或者因为孩子点的要求而制作出来——如今已融入了快速现代化的中国人的生活习惯中。“现在已无法再重现这种氛围了，”他补充道。“这个国家已经无法再次开放了。”",
-      "随着KFC的年轻顾客不断成长，这家餐厅也随着他们的发展而不断创新。最初，KFC的目标客户是青少年，后来则转向年轻情侣，将其发展为情侣约会的好去处。“如果你问那些在80年代和90年代出生的中国城市居民他们最难忘的KFC经历，很多人都会说他们的第一次约会就是在KFC。”中山本地人Jaime Xiao说道，他经常和他的大学女友一起去这家餐厅。“我们经常在那里遇到来自我们大学的其他情侣。”",
-      "所有这些因素共同作用，使得“蛋挞”不仅仅是一种短暂的饮食潮流，而成为了一种文化象征。2013年时，Cronut的销量创下了三小时的排队纪录，但随后便逐渐淡出人们的视线；而2023年，迪拜巧克力则在社会媒体上引起了巨大关注，不过其受欢迎程度已经有所减退。相比之下，肯德基在中国每年仍销售数亿个蛋挞，并且不断通过榴莲、咸蛋黄和波霸等创新口味来更新菜单。",
-      "最近，肯德基将“蛋挞”这一产品转化为一种武器，在竞争激烈的中国咖啡市场争夺办公人群市场。其“KCoffee”品牌咖啡店是2022年推出的独立咖啡品牌，目前已发展至1800多家门店。该品牌与瑞幸咖啡展开竞争，推出“蛋挞脏咖啡”产品，这种咖啡以蛋挞为基底，加入奶油味，装在可食用的咖啡杯中。这种咖啡与蛋挞的组合产品，在非高峰时段也能吸引顾客，可以作为快速早餐食品，也可以作为中式下午茶的一部分。",
+      "“这是第一种在广大中国人群中广泛流行的西式甜点，”詹姆斯·比尔奖得主、快餐文化研究专家加里·赫说。这种甜点原本是一种小巧精致的甜点——孩子考得好、难得出去玩一次，或只是开口说想吃肯德基，都可能得到一个蛋挞——如今已融入了快速现代化的中国人的生活习惯中。“现在已无法再重现这种氛围了，”他补充道。“一个国家的首次对外开放没有办法重来。”",
+      "随着KFC的年轻顾客不断成长，这家餐厅也随着他们的发展而不断创新。最初，肯德基通过青少年体育活动吸引年轻顾客，后来则转向年轻情侣，将其发展为情侣约会的好去处。“如果你问那些在80年代和90年代出生的中国城市居民他们最难忘的KFC经历，很多人都会说他们的第一次约会就是在KFC。”中山本地人Jaime Xiao说道，他经常和他的大学女友一起去这家餐厅。“我们经常在那里遇到来自我们大学的其他情侣。”",
+      "所有这些因素共同作用，使得“蛋挞”不仅仅是一种短暂的饮食潮流，而成为了一种文化象征。2013年时，可颂甜甜圈曾让顾客排队三个小时，但随后便逐渐淡出人们的视线；而2023年，迪拜巧克力则在社会媒体上引起了巨大关注，不过其受欢迎程度已经有所减退。相比之下，肯德基在中国每年仍销售数亿个蛋挞，并且不断通过榴莲、咸蛋黄和波霸等创新口味来更新菜单。",
+      "最近，肯德基将“蛋挞”这一产品转化为一种武器，在竞争激烈的中国咖啡市场争夺办公人群市场。其“KCoffee”品牌咖啡店是2022年推出的独立咖啡品牌，目前已发展至1800多家门店。该品牌与瑞幸咖啡展开竞争，推出“蛋挞脏咖啡”产品，这种咖啡带有蛋奶馅的味道，用可以吃的酥皮杯盛装。这种咖啡与蛋挞的组合产品，在非高峰时段也能吸引顾客，可以搭配粥或豆浆当作便捷早餐，也可以成为中国城市白领的下午茶。",
       "再度回到葡式源头",
-      "现在，每个人都想要尝试这种产品。3月份，麦当劳开始在中国大陆的多个城市试水“蛋挞”产品，这一与竞争对手紧密相关的产品让顾客感到惊喜。像Bakehouse这样的手工面包店越来越多，这一趋势甚至吸引了葡萄牙的糕点制造商重新进入这个市场——这些糕点正是由Bakehouse所创造的。6月，著名的里斯本面包店Manteigaria在香港开设了第一家分店，并计划在该市再开设五家分店。这是该品牌在欧洲各地约20家分店中的一项重要扩展计划。另一个“蛋挞”的竞争对手Santa Nata也在7月份在香港开设了第一家亚洲分店。",
-      "Manteigaria HK的总经理Fabio Pombo承认了这种讽刺的情节：这家葡萄牙面包店进入了一个市场，在这个市场中，数十年的本土化进程已经改变了顾客对蛋挞口味的期望。虽然Manteigaria可以从KFC所创造的市场影响力中受益，但他也指出：“这对我们来说可能是不利的，因为人们期望我们也能像KFC那样提供高质量的蛋挞。”他补充说：“你会在谷歌上的评论中看到这样的评价：‘我原本期望蛋挞的口味能更浓郁一些。’”",
-      "传统的葡萄牙Pastéis de Nata口感更浓稠，馅料以奶油为主，通常还会撒上肉桂粉。这与许多中国顾客所期望的更清淡的口味有所不同。在葡萄牙，一些面包店已经推出了一些创新口味，如Biscoff、提拉米苏和焦糖布丁。但Manteigaria则坚持传统的口味。“这就像在披萨上放意大利式的菠萝一样可笑，”Pombo一脸惊恐地说。这家香港的店铺只是对当地口味做出了一点调整：它使用的糖分比在葡萄牙销售的塔斯干要少一半。",
+      "现在，每个人都想要尝试这种产品。3月份，麦当劳开始在中国大陆的多个城市试水“蛋挞”产品，这一与竞争对手紧密相关的产品让顾客感到惊喜。像Bakehouse这样的手工面包店越来越多，这一趋势甚至吸引了葡萄牙的糕点制造商重新进入这个市场——葡萄牙糕点本身也促成了这个市场的形成。6月，著名的里斯本面包店Manteigaria在香港开设了第一家分店，并计划在该市再开设五家分店。这是该品牌在欧洲各地约20家分店中的一项重要扩展计划。另一个“蛋挞”的竞争对手Santa Nata也在7月份在香港开设了第一家亚洲分店。",
+      "Manteigaria HK的总经理Fabio Pombo承认了这种讽刺的情节：这家葡萄牙面包店进入了一个市场，在这个市场中，数十年的本土化进程已经改变了顾客对蛋挞口味的期望。虽然Manteigaria可以从KFC所创造的市场影响力中受益，但他也指出：“这对我们来说可能是不利的，因为人们以为我们卖的是和肯德基一样的蛋挞。”他补充说：“你会在谷歌上的评论中看到这样的评价：‘我原本期望蛋香会更浓一些。’”",
+      "传统的葡萄牙Pastéis de Nata口感更浓稠，馅料以奶油为主，通常还会撒上肉桂粉。这与许多中国顾客所期望的更重的蛋香有所不同。在葡萄牙，一些面包店已经推出了一些创新口味，如Biscoff、提拉米苏和焦糖布丁。但Manteigaria则坚持传统的口味。“这就像让意大利人看到披萨上放了菠萝一样，”Pombo一脸惊恐地说。这家香港的店铺只是对当地口味做出了一点调整：它使用的糖量只有葡萄牙门店蛋挞的一半。",
       "到目前为止，这种调整似乎已经取得了成效。Pombo说：“从一开始，我们就取得了巨大的成功。”目前的制约因素在于产量，而不是需求：这家店每天最多只能手工压制并填馅 5,000 个蛋挞，而且已经有几位房东联系他，希望他能够扩大生产规模。",
-      "“很多时候，我会走到外面，问顾客：‘这些食物和KFC的怎么样吗？’”波莫说。“而人们总是会笑。”"
+      "“很多时候，我会走到外面，问顾客：‘我们的蛋挞有肯德基的那么好吃吗？’”波莫说。“而人们总是会笑。”"
     ],
     "vocabulary": [
       {
@@ -4884,7 +4885,7 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "内森·菲尔德这部关于伊丽莎白·霍姆斯的三小时电影成了流行文化现象。然而在时代广场一场座无虚席的放映中，观众似乎都拿不准该怎么评价它。",
       "我在电影公映期间去看第二遍，通常是为了带一位还没看过的人同行，多少也想见证对方如何回应一件曾让我兴奋或感动的作品。一个周六晚上，我在纽约重看兰斯·奥本海姆与内森·菲尔德的《你能看到一切》，正是把这种冲动放大了。这部电影吸引了多得出人意料的观众，也引出了格外强烈的反应。在坐满三百人的影厅重看，让我有机会再体验一次发现新事物的感觉。也许更直接的原因是，我认识的人几乎都已经看过了，我只能观察陌生人。",
       "这部纪录片窥探知名医疗科技骗子伊丽莎白·霍姆斯周围如同镜厅般的世界，也参与制造了这一层层映像。它成了今秋的一大票房话题，第二个周末票房竟上涨了 25%，再收 1950 万美元。即使放映银幕增多，这也很少见。它在北美已收入超过 4500 万美元，是 A24 历来最卖座的影片之一，有望进入公司票房前三，也可能在最卖座的非虚构长片中名列前茅。它还超过了同由 A24 出品、由联合导演奥本海姆执导的另一部票房黑马《Primetime》，而后者还有真正的电影明星罗伯特·帕丁森助阵。",
-      "观众明显偏年轻，也许是因为专程去时代广场得忍受熙攘喧闹，我连一个三十岁以上的人都没找到，但有好几个人已经几个月没进过电影院。也几乎没人自称纪录片爱好者，没人能举出最近在影院看过的纪录片。他们说即便会看，也更可能用流媒体。既然演艺人物菲尔德和影片主角霍姆斯都更容易让人联想到电视，是什么把他们拉到了大银幕前？和我聊过的二十多岁观众，大都熟悉菲尔德更明显偏喜剧的作品，也多少知道霍姆斯的坏名声。一位女士说这很符合菲尔德的一贯风格。霍姆斯的名声则通常来自同样被这部电影引用的剧情剧集《辍学生》。坐在我身旁的 23 岁观众说，她在 Instagram 和 TikTok 上看到一些片段，觉得这是一个“文化时刻”。好几位观众也说，他们在社交媒体上刷过几段，听到的议论都说这片子“和影院里其他片子完全不同”，得亲眼看了才相信，至少也得在没被剧透的情况下，和同场观众一起感受那份惊讶。",
+      "观众明显偏年轻，也许是因为专程去时代广场得忍受熙攘喧闹，我连一个三十岁以上的人都没找到，但有好几个人已经几个月没进过电影院。也几乎没人自称纪录片爱好者，没人能举出最近在影院看过的纪录片。他们说即便会看，也更可能用流媒体。既然演艺人物菲尔德和影片主角霍姆斯都更容易让人联想到电视，是什么把他们拉到了大银幕前？和我聊过的二十多岁观众，大都熟悉菲尔德更明显偏喜剧的作品，也多少知道霍姆斯的坏名声。一位女士说这很符合菲尔德的一贯风格。霍姆斯的名声则通常来自同样被这部电影引用的剧情剧《辍学生》。坐在我身旁的 23 岁观众说，她在 Instagram 和 TikTok 上看到一些片段，觉得这是一个“文化时刻”。好几位观众也说，他们在社交媒体上刷过几段，听到的议论都说这片子“和影院里其他片子完全不同”，得亲眼看了才相信，至少也得在没被剧透的情况下，和同场观众一起感受那份惊讶。",
       "放映过程中，那位神秘嘉宾似乎当场就赢得了拥趸。她称霍姆斯的伴侣比利·埃文斯“简直疯透了”，还引来一阵自发的掌声。有人说早期场次的观众因接连不断的意外而反应热烈，但这场的反应更难预料，笑声和不安的低语一阵接一阵。两次满场放映中，菲尔德那句“那一定很难受吧”都是笑声最大的几个地方之一，似乎因为它听来像是平淡而例行的客套。紧张时刻，影片常切到在霍姆斯一家附近悄悄逗留的菲尔德。这些实际起到反应镜头作用的画面拍法相似，有时引来大笑，有时却让人屏息。仿佛观众时时刻刻都在重新判断，自己看的究竟是黑色喜剧，还是更让人不安的东西。尽管奚落埃文斯时大家热烈响应、痛快宣泄，片尾字幕出现时，掌声却零落而犹豫。",
       "电影引起好坏参半、能听得见的反应并不罕见。但奥本海姆和菲尔德似乎参透了一点：怎样让观众对这些反应感到满足，甚至印象深刻。换作一部有望大卖的电影，这样的反应往往会给它敲响丧钟。然而最常见的反应，是一种带着赞叹的困惑。他们拿不准该怎么想，这种感觉传统上可不会让电影公司高管听了舒服。但至少，它提供了某种喘息之机，避开这个由 IP 驱动、以粉丝为中心的时代对掌声的百般讨好。"
     ],
@@ -5155,14 +5156,14 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "How, then, to prepare? Explore whatever subject gets your brain whirring fastest, your creative juices flowing most freely. Engage your intellect in a manner that teases out insights and generates ideas. Exercise the muscle of thought. Answer artificial intelligence with the real deal. It’ll come in handy whether the bots are tomorrow’s emperors or Edsels."
     ],
     "paragraphTranslations": [
-      "五年前秋季学期伊始，杜克大学里人人谈的都是新冠。学生和教职员工要多久检测一次？感染者要隔离多久？课堂必须戴口罩，禁止五十人以上的非正式聚会。大家不无悲伤地强烈感到，这场教育中断的影响远不止重大，它会成为一段定义性的经历，在艰难熬过这段时间的师生身上留下永久的印记。",
+      "五年前秋季学期伊始，杜克大学里人人谈的都是新冠。学生和教职员工要多久检测一次？感染者要隔离多久？课堂必须戴口罩，禁止超过五十人的非正式聚会。大家不无悲伤地强烈感到，这场教育中断的影响远不止重大，它会成为一段定义性的经历，在艰难熬过这段时间的师生身上留下永久的印记。",
       "如今新学年开始，校园里已听不到谁还在谈新冠。大家对人工智能有那么多思虑、感叹和期待，话题里再也腾不出地方。我们许多教授重新设计课程，调整作业，防止学生使用人工智能。很多学生则未雨绸缪地选择专业，试图猜测，当人工智能悄悄渗入当代生活的每一道缝隙时，哪些工作还能留下来。它的推进乃至无处不在，让人觉得是一个划时代的变化。",
       "五年以后呢？等另一群焦虑的年轻人眺望前途时呢？我敢说，届时让他们发抖的将是另一个幽灵。人工智能并不意味着计算机最终获胜、人类从此无足轻重。",
       "相反，它再一次表明，社会变化正在迅速加速，而未来比以往任何时候都难预测。这种飞速更迭、充满不确定性的环境，才是大学生做选择时应当考量、应当去适应的。最稳妥的办法，不是紧盯当下看起来实用的东西，而是去学习那些具备长久价值的内容——那些不受任何技术限制、不会随潮流过时的东西。",
       "你大概已经猜到我接下来要说什么了：给文学、历史、人类学、哲学这些人文学科的老将做一番推介。我们一觉得终于有人愿意听，就清清嗓子做发声热身，而围绕人工智能的焦虑确实给了我们这次机会。过去二十年，大学生曾成群涌入计算机科学，如今却开始退潮，许多大学校长重新下了决心，要阐释和推广那些曾经不再时兴的研究领域。有人想读《失乐园》吗？法国大革命呢？苏格拉底呢？",
       "读英语专业能做什么？什么都可以。你会更好地理解创造力如何萌芽，又如何开花。你会游进没有边际的海洋，里面有优美表达的思想、精确阐明的观点，还有为情感服务的文字。你浸得越深，就越擅长塑造故事、说服别人。我想不出有哪个行业、哪个世界会让善于沟通的人吃亏。",
       "再说，文学远不只是华丽的辞藻和夸张的故事。它是一座真理的图书馆，把真理写得令人无法忽略、难以忘怀。它是锻炼情商的普拉提。想想人们讨论政治人物时，有多少次借用莎士比亚的悲剧、喜剧、贵族和小丑作为参照和解读的钥匙。再想想几十年来，奥威尔的《一九八四》和赫胥黎的《美丽新世界》被提起了多少次。我们应该听取的许多警告，以及我们所需的许多智慧，就在这些书页和戏剧里。怎么还会有人选英语以外的专业呢？",
-      "话又说回来，历史也毫不逊色。不熟练掌握昨天的语言，就不会给今天的动词变位。研究过去，不是背日期、编战争名录、颂扬殉道者，而是在学习因果、贪婪和善意，以及不同的较量与力量如何相互作用、决定事件的走向。你找不出一种行业或生活不受益于这种知识。",
+      "话又说回来，历史也毫不逊色。读不懂昨天这门语言，就给不出今天的动词变位。研究过去，不是背日期、编战争名录、颂扬殉道者，而是在学习因果、贪婪和善意，以及不同的较量与力量如何相互作用、决定事件的走向。你找不出一种行业或生活不受益于这种知识。",
       "眼下事件和发明纷至沓来，没人能为下一个十年写出可靠的剧本，也许连下一年也不行。",
       "那么该怎么准备？去钻研最能让脑子飞转、让创意自由涌流的学科。让头脑充分运转，挖掘洞见，生出主意。锻炼思考的肌肉，用货真价实的人类智慧回应人工智能。无论这些机器人成为明日的帝王，还是重蹈福特埃德塞尔汽车的覆辙，这种能力都会派上用场。"
     ],
@@ -6045,7 +6046,7 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "周二的中期选举中，民主党大获全胜。全国选民对特朗普总统所在的政党愤怒不已，从南方腹地到大平原，共和党接连遭遇惨败。",
       "民主党几十年来首次在得克萨斯州赢得全州选举，不仅拿下一个参议院席位，还赢得了州长职位。他们拿下堪萨斯州一个参议院席位，这在近一百年来从未发生。他们还翻转了南卡罗来纳州的一个参议院席位，选前这个州几乎算不上战场州。民主党甚至在共和党的铁票区拿下众议院席位，顺势迈向多年来在国会的最大多数。",
       "国内经济焦虑和海外战争对特朗普及其政党而言，无疑是政治上的致命组合。",
-      "民主党有望以半个世纪以来最大的优势赢得全国众议院普选。",
+      "民主党有望在全国众议院选举总票数上取得半个世纪以来最大的领先优势。",
       "选举结果明确显示，公众要求制衡一位不断试探权力边界的总统。特朗普剩下的立法议程也岌岌可危。他和他的政府现在将面临多项调查，预计这会占据下一届国会的大量时间。",
       "共和党度过了惨烈的一夜。以下是选举的八个要点。",
       "民主党强势夺得参议院控制权。",
@@ -6131,7 +6132,7 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "glide path",
-        "ipa": "",
+        "ipa": "/ˈɡlaɪd ˌpɑːθ/",
         "pos": "phr.",
         "meaning": "顺利实现目标的路径，稳步迈向某一结果的趋势",
         "definition": "a planned or expected course of progress towards a particular result or goal",
@@ -7975,7 +7976,7 @@ export const octoberNovemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "我们不禁问自己：黄先生是不是因为钟爱那种沾点机车风的高级时装夹克，才成了容易下手的目标？这些夹克同时在说：“我才不在乎别人怎么想！”以及“你觉得我穿得好看吗？”是不是我们的——我是说他的——盔甲让他成了目标？中年男人身上昂贵的皮夹克，如今成了落入美人计的标志吗？",
       "我没得到任何授权，因为真要授权反倒不合我们叛逆的天性，但我还是要代表皮夹克一族发言。我们有过气音乐人，也有只想重新找回一点感觉的父亲，还有想让旁人以为我们骑杜卡迪 Panigale 的人。我们要捍卫皮夹克的名声和荣誉。我们声明：不能因为一个人的肉欲过失，就抹黑我们的第二层皮肤。俗话说，别把孩子和洗澡水一起倒掉。照这个道理，也别因为里头的人抑制不住欲望，就把外面那件小羊皮夹克也一并扔掉。",
       "对我们许多人来说，早在这位和我一样头发花白的中年男人中了间谍故事里最老套的计之前，危机就已经开始了。那是黄先生竟敢把我们最在乎的东西据为己有的时候。一位科技大亨穿着即将成为他标志的汤姆·福特皮夹克，这恰恰是我们最不愿外界从我们身上看到的形象。",
-      "那时我们知道自己有问题吗？当然。我们可能有些尚未确诊的脆弱感，要不怎么还需要一层额外的真皮呢，但我们又不傻。我们是不是买了好几件夹克，结果被伴侣嫌弃“和上件一模一样”？是的。可我们许多伴侣分不清一盎司半和三盎司皮料，这就像分不清得克萨斯州和奶酪一样。这原本是我们的事，好吗？",
+      "那时我们知道自己有问题吗？当然。我们对暴露自己的脆弱之处也许有些说不清的问题，要不怎么还需要一层额外的真皮呢，但我们又不傻。我们是不是买了好几件夹克，结果被伴侣嫌弃“和上件一模一样”？是的。可我们许多伴侣分不清一盎司半和三盎司皮料，这就像分不清得克萨斯州和奶酪一样。这原本是我们的事，好吗？",
       "接着，偏爱黑色皮夹克的黄先生偏偏成了家喻户晓的人物，成了人工智能的顶梁柱。据说没有他，未来都可能消失，世界还得退回 2022 年的做事方式。看一个亿万富翁扮演叛逆者，可能还想借此掩盖自己惊人的权势，实在让人恼火。他在采访中夸耀自己连夹克从哪来的都不知道，说是妻子和女儿买的。我们圈里的人却连买到新夹克那天晚饭吃了什么都能说出来。皮夹克是给肩上扛着一股不服气的人穿的，不是给手里攥着微芯片的人穿的。居然开始有人问我这个多年爱好者，是不是在模仿黄先生。他们怎么敢！黄先生帮着抢走所有工作还不够吗？现在连动物皮也全要抢走！我们开始怀念从前，一群穿皮夹克的人聚在一起会被叫作一帮伙计。如今，这叫人工智能论坛的嘉宾阵容。",
       "同时，我也认同他谈到皮衣生活方式时的一些话。对不想每天费脑筋搭配的人来说，皮夹克的确是很好的制服。它能解决怎么选的问题，哪怕它也在暗示你这个人有问题。在美国，如果你属于少数族裔，有个标志性造型，是让别人别把你和维韦克·拉马斯瓦米搞混的好办法。后来间谍丑闻爆发，我们这群穿皮衣的中年男人不得不重新审视自己。难道我们其实没看上去那么硬气？别人看着我们穿皮衣，会不会想：只要一个年龄差很大的姑娘带着几分暧昧夸他论坛上表现好，这人就可能把秘密说出来？",
       "据我们所知，中方没有去接近马克·扎克伯格。他穿的 T 恤仿佛是在一场遗产拍卖会上买的，原主人用了奥司美格鲁肽，减肥效果好得有点过头。他们也没盯上萨姆·奥尔特曼的连帽衫。黄先生背上如果真有个靶子，那一定是用无比柔软的皮革做的。我们这帮裹着皮衣的中年人，得面对 T. S. 艾略特所谓的一个“压倒一切的问题”：要不要换一套行头？要不要把皮夹克拱手让给一个拼命扮年轻、还自我感觉良好的男人？还是坚持说，早在他之前，我们就已经是那种男人了？"

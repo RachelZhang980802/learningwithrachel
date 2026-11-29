@@ -682,40 +682,40 @@ type MoreReadingTopic = {
 
 const inquirySets: InquiryPrompt[][] = [
   [
-    { en: "What if I were the valedictorian four years from now?", zh: "四年后如果我是毕业生代表，会怎样呢？", resources: [{ title: "NYU's 2022 Commencement Speaker Taylor Swift", source: "YouTube", url: "https://www.youtube.com/watch?v=jiBvu2sydt4" }, { title: "A Commencement Address Too Honest to Deliver in Person", source: "The Atlantic", url: "https://www.theatlantic.com/ideas/archive/2020/05/commencement-address-too-honest-have-been-delivered-person/611572/" }] },
+    { en: "What if I were the valedictorian four years from now?", zh: "四年后如果我是毕业生代表，会怎样呢？", resources: [{ title: "NYU's 2022 Commencement Speaker Taylor Swift", source: "YouTube", url: "https://www.youtube.com/watch?v=OBG50aoUwlI" }, { title: "A Commencement Address Too Honest to Deliver in Person", source: "The Atlantic", url: "https://www.theatlantic.com/ideas/archive/2020/05/commencement-address-too-honest-have-been-delivered-person/611572/" }] },
     { en: "Is learning better guided by critical reasoning or by traditional authority?", zh: "学习更应由批判性思考，还是由传统权威来引导？", resources: [{ title: "Why Individualism Fails to Create Individuals", source: "The Hedgehog Review", url: "https://hedgehogreview.com/web-features/thr/posts/why-individualism-fails-to-create-individuals" }] },
     { en: "What kind of person do you hope your university will shape you into?", zh: "你希望大学把你塑造成怎样的人？", resources: [{ title: "Why Harvard Decided to Challenge Donald Trump", source: "The New Yorker", url: "https://www.newyorker.com/news/the-lede/why-harvard-decided-to-challenge-donald-trump" }, { title: "First They Came for Columbia", source: "The Crimson", url: "https://www.thecrimson.com/article/2025/3/14/enos-levitsky-harvard-columbia-trump/" }] },
   ],
   [
     { en: "What do you know about DeepSeek?", zh: "你对 DeepSeek 了解多少？", resources: [{ title: "The Real Reason the Tech Bros Fear DeepSeek", source: "The Guardian", url: "https://www.theguardian.com/commentisfree/2025/feb/02/deepseek-ai-veil-of-mystique-tech-bros-fear" }] },
-    { en: "When does technological invention become a problem rather than progress? Is innovation always a force for good?", zh: "技术发明何时不再代表进步？创新总是向善的吗？", resources: [{ title: "Gulliver's Travels", source: "Jonathan Swift" }, { title: "What Is Up with Car Door Handles These Days?", source: "The Guardian", url: "https://www.theguardian.com/commentisfree/2025/apr/05/tech-car-driving-government" }] },
+    { en: "When does technological invention become a problem rather than progress? Is innovation always a force for good?", zh: "技术发明何时不再代表进步？创新总是向善的吗？", resources: [{ title: "Gulliver's Travels", source: "Jonathan Swift", url: "https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels", referenceOnly: true }, { title: "What Is Up with Car Door Handles These Days?", source: "The Guardian", url: "https://www.theguardian.com/commentisfree/2025/apr/05/tech-car-driving-government" }] },
     { en: "How can we adapt to the age of AI?", zh: "在人工智能时代，我们如何自处？", resources: [{ title: "A.I. Killed the Math Brain", source: "The Straits Times", url: "https://www.straitstimes.com/opinion/ai-killed-the-maths-brain" }, { title: "Don't Throw Your Dictionary Away", source: "The New York Times", url: "https://www.nytimes.com/2025/07/20/opinion/dictionary-ai-spelling-writing.html" }] },
   ],
   [
-    { en: "Which film or book about family bonds has stayed with you most?", zh: "哪一部关于亲情或家庭纽带的电影、书籍最让你难忘？", resources: [{ title: "Modern Family", source: "TV series" }] },
+    { en: "Which film or book about family bonds has stayed with you most?", zh: "哪一部关于亲情或家庭纽带的电影、书籍最让你难忘？", resources: [{ title: "Modern Family", source: "TV series", url: "https://abc.com/show/d72316e9-c889-494b-bb3c-a48266fb326d", referenceOnly: true }] },
     { en: "Have you ever seen or experienced the pressures of being a parentified child?", zh: "你是否见过或经历过“被迫早熟的孩子”所承受的压力？", resources: [{ title: "The Parentified Child", source: "Aeon", url: "https://aeon.co/essays/how-can-adults-undo-the-harm-of-being-parentified-as-children" }] },
     { en: "How can families nurture empathy instead of bullying?", zh: "家庭如何培养同理心，而不是助长霸凌？", resources: [{ title: "How Not to Raise a Bully: The Early Roots of Empathy", source: "TIME", url: "https://time.com/archive/6934307/how-not-to-raise-a-bully-the-early-roots-of-empathy/" }] },
   ],
   [
     { en: "What are your thoughts on gender stereotypes?", zh: "你如何看待性别刻板印象？", resources: [{ title: "JD Vance Isn't the First Man to Resent Cat Ladies — They've Always Been Politicized", source: "HuffPost", url: "https://www.huffpost.com/entry/jd-vance-cat-lady-symbol-meaning_l_66a7f022e4b07ad170d02010" }] },
     { en: "Can stereotypes ever be helpful?", zh: "刻板印象可能有益吗？", resources: [{ title: "Can Stereotypes Ever Be Good?", source: "TED Talk", url: "https://www.youtube.com/watch?v=aFXmyNUaXFo" }] },
-    { en: "How can we respond when others stereotype us?", zh: "当他人用刻板印象看待我们时，我们该如何回应？", resources: [{ title: "The Power of Diversity Within Yourself", source: "TED Talk", url: "https://www.youtube.com/watch?v=ovKqmRyOGcg" }, { title: "Why We Have Too Few Women Leaders?", source: "TED Talk", url: "https://www.youtube.com/watch?v=18uDutylDa4" }] },
+    { en: "How can we respond when others stereotype us?", zh: "当他人用刻板印象看待我们时，我们该如何回应？", resources: [{ title: "The Power of Diversity Within Yourself", source: "TED Talk", url: "https://www.youtube.com/watch?v=ovKqmRyOGcg" }, { title: "Why We Have Too Few Women Leaders?", source: "TED Talk", url: "https://www.ted.com/talks/sheryl_sandberg_why_we_have_too_few_women_leaders" }] },
   ],
   [
     { en: "What does a healthy relationship look like?", zh: "健康的亲密关系是什么样的？", resources: [{ title: "Love Is a Joint Project", source: "Aeon", url: "https://aeon.co/essays/simone-de-beauvoirs-authentic-love-is-a-project-of-equals" }] },
     { en: "What are the signs of an unhealthy relationship?", zh: "不健康的亲密关系有哪些信号？", resources: [{ title: "The Difference Between Healthy and Unhealthy Love", source: "YouTube", url: "https://www.youtube.com/watch?v=ON4iy8hq2hM" }, { title: "Turn Off the Gaslight", source: "Aeon", url: "https://aeon.co/essays/what-gaslighting-does-in-exploiting-trust-therapy-can-repair" }] },
-    { en: "What is your favorite film about love, and why?", zh: "你最喜欢哪部关于爱的电影？为什么？", resources: [{ title: "Love Actually", source: "Film" }] },
+    { en: "What is your favorite film about love, and why?", zh: "你最喜欢哪部关于爱的电影？为什么？", resources: [{ title: "Love Actually", source: "Film", url: "https://www.universalpicturesathome.com/movies/love-actually", referenceOnly: true }] },
   ],
   [
     { en: "Task One: Book Sharing", zh: "任务一：好书分享", resources: [
-      { title: "Essays", source: "Francis Bacon · 1888 · New York City: WL Allison", referenceOnly: true },
-      { title: "Ten Novels and Their Authors", source: "W. Somerset Maugham · 2020 · New York City: Random House", referenceOnly: true },
-      { title: "《不被大风吹倒》", source: "莫言 · 2024 · 北京：北京日报出版社", referenceOnly: true },
+      { title: "Essays", source: "Francis Bacon · 1888 · New York City: WL Allison", url: "https://en.wikisource.org/wiki/The_Essays_of_Francis_Bacon", referenceOnly: true },
+      { title: "Ten Novels and Their Authors", source: "W. Somerset Maugham · 2020 · New York City: Random House", url: "https://www.penguin.co.uk/books/355512/ten-novels-and-their-authors-by-w-somerset-maugham/9781409058427", referenceOnly: true },
+      { title: "《不被大风吹倒》", source: "莫言 · 2024 · 北京：北京日报出版社", url: "https://e.dangdang.com/touch/products/1901382992.html", referenceOnly: true },
     ] },
     { en: "Task Two: Introducing Benjamin Franklin and W. Somerset Maugham", zh: "任务二：介绍本杰明·富兰克林与威廉·萨默塞特·毛姆", resources: [
-      { title: "Poor Richard's Almanack ·《穷理查智慧书》", source: "Benjamin Franklin · 2020 · 王正林、王权译 · 北京：中国青年出版社", referenceOnly: true },
-      { title: "Ten Novels and Their Authors", source: "W. Somerset Maugham · 2020 · New York City: Random House", referenceOnly: true },
-      { title: "《美国文学选读》", source: "陶洁 · 2011 · 北京：高等教育出版社 · pp. 1–9", referenceOnly: true },
+      { title: "Poor Richard's Almanack ·《穷理查智慧书》", source: "Benjamin Franklin · 2020 · 王正林、王权译 · 北京：中国青年出版社", url: "https://spacelib.njxzc.edu.cn/space/searchDetailLocal/m791d7cc5f404b670f7e09cfdab83053e", referenceOnly: true },
+      { title: "Ten Novels and Their Authors", source: "W. Somerset Maugham · 2020 · New York City: Random House", url: "https://www.penguin.co.uk/books/355512/ten-novels-and-their-authors-by-w-somerset-maugham/9781409058427", referenceOnly: true },
+      { title: "《美国文学选读》", source: "陶洁 · 2011 · 北京：高等教育出版社 · pp. 1–9", url: "https://xuanshu.hep.com.cn/front/h5Mobile/bookDetails?bookId=59cda0aaba9eb884cf81b85c", referenceOnly: true },
     ] },
     { en: "Task Three: How to Avoid Being a Shallow Reader?", zh: "任务三：如何应对数字阅读与碎片化信息，避免浅阅读？", resources: [
       { title: "Just Read the Book Already", source: "Laura Miller · Slate · 2018", url: "https://slate.com/culture/2018/08/reader-come-home-by-maryanne-wolf-reviewed.html" },
@@ -734,8 +734,8 @@ const inquirySets: InquiryPrompt[][] = [
       { title: "Tokyo Became a Megacity by Reinventing Itself", source: "N. Shea · 2019 · National Geographic", url: "https://www.nationalgeographic.com/magazine/article/how-tokyo-japan-became-megacity-by-rebuilding-after-earthquake-war" },
     ] },
     { en: "Task Three: Women, Nature, and Ecofeminism", zh: "任务三：讨论女性与自然／生态女性主义", resources: [
-      { title: "Tess of the D'Urbervilles", source: "Thomas Hardy · 2008 · Oxford University Press", referenceOnly: true },
-      { title: "Sister Carrie", source: "Theodore Dreiser · 1994 · London: Penguin Classics", referenceOnly: true },
+      { title: "Tess of the D'Urbervilles", source: "Thomas Hardy · 2008 · Oxford University Press", url: "https://standardebooks.org/ebooks/thomas-hardy/tess-of-the-durbervilles", referenceOnly: true },
+      { title: "Sister Carrie", source: "Theodore Dreiser · 1994 · London: Penguin Classics", url: "https://www.penguinrandomhouse.com/books/321032/sister-carrie-by-theodore-dreiser/9780140188288/", referenceOnly: true },
     ] },
   ],
   [
@@ -744,15 +744,15 @@ const inquirySets: InquiryPrompt[][] = [
       { title: "Is the fox-eye makeup trend racially insensitive? Here’s what Asian cosmetic experts had to say", source: "Jenna Ryu · USA Today · Aug. 19, 2020" },
     ] },
     { en: "Task Two: Food and Culture — Patriarchy", zh: "任务二：食物与文化——父权制", resources: [
-      { title: "The Vegetarian: A Novel", source: "Han Kang · 2016 · London: Hogarth", referenceOnly: true },
+      { title: "The Vegetarian: A Novel", source: "Han Kang · 2016 · London: Hogarth", url: "https://www.penguinrandomhouse.com/books/250333/the-vegetarian-by-han-kang/", referenceOnly: true },
       { title: "This year’s Nobel-winning writer shows the dark power of dictatorship", source: "Jake Kerridge · 2024 · The Telegraph", url: "https://www.telegraph.co.uk/books/what-to-read/nobel-prize-han-kang-reveals-dark-power-dictatorship-korea/" },
-      { title: "Willed Arboreality: Feminist Worldmaking in Han Kang's The Vegetarian", source: "R. Casey · 2021 · Critique: Studies in Contemporary Fiction, 62(3), 347–360", referenceOnly: true },
-      { title: "Eating and Suffering in Han Kang's The Vegetarian", source: "Won-Chung Kim · 2019 · CLC Web: Comparative Literature and Culture, 21(5), 1–10", referenceOnly: true },
+      { title: "Willed Arboreality: Feminist Worldmaking in Han Kang's The Vegetarian", source: "R. Casey · 2021 · Critique: Studies in Contemporary Fiction, 62(3), 347–360", url: "https://doi.org/10.1080/00111619.2020.1841725", referenceOnly: true },
+      { title: "Eating and Suffering in Han Kang's The Vegetarian", source: "Won-Chung Kim · 2019 · CLC Web: Comparative Literature and Culture, 21(5), 1–10", url: "https://docs.lib.purdue.edu/clcweb/vol21/iss5/9/", referenceOnly: true },
     ] },
     { en: "Task Three: Food and Culture — Colonization and Appropriation", zh: "任务三：食物与文化——殖民与文化挪用", resources: [
-      { title: "Reviews: Food Fears; Worlds of Food; Coping with Distances; Contentious Geographies", source: "R. Slocum, A. A. Lehtinen & K. Schlosser · 2009 · pp. 250–254", referenceOnly: true },
-      { title: "‘Let's Eat Chinese!’: Reflections on Cultural Food Colonialism", source: "L. Heldke · 2001 · Gastronomica, 1(2), 76–79", referenceOnly: true },
-      { title: "Orientalism by Edward Said (1978)", source: "Edward W. Said · 1978 · Routledge" },
+      { title: "Reviews: Food Fears; Worlds of Food; Coping with Distances; Contentious Geographies", source: "R. Slocum, A. A. Lehtinen & K. Schlosser · 2009 · pp. 250–254", url: "https://doi.org/10.1068/a4101rvw", referenceOnly: true },
+      { title: "‘Let's Eat Chinese!’: Reflections on Cultural Food Colonialism", source: "L. Heldke · 2001 · Gastronomica, 1(2), 76–79", url: "https://doi.org/10.1525/gfc.2001.1.2.76", referenceOnly: true },
+      { title: "Orientalism by Edward Said (1978)", source: "Edward W. Said · 1978 · Routledge", url: "https://www.penguin.co.uk/books/57454/orientalism-by-edward-w-said/9780141187426" },
     ] },
   ],
   [
@@ -774,18 +774,18 @@ const inquirySets: InquiryPrompt[][] = [
   ],
   [
     { en: "Task One: Reading Mark Twain and Nature", zh: "任务一：阅读马克·吐温与自然", resources: [
-      { title: "The Adventures of Tom Sawyer", source: "Mark Twain · 1876 · Chicago: The American Publishing Co.", referenceOnly: true },
-      { title: "The Adventures of Huckleberry Finn", source: "Mark Twain · 2005 · San Diego: ICON Group International, Inc.", referenceOnly: true },
+      { title: "The Adventures of Tom Sawyer", source: "Mark Twain · 1876 · Chicago: The American Publishing Co.", url: "https://standardebooks.org/ebooks/mark-twain/the-adventures-of-tom-sawyer", referenceOnly: true },
+      { title: "The Adventures of Huckleberry Finn", source: "Mark Twain · 2005 · San Diego: ICON Group International, Inc.", url: "https://standardebooks.org/ebooks/mark-twain/the-adventures-of-huckleberry-finn", referenceOnly: true },
     ] },
     { en: "Task Two: Mark Twain, China, and Chinese Immigrants in American History", zh: "任务二：介绍马克·吐温、吐温与中国，或华人移民对美国历史的贡献", resources: [
-      { title: "Mark Twain in China", source: "S. Lai-Henderson · 2015 · Los Angeles: Stanford University Press", referenceOnly: true },
+      { title: "Mark Twain in China", source: "S. Lai-Henderson · 2015 · Stanford University Press", url: "https://www.jstor.org/stable/j.ctvqsdkmg", referenceOnly: true },
       { title: "3 Reasons Why Chinese Workers Were the MVP’s on the Transcontinental Railroad", source: "Jeffrey Bolognese · SASEprints · May 20, 2016", url: "https://medium.com/saseprints/3-reasons-why-chinese-workers-were-the-mvps-on-the-transcontinental-railroad-6fba195f7ea1" },
       { title: "Why Trump Is Charging a $100,000 Fee for H-1B Visas", source: "Andrew Kreighbaum · Bloomberg Law · September 22, 2025", url: "https://news.bloomberglaw.com/immigration/why-trump-is-charging-a-100-000-fee-for-h-1b-visas-quicktake" },
     ] },
     { en: "Task Three: The Relationship Between Nature and Humans in the Modern Age", zh: "任务三：现代社会中自然与人的关系", resources: [
-      { title: "Silent Spring", source: "Rachel Carson · 1962 · Boston: Houghton Mifflin Harcourt Company", referenceOnly: true },
-      { title: "Americans and the Land", source: "John Steinbeck · 1966 · Anthology contribution", referenceOnly: true },
-      { title: "Walden", source: "Henry David Thoreau · 1854 · Boston: Ticknor and Fields", referenceOnly: true },
+      { title: "Silent Spring", source: "Rachel Carson · 1962 · Boston: Houghton Mifflin Harcourt Company", url: "https://www.rachelcarson.org/silent-spring", referenceOnly: true },
+      { title: "Americans and the Land", source: "John Steinbeck · 1966 · Anthology contribution", url: "https://www.penguinrandomhouse.com/books/286582/america-and-americans-and-selected-nonfiction-by-john-steinbeck/", referenceOnly: true },
+      { title: "Walden", source: "Henry David Thoreau · 1854 · Boston: Ticknor and Fields", url: "https://standardebooks.org/ebooks/henry-david-thoreau/walden", referenceOnly: true },
       { title: "China: The reluctant climate leader", source: "Louise Osborne & Yuchen Li · DW · November 17, 2025", url: "https://www.dw.com/en/china-the-reluctant-climate-leader/a-74775403" },
     ] },
   ],
@@ -1043,6 +1043,7 @@ function InquireLab({ onNavigate, onHome }: { onNavigate: (view: View) => void; 
   }, [readingTarget]);
   const isCommencementStyle = isTaylorArticle || isCommencementArticle || Boolean(selectedFeatureArticle);
   const isArchiveOverview = Boolean(selectedMorePeriod && !selectedFeatureArticle);
+  const publicationSource = selectedMoreArticleUrl ?? selectedResourceData?.url;
   const opensPublication = Boolean(selectedMorePeriod || (selectedResourceData && !selectedResourceData.referenceOnly && (isTaylorArticle || selectedFeatureArticle || isTaskTopic || !["YouTube", "TED Talk", "TV series", "Film"].includes(selectedResourceData.source))));
   const resourceImages: Record<string, string> = {
     "0-0-0": "https://assets.negentropylearning.com.cn/media/inquire-taylor.png", "0-0-1": "https://assets.negentropylearning.com.cn/media/inquire-clock.png", "0-1-0": "https://assets.negentropylearning.com.cn/media/inquire-individualism.png", "0-2-0": "https://assets.negentropylearning.com.cn/media/inquire-harvard.png", "0-2-1": "https://assets.negentropylearning.com.cn/media/inquire-columbia.png",
@@ -1076,18 +1077,27 @@ function InquireLab({ onNavigate, onHome }: { onNavigate: (view: View) => void; 
         const isWideBookCover = selected === 9 && ((questionIndex === 0 && index === 1) || (questionIndex === 1 && index > 0) || (questionIndex === 2 && (index === 1 || index === 3)));
         const isCurrentResource = selectedQuestion === questionIndex && selectedResource === index;
         const imageClass = `inquire-resource-image${isBookCover ? " is-book-cover" : ""}${isWideBookCover ? " is-wide-book-cover" : ""}`;
+        const label = `EXTERNAL ${String(index + 1).padStart(2, "0")}`;
+        const cardClass = `inquire-external-card${isCurrentResource ? " is-selected" : ""}`;
+        const cardContents = <>
+          {image ? <img className={imageClass} src={image} alt={isBookCover ? `Cover of ${resource.title}` : ""} loading="lazy" />
+            : <span className="inquire-resource-image is-placeholder" aria-hidden="true" />}
+          <span>{label}</span>
+          <strong>{resource.title}</strong>
+          <em>{resource.source}</em>
+        </>;
+        if (resource.referenceOnly) {
+          return <a key={resource.title} className={cardClass} href={resource.url} target="_blank" rel="noreferrer">
+            {cardContents}
+          </a>;
+        }
         return (
-          <button type="button" key={resource.title} className={`inquire-external-card${isCurrentResource ? " is-selected" : ""}`}
-            aria-pressed={isCurrentResource} onClick={() => {
-              setSelectedQuestion(questionIndex);
-              setSelectedResource(index);
-              setReadingTarget("inquire-publication");
-            }}>
-            {image ? <img className={imageClass} src={image} alt={isBookCover ? `Cover of ${resource.title}` : ""} loading="lazy" />
-              : <span className="inquire-resource-image is-placeholder" aria-hidden="true" />}
-            <span>EXTERNAL {String(index + 1).padStart(2, "0")}</span>
-            <strong>{resource.title}</strong>
-            <em>{resource.source}</em>
+          <button type="button" key={resource.title} className={cardClass} aria-pressed={isCurrentResource} onClick={() => {
+            setSelectedQuestion(questionIndex);
+            setSelectedResource(index);
+            setReadingTarget("inquire-publication");
+          }}>
+            {cardContents}
           </button>
         );
       })}
@@ -1174,7 +1184,7 @@ function InquireLab({ onNavigate, onHome }: { onNavigate: (view: View) => void; 
                 <p className="inquire-publication-byline">{taylorCommencementArticle.byline}</p>
                 <TaylorVocabularyArticleBody />
               </> : isCommencementArticle ? <>
-                <p className="eyebrow">EXTERNAL READING · THE ATLANTIC</p>
+                <p className="eyebrow">EXTERNAL READING · THE ATLANTIC · EXCERPT</p>
                 <h1><a href={selectedResourceData?.url} target="_blank" rel="noreferrer">{commencementArticle.title}</a></h1>
                 <p className="inquire-publication-byline">{commencementArticle.byline}</p>
                 <p className="inquire-publication-dek">{commencementArticle.dek}</p>
@@ -1193,9 +1203,11 @@ function InquireLab({ onNavigate, onHome }: { onNavigate: (view: View) => void; 
               </> : selectedFeatureArticle ? <>
                 {selectedMorePeriodKey && <button type="button" className="inquire-more-back" onClick={() => openMoreArchive(selectedMorePeriodKey)}>← {selectedMorePeriodKey}</button>}
                 <p className="eyebrow">{selectedFeatureArticle.eyebrow}</p>
-                <h1>{selectedJanuaryArticle && !selectedMoreArticleUrl ? selectedFeatureArticle.title : <a href={selectedMoreArticleUrl ?? selectedResourceData?.url} target="_blank" rel="noreferrer">{selectedFeatureArticle.title}</a>}</h1>
-                <p className="inquire-publication-byline">{selectedFeatureArticle.byline}</p>
-                {selectedJanuaryArticle ? <JanuaryExternalArticleBody key={selectedJanuaryArticle.key} article={selectedJanuaryArticle} /> : selectedFeatureArticle === h1bVisaArticle ? <H1BVisaArticleBody article={selectedFeatureArticle} /> : selectedFeatureArticle === chinaClimateLeaderArticle ? <ChinaClimateVocabularyArticleBody /> : selectedFeatureArticle === foxEyeArticle ? <FoxEyeVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === caseAgainstTravelArticle ? <CaseAgainstTravelVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === hanKangArticle ? <HanKangVocabularyArticleBody paragraphs={[selectedFeatureArticle.dek, ...selectedFeatureArticle.paragraphs]} /> : selectedFeatureArticle === orientalismArticle ? <OrientalismVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === livingCityArticle ? <LivingCityArticleBody article={selectedFeatureArticle} /> : selectedFeatureArticle === loveJointArticle ? <LoveJointVocabularyArticleBody /> : selectedFeatureArticle === healthyUnhealthyLoveArticle ? <HealthyLoveVocabularyArticleBody /> : selectedFeatureArticle === gaslightArticle ? <GaslightVocabularyArticleBody /> : selectedFeatureArticle === catLadiesArticle ? <CatLadiesVocabularyArticleBody /> : selectedFeatureArticle === stereotypesArticle ? <StereotypesVocabularyArticleBody /> : selectedFeatureArticle === diversityArticle ? <DiversityVocabularyArticleBody /> : selectedFeatureArticle === womenLeadersArticle ? <WomenLeadersVocabularyArticleBody /> : selectedFeatureArticle === raiseABullyArticle ? <RaiseABullyVocabularyArticleBody /> : selectedFeatureArticle === parentifiedChildArticle ? <>{selectedFeatureArticle.dek && <p className="inquire-publication-dek">{selectedFeatureArticle.dek}</p>}<ParentifiedChildVocabularyArticleBody /></> : selectedFeatureArticle === dictionaryArticle ? <DictionaryVocabularyArticleBody /> : selectedFeatureArticle === aiMathArticle ? <AiMathVocabularyArticleBody /> : selectedFeatureArticle === carHandlesArticle ? <>{selectedFeatureArticle.dek && <p className="inquire-publication-dek">{selectedFeatureArticle.dek}</p>}<CarHandlesVocabularyArticleBody /></> : selectedFeatureArticle === deepSeekArticle ? <DeepSeekVocabularyArticleBody /> : selectedFeatureArticle === columbiaArticle ? <ColumbiaVocabularyArticleBody /> : selectedFeatureArticle === harvardArticle ? <HarvardVocabularyArticleBody dek={selectedFeatureArticle.dek} /> : <>{selectedFeatureArticle.dek && <p className="inquire-publication-dek">{selectedFeatureArticle.dek}</p>}{selectedFeatureArticle === individualismArticle ? <CrawfordVocabularyArticleBody /> : selectedFeatureArticle === slateArticle ? <SlateVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === readingIsAViceArticle ? <ViceVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === liZiqiArticle ? <LiZiqiVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === tokyoArticle ? <TokyoVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} sectionHeadings={selectedFeatureArticle.sectionHeadings} /> : <div className="inquire-publication-body">{selectedFeatureArticle.paragraphs.map((paragraph, paragraphIndex) => selectedFeatureArticle.sectionHeadings?.includes(paragraph)
+                {selectedFeatureArticle !== catLadiesArticle && <>
+                  <h1>{publicationSource ? <a href={publicationSource} target="_blank" rel="noreferrer">{selectedFeatureArticle.title}</a> : selectedFeatureArticle.title}</h1>
+                  <p className="inquire-publication-byline">{selectedFeatureArticle.byline}</p>
+                </>}
+                {selectedJanuaryArticle ? <JanuaryExternalArticleBody key={selectedJanuaryArticle.key} article={selectedJanuaryArticle} /> : selectedFeatureArticle === h1bVisaArticle ? <H1BVisaArticleBody article={selectedFeatureArticle} /> : selectedFeatureArticle === chinaClimateLeaderArticle ? <ChinaClimateVocabularyArticleBody /> : selectedFeatureArticle === foxEyeArticle ? <FoxEyeVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === caseAgainstTravelArticle ? <CaseAgainstTravelVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === hanKangArticle ? <HanKangVocabularyArticleBody paragraphs={[selectedFeatureArticle.dek, ...selectedFeatureArticle.paragraphs]} /> : selectedFeatureArticle === orientalismArticle ? <OrientalismVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === livingCityArticle ? <LivingCityArticleBody article={selectedFeatureArticle} /> : selectedFeatureArticle === loveJointArticle ? <LoveJointVocabularyArticleBody /> : selectedFeatureArticle === healthyUnhealthyLoveArticle ? <HealthyLoveVocabularyArticleBody /> : selectedFeatureArticle === gaslightArticle ? <GaslightVocabularyArticleBody /> : selectedFeatureArticle === catLadiesArticle ? <CatLadiesVocabularyArticleBody sourceUrl={publicationSource} /> : selectedFeatureArticle === stereotypesArticle ? <StereotypesVocabularyArticleBody /> : selectedFeatureArticle === diversityArticle ? <DiversityVocabularyArticleBody /> : selectedFeatureArticle === womenLeadersArticle ? <WomenLeadersVocabularyArticleBody /> : selectedFeatureArticle === raiseABullyArticle ? <RaiseABullyVocabularyArticleBody /> : selectedFeatureArticle === parentifiedChildArticle ? <>{selectedFeatureArticle.dek && <p className="inquire-publication-dek">{selectedFeatureArticle.dek}</p>}<ParentifiedChildVocabularyArticleBody /></> : selectedFeatureArticle === dictionaryArticle ? <DictionaryVocabularyArticleBody /> : selectedFeatureArticle === aiMathArticle ? <AiMathVocabularyArticleBody /> : selectedFeatureArticle === carHandlesArticle ? <>{selectedFeatureArticle.dek && <p className="inquire-publication-dek">{selectedFeatureArticle.dek}</p>}<CarHandlesVocabularyArticleBody /></> : selectedFeatureArticle === deepSeekArticle ? <DeepSeekVocabularyArticleBody /> : selectedFeatureArticle === columbiaArticle ? <ColumbiaVocabularyArticleBody /> : selectedFeatureArticle === harvardArticle ? <HarvardVocabularyArticleBody dek={selectedFeatureArticle.dek} /> : <>{selectedFeatureArticle.dek && <p className="inquire-publication-dek">{selectedFeatureArticle.dek}</p>}{selectedFeatureArticle === individualismArticle ? <CrawfordVocabularyArticleBody /> : selectedFeatureArticle === slateArticle ? <SlateVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === readingIsAViceArticle ? <ViceVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === liZiqiArticle ? <LiZiqiVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === tokyoArticle ? <TokyoVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} sectionHeadings={selectedFeatureArticle.sectionHeadings} /> : <div className="inquire-publication-body">{selectedFeatureArticle.paragraphs.map((paragraph, paragraphIndex) => selectedFeatureArticle.sectionHeadings?.includes(paragraph)
                   ? <Fragment key={paragraphIndex}><h2 className="inquire-publication-section-title">{paragraph}</h2>{selectedFeatureArticle.paragraphTranslations?.[paragraphIndex] && <details className="supplementary-translation"><summary aria-label="展开或收起本段中文翻译" title="点击 ☞ 查看本段中文翻译"><span aria-hidden="true">☞</span></summary><p lang="zh-CN">{selectedFeatureArticle.paragraphTranslations[paragraphIndex]}</p></details>}</Fragment>
                   : <Fragment key={paragraphIndex}><p className={selectedFeatureArticle.quoteParagraphIndexes?.includes(paragraphIndex) ? "inquire-publication-quote" : undefined}>{paragraph}</p>{selectedFeatureArticle.paragraphTranslations?.[paragraphIndex] && <details className="supplementary-translation"><summary aria-label="展开或收起本段中文翻译" title="点击 ☞ 查看本段中文翻译"><span aria-hidden="true">☞</span></summary><p lang="zh-CN">{selectedFeatureArticle.paragraphTranslations[paragraphIndex]}</p></details>}</Fragment>)}</div>}</>}
               </> : <>

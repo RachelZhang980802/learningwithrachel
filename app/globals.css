@@ -5661,6 +5661,8 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--red); outline-o
 @media(max-width:820px){.inquire-publication.is-commencement-style .inquire-publication-body{width:100%;max-width:1100px}.inquire-publication.is-commencement-style .inquire-publication-body p{max-width:680px}.taylor-vocabulary-note{padding:21px 22px 19px}}
 @media(max-width:650px){.inquire-publication.is-commencement-style .inquire-publication-body p{max-width:100%}.taylor-vocabulary-note{padding:19px 20px}.taylor-vocabulary-note-heading strong{font-size:18px}.taylor-vocabulary-note-definition{font-size:14px}.taylor-vocabulary-note-translation{font-size:11px}}
 .inquire-publication.is-commencement-style .inquire-publication-body:has(> .inquire-publication-dek){margin-top:34px}
+.inquire-publication.is-commencement-style .inquire-publication-body.has-vocabulary-heading{margin-top:0}
+.inquire-publication.is-commencement-style .inquire-vocabulary-heading .inquire-publication-byline{margin:19px 0 36px}
 .inquire-publication.is-commencement-style .inquire-publication-body>.inquire-publication-dek{margin:0 0 48px;max-width:720px}
 .inquire-publication.is-commencement-style .inquire-publication-body>.women-leaders-vocabulary-context{max-width:880px;margin:24px 0;padding:14px 18px 15px;border-left:2px solid rgba(142,72,45,.5);background:rgba(255,250,225,.58);color:#5d574e;font-size:.76em;line-height:1.65}
 .inquire-publication.is-commencement-style .women-leaders-vocabulary-context::before{content:"VOCABULARY IN CONTEXT · 词汇应用";display:block;margin-bottom:6px;color:#8f4432;font:700 9px/1.4 Arial,sans-serif;letter-spacing:.14em}
@@ -6231,6 +6233,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--red); outline-o
   background:rgba(255,252,245,.74);
   overflow-wrap:anywhere;
 }
+.inquire-materials>a.inquire-external-card{text-decoration:none}
 .inquire-materials>.inquire-external-card:hover,
 .inquire-materials>.inquire-external-card.is-selected{border-color:#ab685f;background:#f8eee7}
 .inquire-materials>.inquire-external-card:focus-visible{outline:2px solid #741e1b;outline-offset:2px}

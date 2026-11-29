@@ -14,8 +14,7 @@ import { ViceExercises } from "./ViceExercises";
 
 import { SlateExercises } from "./SlateExercises";
 
-import { Fragment, useState, type MouseEvent, type ReactNode } from "react";
-import type { VocabularyNoteTerm } from "./BrooksVocabularyNotes";
+import { VocabularyArticleBody, type VocabularyNoteTerm } from "./BrooksVocabularyNotes";
 import { caseAgainstTravelTranslations, foxEyeTranslations, hanKangTranslations, liZiqiTranslations, orientalismTranslations, slateTranslations, tokyoTranslations, viceTranslations } from "./SupplementaryTranslations";
 
 const slateTerms: VocabularyNoteTerm[] = [
@@ -38,10 +37,10 @@ const slateTerms: VocabularyNoteTerm[] = [
   { key: "cacophonous", pattern: "cacophonous", label: "cacophonous", pos: "adj.", ipa: "/kəˈkɑːfənəs/", definition: "(Formal) Consisting of a mixture of loud, unpleasant sounds.", zh: "刺耳的；不和谐的" },
   { key: "indiscriminate", pattern: "indiscriminate(?:ly)?", label: "indiscriminate", pos: "adj.", ipa: "/ˌɪndɪˈskrɪmɪnət/", definition: "Acting without careful judgment.", zh: "不加区分的；不加选择的" },
   { key: "ad_hoc", pattern: "ad\\s+hoc", label: "ad hoc", pos: "adj.", ipa: "/ˌæd ˈhɑːk/", definition: "(From Latin) Arranged or happening when necessary and not planned in advance.", zh: "临时的；特别安排的" },
-  { key: "groove", pattern: "get\\s+(?:her|your)\\s+groove\\s+back", label: "get your groove back", pos: "phr.", ipa: "", definition: "To start to be happy, confident, or successful again after a difficult period.", zh: "找回节奏；重拾步调" },
+  { key: "groove", pattern: "get\\s+(?:her|your)\\s+groove\\s+back", label: "get your groove back", pos: "phr.", ipa: "/ɡɛt jɔr ɡruv bæk/", definition: "To start to be happy, confident, or successful again after a difficult period.", zh: "找回节奏；重拾步调" },
   { key: "apocalyptic", pattern: "apocalyptic", label: "apocalyptic", pos: "adj.", ipa: "/əˌpɑːkəˈlɪptɪk/", definition: "Like the end of the world.", zh: "像世界末日的；灾难性的" },
   { key: "nicoise", pattern: "niçoise", label: "niçoise", pos: "n.", ipa: "/niːˈswɑːz/", definition: "A traditional salad from Nice, usually prepared with tomatoes, olives, garlic, and anchovies.", zh: "尼斯沙拉" },
-  { key: "garbage_in", pattern: "garbage\\s+in,\\s*garbage\\s+out", label: "garbage in, garbage out", pos: "idiom", ipa: "", definition: "Used to express the idea that wrong or poor-quality input produces wrong or poor-quality output.", zh: "垃圾进，垃圾出" }
+  { key: "garbage_in", pattern: "garbage\\s+in,\\s*garbage\\s+out", label: "garbage in, garbage out", pos: "idiom", ipa: "/ˈɡɑrbɪdʒ ɪn ˈɡɑrbɪdʒ aʊt/", definition: "Used to express the idea that wrong or poor-quality input produces wrong or poor-quality output.", zh: "垃圾进，垃圾出" }
 ];
 
 const viceTerms: VocabularyNoteTerm[] = [
@@ -73,70 +72,6 @@ const viceTerms: VocabularyNoteTerm[] = [
   { key: "extinct", pattern: "extinct", label: "extinct", pos: "adj.", ipa: "/ɪkˈstɪŋkt/", definition: "No longer existing.", zh: "不再存在的；已灭绝的" }
 ];
 
-function ArticleWithVocabularyNotes({ paragraphs, terms, idPrefix, sectionHeadings = [], paragraphTranslations = [] }: { paragraphs: readonly string[]; terms: readonly VocabularyNoteTerm[]; idPrefix: string; sectionHeadings?: readonly string[]; paragraphTranslations?: readonly string[] }) {
-  const [openNote, setOpenNote] = useState<{ id: string; term: VocabularyNoteTerm; left: number; top: number } | null>(null);
-  const seen = new Set<string>();
-  const pattern = new RegExp(terms.map((term) => `(?<${term.key}>\\b(?:${term.pattern})\\b)`).join("|"), "gi");
-
-  function toggleNote(event: MouseEvent<HTMLButtonElement>, id: string, term: VocabularyNoteTerm) {
-    if (openNote?.id === id) return setOpenNote(null);
-    const button = event.currentTarget;
-    const body = button.closest(".inquire-publication-body");
-    if (!body) return;
-    const wordRect = button.getBoundingClientRect();
-    const bodyRect = body.getBoundingClientRect();
-    const walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT);
-    const range = document.createRange();
-    let rightmost = wordRect.right;
-    let node: Node | null;
-    while ((node = walker.nextNode())) {
-      if (node.parentElement?.closest(".taylor-vocabulary-note")) continue;
-      range.selectNodeContents(node);
-      for (const rect of Array.from(range.getClientRects())) rightmost = Math.max(rightmost, rect.right);
-    }
-    setOpenNote({ id, term, left: rightmost - bodyRect.left + 18, top: wordRect.top - bodyRect.top - 2 });
-  }
-
-  return <div className="inquire-publication-body">{paragraphs.map((paragraph, paragraphIndex) => {
-    const nodes: ReactNode[] = [];
-    let cursor = 0;
-    for (const match of paragraph.matchAll(pattern)) {
-      const start = match.index ?? 0;
-      const key = Object.keys(match.groups ?? {}).find((name) => match.groups?.[name] !== undefined);
-      const term = terms.find((item) => item.key === key);
-      if (!term || start < cursor) continue;
-      if (start > cursor) nodes.push(paragraph.slice(cursor, start));
-      const surface = match[0];
-      if (seen.has(term.key)) nodes.push(surface);
-      else {
-        seen.add(term.key);
-        const id = `${idPrefix}-${paragraphIndex}-${start}`;
-        nodes.push(<span className="taylor-vocabulary-anchor" key={id}><button type="button" className="taylor-vocabulary-highlight" aria-label={`Show vocabulary note for ${term.label}`} aria-expanded={openNote?.id === id} aria-controls={openNote?.id === id ? id : undefined} onClick={(event) => toggleNote(event, id, term)}>{surface}</button></span>);
-      }
-      cursor = start + surface.length;
-    }
-    if (cursor < paragraph.length) nodes.push(paragraph.slice(cursor));
-    const content = nodes.map((node, index) => typeof node === "string" ? <Fragment key={index}>{node}</Fragment> : node);
-    const translatedText = paragraphTranslations[paragraphIndex];
-    return <Fragment key={paragraphIndex}>
-      {sectionHeadings.includes(paragraph)
-        ? <h2 className="inquire-publication-section-title">{content}</h2>
-        : <p>{content}</p>}
-      {translatedText && <details className="supplementary-translation">
-        <summary aria-label="展开或收起本段中文翻译" title="点击 ☞ 查看本段中文翻译"><span aria-hidden="true">☞</span></summary>
-        <p lang="zh-CN">{translatedText}</p>
-      </details>}
-    </Fragment>;
-  })}{openNote && <span className="taylor-vocabulary-note" id={openNote.id} role="group" aria-label={`Vocabulary note for ${openNote.term.label}`} style={{ left: openNote.left, top: openNote.top, width: 286 }}>
-    <span className="taylor-vocabulary-note-tape" aria-hidden="true" />
-    <span className="taylor-vocabulary-note-heading"><strong>{openNote.term.label}</strong><span className="taylor-vocabulary-note-pos">{openNote.term.pos}</span>{openNote.term.ipa && <span>{openNote.term.ipa}</span>}</span>
-    <button type="button" className="taylor-vocabulary-note-close" aria-label={`Close definition for ${openNote.term.label}`} onClick={() => setOpenNote(null)}>×</button>
-    <span className="taylor-vocabulary-note-definition">{openNote.term.definition}</span>
-    <span className="taylor-vocabulary-note-translation">{openNote.term.zh}</span>
-  </span>}</div>;
-}
-
-
 const liZiqiTerms: VocabularyNoteTerm[] = [
   { key: "pastoral", pattern: "pastoral", label: "pastoral", pos: "adj.", ipa: "/ˈpæstərəl/", definition: "Showing country life or the countryside, especially in a romantic way.", zh: "田园的；乡村生活的；村野风情的" },
   { key: "idyllic", pattern: "idyllic", label: "idyllic", pos: "adj.", ipa: "/ɪˈdɪlɪk/", definition: "Extremely pleasant, simple, and peaceful, without difficulties or dangers.", zh: "安恬的；田园诗般的；质朴宜人的" },
@@ -149,7 +84,7 @@ const liZiqiTerms: VocabularyNoteTerm[] = [
   { key: "pulp", pattern: "pulp", label: "pulp", pos: "n.", ipa: "/pʌlp/", definition: "A soft wet substance made especially by pressing hard on something.", zh: "浆状物" },
   { key: "curdle", pattern: "curdl(?:e|es|ed|ing)", label: "curdle", pos: "v.", ipa: "/ˈkɜːrdəl/", definition: "To separate or cause something to separate into curds or lumps.", zh: "（使）结成凝乳；（使）凝结" },
   { key: "outtake", pattern: "outtakes?", label: "outtake", pos: "n.", ipa: "/ˈaʊtteɪk/", definition: "A piece of film that is not included in the final film, for example because it contains a mistake.", zh: "（电影的）不适用镜头；剪掉的镜头" },
-  { key: "period_drama", pattern: "period\\s+drama", label: "period drama", pos: "n.", ipa: "", definition: "A television or film production set in a period in the past.", zh: "古装剧；时代剧；历史剧" },
+  { key: "period_drama", pattern: "period\\s+drama", label: "period drama", pos: "n.", ipa: "/ˈpɪriəd ˌdrɑmə/", definition: "A television or film production set in a period in the past.", zh: "古装剧；时代剧；历史剧" },
   { key: "proprietor", pattern: "proprietors?", label: "proprietor", pos: "n.", ipa: "/prəˈpraɪətər/", definition: "The owner of a business, a hotel, etc.", zh: "业主；所有人" },
   { key: "thoroughgoing", pattern: "thoroughgoing", label: "thoroughgoing", pos: "adj.", ipa: "/ˌθɜːroʊˈɡoʊɪŋ/", definition: "Including every possible detail; very thorough or complete.", zh: "彻底的；全面的" },
   { key: "reside", pattern: "resid(?:e|es|ed|ing)", label: "reside", pos: "v.", ipa: "/rɪˈzaɪd/", definition: "To live in a particular place.", zh: "居住在；定居于" },
@@ -197,7 +132,7 @@ const tokyoTerms: VocabularyNoteTerm[] = [
 
 const orientalismTerms: VocabularyNoteTerm[] = [
   { key: "orientalism", pattern: "orientalism", label: "Orientalism", pos: "n.", ipa: "/ˌɔːriˈentəlɪzəm/", definition: "Scholarship or learning in Asian subjects or languages; a style or manner associated with Asia or Asians.", zh: "东方学；东方主义" },
-  { key: "behead", pattern: "behead(?:s|ed|ing)?", label: "behead", pos: "v.", ipa: "/bɪˈhed/", definition: "To cut off somebody’s head, especially as a punishment.", zh: "斩首；砍头" },
+  { key: "behead", pattern: "beheadings?", label: "beheading", pos: "n.", ipa: "/bɪˈhedɪŋ/", definition: "An act of cutting off somebody’s head.", zh: "斩首；砍头" },
   { key: "monograph", pattern: "monograph(?:s)?", label: "monograph", pos: "n.", ipa: "/ˈmɑːnəɡræf/", definition: "A detailed written study of a single subject, usually in the form of a short book.", zh: "专论；专题文章；专著" },
   { key: "thesis", pattern: "thes(?:is|es)", label: "thesis", pos: "n.", ipa: "/ˈθiːsɪs/", definition: "A formal idea or opinion about something, discussed and supported with examples.", zh: "论点；论文" },
   { key: "modest", pattern: "modest", label: "modest", pos: "adj.", ipa: "/ˈmɑːdɪst/", definition: "Not very large, expensive, important, etc.", zh: "些许的；不太大的；不太重要的" },
@@ -207,7 +142,6 @@ const orientalismTerms: VocabularyNoteTerm[] = [
   { key: "contemporary", pattern: "contemporary", label: "contemporary", pos: "adj.", ipa: "/kənˈtempəreri/", definition: "Belonging to the present time.", zh: "当代的" },
   { key: "sophisticated", pattern: "sophisticat(?:e|ed|ing|ion)", label: "sophisticated", pos: "adj.", ipa: "/səˈfɪstɪkeɪtɪd/", definition: "Having a lot of experience of life and good judgment about socially important things.", zh: "见多识广的；练达的；有鉴赏力的" },
   { key: "imperialize", pattern: "imperiali[sz](?:e|es|ed|ing|ation|ations)", label: "imperialize", pos: "v.", ipa: "/ɪmˈpɪriəlaɪz/", definition: "To subject a country or culture to imperial rule or influence.", zh: "使受帝国主义统治或影响；使帝国主义化" },
-  { key: "imperial", pattern: "imperial", label: "imperial", pos: "adj.", ipa: "/ɪmˈpɪriəl/", definition: "Relating to an empire or to the person who rules it.", zh: "帝国的；皇帝的" },
   { key: "catastrophe", pattern: "catastroph(?:e|es|ic)", label: "catastrophe", pos: "n.", ipa: "/kəˈtæstrəfi/", definition: "A sudden event that causes many people to suffer, or that makes difficulties.", zh: "灾难；灾祸；横祸；不幸事件" },
   { key: "fateful", pattern: "fateful", label: "fateful", pos: "adj.", ipa: "/ˈfeɪtfəl/", definition: "Having an important, especially bad, effect on future events.", zh: "（对未来的发展）有重大影响的；灾难性的" },
   { key: "travesty", pattern: "travest(?:y|ies)", label: "travesty", pos: "n.", ipa: "/ˈtrævəsti/", definition: "Something extremely bad that is not what it is claimed to be.", zh: "歪曲；曲解；嘲弄" },
@@ -228,7 +162,7 @@ const orientalismTerms: VocabularyNoteTerm[] = [
   { key: "vociferous", pattern: "vociferous", label: "vociferous", pos: "adj.", ipa: "/voʊˈsɪfərəs/", definition: "Expressing your opinions loudly and strongly.", zh: "（表达自己观点时）大声的；激昂的" },
   { key: "hybrid", pattern: "hybrid", label: "hybrid", pos: "adj./n.", ipa: "/ˈhaɪbrɪd/", definition: "Of mixed character or composed of mixed parts.", zh: "混合的；杂种的；混合体" },
   { key: "heterogeneous", pattern: "heterogeneous", label: "heterogeneous", pos: "adj.", ipa: "/ˌhetərəˈdʒiːniəs/", definition: "Consisting of parts or members that are very different from each other.", zh: "由全然不同的部分（成员）组成的；混杂的" },
-  { key: "beggar_description", pattern: "beggar\\s+(?:any\\s+)?(?:simply\\s+delineated\\s+)?description", label: "beggar description", pos: "phr.", ipa: "", definition: "To be too extreme or shocking to describe or believe.", zh: "难以置信；无法形容" }
+  { key: "beggar_description", pattern: "beggar\\s+(?:any\\s+)?(?:simply\\s+delineated\\s+)?description", label: "beggar description", pos: "phr.", ipa: "/ˈbɛɡɚ dɪˈskrɪpʃən/", definition: "To be too extreme or shocking to describe or believe.", zh: "难以置信；无法形容" }
 ];
 
 const hanKangTerms: VocabularyNoteTerm[] = [
@@ -238,16 +172,16 @@ const hanKangTerms: VocabularyNoteTerm[] = [
   { key: "enthrall", pattern: "enthrall(?:s|ed|ing)?", label: "enthrall", pos: "v.", ipa: "/ɪnˈθrɔːl/", definition: "If something enthralls you, it is so interesting or beautiful that it holds all your attention.", zh: "迷住；吸引住" },
   { key: "commend", pattern: "commend(?:s|ed|ing)?", label: "commend", pos: "v.", ipa: "/kəˈmend/", definition: "To praise somebody or something, especially publicly.", zh: "（尤指公开地）赞扬；称赞；表扬" },
   { key: "mutter", pattern: "mutter(?:s|ed|ing)?", label: "mutter", pos: "v.", ipa: "/ˈmʌtər/", definition: "To speak or say something in a quiet voice that is difficult to hear.", zh: "嘀咕；嘟囔" },
-  { key: "chuck_it_down", pattern: "chuck(?:s|ed|ing)?\\s+it\\s+down", label: "chuck it down", pos: "phr.", ipa: "", definition: "To rain heavily.", zh: "倾盆大雨" },
+  { key: "chuck_it_down", pattern: "chuck(?:s|ed|ing)?\\s+it\\s+down", label: "chuck it down", pos: "phr.", ipa: "/tʃʌk ɪt daʊn/", definition: "To rain heavily.", zh: "倾盆大雨" },
   { key: "mundane", pattern: "mundane", label: "mundane", pos: "adj.", ipa: "/mʌnˈdeɪn/", definition: "Not interesting or exciting.", zh: "单调的；平凡的" },
-  { key: "take_on", pattern: "take(?:s|n)?\\s+on", label: "take on", pos: "phr. v.", ipa: "", definition: "To begin to have a particular quality, appearance, etc.", zh: "呈现；具有（特征、外观等）" },
+  { key: "take_on", pattern: "take(?:s|n)?\\s+on", label: "take on", pos: "phr. v.", ipa: "/teɪk ɑn/", definition: "To begin to have a particular quality, appearance, etc.", zh: "呈现；具有（特征、外观等）" },
   { key: "sinister", pattern: "sinister", label: "sinister", pos: "adj.", ipa: "/ˈsɪnɪstər/", definition: "Seeming evil or dangerous; making you think something bad will happen.", zh: "邪恶的；阴险的；不祥的；有凶兆的" },
   { key: "corpse", pattern: "corpses?", label: "corpse", pos: "n.", ipa: "/kɔːrps/", definition: "A dead body, especially of a human.", zh: "尸体；（尤指人的）尸体" },
   { key: "hasten", pattern: "hasten(?:s|ed|ing)?", label: "hasten", pos: "v.", ipa: "/ˈheɪsən/", definition: "To make something happen sooner or more quickly.", zh: "促进；使加快" },
   { key: "uprising", pattern: "uprisings?", label: "uprising", pos: "n.", ipa: "/ˈʌpraɪzɪŋ/", definition: "A situation in which a group of people join together to fight those in power.", zh: "起义；暴动；造反" },
   { key: "imposition", pattern: "imposition", label: "imposition", pos: "n.", ipa: "/ˌɪmpəˈzɪʃən/", definition: "The introduction of something such as a rule, punishment, or tax.", zh: "（规章、惩罚、税种等的）实施" },
-  { key: "martial_law", pattern: "martial\\s+law", label: "martial law", pos: "n.", ipa: "", definition: "A situation where the army controls an area instead of the police during a time of trouble.", zh: "军事管制；戒严" },
-  { key: "protege", pattern: "protégé|protege", label: "protégé", pos: "n.", ipa: "/ˈprɑːtəʒeɪ/", definition: "A young person who is helped and guided by an older, more experienced person.", zh: "被保护者；门徒" },
+  { key: "martial_law", pattern: "martial\\s+law", label: "martial law", pos: "n.", ipa: "/ˌmɑrʃəl ˈlɔ/", definition: "A situation where the army controls an area instead of the police during a time of trouble.", zh: "军事管制；戒严" },
+  { key: "protege", pattern: "protégé(?:s)?|protege(?:s)?", label: "protégé", pos: "n.", ipa: "/ˈprɑːtəʒeɪ/", definition: "A young person who is helped and guided by an older, more experienced person.", zh: "被保护者；门徒" },
   { key: "curate", pattern: "curat(?:e|es|ed|ing)", label: "curate", pos: "v.", ipa: "/kjʊˈreɪt/", definition: "To choose and organize art, music, objects, etc. for an exhibition, show, or collection.", zh: "策划组织（展览、表演、音乐会等）" },
   { key: "mutilate", pattern: "mutilat(?:e|es|ed|ing)", label: "mutilate", pos: "v.", ipa: "/ˈmjuːtɪleɪt/", definition: "To damage somebody’s body very severely, especially by cutting or tearing off part of it.", zh: "使残废；使残缺不全；毁伤" },
   { key: "bayonet", pattern: "bayonets?", label: "bayonet", pos: "n.", ipa: "/ˈbeɪənət/", definition: "A long, sharp knife fastened to the end of a rifle and used as a weapon in battle.", zh: "枪刺；刺刀" },
@@ -256,12 +190,12 @@ const hanKangTerms: VocabularyNoteTerm[] = [
   { key: "conundrum", pattern: "conundrums?", label: "conundrum", pos: "n.", ipa: "/kəˈnʌndrəm/", definition: "A confusing problem or question that is very difficult to solve.", zh: "令人迷惑的难题；复杂难解的问题" },
   { key: "anglophone", pattern: "anglophone", label: "Anglophone", pos: "adj./n.", ipa: "/ˈæŋɡləfoʊn/", definition: "English-speaking, especially in countries where English is not the only language spoken.", zh: "讲英语的（尤指在英语非唯一语言的国家）" },
   { key: "fabular", pattern: "fabular", label: "fabular", pos: "adj.", ipa: "/ˈfæbjələr/", definition: "Of, relating to, or having the form of a fable.", zh: "寓言的" },
-  { key: "head_on", pattern: "head[- ]on", label: "head-on", pos: "adv./adj.", ipa: "", definition: "By expressing strong views and dealing with something in a direct way.", zh: "正面反对地；迎头的" },
+  { key: "head_on", pattern: "head[- ]on", label: "head-on", pos: "adv./adj.", ipa: "/ˌhɛdˈɑn/", definition: "By expressing strong views and dealing with something in a direct way.", zh: "正面反对地；迎头的" },
   { key: "mechanised", pattern: "mechanis(?:e|es|ed|ing)|mechaniz(?:e|es|ed|ing)", label: "mechanised", pos: "adj.", ipa: "/ˈmekənaɪzd/", definition: "Using machines, especially in place of human effort or manual work.", zh: "（军队）机械化的" },
   { key: "harrowing", pattern: "harrowing", label: "harrowing", pos: "adj.", ipa: "/ˈhæroʊɪŋ/", definition: "Very shocking or frightening and making you feel very upset.", zh: "令人肠断的；使人十分难过的；恐怖的" },
   { key: "lament", pattern: "lament(?:s|ed|ing)?", label: "lament", pos: "v.", ipa: "/ləˈment/", definition: "To feel or express great sadness or disappointment about somebody or something.", zh: "对……感到悲痛；痛惜；对……表示失望" },
   { key: "contextualisation", pattern: "contextuali[sz](?:e|es|ed|ing|ation|ations)", label: "contextualisation", pos: "n.", ipa: "/kənˌtekstʃuəlaɪˈzeɪʃən/", definition: "The process of considering something in relation to the situation in which it happens or exists.", zh: "将……置于背景中考虑；将……置于上下文中理解" },
-  { key: "on_account_of", pattern: "on\\s+account\\s+of", label: "on account of", pos: "phr.", ipa: "", definition: "Because of somebody or something.", zh: "由于；因为" },
+  { key: "on_account_of", pattern: "on\\s+account\\s+of", label: "on account of", pos: "phr.", ipa: "/ɑn əˈkaʊnt ʌv/", definition: "Because of somebody or something.", zh: "由于；因为" },
   { key: "granular", pattern: "granular", label: "granular", pos: "adj.", ipa: "/ˈɡrænjələr/", definition: "Consisting of small granules; looking or feeling like a collection of granules.", zh: "由颗粒构成的；含颗粒的；似颗粒状的" }
 ];
 
@@ -299,7 +233,7 @@ const foxEyeTerms: VocabularyNoteTerm[] = [
   { key: "showcase", pattern: "showcas(?:e|es|ed|ing)", label: "showcase", pos: "v.", ipa: "/ˈʃoʊkeɪs/", definition: "To present someone’s abilities or the good qualities of something in an attractive way.", zh: "展示（优点）；展现" },
   { key: "winged", pattern: "winged", label: "winged", pos: "adj.", ipa: "/wɪŋd/", definition: "Having wings.", zh: "有翅膀的；有翼的" },
   { key: "slanted", pattern: "slant(?:ed|ing)?", label: "slant", pos: "adj./v.", ipa: "/slænt/", definition: "Sloping in one direction; to slope or lean.", zh: "倾斜的；歪斜的" },
-  { key: "round_up", pattern: "rounds?\s+up", label: "round up", pos: "phr. v.", ipa: "", definition: "To find and gather together people, animals, or things.", zh: "将……聚拢起来；使聚集" },
+  { key: "round_up", pattern: "rounds?\\s+up", label: "round up", pos: "phr. v.", ipa: "/raʊnd ʌp/", definition: "To find and gather together people, animals, or things.", zh: "将……聚拢起来；使聚集" },
   { key: "laud", pattern: "laud(?:s|ed|ing)?", label: "laud", pos: "v.", ipa: "/lɔːd/", definition: "To praise someone or something.", zh: "称赞；赞美" },
   { key: "dermatologist", pattern: "dermatologists?", label: "dermatologist", pos: "n.", ipa: "/ˌdɜːrməˈtɑːlədʒɪst/", definition: "A doctor who studies and treats skin diseases.", zh: "皮肤病医生；皮肤病专家" },
   { key: "offensive", pattern: "offensive", label: "offensive", pos: "adj.", ipa: "/əˈfensɪv/", definition: "Rude in a way that causes you to feel upset, insulted, or annoyed.", zh: "冒犯的；得罪人的；无礼的" },
@@ -316,33 +250,33 @@ const foxEyeTerms: VocabularyNoteTerm[] = [
 ];
 
 export function SlateVocabularyArticleBody({ paragraphs }: { paragraphs: readonly string[] }) {
-  return <><ArticleWithVocabularyNotes paragraphs={paragraphs} terms={slateTerms} idPrefix="slate-note" paragraphTranslations={slateTranslations} /><SlateExercises /></>;
+  return <><VocabularyArticleBody paragraphs={paragraphs} terms={slateTerms} idPrefix="slate-note" paragraphTranslations={slateTranslations} /><SlateExercises /></>;
 }
 
 export function ViceVocabularyArticleBody({ paragraphs }: { paragraphs: readonly string[] }) {
-  return <><ArticleWithVocabularyNotes paragraphs={paragraphs} terms={viceTerms} idPrefix="vice-note" paragraphTranslations={viceTranslations} /><ViceExercises /></>;
+  return <><VocabularyArticleBody paragraphs={paragraphs} terms={viceTerms} idPrefix="vice-note" paragraphTranslations={viceTranslations} /><ViceExercises /></>;
 }
 
 export function LiZiqiVocabularyArticleBody({ paragraphs }: { paragraphs: readonly string[] }) {
-  return <><ArticleWithVocabularyNotes paragraphs={paragraphs} terms={liZiqiTerms} idPrefix="li-ziqi-note" paragraphTranslations={liZiqiTranslations} /><LiZiqiExercises /></>;
+  return <><VocabularyArticleBody paragraphs={paragraphs} terms={liZiqiTerms} idPrefix="li-ziqi-note" paragraphTranslations={liZiqiTranslations} /><LiZiqiExercises /></>;
 }
 
 export function TokyoVocabularyArticleBody({ paragraphs, sectionHeadings }: { paragraphs: readonly string[]; sectionHeadings?: readonly string[] }) {
-  return <ArticleWithVocabularyNotes paragraphs={paragraphs} terms={tokyoTerms} idPrefix="tokyo-note" sectionHeadings={sectionHeadings} paragraphTranslations={tokyoTranslations} />;
+  return <VocabularyArticleBody paragraphs={paragraphs} terms={tokyoTerms} idPrefix="tokyo-note" sectionHeadings={sectionHeadings} paragraphTranslations={tokyoTranslations} />;
 }
 
 export function OrientalismVocabularyArticleBody({ paragraphs }: { paragraphs: readonly string[] }) {
-  return <><ArticleWithVocabularyNotes paragraphs={paragraphs} terms={orientalismTerms} idPrefix="orientalism-note" paragraphTranslations={orientalismTranslations} /><OrientalismExercises /></>;
+  return <><VocabularyArticleBody paragraphs={paragraphs} terms={orientalismTerms} idPrefix="orientalism-note" paragraphTranslations={orientalismTranslations} /><OrientalismExercises /></>;
 }
 
 export function HanKangVocabularyArticleBody({ paragraphs }: { paragraphs: readonly string[] }) {
-  return <><ArticleWithVocabularyNotes paragraphs={paragraphs} terms={hanKangTerms} idPrefix="han-kang-note" paragraphTranslations={["韩江的小说深受韩国大屠杀暴行影响，其黑暗而扣人心弦的叙事却能打动不同背景的读者。", ...hanKangTranslations]} /><HanKangExercises /></>;
+  return <><VocabularyArticleBody paragraphs={paragraphs} terms={hanKangTerms} idPrefix="han-kang-note" unicodeWordBoundaries paragraphTranslations={["韩江的小说深受韩国大屠杀暴行影响，其黑暗而扣人心弦的叙事却能打动不同背景的读者。", ...hanKangTranslations]} /><HanKangExercises /></>;
 }
 
 export function CaseAgainstTravelVocabularyArticleBody({ paragraphs }: { paragraphs: readonly string[] }) {
-  return <><ArticleWithVocabularyNotes paragraphs={paragraphs} terms={caseAgainstTravelTerms} idPrefix="case-against-travel-note" paragraphTranslations={caseAgainstTravelTranslations} /><CaseAgainstTravelExercises /></>;
+  return <><VocabularyArticleBody paragraphs={paragraphs} terms={caseAgainstTravelTerms} idPrefix="case-against-travel-note" paragraphTranslations={caseAgainstTravelTranslations} /><CaseAgainstTravelExercises /></>;
 }
 
 export function FoxEyeVocabularyArticleBody({ paragraphs }: { paragraphs: readonly string[] }) {
-  return <><ArticleWithVocabularyNotes paragraphs={paragraphs} terms={foxEyeTerms} idPrefix="fox-eye-note" paragraphTranslations={foxEyeTranslations} /><FoxEyeExercises /></>;
+  return <><VocabularyArticleBody paragraphs={paragraphs} terms={foxEyeTerms} idPrefix="fox-eye-note" paragraphTranslations={foxEyeTranslations} /><FoxEyeExercises /></>;
 }

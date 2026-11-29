@@ -546,29 +546,29 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     ],
     "paragraphTranslations": [
       "雀巢对被盗巧克力事件的反应表明，只要能将其转化为一个有趣的梗，就不会有坏消息。",
-      "那么，12公吨的被盗KitKat巧克力棒到底值多少钱呢？原来，这些巧克力棒价值不菲，几乎是宝贵的促销资源啊。",
-      "这起发生在社交媒体上的“大胆的巧克力盗窃案”引起了广泛关注：上周末，雀巢公司证实，窃贼从意大利中部的工厂到波兰的途中，盗走了413,793块KitKat巧克力。无论是那些巧克力块，还是载有这些巧克力的卡车，目前都仍然下落不明。不过，据称在盗窃事件中没有人受伤。",
-      "不过，这家瑞士公司在巧克力方面的损失，却通过公关手段得到了弥补——其他许多公司也迅速加入了这一炒作的行列。",
-      "该公司在一份声明中表示：“我们一直鼓励人们与KitKat公司断绝业务关系——但看起来，那些小偷却把这一消息当真了，导致超过12吨我们的巧克力被偷走。”一位发言人证实，这次盗窃并非4月1日当天发生的玩笑行为。",
+      "那么，12公吨的被盗KitKat巧克力棒到底值多少钱呢？结果表明，这场失窃案带来了极大的宣传价值。",
+      "这起胆大包天的巧克力盗窃案传遍了社交媒体：上周末，雀巢公司证实，这批巧克力从意大利中部一家工厂运往波兰，窃贼在途中盗走了413,793块KitKat巧克力。无论是那些巧克力块，还是载有这些巧克力的卡车，目前都仍然下落不明。不过，据称在盗窃事件中没有人受伤。",
+      "不过，这家瑞士公司在巧克力方面的损失，却换来了一场公关胜利，好几家迅速跟着玩梗的公司也从中受益。",
+      "该公司在一份声明中表示：“我们一直鼓励大家来块 KitKat、休息一下。可窃贼似乎把这话听得太实在，带着我们超过 12 公吨的巧克力溜了。”一位发言人证实，这次盗窃并非提前开的愚人节玩笑。",
       "“是的，事情确实发生了，”他说。",
       "受雀巢的启发，其他公司也很快加入了这一行为，采用了一些社交媒体上的恶搞手段。",
       "“在Kit Kat公司遭遇不幸的消息之后，我们想分享我们的哀思和慰问，”英国的多米诺披萨公司于周一上午发布的一份声明中这样写道。随后，该声明还补充说：“顺便提一下，我们很高兴地宣布，现在我们将销售新的Kit Kat披萨了。”",
-      "北卡罗来纳州的职业足球联赛俱乐部夏洛特FC也在几小时后宣布了类似的信息：“顺便说一下，我们很高兴地宣布，在周六对阵费城队的比赛中，我们将提供大约413,000个KitKats糖果作为奖品。”",
+      "北卡罗来纳州的职业足球联赛俱乐部夏洛特FC也在几小时后宣布了类似的信息：“顺便说一下，我们很高兴地宣布，本周六，我们将在美国银行体育场对阵费城队的比赛上提供约 41.3 万块 KitKat。”",
       "与此同时，折扣航空公司瑞安航空则发布了一张卡通图片，图中有一架飞机，飞机嘴里叼着五块被咬下来的KitKat巧克力。",
       "不久前，大多数公司都会选择保持沉默，让执法部门来揭露这种可能带来尴尬的真相。而现在，任何负面消息都变成了好消息——只要企业能够将其转化为一个热门的“病毒式模因”。",
-      "“这是公关工作的典范，”在伦敦从事公关业务的Andrew Bloch & Associates公司的负责人Andrew Bloch说。通过抓住大量被盗巧克力的这一机会，该公司“成功地将这一事件转化为一种积极的影响”。",
-      "这一事件让人想起2018年时，肯德基在英国因供应商的问题而缺货的情况。当时，该连锁餐厅的数百家门店暂时停止了营业，并且还在英国报纸上刊登了整版广告来道歉——不过这种道歉方式有点夸张。广告上印着一只空桶，桶上印有肯德基的缩写，但排列方式有些奇怪，看起来就像“FCK”。",
+      "“这是公关工作的典范，”在伦敦从事公关业务的Andrew Bloch & Associates公司的负责人Andrew Bloch说。雀巢主动以幽默回应这批巧克力被盗的事件，“抓住了这个机会，把坏事变成了好事”。",
+      "这一事件让人想起2018年时，肯德基在英国因供应商的问题而缺货的情况。当时，该连锁餐厅的数百家门店暂时停止了营业，并且还在英国报纸上刊登了整版广告来道歉——姑且算是道歉。广告上印着一只空桶，桶上印有肯德基的缩写，但排列方式有些奇怪，看起来就像“FCK”。",
       "“对于一家以鸡肉为特色的餐厅来说，出现这种情况显然不是好事，可能会带来潜在的灾难。不过他们还是接受了这一现实，”他说，这现在已经成为一个关于危机公关的案例研究。",
-      "如今，其他公司也试图从竞争对手的失误中获利。本月，麦当劳首席执行官克里斯·肯普齐辛斯基礼貌地咬下汉堡的视频在社交媒体上疯传后，汉堡王和温迪快餐公司的高层也纷纷制作了类似的视频，以轻松的方式嘲讽他们的竞争对手。麦当劳表示，他们新推出的“大拱形”汉堡销量也因此有所上升。",
-      "如果涉及的是像石油泄漏或飞机失事这样的严重事件，试图利用竞争对手的负面新闻来制造话题是没有意义的。",
-      "但参与国际性关于巧克力棒的幽默事件，风险其实很低，声誉与危机管理咨询公司Temin and Company的创始人Davia Temin如是说。",
-      "“这是巧克力，是复活节的时候了，”泰明说。“我觉得不会出错。”",
-      "营销咨询公司Metaforce的联合创始人艾伦·亚当森表示，要正确地处理这种情况，品牌需要成为第一个抓住这一潜在危机机会的企业。",
-      "“如果你只是第五或第六个跟风的人，那你就完了，”亚当森说。“要有主动性，就必须清楚地了解规则是什么。”",
+      "如今，其他公司也试图从竞争对手的失误中获利。本月，麦当劳首席执行官克里斯·肯普齐辛斯基斯斯文文地咬了一小口汉堡的视频在社交媒体上疯传后，汉堡王和温迪快餐公司的高层也纷纷制作了类似的视频，以轻松的方式嘲讽他们的竞争对手。麦当劳表示，他们新推出的“大拱形”汉堡销量也因此有所上升。",
+      "如果涉及的是像石油泄漏或飞机失事这样的严重事件，试图利用竞争对手的负面新闻来制造话题就不宜这样做。",
+      "声誉与危机管理咨询公司 Temin and Company 的创始人达维娅·特明说，就这起跨国巧克力盗窃案开个玩笑，风险很低。",
+      "“这是巧克力，是复活节的时候了，”特明说。“我觉得不会出错。”",
+      "营销咨询公司Metaforce的联合创始人艾伦·亚当森表示，要正确地处理这种情况，品牌需要赶在最早一批回应可能在网上传开的意外事件。",
+      "“如果你只是第五或第六个跟风的人，那你就完了，”亚当森说。“要能即兴反应，就必须清楚地了解规则是什么。”",
       "亚当森表示，品牌在决定是否追随某种趋势时，需要保持一致性。多米诺和瑞安航空的推广策略之所以成功，是因为它们与品牌长期以来所打造的轻松活泼的品牌形象相契合。",
-      "“你必须清楚自己的泳道位置，以及何时应该开始游泳，”亚当森说道。",
+      "“你得知道自己的品牌适合做什么，也得知道什么时候该加入，”亚当森说道。",
       "雀巢表示，他们以幽默的方式公开了这一事件，目的是引起人们对更严重的盗窃问题的关注。他们补充说，在这种情况下，风险较低，因为盗窃行为不会影响到供应，而且巧克力棒可以通过独特的产品编码进行追踪。",
-      "该公司表示：“虽然我们理解犯罪分子有独特的审美需求，但事实仍然是，货物盗窃问题正成为各个规模企业的日益严重的问题。”"
+      "该公司表示：“虽然这群窃贼的口味确实不错，但事实仍然是，货物盗窃问题正成为各个规模企业的日益严重的问题。”"
     ],
     "vocabulary": [
       {
@@ -581,11 +581,12 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "metric tons",
-        "ipa": "",
+        "ipa": "/ˌmet.rɪk ˈtʌn/",
         "pos": "phr.",
         "meaning": "公吨（1,000 千克）",
         "definition": "a unit of weight equal to 1,000 kilograms",
-        "zh": "公吨（1,000 千克）"
+        "zh": "公吨（1,000 千克）",
+        "headword": "metric ton"
       },
       {
         "form": "promotional",
@@ -637,7 +638,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "public-relations",
-        "ipa": "",
+        "ipa": "/ˌpʌb.lɪk rɪˈleɪ.ʃənz/",
         "pos": "phr.",
         "meaning": "公关的，公共关系的，形象宣传的",
         "definition": "relating to the work of maintaining a good relationship between an organization and the public",
@@ -2212,17 +2213,17 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "And yet it’s not quite right to see taste mainly as a means to an end. In DeWitt’s novella, Marguerite takes taste seriously in itself. She would never be so gauche as to chase self-improvement. “The English understand wool,” DeWitt writes. “The French understand wine, cheese, bread… The Germans understand precision, machines. . . . The Swiss understand discretion.” This understanding is focussed not on the self but on the thing. That’s the paradox of taste. Your taste can say a lot about you, and yet it’s not actually about you. Having good taste might orient you toward what’s good. It’s when you think you’re good, however, that you fall into its trap."
     ],
     "paragraphTranslations": [
-      "在贝尔·伯登的回忆录《陌生人》中，她描述了自己婚姻的终结。这一切发生得如此突然：在通过一封来自陌生人的语音邮件得知丈夫出轨之前，她完全不知道有什么问题。伯登和她的丈夫住在翠贝卡区的一套公寓里，还有一座房子位于玛莎葡萄园岛。他们喜欢在最喜欢的餐厅一起享用浪漫的周五晚宴。他们的孩子们在精英私立学校接受教育。他们生活中的一切都井井有条、精致完美——简直达到了完美的程度。“我喜欢他的穿着方式，尤其是他工作时的服装，”伯登写道——“海军蓝或炭灰色的西装，整洁的衬衫，带有一定颜色的领带……这些都是一个负责任且值得信赖的男人的形象。”由于都厌恶汉普顿地区那种“竞争激烈、穿着夸张且交通拥堵”的现代化风貌，他们更喜欢在葡萄园区的俱乐部里生活。那里的会员们“会穿着亚麻外套和色彩鲜艳的连衣裙来参加鸡尾酒会”。就连最微小的细节也都被精心安排：伯登写道，虽然她的丈夫在对冲基金工作非常忙碌，但他“从九月就开始采购万圣节糖果，寻找那些难以买到的酸味糖果，以便让我们能够享受美味的万圣节。”",
-      "我们大多数人都不像伯登那样光彩夺目——她可是范德比尔特家族的后代，也是时尚偶像贝布·佩利的外孙女啊。（她记得，当她和丈夫开始同居时，她带着自己年轻时的物品：“一张桃花心木做的床，祖父的桌子，父亲收藏的莎莉·曼的照片。”）不过，当她讲述自己爱上他的故事时，我们还是能够理解她的感受：“当我看到他自信地走下公寓后面那又宽又陡的楼梯，穿着条纹牛津衬衫，为我打开那扇沉重的门时，我就想，我要嫁给他。”即使我们只读过F·斯科特·菲茨杰拉德的作品，而不是生活在他所描述的那个高贵的世界中，但他的独特气质——优雅而略带放纵——还是能让我们陶醉。或者，我们可能更偏爱另一种审美观：比如泰勒·斯威夫特的歌曲《Style》中那种类似詹姆斯·迪恩的“淑女风”风格，或者《Yellowstone》中的Beth和Rip那种风格。虽然审美可以是表面的，但在最好的情况下，它反映了某种更根本的东西——知识、判断力、意图、洞察力。简而言之，就是“品味”。苏珊·桑塔格在1964年撰写的《关于“Camp”的笔记》中写道：“品味支配着每一种自由的人类反应，而不是机械性的反应。”“人们身上都有品味，视觉上的品味，情感上的品味——还有行为上的品味，道德上的品味，甚至‘观念上的品味’。”在她的文章中，桑塔格探讨了“Camp”这一概念，而理解这一概念需要拥有“对糟糕品味的鉴赏力”。如今，人工智能研究人员则谈论“研究品味”：他们希望创造出能够像最优秀的人类一样，直觉地判断哪些问题有趣，哪些问题会走向失败。我们依靠自己的品味来感知、决策、思考。这一切让人觉得，拥有品味是一种我们可以随意支配的能力——就像一种工具。然而，实际情况往往恰恰相反。“要么你自己去思考，要么就让别人替你思考，从你手中夺走权力，扭曲并约束你的自然品味，让你变得平庸而毫无个性，”妮可·迪弗在菲茨杰拉德的《温柔的夜晚》中这样写道。世界总是告诉你要喜欢什么；因此，拥有品味似乎是一种可疑的行为。你什么时候是在表达真实的自我，什么时候又是在允许别人重新塑造你呢？如果你参观一套装修精美的布鲁克林公寓，你会欣赏到房主的品味。但如果你参观十套完全相同的公寓，你就会思考：拥有完美的品味是否意味着根本没有任何品味呢？",
-      "人们总是担心，所谓的“品味”可能会误导或分散人们的注意力。在《陌生人》这部作品中，伯登疑惑自己为何没有注意到丈夫的不快乐，并询问丈夫自己是否也未能察觉到这一点。“我以为自己很幸福，但实际上并非如此，”他告诉她。“我以为自己渴望这样的生活，但实际上并非如此。”这是一种残酷的婚姻方式。然而，后来一位朋友告诉伯登，离婚让她真正展现了自己的个性，展现出一个“更轻松、更自然、更放松的人……你似乎正在摆脱那些刻在文化中的标准，那些外界强加给你的关于你应该是什么样人的观念。”要优雅地生活，就需要做出许多微小的、正确的决定，而成功做到这一点，就能让你感受到自己正朝着正确的方向前进。但是，追求完美无瑕的生活，可能会让你忽略整体目标。",
-      "安娜和汤姆是文森佐·拉特罗尼科小说《完美》中的主角，他们都是“创意型专业人士”，以外籍人士的身份生活在柏林。“他们的具体职业名称会根据所从事的工作有所不同，”拉特罗尼科写道。“网页设计师、平面设计师、在线品牌策略师”——归根结底，他们的工作就是创造“差异”。当一家新的精品酒店开业时，它需要在这片充满相似风格的环境中展现出自己的独特性。安娜和汤姆通过细微的色彩搭配或字体的巧妙运用来实现这一目标。“他们的风格简洁而富有个性，这种风格正逐渐在全球范围内流行起来，”拉特罗尼科解释道——这种“随性而酷”的风格，在“每一个高级汉堡店和音乐会海报”中都能看到。",
-      "这对夫妇的审美品味从他们的屏幕中流淌到现实世界，然后又回到他们的屏幕上。在社交媒体上，他们看到的是一排排空荡的公寓，这些公寓里“摆放着精美的植物，它们被安置在窗台、胶合板架子上，或者沿着鹅毛状图案的木地板摆放。”很快，他们的公寓也变成了一个“温室”——“这些植物仿佛凭空出现，显然是他们精心培育出来的成果，”拉特罗尼科写道。这种审美品味为他们在社交媒体上发布的照片增添了色彩，当他们在网上宣传自己的公寓时，游客就可以租住在这里。同样，在多年制作同样的三明治和意大利面酱之后，他们和其他人一样，成为了真正的厨师。在朋友家的晚餐中，突然出现了“富含种子的水果沙拉”，每一道菜都伴随着“一连串的赞美和专业的评价”。拉特罗尼科指出，“他们的兴趣并非由狡猾的营销人员所培养出来的，而是因为他们观察了周围的各种细微差异而自然而然产生的。”作为具有高雅审美品味的一代成员，他们“都在共同学习”。",
-      "收藏黑胶唱片、在贝尔海纳的夜店消遣、思考多角恋关系——这些都很酷。但安娜和汤姆并不感到自由。他们被困在由自己塑造的“品味矩阵”中。毕竟，最初促使他们离开家乡小镇前往柏林的，正是他们自己追求的美感；而当那些追求新潮的年轻人提高在城市的生活成本时，他们便转向了“新柏林”——希望能在那里重复这种体验。问题在于，信息的传播速度比他们快得多。当晚宴会的照片能够瞬间“传送到地球的另一端，在低地球轨道上飞行，或者穿越海洋的岛屿”，那些具有意义的差异也就无法持久了。在里斯本，“一切都与他们期望的完全不同；然而，又似乎一切都是一样的。”",
-      "《完美》这部作品带有浓厚的科幻色彩，然而它却精准地描绘了现代审美观念如何影响着人们的行为。审美观念是一种全球性的力量，它驱动着人们的迁移、投资方向的转变，并将人们划分为不同的群体和部落。由于现代社会高度技术化，审美观念仿佛无处不在——就像一阵席卷一切却永不停息的波浪。哲学家们将这种现象称为“昂贵审美观念的问题”；今天的奢侈品，明天就会成为必需品。对于安娜和汤姆来说，这种动态趋势导致了他们的流亡。他们被逐出原本可以居住的地方，无法进入他们愿意去的地方，也无法满足于那些他们能够负担得起的生活条件。到小说的结尾时，尽管他们的审美观念无处不在，但他们实际上已经成为了“无处为家”的公民。海伦·德威特的小说《英国人理解羊毛》中的女主角玛格丽特也陷入了审美观念的束缚之中。她一生都生活在难以想象的奢华与精致之中。她的家庭住在马拉喀什，但她会请一位从巴黎来的老师给她上钢琴课。当玛格丽特的母亲需要购买新西装时，她会飞往苏格兰，从“一位制作真正好衣服的织布工那里”购买粗斜纹布。玛格丽特生活中的一切都旨在避免一切低俗、不雅的行为。在斋月期间，她和父母会为了他们的仆人们去度假，因为这些仆人们无论如何都会得到报酬。“让那些正在斋戒的人来伺候客人，那是不合适的，”玛格丽特解释说。“以宗教的缘由为由来削减他们的工资，同样是不合适的。”",
-      "玛格丽特的生活发生了一些变化——透露这些细节似乎不太合适……她被迫不仅要放弃自己那充满仪式感的特权生活，还要重新定义自己是谁。她最终来到了纽约，在那里她以一份利润丰厚的书籍出版合同出售了自己的回忆录。但她的编辑贝瑟尼对这份草稿并不满意。贝瑟尼写道：“嗨，玛格丽特，这份回忆录里包含了太多背景故事了，让读者不得不等待主情节的展开。”贝瑟尼认为，这本回忆录应该更像是一次揭露真相的“揭露性作品”；她建议找一位代笔人来修改文本，或许能“让文字更加完善”。或者，她想：“如果我们俩见面谈谈，用手机录下来，把所有内容记录下来，那会不会更好呢？”",
+      "在贝尔·伯登的回忆录《陌生人》中，她描述了自己婚姻的终结。这一切发生得如此突然：在通过一封陌生人留的一条语音留言得知丈夫出轨之前，她完全不知道有什么问题。伯登和她的丈夫住在翠贝卡区的一套公寓里，还有一座房子位于玛莎葡萄园岛。他们喜欢在最喜欢的餐厅一起享用浪漫的周五晚宴。他们的孩子们在顶尖私立学校表现出色。他们生活中的一切都井井有条、精致完美——简直达到了完美的程度。“我喜欢他的穿着方式，尤其是他工作时的服装，”伯登写道——“海军蓝或炭灰色的西装，整洁的衬衫，带有一定颜色的领带……这些都是一个负责任且值得信赖的男人的形象。”由于都厌恶汉普顿地区那种“竞争激烈、穿着夸张且交通拥堵”的现代化风貌，他们更喜欢在葡萄园区的俱乐部里生活。那里的会员们“会穿着亚麻外套和色彩鲜艳的连衣裙来参加鸡尾酒会”。就连最微小的细节也都被精心安排：伯登写道，虽然她的丈夫在对冲基金工作非常忙碌，但他“从九月就开始采购万圣节糖果，寻找那些难以买到的酸味糖果，好把我们家的糖果碗装满。”",
+      "我们大多数人都不像伯登那样光彩夺目——她可是范德比尔特家族的后代，也是时尚偶像贝布·佩利的外孙女啊。（她记得，当她和丈夫开始同居时，她带着自己年轻时的物品：“一张桃花心木做的床，祖父的桌子，父亲收藏的莎莉·曼的照片。”）不过，当她讲述自己爱上他的故事时，我们还是能够理解她的感受：“当我看到他自信地走下公寓后面那又宽又陡的楼梯，穿着条纹牛津衬衫，为我打开那扇沉重的门时，我就想，我要嫁给他。”即使我们只读过F·斯科特·菲茨杰拉德的作品，而不是生活在他所描述的那个高贵的世界中，但他的独特气质——优雅而略带放纵——还是能让我们陶醉。或者，我们可能更偏爱另一种审美观：比如泰勒·斯威夫特的歌曲《Style》中那种詹姆斯·迪恩式男孩与乖女孩的审美搭配，或者《Yellowstone》中的Beth和Rip那种风格。虽然审美可以是表面的，但在最好的情况下，它反映了某种更根本的东西——知识、判断力、意图、洞察力。简而言之，就是“品味”。苏珊·桑塔格在1964年撰写的《关于“Camp”的笔记》中写道：“品味支配着每一种自由的人类反应，而不是机械性的反应。”“人们身上都有品味，视觉上的品味，情感上的品味——还有行为上的品味，道德上的品味，甚至‘观念上的品味’。”在她的文章中，桑塔格探讨了“Camp”这一概念，而理解这一概念需要拥有“对糟糕品味的鉴赏力”。如今，人工智能研究人员则谈论“研究品味”：他们希望创造出能够像最优秀的人类一样，直觉地判断哪些问题有趣，哪些问题会走向失败。我们依靠自己的品味来感知、决策、思考。这一切让人觉得，拥有品味是一种我们可以随意支配的能力——就像一种工具。然而，实际情况往往恰恰相反。“要么你自己去思考，要么就让别人替你思考，从你手中夺走权力，扭曲并约束你的自然品味，让你变得平庸而毫无个性，”妮可·迪弗在菲茨杰拉德的《温柔的夜晚》中这样写道。世界总是告诉你要喜欢什么；因此，拥有品味似乎是一种可疑的行为。你什么时候是在表达真实的自我，什么时候又是在允许别人重新塑造你呢？如果你参观一套装修精美的布鲁克林公寓，你会欣赏到房主的品味。但如果你参观十套完全相同的公寓，你就会思考：拥有完美的品味是否意味着根本没有任何品味呢？",
+      "人们总是担心，所谓的“品味”可能会误导或分散人们的注意力。在《陌生人》这部作品中，伯登疑惑自己为何没有注意到丈夫的不快乐，并询问丈夫自己是否也未能察觉到这一点。“我以为自己很幸福，但实际上并非如此，”他告诉她。“我以为自己渴望这样的生活，但实际上并非如此。”以这样的方式结束婚姻着实残酷。然而，后来一位朋友告诉伯登，离婚让她真正展现了自己的个性，展现出一个“更轻松、更自然、更放松的人……你似乎正在摆脱那些刻在文化中的标准，那些外界强加给你的关于你应该是什么样人的观念。”要优雅地生活，就需要做出许多微小的、正确的决定，而成功做到这一点，就能让你感受到自己正朝着正确的方向前进。但是，追求完美无瑕的生活，可能会让你忽略整体目标。",
+      "安娜和汤姆是文森佐·拉特罗尼科小说《完美》中的主角，他们都是“创意型专业人士”，以外籍人士的身份生活在柏林。“他们的具体职业名称会根据所从事的工作有所不同，”拉特罗尼科写道。“网页开发者、平面设计师、在线品牌策略师”——归根结底，他们的工作就是创造“差异”。当一家新的精品酒店开业时，它需要在这片充满相似风格的环境中展现出自己的独特性。安娜和汤姆通过细微的色彩搭配或字体的巧妙运用来实现这一目标。“他们的风格简洁而富有个性，这种风格正逐渐在全球范围内流行起来，”拉特罗尼科解释道——这种“随性而酷”的风格，在“每一个高级汉堡店和音乐会海报”中都能看到。",
+      "这对夫妇的审美品味从他们的屏幕中流淌到现实世界，然后又回到他们的屏幕上。在社交媒体上，他们看到的是一排排通透明亮的公寓，这些公寓里“摆放着精美的植物，它们摆在凸窗处、胶合板搁架上，衬着人字拼木地板。”很快，他们的公寓也变成了一个“温室”——“这些植物仿佛凭空出现，显然是他们精心培育出来的成果，”拉特罗尼科写道。这种审美品味为他们在社交媒体上发布的照片增添了色彩，当他们在网上宣传自己的公寓时，游客就可以租住在这里。同样，在多年制作同样的三明治和意大利面酱之后，他们和其他人一样，成为了真正的厨师。在朋友家的晚餐中，突然出现了“撒有籽粒和水果的精致沙拉”，每一道菜都伴随着“一连串的赞美和专业的评价”。拉特罗尼科指出，“他们的兴趣并非由狡猾的营销人员所培养出来的，而是因为他们观察了周围的各种细微差异而自然而然产生的。”作为具有高雅审美品味的一代成员，他们“都在共同学习”。",
+      "收藏黑胶唱片、在贝尔海纳的夜店消遣、思考多角恋关系——这些都很酷。但安娜和汤姆并不感到自由。他们被困在由自己塑造的“品味矩阵”中。毕竟，最初促使他们离开家乡小镇前往柏林的，正是他们自己追求的美感；而当那些追求新潮的年轻人提高在城市的生活成本时，品味便驱使他们转向被称为“新柏林”的里斯本——希望能在那里重复这种体验。问题在于，信息的传播速度比他们快得多。当晚宴会的照片能够瞬间“传送到地球的另一端，在低地球轨道上飞行，或者飞速穿过大洋海岭”，那些具有意义的差异也就无法持久了。在里斯本，“一切都变了，正是他们想要的；可不知怎么，一切似乎又都一样。”",
+      "《完美》这部作品带有浓厚的科幻色彩，然而它却精准地描绘了现代审美观念如何影响着人们的行为。审美观念是一种全球性的力量，它驱动着人们的迁移、投资方向的转变，并将人们划分为不同的群体和部落。由于现代社会高度技术化，审美观念仿佛无处不在——就像一阵席卷一切却永不停息的波浪。哲学家们将这种现象称为“昂贵审美观念的问题”；今天的奢侈品，明天就会成为必需品。对于安娜和汤姆来说，这种动态趋势导致了他们的流亡。他们被逐出原本可以居住的地方，无法进入他们愿意去的地方，也无法满足于那些他们能够负担得起的生活条件。到小说的结尾时，尽管他们的审美观念无处不在，但他们实际上已经成为了“无处为家”的公民。海伦·德威特的小说《英国人理解羊毛》中的女主角玛格丽特也陷入了审美观念的束缚之中。她一生都生活在难以想象的奢华与精致之中。她的家庭住在马拉喀什，但她会请一位从巴黎来的老师给她上钢琴课。当玛格丽特的母亲需要购买新西装时，她会飞往苏格兰，找一位真正有天赋的织工买花呢。玛格丽特生活中的一切都旨在避免一切低俗、不雅的行为。在斋月期间，她和父母会为了他们的仆人们去度假，因为这些仆人们无论如何都会得到报酬。“让正在斋戒的人伺候自己，那是不合适的，”玛格丽特解释说。“以宗教的缘由为由来削减他们的工资，同样是不合适的。”",
+      "玛格丽特的生活发生了一些变化——透露这些细节似乎不太合适……她被迫不仅要放弃自己那充满仪式感的特权生活，还要重新定义自己是谁。她最终来到了纽约，在那里她以一份利润丰厚的书籍出版合同出售了自己的回忆录。但她的编辑贝瑟尼对这份草稿并不满意。贝瑟尼写道：“嗨，玛格丽特，这份回忆录里包含了太多背景故事了，让读者不得不等待主情节的展开。”贝瑟尼认为，这本回忆录应该把私生活一股脑抖出来，写得耸人听闻；她建议找一位代笔人来修改文本，或许能“让文字更加完善”。或者，她想：“如果我们俩见面谈谈，用手机录下来，把内容全记下来，好有素材可用，那会不会有帮助？”",
       "最终，是玛格丽特的高雅品味让她没有屈服于那种要求她撰写低俗生平事迹的压力。这其实是一种合理的观点，解释了为什么品味如此重要：当然，充分利用那些小细节是件好事，但品味的培养实际上为更重要的表演做着准备。如果你今天就培养自己的品味，那么将来，当聚光灯照在你身上时，你就会有相应的标准可以遵循。也许，在面对挑战时，你会借鉴自己在辨别能力、得体性和美德方面的经验来应对。（当然，这个理论的反面——即低雅的品味意味着表现会很差——则不太吸引人。）",
-      "我们的品味往往比我们的智慧更为出色。年轻时，我们能够迅速培养出高雅的审美能力；我们或许知道该读什么书，但不知道该如何行事，或者很容易被表面的优雅所迷惑。（而随着年龄的增长，我们可能会有能力去享受那些我们并不真正懂得欣赏的优雅事物。）在简·奥斯汀的小说中，那些有教养、有品位的年轻女性常常会被那些看似相似的年轻男子所吸引，结果却发现他们的品味只是表面的东西而已；她们会意识到，自己虽然拥有高雅的品味，但可能并不明智。不过，奥斯汀笔下的女主角们在经历这种失望之后仍然能够重新振作起来。在之前，她们认为几乎一切事物都是低劣的——“我越了解这个世界，就越对它感到不满，”伊丽莎白·贝内特在《傲慢与偏见》中这样说道——她们决定进一步培养自己的审美能力，从而能够真正欣赏那些高雅的事物。这是支持“品味”理论的另一个论据：它是我们自我提升的主要机制之一。",
-      "然而，将品味仅仅视为一种达到目的的手段，这种看法并不准确。在德威特的小说中，玛格丽特将品味本身视为一种重要的价值。她绝不会如此肤浅地追求自我提升。“英国人懂得羊毛，”德威特写道。“法国人则懂得葡萄酒、奶酪、面包……德国人则懂得精确性和机械技术……瑞士人则懂得谨慎与得体。”这种理解方式并非针对个人本身，而是针对事物本身。这就是品味的悖论所在：你的品味可以揭示许多关于你的信息，但实际上它并不涉及你个人。拥有良好的品味可能会引导你走向美好的事物。然而，当你自认为很优秀时，你就会陷入这个陷阱。"
+      "我们的品味往往比我们本人更出色。年轻时，我们能够迅速培养出高雅的审美能力；我们或许知道该读什么书，但不知道该如何行事，或者很容易被表面的优雅所迷惑。（而随着年龄的增长，我们可能会有能力去享受那些我们并不真正懂得欣赏的优雅事物。）在简·奥斯汀的小说中，那些有教养、有品位的年轻女性常常会被那些看似相似的年轻男子所吸引，结果却发现他们的品味只是表面的东西而已；她们会意识到，自己虽然拥有高雅的品味，但可能并不明智。不过，奥斯汀笔下的女主角们在经历这种失望之后仍然能够重新振作起来。在之前，她们认为几乎一切事物都是低劣的——“我越了解这个世界，就越对它感到不满，”伊丽莎白·贝内特在《傲慢与偏见》中这样说道——她们决定进一步磨炼自己的能力，让自己配得上已经养成的品味。这是支持“品味”理论的另一个论据：它是我们自我提升的主要机制之一。",
+      "然而，将品味仅仅视为一种达到目的的手段，这种看法并不准确。在德威特的小说中，玛格丽特将品味本身视为一种重要的价值。她绝不会如此肤浅地追求自我提升。“英国人懂得羊毛，”德威特写道。“法国人则懂得葡萄酒、奶酪、面包……德国人则懂得精确性和机械技术……瑞士人则懂得审慎守密。”这种理解方式并非针对个人本身，而是针对事物本身。这就是品味的悖论所在：你的品味可以揭示许多关于你的信息，但实际上它并不涉及你个人。拥有良好的品味可能会引导你走向美好的事物。然而，当你自认为很优秀时，你就会陷入这个陷阱。"
     ],
     "vocabulary": [
       {
@@ -2403,11 +2404,12 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "dead ends",
-        "ipa": "",
+        "ipa": "/ˌded ˈend/",
         "pos": "phr.",
         "meaning": "死胡同，绝境，毫无进展的局面",
         "definition": "a point at which you can make no further progress in what you are doing",
-        "zh": "死胡同，绝境，毫无进展的局面"
+        "zh": "死胡同，绝境，毫无进展的局面",
+        "headword": "dead end"
       },
       {
         "form": "pervert",
@@ -2523,11 +2525,12 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "bay windows",
-        "ipa": "",
+        "ipa": "/ˌbeɪ ˈwɪn.dəʊ/",
         "pos": "phr.",
         "meaning": "飘窗",
         "definition": "a large window, usually with glass on three sides, that sticks out from the outside wall of a house",
-        "zh": "飘窗"
+        "zh": "飘窗",
+        "headword": "bay window"
       },
       {
         "form": "plywood",
@@ -2805,15 +2808,15 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     ],
     "paragraphTranslations": [
       "该政权在21小时的谈判中明确表示了他们的核计划意图。",
-      "我们距离实现周二晚上的胜利宣言还有很长的路要走。好消息是，特朗普总统似乎也意识到了这一点。周六，美国团队在巴基斯坦的谈判中失败了，而周日，特朗普宣布对霍尔木兹海峡实施海上封锁，禁止使用伊朗港口的船只通行。伊朗已经拒绝让大多数石油和天然气运输船通过，现在该政权也将面临同样的对待方式。伊朗未能达成协议是预料之中的事。德黑兰将特朗普对停火的渴望视为绝望的迹象，并认为这证明了其能源战略是成功的。即便在停火期间，该政权也不会开放霍尔木兹海峡，因此几乎没有理由认为其领导人会放弃他们几十年来一直追求的核目标以及意识形态核心。",
+      "我们距离实现周二晚上的胜利宣言还有很长的路要走。好消息是，特朗普总统似乎也意识到了这一点。周六，美国代表团退出了在巴基斯坦陷入僵局的谈判，而周日，特朗普宣布对霍尔木兹海峡实施海上封锁，禁止使用伊朗港口的船只通行。伊朗已经拒绝让大多数石油和天然气运输船通过，现在该政权也将面临同样的对待方式。伊朗未能达成协议是预料之中的事。德黑兰将特朗普对停火的渴望视为绝望的迹象，并认为这证明了其能源战略是成功的。即便在停火期间，该政权也不会开放霍尔木兹海峡，因此几乎没有理由认为其领导人会放弃他们几十年来一直追求的核目标以及意识形态核心。",
       "正如副总统JD·万斯在马拉松式谈判失败后所解释的那样：“我们需要看到一种明确的承诺，即伊朗不会寻求核武器，也不会寻求能够帮助他们快速获得核武器的工具。”后半句是关键。无论伊朗政权怎么说，他们拥有国内铀浓缩能力的原因仅仅是为了制造炸弹。",
       "特朗普先生在周日总结了这些谈话的内容。他在“真相社交”平台上写道：“只有一件事才是最重要的——伊朗并不愿意放弃其核计划！”",
-      "该政权声称美国的要求过高，但特朗普先生坚持履行其关于拆除伊朗核计划的承诺是正确的。在2015年巴拉克·奥巴马签署的核协议谈判期间，伊朗外长贾瓦德·扎里夫突然退出谈判，而美国国务卿约翰·克里则追了上去。这种局面正是该协议允许伊朗继续保留用于制造武器的核设施的原因。",
-      "通过选择退出，特朗普先生向伊朗政权表明，不要期望会出现类似的情况。通过让较为温和的万斯先生执行这一决定，总统还表明，伊朗将无法利用美国政府的内部分歧来谋取利益。伊朗政权之前曾抱怨过美国前特使，并请求更换万斯先生，但他们的真正问题在于特朗普先生——这位美国总统已经证明了伊朗的威胁是虚假的。",
-      "我们在周六的报纸上提出了解除封锁的选项，只要特朗普先生愿意接受能源市场的损失，这个方案就是合理的。总统在周日写道：“伊朗不会被允许从这种非法行为中获利。”为什么只有伊朗可以免于承担其在霍尔木兹地区的非法行为的后果，同时还能从全球其他地区的贫困中获利呢？即使美国试图对伊朗政权施加压力，但美国却通过鼓励伊朗的石油出口来削弱自己的实力。现在，伊朗有动机恢复海峡的航运秩序。中国也是如此，中国的油轮一直享有优先运输权。与其像美国情报机构所怀疑的那样向伊朗走私新的防空系统，不如让北京方面施加压力，促使伊朗恢复石油运输。",
-      "特朗普先生表示，美国海军甚至会扣押那些试图逃出海湾的油轮，如果美国能够做到这一点，这对中国来说将是一个新的打击。总统还补充说，在盟友的帮助下，美国海军还将清理霍尔木兹海峡——这是实现最终目标、重新开放霍尔木兹海峡的关键步骤。伊朗政权必须更加重视这一威胁。",
+      "该政权声称美国的要求过高，但特朗普先生坚持要求伊朗拆除其核计划是正确的。在2015年巴拉克·奥巴马签署的核协议谈判期间，伊朗外长贾瓦德·扎里夫突然退出谈判，而美国国务卿约翰·克里则追了上去。这种谈判局面，是协议允许伊朗继续浓缩铀、为相关限制设定到期条款，并让伊朗保留相关设施的原因之一。",
+      "通过选择退出，特朗普先生向伊朗政权表明，不要期望会出现类似的情况。通过让较为温和的万斯先生执行这一决定，总统还表明，伊朗将无法利用美国政府的内部分歧来谋取利益。伊朗政权之前曾抱怨过美国前特使，并要求由万斯出面，但他们的真正问题在于特朗普先生——这位美国总统已经证明了伊朗的威胁是虚假的。",
+      "我们在周六的报纸上提出了实施封锁的选项，只要特朗普先生愿意接受能源市场的损失，这个方案就是合理的。总统在周日写道：“伊朗不会被允许从这种非法行为中获利。”为什么只有伊朗可以免于承担其在霍尔木兹地区的非法行为的后果，同时还能一边赚钱，一边让世界其他地区缺乏能源呢？即使美国试图对伊朗政权施加压力，但美国却鼓励伊朗出口石油，削弱了施压的效果。现在，伊朗有动机恢复海峡的航运秩序。中国也是如此，中国的油轮一直享有优先运输权。与其像美国情报机构所怀疑的那样向伊朗走私新的防空系统，不如让北京方面施加压力，促使伊朗恢复石油运输。",
+      "特朗普先生表示，美国海军甚至会扣押那些交了通行费、得以驶出海湾的油轮，如果美国能够做到这一点，这对中国来说将是一个新的打击。总统还补充说，在盟友的帮助下，美国海军还将清除霍尔木兹海峡的水雷——这是实现最终目标、重新开放霍尔木兹海峡的关键步骤。伊朗政权必须更加重视这一威胁。",
       "该政权还必须重新考虑美国发动空袭以摧毁伊朗在哈里吉岛的石油出口基础设施的可能性。在美方的政策旨在确保伊朗的石油供应不受影响的情况下，这种可能性原本并不大。但现在，这种可能性似乎变得现实了，尤其是如果特朗普认为封锁政策过于缓慢的话。在数周或数月的时间里，封锁措施将严重打击该政权的收入，但总统可能希望能在谈判桌上更快地看到成果。任何减少能源供应的措施，即使是伊朗目前所允许的少量供应，都会对市场和美国的盟友产生影响，尤其是在亚洲地区。如果封锁措施得以实施，石油价格将会急剧上涨。总统显然已经意识到这一点。他正在告诉伊朗领导人，他们不会通过拖延战术来赢得任何好处。",
-      "“伊朗承诺开放霍尔木兹海峡，但他们故意没有实现这一承诺，”特朗普在周日写道。他被误导去接受停火协议，而如果石油无法在该地区流动，那么就没有理由减轻对伊朗政权的压力。石油出口是一个更好的目标，而不是特朗普上周那些试图摧毁伊朗“文明”或所有石油设施的误导性威胁。",
+      "“伊朗承诺开放霍尔木兹海峡，但他们故意没有实现这一承诺，”特朗普在周日写道。他被误导去接受停火协议，而如果石油无法在该地区流动，那么就没有理由减轻对伊朗政权的压力。石油出口是一个更好的目标，而不是特朗普上周那些试图摧毁伊朗“文明”或所有发电厂的误导性威胁。",
       "正如总统在第一次任期中所说的，美国不应发动一场自己并不打算获胜的战争。他现在的挑战是向伊朗政权证明，他的话是认真的。"
     ],
     "vocabulary": [
@@ -3597,12 +3600,13 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "资质"
       },
       {
-        "form": "nondescript",
+        "form": "non-descript",
         "ipa": "/ˈnɒndɪskrɪpt/",
         "pos": "adj.",
         "meaning": "无特征的；平庸的；毫无个性的",
         "definition": "having no interesting or unusual features or qualities",
-        "zh": "无特征的；平庸的；毫无个性的"
+        "zh": "无特征的；平庸的；毫无个性的",
+        "headword": "nondescript"
       },
       {
         "form": "undermines",
@@ -4365,22 +4369,22 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     "paragraphs": [
       "Years ago, when I was in college, I visited the dorm room of a fellow student I was dating. On the wall above his desk he had posted a handwritten sign.“Just do it,”it read, in blocky letters. Nike’s slogan was intended to capture an attitude toward athletic endeavors, but this undergrad was applying it to mental exertions. I pictured him sitting at his desk, working hour after hour on his German verb conjugations or econ problem sets. At some point he would become restless, lose focus—then look up at his sign, set his jaw and turn back to his studies, determined to crush them like a 100-meter dash.",
       "My classmate back then was doing exactly what our culture commands when we are faced with challenging cognitive tasks: Buckle down, apply more effort, work the brain ever harder. This, we’re told, is how we get good at thinking. The message comes at us from multiple directions. Psychology promotes a tireless kind of grit as the quality essential to optimal performance; the growth mind-set advises us to imagine the brain as a muscle and to believe that exercising it vigorously will make it stronger. Popular science accounts of the brain extol its power and plasticity, calling it astonishing, extraordinary, unfathomably complex. This impressive organ, we’re led to understand, can more than meet any demands we might make of it.",
-      "In the 25 years since I graduated from college, such demands have relentlesslyratcheted up. The quantity and complexity of the mental work expected of successful students and professionals have mounted; we’ve responded by pushing ever harder on that lump of gray matter in our heads.",
-      "The result has not been a gratifyingbulking up of our neural “muscle.” On the contrary, all the mental effort we’ve mustered over the past year has left many of us feeling depleted and distracted, unequal to the tasks that never stop arriving in our inboxes. When the work we’re putting in doesn’t produce the advertised rewards, we’re inclined to find fault with ourselves. Maybe we’re insufficiently gritty; maybe, we think, we’re just not smart enough. But this interpretation is incorrect. What we’re coming up against are universal limits, constraints on the biological brain that are shared by every human on the planet. Despite the hype, our mental endowment is not boundlessly powerful or endlessly plastic. The brain has firm limits—on its ability to remember, its capacity to pay attention, its facility with abstract and nonintuitive concepts—and the culture we have created for ourselves now regularly exceeds these limits.",
+      "In the 25 years since I graduated from college, such demands have relentlessly ratcheted up. The quantity and complexity of the mental work expected of successful students and professionals have mounted; we’ve responded by pushing ever harder on that lump of gray matter in our heads.",
+      "The result has not been a gratifying bulking up of our neural “muscle.” On the contrary, all the mental effort we’ve mustered over the past year has left many of us feeling depleted and distracted, unequal to the tasks that never stop arriving in our inboxes. When the work we’re putting in doesn’t produce the advertised rewards, we’re inclined to find fault with ourselves. Maybe we’re insufficiently gritty; maybe, we think, we’re just not smart enough. But this interpretation is incorrect. What we’re coming up against are universal limits, constraints on the biological brain that are shared by every human on the planet. Despite the hype, our mental endowment is not boundlessly powerful or endlessly plastic. The brain has firm limits—on its ability to remember, its capacity to pay attention, its facility with abstract and nonintuitive concepts—and the culture we have created for ourselves now regularly exceeds these limits.",
       "Fortunately, there is an alternative. It entails inducing the brain to play a different role: less workhorse, more orchestra conductor. Instead of doing so much in our heads, we can seek out ways to shift mental work onto the world around us and to supplement our limited neural resources with extraneural ones. These platforms for offloading, these resources for supplementation, are readily available and close at hand. They fall into four categories, the first and most obvious being our tools. Technology is designed to fulfill just this function— who remembers telephone numbers anymore, now that our smartphones can supply them?—and we’re accustomed to using our devices to both unburden the mind and augment its capacity.",
       "But there are other resources, perhaps even more powerful, that we often overlook. For example, our bodies.",
-      "The burgeoning field of embodied cognition has demonstrated that the body—its sensations, gestures and movements—plays an integral role in the thought processes that we usually locate above the neck. The body is especially adept at alerting us to patterns of events and experience, patterns that are too complex to be held in the conscious mind. When a scenario we encountered before crops up again, the body gives us a nudge: communicating with a shiver or a sigh, a quickening of the breath or a tensing of the muscles. Those who are attuned to such cues can use them to make more-informed decisions. A study led by a team of economists and neuroscientists in Britain, for instance, reported that financial traders who were better at detecting their heartbeats—a standard test of what is known as interoception, or the ability to perceive internal signals— made more profitable investments and lasted longer in that notoriouslyvolatile profession.",
+      "The burgeoning field of embodied cognition has demonstrated that the body—its sensations, gestures and movements—plays an integral role in the thought processes that we usually locate above the neck. The body is especially adept at alerting us to patterns of events and experience, patterns that are too complex to be held in the conscious mind. When a scenario we encountered before crops up again, the body gives us a nudge: communicating with a shiver or a sigh, a quickening of the breath or a tensing of the muscles. Those who are attuned to such cues can use them to make more-informed decisions. A study led by a team of economists and neuroscientists in Britain, for instance, reported that financial traders who were better at detecting their heartbeats—a standard test of what is known as interoception, or the ability to perceive internal signals— made more profitable investments and lasted longer in that notoriously volatile profession.",
       "The body is also uniquely capable of grounding abstract concepts in the concrete terms that the brain understands best. Abstract concepts are the order of the day in physics class; conventional modes of instruction, like lectures and textbooks, often fail to convey them effectively. Some studies in the field of physics education found that students’ understanding of the subject is less accurate after an introductory college physics course. What makes a difference is offering students a bodily experience of the topic they’re learning about. They might encounter torque, for example, by holding an axle on which two bicycle wheels have been mounted. When the wheels are spun and the axle is tilted from horizontal to vertical, the student handling it feels the resistive force that causes objects to rotate. Such exposures produce a deeper level of comprehension, psychological research has found, leading to higher test scores, especially on more challenging theoretical questions."
     ],
     "paragraphTranslations": [
-      "许多年前，当我还在大学时，我拜访了与我交往的一位同学的宿舍。在他的书桌上方的墙上，他贴了一句话，是用手写体写的。“放手去做吧”，用粗体字写着。耐克的口号原本是用来表达对待体育活动的态度，但这位大学生却将其应用于精神层面的努力。我想象着他坐在书桌前，一小时又一小时地研究德语动词变形或经济问题。在某个时刻，他会变得焦躁不安，失去专注力——然后抬头看向那句话，咬紧牙关，继续投入学习，决心要像参加100米短跑一样，全力以赴。",
+      "许多年前，当我还在大学时，我拜访了与我交往的一位同学的宿舍。在他的书桌上方的墙上，他贴了一句话，是用手写体写的。“放手去做吧”，用粗体字写着。耐克的口号原本是用来表达对待体育活动的态度，但这位大学生却将其应用于精神层面的努力。我想象着他坐在书桌前，一小时又一小时地做德语动词变位练习或经济学习题。在某个时刻，他会变得焦躁不安，失去专注力——然后抬头看向那句话，咬紧牙关，继续投入学习，决心要像参加100米短跑一样，全力以赴。",
       "当时的同学在做需要高度思维的挑战性任务时，确实遵循了我们文化所倡导的做法：全力以赴、更加努力地工作，不断锻炼自己的大脑。我们被告知，这就是如何变得善于思考的方法。这种观念从多个方向传递给我们。心理学推崇一种不懈努力的精神，认为这是取得最佳表现的关键；成长型思维则教导我们将大脑视为一种“肌肉”，并相信通过积极锻炼，大脑会变得更强大。科普文章对大脑的力量和可塑性进行了赞美，称其令人惊叹、非凡且复杂得难以理解。我们被引导去理解，这个令人印象深刻的器官能够满足我们可能提出的所有要求。",
-      "自从我大学毕业以来的25年里，这种要求一直在不断加剧。成功的学生和专业人士需要完成的脑力劳动量及其复杂性都增加了；作为回应，我们不断努力，以完成那些位于我们头脑中的“灰色物质”任务。",
-      "结果并没有像我们预期的那样，让我们的大脑能力得到提升。相反，过去一年里我们所付出的所有精神努力，让许多人感到疲惫和注意力不集中，根本无法应对那些不断出现在我们邮箱中的任务。当我们付出的努力并没有带来预期的效果时，我们往往会自责不已。也许我们认为自己不够努力；或者，我们只是觉得自己不够聪明。但这样的解释是不正确的。我们面对的是一些普遍的局限性，这些局限性是生物大脑所面临的限制，而每个人类成员都面临着这些限制。尽管有各种宣传，我们的大脑的能力并不是无限强大的，也不是可以无限改变的。大脑在记忆能力、注意力集中能力以及处理抽象和非直观概念的能力方面都有明确的限制，而我们创造出来的文化，实际上已经超出了这些限制。",
-      "幸运的是，还有另一种选择。这种选择是让大脑扮演不同的角色——不再那么“勤奋地工作”，而是更像“乐团指挥”。我们不必在脑海中做太多事情，而是可以寻找方法，将脑力劳动转移到周围的世界中，并用外部资源来补充我们有限的神经资源。这些能够减轻负担、能够补充资源的手段，其实都是现成且易于获取的。它们可以分为四类，第一类也是最显而易见的，就是我们所使用的工具。技术正是为了满足这一功能而设计的——既然智能手机可以为我们提供电话号码，我们还有谁还会记得电话号码呢？——而且我们早已习惯于使用这些设备，既减轻大脑的负担，又增强其能力。",
+      "自从我大学毕业以来的25年里，这种要求一直在不断加剧。成功的学生和专业人士需要完成的脑力劳动量及其复杂性都增加了；作为回应，我们则不断给脑袋里的那团灰质加码。",
+      "结果，我们的神经“肌肉”并没有如愿壮大。相反，过去一年里我们所付出的所有精神努力，让许多人感到疲惫和注意力不集中，根本无法应对那些不断出现在我们邮箱中的任务。当我们付出的努力并没有带来预期的效果时，我们往往会自责不已。也许我们认为自己不够努力；或者，我们只是觉得自己不够聪明。但这样的解释是不正确的。我们面对的是一些普遍的局限性，这些局限性是生物大脑所面临的限制，而每个人类成员都面临着这些限制。尽管有各种宣传，我们的大脑的能力并不是无限强大的，也不是可以无限改变的。大脑在记忆能力、注意力集中能力以及处理抽象和非直观概念的能力方面都有明确的限制，而我们创造出来的文化，实际上已经超出了这些限制。",
+      "幸运的是，还有另一种选择。这种选择是让大脑扮演不同的角色——少做拉车的马，多做乐团指挥。我们不必在脑海中做太多事情，而是可以寻找方法，将脑力劳动转移到周围的世界中，并用外部资源来补充我们有限的神经资源。这些能够减轻负担、能够补充资源的手段，其实都是现成且易于获取的。它们可以分为四类，第一类也是最显而易见的，就是我们所使用的工具。技术正是为了满足这一功能而设计的——既然智能手机可以为我们提供电话号码，我们还有谁还会记得电话号码呢？——而且我们早已习惯于使用这些设备，既减轻大脑的负担，又增强其能力。",
       "但还有其他资源，或许甚至更强大，只是我们常常忽略了它们。例如，我们的身体。",
-      "随着“具身认知”这一领域的不断发展，人们已经认识到：身体——包括其感觉、手势和动作——在我们通常认为属于“意识层面”的思维过程中，起着不可或缺的作用。身体特别擅长提醒我们各种事件和经历的模式，这些模式过于复杂，无法被意识所把握。当之前遇到的情况再次出现时，身体会给我们一个提示：通过身体的颤抖、叹息、呼吸的急促或肌肉的紧张来传达这些信息。那些能够感知到这些信号的人，就可以利用这些信号来做出更明智的决策。例如，一项由英国经济学家和神经科学家团队进行的研究表明，那些更擅长感知自己心跳的金融交易者，能够做出更盈利的投资，并且在这个风险极高的职业中能够持续更长时间。",
-      "人体还特别能够将抽象概念转化为大脑最容易理解的具体形式。在物理课上学的是抽象概念；传统的教学方式，如讲座和教科书，往往无法有效地传达这些概念。一些关于物理教育的研究发现，学生在完成大学物理入门课程后，对物理概念的理解会有所降低。关键在于让学生通过身体体验来学习这些概念。例如，通过握住一个轴上装有两个自行车轮来让学生体验扭矩。当车轮旋转且轴从水平位置倾斜到垂直位置时，学生会感受到导致物体旋转的阻力。心理学研究发现，这种体验能够提升理解深度，从而提高考试成绩，尤其是在解决更具挑战性的理论问题时。"
+      "随着“具身认知”这一领域的不断发展，人们已经认识到：身体——包括其感觉、手势和动作——在我们通常以为只发生在颈部以上的思维过程中，起着不可或缺的作用。身体特别擅长提醒我们各种事件和经历的模式，这些模式过于复杂，无法被意识所把握。当之前遇到的情况再次出现时，身体会给我们一个提示：通过身体的颤抖、叹息、呼吸的急促或肌肉的紧张来传达这些信息。那些能够感知到这些信号的人，就可以利用这些信号来做出更明智的决策。例如，一项由英国经济学家和神经科学家团队进行的研究表明，那些更擅长感知自己心跳的金融交易员（这是测量“内感受”，即感知身体内部信号的标准方法之一），能够做出更盈利的投资，并且在这个风险极高的职业中能够持续更长时间。",
+      "人体还特别能够将抽象概念转化为大脑最容易理解的具体形式。在物理课上学的是抽象概念；传统的教学方式，如讲座和教科书，往往无法有效地传达这些概念。一些关于物理教育的研究发现，学生在完成大学物理入门课程后，对物理概念的理解会有所降低。关键在于让学生通过身体体验来学习这些概念。例如，让学生握住一根装有两个自行车轮的轴，从中体验扭矩。当车轮旋转且轴从水平位置倾斜到垂直位置时，学生会感受到导致物体旋转的阻力。心理学研究发现，这种体验能够提升理解深度，从而提高考试成绩，尤其是在解决更具挑战性的理论问题时。"
     ],
     "vocabulary": [
       {
@@ -5505,16 +5509,16 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "Let’s start with the elephant that’s not in the room. The new bio-pic “Michael” includes no mention that its protagonist, the late pop star Michael Jackson, faced multiple accusations of child sexual abuse. The allegations (which Jackson denied) were addressed in an earlier cut of the film. But the relevant scenes were reportedly removed at the insistence of Jackson’s estate, on the grounds that its settlement with an accuser prohibited it from depicting or mentioning him. This dismaying course of events reflects a major problem with bio-pics: that the involvement of interested parties risks distorting a life story by sanitizing it, leaving out events that would make the subject look bad. This dilemma is even more pronounced for bio-pics of musicians, which depend upon rights holders granting use of the subject’s music.",
       "When it comes to a story as well known as Jackson’s, the sanitizing hardly seems worth it, because the absence of the accusations is as conspicuous as their presence would have been. Setting aside the woeful omission, though, and considering the film outside the realm of preëxisting facts, as if it were a work of fiction about a fictitious character, “Michael” still counts as only a modestly noteworthy achievement, enjoyable yet flawed—because it contains other, artistic blind spots that keep the drama thin and narrow.“Michael” explores the practicalities by which an artist’s raw talent is refined, a group of local performers reaches the big spotlight, and famous figures are transformed into global phenomena. The movie offers catchy narrative anecdotes that form a coherent and poignant portrait, but it fails to fill out its themes with much insight into the artistic consciousness.",
       "The story starts one evening in 1966, in the living room of the Jackson family, in their home town of Gary, Indiana. There, the patriarch, Joseph presses the child Michael and four of Michael’s older brothers into rehearsal. Joseph is a steel-mill worker, and he exerts authoritarian power over the kids in the hope of making them successful performers and thus freeing them from the world of manual labor in which he’s stuck. At first, he commands them with a mere tone of menace. Then one night, after the group returns home late from a local gig, he demands that they rehearse; when his wife and the kids’ mother, Katherine, says that Michael is too tired, Joseph beats him with a belt. The act of physical brutality also serves as a warning to Katherine that she can’t protect the children from him.",
-      "In bed afterward, recovering from his father’s assault, Michael reads an illustrated Peter Pan book in which a drawing of the villainous Captain Hook is hand-labelled “Joseph”—a blatantforeshadowing of Michael’s refuge in a fantasy version of childhood. Soon, his real childhood is overtaken by his career, when Joseph pulls the group—now called the Jackson Five—out of school for a Chicago gig. The movie doesn’t take its time: cut to Los Angeles, where the Jackson Five is recording for Motown, under the guidance of its founder, Berry Gordy. Gordy coaches Michael through the vocals of “I Want You Back” and, in the process, initiates him in the technical art of making records. He also offers a form of mentorship altogether different from Joseph’s reign of terror. As the lead singer and the prime personality of the Jackson Five, Michael is propelled into stardom and the compromises that come with it, starting when Gordy advises him to lie about his age. One compromise that weighs heavily on him is the fact that he has no friends, and the depiction of him as an isolated, idiosyncratic young adolescent stokes pathos simply and plainly. To fill his solitude, he buys animals (a snake, a rat, a llama; eventually, a chimpanzee and even a giraffe). Human peers, he laments, only gawk at him and want a photo.",
+      "In bed afterward, recovering from his father’s assault, Michael reads an illustrated Peter Pan book in which a drawing of the villainous Captain Hook is hand-labelled “Joseph”—a blatant foreshadowing of Michael’s refuge in a fantasy version of childhood. Soon, his real childhood is overtaken by his career, when Joseph pulls the group—now called the Jackson Five—out of school for a Chicago gig. The movie doesn’t take its time: cut to Los Angeles, where the Jackson Five is recording for Motown, under the guidance of its founder, Berry Gordy. Gordy coaches Michael through the vocals of “I Want You Back” and, in the process, initiates him in the technical art of making records. He also offers a form of mentorship altogether different from Joseph’s reign of terror. As the lead singer and the prime personality of the Jackson Five, Michael is propelled into stardom and the compromises that come with it, starting when Gordy advises him to lie about his age. One compromise that weighs heavily on him is the fact that he has no friends, and the depiction of him as an isolated, idiosyncratic young adolescent stokes pathos simply and plainly. To fill his solitude, he buys animals (a snake, a rat, a llama; eventually, a chimpanzee and even a giraffe). Human peers, he laments, only gawk at him and want a photo.",
       "With this plethora of behind-the-scenes incidents, “Michael” becomes a vigorously effective business movie. Unfortunately, it’s far less detailed or effective in its portrayal of the title character, and the trouble starts with the script, which omits many matters of incontrovertible interest even beyond the allegations of child abuse. For starters, there’s nothing of the eternal triangle of sex, politics, and money. The story is filled with dealmaking, but just how rich the Jackson family, and Michael himself, get from their success goes unspoken, unsuggested—except that it’s plenty. As for politics, a TV report about gang violence inspires Michael to head into Los Angeles (accompanied by his bodyguard and driver) to meet some streetwise young people in the hope of using dance to bring peace, but his awareness of the world seems to go no further. Sex, meanwhile, is simply not a part of Michael’s life in any way, nor is its absence acknowledged—is he naïve, shy, asexual, repressed? Even Michael’s social life is left blank, far beyond his adolescent solitudes."
     ],
     "paragraphTranslations": [
       "这部新电影详细描述了让迈克尔·杰克逊成为明星背后的种种运作，但并未提及他的私人生活。",
-      "让我们从那个“房间里没有的大象”开始讲起。这部新的传记电影《迈克尔》中完全没有提及，其主角、已故流行音乐明星迈克尔·杰克逊曾面临多项儿童性虐待的指控。这些指控（杰克逊予以否认）在电影的早期版本中已有提及。但据报道，由于杰克逊的遗产管理方的要求，这些相关场景被删除了，理由是他们与原告之间的协议禁止在电影中描绘或提及杰克逊。这一令人失望的情况反映了传记电影的一个主要问题：相关方的介入可能会扭曲历史事实，因为他们会选择性地忽略那些可能让主角显得不光彩的事件。对于音乐家的传记电影来说，这一困境更为明显，因为这类电影需要得到版权持有者的许可才能使用相关音乐。",
-      "对于像《迈克尔》这样广为人知的作品来说，删减某些内容似乎并不值得，因为那些被省略的情节片段同样明显，就像那些原本应该存在的情节一样。不过，抛开这种令人遗憾的省略不谈，考虑到这部电影并非基于已有的事实而创作，它更像是一部关于虚构角色的虚构作品。尽管如此，《迈克尔》仍然算得上是一次相当不错的成就——虽然它仍然存在许多缺陷，但依然具有观赏性。不过，这部电影在艺术表现上仍有许多不足之处，这些不足使得剧情显得单薄而狭隘。《迈克尔》探讨了艺术家如何通过实践来提升自己的才华，一群当地表演者如何成为焦点人物，以及著名人物如何转变为全球性的现象。这部电影提供了一些引人入胜的叙事片段，这些片段构成了一幅连贯而富有感染力的画面，但它在对艺术本质的理解上却缺乏深度。",
+      "让我们从那个“房间里没有的大象”开始讲起。这部新的传记电影《迈克尔》中完全没有提及，其主角、已故流行音乐明星迈克尔·杰克逊曾面临多项儿童性虐待的指控。这些指控（杰克逊予以否认）在电影的早期版本中已有提及。但据报道，由于杰克逊的遗产管理方的要求，这些相关场景被删除了，理由是他们与原告之间的协议禁止在电影中呈现或提及这名指控者。这一令人失望的情况反映了传记电影的一个主要问题：相关方的介入可能会扭曲历史事实，因为他们会选择性地忽略那些可能让主角显得不光彩的事件。对于音乐家的传记电影来说，这一困境更为明显，因为这类电影需要得到版权持有者的许可才能使用相关音乐。",
+      "对于杰克逊这样广为人知的人生故事来说，粉饰似乎不值，因为淡化那些指控，与直接拍出来一样显眼。不过，抛开这种令人遗憾的省略不谈，暂且抛开已知事实，把影片当成一部描写虚构人物的虚构作品来评判，《迈克尔》仍然算得上是一次相当不错的成就——虽然它仍然存在许多缺陷，但依然具有观赏性。不过，这部电影在艺术表现上仍有许多不足之处，这些不足使得剧情显得单薄而狭隘。《迈克尔》探讨了艺术家如何通过实践来提升自己的才华，一群当地表演者如何成为焦点人物，以及著名人物如何转变为全球性的现象。这部电影提供了一些引人入胜的叙事片段，这些片段构成了一幅连贯而富有感染力的画面，但它在对艺术本质的理解上却缺乏深度。",
       "这个故事发生在1966年的一个傍晚，地点是印第安纳州加里市，杰克逊一家居住的客厅里。父亲约瑟夫把小迈克尔和他的四个哥哥们叫到一边进行排练。约瑟夫是一名钢铁工厂的工人，他对孩子们拥有绝对的权威，希望他们能成为成功的表演者，从而摆脱他所处的体力劳动工作。起初，他用一种充满威胁的语气命令孩子们排练。后来，有一天晚上，当孩子们从当地的演出活动回来后，他要求他们继续排练；当他的妻子以及孩子们的母亲凯瑟琳说迈克尔太累了时，约瑟夫就用皮带打了他。这种身体上的暴力行为也向凯瑟琳发出了一个警告，即她无法保护孩子们免受他的伤害。",
-      "在床上休息时，迈克尔从父亲的攻击中恢复过来，他读了一本配有插图的《彼得·潘》书籍。书中有一幅描绘反派角色胡克船长的插图，标题被故意标为“约瑟夫”——这显然是对迈克尔在幻想般的童年时期的避风港的暗示。不久之后，他的真实童年就被他的职业生涯所取代，当时约瑟夫带领着这个现在被称为“杰克逊五兄弟”的团体离开学校，去芝加哥参加演出。电影没有浪费时间：镜头立刻转到了洛杉矶，杰克逊五兄弟在Berry Gordy的指导下为Motown唱片公司录制歌曲。Gordy通过指导迈克尔演唱《I Want You Back》来传授他录制唱片的技术。他还提供了一种与约瑟夫的恐怖统治完全不同的指导方式。作为杰克逊五兄弟的主唱和核心人物，迈克尔迅速成名，但同时也不得不接受各种妥协。从那时起，戈迪就建议他虚报年龄。其中一个让他倍感压力的妥协是，他没有朋友。而将他描绘成一个孤独、古怪的少年形象，无疑会加剧这种孤独感。为了填补自己的孤独感，他养了各种动物——一条蛇、一只老鼠、一只骆驼；后来还养了黑猩猩，甚至还有长颈鹿。他感叹，人类的同龄人只会对他投以好奇的目光，甚至想要和他合影。",
-      "在如此众多幕后事件的影响下，《迈克尔》成为了一部非常成功的商业电影。不幸的是，它在对主角形象的刻画上却远不如人意，而问题始于剧本——剧本中遗漏了许多即使不考虑儿童虐待指控也至关重要的事情。首先，影片中完全没有涉及那些常见的性、政治与金钱之间的三角关系。故事充满了商业交易的内容，但杰克逊家族以及迈克尔本人从他们的成功中获得了多少财富，这一点并未被提及——只是说他们确实很富有。至于政治方面，一篇关于帮派暴力的新闻报道促使迈克尔前往洛杉矶，与一些街头青年会面，希望利用舞蹈来促进和平，但他对这个世界的了解似乎仅限于此而已。与此同时，性完全不是迈克尔生活的一部分，甚至没有人承认这一点——他是天真、害羞、无性恋者还是受压抑的人呢？就连迈克尔的社交生活也完全被忽略了，远远超出了他青少年时期那种孤独的生活方式。"
+      "在床上休息时，迈克尔从父亲的攻击中恢复过来，他读了一本配有插图的《彼得·潘》书籍。书中有一幅描绘反派角色胡克船长的插图，图上有人手写标注“约瑟夫”——这直白地预示了迈克尔日后会在一个幻想中的童年世界里寻找庇护。不久之后，他的真实童年就被他的职业生涯所取代，当时约瑟夫带领着这个现在被称为“杰克逊五兄弟”的团体停课离校，去芝加哥参加演出。电影没有浪费时间：镜头立刻转到了洛杉矶，杰克逊五兄弟在Berry Gordy的指导下为Motown唱片公司录制歌曲。Gordy通过指导迈克尔演唱《I Want You Back》来传授他录制唱片的技术。他还提供了一种与约瑟夫的恐怖统治完全不同的指导方式。作为杰克逊五兄弟的主唱和核心人物，迈克尔迅速成名，但同时也不得不接受各种妥协。从那时起，戈迪就建议他虚报年龄。其中一个让他倍感压力的妥协是，他没有朋友。而将他描绘成一个孤独、古怪的少年形象，直截了当地激起观众的同情。为了填补自己的孤独感，他养了各种动物——一条蛇、一只老鼠、一只美洲驼；后来还养了黑猩猩，甚至还有长颈鹿。他感叹，人类的同龄人只会对他投以好奇的目光，甚至想要和他合影。",
+      "在如此众多幕后事件的影响下，《迈克尔》成了一部把商业运作拍得生动有力的电影。不幸的是，它在对主角形象的刻画上却远不如人意，而问题始于剧本——剧本中遗漏了许多即使不考虑儿童虐待指控也至关重要的事情。首先，影片中完全没有涉及那些常见的性、政治与金钱之间的三角关系。故事充满了商业交易的内容，但杰克逊家族以及迈克尔本人从他们的成功中获得了多少财富，这一点并未被提及——只是说他们确实很富有。至于政治方面，一篇关于帮派暴力的新闻报道促使迈克尔在保镖和司机陪同下走进洛杉矶市区，会见一些熟悉街头生活的年轻人，希望利用舞蹈来促进和平，但他对这个世界的了解似乎仅限于此而已。与此同时，影片里的迈克尔，生活中完全看不到性，影片甚至没点出这种缺席——他是天真、害羞、无性恋者还是受压抑的人呢？就连迈克尔的社交生活也完全被忽略了，远远超出了他青少年时期那种孤独的生活方式。"
     ],
     "vocabulary": [
       {
@@ -7171,9 +7175,9 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "Distinguished members of the 119th Congress, it is here in these very halls that this spirit of liberty and the promise of America’s Founders is present in every session and every vote cast. Not by the will of one, but by the deliberation of many, representing the living mosaic of the United States. In both of our countries, it is the very fact of our vibrant, diverse and free societies that gives us our collective strength, including to support victims of some of the ills that, so tragically, exist in both our societies today."
     ],
     "paragraphTranslations": [
-      "这绝不是我第一次访问华盛顿特区——这个伟大共和国的首都。实际上，这是我第20次访问美国，也是我作为国王和君主的首次访问。这座城市象征着我们共同历史中的一个重要时期，或者用查尔斯·狄更斯的话来说，就是“两个乔治的故事”：第一位总统乔治·华盛顿，以及我的高祖父、乔治三世国王。乔治三世国王从未踏上过美国的土地，请放心，我来到这里并非出于某种阴谋或诡计！",
+      "这绝不是我第一次访问华盛顿特区——这个伟大共和国的首都。实际上，这是我第20次访问美国，也是我作为国王和英联邦元首的首次访问。这座城市象征着我们共同历史中的一个重要时期，或者用查尔斯·狄更斯的话来说，就是“两个乔治的故事”：第一位总统乔治·华盛顿，以及乔治三世国王，我向上数第七代的祖先。乔治三世国王从未踏上过美国的土地，请放心，我来到这里可没有要使什么招数、来打一场后卫战的意思！",
       "这些开国元勋们都是勇敢而富有想象力、有着明确目标的叛逆者。250年前（或者，就像在英国所说的那样，就在前几天……），他们宣布了独立。通过平衡各种力量，并借助多样性来凝聚力量，他们将十三个不同的殖民地联合起来，创建了一个国家，其核心理念是“生命、自由以及追求幸福”。他们携带着英国启蒙运动所留下的伟大遗产，以及那些在英国普通法和《大宪章》中拥有更深厚历史根基的理想，继续前行。",
-      "这些根源非常深远，至今仍然具有生命力。1689年我们颁布的《权利宣言》，不仅是我们君主立宪制的基础，也为许多原则提供了依据——这些原则在1791年颁布的《美国权利法案》中得到了反复重申，而且这些原则往往是以原封未动的文字形式出现的。而这些根源甚至可以追溯到我们的历史更早时期：美国最高法院历史学会计算出，《大宪章》自1789年以来至少被160次最高法院判决所引用，其中尤其被作为行政权力应受到制衡这一原则的基石。这就是为什么在泰晤士河畔的朗尼梅德，人们会立有一块石碑，那里正是1215年《大宪章》签署的地方。这块石碑记载着，那片古老而具有历史意义的土地被英国人民赠予美国，以象征我们共同支持自由的决心，同时也是为了纪念约翰·F·肯尼迪总统。",
+      "这些根源非常深远，至今仍然具有生命力。1689年我们颁布的《权利宣言》，不仅是我们君主立宪制的基础，也为许多原则提供了依据——这些原则在1791年颁布的《美国权利法案》中得到了反复重申，而且这些原则往往是以原封未动的文字形式出现的。而这些根源甚至可以追溯到我们的历史更早时期：美国最高法院历史学会计算出，《大宪章》自1789年以来至少被160次最高法院判决所引用，其中尤其被作为行政权力应受到制衡这一原则的基石。这就是为什么在泰晤士河畔的朗尼梅德，人们会立有一块石碑，那里正是1215年《大宪章》签署的地方。这块石碑记载着，英国人民把这片古老而富有历史意义的遗址中的一英亩土地赠给了美国，以象征我们共同支持自由的决心，同时也是为了纪念约翰·F·肯尼迪总统。",
       "第119届国会的尊敬各位议员，正是在这些大厅里，这种自由的精神以及美国建国者所承诺的理想，在每一场会议和每一项投票中都能得到体现。这种精神并非由某一个人所决定，而是由众多代表美国多元文化的议员们共同商议而成。在我们两个国家，正是这些充满活力、多样化且自由的社会结构，为我们提供了集体力量，包括为那些在当今两个社会中存在的种种问题中的受害者提供支持。"
     ],
     "vocabulary": [
@@ -7195,7 +7199,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "rearguard action",
-        "ipa": "",
+        "ipa": "/ˈrɪə.ɡɑːd ˌæk.ʃən/",
         "pos": "phr.",
         "meaning": "负隅顽抗，垂死挣扎，最后抗争",
         "definition": "a struggle to change or stop something even when it is not likely that you will succeed",
@@ -11830,18 +11834,18 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "在典型的处理器核心中，时钟缓冲器的数量减少了50%，时钟偏差减少了25%，而布线长度则减少了30%。",
       "这些改进背后的关键事实是：所有这些改进都是在固定的工艺节点上实现的。没有从7纳米到5纳米的进展，也没有引入新的光刻技术——只是通过在三维空间中重新组织电路结构，才实现了接近一个工艺节点的性能提升。",
       "为了使LogicFolding能够正常工作，混合键合间距与顶层金属层间距之间的“齿轮比”需要控制在3以下，理想情况下接近1。Kirin 2026的混合键合间距为1.5微米，而顶层金属层的间距约为720纳米，因此齿轮比大约为2。当这个比值接近1时，键合接口处的布线工作量几乎可以忽略不计，两层晶圆可以真正表现为连续的电路结构。",
-      "这需要整个供应链的协调合作：硅通孔的直径和间距必须分别缩小到1.5微米以下和6微米以下；对准精度必须控制在0.5微米以内；通过智能冗余设计，产量必须达到100%。这是一个需要多年时间进行开发的过程，涉及铸造厂、包装设备制造商以及设备供应商之间的协调合作。",
+      "这需要整个供应链的协调合作：硅通孔的直径和间距必须分别缩小到1.5微米以下和6微米以下；对准精度必须控制在0.5微米以内；通过智能冗余设计，良率须接近 100%。这是一个需要多年时间进行开发的过程，涉及晶圆代工厂、封装厂和设备供应商之间的协调合作。",
       "逻辑折叠技术的实现方式",
-      "理解逻辑：Folding的制造过程需要区分两个层次：芯片制造和封装集成。",
-      "从芯片制造的角度来看，LogicFolding需要制造两个完整的芯片晶圆。每个晶圆的制造过程与传统的单层设计相同，采用相同的工艺节点，并经过相同的光刻步骤。7纳米工艺节点需要60-70层掩模，这个数字不会发生变化，因为后续芯片将用于垂直堆叠。因此，从单芯片的角度来看，工艺复杂性并没有增加——只是需要制造两个晶圆而不是一个。",
-      "真正的技术挑战和创新都集中在包装整合阶段。这涉及几个关键工序：",
-      "首先，需要制造出混合式连接接口。",
+      "理解 LogicFolding 的制造过程需要区分两个层次：芯片制造和封装集成。",
+      "从芯片制造的角度来看，LogicFolding需要制造两个完整的芯片晶圆。每个晶圆的制造过程与传统的单层设计相同，采用相同的工艺节点，并经过相同的光刻步骤。7纳米工艺节点需要60-70层掩模，这个数量不会因为芯片随后要做垂直堆叠而改变。因此，从单芯片的角度来看，工艺复杂性并没有增加——只是需要制造两个晶圆而不是一个。",
+      "真正的技术挑战和创新都集中在封装集成阶段。这涉及几个关键工序：",
+      "首先，需要制造出混合键合界面。",
       "其次就是TSV（硅通孔）的制造工艺。",
       "第三是晶圆薄化技术。",
-      "第四是预粘合表面处理。",
-      "最后，对齐过程正在进行中。",
-      "这些封装工艺的特点是其特征尺寸都在微米级别，远大于先进逻辑芯片的纳米级别尺寸。因此，使用深紫外光刻机即可完成这些工艺，无需使用EUV光刻机。不过，这些工艺对工艺控制的要求很高，特别是在对准精度、表面质量和产量控制方面。",
-      "Kirin 2026实现了接近100%的成品率（通过智能冗余设计实现），TSV的故障率控制在每百万份中低于100份，而修复率达到了99.9%。这些数字表明，经过多年的工艺开发，LogicFolding的制造技术已经达到了可以投入生产的水平。从成本角度来看，LogicFolding的额外成本主要来自三个方面：需要制造两个芯片而不是一个芯片，需要新的封装工艺步骤，以及更高的成品率控制要求。这些成本增加是可以接受的，因为所带来的性能提升（频率提高13%，能效提高41%，密度提高55%）以及产品竞争力提升足以支撑这种商业模式。"
+      "第四是键合前的表面处理。",
+      "最后是对准与键合本身。",
+      "这些封装工艺的特点是其特征尺寸都在微米级别，远大于先进逻辑芯片的纳米级别尺寸。因此，使用深紫外光刻机即可完成这些工艺，无需使用EUV光刻机。不过，这些工艺对工艺控制的要求很高，特别是在对准精度、表面质量和良率控制方面。",
+      "Kirin 2026实现了接近100%的成品率（通过智能冗余设计实现），TSV的故障率控制在每百万份中低于100份，而修复率达到了99.9%。这些数字表明，经过多年的工艺开发，LogicFolding的制造技术已经达到了可以投入生产的水平。从成本角度来看，LogicFolding的额外成本主要来自三个方面：需要制造两片芯片晶圆而非一片，需要新的封装工艺步骤，以及更高的成品率控制要求。这些成本增加是可以接受的，因为所带来的性能提升（频率提高13%，能效提高41%，密度提高55%）以及产品竞争力提升足以支撑这种商业模式。"
     ],
     "vocabulary": [
       {
@@ -12076,16 +12080,16 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     "paragraphs": [
       "The Strange Triumph of Kim Jong Un",
       "The 75th anniversary of the Korean Workers Party in October 2020 was not the festive affair that North Korean leader Kim Jong Un wanted it to be. Despite the fireworks, military flyover, and procession of new intercontinental missiles, Kim appeared to wipe away tears when he approached the lectern and apologized to the crowd: “My efforts and sincerity have not been sufficient enough to rid our people of the difficulties in their lives.” The COVID-19 pandemic had been tough for most countries, but it seemed especially portentous for North Korea, which was largely food-insecure, home to a notoriously dilapidated public health-care system, and struggling with a battered economy. Kim himself was humiliated and isolated, both domestically and internationally, after failing to deliver much-needed sanctions relief in some heady high-profile summitry with the leaders of the United States, South Korea, China, and Russia. It was arguably the lowest moment in the Democratic People’s Republic of North Korea’s 78-year history.",
-      "And yet, just five years later, in September 2025, Kim was beaming at a different military parade—in Beijing, where he stood with Chinese leader X and Russian leader Vladimir Putin. North Korean soldiers were now fighting alongside Russian troops in Ukraine, North Korean trade with China had reached healthy pre-pandemic levels, and Kim had been welcomed into a unified cohort of leaders countering U.S. and Western influence. In a stunningreversal of fortune, North Korea today is ascendant in ways not even the most imaginative analyst could have predicted. Kim, whose grip on power has never been stronger, has transformed himself from a global pariah into a global power player in record time.",
+      "And yet, just five years later, in September 2025, Kim was beaming at a different military parade—in Beijing, where he stood with Chinese leader X and Russian leader Vladimir Putin. North Korean soldiers were now fighting alongside Russian troops in Ukraine, North Korean trade with China had reached healthy pre-pandemic levels, and Kim had been welcomed into a unified cohort of leaders countering U.S. and Western influence. In a stunning reversal of fortune, North Korea today is ascendant in ways not even the most imaginative analyst could have predicted. Kim, whose grip on power has never been stronger, has transformed himself from a global pariah into a global power player in record time.",
       "This metamorphosis is the product of both circumstance and skill. The dawn of a new era of great-power competition has been an unwelcome development for many small countries and middle powers, but North Korea has fared better than most by leveraging its nuclear arsenal to avoid getting trampled by bigger players. Kim has also proved uniquely adept at exploiting the opportunities and navigating the currents of this new geopolitics. In approaching relations with China and Russia, he has taken surprising risks, such as fighting a war in Europe and escalating nuclear weapons development, that have paid off.",
       "As a result, his ability to shape regional dynamics is now greater than ever. In the past, Washington has been able to work with Beijing and Moscow, albeit to a limited extent, to restrain North Korea and prevent a military confrontation. But today, the North Korea challenge is both more formidable and more durable. The confluence of U.S.-Chinese tension, Russia’s war in Ukraine, and U.S. allies’ growing distrust of Washington’s intentions and commitment has made for an unpredictable and volatile global situation. North Korea is thus a preview of the obstacles the United States will face as this new order takes shape."
     ],
     "paragraphTranslations": [
-      "金正恩的奇袭胜利",
+      "金正恩出人意料的胜利",
       "2020年10月，朝鲜劳动党成立75周年纪念活动并没有像朝鲜领导人金正恩所期望的那样热闹非凡。尽管有烟花表演、军事飞行表演，以及新型洲际导弹的展示，金正恩在走向讲台时似乎流下了眼泪，并向民众道歉：“我的努力和诚意显然不足以消除我们人民生活中的种种困难。”新冠疫情对大多数国家来说都是一场严峻的考验，但对朝鲜来说则显得尤为严重——该国粮食供应不稳定，公共卫生体系极其落后，经济也状况不佳。金正恩本人也因未能在与美国、韩国、中国和俄罗斯领导人的几次重要峰会上实现预期的制裁缓解措施而受到国内外的羞辱和孤立。这可以说是朝鲜民主人民共和国78年历史上最糟糕的时刻。",
-      "然而，仅仅五年后的2025年9月，金正恩出现在另一场军事阅兵式上——在北京，他与中国领导人习近平和俄罗斯领导人弗拉基米尔·普京一同出席。朝鲜士兵现在与俄罗斯军队一起在乌克兰作战；朝鲜对中国的贸易额已恢复到疫情前的健康水平；金正恩也被接纳为共同对抗美国及西方影响力的领导人团体的一员。命运的逆转令人震惊：今天的朝鲜正以连最富有想象力的分析师都难以预测的方式取得进步。金正恩对权力的掌控力从未如此强大过，他在极短的时间内便从一个被世界遗忘的国家转变为一个全球性的强国。",
-      "这种转变既是环境的产物，也是能力的体现。在大国竞争的新时代到来之际，这对许多小国和中等强国来说并非好事，但朝鲜却通过利用自己的核武库来避免被更强大的对手压制，因此表现相对较好。金正日还表现出非凡的才能，能够充分利用这一新的地缘政治形势带来的机遇。在与中国和俄罗斯的关系方面，他采取了一些令人惊讶的冒险行动，比如在欧洲发动战争以及加速核武器的发展，而这些行动最终带来了回报。",
-      "因此，美国在塑造地区局势方面的能力比以往任何时候都要强。过去，华盛顿能够与北京和莫斯科合作，以有限的方式遏制朝鲜，避免军事冲突。但如今，朝鲜问题既更为严峻，也更为持久。美国与中国的紧张关系、俄罗斯的乌克兰战争，以及美国盟友对华盛顿意图和承诺的不信任，都使得全球局势变得难以预测且充满不确定性。因此，朝鲜问题实际上预示了美国在构建新秩序过程中将面临的诸多挑战。"
+      "然而，仅仅五年后的2025年9月，金正恩满面笑容地出现在另一场阅兵式上——在北京，他与中国领导人 X和俄罗斯领导人弗拉基米尔·普京一同出席。朝鲜士兵现在与俄罗斯军队一起在乌克兰作战；朝鲜对中国的贸易额已恢复到疫情前的健康水平；金正恩也被接纳为共同对抗美国及西方影响力的领导人团体的一员。命运的逆转令人震惊：今天的朝鲜正以连最富有想象力的分析师都难以预测的方式取得进步。金正恩对权力的掌控力从未如此强大过，他在极短的时间内从一个遭国际社会排斥的人，变成了全球政治舞台上的重要参与者。",
+      "这种转变既是环境的产物，也是能力的体现。在大国竞争的新时代到来之际，这对许多小国和中等强国来说并非好事，但朝鲜却通过利用自己的核武库来避免被更强大的对手压制，因此表现相对较好。金正恩也展现出利用新机遇、驾驭地缘政治变化的非凡能力。在与中国和俄罗斯的关系方面，他采取了一些令人惊讶的冒险行动，比如参战欧洲以及加速核武器的发展，而这些行动最终带来了回报。",
+      "因此，金正恩影响地区局势的能力比以往任何时候都强。过去，华盛顿能够与北京和莫斯科合作，以有限的方式遏制朝鲜，避免军事冲突。但如今，朝鲜问题既更为严峻，也更为持久。美国与中国的紧张关系、俄罗斯的乌克兰战争，以及美国盟友对华盛顿意图和承诺的不信任，都使得全球局势变得难以预测且充满不确定性。因此，朝鲜问题实际上预示了美国在这一新秩序逐渐成形的过程中将面临的诸多挑战。"
     ],
     "vocabulary": [
       {
@@ -12121,12 +12125,13 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "游行展示，队列行进，列队展示"
       },
       {
-        "form": "lecterns",
+        "form": "lectern",
         "ipa": "/ˈlektən/",
         "pos": "n.",
         "meaning": "讲台，诵经台",
         "definition": "a stand for holding a book, notes, computer, etc. when you are reading in church, giving a talk, etc.",
-        "zh": "讲台，诵经台"
+        "zh": "讲台，诵经台",
+        "headword": "lectern"
       },
       {
         "form": "portentous",
@@ -12233,12 +12238,13 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "占上风的，更强势的，上升中的；n. 增长的势头"
       },
       {
-        "form": "pariahs",
+        "form": "pariah",
         "ipa": "/pəˈraɪə/",
         "pos": "n.",
         "meaning": "被排斥的人，社会弃儿",
         "definition": "sb. who everyone hates and avoids",
-        "zh": "被排斥的人，社会弃儿"
+        "zh": "被排斥的人，社会弃儿",
+        "headword": "pariah"
       },
       {
         "form": "metamorphosis",
@@ -13137,12 +13143,12 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     ],
     "paragraphTranslations": [
       "将我们与别的猿类区分开来的问题，无论对错，都一直是人类学家们不断探讨的话题。他们的讨论通常集中在语言、工具使用、创造力以及我们非凡的创新能力上。的确，二十年前，这些因素绝对会位居“人类独有的能力”清单的首位。但随着我们对灵长类动物认知能力和行为能力的了解不断加深，我们与它们之间的界限变得模糊起来——这种模糊更多地体现在行为的范围和复杂性上，而非行为的存在与否。以工具的生产和使用为例：黑猩猩在捕捉白蚁时，能够熟练地选择并改造草茎作为“钓竿”，但它们的创新能力有限，因此工具使用的创新过程并不像人类那样具有快速的发展势头。",
-      "然而，人类行为中有一个特点是我们所独有的，但很少成为这些讨论的焦点。这一特点对我们物种的生存至关重要，它由一系列相互关联的生物学、心理学和行为学系统构成，这些系统是在过去五十万年里逐渐演变而来的。然而，直到十年前，我们都没有努力去理解这一特点，因为人们错误地认为这一特点并不重要——实际上，他们认为这一特点是可以被忽视的。这一特点就是人类作为父亲的行为。这一特点没有立即浮现在我们的脑海中，恰恰反映了我们社会对这一关键问题的严重忽视。10年前我开始研究父亲这一主题时，人们普遍认为，父亲对子女的生活贡献甚微，甚至对社会的贡献也微乎其微。人们还认为，男性所表现出的任何育儿行为，都是后天学习的结果，而非与生俱来的父亲角色。媒体中的父亲故事往往聚焦于父亲的“缺席”现象，以及这一现象对我们社会的负面影响，尤其是对社会中反社会行为和药物成瘾问题的影响，尤其是针对儿子们而言。人们几乎没有意识到，大多数男性，无论是否与子女同住，都投入了大量的时间和精力来照顾他们的生活。人们理所当然地认为，父亲无法像母亲那样与子女建立深厚的情感联系，因为他们的角色只是作为次要的家长，由于工作原因，他们与家庭保持着一定的距离。相关文献中缺乏对这些问题的深入探讨，以及其中的概括性和刻板印象，实在令人震惊。作为一名人类学家，我之所以难以接受这种描述，有两个原因。",
-      "首先，作为一名以灵长类动物学为研究方向的研究生，我知道在灵长类动物中，那些会持续陪伴孩子、而不是在交配完成后立即离开的父亲的群体非常稀少。这种现象主要出现在南美洲的一些猴子物种中，而在类人猿中则完全不存在，只有人类例外。事实上，人类属于哺乳动物中仅有的5%具有“投资型父亲”特征的物种。我知道，鉴于进化的局限性，人类这种具有复杂解剖学、神经学、生理学以及行为学特征的家庭模式，只有在父亲对子女的投入对物种生存至关重要的条件下，才会出现。",
-      "其次，作为一名研究人类社会结构与习俗的人类学家，这些内容与理解人类本质至关重要。我惊讶地发现，我们很少将父亲这一重要角色作为研究对象来进行分析。在众多关于家庭与母亲角色的研究中，确实提到了育儿过程中的合作性，但父亲作为研究对象的案例却极为罕见。当我们在对自己物种的认知上存在如此明显的空白时，我们如何能真正称自己为人类科学家呢？因此，受自身最近成为父母的经历所驱动，我开始了一项基于两个非常广泛且重要问题的研究：人类父亲究竟是谁？他究竟扮演着怎样的角色？",
-      "要理解父亲在人类社会中的角色，我们必须先了解为什么这种角色会在我们的猿类中出现，而在其他物种中则不会出现。答案必然与我们的独特解剖结构和生活史有关。任何一位父母都明白，人类婴儿在刚出生时都极其依赖父母。这一现象是由于我们双足行走的习性导致的骨盆狭窄，以及我们异常庞大的大脑——与我们体型相符的哺乳动物相比，我们的大脑体积要大六倍。",
-      "没有父亲的参与，以及对孩子，进而对家族遗传血脉的威胁，总的来说，继续留在父亲身边是明智的选择。父亲被激励去专注于与一个女性、一个家庭建立关系，而拒绝与其他女性建立关系，因为那样一来，他作为父亲的身份就不那么可靠了。随着时间的推移，人类生活的复杂性逐渐增加，人类生命历程也出现了另一个阶段：青春期。这是一段学习和探索的时期，在性成熟带来的各种干扰出现之前，父亲们真正发挥了自己的作用。因为对于青春期前的孩子来说，有很多东西需要学习，比如合作的规则、狩猎技巧、工具的制作方法，以及关于当地环境及其居民的知识。母亲们仍然专注于下一代孩子的生育工作，因此她们能够给予青少年的生活经验就会受到限制。所以，成为老师的角色就落在了父亲身上。",
-      "这一点对于我们同事在全球范围内研究的那些父亲们来说仍然适用。在所有文化中，无论经济模式如何，父亲都会教导子女在特定环境中生存所需的基本技能。在肯尼亚的基普西吉斯部落中，父亲们会教导儿子们有关茶叶种植的实际与经济方面的知识。从九、十岁开始，男孩们就会被带到田里，学习生产可食用作物所需的实用技能。此外，他们还有机会参加只有男性才能参加的社交活动，在这些活动中他们会参与交易，从而掌握谈判技巧以及建立必要的人际关系，这对于在如此艰难、边缘化的环境中取得成功至关重要。",
+      "然而，人类行为中有一个特点是我们所独有的，但很少成为这些讨论的焦点。这一特点对我们物种的生存至关重要，它由一系列相互关联的生物学、心理学和行为学系统构成，这些系统是在过去五十万年里逐渐演变而来的。然而，直到十年前，我们都没有努力去理解这一特点，因为人们错误地认为这一特点并不重要——实际上，他们认为这一特点是可以被忽视的。这一特点就是人类作为父亲的行为。这一特点没有立即浮现在我们的脑海中，恰恰反映了我们社会对这一关键问题的严重忽视。10年前我开始研究父亲这一主题时，人们普遍认为，父亲对子女的生活贡献甚微，甚至对社会的贡献也微乎其微。人们还认为，男性所表现出的任何育儿行为，都是后天学习的结果，而非与生俱来的育儿能力。媒体中的父亲故事往往聚焦于父亲的“缺席”现象，以及这一现象对我们社会的负面影响，尤其是对社会中反社会行为和药物成瘾问题的影响，尤其是针对儿子们而言。人们几乎没有意识到，大多数男性，无论是否与子女同住，都投入了大量的时间和精力来照顾他们的生活。人们理所当然地认为，父亲无法像母亲那样与子女建立深厚的情感联系，因为他们的角色只是作为次要的家长，由于工作原因，他们与家庭保持着一定的距离。相关文献中缺乏对这些问题的深入探讨，以及其中的概括性和刻板印象，实在令人震惊。作为一名人类学家，我之所以难以接受这种描述，有两个原因。",
+      "首先，作为一名以灵长类动物学为研究方向的研究生，我知道在灵长类动物中，那些会持续陪伴孩子、而不是在交配完成后立即离开的父亲的群体非常稀少。这种现象主要出现在南美洲的一些猴子物种中，而在类人猿中则完全不存在，只有人类例外。事实上，人类属于哺乳动物中仅有的5%有父亲投入育儿的物种。我知道，鉴于进化倾向于不保留无用的特征，人类这种具有复杂解剖学、神经学、生理学以及行为学特征的家庭模式，只有在父亲对子女的投入对物种生存至关重要的条件下，才会出现。",
+      "其次，作为一名研究人类社会结构与习俗的人类学家，这些内容与理解人类本质至关重要。我惊讶地发现，我们很少将父亲这一重要角色作为研究对象来进行分析。在众多关于家庭与母亲角色的研究中，确实提到了育儿过程中的合作性，但父亲作为研究对象的案例却极为罕见。当我们在对自己物种的认知上存在如此明显的空白时，我们如何能真正称自己为人类科学家呢？因此，受自身最近成为父母的经历所驱动，我开始了一项基于两个宽泛的开放性问题的研究：人类父亲究竟是谁？他究竟扮演着怎样的角色？",
+      "要理解父亲在人类社会中的角色，我们必须先了解为什么这种角色会在我们的猿类中出现，而在其他物种中则不会出现。答案必然与我们的独特解剖结构和生活史有关。任何一位父母都明白，人类婴儿在刚出生时都极其依赖父母。这一现象是由于我们双足行走的习性导致的产道狭窄，以及我们异常庞大的大脑——我们的大脑体积约为与我们同等体型的哺乳动物预期值的六倍。",
+      "没有父亲的投入，孩子的生存就会受到威胁，父亲的遗传血脉也难以延续。权衡下来，父亲留在孩子身边是有利的。父亲被激励去专注于与一个女性、一个家庭建立关系，而拒绝与其他女性建立关系，因为那样一来，他作为父亲的身份就不那么可靠了。随着时间的推移，人类生活的复杂性逐渐增加，人类生命历程也出现了另一个阶段：青春期。这是一段学习和探索的时期，性成熟带来的种种干扰此时尚未出现。对于处在这个阶段的青少年，父亲才真正发挥出自己的长处。因为对于青少年来说，有很多东西需要学习，比如合作的规则、狩猎技巧、工具的制作方法，以及关于当地环境及其居民的知识。母亲们仍然专注于下一代孩子的生育工作，因此她们能够给予青少年的生活经验就会受到限制。所以，成为老师的角色就落在了父亲身上。",
+      "这一点对于我们同事在全球范围内研究的那些父亲们来说仍然适用。在所有文化中，无论经济模式如何，父亲都会教导子女在特定环境中生存所需的基本技能。在肯尼亚的基普西吉斯部落中，父亲们会教导儿子们有关茶叶种植的实际与经济方面的知识。从九、十岁开始，男孩们就会被带到田里，学习种出有经济价值的茶叶所需的实用技能。此外，他们还有机会参加只有男性才能参加的社交活动，在这些活动中他们会参与交易，从而掌握谈判技巧以及建立必要的人际关系，这对于在如此艰难、边缘化的环境中取得成功至关重要。",
       "相比之下，阿卡部落的男女儿童会与他们的父亲一起在刚果民主共和国的森林中开展日常性的网捕活动。可以说，阿卡族男性是世界上最投入的父亲，他们几乎一半的清醒时间都用于与孩子的身体接触。这不仅使他们能够传授复杂的网捕技巧，还能让儿子们了解自己作为共同抚养者的责任，从而能够妥善照顾未来的孩子。"
     ],
     "vocabulary": [
@@ -13196,11 +13202,12 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "fishing rods",
-        "ipa": "",
+        "ipa": "/ˈfɪʃ.ɪŋ ˌrɒd/",
         "pos": "phr.",
         "meaning": "鱼竿，钓竿",
         "definition": "a long wooden or plastic stick with a fishing line and hook attached, used for catching fish",
-        "zh": "鱼竿，钓竿"
+        "zh": "鱼竿，钓竿",
+        "headword": "fishing rod"
       },
       {
         "form": "termites",
@@ -14573,11 +14580,11 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     ],
     "paragraphTranslations": [
       "我们认为以下这些真理是显而易见的：所有的人都是平等的；造物主赋予了他们一些不可剥夺的权利，这些权利包括生命、自由和追求幸福的权利。正是这些简单的理念塑造了美国。",
-      "在费城举行的第二次美洲殖民地代表大会上，来自弗吉尼亚州的理查德·亨利·李在1776年6月7日提出了一项决议，其中宣称：“这些联合殖民地本来应该是自由且独立的州。”在会议准备对这项决议进行投票时，会议任命了一个委员会来起草一份解释该决定的宣言。由于约翰·亚当斯，或许是该委员会中最热情的支持者，认为有一位弗吉尼亚州的作家非常关键，因此33岁的杰斐逊被委以起草这份文件的责任，尽管这一任务并不受欢迎。杰斐逊在市场街的一间租用的二楼房间里完成了这份文件，那里距离富兰克林的住宅以及后来被称为独立大厅的州议会大厦仅有一个街区之遥。",
-      "杰斐逊的写作风格以流畅的节奏和优美的话语为特点，这些文字虽然简洁明了，但内涵却十分深刻。他的文风既借鉴了英国和苏格兰启蒙时代思想家们的语言风格，也借鉴了他们提出的自然权利概念，尤其是约翰·洛克在《政府论》第二篇中提出的这一理念。杰斐逊至少已经阅读了那本著作三遍。他还大量借鉴了新弗吉尼亚宪法中的《权利宣言》内容，这份宪法是几周前由他的同胞种植园主乔治·梅森起草的。当杰斐逊完成初稿后，他在6月21日星期五的早晨将稿子寄给了富兰克林。他在封面注释中写道：“请富兰克林先生仔细审阅这份文件，并提出他认为必要的修改建议吧。”在接下来的10天里，委员会对这份稿子进行了多次修改和润色。",
-      "最引人注目的是那句篇幅较长的第二句话的撰写方式。其他国家都是通过在征服和叛乱中建立起来的，其建国基础通常基于部落或宗教认同。但美国则是基于一种理想而建立起来的。最终版本中这样宣告了这一理念：“我们认为以下这些真理是显而易见的：所有人类都是平等的；造物主赋予他们一些不可剥夺的权利，这些权利包括生命、自由和追求幸福的权利。”这或许是有史以来最精彩的句子创作，其中的每一个词都具有特殊的意义和深远的影响。这句话的第一个词，也是11年后起草的《宪法》中的第一个词，开头是“我们人民……”使用“我们”这个词，意味着我们的治理不是基于君权神授或皇帝与征服者所施加的权力。这是基于一项简朴的、具有契约性质的协议，我们人民已经签署了这一协议。杰斐逊接着写道：“我们认为这些真理是神圣不可侵犯的……”富兰克林用他常用的重笔划删去了“神圣”一词，并改为“不言而喻”。他认为，他们的宣言旨在宣告一种新型国家的诞生——在这种国家里，我们的权利是建立在理性之上，而非宗教的教条或束缚。",
-      "但让我们坦诚地说。将他们关于这些真理的断言称为“不言而喻的”并不完全准确。实际上，这些主张颇具争议性，甚至可以说是具有革命性的。杰斐逊后来使用了“所有人”这一表述。从表面上看，这似乎非常包容。在理论上确实如此。但实际上，这种表述却非常具有局限性。杰斐逊在《独立宣言》草案中详细谴责了奴隶贸易的内容，但在该文件最终获得批准之前，这部分内容被删除了。在56位签署者中，有41人拥有奴隶。当独立宣言被宣布时，所有13个叛乱的殖民地都允许奴隶制。在内战期间，约有70万人的生命丧失，其中包括7,058名在葛蒂斯堡被埋葬的奴隶。这场内战最终结束了奴隶制。",
-      "这句话以著名的“生命、自由与追求幸福”这一表述作为结尾。在约翰·洛克最初提出契约理论时，他区分了三种基本权利：生命、自由和财产。杰斐逊将“追求幸福”这一表述，实际上是一种更具理想主义色彩、更为宽泛的表述方式。这是一种权利——也是你的机会——去追求你认为合适的满足感、意义感和幸福感。换句话说，这定义了后来被称为“美国梦”的概念。我们必须团结一致。富兰克林回应道，如果他们的革命失败，他们将会面临什么？是的，我们确实必须团结一致，否则我们肯定都会各自为营。正如富兰克林所指出的，作为一个国家，无论是在1776年还是2026年，我们面临的生死挑战就是：当有许多力量试图分裂我们时，我们该如何更好地团结在一起呢？"
+      "在费城举行的北美殖民地的第二届大陆会议上，来自弗吉尼亚州的理查德·亨利·李在1776年6月7日提出了一项决议，其中宣称：“这些联合殖民地是自由、独立的邦国，且理应如此。”在会议准备对这项决议进行投票时，会议任命了一个委员会来起草一份解释该决定的宣言。由于约翰·亚当斯，或许是该委员会中最热情的支持者，认为有一位弗吉尼亚州的作家非常关键，因此33岁的杰斐逊被委以起草这份文件的责任，尽管他并不完全乐意接受这一荣誉。杰斐逊在市场街的一间租用的二楼房间里完成了这份文件，那里距离富兰克林的住宅以及后来被称为独立大厅的州议会大厦仅有一个街区之遥。",
+      "杰斐逊的写作风格以流畅的节奏和优美的话语为特点，这些文字表面优雅圆润，内里却十分有力。他的文风既借鉴了英国和苏格兰启蒙时代思想家们的语言风格，也借鉴了他们提出的自然权利概念，尤其是约翰·洛克在《政府论》第二篇中提出的这一理念。杰斐逊至少已经阅读了那本著作三遍。他还大量借鉴了新弗吉尼亚宪法中的《权利宣言》内容，这份宪法是几周前由他的同胞种植园主乔治·梅森起草的。当杰斐逊完成初稿后，他在6月21日星期五的早晨将稿子寄给了富兰克林。他在随稿附信中写道：“请富兰克林先生仔细审阅这份文件，并提出他认为必要的修改建议吧。”在接下来的10天里，委员会对这份稿子进行了多次修改和润色。",
+      "最引人注目的是那句高亢有力的第二句话的撰写方式。其他国家都是通过在征服和叛乱中建立起来的，其建国基础通常基于部落或宗教认同。但美国则是基于一种理想而建立起来的。最终版本中这样宣告了这一理念：“我们认为以下这些真理是显而易见的：所有人类都是平等的；造物主赋予他们一些不可剥夺的权利，这些权利包括生命、自由和追求幸福的权利。”这或许是有史以来最精彩的句子创作，其中的每一个词都具有特殊的意义和深远的影响。这句话的第一个词，也是11年后起草的《宪法》中的第一个词，开头是“我们人民……”使用“我们”这个词，意味着我们的治理不是基于君权神授或皇帝与征服者所施加的权力。它建立在我们人民共同订立的一项社会契约之上。杰斐逊接着写道：“我们认为这些真理是神圣不可侵犯的……”富兰克林用他做印刷工时常用的粗重反斜线删去了“神圣”一词，并改为“不言而喻”。他认为，他们的宣言旨在宣告一种新型国家的诞生——在这种国家里，我们的权利是建立在理性之上，而非宗教的教条或束缚。",
+      "但让我们坦诚地说。将他们关于这些真理的断言称为“不言而喻的”并不完全准确。实际上，这些主张颇具争议性，甚至可以说是具有革命性的。杰斐逊后来使用了“所有人”这一表述。从表面上看，这似乎非常包容。在理论上确实如此。但实际上，这种表述的适用范围却十分有限。后来，它的范围时断时续地扩大，这也是美国历史叙事的重要一环。杰斐逊在《独立宣言》草案中详细谴责了奴隶贸易的内容，但在该文件最终获得批准之前，这部分内容被删除了。在56位签署者中，有41人拥有奴隶。当独立宣言被宣布时，所有13个叛乱的殖民地都允许奴隶制。内战夺去了近 70 万人的生命，其中 7,058 人安葬在当天举行落成仪式的葛底斯堡公墓。这场内战最终结束了奴隶制。",
+      "这句话以著名的“生命、自由与追求幸福”这一表述作为结尾。在约翰·洛克最初提出契约理论时，他区分了三种基本权利：生命、自由和财产。杰斐逊将“追求幸福”这一表述，实际上是一种更具理想主义色彩、更为宽泛的表述方式。这是一种权利——也是你的机会——去追求你认为合适的满足感、意义感和幸福感。换句话说，这定义了后来被称为“美国梦”的概念。“我们必须团结在一起。”富兰克林想到革命失败的后果，回答说：“对，我们当然得团结（hang together），否则肯定会被一个个绞死（hang separately）。”正如富兰克林所指出的，作为一个国家，无论是在1776年还是2026年，我们面临的生死挑战就是：当有许多力量试图分裂我们时，我们该如何更好地团结在一起呢？"
     ],
     "vocabulary": [
       {
@@ -15655,15 +15662,15 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     "byline": "By Ishaan Tharoor, The New Yorker, Published June 25, 2026",
     "paragraphs": [
       "It hasn’t done what its supporters promised—but it has reshaped politics not only in the U.K. but across Europe and in the United States.",
-      "Ten years on, little of what Johnson and the others envisioned has come to pass. Britain has experienced major blows to investment and productivity, a historic surge in annual net migration, and—shorn of the diplomatic heft of a united Europe and subject to the whims of a bullying Trump—a geopolitical humbling. More than half of voters in the 2016 referendum opted to leave; a poll this month revealed that only about a third of Britons still think that it was a good idea to have quit the E.U. Still, the move toward Brexit channelledpopulist passions that now shape politics on both sides of the Atlantic: a contempt for experts and mainstream institutions; a hatred of liberal cosmopolitan idealism; a shameless embrace and proliferation of misinformation by political opportunists; and agendas anchored more in antipathy for a perceived enemy than in a positive vision for everyone. Trump, early on, understood the British referendum’s significance for his own journey to power: “They will soon be calling me MR. BREXIT!” he tweeted in August, 2016, ahead of a Presidential election that few thought he would win. Brexit confirmed the end of the “end of history,” the political philosopher Francis Fukuyama’s oft-cited thesis that imagined Western capitalist, liberal democracy as the “final form of human government”; Brexit showed how voters in a major Western democracy could break with liberalism—in Britain’s case, with the values inherent in the project of European integration, and, in the case of Trump’s victory, with the very principles that grounded the postwar order. Brexit prefigured further crises of confidence in Western democracies that have led to the steady advance of the far right. Even after finalizing the divorce, Johnson and other Leavers have little to celebrate: the British economy has taken a six-to-eight-per-cent hit in lost growth owing to the effects of Brexit. Britain’s G.D.P. per capita languishes behind those of most of its northern European peers, while new trade deals that Britain has negotiated have failed to offset the losses incurred by leaving the bloc. Taxation levels are approaching those seen during the Second World War, while beloved and vital state institutions such as the National Health Service are struggling after years of austerity cuts and budget squeezes. A decade after the referendum, though, Brexit is the statusquo, and many in Britain have stopped blaming their problems on the E.U. And so the conversation in Britain is shifting to what can be done to reverse the damage caused by Brexit. Starmer’s resignation led to the postponement of a summit between Britain and the E.U. to consider measures to bring the former member closer to the bloc’s economy, with new agreements on agrobusiness, emissionstrading, and work visas for young people.",
+      "Ten years on, little of what Johnson and the others envisioned has come to pass. Britain has experienced major blows to investment and productivity, a historic surge in annual net migration, and—shorn of the diplomatic heft of a united Europe and subject to the whims of a bullying Trump—a geopolitical humbling. More than half of voters in the 2016 referendum opted to leave; a poll this month revealed that only about a third of Britons still think that it was a good idea to have quit the E.U. Still, the move toward Brexit channelled populist passions that now shape politics on both sides of the Atlantic: a contempt for experts and mainstream institutions; a hatred of liberal cosmopolitan idealism; a shameless embrace and proliferation of misinformation by political opportunists; and agendas anchored more in antipathy for a perceived enemy than in a positive vision for everyone. Trump, early on, understood the British referendum’s significance for his own journey to power: “They will soon be calling me MR. BREXIT!” he tweeted in August, 2016, ahead of a Presidential election that few thought he would win. Brexit confirmed the end of the “end of history,” the political philosopher Francis Fukuyama’s oft-cited thesis that imagined Western capitalist, liberal democracy as the “final form of human government”; Brexit showed how voters in a major Western democracy could break with liberalism—in Britain’s case, with the values inherent in the project of European integration, and, in the case of Trump’s victory, with the very principles that grounded the postwar order. Brexit prefigured further crises of confidence in Western democracies that have led to the steady advance of the far right. Even after finalizing the divorce, Johnson and other Leavers have little to celebrate: the British economy has taken a six-to-eight-per-cent hit in lost growth owing to the effects of Brexit. Britain’s G.D.P. per capita languishes behind those of most of its northern European peers, while new trade deals that Britain has negotiated have failed to offset the losses incurred by leaving the bloc. Taxation levels are approaching those seen during the Second World War, while beloved and vital state institutions such as the National Health Service are struggling after years of austerity cuts and budget squeezes. A decade after the referendum, though, Brexit is the status quo, and many in Britain have stopped blaming their problems on the E.U. And so the conversation in Britain is shifting to what can be done to reverse the damage caused by Brexit. Starmer’s resignation led to the postponement of a summit between Britain and the E.U. to consider measures to bring the former member closer to the bloc’s economy, with new agreements on agrobusiness, emissions trading, and work visas for young people.",
       "At the time of the referendum, there were fears that Britain was just the first domino in a series of European “exits.” But the mess that followed the vote offered a caution: there’s far less talk among the Dutch now of a “Nexit,” or of a “Frexit” in France, while the clamor for accession into the European Union has grown louder; a crowded queue, including Montenegro, Moldova, and countries in the western Balkans, hopes to enter the bloc. After Russia invaded Ukraine in 2022, Johnson came out as one of the most vocal defenders of Ukrainian freedom, making trips to Kyiv even after he left office, later that year, while advocating robust military support. Despite leading his country out of the E.U., he has been supportive of Ukraine going in, recognizing the role that membership would have in guaranteeing its postwar future. Between joining the E.U. and joining NATO, the former is more likely for Ukraine, not least because there’s no American veto to stop it.",
       "The E.U.’s allure has not diminished in the aftermath of Brexit, but its politics have changed. Ultranationalist factions, once allied with Britain’s Euroskeptics, have come to the fore across the Continent. In 2027, elections in France could result in a far-right candidate finally winning a Presidential runoff after some two decades of defeat. Both Germany and the U.K. must hold elections before the end of 2029. In the former, the far-right Alternative for Germany, which is already the largest opposition party in the Bundestag, could conceivably shoulder its way into a ruling coalition. Britain, meanwhile, could see its own far-right takeover in the form of the Reform Party of Nigel Farage, an inveterate Brexiteer and close Trump ally, who, instead of campaigning on Brexit, is, like Trump, vowing more deregulation, more deportations, and more anti-establishment theatrics."
     ],
     "paragraphTranslations": [
       "它虽然没有实现其支持者们的承诺，但确实改变了政治格局，这种改变不仅发生在英国，也发生在整个欧洲和美国。",
-      "十年过去了，约翰逊等人所设想的目标几乎没有实现。英国在投资和生产力方面遭受了重大打击，年度净移民人数出现了历史性增长。由于欧洲一体化的外交目标被放弃，且受到霸道的特朗普的操控，英国的地缘政治地位也受到了削弱。在2016年的公投中，超过一半的选民选择退出欧盟；本月的一项民意调查显示，只有大约三分之一的英国人仍然认为退出欧盟是个好主意。然而，走向脱欧的进程却激发了民粹主义情绪，这种情绪现在正在大西洋两岸的政治中占据主导地位：对专家和主流机构的蔑视；对自由派理想主义的厌恶；政治机会主义者无耻地传播错误信息；以及以对“敌人”的敌意为基础，而非以对全体人民的积极愿景为基础来制定政策。早在早期，特朗普就意识到了英国公投对他自身权力斗争的重要性：“人们很快就会称我为‘脱欧先生’！”他在2016年8月发推文说道。当时距离总统选举还有一段时间，但几乎没有人认为他会获胜。脱欧事件证实了政治哲学家弗朗西斯·福山所提出的“历史的终结”理论——即西方资本主义自由民主制度作为“人类政治制度的终极形式”的观点——被彻底打破了。脱欧事件表明，西方主要民主国家的选民能够打破自由主义模式——在英国的情况下，这意味着放弃欧洲一体化所固有的价值观；而在特朗普获胜的情况下，这意味着放弃那些支撑战后秩序的基本原则。脱欧事件预示着西方民主国家将出现更多信心危机，而这些问题最终导致了极右势力的稳步崛起。即使在完成离婚手续之后，约翰逊和其他“脱欧派”人士也几乎没有值得庆祝的事情：由于“脱欧”的影响，英国的经济增长损失了6%到8%。英国的人均GDP仍然落后于大多数北欧国家的水平，而英国所谈判的新贸易协议也未能弥补因脱离欧盟而造成的损失。税收水平正接近第二次世界大战时期的水平，而那些备受重视且至关重要的国家机构，如国家卫生服务系统，在经历了多年的紧缩政策和预算削减后，也面临着巨大的挑战。不过，在公投结束十年后，脱欧已成为现实，许多英国人不再将问题归咎于欧盟。因此，英国国内的讨论焦点已经转向如何扭转“脱欧”带来的负面影响。斯塔默的辞职导致英国与欧盟之间的峰会被推迟。此次峰会的目的是讨论如何让英国更接近欧盟的经济体系，包括就农业商业、排放交易以及年轻人工作签证等问题签订新的协议。",
-      "在公投期间，人们担心英国可能只是欧洲“退出”进程中的第一个例子。但公投结果带来的混乱表明：现在荷兰人很少谈论“荷兰退出”或“法国退出”的问题，相反，加入欧盟的呼声越来越高。黑山、摩尔多瓦以及西巴尔干地区的国家都希望加入欧盟。2022年俄罗斯入侵乌克兰后，约翰逊成为乌克兰自由事业最坚定的支持者之一，即使在卸任后，他仍多次前往基辅，并呼吁提供强有力的军事支持。尽管他带领自己的国家脱离欧盟，但他仍然支持乌克兰加入欧盟，认为加入欧盟对于确保乌克兰的战后未来至关重要。在加入欧盟和北约之间，乌克兰更有可能选择加入欧盟，至少因为没有美国的否决权可以阻止这一决定。",
-      "在脱欧之后，欧盟的吸引力并未减弱，但其政治格局已经发生了变化。那些曾经与英国的欧洲怀疑派结盟的极端民族主义派别，现在在欧洲大陆崭露头角。到2027年，法国的选举结果可能导致一个极右翼候选人最终在经历了二十年的失败之后赢得总统选举。德国和英国都必须在2029年底之前举行选举。在德国，极右翼的“德国替代党”已经成为联邦议院中最大的反对党，他们有可能成功组建执政联盟。与此同时，英国可能会出现类似的极右翼势力崛起，比如尼杰尔·法拉奇领导的改革党。法拉奇是坚定的脱欧派，也是特朗普的亲密盟友。与主张脱欧的立场不同，他主张进一步放松管制、实施更多驱逐出境的措施，并制造更多反体制的闹剧。"
+      "十年过去了，约翰逊等人所设想的目标几乎没有实现。英国在投资和生产力方面遭受了重大打击，年度净移民人数出现了历史性增长。英国失去了欧洲团结所带来的外交分量，又得看强势的特朗普如何行事，地缘政治地位也大受挫折。在2016年的公投中，超过一半的选民选择退出欧盟；本月的一项民意调查显示，只有大约三分之一的英国人仍然认为退出欧盟是个好主意。然而，走向脱欧的进程却激发了民粹主义情绪，这种情绪现在正在大西洋两岸的政治中占据主导地位：对专家和主流机构的蔑视；对自由派世界主义理想的厌恶；政治机会主义者无耻地传播错误信息；以及以对“敌人”的敌意为基础，而非以对全体人民的积极愿景为基础来制定政策。很早，特朗普就意识到了英国公投对他自身权力斗争的重要性：“人们很快就会称我为‘脱欧先生’！”他在2016年8月发推文说道。当时距离总统选举还有一段时间，但几乎没有人认为他会获胜。脱欧事件证实了政治哲学家弗朗西斯·福山所提出的“历史的终结”理论——即西方资本主义自由民主制度作为“人类政治制度的终极形式”的观点——被彻底打破了。脱欧事件表明，西方主要民主国家的选民能够打破自由主义模式——在英国的情况下，这意味着放弃欧洲一体化所固有的价值观；而在特朗普获胜的情况下，这意味着放弃那些支撑战后秩序的基本原则。脱欧事件预示着西方民主国家将出现更多信心危机，而这些问题最终导致了极右势力的稳步崛起。即使在完成离婚手续之后，约翰逊和其他“脱欧派”人士也几乎没有值得庆祝的事情：由于“脱欧”的影响，英国的经济增长损失了6%到8%。英国的人均GDP仍然落后于欧洲北部大多数可比国家的水平，而英国所谈判的新贸易协议也未能弥补因脱离欧盟而造成的损失。税收水平正接近第二次世界大战时期的水平，而那些备受重视且至关重要的国家机构，如国家卫生服务系统，在经历了多年的紧缩政策和预算削减后，也面临着巨大的挑战。不过，在公投结束十年后，脱欧已成为现实，许多英国人不再将问题归咎于欧盟。因此，英国国内的讨论焦点已经转向如何扭转“脱欧”带来的负面影响。斯塔默的辞职导致英国与欧盟之间的峰会被推迟。此次峰会的目的是讨论如何让英国更接近欧盟的经济体系，包括就农业经营、排放权交易以及年轻人工作签证等问题签订新的协议。",
+      "在公投期间，人们担心英国可能只是欧洲各国相继退出的第一张多米诺骨牌。但公投结果带来的混乱表明：如今荷兰国内谈论“荷兰退欧”的声音少了很多，法国国内谈论“法国退欧”的声音也一样，相反，加入欧盟的呼声越来越高。黑山、摩尔多瓦以及西巴尔干地区的国家都希望加入欧盟。2022年俄罗斯入侵乌克兰后，约翰逊成为乌克兰自由事业最坚定的支持者之一，即使在卸任后，他仍多次前往基辅，并呼吁提供强有力的军事支持。尽管他带领自己的国家脱离欧盟，但他仍然支持乌克兰加入欧盟，认为加入欧盟对于确保乌克兰的战后未来至关重要。在加入欧盟和北约之间，乌克兰更有可能选择加入欧盟，至少因为没有美国的否决权可以阻止这一决定。",
+      "在脱欧之后，欧盟的吸引力并未减弱，但其政治格局已经发生了变化。那些曾经与英国的欧洲怀疑派结盟的极端民族主义派别，现在在欧洲大陆崭露头角。到2027年，法国的选举结果可能导致一个极右翼候选人在约二十年接连失利后，终于赢得总统选举第二轮决选。德国和英国都必须在2029年底之前举行选举。在德国，极右翼的“德国替代党”已经成为联邦议院中最大的反对党，有可能挤进执政联盟。与此同时，英国可能会出现类似的极右翼势力崛起，比如尼杰尔·法拉奇领导的改革党。法拉奇是坚定的脱欧派，也是特朗普的亲密盟友。与主张脱欧的立场不同，他主张进一步放松管制、实施更多驱逐出境的措施，并制造更多反体制的闹剧。"
     ],
     "vocabulary": [
       {
@@ -15958,24 +15965,24 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "However disrespectful and invasive she is, whatever awful things she accuses you of, you must remember that child protection has the power to remove your kids at any time if it believes them to be in danger. You can tell her the charges are not true, but she’s required to investigate them anyway. If you get angry, your anger may be taken as a sign of mental instability, especially if the caseworker herself feels threatened. She has to consider the possibility that you may be hurting your kids, that you may even kill one of them.",
       "You may never find out who reported you. If your child has been hurt, his teacher or doctor may have called the state child-abuse hotline, not wanting to assume, as she might in a richer neighborhood, that it was an accident. But it could also have been a neighbor who heard yelling, or an ex-boyfriend who wants to get back at you, or someone who thinks you drink too much or simply doesn’t like you. People know that a call to the hotline is an easy way to blow up your life. If the caseworker believes your kids are in imminent danger, she may take them. You may not be allowed to say goodbye. It is terrifying for them to be taken from their home by a stranger, but this experience has repercussions far beyond the terror of that night. Your children may hear accusations against you—you’re using drugs, your apartment is filthy, you fail to get them to school, you hit them—and even if they don’t believe these things they will remember. And, after your children see that you are powerless to protect them, this will permanently change things between you. Whatever happens later—whether the kids come back the next week, or in six months, or don’t come back at all—that moment can never be undone.",
       "The caseworker has sixty days to investigate the charges against you. She will want you to admit to your faults as a parent, and you should, because this tells her you have insight into your problems and that you have a sincere desire to accept her help and change your life. But you should admit only so much, because she is not just there to help you: she is also there to evaluate and report on you, so anything you say may be used against you in court. The Administration for Children’s Services —A.C.S., as child-protective services is known in New York City— has to prove its allegations against you only by “preponderance of the evidence.” It can bring in virtually anything as evidence—an old drug habit, even if you’ve been clean for years; a D.U.I.; a diagnosis of depression. While the court case is proceeding, you may be asked to submit to drug testing or a mental-health evaluation, to attend parenting classes or anger-management classes or domestic-violence classes and some kind of therapy. These services are intended to help you, but, if you want to get your kids back, they are not really voluntary, even though they may be so time-consuming and inflexibly scheduled that you lose your job. The more obedient you are, the better things will go for you. Even if you are innocent and can prove it, it could be more than a year before you get a hearing, and during those crucial months your compliance and deference are the currency that buys you visits with your children.",
-      "This is how Mercedes describes what happened. She was running a bath for her children. It was 2009, so Leslie was eleven months old and Camron was two. (To protect her kids’ privacy, Mercedes provided pseudonyms.) She plugged in her curling iron, because she was planning to curl and wrap her hair while they were in the tub. The kids were playing with toys in the living room. She left the curling iron on the side of the sink and went to fetch towels. She heard crying and, running back to the bathroom, she saw that Leslie had pulled the hot curling iron off the sink by its danglingcord, and it had fallen on her legs and burned them. She looked at the burns and they weren’t blistering, so she figured they were O.K. The next day, at her cousin’s house, she saw that the burns had blistered, and announced that she was going to take Leslie to the E.R., but her aunt told her, Do not go to the E.R. If they see those burns, child services will take your kids. So she didn’t. The next day, she went to her mother’s house. She and her mother started fighting, as they usually did, and she left the apartment with Leslie and sat with her outside. It was a warm night. She saw two women she didn’t know walk past her and into the building. Her mother called her phone and told her to come upstairs. The two women were in her mother’s apartment; they told her they were from A.C.S., and had come to see what happened to the baby.",
+      "This is how Mercedes describes what happened. She was running a bath for her children. It was 2009, so Leslie was eleven months old and Camron was two. (To protect her kids’ privacy, Mercedes provided pseudonyms.) She plugged in her curling iron, because she was planning to curl and wrap her hair while they were in the tub. The kids were playing with toys in the living room. She left the curling iron on the side of the sink and went to fetch towels. She heard crying and, running back to the bathroom, she saw that Leslie had pulled the hot curling iron off the sink by its dangling cord, and it had fallen on her legs and burned them. She looked at the burns and they weren’t blistering, so she figured they were O.K. The next day, at her cousin’s house, she saw that the burns had blistered, and announced that she was going to take Leslie to the E.R., but her aunt told her, Do not go to the E.R. If they see those burns, child services will take your kids. So she didn’t. The next day, she went to her mother’s house. She and her mother started fighting, as they usually did, and she left the apartment with Leslie and sat with her outside. It was a warm night. She saw two women she didn’t know walk past her and into the building. Her mother called her phone and told her to come upstairs. The two women were in her mother’s apartment; they told her they were from A.C.S., and had come to see what happened to the baby.",
       "She answered a few questions, growing increasingly outraged, and then, guessing her mother had called A.C.S. to get back at her, began cursing at her and screaming that she would never see her grandchildren again. She started putting on Leslie’s clothes to leave, but the A.C.S. women told her that first they had to take photographs of Leslie’s burns. Mercedes said no, she was going, and one of the women said, Miss, you are making me real nervous right now. The women left, but a few minutes later they came back, accompanied by a couple of policemen.",
       "Mercedes sat on the floor crying, holding Camron and Leslie and begging the women, Don’t take my kids, please don’t take my kids. But her mother, believing it was best to comply, picked up Camron and then Leslie and gave them to the women, both kids wailing, and the women took them away.",
       "She was permitted to see her children each week in a room at the foster-care agency, but she came to dread these visits, because they were so short and saying goodbye was awful for everyone, and because someone from the agency would watch them, taking notes on how she and the kids behaved together. But mostly she dreaded them because the kids had started saying things about her. They said that their foster mother had told them that Mercedes was bad, that she was a drug addict, that she didn’t want them back. Mercedes started coming late to visits, and sometimes she wouldn’t show up at all, and the kids would get very upset. The foster agency warned the foster mother not to disparage Mercedes in front of the children, but she continued to do it. (A.C.S., Judge Sherman, and the foster agency all have a policy of not discussing open cases.)",
       "“The reckless destruction of American families in pursuit of the goal of protecting children is as serious a problem as the failure to protect children,” Martin Guggenheim, Sherman’s former colleague, says. “We need to understand that destroying the parent-child relationship is among the highest forms of state violence. It should be cabined and guarded like a nuclear weapon. You use it when you must.” He believes the tide is turning in his direction—nine thousand children in foster care in New York City compared with fifty thousand, changing views on drugs—but each time a child is murdered by a parent some gain is lost. After the death of Zymere Perkins, last year, Mayor de Blasio spoke on the radio about the case.“Our mission is to save every child,” he said. “Unlike pretty much any other area in government—we do not set a standard for perfection in policing or so many other areas—in this case we do set a standard of perfection.” He said, “Our job is to get there first and intervene and stop it.”"
     ],
     "paragraphTranslations": [
-      "在家庭法庭上，法官必须判断家庭中的风险是否超过了离婚带来的风险。",
+      "在家庭法庭上，法官必须判断家庭中的风险是否超过了把孩子与家人分开带来的风险。",
       "如果儿童保护服务机构来到你家，你应该怎么做？",
-      "你会听到敲门声，通常是在深夜。你不必开门，但如果不开门的话，外面的工作人员可能会带着警察回来。这位工作人员会告诉你，他们正在调查你是否虐待或忽视了自己的孩子。她会要求你叫醒孩子们，并让他们脱掉衣服，以便她能检查他们的身体是否有伤痕或痕迹。她会分别询问你和孩子们，这样你就无法听到她询问的内容或孩子们回答的问题。她会打开你的冰箱和橱柜，检查你是否有食物，以及食物的种类。她还会检查周围环境是否安全，是否有污垢、混乱或害虫。她会做记录。你必须尽可能保持冷静和顺从。",
+      "你会听到敲门声，通常是在深夜。你不必开门，但如果不开门的话，外面的工作人员可能会带着警察回来。这位工作人员会告诉你，他们正在调查你是否虐待或忽视了自己的孩子。她会要求你叫醒孩子们，并让他们脱掉衣服，以便她能检查他们的身体是否有伤痕或痕迹。她会分别询问你和孩子们，这样你就无法听到她问了什么，也听不见孩子们怎么回答。她会打开你的冰箱和橱柜，检查你是否有食物，以及食物的种类。她还会检查周围环境是否安全，是否有脏污、杂乱、虫子或老鼠。她会做记录。你必须尽可能保持冷静和顺从。",
       "无论她多么无礼、多么侵扰，无论她指责你什么可怕的事情，你都必须记住，如果儿童保护机构认为你的孩子有危险，他们随时都有权将孩子带走。你可以告诉她这些指控并不属实，但无论如何，他们仍然需要调查这些指控。如果你发怒，可能会被视为精神不稳定的表现，尤其是当儿童保护机构工作人员本身也感到受到威胁的时候。他们必须考虑到你可能会伤害自己的孩子，甚至可能会杀害其中一个孩子。",
-      "你可能永远无法查明是谁举报了你。如果你的孩子受伤了，可能是老师的老师或医生联系了州级儿童虐待热线，他们不想像在富裕社区那样，认为这是意外事件。但也可能有邻居听到喊叫声而报警，或者是一个前男友想要报复你，又或者有人认为你饮酒过量，或者根本就不喜欢你。人们都知道，拨打热线电话会轻易地破坏你的生活。如果工作人员认为你的孩子处于危险之中，他们可能会将他们带走。你可能无法告别你的孩子。被陌生人从家中带走对孩子们来说是非常可怕的经历，但这种经历带来的后果远远超出了那个夜晚的恐惧。您的孩子可能会听到针对您的指责——比如您使用毒品、公寓脏乱不堪、未能送孩子上学、打孩子等等。即使他们并不相信这些事情，他们也会记住。而一旦您的孩子看到您无力保护他们，这种伤害将永远改变你们之间的关系。无论之后发生什么——无论是下周、六个月后，还是完全不再回来——那个时刻永远无法挽回。",
-      "该工作人员有60天的时间来调查针对你的指控。她希望你能承认自己作为父母所犯的错误，你确实应该这样做，因为这表明你能够认识到自己的问题，并且真心希望接受她的帮助并改变自己的生活。不过，你只能承认那些自己确实犯下的错误，因为她不仅仅是来帮助你，她还要对你进行评估和调查，所以你所说的任何话都可能被用作法庭上的证据。在纽约市，负责保护儿童权益的机构——即A.C.S.机构——只有根据“证据优势”才能证明对你们的指控。他们可以提出几乎任何东西作为证据——比如你多年的药物依赖问题、家庭纠纷，甚至是抑郁症的诊断结果。在法庭审理期间，你可能会被要求接受药物检测或心理健康评估，参加育儿课程、情绪管理课程或家庭暴力相关课程，以及某种形式的心理治疗。这些服务旨在帮助你，但如果你想要重新获得孩子的监护权，这些服务其实并非自愿的——尽管这些活动的安排可能非常繁琐且时间固定，以至于你可能会因此失去工作。你越是顺从，事情就越好办。即使你是无辜的，并且能够证明这一点，也可能需要超过一年的时间才能听到法庭的判决结果。而在那关键的几个月里，你的顺从和配合才是你能够与孩子见面的唯一途径。",
-      "梅赛德斯这样描述了发生的事情：当时她正在为孩子们准备洗澡水。那是2009年，当时莱斯利才11个月大，卡姆伦则只有2岁。（为保护孩子们的隐私，梅赛德斯使用了化名。）她插上了卷发器，因为她打算在孩子们泡澡时用它来卷曲并包裹他们的头发。孩子们正在客厅里玩玩具。她把卷发器放在洗手台旁边，然后去拿毛巾。她听到哭声，跑回浴室后，发现莱斯利把热着的卷发器从洗手台上扯下来，导致卷发器掉在了她的腿上，烫伤了她的皮肤。她检查了一下烫伤的痕迹，发现并没有出现水泡，所以认为伤势并不严重。第二天，在表妹家，她发现烧伤处已经开始发炎，于是决定带莱斯利去急诊室。但她的姑妈告诉她不要去急诊室，如果医生看到那些烧伤，儿童保护机构就会带走她的孩子。因此她没有去。第二天，她去了母亲的房子。她和母亲像往常一样开始争吵，然后她带着莱斯利离开了公寓，坐在外面。那是一个温暖的夜晚。她看到两个她不认识的女人从她身边走过，走进了那栋建筑里。她的母亲打电话给她，让她上楼去。那两个女人就在她母亲的公寓里；她们告诉她，她们是来自A.C.S.机构的人，来查看婴儿的情况。",
-      "她回答了一些问题，但情绪越来越愤怒。接着，她猜测她的母亲打电话给A.C.S.是为了报复她，于是开始咒骂她，并尖叫着说她永远都不会再见到自己的孙辈了。她开始穿上莱斯利的衣服准备离开，但A.C.S.的工作人员告诉她，他们必须先为莱斯利的烧伤部位拍照。梅赛德斯拒绝，她决定离开。其中一名女性说：“小姐，你现在的行为让我非常紧张。”那些女性离开了，但几分钟后，她们带着几名警察回来了。",
+      "你可能永远无法查明是谁举报了你。如果你的孩子受伤了，可能是老师或医生联系了州级儿童虐待热线，他们不想像在富裕社区那样，认为这是意外事件。但也可能有邻居听到喊叫声而报警，或者是一个前男友想要报复你，又或者有人认为你饮酒过量，或者根本就不喜欢你。人们都知道，拨打热线电话会轻易地破坏你的生活。如果工作人员认为你的孩子面临迫在眉睫的危险，他们可能会将他们带走。你可能无法告别你的孩子。被陌生人从家中带走对孩子们来说是非常可怕的经历，但这种经历带来的后果远远超出了那个夜晚的恐惧。您的孩子可能会听到针对您的指责——比如您使用毒品、公寓脏乱不堪、未能送孩子上学、打孩子等等。即使他们并不相信这些事情，他们也会记住。而一旦您的孩子看到您无力保护他们，这种伤害将永远改变你们之间的关系。无论之后发生什么——无论是下周、六个月后，还是完全不再回来——那个时刻永远无法挽回。",
+      "该工作人员有60天的时间来调查针对你的指控。她希望你能承认自己作为父母所犯的错误，你确实应该这样做，因为这表明你能够认识到自己的问题，并且真心希望接受她的帮助并改变自己的生活。不过，你只能承认那些自己确实犯下的错误，因为她不仅仅是来帮助你，她还要对你进行评估和调查，所以你所说的任何话都可能被用作法庭上的证据。在纽约市，负责保护儿童权益的机构——即A.C.S.机构——只有根据“证据优势”才能证明对你们的指控。他们可以提出几乎任何东西作为证据——比如过去的吸毒习惯，即使你已经戒了多年；一次酒驾；或一份抑郁症诊断。在法庭审理期间，你可能会被要求接受药物检测或心理健康评估，参加育儿课程、情绪管理课程或家庭暴力相关课程，以及某种形式的心理治疗。这些服务旨在帮助你，但如果你想要重新获得孩子的监护权，这些服务其实并非自愿的——尽管这些活动的安排可能非常繁琐且时间固定，以至于你可能会因此失去工作。你越是顺从，事情就越好办。即使你是无辜的，并且能够证明这一点，也可能需要超过一年的时间才轮到法院举行听证。而在那关键的几个月里，你的顺从和配合才是你能够与孩子见面的唯一途径。",
+      "梅赛德斯这样描述了发生的事情：当时她正在为孩子们准备洗澡水。那是2009年，当时莱斯利才11个月大，卡姆伦则只有2岁。（为保护孩子们的隐私，梅赛德斯使用了化名。）她插上了卷发器，因为她打算在孩子们泡澡时给自己卷头发，再把头发包起来。孩子们正在客厅里玩玩具。她把卷发器放在洗手台旁边，然后去拿毛巾。她听到哭声，跑回浴室后，发现莱斯利拉住垂下来的电线，把滚烫的卷发器从洗手台上扯了下来，导致卷发器掉在了她的腿上，烫伤了她的皮肤。她检查了一下烫伤的痕迹，发现并没有出现水泡，所以认为伤势并不严重。第二天，在表妹家，她发现烫伤处已经起了水泡，于是决定带莱斯利去急诊室。但她的姑妈告诉她不要去急诊室，如果医生看到那些烧伤，儿童保护机构就会带走她的孩子。因此她没有去。第二天，她去了母亲的房子。她和母亲像往常一样开始争吵，然后她带着莱斯利离开了公寓，坐在外面。那是一个温暖的夜晚。她看到两个她不认识的女人从她身边走过，走进了那栋建筑里。她的母亲打电话给她，让她上楼去。那两个女人就在她母亲的公寓里；她们告诉她，她们是来自A.C.S.机构的人，来查看婴儿的情况。",
+      "她回答了一些问题，但情绪越来越愤怒。接着，她猜测她的母亲打电话给A.C.S.是为了报复她，于是开始咒骂她，并尖叫着说她永远都不会再见到自己的孙辈了。她开始给莱斯利穿衣服，准备离开，但A.C.S.的工作人员告诉她，他们必须先为莱斯利的烧伤部位拍照。梅赛德斯拒绝，她决定离开。其中一名女性说：“小姐，你现在的行为让我非常紧张。”那些女性离开了，但几分钟后，她们带着几名警察回来了。",
       "梅赛德斯坐在地板上哭泣，抱着卡姆伦和莱斯利，恳求那些女人：“请不要带走我的孩子，求你们不要带走我的孩子。”但她的母亲认为，最好的做法是将卡姆伦和莱斯利交给那些女人，于是她把两个孩子交给了那些女人，两个孩子哭声不断，而那些女人则带着他们离开了。",
-      "她每周都被允许在寄养机构的一个房间里与孩子们见面，但她非常害怕这些会面，因为会面时间很短，而告别环节对每个人来说都非常痛苦。此外，寄养机构的人会全程观察她与孩子们之间的互动，并记录下他们的行为。但最让她害怕的是，孩子们开始谈论关于她的负面事情。他们说，寄养母亲告诉他们，梅赛德斯很糟糕，是个吸毒成瘾者，不想让他们回到她身边。梅赛德斯开始迟到，有时甚至完全不出现，这让孩子们非常难过。寄养机构警告寄养母亲不要在孩子们面前贬低梅赛德斯，但她还是继续这样做。（A.C.S.、谢尔曼法官以及寄养机构都有不公开案件相关信息的政策。）",
-      "“为了保护儿童而肆意破坏美国家庭的行为，与未能保护儿童一样，都是严重的问题，”谢尔曼的前同事马丁·古根海姆说。“我们需要认识到，破坏亲子关系的行为属于最严重的国家暴力行为之一。这种行为应该像核武器一样被严格限制和监控。只有在必要时才使用这种手段。”他认为，情况正在向他的方向转变——纽约市的寄养儿童数量从五万人减少到了九千人，人们对毒品问题的看法也有所改变。但是，每当有儿童被父母杀害时，总有一些东西失去了。去年，泽梅尔·珀金斯去世后，市长德布拉西奥在广播中谈到了这起案件。他说：“我们的使命是拯救每一个孩子。”“与政府中的几乎任何其他领域不同——我们在警务或许多其他领域并不设定完美的标准。但在这种情况下，我们确实设定了完美的标准。”他说：“我们的任务就是首先达到那个标准，然后介入并阻止一切不良现象的发生。”"
+      "她每周都被允许在寄养机构的一个房间里与孩子们见面，但她非常害怕这些会面，因为会面时间很短，而告别环节对每个人来说都非常痛苦。此外，寄养机构的人会全程观察她与孩子们之间的互动，并记录下他们的行为。但最让她害怕的是，孩子们开始谈论关于她的负面事情。他们说，寄养母亲告诉他们，梅赛德斯很糟糕，是个吸毒成瘾者，不想让他们回到她身边。梅赛德斯开始迟到，有时甚至完全不出现，这让孩子们非常难过。寄养机构警告寄养母亲不要在孩子们面前贬低梅赛德斯，但她还是继续这样做。（A.C.S.、谢尔曼法官以及寄养机构都有不讨论尚未结案的个案的政策。）",
+      "“为了保护儿童而肆意破坏美国家庭的行为，与未能保护儿童一样，都是严重的问题，”谢尔曼的前同事马丁·古根海姆说。“我们需要认识到，破坏亲子关系的行为属于最严重的国家暴力行为之一。这种行为应该像核武器一样被严格限制和监控。只有在必要时才使用这种手段。”他认为，情况正在向他的方向转变——纽约市的寄养儿童数量从五万人减少到了九千人，人们对毒品问题的看法也有所改变。但是，每当有儿童被父母杀害时，总有一些东西失去了。去年，泽梅尔·珀金斯去世后，市长德布拉西奥在广播中谈到了这起案件。他说：“我们的使命是拯救每一个孩子。”“与政府中的几乎任何其他领域不同——我们在警务或许多其他领域并不设定完美的标准。但在这种情况下，我们确实设定了完美的标准。”他说：“我们的任务是赶在伤害发生之前到场，介入并阻止它。”"
     ],
     "vocabulary": [
       {
@@ -16132,7 +16139,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "curling iron",
-        "ipa": "",
+        "ipa": "/ˈkɜː.lɪŋ ˌaɪ.ən/",
         "pos": "phr.",
         "meaning": "卷发棒",
         "definition": "A curling iron is a metal device, resembling scissors, that you heat and use to form curls in your hair.",
@@ -17566,15 +17573,15 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "If Cape Verde pulls off another upset in their match against Argentina on July 3, it would be a fitting tribute to a nation that has spent the last 50 years proving that size need never define ambition."
     ],
     "paragraphTranslations": [
-      "几十年来，西非的岛国佛得角可能最著名的还是著名歌手塞萨里娅·埃沃拉的音乐作品。然而，今年夏天，这个大西洋群岛因另一个原因而声名鹊起：足球。作为2026年国际足联世界杯上的一个惊喜，佛得角已经吸引了全球球迷的注意力。",
-      "该队在经历了一系列比赛后，成功晋级淘汰赛阶段。在这些比赛中，他们以0-0战平了欧洲冠军西班牙队。佛得角的守门员沃津哈也成为了本届赛事中最为人们所熟知的球员之一。在西班牙比赛之前，他在Instagram上的粉丝数量约为50,000人，到6月底时已增至超过1740万人。佛得角的人口仅略超过50万，这个国家分布在十个岛屿上（其中九个岛屿有人居住），但佛得角一直擅长挑战困难。15 世纪 60 年代，葡萄牙人来到这里，使这个群岛成为大西洋世界建设中的重要枢纽。在圣扬岛，他们建立了撒哈拉沙漠以南最古老的欧洲定居点——里贝拉格兰德。这座城市现在被称为“老城”，它通过海上贸易、人口迁移，以及悲剧性的跨大西洋奴隶贸易，成为连接各大洲的枢纽。",
+      "几十年来，西非的岛国佛得角可能最著名的还是已故歌手塞萨里娅·埃沃拉的音乐作品。然而，今年夏天，这个大西洋群岛因另一个原因而声名鹊起：足球。作为2026年国际足联世界杯上的一个惊喜，佛得角已经吸引了全球球迷的注意力。",
+      "该队在经历了一系列比赛后，成功晋级淘汰赛阶段。在这些比赛中，他们以0-0战平了欧洲冠军西班牙队。佛得角的守门员沃津哈也成为了本届赛事中最为人们所熟知的球员之一。在西班牙比赛之前，他在Instagram上的粉丝数量约为50,000人，到6月底时已增至超过1740万人。佛得角的人口仅略超过50万，这个国家分布在十个岛屿上（其中九个岛屿有人居住），但佛得角一直擅长挑战困难。15 世纪 60 年代，葡萄牙人来到这里，使这个群岛成为大西洋世界建设中的重要枢纽。在圣地亚哥岛，他们建立了撒哈拉沙漠以南最古老的欧洲定居点——里贝拉格兰德。这座城市现在被称为“老城”，它通过海上贸易、人口迁移，以及悲剧性的跨大西洋奴隶贸易，成为连接各大洲的枢纽。",
       "由于资源匮乏且频繁遭受干旱的困扰，19世纪中叶奴隶贸易的终结标志着该地区的衰落时期。这一时期一直持续到1975年，当时该群岛通过与几内亚比绍的共同斗争赢得了独立。",
       "这一运动中的关键人物是阿米尔卡尔·卡布拉尔，他出生于几内亚比绍，父母来自佛得角，并在佛得角接受教育。他成为非洲反殖民斗争中最有影响力的领导人之一，凭借其外交才能，获得了欧洲各国的广泛支持。",
       "在获得独立后，佛得角被当时的美国国务卿亨利·基辛格认定为“无法独立生存”的国家，随后一些国际金融机构也持相同看法。他们认为佛得角面积太小、资源匮乏，无法独立生存。然而50年后，这个国家已经从世界上最贫穷的国家之一转变为中上收入国家。",
       "政治稳定使得佛得角在20世纪90年代能够推行具有开创性的民主改革。在单一政党统治了15年后，1991年举行的首次选举中，执政的非洲几内亚和佛得角独立党和平地将权力移交给新成立的反对派民主运动。",
-      "在一个足球深深融入日常生活的国家，国际足联对青少年足球和人才发展的持续投入，促进了体育基础设施的建设，从而推动了人类发展的进程。由于科特迪瓦的移民率在全球范围内名列前茅，科特迪瓦的侨民群体也是该群岛国家成功的关键因素之一。这些移民通常被称为科特迪瓦的“第11个岛屿”，他们的数量估计超过了当地居民的数量。移民带来的汇款，对该国的经济贡献远远超过外国援助或外国直接投资。在COVID疫情期间，这一点尤为明显。世界银行和科特迪瓦中央银行报告称，2021年移民汇款额增长了30%以上，这反映出移民们在应对疫情带来的社会经济冲击时做出的反应。",
-      "佛得角足球联合会通过这一海外侨民群体为国家队选拔球员。自2002年以来，越来越多的在海外生活的球员被招募来代表这个岛国。这些球员来自葡萄牙、法国、荷兰，甚至爱尔兰等地。",
-      "佛得角的现状并不完美。绝大多数人口年龄都在35岁以下，许多年轻人面临着失业、不稳定的工作以及有限的就业机会。这促使许多人寻求在国外发展更好的未来。尽管在2019年通过了《平等法》，该法律要求选举名单中的职位分配不应低于40%或高于60%分配给女性，但女性的政治参与权和性别平等问题仍然是该国的重大挑战。",
+      "在这个足球深深融入日常生活的国家，人们重视整体的人类发展。与此同时，国际足联持续投入青少年足球和人才培养，带动了体育基础设施建设。由于佛得角的移民率在全球范围内名列前茅，佛得角的侨民群体也是该群岛国家成功的关键因素之一。这些移民通常被称为佛得角的“第11个岛屿”，他们的数量估计超过了当地居民的数量。移民带来的汇款，对该国的经济贡献远远超过外国援助或外国直接投资。在COVID疫情期间，这一点尤为明显。世界银行和佛得角中央银行报告称，2021年移民汇款额增长了30%以上，这反映出移民们在应对疫情带来的社会经济冲击时做出的反应。",
+      "佛得角足球联合会通过这一海外侨民群体为国家队选拔球员。自2002年以来，在海外接受足球训练的球员被招募来代表这个岛国。这些球员来自葡萄牙、法国、荷兰，甚至爱尔兰等地。",
+      "佛得角的现状并不完美。绝大多数人口年龄都在35岁以下，许多年轻人面临着失业、不稳定的工作以及有限的就业机会。这促使许多人寻求在国外发展更好的未来。尽管在2019年通过了《平等法》，该法律要求选举候选名单中，女性和男性各自所占的比例均须在 40% 至 60% 之间，但女性的政治参与权和性别平等问题仍然是该国的重大挑战。",
       "如果佛得角能够在7月3日与阿根廷的比赛中实现另一场冷门结果，那将是对一个国家的恰当致敬——这个国家在过去50年里证明了，规模并不一定是衡量雄心的标准。"
     ],
     "vocabulary": [
@@ -18702,19 +18709,19 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "“The support was unbelievable,” he said. “In this moment, we let them down. But I think altogether people gravitated toward the team because we were relatable—we represented exactly what the U.S. was today.”"
     ],
     "paragraphTranslations": [
-      "在美國试图与墨西哥和加拿大共同举办这项赛事的时候，特朗普总统还只是执政初期，没人能预想到接下来的八年将会发生什么——与俄罗斯的僵局、全球性的疫情、与伊朗的战争……更没人能想象到，当世界杯最终到来时，特朗普还会再次成为总统。当比赛真正开始的时候，主要主办国正在对G组的某个国家进行轰炸。不过，随着时间的推移，所有关于成本、地缘政治问题的担忧，以及7月份佛罗里达州酷热的天气等问题的担忧都逐渐消失了。国际足联，作为足球世界的管理机构，对这次世界杯的受欢迎程度非常有信心，因此他们内部将电视转播权、门票销售和周边产品的收入预测从110亿美元提高到了150亿美元。",
+      "美国申办与墨西哥、加拿大共同举办这届赛事时，特朗普还在第一个总统任期，没人能预想到接下来的八年将会发生什么——与俄罗斯的僵局、全球性的疫情、与伊朗的战争……更没人能想象到，当世界杯最终到来时，特朗普还会再次成为总统。当比赛真正开始的时候，主要主办国正在对G组的某个国家进行轰炸。不过，随着时间的推移，所有关于成本、地缘政治问题的担忧，以及7月份佛罗里达州酷热的天气等问题的担忧都逐渐消失了。国际足联，作为足球世界的管理机构，对这次世界杯的受欢迎程度非常有信心，因此他们内部将电视转播权、门票销售和周边产品的收入预测从110亿美元提高到了150亿美元。",
       "是的，那确实非常昂贵——高得离谱。而且，确实很热——直到你走进达拉斯、亚特兰大和洛杉矶等城市里那些拥有数十亿美元投资、配备空调的NFL体育场。",
-      "对于那些极端保守的人来说，多伦多和墨西哥城确实有专门的足球场馆，这样的场馆在欧洲也是再合适不过的。但这次世界杯并非为极端保守的人而设——或者，对于那些认为空调会让人容易感冒的人来说，这次世界杯也不是他们能参与的赛事。这次世界杯是给全人类准备的，目的是让美国证明自己的文化霸权能够接纳这项全球最受欢迎的体育项目。",
-      "“你谈论的是世界上最大的权力机构，”世界杯开幕前一天，国际足联主席詹尼·因弗蒂诺这样说道。“当然，有一些事情是需要被考虑在内的。”",
-      "尽管如此，球迷们的体验与他们所认为的那个排外、仇外的国家却大不相同。在这里，球迷们发现他们的比赛日传统和仪式并不仅仅被当作一种庆祝活动来对待。在许多情况下，球迷们受到的待遇比在欧洲或南美洲的比赛时还要好。在祖国，足球迷常常被当作暴力暴徒来对待，需要警方的护送，甚至不被允许与异性交往。而在这次世界杯上，当局并没有刻意将球迷们分开，包括在那场可能充满冲突的半决赛中，对手英格兰和阿根廷的球迷们也被允许一起观看比赛。",
-      "与当地执法部门合作的英国足球执法部门，甚至对美国的处理方式表示赞赏。在英格兰，球迷的暴力行为历史已久，人们通常认为他们都是麻烦制造者，但一旦他们放弃暴力行为，就会被视为无害的人。",
-      "“看到根据行为而不是过时的评价标准来监管粉丝，真是太好了，”英国粉丝保护机构负责人、首席警长马克·罗伯茨说道。",
-      "在这方面，美国确实算得上一个足球强国——尽管在相关术语的使用上仍然存在很多错误。不过，Gallup在比赛前进行的民意调查显示，与专业足球相比，更多的美国人认为自己是花样滑冰的爱好者。短短几周内，世界杯的收视率就打破了该国家足球赛事的所有纪录。",
-      "具有讽刺意味的是，美国以一场盛大的足球盛宴来庆祝其250周年纪念，但那些仍然认为足球这种运动比午餐时喝一瓶桃红葡萄酒更“异国风情”的人显然没有注意到这一点。不过，从许多方面来看，世界杯确实比任何军事飞行表演都能更好地展现出美国所吸引人的特质。",
-      "对于那些认为美国是一个因政治和文化冲突而分裂、封闭内向的国家的人来说，2005年的世界杯比赛显然是一场充满挑战的庆典。但这次比赛表明，这种两极分化的政治氛围并不一定意味着美国就一定是这样的。",
-      "这并不是说政治活动完全消失了。虽然特朗普在比赛的前103场比赛中明显没有露面，但他还是在世界杯的纪律问题这一领域展现了自己的影响力。在32强赛之后，他向INFANTINO发出呼吁，要求国际足联重新考虑对美国队最佳射手Folarin Balogun的禁赛处罚，因为他在红牌罚下后仍然继续比赛。这一呼吁看起来就像是对客户服务的直接干预。",
-      "比利时在迎战美国队的比赛前的表现令人难以置信。“联邦政府没有保护好自己，也没有保护好国家足球队，”当时的比利时教练鲁迪·加西亚说道。“它只是维护足球运动而已。”",
-      "美国队的4-1胜利很快终结了这种争论。不过，即使球队中那些最糟糕的情绪仍然在涌动，美国队的中场球员泰勒·亚当斯描述了一种情绪，这种情绪几乎可以概括整个比赛的情况。",
+      "对于那些讲究原汁原味的球迷来说，多伦多和墨西哥城确实有专门的足球场馆，这样的场馆在欧洲也是再合适不过的。但这次世界杯并非为讲究原汁原味的球迷而设——或者，对于那些认为空调会让人容易感冒的人来说，这次世界杯也不是他们能参与的赛事。这次世界杯是给全人类准备的，目的是让美国证明自己的文化霸权能够接纳这项全球最受欢迎的体育项目。",
+      "“你谈论的是世界上最强大的国家，”世界杯开幕前一天，国际足联主席詹尼·因弗蒂诺这样说道。“当然，有一些事情是需要被考虑在内的。”",
+      "尽管如此，球迷们的体验与他们所认为的那个排外、仇外的国家却大不相同。在这里，球迷们发现当地人欢迎他们在比赛日的传统和仪式，待遇也远不止于此。在许多情况下，球迷们受到的待遇比在欧洲或南美洲的比赛时还要好。在祖国，足球迷常常被当作暴力暴徒来对待，需要警方的护送，甚至不准不同球队的球迷混在一起。而在这次世界杯上，当局并没有刻意将球迷们分开，包括在那场可能充满冲突的半决赛中，对手英格兰和阿根廷的球迷们也被允许一起观看比赛。",
+      "与当地执法部门合作的英国足球执法部门，甚至对美国的处理方式表示赞赏。在英格兰，球迷的暴力行为历史已久，人们通常认为他们都是麻烦制造者，即使早已不再打架，仍长期被视为麻烦制造者。",
+      "“看到根据行为而不是过时的评价标准来管理球迷，真是太好了，”英国足球警务部门负责人、首席警长马克·罗伯茨说道。",
+      "在这方面，美国赢得了足球国家的认可——尽管在相关术语的使用上仍然存在很多错误。不过，Gallup在比赛前进行的民意调查显示，与专业足球相比，更多的美国人认为自己是花样滑冰的爱好者。短短几周内，世界杯的收视率就打破了该国家足球赛事的所有纪录。",
+      "具有讽刺意味的是，美国以一场盛大的足球盛宴来庆祝其250周年纪念，但那些仍然认为足球这种运动比午餐时喝一瓶桃红葡萄酒更“异国风情”的人都看得出其中的反讽。不过，从许多方面来看，世界杯确实比任何军事飞行表演都能更好地展现出美国所吸引人的特质。",
+      "对于那些认为美国是一个因政治和文化冲突而分裂、封闭内向的国家的人来说，建国 250 周年纪念活动显然是一场充满挑战的庆典。但这次比赛表明，这种两极分化的政治氛围并不一定意味着美国就一定是这样的。",
+      "这并不是说政治活动完全消失了。虽然特朗普在比赛的前103场比赛中明显没有露面，但他还是在世界杯的纪律问题这一领域展现了自己的影响力。在32强赛之后，他亲自致电因凡蒂诺，要求国际足联复核美国队头号射手福拉林·巴洛贡领到红牌后被停赛一场的处罚，听起来就像在打客服电话。",
+      "在与美国队交锋前，比利时方面气愤得几乎不敢相信。“足球联合会没有保护好自己，也没有保护好国家足球队，”当时的比利时教练鲁迪·加西亚说道。“它只是维护足球运动而已。”",
+      "美国队 1 比 4 告负很快终结了这种争论。不过，即使这个国家那些最糟糕的冲动仍然在涌动，美国队的中场球员泰勒·亚当斯描述了一种情绪，这种情绪几乎可以概括整个比赛的情况。",
       "“这种支持真是难以置信，”他说。“在那一刻，我们让那些人失望了。但我认为，总的来说，人们都倾向于支持我们，因为我们能够引起他们的共鸣——我们代表了美国今天的真实面貌。”"
     ],
     "vocabulary": [
@@ -18927,15 +18934,15 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "Taken together, weak leaders, restless MPs and fragmenting voting patterns have created a self-reinforcing cycle. Each failed premiership makes the next one harder. A new prime minister arrives promising a reset, but inherits the same deep problems, the same anxious MPs and even less patience from the public. Instead of restoring stability, each change of leader makes the next prime minister easier to bring down."
     ],
     "paragraphTranslations": [
-      "在战后时期，英国以那些能够长期执政的首相而闻名。一旦一位领导人登上唐宁街10号，人们就期望他能继续执政下去。两大执政党的主导地位、相对严格的议会联盟结构，以及那种能够将选民投票转化为可实现的议会多数票的选举制度，都使得首相们能够拥有稳定的支持基础。玛格丽特·撒切尔和托尼·布莱尔都成功地在任内执政了十年之久——这一成就现在看来几乎难以想象。",
-      "但是，英国的首相们现在纷纷更替，节奏非常快。在十年时间里，英国已经出现了七位首相。特蕾莎·梅和鲍里斯·约翰逊两位首相的任期都只有三年多。莉兹·特拉斯的任期则只有49天。凯尔·斯塔默本应与众不同：他在2024年工党赢得压倒性多数席位后就任首相。然而，他也只执政了两年多便离开了职位。为什么英国著名的稳定状态如此迅速地转变为政治混乱呢？",
-      "有几种显而易见的解释，但单独来看都不足以解释一切。社交媒体是否加剧了政治上的分歧？几乎可以肯定是这样。但英国并非唯一拥有互联网的国家。英国脱欧是否使得该国更难治理？是的。这一变革打破了党派界限，加深了政治认同，并使首相们不仅要处理政策上的分歧，还要面对关于国家应该如何发展的不同观点。然而，正如学者们所指出的，英国的不稳定并非凭空出现。这种不稳定其实是政治体系内部已经存在的压力所加剧的。",
+      "在战后时期，英国以那些能够长期执政的首相而闻名。一旦一位领导人登上唐宁街10号，人们就期望他能继续执政下去。两个老牌政党的主导地位、相对有纪律的议会党团，再加上常能让胜选党获得下院可用多数席位的简单多数制，都使得首相们能够拥有稳定的支持基础。玛格丽特·撒切尔和托尼·布莱尔都成功地在任内执政了十年之久——这一成就现在看来几乎难以想象。",
+      "但是，英国的首相们现在纷纷更替，节奏非常快。英国眼下可能迎来十年内的第七位首相。特蕾莎·梅和鲍里斯·约翰逊两位首相的任期都只有三年多。莉兹·特拉斯的任期则只有49天。凯尔·斯塔默本应与众不同：他在2024年工党赢得压倒性多数席位后就任首相。然而，他也在位才约两年便离开了职位。为什么英国著名的稳定状态如此迅速地转变为政治混乱呢？",
+      "有几种显而易见的解释，但单独来看都不足以解释一切。社交媒体是否加剧了政治上的分歧？几乎可以肯定是这样。但英国并非唯一拥有互联网的国家。英国脱欧是否使得该国更难治理？是的。这一变革打破了党派界限，加深了政治认同，并使首相们不仅要处理政策上的分歧，还要面对关于国家应该如何发展的不同观点。然而，正如学者们所指出的，脱欧并没有凭空制造英国的政治不稳定，它只是加速释放了政治体制内部累积已久的压力。",
       "难道只是因为英国历届领导人都很糟糕？正如我常提醒我的学生，有些人根本就不适合担任最高领导职务。对于一些近来的首相来说，问题在于他们的能力不足。特蕾莎·梅无法让她的脱欧方案通过议会审议，而莉兹·特拉斯的激进经济政策在刚实施不久就失败了。对于其他人来说，问题在于他们的判断力和道德观念。鲍里斯·约翰逊违反了规则，同时要求国家遵守这些规则，结果还因否认事实而进一步损害了自己的形象。凯尔·斯塔默则试图模糊这些界限：他的政府因政策上的犹豫不决以及严重的判断错误而陷入混乱，其中最严重的就是任命了彼得·曼德尔森。",
-      "但是，糟糕的领导方式只能带我们走这么远而已。英国以前也出现过许多无能且失败的政客。更深层次的问题在于首相与他们的议会议员之间的关系发生了变化。任何一位首相都需要议会中的议员们通过投票来支持他们的政策，并在遇到困难时为他们撑腰。在战后的大部分时间里，这种关系还是相对可靠的。然而，自20世纪70年代以来，议员们变得更加倾向于反抗自己的政党，挑战党的领导层，并在必要时帮助罢免他们。借用政治学家乔治·琼斯的著名比喻来说，首相的权力就像橡皮筋一样——它可以拉伸，但只能拉伸到一定的程度而已。",
+      "但领导不力只能解释一部分问题。英国以前也出现过许多无能且失败的政客。更深层次的问题在于首相与本党议员之间的关系发生了变化。任何一位首相都需要议会中的议员们通过投票来支持他们的政策，并在遇到困难时为他们撑腰。在战后的大部分时间里，这种关系还是相对可靠的。然而，自20世纪70年代以来，议员们变得更加倾向于反抗自己的政党，挑战党的领导层，并在必要时帮助罢免他们。借用政治学家乔治·琼斯的著名比喻来说，首相的权力就像橡皮筋一样——它可以拉伸，但只能拉伸到一定的程度而已。",
       "自20世纪90年代以来，英国政坛上许多重大事件都源于议员与首相之间日益紧张的关系。伊拉克战争严重削弱了布莱尔在本党众多成员中的权威。2003年，许多工党议员强烈反对布莱尔在伊拉克问题上的政策，这使得布莱尔及其周围的人担心这一政策可能会让他失去首相职位。虽然这次抗议活动最终没有成功，但战争及其后果却让布莱尔与许多工党议员之间的关系变得愈发紧张。大卫·卡梅伦举行脱欧公投，是因为他本党那些长期反对欧洲一体化的议员一直在推动这一议题。当选民选择“脱欧”时，卡梅伦便辞职了。鲍里斯·约翰逊在“派对门”事件中的谎言断送了他的首相生涯，因为本党议员拒绝支持他。凯尔·斯特默对福利政策的削减以及严格的移民政策，迫使他的工党议员在忠诚与原则之间做出选择。",
-      "这种破坏性的行为使得议员们更愿意反对他们的领导人。在大选之间罢免首相已成为英国现代的一种惯例。上一次在大选获胜后进入唐宁街、并在大选失利后离开唐宁街的首相，是1974年的爱德华·希思。从那时起，领导人更经常是由于党内内部的压力、丑闻、辞职或继任而离职，而不是因为选民通过投票直接罢免他们的首相职位。这种趋势正在加速发展。在最近五位首相中，有四位是在党内内部压力的情况下离职的，而只有里希·萨纳克是在大选中被选民罢免的。",
-      "最后一个因素也加剧了混乱：选民群体正在发生变化。英国已不再是一个稳定的两党制国家。在英格兰，选民现在会分散在多个政党之间，不再像过去那样只支持工党和保守党。在苏格兰，对独立的立场分歧仍然影响着政治走向。在北爱尔兰，选举制度受到联合主义、民族主义以及不断壮大的中间力量的影响。在威尔士，工党现在面临着来自威尔士民族党和改革党的强大挑战。",
-      "总体而言，领导力的不足、不安定的议员以及分散的投票模式共同构成了一个自我强化的循环。每次总理任期的失败都会让下一个总理的处境更加艰难。新的总理上任时承诺要重新出发，但实际上却继承了同样严重的問題、同样不安定的议员群体，以及更少的公众耐心。每一次领导人的更迭，非但未能恢复稳定，反而使得下一个总理更容易被罢免。"
+      "这种关系的恶化使得议员们更愿意反对他们的领导人。在大选之间罢免首相已成为英国现代的一种惯例。上一次在大选获胜后进入唐宁街、并在大选失利后离开唐宁街的首相，是1974年的爱德华·希思。从那时起，领导人更经常是由于党内内部的压力、丑闻、辞职或继任而离职，而不是因为选民通过投票直接罢免他们的首相职位。这种趋势正在加速发展。在最近五位首相中，有四位是在党内内部压力的情况下离职的，而只有里希·萨纳克是在大选中被选民罢免的。",
+      "最后一个因素也加剧了混乱：选民群体正在发生变化。英国已不再是一个稳定的两党制国家。在英格兰，选民现在会分散在多个政党之间，不再像过去那样只支持工党和保守党。在苏格兰，对独立的立场分歧仍然影响着政治走向。在北爱尔兰，选举体现出另一套政党格局，受统一派、民族主义派以及不断壮大的中间力量影响。在威尔士，工党现在面临着来自威尔士民族党和改革党的强大挑战。",
+      "总体而言，领导力的不足、不安定的议员以及分散的投票模式共同构成了一个自我强化的循环。每一任首相的失败，都会让下一任首相的处境更难。新首相上任时承诺要重新出发，但实际上却继承了同样严重的問題、同样不安定的议员群体，以及更少的公众耐心。每一次领导人的更迭，非但未能恢复稳定，反而使得下一个总理更容易被罢免。"
     ],
     "vocabulary": [
       {
@@ -19020,7 +19027,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "elastic band",
-        "ipa": "",
+        "ipa": "/ɪˌlæs.tɪk ˈbænd/",
         "pos": "phr.",
         "meaning": "橡皮筋",
         "definition": "a thin round piece of rubber used for holding things together",
@@ -19060,11 +19067,12 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "the ballot box",
-        "ipa": "",
+        "ipa": "/ˈbæl.ət ˌbɒks/",
         "pos": "phr.",
         "meaning": "选举制度，选票，民众投票抉择",
         "definition": "the system of voting in an election",
-        "zh": "选举制度，选票，民众投票抉择"
+        "zh": "选举制度，选票，民众投票抉择",
+        "headword": "ballot box"
       },
       {
         "form": "splitting",
@@ -21025,12 +21033,12 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "I’m not an expert here. But faced with a claim that this is not only sound scholarship but the best around, the intellectual public could be forgiven for a degree of scepticism. Put bluntly, if this is the world’s best when it comes to scholarship on education, sociology and race, we should be grateful we don’t have to read the worst."
     ],
     "paragraphTranslations": [
-      "我从未见过杰森·阿达伊教授。我不知道他是否真的能够在六天内跑完600英里。我也真的不知道关于他的一些细节的真相——比如他在利物浦约翰·穆尔斯大学攻读博士学位期间的研究成果，这些成果帮助他迅速晋升为剑桥大学的教授。此外，我还了解到他在六年前由布鲁内尔大学某位学者撰写的论文中的某些内容，也与他之前的研究成果有着惊人的相似性。",
-      "毫无疑问，这很可能只是一种出于疏忽而未能承认之前研究成果的行为：毕竟，学者们向来以健忘著称，而撰写论文的过程本身就非常紧张。另一方面，这些段落可能被当作一种节省时间的手段而抄袭，因为人们认为没人会注意到这一点。这种情况确实会发生；坦率地说，如果你在地方大学工作，那么你的处境可能还算安全。那些关于社会教育理论的陈腐的后现代主义论文，通常在获得学位后就会被束之高阁——在利物浦，考官选择阅读那些多年前撰写的、晦涩难懂的论文的可能性微乎其微。这一点还不得而知，我们必须等待进一步的判断。",
-      "但这一切都只是次要问题。无论阿达伊教授是圣人还是罪人，整个事件最受影响的就是剑桥大学，而在某种程度上，整个英国学术界也受到了影响。",
-      "首先，来谈谈他的任命过程。对于利物浦的评审员来说，如果是一篇用陈旧的学术术语写成的博士论文，并且是出于普通博士的任命目的，那么接受这样的论文并不困难。但是，如果这份文件是由一位37岁的、学术生涯并不寻常的人提交的，而且他承认自己直到18岁时还是个文盲，却要申请剑桥大学的顶级教授职位，这种情况就不一样了。难道剑桥大学或那些组成任命委员会的、在学术上享有声望的评审人员没有采取一些基本的审查措施吗？在事件发生后，学术界的丑闻制造者内森·科夫纳斯难道没有毫无困难地做到这一点吗？",
-      "当然，还有另一种更阴险的可能性。没人会怀疑，剑桥大学早就知道，如果聘请阿达伊教授，他完全符合所有与DEI相关的标准：贫困背景、种族因素、神经多样性、非传统的成长经历等等。确实，有一个有趣的问题：是否有人故意推荐他来担任这个职位呢？（这种情况确实会发生。）无论是有意还是无意，人们都会好奇，任命委员会是否真的希望这次选举能够顺利进行，因此他们可能并不愿意像对待普通候选人那样对这个人进行严格的审查。遗憾的是，我们永远无法得知真相：董事会的讨论记录无疑会像忏悔录一样被保密，所以我们只能进行推测而已。这无疑是剑桥大学的立场：除了本周他们试图通过一场“恶毒的宣传活动”来诋毁阿达伊教授之外，他们的观点是，正如一位剑桥大学的资深学者在选举后不久所说的那样，阿达伊教授只是“世界上最优秀的人”。如果真是如此，我们就不必太担心他的任命了。",
-      "我并非这方面的专家。但面对这样一个观点，即这本书不仅学术严谨，而且堪称最佳之作，那些有见识的读者自然会对它持一定的怀疑态度。坦率地说，如果这真的是世界上在教育、社会学和种族研究领域的顶级著作，那我们就不应该抱怨自己不必阅读那些质量最差的作品了。"
+      "我从未见过杰森·阿达伊教授。我不知道他是不是真的在六天内跑了 600 英里。我确实也不知道，为什么他在利物浦约翰摩尔斯大学的博士论文有些段落，会与布鲁内尔大学某人早六年写的一篇学位论文惊人地相似。正是这篇博士论文助他在难攀的学术阶梯上火速晋升，最终获得剑桥大学的讲席教授职位。",
+      "毫无疑问，这很可能只是一种并无欺骗意图、却相当粗心地漏了注明前人的研究：毕竟，学者们向来以健忘著称，而撰写论文的过程本身就非常紧张。另一方面，这些段落可能被当作一种节省时间的手段而抄袭，因为人们认为没人会注意到这一点。这种情况确实会发生；坦率地说，如果你在地方大学这么做，那么你的处境可能还算安全。那些关于社会教育理论的陈腐的后现代主义论文，通常在获得学位后就会被束之高阁——在利物浦，考官选择阅读那些多年前撰写的、晦涩难懂的论文的可能性微乎其微。这一点还不得而知，我们必须等待进一步的判断。",
+      "但这一切都只是次要问题。无论阿达伊教授是圣人还是罪人，在这场风波中名声最受损的是剑桥大学，在一定程度上也包括英国学界的高层。",
+      "首先，来谈谈他的任命过程。对于利物浦的评审员来说，如果是一篇用陈旧的学术术语写成的博士论文，并且是只为申请一个普通的博士学位，评审人员按表面内容接受它是一回事。但是，如果这份文件是由一位37岁的、学术生涯并不寻常的人提交的，而且他承认自己直到18岁时还是个文盲，却要申请剑桥大学的顶级教授职位，这种情况就不一样了。难道剑桥大学或那些组成任命委员会的、在学术上享有声望的评审人员没有采取一些基本的审查措施吗？在事件发生后，学术界的丑闻制造者内森·科夫纳斯难道没有毫无困难地做到这一点吗？",
+      "当然，还有另一种更阴险的可能性。没人会怀疑，剑桥大学早就知道，如果聘请阿达伊教授，他完全符合所有与DEI相关的标准：贫困背景、种族因素、神经多样性、非传统的成长经历等等。确实，有一个有趣的问题：是否有人私下鼓动他来申请呢？（这种情况确实会发生。）无论是有意还是无意，人们都会好奇，任命委员会是否真的希望这次选举能够顺利进行，因此他们可能并不愿意像对待普通候选人那样对这个人进行严格的审查。遗憾的是，我们永远无法得知真相：董事会的讨论记录无疑会像忏悔录一样被保密，所以我们只能进行推测而已。这无疑是剑桥大学的立场：除了本周他们提到所谓抹黑阿达伊教授的“恶毒运动”，以转移注意力之外，他们的观点是，正如一位剑桥大学的资深学者在选举后不久所说的那样，阿达伊教授只是“世界上最优秀的人”。如果真是如此，我们就不必太担心他的任命了。",
+      "我并非这方面的专家。但面对这样一个观点，即这项研究不仅学术严谨，而且堪称最佳之作，那些有见识的读者自然会对它持一定的怀疑态度。坦率地说，如果这真的是世界上在教育、社会学和种族研究领域的顶级著作，那我们真该庆幸，不必去读最差的研究。"
     ],
     "vocabulary": [
       {
@@ -21195,7 +21203,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "enfant terrible",
-        "ipa": "",
+        "ipa": "/ˌɒ̃.fɒ̃ terˈiː.blə/",
         "pos": "phr.",
         "meaning": "惊世骇俗的人，离经叛道者（语出惊人的人，特立独行的人物）",
         "definition": "a person whose ideas or behaviour shock or embarrass other people",
@@ -22096,22 +22104,22 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     ],
     "paragraphTranslations": [
       "这种音乐上的差异还因语言本身而进一步加深。由于汉语具有声调特征，较长的句子结构自然能够让词语有更充分的表达空间。汉字在书写中也能蕴含大量的意义与文学意味。与英语不同，在英语中音节往往只是整个单词的组成部分，而在汉语中，每个音节都有其独立的意义——这种诗意性的表达强度，需要英语中的长句来与之匹配。要真正欣赏这种文字表达，音乐就必须放慢节奏。",
-      "“我们不是没有鲍勃·迪伦和伦纳德·科恩这样的歌手，”塔加特说，他提到了两位西方抒情音乐大师。“不过，民谣是一种很好的方式来展示歌词、演唱能力和旋律，而这些正是中国音乐文化所关注的方面。”",
+      "“我们不是没有鲍勃·迪伦和伦纳德·科恩这样的歌手，”塔加特说，他提到了两位西方抒情音乐大师。“不过，抒情慢歌很适合用来来展示歌词、演唱能力和旋律，而这些正是中国音乐文化所关注的方面。”",
       "他解释说，西方的音乐创作随着时间的推移，越来越注重那些能够吸引听众注意力的元素——也就是那些专为广播和算法设计的、容易让人记住的旋律。而中国的音乐则因为其歌词的深刻性，以及塔加特所描述的“复杂、富有诗意、近乎学术性的写作风格”，因此更能抵抗这种趋势的影响。",
-      "最著名的中国民谣并非像约翰·莱吉德的那首《请为我付出一切，我也会为你付出一切》或男孩组合《我会紧紧握住你的手，直到深夜》那样，以简单直接的歌词为特点的作品。这些民谣被当作一种高级艺术形式来创作和欣赏。",
-      "例如，台湾流行音乐天王周杰明与词曲作者方文锦的合作非常出色。方文锦的词作具有丰富的层次感且充满文学气息，甚至被用于台湾和中国大陆的大学入学考试中的阅读理解题目。",
+      "最负盛名的华语抒情歌，很少围绕约翰·传奇或 Boyz II Men 歌里那样直白的表白来写。它们被当作一种高级艺术形式来创作和欣赏。",
+      "例如，华语流行音乐天王周杰伦与作词人方文山的合作非常出色。方文山的词作具有丰富的层次感且充满文学气息，甚至被用于台湾和中国大陆的大学入学考试中的阅读理解题目。",
       "在英语中，心碎的感觉往往类似于布鲁诺·玛尔斯的歌曲：“我本应该给你买花，并握着你的手。”方在同样的情感领域里创作，他写道：",
-      "菊花凋谢了，悲伤笼罩大地，你的笑容已经变得憔悴不堪。",
-      "方最常提到的同行是林夕。这位多产的词作者在四十年间为王菲、张学友等歌坛名人创作了三千多首歌。林夕擅长以佛教思想为基调，表达关于爱与失去的主题，其创作风格直接源于11世纪宋朝的诗歌传统。如果你想象一下林熙为路易斯·卡帕尔迪创作的歌曲，并加入一段对乔叟的引用，那么这就形成了一种具有英式风格的诗歌形式。",
-      "还有Wyman Wong，他犀利深刻的歌词创作为这种音乐形式带来了更现代、更具都市气息的风格。他的影响力非常深远，以至于在2012年，主办方在香港体育馆举办了一场为期六晚的“Concert YY”活动，活动上聚集了40多位粤语流行音乐界的巨星——包括Eason Chan、Sammi Cheng、Miriam Yeung和Denise Ho——共同向他致敬。在这个时代，词作者同样可以成为与歌手一样重要的明星人物。",
-      "Wyman Wong在2025年2月的伦敦时装周上参加了Burberry的时装秀。",
-      "克里斯托弗·查克坐在香港红磡地区的索尼音乐出版工作室里。他身材高挑、体型瘦削，穿着棒球帽和卡其裤，看起来非常随和友善——而且他似乎正是一些最具挑战性的中国流行音乐旋律的创作者。他与林熙有着长期的合作关系，在过去二十年里，他们合作创作了近30首歌曲，其中包括2006年广受欢迎的粤语歌曲《富士山之下》，这首歌由叶振环演唱。",
-      "一年后，这首歌被重新编曲，以“Love Transfer”为名发行，歌词由林宇峰创作。这首歌的发布恰逢一个重要的转折点——人们的关注从香港的粤语流行音乐领域转移到了规模更大的台湾流行音乐市场。这一转变使得陈慧嫻从一位受尊敬的本地歌手，一举成为地区性的超级明星。",
-      "查克拥有心理学硕士学位，主要担任心理学家的工作，同时也会进行音乐创作。这些因素——即那些重塑了西方流行音乐的流媒体算法、社交媒体优化以及由人工智能生成的音乐风格——同样也在改变中国的音乐产业。不过，查克并不需要去创作那些可以预测的音乐作品。他可以自由地构建那些复杂而富有创意的音乐作品，这些作品正是他独特的风格特点。",
-      "他的旋律听起来就像不断流淌的流水，音节和音符紧密地交织在一起，以至于歌手们必须仔细寻找恰当的时机才能正确演唱。对于词作者来说，这些旋律则像是一块广阔的画布，可以在上面创作出复杂的哲学性作品，而非简单的爱情主题曲。",
-      "查克认为，民谣可以表达内心的情感，就像在西方一样。但他也指出，在中国文化中，民谣具有更深刻的儒家色彩。虽然西方音乐往往强调情感的表达，但中国流行音乐则引导听众进行沉思。“这些歌曲能够连接人们，”他说，“但它们将人们联系在一起，让他们更加沉思，而不是让情感过于极端。”",
-      "这种平衡感在传统中国音乐的结构中表现得非常明显。五声音阶摒弃了西方七音体系中的不和谐音程，从而创造出更加柔和、和谐的声音。Chak说：“我是阿德莱的忠实粉丝”，但她的演唱风格——充满情感、戏剧性强、富有表现力——却体现了西方的音乐风格。Chak的作品刻意避免了那种强烈、爆发性的声乐效果。相反，音乐中的紧张感持续存在，让听众陷入一种未解的情感困境之中。",
-      "这种对柔和音色的偏好在大部分中国流行音乐中都很明显。仍然有一些实力强大的歌手，比如GEM，他们最初模仿的是惠特妮·休斯顿或新加坡的JJ Lin的演唱风格。但该流派中的许多顶尖歌手则以其打破西方预期的音乐风格吸引听众。黄莺的演唱风格以冷峻而空灵著称，而周杰伦则凭借他那低沉而富有磁性的嗓音，连续四分之一世纪一直位居排行榜榜首。在每一种情况下，情感上的细腻表现都比声音的强烈效果更为重要。"
+      "菊花残，满地伤，你的笑容已泛黄。",
+      "方最常提到的同行是林夕。这位多产的词作者在四十年间为王菲、张学友等歌坛名人创作了三千多首歌。林夕擅长以佛教思想为基调，表达关于爱与失去的主题，其创作风格直接源于11世纪宋朝的诗歌传统。如果你想象一下路易斯·卡帕尔迪的一首情歌，贯穿着一条与乔叟作品相通的线索，就大致能想象它的英语对应物了。",
+      "还有黄伟文，他犀利深刻的歌词创作为这种音乐形式带来了更现代、更具都市气息的风格。他的影响力非常深远，以至于在2012年，主办方在香港体育馆（红馆）举办了一场为期六晚的“Concert YY”活动，活动上聚集了40多位粤语流行音乐界的巨星——包括陈奕迅、郑秀文、杨千嬅和何韵诗——共同向他致敬。在这里，词作者同样可以成为与歌手一样重要的明星人物。",
+      "黄伟文在2025年2月的伦敦时装周上参加了Burberry的时装秀。",
+      "Christopher Chak坐在香港红磡地区的索尼音乐出版工作室里。他身材高挑、体型瘦削，穿着棒球帽和卡其裤，看起来非常随和友善——任谁都不太会想到，华语流行乐里一些最难唱的旋律就是他谱写的。他与林夕有着长期的合作关系，在过去二十年里，他们合作创作了近30首歌曲，其中包括2006年广受欢迎的粤语歌曲《富士山下》，由陈奕迅演唱。",
+      "一年后，这首歌改编为面向国语市场的《爱情转移》，由林夕重新填词。这首歌的发布恰逢一个重要的转折点——人们的关注从香港的粤语流行音乐领域转移到了规模更大的国语流行音乐市场。这一转变使得陈奕迅从一位受尊敬的本地歌手，一举成为地区性的超级明星。",
+      "查克拥有心理学硕士学位，主要担任心理学家的工作，业余作曲，因此不用直接承受商业压力。这些因素——即那些重塑了西方流行音乐的流媒体算法、社交媒体优化以及由人工智能生成的音乐风格——同样也在改变中国的音乐产业。不过，查克并不需要去创作那些可以预测的音乐作品。他可以自由地构建那些复杂而富有创意的音乐作品，这些作品正是他独特的风格特点。",
+      "他的旋律听起来就像不断流淌的流水，音节和音符紧密地交织在一起，以至于歌手们必须仔细在转瞬即逝的间隙里找机会吸一口气。对于词作者来说，这些旋律则像是一块广阔的画布，可以在上面创作出复杂的哲学性作品，而非简单的爱情主题曲。",
+      "查克认为，抒情慢歌可以表达内心的情感，就像在西方一样。但他也指出，在中国文化中，抒情慢歌具有更深刻的儒家色彩。虽然西方音乐往往强调情感的表达，但中国流行音乐则引导听众进行沉思。“这些歌曲能够连接人们，”他说，“但它们将人们联系在一起，让他们更加沉思，而不是让情感过于极端。”",
+      "这种平衡感在传统中国音乐的结构中表现得非常明显。五声音阶摒弃了西方七音体系中的不和谐音程，从而创造出更加柔和、和谐的声音。Chak说：“我是阿黛尔的忠实粉丝”，但她的演唱风格——充满情感、戏剧性强、富有表现力——却体现了西方的音乐风格。Chak的作品刻意避免了那种强烈、爆发性的声乐效果。相反，音乐中的紧张感持续存在，让听众陷入一种未解的情感困境之中。",
+      "这种对克制表达的偏好在大部分中国流行音乐中都很明显。仍然有一些实力强大的歌手，比如从翻唱惠特妮·休斯顿起步的邓紫棋（G.E.M.），或来自新加坡的林俊杰。但该流派中的许多顶尖歌手则以其打破西方预期的音乐风格吸引听众。王菲的演唱风格以冷峻而空灵著称，而周杰伦则凭借他那带鼻音的低音吟唱，连续四分之一世纪一直位居排行榜榜首。在每一种情况下，情感上的细腻表现都比声音的强烈效果更为重要。"
     ],
     "vocabulary": [
       {
@@ -22664,17 +22672,17 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "Maybe that’s the path forward for couples and single people alike: to lean into the precarity, not because it’s easier or more pleasant but because they’re interested in where that will lead. Perel tells partners that they don’t need to try creating distance or adding novelty to their relationships; all they need to do is accept that it already exists. In fact, they should revel in the fact that they’ll always have more to discover about each other. And what if single people started treating dates as adventures— opportunities to get to know someone new and do something different? Her advice, regardless of relationship status, is essentially this: Never give yourself over to numbness."
     ],
     "paragraphTranslations": [
-      "20多年前，埃丝特·佩雷尔还不是什么作家或播客主持人。她绝对不是什么家喻户晓的人物。她只是一个拥有以下观察结果的心理治疗师：她的许多客户都处于充满爱意和支持的浪漫关系中——但他们并没有享受良好的性生活，甚至根本就没有性生活。当时，心理学家普遍认为，夫妻间的性生活是他们关系紧密程度的体现。他们认为，通过培养亲密关系，人们会感到安全，从而愿意放下顾虑，探索新的可能性。但佩雷尔却发现了一个相反的情况：情感上的亲密与欲望似乎常常是相互矛盾的。这个观点现在已经相当普遍了——但这是因为佩雷尔帮助推广了这一理念。在2006年出版的《囚禁中的交配》一书中，她描述了一种可能破坏夫妻关系的希腊式悲剧。两个人在初恋阶段，害怕不确定性和孤独感，因此急于靠近彼此。但这样做，他们却扼杀了最初让那个人如此吸引人的那种神秘感。她的书是一本畅销书，被翻译成30多种语言。现在，她在演出场所的门票总是售罄。多年来，佩雷尔还研究过许多其他主题。不过，她最初提出的观点至今仍然具有现实意义。在这本书出版二十年后，美国文化出现了一种“性冷淡”现象——人们想要了解原因。根据一些数据，现在平均每个已婚夫妇的性生活次数减少了。年轻人进入伴侣关系的时间更晚，而且频率也更低，相当一部分年轻人甚至不想在电视上看到与性相关的内容。但佩雷尔表示，她不想只关注统计数据。对性的无休止的量化——人们进行性行为的频率、与多少个伴侣发生关系、从什么年龄开始——在她看来都是问题的一部分：这是一种明显缺乏趣味且极其狭隘的理解方式。相反，她更感兴趣的是情欲。佩雷尔所说的“情欲”可以包括性行为，但未必一定如此。情欲是一种在人们充满趣味、充满好奇、对未知事物持开放态度时才会出现的状态。而因为情欲意味着要远离安全感，所以它总是伴随着一定的风险。",
-      "或许，所谓的“性冷淡”现象，其实只是更大问题的一种表现：一种与不确定性相关的情感缺失。如果是这样的话，那么问题的严重性将远远超过2006年的时候。这意味着人们不再只是与伴侣之间缺乏性欲上的联系，而是更难以建立情感上的连接，难以感受到深刻的情感，也难以真正活在当下。“今天，问题并不在于如何长期维持性欲，”佩雷尔告诉我，“而在于我们如何首先激发这种欲望。”佩雷尔认为，只有当人们拥有基本的安全感之后，才能开始追求情感上的满足。她说，她之所以能得出这样的结论，部分原因是她的丈夫是一名心理学家，曾与遭受折磨的幸存者一起工作。有一次，她问丈夫，他是如何判断一个人是否真正从生死边缘走出来——即从“非死状态”转变为“活着状态”的。他告诉她，这种状态是当人们能够发挥创造力的时候。为了探索、为了接纳新的想法和体验——在佩雷尔看来，这些都是情爱的核心要素——人们必须保持足够的稳定性，才能放松警惕。他们必须解除戒备。",
-      "不需要成为那种经历过折磨的人，才能养成紧咬牙的习惯——这种习惯是为了预防危险，而不是为了耍滑头或做出一些不适当的行为。佩雷尔说：“如果你处于警戒状态，你就不可能再保持嬉戏的态度了。”",
-      "如今，美国人似乎更加警惕，而非喜欢嬉闹。根据马凯特大学法学院在2025年进行的一项调查，66%的18至29岁人群以及60%的30至44岁人群认为“大多数人不可信任”。回避型依恋风格的比例一直在上升——这种类型的人倾向于保持距离，避免与他人接触。政治上的优先事项则更多地集中在对安全的渴望上：对财务不稳定、犯罪以及替代性问题的担忧。而政客们则急于承认（或利用）这些恐惧情绪。这些环境显然并不适合发展出浪漫关系。",
+      "20多年前，埃丝特·佩雷尔还不是什么作家或播客主持人。她绝对不是什么家喻户晓的人物。她只是一个拥有以下观察结果的心理治疗师：她的许多客户都处于充满爱意和支持的浪漫关系中——但他们并没有享受良好的性生活，甚至根本就没有性生活。当时，心理学家普遍认为，夫妻间的性生活是他们关系紧密程度的体现。他们认为，通过培养亲密关系，人们会感到安全，从而愿意放下顾虑，探索新的可能性。但佩雷尔却发现了一个相反的情况：情感上的亲密与欲望似乎常常是相互矛盾的。这个观点现在已经相当普遍了——但这是因为佩雷尔帮助推广了这一理念。在2006年出版的《被囚禁的恋人》一书中，她描述了一种可能破坏夫妻关系的希腊式悲剧。两个人在热恋初期，害怕不确定性和孤独感，因此急于靠近彼此。但这样做，他们却扼杀了最初让那个人如此吸引人的那种神秘感。她的书是一本畅销书，被翻译成30多种语言。现在，她在音乐会场馆演讲，门票都能卖光。多年来，佩雷尔还研究过许多其他主题。不过，她最初提出的观点至今仍然具有现实意义。在这本书出版二十年后，美国文化出现了一种“性冷淡”现象——人们想要了解原因。根据一些数据，现在平均每个已婚夫妇的性生活次数减少了。年轻人进入伴侣关系的时间更晚，而且频率也更低，相当一部分年轻人甚至不想在电视上看到与性相关的内容。但佩雷尔表示，她不想只关注统计数据。对性的无休止的量化——人们进行性行为的频率、与多少个伴侣发生关系、从什么年龄开始——在她看来都是问题的一部分：这是一种明显缺乏趣味且极其狭隘的理解方式。相反，她更感兴趣的是情欲。佩雷尔所说的“情欲”可以包括性行为，但未必一定如此。情欲是一种在人们充满趣味、充满好奇、对未知事物持开放态度时才会出现的状态。而因为情欲意味着要远离安全感，所以它总是伴随着一定的风险。",
+      "或许，所谓的“性冷淡”现象，其实只是更大问题的一种表现：因为极度不适应不确定性而导致的情欲匮乏。如果是这样的话，那么问题的严重性将远远超过2006年的时候。这意味着人们不再只是与伴侣之间缺乏性欲上的联系，而是更难以建立情感上的连接，难以感受到深刻的情感，也难以真正活在当下。“今天，问题并不在于如何长期维持性欲，”佩雷尔告诉我，“而在于我们如何首先激发这种欲望。”佩雷尔认为，只有当人们拥有基本的安全感之后，情欲才可能萌发。她说，她之所以能得出这样的结论，部分原因是她的丈夫是一名心理学家，为酷刑幸存者提供心理服务。有一次，她问丈夫，他是如何判断一个人是否真正从生死边缘走出来——即从“非死状态”转变为“活着状态”的。他告诉她，这种状态是当人们能够发挥创造力的时候。为了探索、为了接纳新的想法和体验——在佩雷尔看来，这些都是情爱的核心要素——人们必须保持足够的稳定性，才能放松警惕。他们必须解除戒备。",
+      "即使没有遭受过酷刑，人也可能习惯性地紧绷戒备，一心留意危险，顾不上犯傻、开点荤玩笑或调皮一下。佩雷尔说：“如果你处于警戒状态，你就不可能再保持嬉戏的态度了。”",
+      "如今，美国人似乎更加警惕，而非喜欢嬉闹。根据马凯特大学法学院在2025年进行的一项调查，66%的18至29岁人群以及60%的30至44岁人群认为“大多数人不可信任”。回避型依恋风格的比例一直在上升——这种类型的人倾向于保持距离，避免与他人接触。政治上的优先事项则更多地集中在对安全的渴望上：对财务不稳定、犯罪以及替代性问题的担忧。而政客们则急于承认（或利用）这些恐惧情绪。这样的环境并不利于情欲滋长。",
       "结果是，尽管读者们仍然喜欢阅读《被囚禁的恋人》，但美国人却越来越不擅长接受佩雷尔的建议。这本书的核心观点是，伴侣可以通过接受“永远无法完全了解对方”这一事实，来保持爱情的激情。不过，平均而言，现在的夫妻关系反而更加紧密了。最近有一篇关于美国人对不忠行为极度厌恶的报道，我与一位社会学家进行了交谈，她表示，许多人对于伴侣可能有自己不知道的欲望和幻想这一想法感到不安。她指出，人们如此厌恶不忠行为，是因为它提醒人们：无论你分享了多少自己的隐私，无论你和伴侣有多亲密，你永远无法真正了解对方的思维。",
-      "也许，无论是情侣还是单身人士，都应该选择接受这种不确定性，而不是试图创造一种更轻松、更舒适的关系。佩雷尔告诉伴侣们，他们无需刻意去创造距离或增添新鲜感；他们只需要接受这种不确定性。事实上，他们应该享受能够不断发现彼此更多的可能性。如果单身人士能够将约会视为一种冒险——一个了解新人和尝试不同事物的机会，那该有多好呢？无论关系状态如何，她的建议归根结底就是：永远不要让自己陷入麻木状态。"
+      "也许，无论是情侣还是单身人士，都可以主动走向这种不安稳，因为他们好奇这样做会带来什么，哪怕过程未必更轻松愉快。佩雷尔告诉伴侣们，他们无需刻意去创造距离或增添新鲜感；只需接受关系里本来就存在距离和新鲜感。事实上，他们应该享受能够不断发现彼此更多的可能性。如果单身人士能够将约会视为一种冒险——一个了解新人和尝试不同事物的机会，那该有多好呢？无论关系状态如何，她的建议归根结底就是：永远不要让自己陷入麻木状态。"
     ],
     "vocabulary": [
       {
         "form": "household name",
-        "ipa": "",
+        "ipa": "/ˌhaʊs.həʊld ˈneɪm/",
         "pos": "phr.",
         "meaning": "家喻户晓的人，家喻户晓的名字，众所周知的人",
         "definition": "a person, thing or name that has become very well known",
@@ -23612,12 +23620,12 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "增加债务",
       "作为副总理，后来又担任总理的朱镕基先生还负责了许多旨在提高中国效率和竞争力的国内政策。其中两项最重要的政策就是对数千个效率低下国有企业的私有化改革，以及一项具有深远意义的税收改革。",
       "在私有化过程中，数以千万计的工人失去了工作，许多人在40多岁时被迫退休。朱先生通过改革住房市场来减轻这一冲击。大量国有公寓以较低的成本转给现任和退休的员工。国有银行以低利率发放了新住宅的抵押贷款。",
-      "从 20 世纪 90 年代到约 2021 年，中国许多城市的公寓价格飙升至原来的近 20 倍。这一变化为许多老年工人提供了可观的储蓄，同时也使他们免受无家可归的困扰。",
+      "从 20 世纪 90 年代到约 2021 年，中国许多城市的公寓价格飙升至原来的近 20 倍。这一变化为许多老年工人提供了一笔可观的资产，同时也使他们免受无家可归的困扰。",
       "在朱先生于1994年提出的税收改革方案下，中央政府掌握了地方政府所征收的税收中的更大份额。这些资金被用于支持各种昂贵的计划，比如大规模的工业补贴以及大规模的军事建设。",
       "“如果我们不能适当地将税收集中起来，并加强中央政府的财政实力，我们就无法继续发展下去，”朱先生在1993年访问广州时说道。“最终，整个国家都将受到损失，无法继续发展下去。”",
-      "北京允许地方政府从银行和金融市场借款，以换取将更多的税收收入上缴给中央政府。北京还取消了此前限制地方政府资金使用的限制措施。此外，北京还给予地方政府更大的自主权，允许他们将国有土地的长期租赁权出售给开发商。",
+      "北京允许地方政府从银行和金融市场借更多钱，以换取将更多的税收收入上缴给中央政府。北京还取消了此前限制地方政府资金使用的限制措施。此外，北京还给予地方政府更大的自主权，允许他们将国有土地的长期租赁权出售给开发商。",
       "地方政府大量举债，并出售土地租赁权，以筹集资金用于建设新的道路、铁路线和港口设施。",
-      "朱先生的“大交易”使得各城镇和省份能够大量举债，并严重依赖通过出售土地租赁所获得的不断增长的收入。当中国的房地产市场在2021年陷入严重低迷时，许多开发商无法按时偿还贷款，从而停止了土地租赁的购买行为。这导致许多地方政府几乎没有资金来偿还债务。"
+      "朱先生的“大交易”使得各镇、市和省能够大量举债，并严重依赖通过出售土地租赁所获得的不断增长的收入。当中国的房地产市场在2021年陷入严重低迷时，许多开发商无法按时偿还贷款，从而停止了土地租赁的购买行为。这导致许多地方政府几乎没有资金来偿还债务。"
     ],
     "vocabulary": [
       {
@@ -23662,7 +23670,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "nest egg",
-        "ipa": "",
+        "ipa": "/ˈnest ˌeɡ/",
         "pos": "phr.",
         "meaning": "可供未来使用的积蓄，储备金",
         "definition": "(informal) a sum of money that you save to use in the future",
@@ -24990,20 +24998,20 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     ],
     "paragraphTranslations": [
       "发现荷马关于特洛伊战争伟大故事背后的惊人灵感",
-      "这是一位王室使者对英雄奥德修斯说的话。奥德修斯试图说服这位著名的客人讲述那些被记载在《伊利亚特》和《奥德赛》中的故事。这两部作品都是古希腊世界最伟大的史诗，据说是盲诗人荷马所创作。《伊利亚特》的故事发生在特洛伊战争的最后一年，那是一场持续了十年之久的残酷战争。特洛伊人由他们的领袖赫克托耳领导，而希腊军队则由像阿喀琉斯这样的英雄们指挥。这场战争的起因是赫克托耳的兄弟帕里斯绑架了希腊女王海伦。而《奥德赛》的故事则发生在战争结束后，讲述了奥德修斯从特洛伊出发，历经漫长旅程回到位于伊萨卡岛的家的故事。他的妻子佩内洛克、儿子忒勒马科斯以及狗阿尔戈斯已经等待他的归来二十年了。“虽然神话是史诗的基础，”加州大学伯克利分校的考古学家金·谢尔顿说，“但史诗中也包含了历史记忆的要素。”",
-      "在赫特鲁西帝国（位于安纳托利亚地区，统治时期约为公元前1680年至1200年）的都城哈图沙出土的文献记载了在公元前1400年至1200年间的青铜时代晚期，在安纳托利亚西部发生的一系列战争。根据史诗记载，特洛伊战争便发生在这一时期。“我们可以追溯到长达两百年的冲突，这些冲突涉及众多对手，”宾夕法尼亚大学的考古学家C. 布赖恩·罗斯说。大约从公元前1200年开始，吟游诗人便以记忆中的方式吟唱着这些战争英雄的英勇事迹，这些故事通过口口相传的方式流传下来，直到公元前8世纪末被整理成文。“在公元前1200年至800年之间的某个阶段，这些战争逐渐汇聚成一场持续了十年的战争，这场战争由两个主要势力共同发动，”罗斯说道。到公元前六世纪时，古代作家们已经将这两部史诗视为荷马的杰作。尽管大多数现代学者认为这些作品并非由一位诗人创作，但他们仍然将荷马视为这一复杂口头传统的化身，而这一传统正是《伊利亚特》和《奥德赛》的源泉。",
+      "这是一位王室主人对英雄奥德修斯说的话。他想引这位著名的客人讲述那些被记载在《伊利亚特》和《奥德赛》中的故事。这两部作品都是古希腊世界最伟大的史诗，据说是盲诗人荷马所创作。《伊利亚特》的故事发生在特洛伊战争的最后一年，那是一场持续了十年之久的残酷战争。特洛伊人由他们的领袖赫克托耳领导，而希腊军队则由像阿喀琉斯这样的英雄们指挥。这场战争的起因是赫克托耳的兄弟帕里斯绑架了希腊女王海伦。而《奥德赛》的故事则发生在战争结束后，讲述了奥德修斯从特洛伊出发，历经漫长旅程回到位于伊萨卡岛的家的故事。他的妻子佩内洛克、儿子忒勒马科斯以及狗阿尔戈斯已经等待他的归来二十年了。“虽然神话是史诗的基础，”加州大学伯克利分校的考古学家金·谢尔顿说，“但史诗中也包含了历史记忆的要素。”",
+      "在赫梯帝国（位于安纳托利亚地区，统治时期约为公元前1680年至1200年）的都城哈图沙出土的文献记载了在公元前1400年至1200年间的青铜时代晚期，在安纳托利亚西部发生的一系列战争。根据史诗记载，特洛伊战争便发生在这一时期。“我们可以追溯到长达两百年的冲突，这些冲突涉及众多对手，”宾夕法尼亚大学的考古学家C. 布赖恩·罗斯说。大约从公元前1200年开始，吟游诗人便以记忆中的方式吟唱着这些战争英雄的英勇事迹，这些故事通过口口相传的方式流传下来，直到公元前8世纪末被整理成文。“在公元前1200年至800年之间的某个阶段，这些战争逐渐汇聚成一场持续了十年的战争，这场战争在两大阵营之间展开，”罗斯说道。到公元前六世纪时，古代作家们已经将这两部史诗视为荷马的杰作。尽管大多数现代学者认为这些作品并非由一位诗人创作，但他们仍然将荷马视为这一复杂口头传统的化身，而这一传统正是《伊利亚特》和《奥德赛》的源泉。",
       "这两部史诗都包含了许多地名、语言形式以及词汇，这些元素反映了这些文献从青铜时代晚期（约公元前1600-1200年）开始，一直延续到铁器时代（约公元前1200-700年）期间，逐渐形成的演变过程。",
-      "在《伊利亚特》中出现的某些地名，如迈锡尼，已知在青铜时代的希腊是一个重要的势力中心；而文本中提到的其他地名则出现在更晚的时期。例如，弗里吉亚——特洛伊国王普里阿姆的妻子赫卡柏的故乡——在青铜时代只是一个不重要的王国。“到公元前8世纪，《伊利亚特》被记录下来时，弗里吉亚已经是安纳托利亚最强大的王国，”罗丝说。此外，在铁器时代，以“-eus”结尾的希腊名字已经非常罕见了。因此，在诗歌被记录下来时，“奥德修斯”这个绰号已经过时了。史诗中对盔甲和武器的描述也反映了青铜时代和铁器时代普遍使用的各种武器类型的融合。荷马所描述的那种覆盖战士全身的盾牌，在青铜时代确实存在，但在铁器时代的战士作战服装中已不再使用。另一方面，那些被史诗中的英雄们使用的铁制武器，是在据说发生这些事件很久之后才被引入的。",
-      "到公元前7世纪时，位于安纳托利亚西部的伊利昂镇上，有一座土丘被认定为特洛伊的遗址。这座土丘在青铜时代时仍有防御工事遗迹。19世纪中叶，德国考古学家海因里希·施利曼在查阅《伊利亚特》后，开始在该遗址进行挖掘，试图找到英雄们牺牲的地方。尽管考古学家不再遵循施利曼的方法，但对该遗址的研究至今仍在继续。谢尔顿说：“《伊利亚特》中的许多内容显然对理解这些书面故事的形成过程非常重要，无论是语言、人物名字还是所描述的事物，都提供了重要的线索。”",
+      "在《伊利亚特》中出现的某些地名，如迈锡尼，已知在青铜时代的希腊是一个重要的势力中心；而文本中提到的另一些地方则到很久以后才兴盛起来。例如，弗里吉亚——特洛伊国王普里阿姆的妻子赫卡柏的故乡——在青铜时代只是一个不重要的王国。“到公元前8世纪，《伊利亚特》被记录下来时，弗里吉亚已经是安纳托利亚最强大的王国，”罗丝说。此外，在铁器时代，以“-eus”结尾的希腊名字已经非常罕见了。因此，在诗歌被记录下来时，“奥德修斯”这个名字已经是旧时代留下的用法。史诗中对盔甲和武器的描述也反映了青铜时代和铁器时代普遍使用的各种武器类型的融合。荷马所描述的那种覆盖战士全身的盾牌，在青铜时代确实存在，但在铁器时代的战士作战服装中已不再使用。另一方面，那些被史诗中的英雄们使用的铁制武器，是在据说发生这些事件很久之后才被引入的。",
+      "到公元前7世纪时，位于安纳托利亚西部的伊利昂镇上，有一座土丘被认定为特洛伊的遗址。那里仍可以看到青铜时代的防御工事。19世纪中叶，德国考古学家海因里希·施利曼在查阅《伊利亚特》后，开始在该遗址进行挖掘，试图找到英雄们牺牲的地方。尽管考古学家不再遵循施利曼的方法，但对该遗址的研究至今仍在继续。考古学家把发掘出的实物证据与史诗文本相比较。谢尔顿说：“《伊利亚特》中的许多内容显然对理解这些书面故事的形成过程非常重要，无论是语言、人物名字还是所描述的事物，都提供了重要的线索。”",
       "这些史诗的影响范围之广，以至于研究人员发现，在古希腊和罗马世界的许多考古遗址中，都能找到与这些故事相关的线索。从描绘《伊利亚特》不同版本的马赛克画，到那些暗示《奥德赛》中描述的事件的泥板，考古发现为我们提供了丰富的信息，让我们能够更深入地了解荷马英雄们所生活的世界。",
       "春之诞生",
-      "作者：丹尼尔·魏斯，《考古学杂志》，2026年5/6月刊《荷马颂歌》是一系列由数十首古希腊诗歌组成的作品，这些诗歌赞美了奥林匹斯神殿中的诸神，如阿波罗和阿芙罗狄忒等。在古代，这些作品通常被认为是荷马所写，不过现代学者认为，这些诗歌的创作时间至少要晚于公元前8世纪这些史诗的编纂时间。尽管如此，这些诗歌与荷马史诗有着明显的相似之处，包括相同的诗歌韵律以及使用相同的惯用表达。这些诗歌还为那些在《伊利亚特》和《奥德赛》中扮演关键角色的神祇提供了背景故事。",
-      "弗吉尼亚大学的古典学家珍妮·斯特劳斯·克莱指出，在史诗著作中，希腊诸神的地位已经固定下来，而在那些较长的叙事赞美诗中，这些神祇仍在众神体系中占据着一定的位置。例如，《德墨忒尔赞美诗》讲述了德墨忒尔的女儿珀尔塞福涅如何成为冥界的女王以及春季女神的故事。当珀尔塞福涅被哈德斯绑架后，农业女神德墨忒尔阻止了任何农作物的生长，直到她的女儿能够归来。哈德斯放走了珀尔塞福涅，但要求她每年在冥界与自己的丈夫共同生活三分之一的时间，从而启动了生长、休眠和再生的季节循环。在赞美诗的结尾，德墨忒尔创立了埃琉西斯神秘仪式，这是一个以她和珀尔塞福涅为信仰的宗教团体，该仪式承诺为信徒带来更美好的来世。",
-      "克莱指出，有一件制作于雅典的陶器，其年代可追溯到公元前5世纪中期。这件陶器展示了这些事件的深远影响。一侧，珀尔塞福涅从地面上升起，而德墨忒尔和另一位女神赫卡忒则在一旁观看；赫尔墨斯则注视着观众。另一侧，一个女人站在两个男人之间，手持酒壶，准备将酒倒入观众面前。“这位画家描绘的是一场具有世界意义的、宇宙级的事件，”克莱说。“珀尔塞福涅从冥界归来，这意味着土地再次变得肥沃，季节也重新出现。赫尔墨斯注视着我们，吸引着我们，让我们感受到珀尔塞福涅的归来确实改变了我们的生活。另一侧的三个人物正在向一位女神献上祭品。他们就是德墨忒尔教派中的信徒——他们就是那些接受了这个故事信息的人。”",
+      "作者：丹尼尔·魏斯，《考古学杂志》，2026 年 5–6 月刊。\n\n《荷马颂歌》是一系列由数十首古希腊诗歌组成的作品，这些诗歌赞美了奥林匹斯神殿中的诸神，如阿波罗和阿芙罗狄忒等。在古代，这些作品通常被认为是荷马所写，不过现代学者认为，这些诗歌的创作时间至少要晚于公元前8世纪这些史诗的编纂时间。尽管如此，这些诗歌与荷马史诗有着明显的相似之处，包括相同的诗歌韵律以及使用相同的惯用表达。这些诗歌还为那些在《伊利亚特》和《奥德赛》中扮演关键角色的神祇提供了背景故事。",
+      "弗吉尼亚大学的古典学家珍妮·斯特劳斯·克莱指出，在史诗著作中，希腊诸神的地位已经固定下来，而在那些较长的叙事赞美诗中，这些神祇还在众神体系中寻找自己的位置。例如，《德墨忒尔赞美诗》讲述了德墨忒尔的女儿珀尔塞福涅如何成为冥界的女王以及春季女神的故事。当珀尔塞福涅被哈德斯绑架后，农业女神德墨忒尔阻止了任何农作物的生长，直到她的女儿能够归来。哈德斯放走了珀尔塞福涅，但要求她每年以他的妻子的身份在冥界度过三分之一的时间，从而启动了生长、休眠和再生的季节循环。在赞美诗的结尾，德墨忒尔创立了埃琉西斯神秘仪式，这是一个以她和珀尔塞福涅为信仰的宗教团体，该仪式承诺为信徒带来更美好的来世。",
+      "克莱指出，有一件制作于雅典的陶器，其年代可追溯到公元前5世纪中期。这件陶器展示了这些事件的深远影响。一侧，珀尔塞福涅从地面上升起，而德墨忒尔和另一位女神赫卡忒则在一旁观看；赫尔墨斯则注视着观众。另一侧，一个女人站在两个男人之间，手持酒壶，准备将酒倒入观众面前。“这位画家描绘的是一场具有世界意义的、宇宙级的事件，”克莱说。“珀尔塞福涅从冥界归来，这意味着土地再次变得肥沃，季节也重新出现。赫尔墨斯注视着我们，吸引着我们，让我们感受到珀尔塞福涅的归来确实改变了我们的生活。另一侧的三个人物正在向一位神祇奠酒。他们就是德墨忒尔教派中的信徒——他们就是那些接受了这个故事信息的人。”",
       "左图：花瓶中的图案，从左到右依次为珀尔塞福涅、赫耳墨斯、赫卡忒和德墨忒尔；右图：花瓶的另一侧，描绘的是埃琉西斯秘仪的信徒们",
       "弓箭手的坟墓",
-      "作者：埃里克·A·鲍威尔，《考古学杂志》2026年5/6月刊《伊利亚特》中的英雄们非常注重为逝去的战友提供适当的葬礼。的确，这首诗以特洛伊英雄赫克托耳的葬礼场景为结尾，并详细描述了为庆祝阿喀琉斯的同伴帕特罗克洛斯的葬礼而举行的仪式。1981年，考古学家在希腊欧波亚岛的莱夫坎迪遗址发掘出一座公元前10世纪的铁器时代王子的墓葬，该墓葬与《伊利亚特》中对帕特罗克洛斯葬礼的描述非常相似。这一发现表明，荷马所描述的葬礼习俗对后来人们纪念那些在诗歌版本创作至少200年后去世的希腊英雄们的仪式产生了影响。最近，纽约大学的考古学家安东尼斯·科特索纳斯研究了另一个约公元前1100年、位于克里特岛克诺索斯遗址的富丽堂皇墓葬中的陪葬品。他发现，埋在坟墓中的武器和盔甲与《伊利亚特》中描述的一位名为梅里奥德斯的克里特英雄所使用的武器非常相似。克诺索斯墓葬中的陪葬品包括一顶属于青铜时代晚期常见类型的野猪牙头盔，这种头盔在墓葬发生时已经不再流行。该男子的坟墓中还发现了箭头，以及很可能是一个箭筒。在《伊利亚特》中，梅里奥德斯被描述为一个技艺高超的弓箭手，这在特洛伊的希腊战士中是非常罕见的，因为他们更喜欢用长矛和剑进行近身战斗。在这部史诗的第十卷中，奥德修斯在夜间对特洛伊城发动了袭击。在任务开始之前，梅里奥德斯将他的弓和箭筒交给了奥德修斯，并给这位英雄戴上了野猪牙头盔。这是唯一一次在史诗中提到这种头盔的情况。",
-      "在希腊迈锡尼发现了一顶青铜时代的野猪角头盔。学者们认为，第十卷中描述的是一次隐秘的袭击，而非一场英勇的战斗，这一描述在叙事中显得有些奇怪，可能原本是某个更早的故事的一部分。“我们知道，荷马史诗是从希腊世界的各个地方收集来的古老故事，然后被整理成这些杰作，”科特索纳斯说。他指出，荷马在描述“杀戮战神”梅里奥涅斯时使用的表达方式，与荷马通常使用的语言相比，显得有些过时。梅里奥涅斯的名字本身可能源自青铜时代的近东地区词汇“maryannu”，意为精英战车驾驶员，这个词在铁器时代已经不再使用。科特索纳斯推测，关于这位著名弓箭手的诗歌可能在《伊利亚特》的故事被首次吟唱之前，就已经在克里特岛流传了。“有可能这个人的亲属精心策划了一次葬礼，旨在将逝者与梅里奥涅斯的诗歌形象联系起来，”他说。或者，正如科特索纳斯所提出的，被埋葬在克诺索斯的这个男人，在他生前可能是一个著名人物，他的事迹后来被写入了《伊利亚特》中。“他可能是一个以军事才能而闻名的杰出战士，”他说。“也许他激发了人们创作一些故事，这些故事可能在他的葬礼上被表演出来，从而将这位杰出人物的事迹永久地记录下来，并最终融入了荷马的史诗之中。”"
+      "作者：埃里克·A·鲍威尔，《考古学杂志》2026 年 5–6 月刊。\n\n《伊利亚特》中的英雄们非常注重为逝去的战友提供适当的葬礼。的确，这首诗以特洛伊英雄赫克托耳迟迟才举行的葬礼收尾，还详细描写了为纪念阿喀琉斯的同伴帕特罗克洛斯而举行的葬礼竞技。1981年，考古学家在希腊欧波亚岛的莱夫坎迪遗址发掘出一座公元前10世纪的铁器时代王子的墓葬，该墓葬与《伊利亚特》中对帕特罗克洛斯葬礼的描述非常相似。这一发现表明，荷马所描述的葬礼习俗对后来人们纪念那些在这首诗最早的版本被吟唱至少 200 年后去世的希腊英雄们的仪式产生了影响。最近，纽约大学的考古学家安东尼斯·科特索纳斯研究了另一个约公元前1100年、位于克里特岛克诺索斯遗址的富丽堂皇墓葬中的陪葬品。他发现，埋在坟墓中的武器和盔甲与《伊利亚特》中描述的一位名为梅里奥德斯的克里特英雄所使用的武器非常相似。克诺索斯墓葬中的陪葬品包括一顶属于青铜时代晚期常见类型的野猪牙头盔，这种头盔在墓葬发生时已经不再流行。该男子的坟墓中还发现了箭头，以及很可能是一个箭筒。在《伊利亚特》中，梅里奥德斯被描述为一个技艺高超的弓箭手，这在特洛伊的希腊战士中是非常罕见的，因为他们更喜欢用长矛和剑进行近身战斗。在这部史诗的第十卷中，奥德修斯率队夜袭，越过特洛伊人的防线。在任务开始之前，梅里奥德斯将他的弓和箭筒交给了奥德修斯，并给这位英雄戴上了野猪牙头盔。这是两部史诗中唯一一次提到这种头盔的情况。",
+      "在希腊迈锡尼发现了一顶青铜时代的野猪獠牙头盔。学者们认为，第十卷中描述的是一次隐秘的袭击，而非一场英勇的战斗，这一描述在叙事中显得有些奇怪，可能原本是某个更早的故事的一部分。“我们知道，荷马史诗是从希腊世界的各个地方收集来的古老故事，然后被整理成这些杰作，”科特索纳斯说。他指出，荷马用来形容梅里奥涅斯的“可与杀人的战神比肩”一语，与荷马通常使用的语言相比，显得有些过时。梅里奥涅斯的名字本身可能源自青铜时代的近东地区词汇“maryannu”，意为精英战车驾驶员，这个词在铁器时代已经不再使用。科特索纳斯推测，关于这位著名弓箭手的诗歌可能在《伊利亚特》的故事被首次吟唱之前，就已经在克里特岛流传了。“有可能这个人的亲属精心策划了一次葬礼，旨在将逝者与梅里奥涅斯的诗歌形象联系起来，”他说。或者，正如科特索纳斯所提出的，被埋葬在克诺索斯的这个男人，在他生前可能是一个著名人物，他的事迹后来被写入了《伊利亚特》中。“他可能是一个以军事才能而闻名的杰出战士，”他说。“也许他激发了人们创作一些故事，这些故事可能在他的葬礼上被表演出来，从而将这位杰出人物的事迹永久地记录下来，并最终融入了荷马的史诗之中。”"
     ],
     "vocabulary": [
       {
@@ -25184,7 +25192,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "oinochoe",
-        "ipa": "",
+        "ipa": "/ɔɪˈnɑkoʊˌi/",
         "pos": "phr.",
         "meaning": "（古希腊、古罗马）酒壶，葡萄酒壶",
         "definition": "(in Greek and Roman antiquity) a wine pitcher or jug, characterized by a curved handle extending from the lip to the shoulder, and a round or trefoil mouth",
@@ -25361,25 +25369,25 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "“That’s when it really hit home,” Mr. Simonson said."
     ],
     "paragraphTranslations": [
-      "胰腺是一个位于腹部深处的腺体，负责调节血糖和消化过程。胰腺癌每年在美国导致超过5万人死亡。在诊断出胰腺癌后，只有3%的患者能够存活五年。目前可用的治疗方法，通常是痛苦的化疗，几乎无法延长患者的生命。多年来，研究人员甚至未能找到更有效的治疗方法来应对这种癌症。",
+      "胰腺是一个位于腹部深处的腺体，负责调节血糖和消化过程。胰腺癌每年在美国导致超过5万人死亡。在胰腺癌已经扩散到远处器官的患者中，只有 3% 能在确诊后存活五年。目前可用的治疗方法，通常是痛苦的化疗，几乎无法延长患者的生命。多年来，研究人员甚至未能找到更有效的治疗方法来应对这种癌症。",
       "在五月份的一次癌症会议上，肿瘤学家们站起来鼓掌庆祝——据在场的人说，有些人甚至流泪了——当时展示的临床试验数据表明，患者的生存时间延长了一倍。",
-      "进行该研究并担任主要研究负责人的研究人员，来自波士顿达纳-法伯癌症研究所的布莱恩·沃尔平博士，在采访中表示，当他最终能够看到试验结果时，他非常惊讶。",
-      "“在我们对胰腺癌的临床试验中，从未见过类似的情况，”他说。“我只是不停地重复着‘哇’。”几乎所有的胰腺癌病例，以及许多肺癌和结肠癌病例，都是由一种名为KRAS的突变细胞蛋白所引发的。没有这种蛋白质，这些肿瘤就无法存活。但似乎没有哪种药物能够针对表面光滑的KRAS蛋白进行攻击并使其失效。因此，在该领域，长期以来的传统观点是，要开发出能够针对KRAS的蛋白质的药物是不可能的。",
-      "但在几十年的时间里，一系列科学突破彻底颠覆了这种观念。Daraxonrasib的成功表明，KRAS基因可以被攻克。这种方法采用了一种创新的技术，通过将分子粘合在一起，从而能够锁定并抑制KRAS基因。加州大学旧金山分校的科学家Kevan Shokat在2013年取得了关键发现，这一发现开始打破“无法研发针对KRAS基因的药物”这一观念。后来，他加入了Revolution Medicines公司，担任学术联合创始人及顾问。",
-      "星期三，在晨练时，肖卡特医生的手机开始响个不停，接满了许多祝贺信息。他花了一会儿时间才弄清楚这些消息的含义，但一旦他得知“daraxonrasib”这一方案已被批准，他顿时欣喜若狂。“我真是太高兴了，”肖卡特医生说道。",
-      "达罗克桑瑞布通常会导致皮疹、腹泻、疲劳和恶心等副作用。在临床试验中服用该药物的几名患者表示，这些副作用相当严重。有些人认为，虽然该药物使寿命延长了13个月，但这还不够——他们希望能与家人共度数年甚至数十年的时光。但在过去几年里，关于达罗克桑瑞布的研究开始显示出一些令人期待的早期成果，因此全球各地的患者都争相参加该药物的临床试验。约翰霍普金斯大学的胰腺疾病专家尼洛弗·阿扎德博士在今年春季接受采访时说，她每天都会收到来自世界各地的电子邮件，这些邮件来自那些试图参加这项研究以接受该药物的人。",
+      "作上述报告并牵头关键研究的研究人员，来自波士顿达纳-法伯癌症研究所的布莱恩·沃尔平博士，在采访中表示，当他最终能够看到试验结果时，他非常惊讶。",
+      "“在我们对胰腺癌的临床试验中，从未见过类似的情况，”他说。“我只是不停地重复着‘哇’。”几乎所有的胰腺癌病例，以及许多肺癌和结肠癌病例，都依赖名为 KRAS 的突变细胞蛋白维持生长。没有这种蛋白质，这些肿瘤就无法存活。但似乎没有哪种药物能够针对表面光滑的KRAS蛋白进行攻击并使其失效。因此，在该领域，长期以来的传统观点是，要开发出能够靶向 KRAS 蛋白的药物是不可能的。",
+      "但在几十年的时间里，一系列科学突破彻底颠覆了这种观念。Daraxonrasib的成功表明，KRAS 蛋白可以被攻克。这种方法采用了一种创新的技术，通过将分子粘合在一起，从而能够锁定并抑制KRAS 蛋白。加州大学旧金山分校的科学家Kevan Shokat取得了一项于 2013 年发表的关键发现，这一发现开始打破“无法研发针对KRAS 蛋白的药物”这一观念。后来，他加入了Revolution Medicines公司，担任学术联合创始人及顾问。",
+      "星期三，在晨练时，肖卡特博士的手机开始响个不停，接满了许多祝贺信息。他花了一会儿时间才弄清楚这些消息的含义，但一旦他得知“daraxonrasib”这一方案已被批准，他顿时欣喜若狂。“我真是太高兴了，”肖卡特博士说道。",
+      "daraxonrasib通常会导致皮疹、腹泻、疲劳和恶心等副作用。在临床试验中服用该药物的几名患者表示，这些副作用相当严重。有些人认为，虽然该药物使寿命延长了13个月，但这还不够——他们希望能与家人共度数年甚至数十年的时光。但在过去几年里，关于daraxonrasib的研究开始显示出一些令人期待的早期成果，因此全球各地的患者都争相参加该药物的临床试验。约翰霍普金斯大学的胰腺疾病专家尼洛弗·阿扎德博士在今年春季接受采访时说，她每天都会收到来自世界各地的电子邮件，这些邮件来自那些试图参加这项研究以接受该药物的人。",
       "该药物的最大受关注临床试验参与者是内布拉斯加州的前参议员本·萨斯。去年12月，他宣布自己被诊断出患有转移性胰腺癌。他将这种药物视为自己寿命延长的关键，并表示自从开始使用这种药物后，他血液中的肿瘤标志物水平显著下降。",
-      "肿瘤学家表示，Daraxonrasib只是他们所设想的一个新时代的开端，这个时代将彻底改变胰腺癌以及其他由KRAS基因异常引发的癌症的治疗方式。Revolution Medicines及其他公司正在临床试验中测试数十种类似的KRAS基因相关药物。这些药物正在单独使用、联合使用，以及与化疗和免疫疗法联合使用的情况下进行试验。它们还被作为胰腺癌的初步治疗方案进行测试。",
+      "肿瘤学家表示，Daraxonrasib只是他们所设想的一个新时代的开端，这个时代将彻底改变胰腺癌以及其他由 KRAS 驱动的癌症的治疗方式。Revolution Medicines及其他公司正在临床试验中测试数十种类似的靶向 KRAS 药物。这些药物正在单独使用、联合使用，以及与化疗和免疫疗法联合使用的情况下进行试验。它们还被作为胰腺癌的初始治疗用药进行测试。",
       "现在的希望是，随着治疗方法的发展和改进，大多数患者可能能够长期控制癌症的发展，甚至可以无限期地保持这种状态。",
       "然而，仍有许多问题尚未得到解答，革命药物公司的首席执行官马克·戈德史密斯博士在最近的一次网络研讨会上说道。“为什么肿瘤需要这么长的时间才能缩小呢？”他问道，“为什么肿瘤不会立即缩小呢？在肿瘤被药物摧毁后，还剩下什么？”",
       "那么，为什么有些罕见的患者在服用Daraxonrasib后能够清除体内的肿瘤呢？",
       "其中一位患者是79岁的杰里·西蒙森，他居住在盐湖城附近。",
       "他在2017年因肩部感染就医时，发现自己患有胰腺癌。此时，癌症已经扩散到了淋巴结。",
       "西蒙森先生觉得自己已经没救了。他回忆说：“我当时对自己说，‘只有两个月了。’我知道还有另外两个人也被诊断出患有这种疾病，但他们所剩的时间只有两个月而已。”",
-      "但在2022年末，他参加了达罗克索里斯布的实验性治疗，结果他的肿瘤开始缩小。如今，肿瘤在影像检查中已无法被观察到。他说自己感觉良好——每天可以步行两英里，并且开始学习打 pickleball 运动。他的副作用比较轻微——脸上和胸部有一些轻微的皮疹，通过使用类固醇药膏可以控制住；此外还有轻微的便秘和腹泻症状。",
-      "他还表示，直到最近他才意识到这种药物具有多么革命性的效果。“它不过就是另一种药物而已，”西蒙森先生说。",
-      "然后，在五月，他正在看电视，看到了关于癌症会议的报道，在那次会议上，肿瘤学家们对达罗克桑里斯布这种药物给予了热烈的掌声。",
-      "“就在那时，这件事才真正引起了我们的重视，”西蒙森先生说。"
+      "但在2022年末，他参加了daraxonrasib 的一项临床试验，结果他的肿瘤开始缩小。如今，肿瘤在影像检查中已无法被观察到。他说自己感觉良好——每天可以步行两英里，并且开始学习打匹克球。他的副作用比较轻微——脸上和胸部有一些轻微的皮疹，通过使用类固醇药膏可以控制住；此外还有轻微的便秘和腹泻症状。",
+      "他还表示，直到最近他才意识到这种药物具有多么革命性的效果。“不过是又见一位医生，又吃一种药，”西蒙森先生说。",
+      "然后，在五月，他正在看电视，看到了关于癌症会议的报道，在那次会议上，肿瘤学家们起立为 daraxonrasib 鼓掌。",
+      "“就在那时，我才真正意识到这件事的分量，”西蒙森先生说。"
     ],
     "vocabulary": [
       {
@@ -26654,14 +26662,14 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     ],
     "paragraphTranslations": [
       "作为前英国殖民地移交后首位领导人，他平衡了北京和香港居民的需求，明确表示北京现在处于主导地位。",
-      "董建華，一位航运业巨头，在1997年英国对香港的统治结束、香港由英国统治转向中国统治后，成为香港的首位领导人。然而，在亚洲金融危机、非典疫情以及大规模抗议活动的影响下，香港遭受了严重打击，董建華于89岁时去世。",
-      "他的死亡消息由他的办公室宣布，但其他细节并未立即公布。",
+      "航运业巨头董建华，在1997年英国对香港的统治结束、香港由英国统治转向中国统治后，成为香港的首位领导人。然而，在亚洲金融危机、非典疫情以及大规模抗议活动的影响下，香港遭受重创，董建华在就任八年后辞职。他去世时享年 89 岁。",
+      "他的办公室宣布他于周二去世，但其他细节并未立即公布。",
       "1997年的移交仪式正式将香港归还给中国，采用“一国两制”的政策。这一政策承诺给予香港高度的自治权，并允许其保持资本主义制度及许多自由。",
       "该政策的实施工作大部分由董先生负责。他必须在中国政府与香港人民这两股力量之间找到平衡点。不过，他的政府明确表示，北京的共产党才是最终的权威，而香港则崇尚公民自由，这种矛盾关系引发了民众的不满情绪。",
-      "在航运界并不为人所熟知，董先生被视为在英国殖民统治超过150年后，成为香港首位华人领导人的有力竞争者。",
+      "在航运界以外并不为人所熟知，董先生被视为在英国殖民统治超过150年后，成为香港首位华人领导人的冷门人选。",
       "他曾担任中国政府的最高咨询机构成员，并曾在最后一任英国总督克里斯·帕滕的内阁中任职。帕滕认为，他是一位态度礼貌但立场坚定的中国利益捍卫者。",
       "在香港，他的知名度远不如那些被视为最有可能担任行政长官职位的少数几位高级官员。不过，最终的选择权还是在北京方面。",
-      "1996年初，北京明确表示了其对董长的青睐。当时，中国的领导人江泽民在香港代表团中特别提到了董长，并与他握手。这一互动被大陆媒体广泛报道。同年，董长经过严格选拔后被任命，并于1997年7月1日该地区正式归附中国主权时正式就任。"
+      "1996年初，北京明确表示了其对董建华的青睐。当时，中国的领导人江泽民从香港代表团中单独认出董建华，上前与他握手。这一互动被大陆媒体广泛报道。同年，董建华在严格控制的遴选中占据上风，并于1997年7月1日该地区正式归附中国主权时正式就任。"
     ],
     "vocabulary": [
       {
@@ -26722,7 +26730,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "long shot",
-        "ipa": "",
+        "ipa": "/ˈlɒŋ ˌʃɒt/",
         "pos": "phr.",
         "meaning": "希望渺茫的尝试，成功可能性很小的事",
         "definition": "an attempt or a guess that is not likely to be successful but is worth trying",
@@ -27545,7 +27553,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "几乎立刻，董先生就面临着动荡的局势。亚洲金融危机在他上任后的第二天就开始了，当时泰国贬值了其货币，这导致了股票市场的剧烈抛售，香港的货币体系也受到了冲击，此外，香港公寓价格的投机泡沫也破裂了。1998年8月，香港政府购买了数十亿美元的本地公司股票，以支撑股市并惩罚那些投机者。经济开始复苏，但房价却持续下跌了六年多。到2003年，香港超过五分之一的公寓的价值低于其抵押贷款金额。",
       "2003年春季，香港遭受了SARS病毒的袭击；据报道，该疾病的死亡人数达到299人，占全球因该疾病死亡人数的近40%。该城市还记录了一些最早的人类H5N1禽流感病例。",
       "那年夏天爆发了政治动荡。数十万居民参加了抗议活动，反对政府试图通过一系列安全相关法律。这些法律的内容之一是允许香港禁止任何与北京所禁止的组织有联系的组织，这一威胁让香港的天主教和新教领袖们感到恐惧。",
-      "政府最终放弃了这项法案。但这些抗议活动激发了一股强大的反对力量。这一运动一直都很活跃，直到2020年，中国对香港实施了严格的安保法律，才导致这次抗议活动被彻底镇压。",
+      "政府最终放弃了这项法案。但这些抗议活动让一场活跃的反对运动更有声势。这场运动一直是有影响力的政治力量，直至 2020 年中国对香港施行严格的国安法并开始全面打压。",
       "董先生因抗议活动而声望大损，于2005年辞职，这比他第二个五年任期结束的时间早了两年。他提到长时间工作对他的健康造成了影响。",
       "“这些时期非常动荡，香港人民经历了许多苦难，”他说。“我尽我所能为民众服务，始终辛勤工作。”"
     ],
@@ -27733,27 +27741,27 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     "byline": "By Sarah Miller, The New Yorker, Published June 20, 2026",
     "paragraphs": [
       "A few years ago, I noticed that drinking alcohol had fallen out of favor with young people. I was annoyed. Yes, some people drank so much that they got fired and hit on random people and drove drunk—those people should obviously quit. But being able to drink reasonably and quitting anyway was, I believed, a rude refusal to have fun with others. We lived in a world where everything had become a kiosk or an effluent pond, or was owned by individuals so rich that the category “human being” ceased to apply. How could anyone not drink in a world where the most flourishing partnerships seemed to be the ones between climate collapse and state-sponsored violence? I believed in things like the fact that the oceans were getting hot, and that a lot of Palestinians were dead, and that I, an American, had been obligated to help finance both. So I drank, daily, sometimes with some moderation, but often enough with none. Not drinking seemed to me synonymous with a hatred of pleasure, a fascist quest for purity. Quitting alcohol was counter-revolutionary, enshittification posing as maturity. Those of us who could drink and maintain a decent life had a responsibility to keep it up.",
-      "I started drinking when I was around seven. My father played basketball every Sunday night, and when he came home he’d have two bottles of Molson Export Ale. On those evenings, he’d allow me a sip. I’d often take a large gulp instead. This made him mad, but he wouldn’t stay mad for long. He could see that I liked drinking, and he couldn’t exactly tell me that I was wrong. Urban living in my twenties made me a champion drinker. I hesitate to even describe the pleasures of it, because I feel like everyone must on some level agree: Is there anything better than partying in a big, beautiful city? Whether sitting on the bougainvillea-shadedpatios of Los Angeles or in the dark booths of New York, admiring the Rome sunset between sips of Peroni or rolling my eyes at the thimblefuls of Chasselas dispensed in Geneva, city of watches and light pours, I found that drinking in a city, with friends, or alone, always left me overwhelmed with happiness that I was no longer a kid living in a strict household in a small town. After the first sip of alcohol I would say to myself, “You’re an adult now,” and that feeling never really went away. One might think that saying to oneself “I’m an adult now” at the age of fifty might alert one to the possibility that something had gone awry in one’s development. But again, I was under the influence. After just a few sips of alcohol I felt prettier, smarter, older (and then, eventually, younger). I felt powerful. The fact that it happened so quickly, that intoxication came so easily, I took as proof that I wasn’t a true alcoholic. Wouldn’t I have built up a tolerance if I were? Even when I was drinking almost every day, the quantity was seldom extraordinary. Seven out of ten times, I had only two or three drinks. Two out of ten times I drank enough to give myself a significant but not debilitatinghangover. Maybe I drove over the legal blood-alcohol limit. Maybe I was mildly rude, inappropriate, unkind, or all three. One out of ten times, I got wasted. I threw up. I had hangovers that lasted for two days. One night in L.A. I called one of my closest friends a fucking bitch. I didn’t remember this afterward, but at least ten other people did. I sent my friend an expensive bouquet of flowers and told myself that I’d never drink again if she forgave me. She did forgive me. To celebrate, I drank.",
+      "I started drinking when I was around seven. My father played basketball every Sunday night, and when he came home he’d have two bottles of Molson Export Ale. On those evenings, he’d allow me a sip. I’d often take a large gulp instead. This made him mad, but he wouldn’t stay mad for long. He could see that I liked drinking, and he couldn’t exactly tell me that I was wrong. Urban living in my twenties made me a champion drinker. I hesitate to even describe the pleasures of it, because I feel like everyone must on some level agree: Is there anything better than partying in a big, beautiful city? Whether sitting on the bougainvillea-shaded patios of Los Angeles or in the dark booths of New York, admiring the Rome sunset between sips of Peroni or rolling my eyes at the thimblefuls of Chasselas dispensed in Geneva, city of watches and light pours, I found that drinking in a city, with friends, or alone, always left me overwhelmed with happiness that I was no longer a kid living in a strict household in a small town. After the first sip of alcohol I would say to myself, “You’re an adult now,” and that feeling never really went away. One might think that saying to oneself “I’m an adult now” at the age of fifty might alert one to the possibility that something had gone awry in one’s development. But again, I was under the influence. After just a few sips of alcohol I felt prettier, smarter, older (and then, eventually, younger). I felt powerful. The fact that it happened so quickly, that intoxication came so easily, I took as proof that I wasn’t a true alcoholic. Wouldn’t I have built up a tolerance if I were? Even when I was drinking almost every day, the quantity was seldom extraordinary. Seven out of ten times, I had only two or three drinks. Two out of ten times I drank enough to give myself a significant but not debilitating hangover. Maybe I drove over the legal blood-alcohol limit. Maybe I was mildly rude, inappropriate, unkind, or all three. One out of ten times, I got wasted. I threw up. I had hangovers that lasted for two days. One night in L.A. I called one of my closest friends a fucking bitch. I didn’t remember this afterward, but at least ten other people did. I sent my friend an expensive bouquet of flowers and told myself that I’d never drink again if she forgave me. She did forgive me. To celebrate, I drank.",
       "In my mid-thirties, I tried Alcoholics Anonymous for the first time and stopped drinking for more than six months, but I spent much of that time asking myself if I was really an alcoholic. Most of what we see of addiction is spectacular: Richard Pryor lighting himself on fire, John Mulaney pawning his Rolex for half its worth to buy drugs, someone who can’t make it through a meal without nodding off. I just drank more than I wanted to. The only person who was critical of my drinking was me. The recovery community talks about “high-bottom drinkers”: alcoholics who don’t lose their jobs, marriages, or social standing, and so they can’t tap into the sense of urgency needed to quit. But I couldn’t yet see that this was me. In the end, that first stint in A.A. only offered me more proof that alcoholics were people who drank more than I did.",
       "So soon enough I resumed drinking, and not long afterward I met a man who drank more than anyone I’d ever met, and with all deliberate speed made him my boyfriend. Then, because I knew that I should leave him, and felt that I couldn’t without outside help, I joined Al-Anon, a program for friends and families of alcoholics. Al-Anon taught me to stop trying to solve my boyfriend’s problems. It also taught me that paying attention to another person more than you pay attention to yourself makes you just as sick and addicted as they are. Finally, it afforded me the opportunity to become an expert in alcoholism, a disease that I obviously didn’t have, because my boyfriend was the alcoholic, not me. I got healthy enough to leave him, but not so healthy as to understand that I was no better.",
       "Even if you’ve never been to A.A., you might have heard a famous line from the Big Book: “Remember that we deal with alcohol—cunning, baffling, powerful!” I had bizarre notions about my drinking, but I want to make clear to anyone who isn’t a student of the A.A. literature that my rationalizations were were pretty textbook. I thought that my drunkenness was a rare, unpleasant variation on my generally controlled drinking, and that it was just a matter of time before I figured out how to cease doing the not-fun part of drinking so that I could continue doing the fun part. Giving it up altogether was not an option; the idea of going out to dinner and not drinking seemed like going to a pool that had no water in it and just walking back and forth along the bottom instead of swimming. So there was a lot at stake in figuring out how to do it right.",
-      "Meanwhile, the cultural discourse around giving up alcohol rendered me less and less likely to consider doing so. It seemed that there was a veritablecrusade to make drinking seem every bit as dangerous as smoking cigarettes.",
+      "Meanwhile, the cultural discourse around giving up alcohol rendered me less and less likely to consider doing so. It seemed that there was a veritable crusade to make drinking seem every bit as dangerous as smoking cigarettes.",
       "The Times regularly published headlines like “Even a Little Alcohol Can Harm Your Health.” A narrative about the dangers for women, in particular, had also emerged. I have no idea whether the best-selling book “Quit Like a Woman” is any good, because I was never going to read a book with that title, especially given that Miranda drunk-ordered it and got sober in the ludicrous “And Just Like That…” The idea that quitting drinking could happen in a gendered way made me determined that it would happen to me in no way. I wasn’t going to be one of those women who simply chose not to drink, like Blake Lively, or the women I met at parties who drank seltzer and bragged about how great not drinking was for their skin. Instagram had invented a non-alcoholic spirit called Seedlip. No one would ever be able to force me to drink a non-alcoholic spirit called Seedlip, but if I quit alcohol someone might offer it to me, and that would be bad enough.",
       "I did read and enjoy Leslie Jamison’s excellent drinking memoir, “The Recovering,” thinking the whole time, Wow, this person drinks a lot. I could never be like this! Only later did I understand that Jamison had simply crammed into ten years all the alcohol that I had painstakingly, and with no less sickness, titrated out over thirty. The Big Book says, in its “Doctor’s Opinion,” that it is not the amount we drink but the phenomenon of our craving that makes us alcoholics. (I would bet my life that there’s a passage about this in “Quit Like a Woman”; fortunately, I will never know, and I can’t be accused of having plagiarized it.) My friend Brandon quit drinking two years ago. She had drunk the same way as me, with bouts of moderation and occasional excess, and she helped me understand the thinking behind this pattern. She described, for instance, how she would allot herself no more than half a bottle of wine at a time. Sometimes she’d just give up and drink the whole thing—an obvious sign that she had a problem—but later, in her sobriety, she understood that obsessively attempting to restrict herself was equal evidence of her addiction.“Sometimes it seemed like a better idea to drink it than to fixate on not drinking it,” she said. Either way, alcohol was the focus of all her thoughts.",
       "I might have remained a high-bottom drinker forever. But then, the man I’d been dating for about six months, my first serious boyfriend since the end of a twelve-year relationship, abruptly stopped speaking to me. I am easily upset and often anxious, but I don’t think I’ve ever been so upset or so anxious in my life. A friend from Al-Anon, whose meetings I still attended, suggested that I stop drinking for a time, because alcohol worsens anxiety. “I’m not saying you’re an alcoholic,” she said. “But it does seem like every time I ask you to hang out, you can’t, because you’re going to a bar.”",
       "“But I’m going to the beach with a bunch of friends in, like, two weeks,” I said sniffling. “I have to drink then. I can’t go to the beach with my friends and not drink.” She assured me that I could drink at the beach as much as I wanted, and just try giving up drinking in the meantime."
     ],
     "paragraphTranslations": [
-      "几年前，我注意到年轻人中饮酒的行为逐渐减少，这让我很恼火。没错，有些人饮酒过度，结果被解雇，还经常袭击无辜的人，甚至酒后驾车——这些人显然应该停止这种行为。不过，能够适度饮酒并且不做出这种行为，在我看来，是一种对与他人一起享受生活的不敬行为。我们生活在一个一切都变成了商业化的商品，或者属于那些极其富有的人的世界里，以至于“人类”这个身份已经不再适用了。在一个最繁荣的合作关系似乎都是与气候崩溃和国家支持的暴力行为相结合的世界里，人们怎么可能不饮酒呢？我相信，海洋正在变暖，许多巴勒斯坦人已经去世，而我，作为一个美国人，也有责任为这两件事提供资金支持。所以我每天都喝酒，有时会适量饮用，但大多数时候根本不喝酒。对我来说，不喝酒似乎意味着对享乐的厌恶，是一种对纯洁的极端追求。戒酒其实是一种反革命的行为，而继续饮酒则是一种表现成熟的伪装。我们这些能够喝酒且仍能维持正常生活的人，就有责任保持这种习惯。",
-      "我七岁左右就开始喝酒了。父亲每个周日晚上都会打篮球，打完后他会喝两瓶莫尔森出口麦芽酒。那些晚上，他会允许我喝一小口。不过我通常都会喝得比较多。这让他很生气，但他不会一直生气太久。他能够看出我喜欢喝酒，但他又不能直接告诉我我这样做是错的。在二十多岁时开始在城市生活，让我成了个酒鬼。我甚至都不敢描述那种喝酒的快感，因为我觉得每个人在某个层面上都会认同这一点：有什么比在一个又大又美丽的城市里狂欢更令人愉快的事情呢？无论是在洛杉矶那些被藤本植物遮荫的露台上，还是在纽约那些昏暗的亭子内，在喝着Peroni啤酒的同时欣赏罗马的日落美景，或者看着在日内瓦分发的大量Chasselas葡萄酒，这座城市充满了钟表与灯光的光芒，我发现，与朋友或独自一人一起在城市中饮酒时，总是会感到无比的幸福——因为我不再是一个生活在一个小城市、受到严格管束的家庭中的孩子。喝下第一口酒精饮料后，我会对自己说：“你现在是个成年人了。”这种感觉从未真正消失过。人们可能会认为，在五十岁的时候对自己说“我现在是个成年人了”会让人意识到自己的成长过程中可能出现了一些问题。但再次强调，我当时正处于酒精的影响之下。仅仅几口酒精饮料之后，我就感觉自己更漂亮、更聪明、更成熟了（最终，还感觉自己更年轻了）。我感到自己变得强大起来。事情发生得如此迅速，酒精中毒也如此轻易地降临，这让我意识到自己并非真正的酗酒者。如果真的如此，我应该已经对酒精产生了耐受性了吧？即使我几乎每天都喝酒，但每次饮酒的量也很少。十次中有七次，我只喝了两三杯酒。有两次，我喝的酒量足以让自己宿醉，但程度还不严重。也许我超过了法定的血液酒精含量限制。也许我的行为有些粗鲁、不适当、不友善，或者同时具备这三种特点。有十次，我喝得酩酊尽兴，结果呕吐了。还有一次宿醉持续了两天。在洛杉矶的一个晚上，我骂了一个我最亲密的朋友为“该死的贱人”。事后我并不记得这件事，但至少还有十个人记得。我送给朋友一束昂贵的花，并告诉自己如果她原谅我，我就不会再喝酒了。她确实原谅了我。为了庆祝，我喝了起来。",
-      "在我三十多岁的时候，我第一次尝试加入戒酒互助会，并且停止了饮酒六个月多。但在这段时间里，我一直在问自己：我真的属于酗酒者吗？我们所看到的酗酒现象往往都是极端且令人震惊的例子：比如理查德·普赖尔自焚，约翰·穆拉尼以极低的价格出售他的劳力士来购买毒品，还有那些无法吃完一顿饭就睡着的人。我只是比自己想要喝的还要多喝酒而已。唯一批评我饮酒的人就是我自己。康复团体常提到“低度饮酒者”——那些不会失去工作、婚姻或社会地位，因此无法感受到戒烟所需的紧迫感的人。但直到最后，我才意识到，这其实就是我自己。最终，在戒酒互助会中的那段经历，只是再次证明了：酗酒者就是那些比我喝得更多的人。",
+      "几年前，我注意到年轻人中饮酒的行为逐渐减少，这让我很恼火。没错，有些人饮酒过度，结果被解雇，到处跟陌生人搭讪，甚至酒后驾车——这些人显然应该停止这种行为。不过，明明可以节制地喝，却还是选择戒酒，在我看来，是一种对与他人一起享受生活的不敬行为。我们生活在一个什么都变成了售货亭或污水池，或者归极富有的人所有的世界里，以至于“人类”这个身份已经不再适用了。在一个最繁荣的合作关系似乎都是与气候崩溃和国家支持的暴力行为相结合的世界里，人们怎么可能不饮酒呢？我相信，海洋正在变暖，许多巴勒斯坦人已经去世，而我，作为一个美国人，也有责任为这两件事提供资金支持。所以我每天都喝酒，有时会适量饮用，但也常常毫无节制。对我来说，不喝酒似乎意味着对享乐的厌恶，是一种对纯洁的极端追求。戒酒是反革命，是把生活变糟还装成成熟。我们这些能够喝酒且仍能维持正常生活的人，就有责任保持这种习惯。",
+      "我七岁左右就开始喝酒了。父亲每个周日晚上都会打篮球，打完后他会喝两瓶莫尔森出口麦芽酒。那些晚上，他会允许我喝一小口。不过我通常都会喝得比较多。这让他很生气，但他不会一直生气太久。他能够看出我喜欢喝酒，但他又不能直接告诉我我这样做是错的。在二十多岁时开始在城市生活，让我成了个酒鬼。我甚至都不敢描述那种喝酒的快感，因为我觉得每个人在某个层面上都会认同这一点：有什么比在一个又大又美丽的城市里狂欢更令人愉快的事情呢？无论是在洛杉矶那些被三角梅遮出阴凉的露台上，还是在纽约那些昏暗的亭子内，在喝着Peroni啤酒的同时欣赏罗马的日落美景，或者在钟表之城日内瓦，看人给酒杯里只倒一丁点莎斯拉葡萄酒而忍不住翻个白眼，我发现，与朋友或独自一人一起在城市中饮酒时，总是会感到无比的幸福——因为我不再是一个生活在一个小城市、受到严格管束的家庭中的孩子。喝下第一口酒精饮料后，我会对自己说：“你现在是个成年人了。”这种感觉从未真正消失过。人们可能会认为，在五十岁的时候对自己说“我现在是个成年人了”会让人意识到自己的成长过程中可能出现了一些问题。但再次强调，我当时正处于酒精的影响之下。仅仅几口酒精饮料之后，我就感觉自己更漂亮、更聪明、更成熟了（最终，还感觉自己更年轻了）。我感到自己变得强大起来。事情发生得如此迅速，那么容易就有了醉意，这让我意识到自己并非真正的酗酒者。如果真的如此，我应该已经对酒精产生了耐受性了吧？即使我几乎每天都喝酒，但每次饮酒的量也很少。十次中有七次，我只喝了两三杯酒。有两次，我喝的酒量足以让自己宿醉，但程度还不严重。也许我超过了法定的血液酒精含量限制。也许我的行为有些粗鲁、不适当、不友善，或者同时具备这三种特点。十次里有一次，我喝得烂醉，会吐，宿醉一拖就是两天。在洛杉矶的一个晚上，我骂了一个我最亲密的朋友为“该死的贱人”。事后我并不记得这件事，但至少还有十个人记得。我送给朋友一束昂贵的花，并告诉自己如果她原谅我，我就不会再喝酒了。她确实原谅了我。为了庆祝，我喝了起来。",
+      "在我三十多岁的时候，我第一次尝试加入戒酒互助会，并且停止了饮酒六个月多。但在这段时间里，我一直在问自己：我真的属于酗酒者吗？我们所看到的酗酒现象往往都是极端且令人震惊的例子：比如理查德·普赖尔自焚，约翰·穆拉尼以极低的价格出售他的劳力士来购买毒品，还有那些无法吃完一顿饭就睡着的人。我只是比自己想要喝的还要多喝酒而已。唯一批评我饮酒的人就是我自己。康复团体常提到“尚未严重触底的酒精依赖者”——那些不会失去工作、婚姻或社会地位，因此无法感受到戒酒所需的紧迫感的人。但我当时还看不出，说的就是我。最终，在戒酒互助会中的那段经历，只是再次证明了：酗酒者就是那些比我喝得更多的人。",
       "不久之后，我又开始喝酒。没过多久，我遇到了一个酗酒的男人，他的饮酒量比我见过的任何人都多。我故意迅速地将他变成了我的男朋友。然而，因为我知道自己必须离开他，而且我觉得没有外界的帮助是无法做到这一点的，所以我加入了“Al-Anon”计划——这是一个为酗酒者的亲友提供的互助项目。这个计划让我明白，不必试图解决我男朋友的问题。它还让我意识到，如果过于关注他人而忽视了自己的需求，那么自己也会像他们一样陷入酗酒的困境。最后，这个计划还让我有机会成为酗酒问题的专家——显然，我并没有这个问题，因为酗酒的其实是我的男朋友，而不是我。我变得足够健康，可以离开他，但还没有健康到能够意识到自己其实并没有好转。",
       "即使你从未参加过戒酒互助会，你也可能会听到《戒酒圣经》中的一句话：“请记住，我们面对的是酒精——它既狡猾又难以控制，而且威力巨大！”我对自己的饮酒行为有一些奇怪的想法，但我想向那些不了解戒酒互助会相关文献的人明确说明：我的各种合理化解释其实都符合教科书上的标准。我认为自己酗酒的情况是一种罕见且令人不悦的例外情况，只是时间问题，我终会找到办法，不再去做那些不愉快的事情，而是继续享受那些有趣的事情。完全放弃饮酒显然不是一个可行的选择；即使不喝酒去吃晚餐，那感觉就像走进一个没有水的游泳池，只能沿着池底来回走动，而不是游泳。因此，如何正确地应对这个问题，确实非常重要。",
       "与此同时，关于戒酒的文化讨论让我越来越不愿意尝试戒酒。似乎有一种真正的“运动”在努力让饮酒看起来和吸烟一样危险。",
       "《时代报》经常刊登诸如“即使是少量酒精也会损害健康”这样的标题。还有关于女性面临的危险的报道。我不知道这本畅销书《像女人一样戒掉酒瘾》是否真的有价值，因为我根本不会去读这样的书，尤其是考虑到米兰达是酒后才购买这本书的，而且是在那个荒唐的“就这样……”节目中才戒酒的。认为可以通过性别差异来戒酒的想法让我决心绝不会这样做。我绝不会成为那些像布莱克·利弗利那样选择不喝酒的女性，或者那些在派对上喝苏打水并夸耀不喝酒对皮肤有多好的女性。Instagram上还有一款名为Seedlip的无酒精烈酒。没人能强迫我喝一种名为Seedlip的无酒精烈酒。但如果我戒酒了，也许会有人提供这种酒给我，那样就太糟糕了。",
-      "我确实读过莱斯利·詹姆森的这本关于戒酒的精彩回忆录《康复之路》，读的时候一直在想：哇，这个人竟然酗酒成性。我绝对不可能有这种状况！直到后来我才明白，詹姆森只是把我在三十多年时间里逐渐戒除的酒精摄入量，都集中在这十年里了。在《医生意见》一章中提到，让我们成为酗酒者的是我们的饮酒习惯，而不是饮酒量。（我敢打赌，《像女人一样戒酒》这本书里肯定有关于这一点的内容；不过幸运的是，我永远无法得知这一点，也不会被指责抄袭。）我的朋友布兰登两年前戒酒了。她的饮酒方式和我一样，有节制也有偶尔的放纵，她帮助我理解了这种饮酒习惯背后的心理原因。她描述了自己如何控制自己每次只喝半瓶酒。有时她会干脆把整瓶酒都喝光——这显然是她有问题的表现。但后来，在戒酒之后，她意识到那种过度限制自己的行为其实也是她成瘾的一个表现。“有时候，我觉得喝酒比不喝酒要好一些，”她说。无论如何，酒精始终都是她所有思绪的焦点。",
-      "我可能永远都会是个重度饮酒者。然而，那个和我交往了大约六个月的男人，自十二年的恋情结束以来，是我第一个真正的男朋友，突然间就停止了和我联系。我很容易感到不安和焦虑，但我觉得自己从未如此痛苦或焦虑过。一位参加Al-Anon互助会的朋友建议我暂时停止饮酒，因为酒精会加剧我的焦虑情绪。她说：“我不是说你是个酒鬼，但每次我邀请你一起出去玩时，你总是无法参加，因为你总是要去酒吧。”",
-      "“但是，我会在两周后和一群朋友一起去海滩，”我哭着说。“那段时间我必须喝酒。我不能和朋友一起去海滩却不喝酒。”她安慰我说，我可以在海滩上随心所欲地喝酒，同时也可以尝试戒酒。"
+      "我确实读过莱斯利·詹姆森的这本关于戒酒的精彩回忆录《康复之路》，读的时候一直在想：哇，这个人竟然酗酒成性。我绝对不可能有这种状况！直到后来我才明白，詹姆森只是把我花三十年一点点喝下去的酒，全集中在十年里喝完，而我们的酒瘾一样重。在《医生意见》一章中提到，能说明我们有酒瘾的是对酒的渴求，饮酒量本身说明不了。（我敢打赌，《像女人一样戒酒》这本书里肯定有关于这一点的内容；不过幸运的是，我永远无法得知这一点，也不会被指责抄袭。）我的朋友布兰登两年前戒酒了。她的饮酒方式和我一样，有节制也有偶尔的放纵，她帮助我理解了这种饮酒习惯背后的心理原因。她描述了自己如何控制自己每次只喝半瓶酒。有时她会干脆把整瓶酒都喝光——这显然是她有问题的表现。但后来，在戒酒之后，她意识到那种过度限制自己的行为其实也是她成瘾的一个表现。“有时候，与其老想着不能喝，还不如直接喝了它，”她说。无论如何，酒精始终都是她所有思绪的焦点。",
+      "我可能永远都会是个尚未严重触底的酒精依赖者。然而，那个和我交往了大约六个月的男人，自十二年的恋情结束以来，是我第一个真正的男朋友，突然间就停止了和我联系。我很容易感到不安和焦虑，但我觉得自己从未如此痛苦或焦虑过。一位参加Al-Anon互助会的朋友建议我暂时停止饮酒，因为酒精会加剧我的焦虑情绪。她说：“我不是说你是个酒鬼，但每次我邀请你一起出去玩时，你总是无法参加，因为你总是要去酒吧。”",
+      "“但是，我会在两周后和一群朋友一起去海滩，”我哭着说。“那段时间我必须喝酒。我不能和朋友一起去海滩却不喝酒。”她安慰我说，我可以在海滩上随心所欲地喝酒，在去海滩之前这段时间，先试试不喝。"
     ],
     "vocabulary": [
       {
@@ -28144,17 +28152,17 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "“He was just unlucky,” she said. “All of his initiatives were the right ones.”"
     ],
     "paragraphTranslations": [
-      "董建华于1937年7月7日出生于上海。他的父亲董浩云是一位航运业巨头，他将一艘单桅帆船改造成了世界上最大的航运舰队之一——东方海外国际航运公司。1949年，随着毛泽东和共产党接管中国，这个家庭逃往香港。",
-      "在香港，董先生一家居住在富裕的九龙塘社区。他就读于一所国际学校，期望能够出国留学。2017年，他向《华南早报》回忆说，他的父亲曾告诉他，自己没有“足够的智力”来就读香港大学这所香港顶尖学校。",
+      "董建华于1937年7月7日出生于上海。他的父亲董浩云是一位航运业巨头，他从一艘不定期航行的蒸汽货船起家，发展出全球最大的船队之一——东方海外国际航运公司。1949年，随着毛泽东和共产党接管中国，这个家庭逃往香港。",
+      "在香港，董先生一家居住在富裕的九龙塘社区。他就读于一所国际学校，期望能够出国留学。2017年，他向《南华早报》回忆说，他的父亲曾告诉他，自己没有“足够的智力”来就读香港大学这所香港顶尖学校。",
       "相反，董先生去了英国，在利物浦大学学习工程学。毕业后，他在波士顿、纽约和旧金山工作，先是在通用电气公司工作，后来又在父亲经营的航运公司工作。",
-      "1961年，他与自己的恋人赵洪娉结婚。贝蒂是一名护士，也是香港某房地产开发商的女儿。他们有三个孩子，分别是艾伦、安德鲁和奥黛丽·斯莱顿·董。关于仍在世的亲属名单，当时并未能立即获得。",
+      "1961年，他与少年时代的恋人赵洪娉结婚。贝蒂是一名护士，也是香港某房地产开发商的女儿。他们有三个孩子，分别是艾伦、安德鲁和奥黛丽·斯莱顿·董。关于仍在世的亲属名单，当时并未能立即获得。",
       "董先生的父亲在1982年去世，他将航运业务交给了他的两个儿子：董建华和董建成。",
-      "在20世纪80年代初的全球经济衰退期间，这家企业背上了超过26亿美元的外债。大陆地区的公司承担了1.2亿美元救助资金中的大部分份额。",
-      "当董建华成为香港行政长官后，外界对他会受到北京的过度影响表示担忧，但他否认了这种指控。2017年，中国国有企业中国远洋海运集团以63亿美元收购了东方海外，而董氏家族则获得了超过40 亿美元。董建华身材魁梧，留着极短的发型，在社会议题上持保守立场，经常强调维护社会秩序和尊重权威的重要性。他赞同马来西亚总理马哈蒂尔·穆罕默德的建议，即应修改《联合国人权宣言》，将重点放在民生问题上，而非公民和政治自由上。两位领导人都认为，这些西方价值观并不适合亚洲。",
+      "在20世纪80年代初的全球经济衰退期间，这家企业背上了超过26亿美元的外债。大陆地区的公司承担了1.2亿美元救助资金中的相当一部分。",
+      "这笔救助使一些人在董建华出任香港行政长官时担心，他会过度受到北京影响，但他否认了这种指控。2017年，中国国有企业中国远洋海运集团以63亿美元收购了东方海外，而董氏家族则获得了超过40 亿美元。董建华身材魁梧，留着极短的发型，在社会议题上持保守立场，经常强调维护社会秩序和尊重权威的重要性。他赞同马来西亚总理马哈蒂尔·穆罕默德的建议，马哈蒂尔和他一样倡导“亚洲价值观”，即应修改《联合国人权宣言》，将重点放在民生问题上，而非公民和政治自由上。两位领导人都认为，这些西方价值观并不适合亚洲。",
       "在就任之前，董先生呼吁香港的团结。“近年来，我们的社会变得过于政治化，”他在1996年当选后说道。",
       "但在他的任期内，不满和冲突不断加剧。",
       "董先生成为了公众愤怒的焦点，因为政府未能履行关于扩大直接选举的承诺。为了增加住房供应，政府采取了一些措施，但这一举措导致了住房供应过剩，从而使房价下跌，进一步激怒了房主们。后来的政府因为这种混乱局面而变得非常谨慎，他们严重限制了住房建设，导致公寓价格变得高得让大多数居民难以承受。",
-      "帕顿先生将董先生描述为“并非坏人”，只是他“过于顺从”北京方面的意愿。帕顿先生在2022年出版的《香港日记》一书中写道：“他表现出一种奇怪的犹豫与固执并存的特点。他还缺乏政治敏感度，”他补充说，董先生试图通过一项安全法案，但最终不得不放弃这一计划。董先生的支持者认为他是时局的受害者，所面临的困难并非他造成的。亚洲金融危机、禽流感和SARS等事件并非他的责任，2003年负责安全事务的董先生的秘书雷吉娜·伊普如此说道。她赞扬了董先生增加住房建设的努力，以及他在城市中建立高科技产业中心的成就。",
+      "彭定康先生将董先生描述为“并非坏人”，只是他“过于顺从”北京方面的意愿。彭定康先生在2022年出版的《香港日记》一书中写道：“他表现出一种奇怪的犹豫与固执并存的特点。他还缺乏政治敏感度，”他补充说，董先生试图通过一项安全法案，但最终不得不放弃这一计划。董先生的支持者认为他是时局的受害者，所面临的困难并非他造成的。亚洲金融危机、禽流感和SARS等事件并非他的责任，曾任董建华政府保安局局长、主导 2003 年未通过的国安立法的叶刘淑仪说。她赞扬了董先生增加住房建设的努力，以及他在城市中建立高科技产业中心的成就。",
       "“他只是运气不好而已，”她说。“他的所有努力都是正确的。”"
     ],
     "vocabulary": [
@@ -28289,7 +28297,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "focal point",
-        "ipa": "",
+        "ipa": "/ˌfəʊ.kəl ˈpɔɪnt/",
         "pos": "phr.",
         "meaning": "焦点，中心，关注重点",
         "definition": "a thing or person that is the centre of interest or activity",
@@ -29383,15 +29391,15 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     ],
     "paragraphTranslations": [
       "它充满了矛盾，但作为西方权力的替代方案，却受到了许多人的欢迎。",
-      "《欢迎来到龙餐厅》是一部以伊拉克为背景的新华语电影，虽然剧情夸张，角色形象也显得很夸张，但即便如此，中国以外的观众仍然应该观看这部电影。因为，它从一种陌生的角度描绘了2003年美国的入侵事件：不是通过那些充满幻想色彩的光影效果，而是通过炸弹在沉睡的城市中爆炸的惊心动魄的场景来呈现这一事件，画面十分震撼且令人毛骨悚然。",
-      "这部电影记录了一位中国厨师的故事，他从战争中获利，最终却因此陷入困境。这部电影还具有政治意义，它揭示了中国的自我形象以及中国在中东地区及其他地区的地位。如果试图从这部电影中解读太多内容似乎有些荒谬，那么请记住：评论人士曾用另一部电影《狼族之战》来概括过去十年中国激进的外交政策。",
+      "《欢迎来到龙餐厅》是一部新近卖座的中国电影，故事发生在一个一看就知道影射伊拉克的地方。它拿不了奥斯卡，情节离奇，不少角色像漫画人物，但即便如此，中国以外的观众仍然应该观看这部电影。因为，它从一种陌生的角度描绘了2003年美国的入侵事件：不是通过西方家庭电视上泛着绿光的画面，而是通过炸弹在沉睡的城市中爆炸的惊心动魄的场景来呈现这一事件，画面十分震撼且令人毛骨悚然。",
+      "这部电影记录了一位中国厨师的故事，他从战争中获利，最终却因此陷入困境。这部电影还具有政治意义，它揭示了中国的自我形象以及中国在中东地区及其他地区的地位。如果试图从这部电影中解读太多内容似乎有些荒谬，那么请记住：评论人士曾用另一部电影《战狼》来概括过去十年中国激进的外交政策。",
       "龙餐厅外交体现了一种不同的风格——并且更接近于中国对外政策的本质。其组织原则是与所有国家建立友好关系，这种理念更多是由商业利益驱动，而非政治意识形态。无论是在电影中还是在实际生活中，这种态度往往都是表面化的，而且充满矛盾。然而，忽视这种对那些厌倦了傲慢的西方人的吸引力，无疑是一种错误。",
-      "这部电影的主角名叫徐福。他搬到了一个虚构的巴格达地区，希望通过烹饪来赚取更多的钱。当战争爆发时，他发现了一个利润丰厚的“绿色区域”，那里驻扎着美国军队。西方士兵和记者们非常喜欢他的食物，也喜欢他的酒。他因此赚得盆满钵满，直到一名自杀式炸弹袭击者将他炸死。他的前商业伙伴因此受到牵连，最终被关进美国监狱。后来，伊斯兰武装分子俘虏了他。中国的官方媒体和知识分子将这部电影视为中国为遭受美国破坏的世界所提供的一个象征。然而，这部电影背后还有更多故事，并非所有内容都是对中国的赞美之词。",
-      "一个核心概念是，中国希望得到所有人的喜爱。徐福是任何优秀、机智的中国外交官的典范。他的当地合作伙伴是战前政权的官员；即使这位官员失去权力后，徐福仍然对他保持忠诚。美国士兵也喜欢他，尤其是他的厨艺。抓住他的恐怖组织头目也是如此。尽管如此，徐福仍然看到了他们之间的共同人性。值得称赞的是，这部电影并没有忽视这些紧张关系。“你的合作伙伴就是实施犯罪的人，你的朋友则是受害者。你真的认为自己与这场战争没有任何关系吗？”一个美国士兵问他。这可能会促使那些在俄罗斯-乌克兰战争中抗议保持中立的中国官员进行自我反思，尤其是当西方人指出，中国的物资和资金一直支持着俄罗斯军队时。你真的认为自己与这场战争没有任何关系吗？徐福的动机也显得很真实。他从一开始就显得既坦率又无耻，一心只想快速获利以偿还债务。正如他的中国合作伙伴所说，从战争中获利真是幸运之举。这只是机会主义商业行为的典型例子，这种行为驱动着许多中国企业在海外的发展。这听起来很卑劣。但对那些接受这种商业行为的国家来说，这种商业行为往往受到欢迎——这与西方资金附带条件的印象形成了鲜明对比。华为的创始人任正非曾将“在商业活动中，只谈论商业问题”作为自己的座右铭。不关心政治，部分原因就是中国能够在中东乃至其他地区跨越对立的界限。想想伊朗与海湾君主国、阿尔及利亚与摩洛哥、埃及与埃塞俄比亚之间的冲突——大多数国家在这些争端中都会选择一方立场。但中国则不会。在许多国家，那些与政界打交道的人，都欣然接受这样一种观念——尽管这种观念非常虚幻——即政治应该让位于商业利益。",
-      "龙餐厅外交的另一个特点是其虚伪性。在影片的后期，徐被赋予了人道主义的目标，努力拯救孤儿。然而，他其实并不情愿成为救世主。有朋友曾对他说：“你不应该介入这件事。这些孩子并不是你的孩子。”最终，他接受了这个建议，回到了中国，离开了这一切。用徐的话来说，这部电影的反战主题就是“吃得健康，让孩子健康成长”。这一点确实没有争议。但这也反映了中国对海外合作伙伴的支持是有限的。中国非常警惕卷入军事冲突。伊朗和委内瑞拉今年就明白了这一点。“这涉及到如何管理预期，”中国-阿拉伯关系专家卡里姆·阿尔瓦迪说。“中国并不愿意成为安全保证。”",
+      "这部电影的主角名叫徐福，影片的官方英文名是 Once Upon a Time in the Middle East。他搬到了一个虚构的巴格达地区，希望通过烹饪来赚取更多的钱。当战争爆发时，他发现了一个利润丰厚的“绿色区域”，那里驻扎着美国军队。西方士兵和记者们非常喜欢他的食物，也喜欢他的酒。他因此赚得盆满钵满，直到一名自杀式炸弹袭击者发动袭击。他以前的生意伙伴牵涉其中，因此徐福被关进美方监狱一段时间。后来，伊斯兰武装分子俘虏了他。中国的官方媒体和知识分子将这部电影视为中国为遭受美国破坏的世界所提供的一个象征。然而，这部电影背后还有更多故事，并非所有内容都是对中国的赞美之词。",
+      "一个核心概念是，中国希望得到所有人的喜爱。徐福是任何优秀、机智的中国外交官的典范。他的当地合作伙伴是战前政权的官员；即使这位官员失去权力后，徐福仍然对他保持忠诚。美国士兵也喜欢他，尤其是他的厨艺。抓住他的恐怖组织头目也是如此。尽管如此，徐福仍然看到了他们之间的共同人性。值得称赞的是，这部电影并没有忽视这些紧张关系。“你的合作伙伴就是实施犯罪的人，你的朋友则是受害者。你真的认为自己与这场战争没有任何关系吗？”一个美国士兵问他。这可能会促使那些声称自己在俄乌战争中保持中立的中国官员进行自我反思，尤其是当西方人指出，中国的物资和资金一直支持着俄罗斯军队时。你真的认为自己与这场战争没有任何关系吗？徐福的动机也显得很真实。他从一开始就显得既坦率又无耻，一心只想快速获利以偿还债务。正如他的中国合作伙伴所说，从战争中获利真是幸运之举。这只是机会主义商业行为的典型例子，这种行为驱动着许多中国企业在海外的发展。这听起来很卑劣。但对那些接受这种商业行为的国家来说，这种商业行为往往受到欢迎——这与西方资金附带条件的印象形成了鲜明对比。华为的创始人任正非曾将“在商业活动中，只谈论商业问题”作为自己的座右铭。不关心政治，部分原因就是中国能够在中东乃至其他地区跨越对立的界限。想想伊朗与海湾君主国、阿尔及利亚与摩洛哥、埃及与埃塞俄比亚之间的冲突——大多数国家在这些争端中都会选择一方立场。但中国则不会。在许多国家，同中国做生意的人，都欣然接受这样一种观念——尽管这种观念非常虚幻——即政治应该让位于商业利益。",
+      "龙餐厅外交的另一个特点是承诺有限。在影片的后期，徐被赋予了人道主义的目标，努力拯救孤儿。然而，他其实并不情愿成为救世主。有朋友曾对他说：“你不应该介入这件事。这些孩子并不是你的孩子。”最终，他接受了这个建议，回到了中国，离开了这一切。用徐的话来说，这部电影的反战主题就是“好好吃饭，把孩子养好”。这一点确实没有争议。但这也反映了中国对海外合作伙伴的支持是有限的。中国非常警惕卷入军事冲突。伊朗和委内瑞拉今年就明白了这一点。“这涉及到如何管理预期，”中国-阿拉伯关系专家卡里姆·阿尔瓦迪说。“中国并不愿意为他国安全担保。”",
       "厨师的特制菜",
-      "对于那些对中国转向“狼族外交”政策感到不安的西方人来说，龙形餐厅外交的兴起似乎是一种巨大的进步。这种外交方式虽然遍布各地，但可能看起来有些无力，甚至有些天真。但实际上，它却是一种强大的挑战。尽管这种外交方式存在许多矛盾之处，但它比其他方式更能吸引其他国家——比如通过关税手段，或者更糟糕的是，用炸弹来迫使它们屈服。而当投资资金真正到来时，它比道德说教更有说服力。",
-      "然而，中国有可能被自己的政策所误导。这部电影的一个真实灵感来自刘蕾——她在2003年辞掉技术工作，前往巴格达开了一家餐厅。在她的回忆录《在死亡之足的注视下赚钱》中，书中提到的真正的人道主义者并不是刘蕾，而是那位年轻的日本反战活动家。她曾在刘蕾的餐厅当服务员，每天下午都会收集剩余的饭菜带去孤儿院。这样的情节显然难以被中国的审查制度所接受。在试图与所有人成为朋友的过程中，中国却有一个明显的例外：日本。X指责日本重新恢复了军国主义倾向。他无法接受，日本可能同样渴望和平，就像中国所宣称的那样。在“龙餐厅外交”中，中国决定要呈现哪些真相。"
+      "对于那些对中国转向“战狼外交”政策感到不安的西方人来说，龙形餐厅外交的兴起似乎是一种巨大的进步。这种外交方式虽然遍布各地，但可能看起来有些无力，甚至有些天真。但实际上，它却是一种强大的挑战。尽管这种外交方式存在许多矛盾之处，但它比其他方式更能吸引其他国家——比如通过关税手段，或者更糟糕的是，用炸弹来迫使它们屈服。而当投资资金真正到来时，它比道德说教更有说服力。",
+      "然而，中国有可能被自己的政策所误导。这部电影的一个真实灵感来自刘磊——他在2003年辞掉技术工作，前往巴格达开了一家餐厅。在他与人合著的回忆录《在死神脚下赚钱》中，书中提到的真正的人道主义者并不是刘磊，而是那位年轻的日本反战活动家。她曾在刘磊的餐厅当服务员，每天下午都会收集剩余的饭菜带去孤儿院。这样的情节显然难以被中国的审查制度所接受。在试图与所有人成为朋友的过程中，中国却有一个明显的例外：日本。X指责日本重新恢复了军国主义倾向。他无法接受，日本可能同样渴望和平，就像中国所宣称的那样。在“龙餐厅外交”中，中国决定要呈现哪些真相。"
     ],
     "vocabulary": [
       {
@@ -30100,24 +30108,24 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "It is not yet clear when the enthronement will take place, but the committee said it would be conducted in accordance with the traditions and customs of the Tooro kingdom."
     ],
     "paragraphTranslations": [
-      "在乌干达的一个传统王国中，一场激烈的王位继承纠纷爆发了。这场纠纷发生在该王国的已故国王的葬礼之前。这位国王在去世前一直是世界上在位年龄最小的君主。",
-      "奥约·尼姆巴·卡班巴·伊古鲁·鲁基迪四世，这位曾统治托罗王国超过三十年的君主，在因癌症接受治疗期间于上个月去世，享年34岁。",
-      "皇家家族的长老们将著名的电视新闻主持人、56岁的爱德华·鲁基迪·基贾南戈马指定为下一任君主，但这一提议遭到了奥约家族亲族的反对。",
-      "他的妹妹，鲁斯·科穆塔莱公主表示，已故国王在2022年留下了一份遗嘱，指定他的小儿子为继承人。不过，这位小儿子的身份从未被公开过。",
+      "在乌干达的一个传统王国中，一场激烈的王位继承纠纷爆发了。这场纠纷发生在该王国的已故国王下葬前几天。这位国王在去世前一直是世界上在位年龄最小的君主。",
+      "奥约·尼姆巴·卡班巴·伊古鲁·鲁基迪四世，这位曾统治托罗王国超过三十年的君主，在美国接受癌症治疗期间于上个月去世，享年34岁。",
+      "皇家家族的长老们将著名的电视新闻主持人、56岁的爱德华·鲁基迪·基贾南戈马指定为下一任君主，但这一提议遭到了奥约的近亲的反对。",
+      "他的姐妹，鲁斯·科穆塔莱公主表示，已故国王在2022年留下了一份遗嘱，指定他年幼的儿子为继承人。不过，这位小儿子的身份从未被公开过。",
       "“我的兄弟确实留下了王位继承人，这一点已经明确说明过了，”她说，指责那些在周三晚上宣布这一消息的人，在家族还在悲痛之中时制造了“混乱和动荡”。",
       "与此同时，已故国王的母亲贝斯特·凯米吉萨女王表示，皇家卫队已从宫殿撤出，士兵们被部署在宫殿周围，这限制了王室的行动自由以及他们接待访客的能力，她将这种情况描述为“软禁”。",
       "她向军队领导层和约韦里·穆塞维尼总统呼吁，允许该家庭在周六平静地哀悼并安葬奥约。",
-      "“我呼吁那些争夺王位的人：请，之后还有时间处理那些事情，”她说。“让我们为我的儿子奥约国王哀悼吧。”",
+      "“我呼吁那些争夺王位的人：请，之后还有时间处理那些事情，”她说。“请让我们哀悼并安葬我的儿子奥约国王。”",
       "数千名哀悼者将参加在乌干达西部波塔尔堡宫殿附近的皇家陵墓举行的葬礼。他的遗体于周五从美国返回乌干达，葬礼的准备工作正在顺利进行中。",
       "奥约之子的存在，最初是在国王去世后的几天里，由穆塞维尼总统公开宣布的。他说，太后曾向他透露过这个年轻人的存在。",
       "没有其他细节被正式公开，而且他之前并未被宣布为奥约的继承人。",
       "这一分歧揭示了托罗在继承制度方面的复杂运作方式。",
       "与英国的君主制不同，英国的王位是通过既定的继承顺序来传递的，而托罗的君主则是从巴比伊托家族，即王室血统中选拔出来的。",
-      "在王国首都波塔尔堡举行的新闻发布会上，王室继承委员会宣布，奥约的表兄、在国有广播机构UBC工作的新闻节目主持人基贾南戈马将成为新的君主。",
+      "在王国首都波塔尔堡举行的新闻发布会上，王室继承委员会宣布，奥约的堂亲、在国有广播机构UBC工作的新闻节目主持人基贾南戈马将成为新的君主。",
       "族长们表示，他们拥有传统上的权力，可以选出一位合适的王子来担任“Omukama”——这是托罗地区对国王的称呼。",
-      "继任委员会表示，在选择基贾南戈马之前，已经进行了“充分的调查、咨询和考虑”，有19名成员签署了这项决议。",
-      "基贾南戈马是克里斯托弗·保罗·基贾南戈马的儿子，也是前托罗国王乔治·大卫·鲁基迪三世的孙子。另一位候选人曾是乔治·德斯蒙德·卡穆拉西，他是一名足球运动员，效力于英国一家著名的业余足球俱乐部。根据继承委员会的说法，这位来自东南唐斯队的队长和守门员以有其他责任为由，拒绝了这一王位继承的提议。",
-      "目前还不清楚加冕仪式的具体时间，但委员会表示，仪式将按照托罗王国的传统和习俗进行。"
+      "继任委员会表示，在选择基贾南戈马之前，已经进行了“尽职调查、磋商和充分考虑”，有19名成员签署了这项决议。",
+      "基贾南戈马是克里斯托弗·保罗·基贾南戈马的儿子，也是前托罗国王乔治·大卫·鲁基迪三世的孙子。另一位候选人曾是乔治·德斯蒙德·卡穆拉西，他是一名足球运动员，效力于英国一家著名的业余足球俱乐部。根据继承委员会的说法，这位来自South East Dons 队的队长兼守门员以有其他责任为由，拒绝了这一王位继承的提议。",
+      "目前还不清楚登基仪式的具体时间，但委员会表示，仪式将按照托罗王国的传统和习俗进行。"
     ],
     "vocabulary": [
       {
@@ -30202,7 +30210,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "house arrest",
-        "ipa": "",
+        "ipa": "/ˈhaʊs əˌrest/",
         "pos": "phr.",
         "meaning": "软禁",
         "definition": "the state of being a prisoner in your own house rather than in a prison",
@@ -30226,7 +30234,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "due diligence",
-        "ipa": "",
+        "ipa": "/ˌdjuː ˈdɪl.ɪ.dʒəns/",
         "pos": "phr.",
         "meaning": "尽职调查，审慎核查",
         "definition": "careful checking and investigation that is required before making an important decision",
@@ -30326,12 +30334,12 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       "Meat only made an appearance on the average Roman table on special occasions. As Horace has a household remark, “I never over-indulge on week-days. Vegetables are enough, or if a friend or neighbour is visiting, a leg of ham, a chicken or a kid“. While farm animals provided some of the meat Romans ate at dinner, their tastes were eclectic. A gourmet shopper might look for giant African snails, dormice, sea urchins or the lampreys found in abundance where roman sewers entered the Tiber. Even the exotic animals killed in the arena during the Roman games were thriftily recycled as steaks. An abundance of game could be found close to Rome, and pheasants and hares could be found in markets, as well a variety of wild birds—thrushes were especially popular."
     ],
     "paragraphTranslations": [
-      "虽然我们常常听到关于罗马人享用豪华晚餐的报道，但实际上，除了罗马社会最上层的人之外，大多数罗马人的晚餐都是非常简单的。不过，无论罗马人吃的是什么食物，都可以在罗马的许多市场和商店买到。在人口密集的城市地区，许多罗马人习惯在名为“popinae”的小餐馆里用餐，那里提供价格低廉的即食菜肴。那些打算在家吃饭的人可以前往“thermopolia”这种餐馆，这些餐馆的石制柜台面向街道，里面放着装满热汤、煮熟的扁豆、橄榄等食物的大罐子，这些食材可以很快加工成一顿美味的饭菜。不过，在那些没有拥挤的公寓建筑所带来的火灾风险较低的地区，罗马家庭则自己做饭。在没有冷藏技术的时代，这意味着需要定期去商店购买食物。",
+      "虽然我们常常听到关于罗马人享用豪华晚餐的报道，但实际上，除了罗马社会最上层的人之外，大多数罗马人的晚餐都是非常简单的。不过，无论罗马人吃的是什么食物，都可以在罗马的许多市场和商店买到。在人口密集的城市地区，许多罗马人习惯在名为“popinae”的小餐馆里用餐，那里提供价格低廉的即食菜肴。那些打算在家吃饭的人可以前往“thermopolia”这种餐馆，这些餐馆的石制柜台面向街道，里面放着装满热炖菜、煮熟的扁豆、橄榄等食物的大罐子，这些食材可以很快加工成一顿美味的饭菜。不过，在那些没有拥挤的公寓建筑所带来的火灾风险较低的地区，罗马家庭则自己做饭。在没有冷藏技术的时代，这意味着需要定期去商店购买食物。",
       "日常必需品",
-      "那些想要购买基本食品的人，首先会去那些提供基本食品的商贩那里，购买一条面包，或许还有一些小面包。罗马时期的面包并不是为了切成小片而设计的，而是呈圆形，并且通过特殊的模具烘烤，使得面包可以切成小块。这些面包可以用来蘸汤吃，或者与橄榄或烤蔬菜一起食用。至于新鲜蔬菜，人们通常会去街市购买，这些街市被称为“nundinae”，因为它们每九天就会举办一次。居住在城市附近的农民可能会把他们的农产品装进马车，在街市出售。而居住在离城市较远的农民，则通常会将他们的农产品卖给专门的批发商，批发商会购买特定的商品，比如豆类、苹果或卷心菜，然后再将这些商品卖给街市的摊贩。这些农民通常也会生产保质期较长的商品。人们大量生产并销售了干豆、熏肉以及各种奶酪。",
-      "虽然对于许多较小的城镇来说，普通的集市就足够了，但大型城市也有专门的集市，称为“macella”。这些室内商业区提供了更好的购物体验——价格也可能相应更高——因此这些集市通常位于罗马那些购买力较强的地区。较贫穷的人则不得不去“蔬菜商集市”那里购物。罗马的集市还销售来自帝国以外的商品。据说，樱桃是在公元前1世纪由卢基乌斯·利基尼乌斯·卢卡卢斯引入罗马的，而柠檬则在帝国时期开始上市。大米是一种被认为适合肠胃脆弱的人享用的奢侈品，是从印度进口的。小麦虽然并非来自遥远地区的稀有商品，但也会大量进口到罗马。意大利的波河谷地区确实有大量的小麦田，但大部分粮食都来自西西里、北非和埃及。通常与面包一起食用的橄榄也是从北非的农场大量进口的。另一个从北非进口的农产品是无花果，包括干无花果和新鲜无花果。老加图曾向罗马元老院展示，迦太基这个竞争对手的地理位置非常接近北非，他展示了一些无花果，声称这些无花果是来自北非树木的，而且这些无花果的采摘时间还不到一周。另一种从海外传入罗马的常见商品是鱼露，罗马人喜欢用这种调料来调味食物。许多罗马食谱都需要使用鱼露，虽然这种调料以小瓶形式出售给消费者，但最初这种产品是通过安菲尔罐从西班牙运来的。",
+      "那些想要购买基本食品的人，首先会去面包铺，购买一条面包，或许还有一些小面包。罗马时期的面包并不是为了切成小片而设计的，而是呈圆形，并且烘烤前在顶面刻出深槽，方便掰成楔形块。这些面包可以用来蘸汤吃，或者与橄榄或烤蔬菜一起食用。至于新鲜蔬菜，人们通常会去街市购买，这些街市被称为“nundinae”，因为它们每九天就会举办一次。居住在城市附近的农民可能会把他们的农产品装进马车，在街市出售。而居住在离城市较远的农民，则通常会将他们的农产品卖给专门的批发商，批发商会购买特定的商品，比如豆类、苹果或卷心菜，然后再将这些商品卖给街市的摊贩。这些农民通常也会生产保质期较长的商品。人们大量生产并销售了干豆、熏火腿以及各种奶酪。",
+      "虽然对于许多较小的城镇来说，普通的集市就足够了，但大型城市也有专门的集市，称为“macella”。这些室内商业区提供了更好的购物体验——价格也可能相应更高——因此这些集市通常位于罗马那些购买力较强的地区。较贫穷的人则不得不去“蔬菜商集市”那里购物。罗马的集市还销售来自帝国以外的商品。据说，樱桃是在公元前1世纪由卢基乌斯·利基尼乌斯·卢卡卢斯引入罗马的，而柠檬则在帝国时期开始上市。大米是一种被认为适合肠胃脆弱的人享用的奢侈品，是从印度进口的。小麦虽然并非来自遥远地区的稀有商品，但也会大量进口到罗马。意大利的波河谷地区确实有大量的小麦田，但大部分粮食都来自西西里、北非和埃及。通常与面包一起食用的橄榄也是从北非的农场大量进口的。另一个从北非进口的农产品是无花果，包括干无花果和新鲜无花果。老加图曾向罗马元老院展示，证明对手迦太基离罗马有多近，他展示了一些无花果，声称这些无花果是来自北非树木的，而且这些无花果的采摘时间还不到一周。另一种从海外传入罗马的常见商品是鱼露，罗马人喜欢用这种调料来调味食物。许多罗马食谱都需要使用鱼露，虽然这种调料以小瓶形式出售给消费者，但最初这种产品是通过双耳陶罐从西班牙运来的。",
       "特殊场合",
-      "在罗马，肉类通常只在特殊场合才出现在人们的餐桌上。贺拉斯曾说过：“在平日里，我从不过量食用肉类。蔬菜就足够了，或者如果朋友或邻居来访的话，可以尝尝火腿、鸡肉或野味。”虽然罗马人食用的肉类中有一些来自农场动物，但他们的饮食口味相当多样化。那些喜欢美食的人可能会寻找那些在罗马的排水沟中发现的巨大非洲蜗牛、睡鼠、海刺猬或七鳃鳗等异国珍馐。甚至在罗马竞技场上被杀死的动物，也会被回收利用，制成肉排。在罗马附近，可以找到大量的野味，市场上有野鸡、野兔以及各种野生鸟类，其中鹪鹩尤其受欢迎。"
+      "在罗马，肉类通常只在特殊场合才出现在人们的餐桌上。贺拉斯曾说过：“在平日里，我从不大吃大喝。蔬菜就足够了，或者如果朋友或邻居来访的话，可以尝尝一条火腿、一只鸡或一只小山羊。”虽然罗马人食用的肉类中有一些来自农场动物，但他们的饮食口味相当多样化。那些喜欢美食的人可能会寻找巨大非洲蜗牛、睡鼠、海胆或七鳃鳗。罗马的下水道汇入台伯河的地方，七鳃鳗尤其多等异国珍馐。甚至在罗马竞技场上被杀死的动物，也会被回收利用，制成肉排。在罗马附近，可以找到大量的野味，市场上有野鸡、野兔以及各种野生鸟类，其中鸫鸟尤其受欢迎。"
     ],
     "vocabulary": [
       {
@@ -30407,12 +30415,13 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "楔形物，楔形的一块"
       },
       {
-        "form": "shelf life",
-        "ipa": "",
+        "form": "shelf-life",
+        "ipa": "/ˈʃelf ˌlaɪf/",
         "pos": "phr.",
         "meaning": "保质期，可储存期限",
         "definition": "the length of time that food, etc. can be kept before it is too old to be sold",
-        "zh": "保质期，可储存期限"
+        "zh": "保质期，可储存期限",
+        "headword": "shelf life"
       },
       {
         "form": "denizens",
@@ -30488,11 +30497,12 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "form": "sea urchins",
-        "ipa": "",
+        "ipa": "/ˈsiː ˌɜː.tʃɪn/",
         "pos": "phr.",
         "meaning": "海胆",
         "definition": "a small sea creature with a round shell that is covered with spikes",
-        "zh": "海胆"
+        "zh": "海胆",
+        "headword": "sea urchin"
       },
       {
         "form": "lampreys",

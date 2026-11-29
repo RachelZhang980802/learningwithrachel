@@ -22,7 +22,6 @@ const terms: VocabularyNoteTerm[] = [
   { key: "bedraggled", pattern: "bedraggled", label: "bedraggled", pos: "adj.", ipa: "/bɪˈdræɡəld/", definition: "Made wet, dirty, or untidy by rain, mud, or similar conditions.", zh: "弄湿弄脏的；不整洁的" },
   { key: "stand_in", pattern: "stand[- ]in", label: "stand-in", pos: "n.", ipa: "/ˈstænd ɪn/", definition: "A person who takes the place of another; a substitute.", zh: "替代者；替身" },
   { key: "frumpy", pattern: "frumpy", label: "frumpy", pos: "adj.", ipa: "/ˈfrʌmpi/", definition: "(Of a person or clothes) dull and not fashionable.", zh: "（穿衣服）傻里傻气的；不时髦的" },
-  { key: "disparage", pattern: "disparag(?:e|es|ed|ing)", label: "disparage", pos: "v.", ipa: "/dɪˈspærɪdʒ/", definition: "To suggest that someone or something is not important or valuable.", zh: "贬低；轻视" },
   { key: "emasculate", pattern: "emasculat(?:e|es|ed|ing)", label: "emasculate", pos: "v.", ipa: "/ɪˈmæskjəleɪt/", definition: "To make a man feel that he has lost his male role or qualities.", zh: "（使男人）柔弱；使丧失男子气概" },
   { key: "put_upon", pattern: "put[- ]upon", label: "put-upon", pos: "adj.", ipa: "/ˌpʊt əˈpɑːn/", definition: "Treated unfairly or expected to do too much.", zh: "吃亏的；被占便宜的" },
   { key: "drive_home", pattern: "driv(?:e|es|ing|en)\\s+home", label: "drive home", pos: "v. phr.", ipa: "/draɪv hoʊm/", definition: "To make someone understand or accept something by stating it forcefully or repeatedly.", zh: "把……讲透彻；阐明；使充分理解" },
@@ -38,6 +37,6 @@ const terms: VocabularyNoteTerm[] = [
   { key: "endorse", pattern: "endorse(?:s|d|ing)?", label: "endorse", pos: "v.", ipa: "/ɪnˈdɔːrs/", definition: "To say publicly that you support a person, statement, or course of action.", zh: "（公开）赞同；支持；认可" },
 ];
 
-export function CatLadiesVocabularyArticleBody() {
-  return <><VocabularyArticleBody paragraphs={catLadiesArticle.paragraphs} terms={terms} idPrefix="cat-ladies-note" paragraphTranslations={catLadiesArticle.paragraphTranslations} /><CatLadiesExercises /></>;
+export function CatLadiesVocabularyArticleBody({ sourceUrl }: { sourceUrl?: string }) {
+  return <><VocabularyArticleBody paragraphs={catLadiesArticle.paragraphs} terms={terms} idPrefix="cat-ladies-note" heading={{ title: catLadiesArticle.title, byline: catLadiesArticle.byline, sourceUrl }} paragraphTranslations={catLadiesArticle.paragraphTranslations} /><CatLadiesExercises /></>;
 }

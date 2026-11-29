@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment, useState, type MouseEvent, type ReactNode } from "react";
+import { Fragment, useLayoutEffect, useRef, useState, type MouseEvent, type ReactNode } from "react";
 import { CommencementExercises } from "./CommencementExercises";
 
 export type VocabularyNoteTerm = {
@@ -42,7 +42,7 @@ const brooksTerms: VocabularyNoteTerm[] = [
   { key: "register", pattern: "registers?", label: "register", pos: "n.", ipa: "/ˈredʒɪstər/", definition: "A particular range or level of feeling, thought, or expression.", zh: "（情感或思想的）层次；范围" }
 ];
 
-export function VocabularyArticleBody({ paragraphs, terms, idPrefix, leadParagraph, sectionHeadings = [], paragraphClassNames = [], paragraphTranslations = [], afterParagraph, unicodeWordBoundaries = false }: { paragraphs: readonly string[]; terms: readonly VocabularyNoteTerm[]; idPrefix: string; leadParagraph?: string; sectionHeadings?: readonly string[]; paragraphClassNames?: readonly (string | undefined)[]; paragraphTranslations?: readonly string[]; afterParagraph?: (index: number) => ReactNode; unicodeWordBoundaries?: boolean }) {
+export function VocabularyArticleBody({ paragraphs, terms, idPrefix, leadParagraph, heading, sectionHeadings = [], paragraphClassNames = [], className, paragraphTranslations = [], afterParagraph, unicodeWordBoundaries = false }: { paragraphs: readonly string[]; terms: readonly VocabularyNoteTerm[]; idPrefix: string; leadParagraph?: string; heading?: { title: string; byline: string; sourceUrl?: string }; sectionHeadings?: readonly string[]; paragraphClassNames?: readonly (string | undefined)[]; className?: string; paragraphTranslations?: readonly string[]; afterParagraph?: (index: number) => ReactNode; unicodeWordBoundaries?: boolean }) {
   const termsByKey = Object.fromEntries(terms.map((term) => [term.key, term])) as Record<string, VocabularyNoteTerm>;
   const wordStart = unicodeWordBoundaries ? "(?<![\\p{L}\\p{N}_])" : "\\b";
   const wordEnd = unicodeWordBoundaries ? "(?![\\p{L}\\p{N}_])" : "\\b";
@@ -51,44 +51,52 @@ export function VocabularyArticleBody({ paragraphs, terms, idPrefix, leadParagra
     unicodeWordBoundaries ? "giu" : "gi"
   );
   const seenTerms = new Set<string>();
-  const [openNote, setOpenNote] = useState<{ id: string; term: VocabularyNoteTerm; left: number; top: number } | null>(null);
+  const noteRef = useRef<HTMLSpanElement>(null);
+  const [openNote, setOpenNote] = useState<{ id: string; term: VocabularyNoteTerm; trigger: HTMLButtonElement } | null>(null);
+
+  useLayoutEffect(() => {
+    const note = noteRef.current;
+    const trigger = openNote?.trigger;
+    const body = note?.parentElement;
+    if (!note || !trigger || !body) return;
+
+    function positionNote(card: HTMLElement, word: HTMLElement, article: HTMLElement) {
+      const bodyRect = article.getBoundingClientRect();
+      const wordRect = word.getBoundingClientRect();
+      const textRect = word.closest("p, h1, h2")?.getBoundingClientRect() ?? bodyRect;
+      const gutter = 16;
+      const viewportWidth = document.documentElement.clientWidth;
+      const maxLeft = Math.max(gutter, viewportWidth - card.offsetWidth - gutter);
+      const beside = Math.max(textRect.right, wordRect.right) + 16;
+      const fitsBeside = beside <= maxLeft;
+      const left = fitsBeside ? beside : Math.max(gutter, Math.min(wordRect.left, maxLeft));
+      card.style.left = `${left - bodyRect.left}px`;
+      card.style.top = `${(fitsBeside ? wordRect.top : wordRect.bottom + 8) - bodyRect.top}px`;
+    }
+
+    const update = () => positionNote(note, trigger, body);
+    update();
+    const resize = new ResizeObserver(update);
+    resize.observe(body);
+    resize.observe(note);
+    window.addEventListener("resize", update);
+    return () => {
+      resize.disconnect();
+      window.removeEventListener("resize", update);
+    };
+  }, [openNote]);
 
   function toggleNote(event: MouseEvent<HTMLButtonElement>, id: string, term: VocabularyNoteTerm) {
-    if (openNote?.id === id) {
-      setOpenNote(null);
-      return;
-    }
-    const button = event.currentTarget;
-    const body = button.closest(".inquire-publication-body");
-    const paragraph = button.closest("p");
-    if (!body || !paragraph) return;
+    const trigger = event.currentTarget;
+    setOpenNote((current) => current?.id === id ? null : { id, term, trigger });
+  }
 
-    const bodyRect = body.getBoundingClientRect();
-    const wordRect = button.getBoundingClientRect();
-    const walker = document.createTreeWalker(body, NodeFilter.SHOW_TEXT);
-    const range = document.createRange();
-    let rightmostTextEdge = wordRect.right;
-    let textNode: Node | null;
-    while ((textNode = walker.nextNode())) {
-      if (textNode.parentElement?.closest(".taylor-vocabulary-note")) continue;
-      range.selectNodeContents(textNode);
-      for (const rect of Array.from(range.getClientRects())) rightmostTextEdge = Math.max(rightmostTextEdge, rect.right);
-    }
-    const viewportWidth = document.documentElement.clientWidth;
-    const noteWidth = Math.min(286, viewportWidth - 44);
-    const sideLeft = rightmostTextEdge + 18;
-    const maxLeft = viewportWidth - noteWidth - 12;
-    const fitsBesideText = sideLeft <= maxLeft;
-    setOpenNote({
-      id,
-      term,
-      left: Math.min(sideLeft, maxLeft) - bodyRect.left,
-      top: (fitsBesideText ? wordRect.top - 2 : wordRect.bottom + 8) - bodyRect.top
-    });
+  function closeNote() {
+    openNote?.trigger.focus({ preventScroll: true });
+    setOpenNote(null);
   }
 
   function renderParagraph(paragraph: string, paragraphIndex: number | string, className?: string) {
-    if (sectionHeadings.includes(paragraph)) return <h2 className="inquire-publication-section-title" key={paragraphIndex}>{paragraph}</h2>;
     const matches = Array.from(paragraph.matchAll(termPattern));
     const nodes: ReactNode[] = [];
     let cursor = 0;
@@ -113,8 +121,12 @@ export function VocabularyArticleBody({ paragraphs, terms, idPrefix, leadParagra
     }
     if (cursor < paragraph.length) nodes.push(paragraph.slice(cursor));
     const translation = typeof paragraphIndex === "number" ? paragraphTranslations[paragraphIndex] : undefined;
+    const content = nodes.map((node, index) => typeof node === "string" ? <Fragment key={index}>{node}</Fragment> : node);
+    if (paragraphIndex === "title") return content;
     return <Fragment key={paragraphIndex}>
-      <p className={className}>{nodes.map((node, index) => typeof node === "string" ? <Fragment key={index}>{node}</Fragment> : node)}</p>
+      {sectionHeadings.includes(paragraph)
+        ? <h2 className="inquire-publication-section-title">{content}</h2>
+        : <p className={className}>{content}</p>}
       {typeof paragraphIndex === "number" && afterParagraph?.(paragraphIndex)}
       {translation && <details className="supplementary-translation">
         <summary aria-label="展开或收起本段中文翻译" title="点击 ☞ 查看本段中文翻译"><span aria-hidden="true">☞</span></summary>
@@ -123,10 +135,20 @@ export function VocabularyArticleBody({ paragraphs, terms, idPrefix, leadParagra
     </Fragment>;
   }
 
-  return <div className="inquire-publication-body">{leadParagraph && renderParagraph(leadParagraph, "lead", "inquire-publication-dek")}{paragraphs.map((paragraph, paragraphIndex) => renderParagraph(paragraph, paragraphIndex, paragraphClassNames[paragraphIndex]))}{openNote && <span className="taylor-vocabulary-note" id={openNote.id} role="group" aria-label={`Vocabulary note for ${openNote.term.label}`} style={{ left: openNote.left, top: openNote.top }}>
+  return <div className={`inquire-publication-body${heading ? " has-vocabulary-heading" : ""}${className ? ` ${className}` : ""}`} onKeyDown={(event) => {
+    if (event.key === "Escape" && openNote) {
+      event.stopPropagation();
+      closeNote();
+    }
+  }}>
+    {heading && <header className="inquire-vocabulary-heading">
+      <h1>{renderParagraph(heading.title, "title")}</h1>
+      <p className="inquire-publication-byline">{heading.byline}{heading.sourceUrl && <> · <a href={heading.sourceUrl} target="_blank" rel="noreferrer">Original article ↗</a></>}</p>
+    </header>}
+    {leadParagraph && renderParagraph(leadParagraph, "lead", "inquire-publication-dek")}{paragraphs.map((paragraph, paragraphIndex) => renderParagraph(paragraph, paragraphIndex, paragraphClassNames[paragraphIndex]))}{openNote && <span className="taylor-vocabulary-note" id={openNote.id} role="group" aria-label={`Vocabulary note for ${openNote.term.label}`} ref={noteRef}>
     <span className="taylor-vocabulary-note-tape" aria-hidden="true" />
     <span className="taylor-vocabulary-note-heading"><strong>{openNote.term.label}</strong><span className="taylor-vocabulary-note-pos">{openNote.term.pos}</span>{openNote.term.ipa && <span>{openNote.term.ipa}</span>}</span>
-    <button type="button" className="taylor-vocabulary-note-close" aria-label={`Close definition for ${openNote.term.label}`} onClick={() => setOpenNote(null)}>×</button>
+    <button type="button" className="taylor-vocabulary-note-close" aria-label={`Close definition for ${openNote.term.label}`} onClick={closeNote}>×</button>
     {openNote.term.definition && <span className="taylor-vocabulary-note-definition">{openNote.term.definition}</span>}
     <span className="taylor-vocabulary-note-translation">{openNote.term.zh}</span>
     {openNote.term.example && <span className="taylor-vocabulary-note-example">

@@ -75,12 +75,12 @@ const terms: VocabularyNoteTerm[] = [
     example: { en: "Negotiators were called in to mediate between the two sides.", zh: "请来了谈判人员为双方调解。" }
   },
   {
-    key: "fit_the_bill", pattern: "fit the bill", label: "fit the bill", pos: "v. phr.", ipa: "",
+    key: "fit_the_bill", pattern: "fit the bill", label: "fit the bill", pos: "v. phr.", ipa: "/fɪt ðə bɪl/",
     definition: "To have the qualities that someone needs or has asked for.", zh: "满足要求，适合需要",
     example: { en: "We need a fast car, and this one fits the bill." }
   },
   {
-    key: "weigh_down", pattern: "weighed down", label: "weigh down", pos: "v. phr.", ipa: "",
+    key: "weigh_down", pattern: "weighed down", label: "weigh down", pos: "v. phr.", ipa: "/weɪ daʊn/",
     definition: "If something that you are wearing or carrying weighs you down, it stops you moving easily by making you heavier.",
     zh: "使疲惫不堪；使苦恼；使焦虑",
     example: { en: "To be weighed down with cares", zh: "被忧虑压得心情沉重" }
@@ -96,9 +96,9 @@ const terms: VocabularyNoteTerm[] = [
     example: { en: "The division between the prosperous west and the impoverished east remains.", zh: "富裕的西部和贫穷的东部之间的对立依然存在。" }
   },
   {
-    key: "run_on", pattern: "running on", label: "run on", pos: "v. phr.", ipa: "",
-    definition: "If a machine runs on a particular type or supply of power, it uses that power to work.", zh: "靠（某种动力）运转",
-    example: { en: "Some calculators run on solar power.", zh: "一些计算机利用太阳能来工作。" }
+    key: "run_on", pattern: "running on fumes", label: "run on fumes", pos: "idiom", ipa: "/rʌn ɑn fjumz/",
+    definition: "To keep going when almost all of your energy or resources are gone.", zh: "精疲力尽仍在勉力支撑",
+    example: { en: "After weeks of extra shifts, she was running on fumes.", zh: "连续加了几个星期的班，她已经精疲力尽，只能勉强撑下去。" }
   },
   {
     key: "persona", pattern: "persona", label: "persona", pos: "n.", ipa: "/pəˈsəʊnə/",
@@ -123,7 +123,7 @@ const terms: VocabularyNoteTerm[] = [
     example: { en: "It seems masochistic, somehow.", zh: "不知道为什么，这看上去像受虐狂的样子。" }
   },
   {
-    key: "break_away_from", pattern: "broken away from", label: "break away from", pos: "v. phr.", ipa: "",
+    key: "break_away_from", pattern: "broken away from", label: "break away from", pos: "v. phr.", ipa: "/breɪk əˈweɪ frəm/",
     definition: "If you break away from something or someone that restricts you or controls you, you succeed in freeing yourself from them.",
     zh: "摆脱束缚或控制",
     example: { en: "The company wants to break away from its downmarket image.", zh: "这个公司想摆脱它面向低消费阶层的形象。" }
