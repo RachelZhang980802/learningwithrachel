@@ -8,6 +8,7 @@
 .article-cloze-intro p { margin: 0 0 10px; }
 .article-cloze-bank { padding: 28px 0 32px; border-bottom: 1px solid #d4c9bb; }
 .article-cloze-bank h2 { margin: 0 0 17px; color: #8e4937; font: 700 12px Arial,sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+.article-cloze-bank h3 { margin: 18px 0 8px; color: #554c42; font: 600 14px Arial,sans-serif; }
 .article-cloze-bank > div { display: flex; flex-wrap: wrap; gap: 8px; }
 .article-cloze-bank span { padding: 7px 11px; border: 1px solid #d9c9b5; border-radius: 999px; background: #fffdf8; font: 15px/1.2 Georgia,serif; }
 .article-cloze-stage { padding: 40px 0 44px; border-bottom: 1px solid #d4c9bb; }
@@ -16,6 +17,13 @@
 .article-cloze-stage-heading h2 { margin: 0; color: #214940; font: 400 32px/1.2 Georgia,serif; }
 .article-cloze-stage-heading p { margin: 6px 0 0; color: #737770; font: 14px Arial,sans-serif; }
 .article-cloze-passage { margin: 0 0 0 75px; font: 21px/2.25 Georgia,serif; }
+.article-cloze-questions { list-style: decimal; padding-inline-start: 1.65em; line-height: 1.75; }
+.article-cloze-questions li + li { margin-top: 1.1em; }
+.article-cloze-questions li::marker { color: #8e4937; font: 600 .8em Arial,sans-serif; }
+.article-cloze-questions p { margin: 0; }
+.article-cloze-questions .article-cloze-number { display: none; }
+.article-cloze-questions .article-cloze-note { display: none; margin-top: .4em; color: #435a50; font: 15px/1.65 Arial,"PingFang SC",sans-serif; }
+.article-cloze-questions li:has(.article-cloze-reveal[aria-pressed="true"]) .article-cloze-note { display: block; }
 .article-cloze-blank { display: inline-flex; align-items: baseline; gap: 4px; white-space: nowrap; vertical-align: baseline; }
 .article-cloze-number { color: #a24c38; font: 700 10px Arial,sans-serif; }
 .article-cloze-reveal { display: inline-block; min-width: 145px; max-width: 100%; padding: 2px 6px 3px; border: 0; border-bottom: 2px solid #a24c38; border-radius: 0; background: transparent; color: #214940; font: 18px/1.25 Georgia,serif; text-align: center; white-space: nowrap; cursor: pointer; }

@@ -1,8 +1,11 @@
 export type ClozeGap = { root: string; answer: string };
-export type ClozeStage = { title: string; cue: string; parts: string[] };
-export type ClozeExercise = { title: string; sourceTitle: string; gaps: ClozeGap[]; stages: ClozeStage[] };
+type StageHeading = { title: string; cue: string };
+type ClozeQuestion = { before: string; after: string; note: string };
+export type ClozeStage = StageHeading & ({ parts: string[] } | { questions: ClozeQuestion[] });
+export type ClozeExercise = { title: string; sourceTitle: string; instructions?: string; gaps: ClozeGap[]; stages: ClozeStage[] };
 
-type Draft = { title: string; sourceTitle: string; stages: { title: string; cue: string; passage: string }[] };
+type DraftStage = StageHeading & ({ passage: string } | { questions: { prompt: string; note: string }[] });
+type Draft = { title: string; sourceTitle: string; instructions?: string; stages: DraftStage[] };
 
 // Each stage tests five distinct entries from the article's highlighted vocabulary.
 // The first part of a marker is the bank entry. The second part fits the sentence.
@@ -34,26 +37,111 @@ const draft: Record<string, Draft> = {
   },
   "03": {
     title: "What a roommate can teach", sourceTitle: "Roommates",
+    instructions: "Use each cue once. For the 12 word-family cues, change the part of speech. For the 8 verb cues, supply the whole phrase from the story in the form the sentence needs. Click a blank to check your answer and read a usage note.",
     stages: [
       {
-        title: "The grandson's first view",
-        cue: "What seemed ordinary to the boy?",
-        passage: "The narrator looks back on [[come late to:coming late to]] an understanding of his place in the cycle of life. It took him well into adulthood to get there. For years, his close [[in relation to:relationship]] with his grandfather shaped how he saw himself. In his grandfather's company, he still felt like a boy. Long after his old friends died, the grandfather kept [[insist on:insisting on]] cutting the grass himself, declining any help. The boy had never thought his grandfather's strength remarkable. He remembers [[take for granted:taking it for granted]] because he had come to expect it as a matter of course. His grandfather loved an argument and followed distant conflicts by [[turn up:turning up]] the volume on the television.",
+        title: "A grandfather who never slowed down",
+        cue: "Paragraphs 1–2",
+        questions: [
+          {
+            prompt: "Long after his friends had died, the grandfather still had the [[energetic:energy]] to mow the lawn on a hot summer afternoon.",
+            note: "第 1 段 · 形容词 energetic 变为名词 energy。have the energy to do something 表示有精力做某事。",
+          },
+          {
+            prompt: "The grandson often had to wrestle the mower away from the old man, who [[insist …:insisted on]] cutting the grass himself.",
+            note: "第 1 段 · insist on doing something 表示坚持要做某事。on 后接 cutting，himself 点明祖父坚持亲自割草。",
+          },
+          {
+            prompt: "His grandfather’s strength was something the boy [[take … for …:took for granted]]. He had never known him any other way.",
+            note: "第 1 段 · take something for granted 表示把某事视为理所当然。宾语 something 在前面，空里填过去式 took 和 for granted。",
+          },
+          {
+            prompt: "His grandfather was just as [[argue:argumentative]] at the synagogue as he was at the bakery, where he often shouted at his fellow workers.",
+            note: "第 2 段 · 动词 argue 变为形容词 argumentative，形容一个人爱争辩。as…as… 把祖父在两个地方的脾气联系起来。",
+          },
+          {
+            prompt: "Even a distant war held the old man’s attention. Whenever a war report came on TV, he [[turn …:turned up]] the volume.",
+            note: "第 2 段 · turn up the volume 表示把音量调大。讲过去的习惯用 turned up，宾语换成代词时说 turned it up。",
+          },
+        ],
       },
       {
-        title: "The voices of the night",
-        cue: "What changed in the narrator's understanding of his grandfather's dreams?",
-        passage: "Once he could read, the boy [[voluntarily:volunteered]] to teach his grandfather about things like electricity. At night, the boy heard sudden [[explode:explosions]] of anger. Still asleep, his grandfather would go from a murmur to a shout. The grandson looks back at what he had [[make of:made of]] those angry cries as a boy, when he was too young to understand them. The feelings behind them [[stretch back:stretched back]] some seventy years into his grandfather's past. When [[recall:recalling]] those sounds years later, he hears them again in his mind as the music of his childhood.",
+        title: "What the boy heard at bedtime",
+        cue: "Paragraphs 3–4",
+        questions: [
+          {
+            prompt: "The bedtime lessons were the boy’s own idea. He [[voluntary:voluntarily]] took on the job of explaining things like electricity to his grandfather.",
+            note: "第 3 段 · voluntary 是形容词。这里用副词 voluntarily 修饰 took on，说明孩子是主动当起老师的。",
+          },
+          {
+            prompt: "A soft whistle followed by a puff of breath was [[character:characteristic]] of the old man’s snoring. The boy knew the sound well.",
+            note: "第 4 段 · 名词 character 变为形容词 characteristic。be characteristic of 表示某种表现是……的典型特征。",
+          },
+          {
+            prompt: "Even in his sleep, the grandfather had an [[explode:explosive]] temper. The boy learned to swear in two languages just by sharing his room.",
+            note: "第 4 段 · 动词 explode 变为形容词 explosive。an explosive temper 是一点就着的脾气，祖父说梦话时也会突然发怒。",
+          },
+          {
+            prompt: "The boy heard the curses at bedtime, but the grudges behind them [[stretch …:stretched back]] some seventy years.",
+            note: "第 4 段 · stretch back 用来追溯时间。这里用过去式 stretched back。some seventy years 是“大约七十年”。",
+          },
+          {
+            prompt: "What once sounded like radio static took on an almost [[music:musical]] quality in the grandson’s memory.",
+            note: "第 4 段 · 名词 music 变为形容词 musical，修饰 quality。小时候像杂音的梦话，后来在孙子的记忆里竟有了乐感。",
+          },
+        ],
       },
       {
-        title: "Roommates again",
-        cue: "Why did the two end up together as adults?",
-        passage: "After [[inhabit:inhabiting]] the same community for more than half a century, the grandfather was a stranger there again. His old friends had died. He joined his grandson at university, where he could enjoy his grandson's [[companion:companionship]] despite a sixty-year age gap. When the narrator marked his books on the couch, the grandfather marked a newspaper in [[imitate:imitation]] of him. He was never [[convince:convinced]] that lying on a couch reading counted as work. When the narrator moved to Texas, his grandfather [[reluctant:reluctantly]] joined him there after hesitating over another move.",
+        title: "Roommates again in Ann Arbor",
+        cue: "Paragraphs 5–7",
+        questions: [
+          {
+            prompt: "When he left for college, the narrator [[switch …:switched to]] roommates his own age. He and his grandfather shared a home again when he was in graduate school.",
+            note: "第 5 段 · switch to 后接新选择。这里从与祖父同住改为和同龄人同住，叙事用过去式 switched。",
+          },
+          {
+            prompt: "The grandfather had been one of the neighborhood’s [[inhabit:inhabitants]] for more than fifty years. With his old friends gone, he felt like a stranger there again.",
+            note: "第 5 段 · 动词 inhabit 变为指人的名词 inhabitant。one of 后接复数 inhabitants，指街区的居民。",
+          },
+          {
+            prompt: "The two men got along easily despite the sixty years between them. In his grandson, the old man had found a [[congeniality:congenial]] companion.",
+            note: "第 5 段 · 名词 congeniality 变为形容词 congenial。a congenial companion 是相处起来舒服、合得来的伙伴。",
+          },
+          {
+            prompt: "The grandson meant to keep studying, but sometimes he [[doze …:dozed off]] on the couch with his book still open in his lap.",
+            note: "第 7 段 · doze off 指不知不觉睡着，强调从醒到睡的那一刻。书还摊在腿上，正是这个短语的线索。",
+          },
+          {
+            prompt: "The old man picked up a pencil to [[mockingly:mock]] his grandson’s study habits. He began marking his newspaper just as the student marked his books.",
+            note: "第 7 段 · 副词 mockingly 变为动词 mock。to mock 表示拿笔的目的。祖父模仿孙子画线，是在取笑他的学习方式。",
+          },
+        ],
       },
       {
-        title: "The roles reverse",
-        cue: "What does the grandfather do when the family needs help?",
-        passage: "After [[established:establishing]] himself in his career, the narrator expected to look after his grandfather. [[irony:Ironically]], he was the one who ended up needing help. By the time family life began to revolve around the hospital, his wife had already [[be stricken with:been stricken with]] a serious disease. He became so [[depression:depressed]] that he stopped seeing friends, lost interest in work and could barely get off the couch. His grandfather helped with the children and kept [[mow:mowing]] the lawn. The narrator eventually joined him in the work of daily life.",
+        title: "Who was looking after whom?",
+        cue: "Paragraphs 8–11",
+        questions: [
+          {
+            prompt: "His grandfather eventually joined the family in Houston despite his [[reluctant:reluctance]] to pack up and move yet again.",
+            note: "第 8 段 · 形容词 reluctant 变为名词 reluctance。despite his reluctance to move 表明他心里不愿搬，最后还是去了。",
+          },
+          {
+            prompt: "The family’s days began to revolve around the hospital after the narrator’s wife [[strike … with:was stricken with]] a serious neurological illness.",
+            note: "第 9 段 · be stricken with an illness 是描述突患重病的书面表达。妻子是患病的人，过去时用 was stricken with。",
+          },
+          {
+            prompt: "During his wife’s illness, the narrator withdrew from the people around him. He [[lose … with:lost touch with]] his friends and even his own children.",
+            note: "第 9 段 · lose touch with someone 表示逐渐失去联系。即使是家人，也可能在情感上疏远。过去式是 lost。",
+          },
+          {
+            prompt: "For about two years the grandson felt deeply [[depression:depressed]]. Eventually he began to join his grandfather in the everyday work of caring for the family.",
+            note: "第 9–10 段 · 名词 depression 变为形容词 depressed，放在 felt 后描述孙子的感受。depressing 则形容令人消沉的事物。",
+          },
+          {
+            prompt: "There was something [[irony:ironic]] about the way their roles turned out. The grandson had planned to care for his aging grandfather, yet it was the old man who kept the household going.",
+            note: "第 9–11 段 · 名词 irony 变为形容词 ironic，放在 something 后面。原先打算照顾别人的人最后需要帮助，这种反差就是文中的 irony。",
+          },
+        ],
       },
     ],
   },
@@ -235,20 +323,32 @@ const draft: Record<string, Draft> = {
 };
 
 const marker = /\[\[([^:\]]+):([^\]]+)\]\]/g;
+
+function splitAtGaps(text: string, gaps: ClozeGap[]) {
+  const parts: string[] = [];
+  let cursor = 0;
+  for (const match of text.matchAll(marker)) {
+    parts.push(text.slice(cursor, match.index));
+    gaps.push({ root: match[1], answer: match[2] });
+    cursor = match.index + match[0].length;
+  }
+  parts.push(text.slice(cursor));
+  return parts;
+}
+
 export const articleClozeExercises: Record<string, ClozeExercise> = Object.fromEntries(
   Object.entries(draft).map(([articleId, item]) => {
     const gaps: ClozeGap[] = [];
-    const stages: ClozeStage[] = item.stages.map(({ title, cue, passage }) => {
-      const parts: string[] = [];
-      let cursor = 0;
-      for (const match of passage.matchAll(marker)) {
-        parts.push(passage.slice(cursor, match.index));
-        gaps.push({ root: match[1], answer: match[2] });
-        cursor = match.index + match[0].length;
-      }
-      parts.push(passage.slice(cursor));
-      return { title, cue, parts };
+    const stages: ClozeStage[] = item.stages.map(stage => {
+      const { title, cue } = stage;
+      if ("passage" in stage) return { title, cue, parts: splitAtGaps(stage.passage, gaps) };
+      const questions = stage.questions.map(({ prompt, note }) => {
+        const parts = splitAtGaps(prompt, gaps);
+        if (parts.length !== 2) throw new Error(`Expected one vocabulary gap in: ${prompt}`);
+        return { before: parts[0], after: parts[1], note };
+      });
+      return { title, cue, questions };
     });
-    return [articleId, { title: item.title, sourceTitle: item.sourceTitle, gaps, stages }];
+    return [articleId, { title: item.title, sourceTitle: item.sourceTitle, instructions: item.instructions, gaps, stages }];
   }),
 );
