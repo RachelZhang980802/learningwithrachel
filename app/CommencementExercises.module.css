@@ -12,6 +12,12 @@
 .question { margin-top: 38px; }
 .question h3 { margin: 0 0 22px; font: 700 1em/1.65 Georgia, "Songti SC", serif; }
 .question p { margin: 0 0 14px; }
+.quoteImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 24px;
+}
 .options { margin: 22px 0 0; padding-left: 1.6em; list-style-type: upper-alpha; }
 .options li { padding-left: .1em; margin: 4px 0; }
 .optionMeaning { display: none; margin-left: .35em; color: #8d4735; font-size: .88em; }

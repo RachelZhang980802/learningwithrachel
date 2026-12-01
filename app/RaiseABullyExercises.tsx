@@ -28,6 +28,16 @@ export function RaiseABullyExercises() {
       <h3 id="raise-a-bully-translation-title">3. Translate into English</h3>
       <p lang="zh-CN">没有同理心，我们就不会有凝聚力强的社会，不会有信任，也就没有理由不去杀人、欺骗、偷窃或撒谎。往好里说，我们只会出于自身利益行事；往坏里说，我们会变成一群反社会者。</p>
       <AnswerBlank variant="translation" label="第 3 题参考译文" answer="Without empathy, we would have no cohesive society, no trust and no reason not to murder, cheat, steal or lie. At best, we would act only out of self-interest; at worst, we would be a collection of sociopaths." />
+      <img
+        className={styles.quoteImage}
+        src="/inquire-assets/fitzgerald-empathy-quote.png"
+        width={1024}
+        height={538}
+        loading="lazy"
+        decoding="async"
+        lang="en"
+        alt="F. Scott Fitzgerald wrote, “Whenever you feel like criticizing any one… just remember that all the people in this world haven't had the advantages that you've had.”"
+      />
     </section>
   </section>;
 }
