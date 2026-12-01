@@ -51,6 +51,7 @@ import { januaryMoreArticles, type JanuaryMoreArticle } from "./january-more-art
 import { februaryMarchMoreArticles } from "./february-march-more-articles";
 import { aprilSeptemberMoreArticles } from "./april-september-more-articles";
 import { octoberNovemberMoreArticles } from "./october-november-more-articles";
+import { novemberNewHandouts } from "./november-new-handouts";
 import { articleStudioConfigs } from "./article04StudioConfig";
 import { article05StudioConfig } from "./article05StudioConfig";
 import { articleStudioConfigs0610 } from "./article06to10StudioConfig";
@@ -791,7 +792,7 @@ const inquirySets: InquiryPrompt[][] = [
   ],
 ];
 
-const allMoreArticles: readonly JanuaryMoreArticle[] = [...januaryMoreArticles, ...februaryMarchMoreArticles, ...aprilSeptemberMoreArticles, ...octoberNovemberMoreArticles];
+const allMoreArticles: readonly JanuaryMoreArticle[] = [...januaryMoreArticles, ...februaryMarchMoreArticles, ...aprilSeptemberMoreArticles, ...octoberNovemberMoreArticles, ...novemberNewHandouts];
 const moreReadingTopics: MoreReadingTopic[] = allMoreArticles.map((article) => ({
   key: article.key,
   date: article.date,
@@ -1288,6 +1289,12 @@ const januaryVocabularyZhByArticle: Record<string, Record<string, string>> = {
 };
 
 const januaryOptionMeanings: Record<string, readonly string[]> = {
+  nov1120: ["称重量", "权衡；考虑", "使心情沉重", "对……不利"],
+  nov1123: ["叙述；描述", "考虑到", "银行账户", "由于"],
+  nov1124: ["照射；照到", "突然发生；袭来", "使想到；给人以印象", "弹奏（和弦）"],
+  nov1125: ["引发（讨论）", "迸出火花；燃起", "引发（火灾）", "激发（想象力）"],
+  nov1126: ["循环；流动", "传阅；分发", "在人群中走动", "流通"],
+  nov1127: ["突然晕倒", "（价格）暴跌", "倒塌", "垮台；崩溃"],
   jan0104: ["密谋；阴谋", "一小块土地", "小说情节", "菜地；地块"],
   jan0106: ["刮去鳞片", "给牙齿洁治", "攀登；爬上", "扩大（生产规模）"],
   jan0107: ["病情危重的", "至关重要的", "批判性的；分析性的", "批评；指责"],
