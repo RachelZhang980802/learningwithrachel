@@ -1,0 +1,119 @@
+{
+  "title": "A.I. Is Coming for the Past, Too",
+  "byline": "By Jacob N. Shapiro and Chris Mattmann, The New York Times, Published Jan. 28, 2024",
+  "body": [
+    "We don't have to imagine a world where deepfakes can so believably imitate the voices of politicians that they can be used to gin up scandals that could sway elections. It's already here. Fortunately, there are numerous reasons for optimism about society's ability to identify fake media and maintain a shared understanding of current events.",
+    "While we have reason to believe the future may be safe, we worry that the past is not.",
+    "History can be a powerful tool for manipulation and malfeasance. The same generative A.I. that can fake current events can also fake past ones. While new content may be secured through built-in systems, there is a world of content out there that has not been watermarked, which is done by adding imperceptible information to a digital file so that its provenance can be traced. Once watermarking at creation becomes widespread and people adapt to distrust content that is not watermarked, then everything produced before that point in time can be much more easily called into question.",
+    "And this will create a treasure trove of opportunities for backstopping false claims with generated documents. There are many examples of how economic and political powers manipulated the historical record to their own ends.",
+    "False documents are a key part of many efforts to rewrite the historical record. The infamous Protocols of the Elders of Zion, first published in a Russian newspaper in 1903, purported to be meeting minutes from a Jewish conspiracy to control the world.",
+    "As it becomes easier to generate historical disinformation and as the sheer volume of digital fakes explodes, the opportunity will become available to reshape history or at least to call our current understanding of it into question.",
+    "The prospects of political actors using generative A.I. to effectively reshape history — not to mention fraudsters creating spurious legal documents and transaction records — are frightening. Fortunately, a path forward has been laid by the same companies that created the risk.",
+    "Such work faces some barriers. Google's digital libraries' effort to scan millions of the world's library books and make them readily accessible online ran into intellectual property limits, rendering the historical archive unworkable for its intended purpose of making these texts searchable by anyone with an internet connection.",
+    "Given this freighted history, including Google's failed investment in its digital libraries project, who will step up and pay for a similar massive effort that would create immutable versions of historical data?",
+    "Preserving the past will also mean preserving the training data, the associated tools that operate on it and even the environment that the tools were run in. Vint Cerf, an early internet pioneer, has called this type of record \"digital vellum,\" and we need it to secure the information environment.",
+    "Such a vellum will be a powerful tool. It can help companies to build better models by enabling them to analyze what data to include to get the best content and help regulators to audit bias and harmful content in the models. Tech giants are already conducting similar efforts to record the new content their models are creating — in part because they need to train their models on human-generated text.",
+    "The time has come to extend this effort back in time as well, before our politics, too, become severely distorted by generated history."
+  ],
+  "paragraphTranslations": [
+    "我们无需想象一个深度伪造技术可以逼真地模仿政客声音的世界，以至于这些技术可以被用来制造可能影响选举的丑闻。这已经发生了。幸运的是，有很多理由让我们对社会识别伪造媒体的能力以及保持对当下事件有所共识的前景感到乐观。",
+    "虽然我们有理由相信未来可能是安全的，但我们担心过去可能不是。",
+    "历史可以成为操纵和不法行为的强大工具。可以伪造当前事件的生成式人工智能同样也可以伪造过去的事件。虽然新内容可以通过内置系统来进行保护，但存在大量未经水印处理的内容，通过向数字文件添加微不可见的信息以追踪其来源。一旦水印在创建时变得普遍，并且人们适应了不信任未经水印处理的内容，那么在那个时间点之前产生的所有内容都将更容易受到质疑。",
+    "这将为用生成的文件支持虚假主张创造出丰富的机会。有许多例子说明经济和政治力量是如何操纵历史记录以实现自己的目的。",
+    "虚假文件是重写历史记录的关键部分。臭名昭著的《锡安长老议定书》，1903 年首次在俄罗斯一家报纸上发表，声称是一个犹太阴谋控制世界的会议记录。",
+    "随着生成虚假信息变得更加简单以及数字伪造品的数量激增，重塑历史或至少质疑我们当前对历史的理解的机会将变得可行。",
+    "政治行为者使用生成式人工智能有效地重塑历史的可能性 —— 更不用说欺诈者创造虚假的法律文件和交易记录 —— 是令人恐惧的。幸运的是，同样是创造风险的公司们已经为此铺平了一条道路。",
+    "这项工作面临一些障碍。谷歌数字图书馆计划扫描世界上数百万图书，并使它们在网上易于访问，却遭遇了知识产权限制，使得这个历史档案对于其旨在使这些文本能够被任何有互联网连接的人搜索的目的变得不切实际。",
+    "在这个沉重的历史背景之下，包括谷歌在数字图书馆项目上的失败投资，谁将会挺身而出并付出类似的大规模工作，来创建历史数据的不可变版本呢？",
+    "保留过去还意味着保留训练数据、对其进行操作的相关工具甚至是工具运行的环境。早期互联网先驱文特 · 瑟夫称这种记录为 “ 数字羊皮纸 ”，我们需要它来保护信息环境。",
+    "这样的羊皮纸将是一个强大的工具。它可以帮助公司构建更好的数据模型，因为这种工具可以使模型分析什么样的原始数据是真实可信的，从而用来创作出更好的内容，并帮助监管机构审核模型中的偏见和有害内容。科技巨头已经在进行类似的工作，记录其模型正在创建的新内容，部分原因是因为它们需要通过人类生成的文本来训练其模型。",
+    "是时候将这一努力延展到过去了，在我们的政治也受到生成历史的严重扭曲之前。"
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n\n\n______: to influence someone so that they change their opinion\n______: included as part of sth and not separate from it\n\n\n\n\n2. 一词多义\n\n\nWhich of the following underlined word is closest in meaning to the one in the sentence \"The\ninfamous Protocols of the Elders of Zion purported to be meeting minutes from a Jewish conspiracy\nto control the world.\"? ____\n\n\nA. You only need a minute amount.\nB. He explained the plan in minute detail.\nC. We read through the minutes of the last meeting.\nD. The train arrived at 9.05 to the minute.\n\n\n\n\n3. 翻译：根据给定中文回译英文\n\n\n随着生成虚假信息变得更加简单以及数字伪造品的数量激增，重塑历史或至少质疑我们当前对历\n史的理解的机会将变得可行。\n\n\n_____________________________________________________________________________________\n_________________________________________________________________",
+  "answers": "1. sway; built-in\n2. C\n3. As it becomes easier to generate historical disinformation and as the sheer volume of digital fakes\nexplodes, the opportunity will become available to reshape history or at least to call our current\nunderstanding of it into question.",
+  "vocabulary": [
+    {
+      "term": "gin up",
+      "text": "gin up 激发，激起\n○ generate or increase something\n○ e.g. gin up support for the President's policy 动员对总\n统政策的支持"
+    },
+    {
+      "term": "sway",
+      "text": "sway /sweɪ/ v. 影响（某人），使改变看法\n○ to influence someone so that they change their opinion\n○ e.g. Don't allow yourself to be swayed by his promises.\n你可不要听了他的许诺就改变主意呀。"
+    },
+    {
+      "term": "malfeasance",
+      "text": "malfeasance /mæl'fiːz(ə)ns/ n. （尤指公职人员）违法行为，\n渎职\n○ wrongdoing, especially by a public official"
+    },
+    {
+      "term": "built-in",
+      "text": "built-in /ˈbɪltˈɪn/ adj. 嵌入式的，内置的\n○ included as part of sth and not separate from it\n○ e.g. built-in cupboards 壁橱"
+    },
+    {
+      "term": "imperceptible",
+      "text": "imperceptible /ɪmpə'septɪb(ə)l/ adj. （小得）无法察觉的，\n感觉不到的\n○ very small and therefore unable to be seen or felt\n○ e.g. imperceptible changes in temperature 难以觉察的\n气温变化"
+    },
+    {
+      "term": "provenance",
+      "text": "provenance /'prɒv(ə)nəns/ n. 发源地，起源，出处\n○ the place that sth. originally came from\n○ e.g. All the furniture is of English provenance. 所有这\n些家具都是英国货。\n○ 【 SYN 】 origin\ncall sth. into question (called into question) 使（对某事）\n产生疑问\n○ to make people uncertain about whether something is\nright, good, or true\n○ e.g. I feel that my competence is being called into\nquestion here. 我觉得我的能力此刻受到了怀疑。"
+    },
+    {
+      "term": "backstop (backstopping)",
+      "text": "backstop (backstopping) /'bækstɒp/ v. 支持，加强\n○ support or reinforce\n○ e.g. They also made sure there was an expert nearby to\noffer pointers and to backstop against catastrophe. 他们还\n确保附近有专家提供指导并支持防止灾难发生。\n以实现 ··· 目\nto/for xx ends (to their own ends) 用于 ··· 目的，\n标\n○ to use something for one's own benefit or purpose\n○ e.g. 40% of all research is undertaken for military ends.\n正在进行的所有研究项目中， 40% 用于军事目的。"
+    },
+    {
+      "term": "purport (purported)",
+      "text": "purport (purported) /pə'pɔːt/ v. 声称是 … ，据称是 … ，\n像是 …\n○ to claim to be or do something, even if this is not true\n○ e.g. The document is purported to be 300 years old. 这\n份文献据称已有 300 年历史。"
+    },
+    {
+      "term": "minute (minutes)",
+      "text": "minute (minutes) /'mɪnɪt/ n. 会议记录，会议纪要\n○ a summary or record of what is said or decided at a\nformal meeting\n○ e.g. Who is going to take the minutes? 谁来做会议记\n录？"
+    },
+    {
+      "term": "sheer",
+      "text": "sheer /ʃɪə/ adj. 用来强调事物的大小、程度或数量\n○ used to emphasize the size, degree or amount of sth.\n○ e.g. We were impressed by the sheer size of the\ncathedral. 大教堂的宏大规模给我们留下了深刻的印象。"
+    },
+    {
+      "term": "fraudster (fraudsters)",
+      "text": "fraudster (fraudsters) /ˈfrɔːdstə/ n. 诈骗犯\n○ someone who has committed a fraud"
+    },
+    {
+      "term": "spurious",
+      "text": "spurious /'spjʊərɪəs/ adj. 虚假的，不诚实的\n○ insincere\n○ e.g. spurious sympathy 假同情"
+    },
+    {
+      "term": "render (rendering)",
+      "text": "render (rendering) /'rendə/ v. 使成为，使变得，使处于（某\n种状态）\n○ to cause someone or something to be in a particular\ncondition\n○ e.g. He was rendered almost speechless by the news. 听\n到这个消息他几乎说不出话来。"
+    },
+    {
+      "term": "freighted",
+      "text": "freighted /freɪtɪd/ adj. 装满 ··· 的，负担 ··· 的\n○ be laden or burdened with sth.\n○ e.g. What begins as an enchanted adventure of youth\nbecomes freighted with trauma and loss. 这是一个以少年\n迷人的冒险为开端，随后载满煎熬与失落的旅程。"
+    },
+    {
+      "term": "immutable",
+      "text": "immutable /ɪ'mjuːtəb(ə)l/ adj. 永恒的，不能改变的\n○ never changing or impossible to change\n○ e.g. This decision should not be seen as immutable. 不\n该把这个决定看成是不可改变的。"
+    },
+    {
+      "term": "vellum",
+      "text": "vellum /'veləm/ n. 羊皮纸，犊皮纸（用作书皮或用于书写）\n○ a material used for covering books or writing on, made\nfrom the skin of young cows, sheep, or goats\n○ e.g. medieval maps inscribed on vellum\n绘于羊皮纸上的中世纪地图"
+    },
+    {
+      "term": "distorted",
+      "text": "distorted /dis'tɔ:tid/ adj. 扭曲的，变形的\n○ changed from the usual, original, natural or intended\nform\n○ e.g. His face was distorted in anger. 他脸都气歪了。"
+    }
+  ],
+  "exerciseFocus": {
+    "stem": "minutes",
+    "options": [
+      "minute",
+      "minute",
+      "minutes",
+      "minute"
+    ]
+  },
+  "optionMeanings": [
+    "极小的、微量的",
+    "细微的；详尽的",
+    "会议纪要",
+    "分秒不差"
+  ]
+}

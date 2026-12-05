@@ -1,0 +1,546 @@
+{
+  "title": "America’s banks have too much cash",
+  "byline": "来源：The Economist · Author/publication date not stated in handout.",
+  "body": [
+    "Abundant liquidity is meant to help markets. It might soon cause trouble.",
+    "When bond markets seized up in the spring of 2020 the problem was a shortage of cash. A global dash for dollars caused bond yields, which move inversely to prices, to spike. It sent the greenback soaring in currency markets. And it caused trading in Treasuries, usually the world’s most liquid market, almost to dry up. Today the opposite problem looms: a surfeit of money. It stems from the Federal Reserve’s response to last year’s crisis. The central bank calmed markets by buying vast quantities of bonds with newly created cash, and has continued its purchases, at a current pace of at least $120bn a month. The abundance of dollars is causing headaches for banks and investors.",
+    "A central bank buying a bond for cash sounds like a simple swap of asset for asset. In fact it often swells the banking system. When the Fed buys assets in the secondary market, say from a pension fund, it cannot pay the fund with the electronic money it creates, because only banks can hold these so-called \"reserves\". Instead, the fund gets a newly created deposit at its bank, and the bank gets the newly created reserve at the Fed. The bank ends up bigger, with a new liability and a new asset. The same thing also happens when a bank buys freshly issued debt at a Treasury auction, then sells it to the Fed. When the government spends the funds it has raised, such as by sending cheques to households or paying its staff, the banking system grows.",
+    "With both mechanisms at work in the pandemic, the Fed’s assets and deposits at banks have shot up in tandem (see chart). The balance-sheet of JPMorgan Chase, America’s biggest bank, grew from $2.7trn to $3.4trn in 2020 as deposits rose by 35%.",
+    "Cash will keep pouring in. Since last spring the Treasury has issued more debt than it has needed to fund its enormous emergency stimulus in 2020. As a result the \"Treasury general account\" (TGA)— the government’s current (or checking) account at the Fed—grew from about $350bn in early 2020 to about $1.3trn on March 11th. But much of this money will soon be spent on President Biden’s new stimulus programme, which includes cheques of $1,400 to most Americans. The Treasury has signalled that the TGA balance will fall to $500bn by the end of June. And current law, passed the last time America’s debt ceiling was lifted, requires the balance to fall to about $120bn by August. Any rundown in the account means still more deposits and reserves for banks, in addition to those infused by the Fed.",
+    "The abundance of cash has two main effects. The first is that it has caused interest rates in the federal-funds market, in which banks lend reserves to one another overnight, to drift down. The Fed aims to keep the federal-funds rate between zero and 0.25%, but it has been falling within the band, and is now about 0.07%. As banks have abundant reserves, the federal-funds rate is economically insignificant. But rates in secured lending or \"repo\" markets, which matter much more to the real economy, have been approaching negative territory too. The benchmark secured-financing rate is just 0.01%. One-month Treasury bills yield only 0.03%.",
+    "The second effect is that banks are left with a lower ratio of equity capital to assets, making it harder to comply with minimum capital requirements set by regulators. One rule is the \"supplementary leverage ratio\" (SLR), which requires big banks to fund themselves with equity worth at least 5% of their total assets. In March 2020 regulators exempted both cash reserves and Treasuries from the SLR, recognising that the Fed’s emergency actions, by expanding bank assets, had made it bind more tightly. The exemption, however, expires at the end of March.",
+    "Left unchecked, both factors could cause markets to behave strangely. If short-term interest rates go negative, then supposedly safe money-market funds might be forced to \"break the buck\", returning to investors less than was put in. Facing a change to the SLR, banks might turn away new deposits—a strategy JPMorgan floated in January. (The alternative, raising expensive capital to fund holdings of low-yielding cash, is unattractive.) The biggest worry concerns Treasury markets. An easy way for a bank to shrink its balance-sheet quickly is by selling assets to investors. Were a big bank or two to approach regulatory capital limits and start shunning Treasuries, the market could go into a tailspin. An early sign of this may have been in late February, when, amid a global bond-market sell-off, an auction of seven-year Treasuries suffered record low demand.",
+    "What to do? To fight the downward drift in interest rates, the Fed could marginally raise the rate it pays on reserves, currently 0.1%, though it declined to do so after its monetary-policy meeting on March 17th. Regulators might soon extend the exemption of reserves from the SLR (Jerome Powell, the Fed’s chairman, hinted that an announcement regarding the rule was imminent). Extending the exemption, however, would be controversial. On February 26th Elizabeth Warren and Sherrod Brown, two Democratic senators, wrote to regulators urging them to restore the SLR \"as quickly as possible\", fearing that the pandemic was being used as an excuse to weaken reforms made after the global financial crisis.",
+    "In any case, renewing the SLR exemption will not solve the problem, argues Zoltan Pozsar of Credit Suisse, a bank. A more binding constraint might be the extra capital requirements that so-called \"globally systemically important\" banks incur as they grow. By the end of 2020 JPMorgan was on the cusp of seeing its SLR surcharge rise from 4% to 4.5% of risk-weighted assets, creating another regulatory cliff-edge. Other big banks face constraints, too: Wells Fargo, America’s third-largest bank, has had its total assets capped since 2018 as punishment for a mis-selling scandal.",
+    "The inadequacy of the slr exemption may explain why the Fed has expanded another of its programmes. The \"overnight reverse-repo facility\" allows investors to park cash overnight at the central bank in exchange for Treasuries. At its meeting the Fed lifted the maximum exchange with each counterparty from $30bn to $80bn. If investors park more money at the central bank directly, then banks’ balance-sheets should shrink. The facility is barely being used but the Fed, says Mr Pozsar, is \"foaming the runway\".",
+    "The usual worry about letting investors have direct access to a central bank’s balance-sheet is that it disintermediates the banks, and, by providing a new haven for cash, makes bank runs easier. Today, though, draining banks of liquidity might be precisely what is needed for financial stability—the latest example of the mind-bending monetary economics brought about by the pandemic."
+  ],
+  "paragraphTranslations": [
+    "充裕的流动性本应帮助市场，却可能很快带来麻烦。",
+    "2020年春季当债券市场陷入困境时，问题在于现金短缺。全球对美元的抢购行为导致与价格呈反向关系的债券收益率飙升，进而使美元在货币市场上价格飞涨。这导致通常全球流动性最强的美国国债交易几乎停止。如今，相反的问题出现了：资金过剩。这源于美联储对去年危机的应对措施。该中央银行通过用新创造的现金购买大量债券来稳定市场，并以每月至少1200亿美元的速度持续进行购买。美元的过剩给银行和投资者带来了困扰。",
+    "央行以现金购买债券，听起来只是资产换资产，实际上却常使银行体系的资产负债表扩张。美联储在二级市场购买资产，例如向养老基金买入债券时，不能把它创造的电子货币直接付给基金，因为只有银行能够持有这种所谓的“准备金”。基金在自己的银行得到一笔新存款，银行则在美联储得到一笔新准备金。这样，银行新增一项负债和一项资产，规模随之扩大。银行在财政部拍卖中买入新发行国债、再卖给美联储时，也会发生同样的事。当政府花掉筹来的钱，例如给家庭发支票或给雇员发薪，银行体系就会扩张。",
+    "疫情期间，这两种机制同时起作用，美联储持有的资产和商业银行吸收的存款同步激增（见图表）。美国最大银行摩根大通的资产负债表规模，在2020年从2.7万亿美元升至3.4万亿美元，存款增长35%。",
+    "现金还会继续涌入。自去年春季起，财政部发行的债务超过了2020年庞大紧急刺激计划的融资需要。因此，“财政部一般账户”（TGA），即政府在美联储的活期或支票账户，从2020年初约3500亿美元，增至3月11日约1.3万亿美元。其中大部分很快将用于拜登总统的新刺激计划，包括给大多数美国人每人1400美元的支票。财政部表示，TGA余额将在6月底降至5000亿美元。上次提高美国债务上限时通过的现行法律，还要求8月时将余额降至约1200亿美元。账户余额每减少一笔，银行就会在美联储注入的资金之外，再增加存款和准备金。",
+    "现金充裕主要产生两种影响。首先，银行彼此隔夜拆借准备金的联邦基金市场，利率逐渐下行。美联储力图把联邦基金利率维持在0至0.25%，但它在区间内不断下降，如今约为0.07%。银行准备金充足，因此该利率在经济上的意义不大。然而，对实体经济更重要的抵押融资即“回购”市场，利率也已逼近负值。基准担保融资利率仅0.01%，一个月期国库券收益率仅0.03%。",
+    "第二个影响是，银行所持有的权益资本与资产的比例较低，因此难以满足监管机构设定的最低资本要求。其中一项规定是“补充杠杆比率”（SLR），要求大型银行以至少占其总资产的5%的权益资金作为资本来源。2020年3月，监管机构将现金储备和美国国债也从SLR限制中排除，因为认识到美联储的紧急措施通过扩大银行资产规模，使得这一限制变得更加严格。不过，这一豁免规定将在3月底到期。",
+    "如果不加约束，这两个因素都可能使市场出现异常。短期利率若转负，本应安全的货币市场基金可能被迫“跌破面值”，投资者拿回的钱少于投入。面对SLR变化，银行可能拒收新存款，这是摩根大通1月提出过的策略。另一种办法是筹集昂贵资本来支持持有低收益现金，也没有吸引力。最大的担忧在于美国国债市场。银行快速缩表的简单办法，是向投资者出售资产。如果一两家大银行逼近监管资本限制，开始回避国债，市场就可能失控。2月下旬，全球债券遭到抛售，七年期美国国债拍卖需求创历史新低，或许就是早期迹象。",
+    "怎么办？为抵御利率下行，美联储可以略微提高准备金付息利率，目前该利率为0.1%；但它在3月17日的货币政策会议后没有这样做。监管机构可能很快延长准备金不计入SLR的豁免，美联储主席杰罗姆·鲍威尔暗示，相关公告即将发布。不过，延长豁免会引发争议。2月26日，民主党参议员伊丽莎白·沃伦和谢罗德·布朗致信监管机构，敦促“尽快”恢复SLR要求，担心疫情被用作削弱全球金融危机后改革的借口。",
+    "瑞士信贷的佐尔坦·波兹萨尔认为，无论如何，续延SLR豁免都无法解决问题。更强的约束，可能来自所谓“全球系统重要性银行”随着规模增大而承担的额外资本要求。到2020年底，摩根大通眼看其资本附加要求——讲义原文写作SLR surcharge——就要从风险加权资产的4%升至4.5%，又形成一道监管临界线。其他大银行也受限制：美国第三大银行富国银行，自2018年起就因误导销售丑闻受到总资产规模上限约束。",
+    "SLR豁免效果有限，或许解释了美联储为何扩大另一项计划。“隔夜逆回购工具”允许投资者把现金隔夜存入央行，以国债作交换。美联储在会上把每个交易对手的最高额度从300亿美元升至800亿美元。投资者若直接把更多资金放到央行，商业银行的资产负债表便应缩小。该工具几乎还没被使用，但波兹萨尔说，美联储是在“给跑道铺泡沫”，即提前为可能的紧急情况做好缓冲。",
+    "通常，让投资者直接接触央行资产负债表的担忧在于，这会绕过银行的中介作用，并给现金提供新的避风港，使银行挤兑更容易发生。如今，从银行抽走流动性，却可能恰恰是维护金融稳定所需要的。这再次体现了疫情带来的、令人费解的货币经济现象。"
+  ],
+  "vocabulary": [
+    {
+      "term": "abundant",
+      "text": "abundant /əˈbʌndənt/ · 大量的；丰盛的；充裕的\n○ existing in large quantities; more than enough\n○ e.g. We have abundant evidence to prove his guilt. 我们有充分的证据证明他有罪。",
+      "meaning": "大量的；丰盛的；充裕的",
+      "forms": [
+        "abundant"
+      ]
+    },
+    {
+      "term": "liquidity",
+      "text": "liquidity /lɪˈkwɪdəti/ · 流动性\n○ the state of owning things of value that can easily be exchanged for cash\n○ e.g. Financial institutions must maintain sufficient liquidity to meet the demands of depositors. 金融机构必须保持足够的流动性，以满足存款人的需求。",
+      "meaning": "流动性",
+      "forms": [
+        "liquidity"
+      ]
+    },
+    {
+      "term": "seize up",
+      "text": "seize up · （机器部件）停止运转\n○ If a machine seizes up, it no longer works because the parts are stuck and cannot move.\n○ e.g. The engine suddenly seized up. 引擎突然发生故障。",
+      "meaning": "（机器部件）停止运转",
+      "forms": [
+        "seized up"
+      ]
+    },
+    {
+      "term": "dash",
+      "text": "dash /dæʃ/ · 猛冲；突进；急奔 v. 急奔，急驰\n○ an act of going somewhere suddenly and/or quickly\n○ e.g. When the doors opened, there was a mad dash for seats. 门一开，人们便疯狂地朝座位奔去。\n○ to go somewhere very quickly\n○ e.g. He dashed along the platform and jumped on the train. 他沿站台猛跑，纵身跳上火车。",
+      "meaning": "猛冲；突进；急奔 v. 急奔，急驰",
+      "forms": [
+        "dash"
+      ]
+    },
+    {
+      "term": "yield",
+      "text": "yield /jiːld/ · （债券）收益率\n○ to produce or provide something, for example a profit, result or crop\n○ e.g. These trees no longer yield fruit. 这些树不再结果实。\n○ the total amount of crops, profits, etc. that are produced\n○ e.g. This will give a yield of 10% on your investment. 这会给你的投资带来 10% 的利润。",
+      "meaning": "（债券）收益率",
+      "forms": [
+        "yield",
+        "yields",
+        "yielding"
+      ]
+    },
+    {
+      "term": "spike",
+      "text": "spike /spaɪk/ · 猛增；急升 v. 迅速升值；急剧增值\n○ [countable, usually singular] a sudden large increase in something\n○ e.g. a spike in oil prices 油价的急剧上涨\n○ to rise quickly and reach a high value\n○ e.g. The US dollar spiked to a three-month high. 美元猛然升值到三个月来的最高价。",
+      "meaning": "猛增；急升 v. 迅速升值；急剧增值",
+      "forms": [
+        "spike"
+      ]
+    },
+    {
+      "term": "soar",
+      "text": "soar /sɔː(r)/ · 急升；猛增\n○ If the value, amount or level of sth. soars, it rises very quickly.\n○ e.g. Unemployment has soared to 18%. 失业率猛升到了 18%。",
+      "meaning": "急升；猛增",
+      "forms": [
+        "soaring"
+      ]
+    },
+    {
+      "term": "opposite",
+      "text": "opposite /ˈɑːpəzɪt/ · 相反的；迥然不同的\n○ as different as possible from something\n○ e.g. I watched them leave and then drove off in the opposite direction. 我目送他们离开，然后开车向相反方向驶去。",
+      "meaning": "相反的；迥然不同的",
+      "forms": [
+        "opposite"
+      ]
+    },
+    {
+      "term": "loom",
+      "text": "loom /luːm/ · （问题）逼近，隐现\n○ to appear as a large shape that is not clear, especially in a frightening way\n○ e.g. A dark shape loomed up ahead of us. 一个黑糊糊的影子隐隐出现在我们的面前。",
+      "meaning": "（问题）逼近，隐现",
+      "forms": [
+        "looms"
+      ]
+    },
+    {
+      "term": "surfeit",
+      "text": "surfeit /ˈsɜːrfɪt/ · 过量\n○ an amount that is too large\n○ e.g. Indigestion can be brought on by a surfeit of rich food. 过量的丰富食物会引起消化不良。",
+      "meaning": "过量",
+      "forms": [
+        "surfeit"
+      ]
+    },
+    {
+      "term": "stem from",
+      "text": "stem from · 起源于；根源是\n○ to be the result of something\n○ e.g. Most people's insecurities stem from something that happened in their childhood. 大多数人的不安全感源于童年时期发生的事情。",
+      "meaning": "起源于；根源是",
+      "forms": [
+        "stems from"
+      ]
+    },
+    {
+      "term": "swap",
+      "text": "swap /swɑːp/ · 交换\n○ to give something to somebody and receive something in exchange\n○ e.g. I swapped my red scarf for her blue one. 我用我的红围巾换了她的蓝围巾。",
+      "meaning": "交换",
+      "forms": [
+        "swap"
+      ]
+    },
+    {
+      "term": "asset",
+      "text": "asset /ˈæset/ · 资产；财产\n○ a thing of value, especially property, that a person or company owns, which can be used or sold to pay debts\n○ e.g. Her assets include shares in the company and a house in France. 她的财产包括公司的股份和在法国的一座房子。",
+      "meaning": "资产；财产",
+      "forms": [
+        "asset",
+        "assets"
+      ]
+    },
+    {
+      "term": "swell",
+      "text": "swell /swel/ · 膨胀；肿胀\n○ to become bigger or rounder\n○ e.g. Her arm was beginning to swell up where the bee had stung her. 她胳膊被蜜蜂蛰了，肿了起来。",
+      "meaning": "膨胀；肿胀",
+      "forms": [
+        "swells"
+      ]
+    },
+    {
+      "term": "pension",
+      "text": "pension /ˈpenʃn/ · 养老金；退休金\n○ an amount of money paid regularly by a government or company to somebody who has retired from work\n○ e.g. She was struggling to live on a small pension. 她靠微薄的养老金艰难度日。",
+      "meaning": "养老金；退休金",
+      "forms": [
+        "pension"
+      ]
+    },
+    {
+      "term": "reserve",
+      "text": "reserve /rɪˈzɜːrv/ · （银行在央行的）准备金\n○ a supply of something that is available to be used in the future or when it is needed\n○ e.g. reserve funds 储备金\n○ e.g. He discovered unexpected reserves of strength. 他出乎意料地发现还有体力。",
+      "meaning": "（银行在央行的）准备金",
+      "forms": [
+        "reserve",
+        "reserves"
+      ]
+    },
+    {
+      "term": "liability",
+      "text": "liability /ˌlaɪəˈbɪləti/ · 负债；债务\n○ the amount of money that a person or company owes\n○ e.g. The company is reported to have liabilities of nearly $90,000. 据说公司负债近 9 万美元。",
+      "meaning": "负债；债务",
+      "forms": [
+        "liability"
+      ]
+    },
+    {
+      "term": "issue",
+      "text": "issue /ˈɪʃuː/ · 发行；分发\n○ the act of supplying or making available things for people to buy or use\n○ e.g. I bought a set of the new stamps on the date of issue. 我在新邮票发行的当天就买了一套。",
+      "meaning": "发行；分发",
+      "forms": [
+        "issued"
+      ]
+    },
+    {
+      "term": "auction",
+      "text": "auction /ˈɔːkʃn/ · 拍卖\n○ a public sale in which things are sold to the person who offers the most money for them\n○ e.g. an internet auction site 互联网拍卖网站\n○ e.g. an auction of paintings 绘画拍卖会",
+      "meaning": "拍卖",
+      "forms": [
+        "auction"
+      ]
+    },
+    {
+      "term": "raise",
+      "text": "raise /reɪz/ · 举起，提起；增加；筹募；引起\n○ to lift or move something to a higher level\n○ e.g. He raised a hand in greeting. 他扬起手表示问候。\n○ to increase the amount or level of something\n○ e.g. How can we raise standards in schools? 我们怎样才能提高学校的水平？\n○ to bring or collect money or people together; to manage to get or form something\n○ e.g. We are raising money for charity. 我们在进行慈善募捐。\n○ to cause or produce a feeling or reaction\n○ e.g. to raise doubts in people's minds 引起人们的怀疑",
+      "meaning": "举起，提起；增加；筹募；引起",
+      "forms": [
+        "raise",
+        "raised",
+        "raising"
+      ]
+    },
+    {
+      "term": "cheque",
+      "text": "cheque /tʃek/ · 支票\n○ a printed form that you can write on and sign as a way of paying for something instead of using money\n○ e.g. We no longer accept payment by cheque. 我们不再接受支票付款。",
+      "meaning": "支票",
+      "forms": [
+        "cheques"
+      ]
+    },
+    {
+      "term": "mechanism",
+      "text": "mechanism /ˈmekənɪzəm/ · 方法；机制\n○ a method or a system for achieving something\n○ e.g. The college has established an effective student support mechanism. 学院建立了有效的学生支持机制。",
+      "meaning": "方法；机制",
+      "forms": [
+        "mechanisms"
+      ]
+    },
+    {
+      "term": "pandemic",
+      "text": "pandemic /pænˈdemɪk/ · （全国或全球性）流行病\n○ a disease that spreads over a whole country or the whole world\n○ e.g. the coronavirus pandemic 冠状病毒大流行",
+      "meaning": "（全国或全球性）流行病",
+      "forms": [
+        "pandemic"
+      ]
+    },
+    {
+      "term": "shoot up",
+      "text": "shoot up · 陡增；猛涨；迅速上升\n○ to rise suddenly by a large amount\n○ e.g. Ticket prices shot up last year. 去年票价猛涨。",
+      "meaning": "陡增；猛涨；迅速上升",
+      "forms": [
+        "shot up"
+      ]
+    },
+    {
+      "term": "tandem",
+      "text": "tandem /ˈtændəm/ · in tandem意为同步地，一起\n○ a bicycle for two riders, one behind the other\n○ in tandem (with somebody/something)\n○ If somebody/something works or happens in tandem with somebody/something else, they work together or happen at the same time.\n○ e.g. Two designers worked in tandem on the plans. 两名设计师共同制定了计划。",
+      "meaning": "in tandem意为同步地，一起",
+      "forms": [
+        "tandem"
+      ]
+    },
+    {
+      "term": "fund",
+      "text": "fund /fʌnd/ · 为 ... 提供资金；拨款给\n○ to provide money for something, usually something official\n○ e.g. The museum is privately funded. 这家博物馆由私人提供资金。",
+      "meaning": "为 ... 提供资金；拨款给",
+      "forms": [
+        "fund",
+        "funds"
+      ]
+    },
+    {
+      "term": "enormous",
+      "text": "enormous /ɪˈnɔːrməs/ · 巨大的；庞大的；极大的\n○ extremely large\n○ e.g. Universities are under enormous pressure financially. 大学在财政上承受着巨大的压力。",
+      "meaning": "巨大的；庞大的；极大的",
+      "forms": [
+        "enormous"
+      ]
+    },
+    {
+      "term": "emergency",
+      "text": "emergency /ɪˈmɜːrdʒənsi/ · 紧急情况；突发事件\n○ a sudden serious and dangerous event or situation that needs immediate action to deal with it\n○ e.g. The government has declared a state of emergency following the earthquake. 地震发生后政府已宣布进入紧急状态。",
+      "meaning": "紧急情况；突发事件",
+      "forms": [
+        "emergency"
+      ]
+    },
+    {
+      "term": "rundown",
+      "text": "rundown /ˈrʌndaʊn/ · （尤指商业）削减；紧缩\n○ a reduction in the amount, size or activity of something, especially a business\n○ e.g. a rundown of transport services 交通运输的缩减",
+      "meaning": "（尤指商业）削减；紧缩",
+      "forms": [
+        "rundown"
+      ]
+    },
+    {
+      "term": "infuse",
+      "text": "infuse /ɪnˈfjuːz/ · 注入（资金）\n○ to make somebody/something have a particular quality\n○ e.g. Her novels are infused with sadness. 她的小说充满哀伤。\n○ to have an effect on all parts of something\n○ e.g. Politics infuses all aspects of our lives. 政治影响着我们生活的各个方面。\n○ If you infuse herbs, etc. or they infuse, you put them in hot water until the taste has passed into the water.\n○ (medical) to slowly put a drug or other substance into a person’s vein",
+      "meaning": "注入（资金）",
+      "forms": [
+        "infused"
+      ]
+    },
+    {
+      "term": "aim",
+      "text": "aim /eɪm/ · 目的是；旨在\n○ to have something as an aim\n○ e.g. These measures are aimed at preventing violent crime. 这些措施旨在防止暴力犯罪。",
+      "meaning": "目的是；旨在",
+      "forms": [
+        "aims"
+      ]
+    },
+    {
+      "term": "approach",
+      "text": "approach /əˈprəʊtʃ/ · 靠近，接近\n○ to come near to somebody/something in distance or time\n○ e.g. We could hear the train approaching. 我们可以听到火车驶近的声音。",
+      "meaning": "靠近，接近",
+      "forms": [
+        "approach",
+        "approaching"
+      ]
+    },
+    {
+      "term": "benchmark",
+      "text": "benchmark /ˈbentʃmɑːrk/ · 基准\n○ something that can be measured and used as a standard that other things can be compared with\n○ e.g. Tests at the age of seven provide a benchmark against which the child's progress at school can be measured. 七岁时进行的测试为孩子在学校中的学习发展提供了一个测量基准。",
+      "meaning": "基准",
+      "forms": [
+        "benchmark"
+      ]
+    },
+    {
+      "term": "comply",
+      "text": "comply /kəmˈplaɪ/ · 遵从；服从；顺从\n○ to obey a rule, an order, etc.; to meet particular standards\n○ e.g. They refused to comply with the UN resolution. 他们拒绝遵守联合国的决议。",
+      "meaning": "遵从；服从；顺从",
+      "forms": [
+        "comply"
+      ]
+    },
+    {
+      "term": "supplementary",
+      "text": "supplementary /ˌsʌplɪˈmentri/ · 增补性的；补充性的\n○ provided in addition to something else in order to improve or complete it\n○ e.g. A supplementary reading list is attached. 附有补充阅读清单。",
+      "meaning": "增补性的；补充性的",
+      "forms": [
+        "supplementary"
+      ]
+    },
+    {
+      "term": "leverage",
+      "text": "leverage /ˈlevərɪdʒ/ · 杠杆，资产相对于资本的比例\n○ the relationship between the amount of money that a company owes and the value of its shares",
+      "meaning": "杠杆，资产相对于资本的比例",
+      "forms": [
+        "leverage"
+      ]
+    },
+    {
+      "term": "exempt",
+      "text": "exempt /ɪɡˈzempt/ · 免除；豁免\n○ to give somebody official permission not to do something or not to pay something they would normally have to do or pay; to cause somebody to get this official permission\n○ e.g. His bad eyesight exempted him from military service. 他因视力不好而免服兵役。",
+      "meaning": "免除；豁免",
+      "forms": [
+        "exempted"
+      ]
+    },
+    {
+      "term": "recognise",
+      "text": "recognise /ˈrekəɡnaɪz/ · 认可，接受，赞成\n○ to accept and approve of somebody/something officially\n○ e.g. The UK has refused to recognize the new regime. 英国已拒绝承认这个新的政权。",
+      "meaning": "认可，接受，赞成",
+      "forms": [
+        "recognising"
+      ]
+    },
+    {
+      "term": "bind",
+      "text": "bind /baɪnd/ · 捆绑； （使）联合在一起；约束，迫使 n. 窘境， 困境\n○ to tie somebody/something with rope, string, etc. so that they/it cannot move or are held together strongly\n○ to make people, organizations, etc. feel united so that they live or work together more happily or effectively\n○ to force somebody to do something by making them promise to do it or by making it their duty to do it\n○ e.g. He had been bound to secrecy. 他被迫保守秘密。\n○ an annoying situation that is often difficult to avoid",
+      "meaning": "捆绑； （使）联合在一起；约束，迫使 n. 窘境， 困境",
+      "forms": [
+        "bind",
+        "binding"
+      ]
+    },
+    {
+      "term": "expire",
+      "text": "expire /ɪkˈspaɪər/ · （因到期而）失效，终止；到期\n○ (of a document, an agreement, etc.) to be no longer legally acceptable because the period of time for which it could be used has ended\n○ e.g. When does your driving licence expire? 你的驾照什么时候到期？",
+      "meaning": "（因到期而）失效，终止；到期",
+      "forms": [
+        "expires"
+      ]
+    },
+    {
+      "term": "unchecked",
+      "text": "unchecked /ˌʌnˈtʃekt/ · 不加约束的；不受限制的；放任的\n○ If something harmful is unchecked, it is not stopped from getting worse.\n○ e.g. The rise in violent crime must not go unchecked. 暴力犯罪的增长必须加以制止。",
+      "meaning": "不加约束的；不受限制的；放任的",
+      "forms": [
+        "unchecked"
+      ]
+    },
+    {
+      "term": "turn away",
+      "text": "turn away · 不准入内\n○ to refuse to allow somebody to enter a place\n○ e.g. Hundreds of people were turned away from the stadium. 数百人被体育场拒之门外。",
+      "meaning": "不准入内",
+      "forms": [
+        "turn away"
+      ]
+    },
+    {
+      "term": "float",
+      "text": "float /fləʊt/ · 提出，提请考虑（想法或计划）\n○ to suggest an idea or a plan for other people to consider\n○ e.g. They floated the idea of increased taxes on alcohol. 他们建议提高酒税。",
+      "meaning": "提出，提请考虑（想法或计划）",
+      "forms": [
+        "floated"
+      ]
+    },
+    {
+      "term": "concern",
+      "text": "concern /kənˈsɜːrn/ · 涉及，主要担忧在于\n○ to be about something\n○ e.g. The book is primarily concerned with Soviet-American relations during the Cold War. 这部书主要讲的是冷战时期的苏美关系。",
+      "meaning": "涉及，主要担忧在于",
+      "forms": [
+        "concerns"
+      ]
+    },
+    {
+      "term": "shun",
+      "text": "shun /ʃʌn/ · 避开；回避；避免\n○ to avoid somebody/something\n○ e.g. an actor who shuns publicity 一个避免引起公众注意的演员",
+      "meaning": "避开；回避；避免",
+      "forms": [
+        "shunning"
+      ]
+    },
+    {
+      "term": "tailspin",
+      "text": "tailspin /ˈteɪlspɪn/ · 恶化的局势；混乱；失控\n○ a situation that suddenly becomes much worse and is not under control\n○ e.g. Following the announcement, share prices went into a tailspin. 公告宣布后，股市大跌。",
+      "meaning": "恶化的局势；混乱；失控",
+      "forms": [
+        "tailspin"
+      ]
+    },
+    {
+      "term": "amid",
+      "text": "amid /əˈmɪd/ · 在 ... 过程中；在 ... 中\n○ in the middle of or during something, especially something that causes excitement or fear\n○ e.g. The firm collapsed amid allegations of fraud. 该公司在一片指控其诈骗的声音中倒闭了。",
+      "meaning": "在 ... 过程中；在 ... 中",
+      "forms": [
+        "amid"
+      ]
+    },
+    {
+      "term": "marginally",
+      "text": "marginally /ˈmɑːrdʒɪnəli/ · 轻微地；很少地；微不足道地\n○ very slightly; not very much\n○ e.g. They now cost marginally more than they did last year. 现在并不比去年贵多少。",
+      "meaning": "轻微地；很少地；微不足道地",
+      "forms": [
+        "marginally"
+      ]
+    },
+    {
+      "term": "imminent",
+      "text": "imminent /ˈɪmɪnənt/ · 即将发生的\n○ likely to happen very soon\n○ e.g. The system is in imminent danger of collapse. 这个体",
+      "meaning": "即将发生的",
+      "forms": [
+        "imminent"
+      ]
+    },
+    {
+      "term": "controversial",
+      "text": "controversial /ˌkɑːntrəˈvɜːrʃl/ · 有争议的\n○ causing a lot of angry public discussion and disagreement\n○ e.g. Winston Churchill and Richard Nixon were both controversial figures. 温斯顿·丘吉尔和理查德·尼克松都是有争议的人物。",
+      "meaning": "有争议的",
+      "forms": [
+        "controversial"
+      ]
+    },
+    {
+      "term": "urge",
+      "text": "urge /ɜːrdʒ/ · 敦促；催促；力劝\n○ to advise or try hard to persuade somebody to do something\n○ e.g. The report urged that all children be taught to swim. 这份报告呼吁教所有的儿童游泳。",
+      "meaning": "敦促；催促；力劝",
+      "forms": [
+        "urging"
+      ]
+    },
+    {
+      "term": "reform",
+      "text": "reform /rɪˈfɔːrm/ · 改革；变革；\n○ change that is made to a social system, an organization, etc. in order to improve or correct it\n○ e.g. a government committed to reform 致力于改革的政府",
+      "meaning": "改革；变革；",
+      "forms": [
+        "reforms"
+      ]
+    },
+    {
+      "term": "constraint",
+      "text": "constraint /kənˈstreɪnt/ · 限制；限定；约束\n○ a thing that limits something, or limits your freedom to do something\n○ e.g. This decision will impose serious constraints on all schools. 这项决定将使所有的学校受到各种严格的限制。",
+      "meaning": "限制；限定；约束",
+      "forms": [
+        "constraint",
+        "constraints"
+      ]
+    },
+    {
+      "term": "incur",
+      "text": "incur /ɪnˈkɜːr/ · 招致；遭受；引起\n○ If you incur something unpleasant, you are in a situation in which you have to deal with it.\n○ e.g. She had incurred the wrath of her father by marrying without his consent. 她未经父亲同意就结婚，使父亲震怒。",
+      "meaning": "招致；遭受；引起",
+      "forms": [
+        "incur"
+      ]
+    },
+    {
+      "term": "cusp",
+      "text": "cusp /kʌsp/ · 某事即将发生变化的时刻\n○ the time of change between two different states\n○ e.g. two girls on the cusp of adulthood 两个即将成年的女孩",
+      "meaning": "某事即将发生变化的时刻",
+      "forms": [
+        "cusp"
+      ]
+    },
+    {
+      "term": "cap",
+      "text": "cap /kæp/ · 为……设置规模上限\n○ to limit the amount of money that can be charged for something or spent on something\n○ e.g. Council expenditure could be capped by the government. 议会的开支可以由政府来限制。",
+      "meaning": "为……设置规模上限",
+      "forms": [
+        "capped"
+      ]
+    },
+    {
+      "term": "scandal",
+      "text": "scandal /ˈskændl/ · 丑闻；丑行\n○ behaviour or an event that people think is morally or legally wrong and causes public feelings of shock or anger\n○ e.g. The scandal broke in May. 这桩丑闻是在五月份被曝光的。",
+      "meaning": "丑闻；丑行",
+      "forms": [
+        "scandal"
+      ]
+    },
+    {
+      "term": "inadequacy",
+      "text": "inadequacy /ɪnˈædɪkwəsi/ · 不充分；不足；不够\n○ the state of not being enough or good enough\n○ e.g. the inadequacy of our resources 我们的资源的贫乏",
+      "meaning": "不充分；不足；不够",
+      "forms": [
+        "inadequacy"
+      ]
+    },
+    {
+      "term": "barely",
+      "text": "barely /ˈberli/ · 几乎不；几乎没有\n○ in a way that almost does not happen or exist\n○ e.g. There was barely any smell. 几乎没有什么气味。",
+      "meaning": "几乎不；几乎没有",
+      "forms": [
+        "barely"
+      ]
+    },
+    {
+      "term": "drain",
+      "text": "drain /dreɪn/ · 抽走，减少（流动性）\n○ to make somebody/something weaker, poorer, etc. by using up their/its strength, money, etc.\n○ e.g. The experience left her emotionally drained. 这段经历使她在精神上筋疲力尽。",
+      "meaning": "抽走，减少（流动性）",
+      "forms": [
+        "draining"
+      ]
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______:  to give something to somebody and receive something in exchange\n______:  causing a lot of angry public discussion and disagreement\n\n2. 一词多义 Which of the following underlined words is closest in meaning to the one in the sentence \"Any rundown in the account means still more deposits and reserves for banks, in addition to those infused by the Fed.\"?\n____\nA. Politics infuses all aspects of our lives.\nB. Stem cells were infused into the patient.\nC. Her novels are infused with sadness.\nD. Tea leaves are infused in hot water to make tea.\n\n3. 翻译：根据给定中文回译英文早期的迹象可能出现在了二月末，当时正值全球性债券抛售，7 年期国债认购需求呈现历史低位。\n_____________________________________________________________________________________\n_________________________________________________________________________",
+  "answers": "1. swap; controversial\n2. C\n3. An early sign of this may have been in late February, when, amid a global bond-market sell-off, an auction of seven-year Treasuries suffered record low demand.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "infused",
+    "options": [
+      "infuses",
+      "infused",
+      "infused",
+      "infused"
+    ]
+  },
+  "optionMeanings": [
+    "渗透，影响",
+    "输注，注入（体内）",
+    "使充满，注入（情感或特质）",
+    "浸泡，泡制"
+  ]
+}

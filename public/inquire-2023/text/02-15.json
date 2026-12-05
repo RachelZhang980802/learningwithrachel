@@ -1,0 +1,206 @@
+{
+  "title": "The inside story of ChatGPT: How OpenAI founder Sam Altman built the world's hottest technology with billions from Microsoft",
+  "byline": "By Jeremy Kahn, Fortune, Published January 25, 2023",
+  "body": [
+    "The A.I. future, according to Altman, could be spectacular—unless it goes spectacularly wrong. Why Big Tech giants and business leaders everywhere are losing sleep over generative A.I.",
+    "A few times in a generation, a product comes along that catapults a technology from the fluorescent gloom of engineering department basements, the fetid teenage bedrooms of nerds, and the lonely man caves of hobbyists—into something that your great-aunt Edna knows how to use. There were web browsers as early as 1990. But it wasn't until Netscape Navigator came along in 1994 that most people discovered the internet. There were MP3 players before the iPod debuted in 2001, but they didn't spark the digital music revolution. There were smartphones before Apple dropped the iPhone in 2007 too—but before the iPhone, there wasn't an app for that.",
+    "On Nov. 30, 2022, artificial intelligence had what might turn out to be its Netscape Navigator moment.",
+    "The moment was ushered in by Sam Altman, the chief executive officer of OpenAI, a San Francisco-based A.I. company that was founded in 2015 with financial backing from a clutch of Silicon Valley heavy hitters—including Elon Musk, Peter Thiel, and fellow PayPal alum and LinkedIn cofounder Reid Hoffman. On Nov. 30, some seven years after the company's launch, Altman tweeted: \"today we launched ChatGPT. try talking with it here,\" followed by a link that would let anyone sign up for an account to begin conversing with OpenAI's new chatbot for free.",
+    "And anyone—and everyone—has. And not just to chat about the weather. Amjad Masad, a software CEO and engineer, asked it to debug his code—and it did. Gina Homolka, a food blogger and influencer, got it to write a recipe for healthy chocolate-chip cookies. Riley Goodside, an engineer at Scale AI, asked it to write the script for a Seinfeld episode. Guy Parsons, a marketer who also runs an online gallery dedicated to A.I. art, got it to write prompts for him to feed into another A.I. system, Midjourney, that creates images from text descriptions. Roxana Daneshjou, a dermatologist at Stanford University School of Medicine who also researches A.I. applications in medicine, asked it medical questions. Lots of students used it to do their homework. And that was just in the first 24 hours following the chatbot's release.",
+    "There have been chatbots before. But not like this. ChatGPT can hold long, fluid dialogues, answer questions, and compose almost any kind of written material a person requests, including business plans, advertising campaigns, poems, jokes, computer code, and movie screenplays. It's far from perfect: The results are not always accurate; it can't cite the sources of its information; it has almost no knowledge of anything that happened after 2021. And what it delivers—while often smooth enough to pass muster in a high school class or even a college course—is rarely as polished as what a human expert could produce. On the other hand, ChatGPT produces this content in about a second—often with little to no specific knowledge on the user's part—and a lot of what it spits out isn't half bad. Within five days of its release, more than 1 million people had played with ChatGPT, a milestone Facebook took 10 months to hit.",
+    "Artificial intelligence technology has, over the past decade, made steady inroads into business and quietly improved a lot of the software we use every day without engendering much excitement among non-technologists. ChatGPT changed that. Suddenly everyone is talking about how A.I. might upend their jobs, companies, schools, and lives."
+  ],
+  "paragraphTranslations": [
+    "在奥尔特曼看来，人工智能的未来可能精彩绝伦——除非一切以同样惊人的程度走向灾难。为什么科技巨头和各地商界领袖都因生成式人工智能而夜不能寐？",
+    "每一代人都会有那么几次，一款产品横空出世，把原本藏在工程部门地下室昏暗荧光灯下、书呆子少年气味难闻的卧室里，以及爱好者独自消遣的私人角落中的技术，变成连埃德娜姑婆都会用的东西。早在1990年就有网页浏览器，但直到1994年网景导航者问世，大多数人才发现互联网。2001年iPod首次亮相前已有MP3播放器，但它们没有引发数字音乐革命。2007年苹果推出iPhone前，也早已有智能手机，但在iPhone之前，还没有什么事能靠app来解决。",
+    "2022年11月30日，人工智能迎来了一个或许将成为自身“网景导航者时刻”的节点。",
+    "带来这一时刻的是山姆·奥尔特曼，旧金山人工智能公司OpenAI的首席执行官。这家公司于2015年成立，获得一批硅谷重量级人物的资金支持，其中包括埃隆·马斯克、彼得·蒂尔，以及同样出身PayPal、又联合创办领英的里德·霍夫曼。公司成立约七年后，11月30日，奥尔特曼发推：“今天我们推出了ChatGPT。在这里试着和它聊聊。”后面附着链接，任何人都能注册账户，免费与OpenAI的新聊天机器人对话。",
+    "于是，各式各样的人都来试了，而且远不只聊聊天气。软件公司首席执行官兼工程师阿姆贾德·马萨德让它调试代码，它真做到了。美食博主兼网红吉娜·霍莫尔卡让它写健康巧克力碎曲奇的食谱。Scale AI工程师赖利·古德赛德让它写一集《宋飞正传》的剧本。营销人员盖伊·帕森斯还经营着专门展示人工智能艺术的网上画廊；他让它编写提示词，输入另一个能根据文字描述生成图像的人工智能系统Midjourney。斯坦福大学医学院皮肤科医生、同时研究人工智能医疗应用的罗克珊娜·达内什朱向它提出医学问题。很多学生用它做作业。而这一切，仅发生在聊天机器人发布后的头24小时。",
+    "以前也有聊天机器人，但没有这样的。ChatGPT能进行长时间、流畅的对话，回答问题，并按要求写出几乎任何类型的文字，包括商业计划、广告方案、诗歌、笑话、计算机代码和电影剧本。它远非完美：结果并非总是准确，不能注明信息来源，几乎不了解2021年之后发生的事。它的文字虽通常流畅得足以达到高中甚至大学课程的要求，却很少像人类专家的作品那样精致。但另一方面，ChatGPT约一秒钟就能生成这些内容，使用者往往几乎不需相关专业知识，而且它吐出的不少东西还相当不错。发布五天内，超过100万人已试过ChatGPT；达到这个里程碑，Facebook用了十个月。",
+    "过去十年里，人工智能技术稳步渗入商业领域，悄然改进了我们日常使用的许多软件，却没能引起非技术人士的太多关注。ChatGPT改变了这一切。突然之间，人人都开始讨论人工智能将如何颠覆自己的工作、企业、学校和生活。"
+  ],
+  "vocabulary": [
+    {
+      "term": "lose sleep over",
+      "forms": [
+        "losing sleep over"
+      ],
+      "text": "lose sleep over · 为……担忧，夜不能寐\no to worry about sth.\no e.g. I wouldn't lose any sleep over what happened. 事已至此，我才不担心呢。",
+      "meaning": "为……担忧，夜不能寐"
+    },
+    {
+      "term": "catapult",
+      "forms": [
+        "catapults"
+      ],
+      "text": "catapult (catapults) /ˈkætəpʌlt/ v. 使骤然进入；使迅速跃升",
+      "meaning": "使骤然进入；使迅速跃升"
+    },
+    {
+      "term": "fluorescent",
+      "forms": [
+        "fluorescent"
+      ],
+      "text": "fluorescent /fləˈresnt/ adj.（物质）发荧光的；荧光照明的\no (of a substance) producing bright light by using some forms of radiation\no e.g. a fluorescent lamp 荧光灯；fluorescent lighting tube 荧光灯管",
+      "meaning": "发荧光的；荧光照明的"
+    },
+    {
+      "term": "fetid",
+      "forms": [
+        "fetid"
+      ],
+      "text": "fetid /ˈfetɪd/, /ˈfiːtɪd/ adj. 恶臭的，腐臭的\no smelling very unpleasant\no e.g. fetid air 恶臭的空气\no e.g. She tried to inhale as little of the fetid air as possible. 她尽量少吸入恶臭的空气。\no SYN: stinking",
+      "meaning": "恶臭的，腐臭的"
+    },
+    {
+      "term": "nerd",
+      "forms": [
+        "nerds"
+      ],
+      "text": "nerd (nerds) /nɜːd/ n. 书呆子；乏味、不时髦的人\no (informal, disapproving) a person who is boring, stupid and not fashionable\no e.g. I feel like a nerd in these shoes. 穿这双鞋我觉得自己像个书呆子。\no SYN: geek",
+      "meaning": "书呆子；乏味、不时髦的人"
+    },
+    {
+      "term": "debut",
+      "forms": [
+        "debuted"
+      ],
+      "text": "debut (debuted) /ˈdeɪbjuː/, /ˈdebjuː/ v. 首次推出；首次亮相\no (of a product or advertising campaign) to be presented to the market for the first time; to present a new product or advertising campaign to the market\no e.g. They will debut the products at the trade show. 他们将在商品展销会上推出新产品。",
+      "meaning": "首次推出；首次亮相"
+    },
+    {
+      "term": "spark",
+      "forms": [
+        "spark"
+      ],
+      "text": "spark /spɑːk/ v. 引发，触发\no to cause sth. to start or develop, especially suddenly\no e.g. The proposal would spark a storm of protest around the country. 这项提议将在全国各地引发抗议风暴。",
+      "meaning": "引发，触发"
+    },
+    {
+      "term": "heavy hitter",
+      "forms": [
+        "heavy hitters"
+      ],
+      "text": "heavy hitter (heavy hitters) · 显要人物；举足轻重的人物\no (informal) a person who is successful and has a lot of influence\no e.g. Hollywood/political heavy hitters 好莱坞/政界的重量级人物",
+      "meaning": "显要人物；举足轻重的人物"
+    },
+    {
+      "term": "debug",
+      "forms": [
+        "debug"
+      ],
+      "text": "debug /ˌdiːˈbʌɡ/ v.（计算机程序）调试，排错\no (computing) to look for and remove the faults in a computer program",
+      "meaning": "调试，排错"
+    },
+    {
+      "term": "script",
+      "forms": [
+        "script"
+      ],
+      "text": "script /skrɪpt/ n. 剧本，讲稿\no a written text of a play, film, broadcast, talk, etc.\no e.g. That line isn’t in the original script. 原剧本里没有这句台词。",
+      "meaning": "剧本，讲稿"
+    },
+    {
+      "term": "dedicate",
+      "forms": [
+        "dedicated"
+      ],
+      "text": "dedicate (dedicated) /ˈdedɪkeɪt/ v. 致力于，献身于\no (dedicate oneself/sth. to sth.) to give a lot of time and effort to a particular activity or purpose because you think it is important\no e.g. She dedicates herself to her work. 她全身心投入工作。\no SYN: devote",
+      "meaning": "致力于，献身于"
+    },
+    {
+      "term": "prompt",
+      "forms": [
+        "prompts"
+      ],
+      "text": "prompt (prompts) /prɒmpt/ n. 提示词；给人工智能的输入指令\no (computing) a sign on a computer screen that shows that the computer has finished doing sth. and is ready for more instructions",
+      "meaning": "提示词；给人工智能的输入指令"
+    },
+    {
+      "term": "dermatologist",
+      "forms": [
+        "dermatologist"
+      ],
+      "text": "dermatologist /ˌdɜːməˈtɒlədʒɪst/ n. 皮肤病学家，皮肤科医生\no a doctor who studies and treats skin diseases",
+      "meaning": "皮肤科医生"
+    },
+    {
+      "term": "deliver",
+      "forms": [
+        "delivers"
+      ],
+      "text": "deliver (delivers) /dɪˈlɪvə(r)/ v. 传达，传递；产生，提供\no to give or send information or ideas to sb.\no e.g. The video delivers a clear message about road safety. 这段视频传递了一个关于道路安全的明确信息。",
+      "meaning": "传达，传递；产生，提供"
+    },
+    {
+      "term": "pass muster",
+      "forms": [
+        "pass muster"
+      ],
+      "text": "pass muster · 符合要求，合格\no to be accepted as of a good enough standard",
+      "meaning": "符合要求，合格"
+    },
+    {
+      "term": "polished",
+      "forms": [
+        "polished"
+      ],
+      "text": "polished /ˈpɒlɪʃt/ adj. 精良的，精湛的\no confident, impressive and/or showing a lot of skill\no e.g. polished manners 优雅的举止\no SYN: fine",
+      "meaning": "精良的，精湛的"
+    },
+    {
+      "term": "make inroads into",
+      "forms": [
+        "made steady inroads into"
+      ],
+      "text": "make inroads into/on sth. (made steady inroads into) 逐步进入；不断扩大影响\no If one thing makes inroads into another, it has a clear and definite effect on the second thing, especially by reducing it or influencing it.\no In this article: A.I. has made steady inroads into business. 人工智能已稳步渗入商业领域。",
+      "meaning": "逐步进入；不断扩大影响"
+    },
+    {
+      "term": "engender",
+      "forms": [
+        "engendering"
+      ],
+      "text": "engender (engendering) /ɪnˈdʒendə(r)/ v. 产生，引起（某种感觉或情形）\no (formal) to make a feeling or situation exist\no e.g. The issue engendered controversy. 这个问题引起了争议。",
+      "meaning": "产生，引起（某种感觉或情形）"
+    },
+    {
+      "term": "upend",
+      "forms": [
+        "upend"
+      ],
+      "text": "upend /ʌpˈend/ v. 使颠倒；使彻底改变\no to turn sb./sth. the wrong way up or onto one end\no e.g. They sat on upended wooden boxes. 他们坐在倒扣的木箱上。\no e.g. heroes who upend the social order 颠覆社会秩序的英雄",
+      "meaning": "使颠倒；使彻底改变"
+    },
+    {
+      "term": "usher in",
+      "meaning": "引入，开启",
+      "forms": [
+        "ushered in"
+      ],
+      "text": "usher sth. in (ushered in) 领进；引入，开启\no (formal) to be the beginning of sth. new or to make sth. new begin\no e.g. The change of management ushered in fresh ideas and policies. 更换领导班子带来了新思想和新政策。"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词（或词组）\n______: （of a product or advertising campaign） to be presented to the market for the first time; to present a new product or advertising campaign to the market\n______: a person who is successful and has a lot of influence\n\n2. 一词多义 Which of the following underlined word is closest in meaning to the one in the sentence \"There were MP3 players before the iPod debuted in 2001, but they didn't spark the digital music revolution.\"\nA. I tried to spark up a conversation with her.\nB. The recent interest-rate rises have sparked new problems for small businesses.\nC. Downed power lines sparked fires in several parts of town.\nD. She was suddenly aware of the romantic spark between them.\n\n3. 翻译：根据给定中文回译英文 每一代人中总会有那么几次，一款产品横空出世，把原本存在于工程部门荧光灯昏暗的地下室、气味难闻的书呆子青少年卧室和爱好者孤独的私人空间里的技术，带到连你的埃德娜姑婆都能使用的程度。",
+  "answers": "1. debut; heavy hitter\n2. B\n3. A few times in a generation, a product comes along that catapults a technology from the fluorescent gloom of engineering department basements, the fetid teenage bedrooms of nerds, and the lonely man caves of hobbyists—into something that your great-aunt Edna knows how to use.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "spark",
+    "options": [
+      "spark",
+      "sparked",
+      "sparked",
+      "spark"
+    ]
+  },
+  "optionMeanings": [
+    "发起，开始（交谈）",
+    "引发，导致",
+    "引燃",
+    "火花；比喻浪漫情愫"
+  ]
+}

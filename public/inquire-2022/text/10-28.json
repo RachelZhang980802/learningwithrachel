@@ -1,0 +1,156 @@
+{
+  "title": "The Universe Is Not Locally Real, and the Physics Nobel Prize Winners Proved It",
+  "byline": "By Daniel Garisto, Scientific American, Published Oct. 6, 2022",
+  "body": [
+    "One of the more unsettling discoveries in the past half century is that the universe is not locally real. \"Real,\" meaning that objects have definite properties independent of observation—an apple can be red even when no one is looking; \"local\" means objects can only be influenced by their surroundings, and that any influence cannot travel faster than light. Investigations at the frontiers of quantum physics have found that these things cannot both be true. Instead, the evidence shows objects are not influenced solely by their surroundings and they may also lack definite properties prior to measurement. As Albert Einstein famously bemoaned to a friend, \"Do you really believe the moon is not there when you are not looking at it?\"",
+    "FOR WHOM THE BELL TOLLS",
+    "\"One would have thought that the arguments of Einstein, Podolsky and Rosen would produce a revolution at that moment, and everybody would have started working on hidden variables,\" Popescu says.",
+    "Einstein's \"attack\" on quantum mechanics, however, did not catch on among physicists, who by and large accepted quantum mechanics as is. This was often less a thoughtful embrace of nonlocal reality, and more a desire to not think too hard while doing physics—a head-in-the-sand sentiment later summarized by the physicist David Mermin as a demand to \"shut up and calculate.\"",
+    "The lack of interest was driven in part because John von Neumann, a highly regarded scientist, had in 1932 published a mathematical proof ruling out hidden-variable theories. (Von Neumann's proof, it must be said, was refuted just three years later by a young female mathematician, Grete Hermann, but at the time no one seemed to notice.)",
+    "Quantum mechanics' problem of nonlocal realism would languish in a complacent stupor for another three decades until being decisively shattered by Bell. From the start of his career, Bell was bothered by the quantum orthodoxy and sympathetic toward hidden variable theories. Inspiration struck him in 1952, when he learned of a viable nonlocal hidden-variable interpretation of quantum mechanics devised by fellow physicist David Bohm—something von Neumann had claimed was impossible. Bell mulled the ideas over for years, as a side project to his main job working as a particle physicist at CERN.",
+    "In 1964, Bell rediscovered the same flaws in von Neumann's argument that Hermann had. And then, in a triumph of rigorous thinking, Bell concocted a theorem that dragged the question of hidden variables from its metaphysical quagmire onto the concrete ground of experiment.",
+    "THE BELL TOLLS FOR THEE",
+    "Unfortunately for Clauser and his infatuation with hidden variables, once he and Freedman completed their analysis, they could not help but conclude that they had found strong evidence against them. Still, the result was hardly conclusive, because of various \"loopholes\" in the experiment that conceivably could allow the influence of hidden variables to slip through undetected. The most concerning of these was the locality loophole: if either the photon source or the detectors could have somehow shared information (a plausible feat within the confines of a kayak-sized object), the resulting measured correlations could still emerge from hidden variables.",
+    "Closing the locality loophole is easier said than done. The detector setting must be quickly changed while photons are on the fly— \"quickly\" meaning in a matter of mere nanoseconds. In 1976, a young French expert in optics, Alain Aspect, proposed a way for doing this ultra-speedy switch. His group's experimental results, published in 1982, only bolstered Clauser's results: local hidden variables looked extremely unlikely. \"Perhaps Nature is not so queer as quantum mechanics,\" Bell wrote in response to Aspect's initial results. \"But the experimental situation is not very encouraging from this point of view.\"",
+    "Other loopholes, however, still remained—and, alas, Bell died in 1990 without witnessing their closure.",
+    "No one pounced to close these loopholes with more gusto than Anton Zeilinger, an ambitious, gregarious Austrian physicist. In 1998, he and his team improved on Aspect's earlier work by conducting a Bell test over a then-unprecedented distance of nearly half a kilometer. The era of divining reality's nonlocality from kayak-sized experiments had drawn to a close. Finally, in 2013, Zeilinger's group took the next logical step, tackling multiple loopholes at the same time."
+  ],
+  "paragraphTranslations": [
+    "在过去的半个世纪里，一个更令人不安的发现是宇宙不是定域实在的。“ 实在 ” 表示物体有着决定性的性质，而这样的性质与观测行为无关。“ 真实的 ”，意思是物体具有独立于观察的明确属性 —— 即使没有人看，苹果也可能是红的；“ 定域 ” 就意味着物体只能受到周围环境的影响，而一种这样的影响是不可能超过光速的。最前沿的量子物理研究表明，这两种情况不可能都成立。相反，证据表明，物体不仅受其周围环境的影响，而且在测量之前也可能缺乏确定性的属性。正如阿尔伯特 · 爱因斯坦曾经对朋友发出那句著名的哀叹所说的那样：“ 当你不看月亮的时候，你真的相信它不存在吗 ?”",
+    "丧钟为谁而鸣",
+    "“ 人们本以为爱因斯坦、波多尔斯基和罗森的提出的论据会引发一场革命，每个人都应该开始研究隐变量，” 波佩斯库（Popescu）说道。",
+    "然而，爱因斯坦对量子力学的 “ 攻击 ” 并没有在物理学家中流行起来，他们基本上接受了量子力学的现状。这其实并不是说在经过深思熟虑后，他们拥抱了非局域的现实，更多的是一种在做物理时不要想太多的渴望 —— 一种把头埋在沙子里的情绪，后来被物理学家大卫 · 梅尔明（David Mermin）概括为 “ 闭嘴计算 ”。",
+    "缺乏兴趣的部分原因是约翰 · 冯 · 诺伊曼（John von Neumann），一位备受尊敬的科学家，在 1932 年发表了一个数学证明，排除了隐变量理论的可能性。（必须说的是，冯 · 诺伊曼的证明仅仅在三年后就被一位年轻的女数学家格蕾特 · 赫尔曼反驳了，但当时似乎没有人注意到。）",
+    "量子力学的非局域实在的问题又在一种自鸣得意的麻木状态中消磨了三十年，直到它被贝尔果断地粉碎了。从他的职业生涯开始，贝尔就被量子的正统地位所困扰，并支持隐变量理论。1952 年的时候，当他得知另一位物理学家大卫 · 庞设计了一个可行的量子力学非局域隐变量理论 —— 冯 · 诺伊曼曾声称这是不可能的。贝尔对这些想法考虑了多年，他当时在欧洲核子研究中心（CERN）的主要工作是粒子物理学家，作为他的副业。",
+    "1964 年，贝尔重新发现了冯 · 诺伊曼论据中同样的一些谬误，正如赫尔曼曾经发现的那样。接着他当时自得于自己周密的考虑，贝尔设计了一个理论，它将隐变量问题从形而上学的泥潭中拖到了坚实的实验大地上。",
+    "丧钟为你而鸣",
+    "不幸的是，对于克劳瑟和他对隐变量的痴迷来说，一旦他和弗里德曼完成了分析，他们就不得不总结出，他们找到了有力的证据来反对隐变量。尽管如此，这个结论并不是有决定性，因为实验中存在很多 “ 漏洞 ”，可以想象的是，这些漏洞可以可预见性的允许隐变量的影响不被发现地 “ 漏 ” 进来。其中最令人担忧的是局域性漏洞：如果光子源或探测器之间，可以以某种方式共享信息（在独木舟大小的物体范围内，这是一个似乎可行的壮举 )，那么由此测量的相关性仍然可以从隐变量中产生。",
+    "填补局域性漏洞说起来容易做起来难。必须在光子飞行时快速改变探测器的设置 ——“ 快速 ” 的意思是在仅仅几纳秒之内完成。1976 年，一位年轻的法国光学专家阿兰 · 阿斯派克特（Alain Aspect）提出了一种实现这种超高速转换的方法。他的团队在 1982年发表的实验结果只是支持了克劳瑟的结果 : 局部隐变量看起来极不可能。“ 也许大自然不像量子力学那么奇怪，” 贝尔在回应阿斯派克特的初步结果时写道，“ 但从这个角度来看，实验现状并不令人鼓舞。”",
+    "然而，其他的漏洞仍然存在 —— 唉，贝尔在 1990 年去世时，并没有目睹这些漏洞被堵上。",
+    "没有人比雄心勃勃、爱交际的奥地利物理学家安东 · 蔡林格（Anton Zeilinger）更热衷于填补这些漏洞。1998 年，他和他的团队改进了阿斯派克特的早期工作，在当时史无前例的近半公里的距离上进行了贝尔测试。通过皮划艇大小的实验来推测现实非局域性的时代已经接近尾声。最终，在 2013 年，蔡林格的团队迈出了合乎逻辑的下一步，同时解决了多个漏洞。"
+  ],
+  "vocabulary": [
+    {
+      "term": "unsettling",
+      "text": "unsettling /ʌnˈsetlɪŋ/ adj. 令人紧张（不安）的\n○ making you feel nervous or worried\n○ e.g. an unsettling experience 令人不安的经历",
+      "meaning": "令人紧张（不安）的"
+    },
+    {
+      "term": "definite",
+      "text": "definite /ˈdefɪnət/ adj. 清楚的，明确的\n○ clearly known, seen, or stated\n○ e.g. It's impossible for me to give you a definite answer. 我\n不可能给你明确的答复。",
+      "meaning": "清楚的，明确的"
+    },
+    {
+      "term": "frontier (frontiers)",
+      "text": "frontier (frontiers) /ˈfrʌntɪə(r)/ n.（学科或活动的）尖端，\n边缘\n○ the limit of sth., especially the limit of what is known\nabout a particular subject or activity\n○ e.g. to push back the frontiers of science (=to increase\nknowledge of science) 开拓科学新领域",
+      "meaning": "（学科或活动的）尖端，边缘"
+    },
+    {
+      "term": "quantum",
+      "text": "quantum /ˈkwɒntəm/ n. 量子\n○ a unit of energy in nuclear physics\n○ quantum physics 量子物理学",
+      "meaning": "量子"
+    },
+    {
+      "term": "bemoan (bemoaned)",
+      "text": "bemoan (bemoaned) /bɪˈməʊn/ v. 抱怨，叹息，惋惜\n○ to complain or say that you are disappointed about\nsomething\n○ e.g. He was bemoaning the fact that lawyers charge so\nmuch. 他抱怨律师收费太高。",
+      "meaning": "抱怨，叹息，惋惜"
+    },
+    {
+      "term": "toll (tolls)",
+      "text": "toll (tolls) /təʊl/ v.（尤指为丧者）敲（钟），鸣（钟）\n○ If a large bell tolls, or if you toll it, it keeps ringing slowly,\nespecially to show that someone has died.\n○ e.g. The Abbey bell tolled for those killed in the war. 大教\n堂为战争中的死难者鸣钟。",
+      "meaning": "（尤指为丧者）敲（钟），鸣（钟）"
+    },
+    {
+      "term": "catch on",
+      "text": "catch on 受欢迎，流行起来，变得时髦\n○ to become popular or fashionable\n○ e.g. He invented a new game, but it never really caught on.\n他发明了一种新的游戏，但从未真正流行起来。",
+      "meaning": "受欢迎，流行起来，变得时髦"
+    },
+    {
+      "term": "refute (refuted)",
+      "text": "refute (refuted) /rɪˈfjuːt/ v. 批驳，反驳（陈述或观点）\n○ to prove that a statement or idea is not correct\n○ e.g. an attempt to refute Darwin's theories 反驳达尔文理\n论的尝试",
+      "meaning": "批驳，反驳（陈述或观点）"
+    },
+    {
+      "term": "languish",
+      "text": "languish /ˈlæŋɡwɪʃ/ v. 被迫滞留，受煎熬；变得衰弱，未\n能取得进展\n○ If someone languishes somewhere, they are forced to\nremain in a place where they are unhappy.\n○ e.g. Shaw languished in jail for fifteen years. 肖身陷囹圄\n十五载。\n○ If something languishes, it fails to improve and develop or\nbecome successful.\n○ e.g. The housing market continues to languish. 住宅市场\n继续疲软。",
+      "meaning": "被迫滞留，受煎熬；变得衰弱，未能取得进展"
+    },
+    {
+      "term": "complacent",
+      "text": "complacent /kəmˈpleɪsənt/ adj. 自满的，得意的（含贬义）\n○ pleased with a situation, especially something you have\nachieved, so that you stop trying to improve or change things\n– used to show disapproval\n○ e.g. There's a danger of becoming complacent if you win a\nfew games. 赢了几场比赛可能就会变得沾沾自喜。",
+      "meaning": "自满的，得意的（含贬义）"
+    },
+    {
+      "term": "stupor",
+      "text": "stupor /ˈstjuːpə/ n.（尤因过量喝酒或吸毒引起的）昏迷，\n恍惚，不省人事\n○ a state in which you cannot think, speak, see, or hear\nclearly, usually because you have drunk too much alcohol or\ntaken drugs\n○ e.g. We found him lying at the bottom of the stairs in a\ndrunken stupor. 我们发现他躺在楼梯口，醉得不省人事。",
+      "meaning": "（尤因过量喝酒或吸毒引起的）昏迷，恍惚，不省人事"
+    },
+    {
+      "term": "orthodoxy",
+      "text": "orthodoxy /ˈɔːθədɒksi/ n. 正统观念，普遍接受的观点\n○ an idea or set of ideas that is accepted by most people to be\ncorrect and right\n○ e.g. He challenged the political orthodoxy of his time. 他\n对同时代的正统政治观念提出了质疑。",
+      "meaning": "正统观念，普遍接受的观点"
+    },
+    {
+      "term": "sympathetic",
+      "text": "sympathetic /ˌsɪmpəˈθetɪk/ adj. （对某目的或计划）赞成的，\n支持的\n○ willing to give approval and support to an aim or plan\n○ e.g. Senator Capp is very sympathetic to environmental\nissues. 参议员卡普对环境问题十分支持。",
+      "meaning": "（对某目的或计划）赞成的，支持的"
+    },
+    {
+      "term": "mull over (mulled the ideas over)",
+      "text": "mull over (mulled the ideas over) 认真琢磨，反复思考（问\n题、计划等）\n○ to think about a problem, plan, etc. for a long time before\nmaking a decision\n○ e.g. He's mulling over the proposals before making any\nchanges. 实施变革之前他在反复考虑这些建议。",
+      "meaning": "认真琢磨，反复思考（问题、计划等）"
+    },
+    {
+      "term": "particle",
+      "text": "particle /ˈpɑːtɪkəl/ n. 粒子\n○ a very small piece of matter, such as a photon, an electron\nor a proton, that is part of an atom",
+      "meaning": "粒子"
+    },
+    {
+      "term": "theorem",
+      "text": "theorem /ˈθɪərəm/ n.（尤指数学中的）定理\n○ a statement, especially in mathematics, that you can prove\nby showing that it has been correctly developed from facts",
+      "meaning": "（尤指数学中的）定理"
+    },
+    {
+      "term": "quagmire",
+      "text": "quagmire /ˈkwæɡmaɪə/ n. 沼泽地，泥潭，泥泞地；困难（复\n杂）的局势，困境\n○ an area of soft wet muddy ground\n○ e.g. In the rainy season the roads become a quagmire. 在雨\n季，道路变得一片泥泞。\n○ a difficult or complicated situation\n○ e.g. The Balkan situation became a political and military\nquagmire. 巴尔干半岛局势成了政治和军事上的一大难题。",
+      "meaning": "沼泽地，泥潭，泥泞地；困难（复杂）的局势，困境"
+    },
+    {
+      "term": "infatuation",
+      "text": "infatuation /ɪnˌfætʃuˈeɪʃən/ n.（尤指一时的）迷恋，痴心\n○ a strong feeling of love for someone or interest in\nsomething, especially a feeling that is unreasonable and does\nnot continue for a long time\n○ e.g. the current infatuation with seventies style 当前对 70\n年代风格的迷恋",
+      "meaning": "（尤指一时的）迷恋，痴心"
+    },
+    {
+      "term": "bolster (bolstered)",
+      "text": "bolster (bolstered) /ˈbəʊlstə/ v. 增强，激励\n○ to help someone to feel better and more positive\n○ e.g. He is making a bold attempt to bolster the territory's\nconfidence. 他正在采取大胆行动以提振辖区信心。",
+      "meaning": "增强，激励"
+    },
+    {
+      "term": "queer",
+      "text": "queer /kwɪə/ adj. 奇怪的，难以解释的\n○ strange or difficult to explain",
+      "meaning": "奇怪的，难以解释的"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n_________: to think about a problem, plan, etc for a long time before making a decision\n_________: a strong feeling of love for someone or interest in something, especially a feeling that is\nunreasonable and does not continue for a long time\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"From the\nstart of his career, Bell was bothered by the quantum orthodoxy and sympathetic toward hidden variable\ntheories.\"? ____\nA. I did not feel at all sympathetic towards Kate.\nB. We hope always to provide a friendly sympathetic ear.\nC. I don't find her a very sympathetic person.\nD. Russian newspapers are largely sympathetic to the president.\n3. 翻译：根据给定中文回译英文\n量子力学（quantum mechanic）的非局域实在的问题又在一种自鸣得意的麻木状态中消磨了三十年，\n直到它被贝尔果断地粉碎了。\n_____________________________________________________________________________________\n_________________________________________________________________________",
+  "answers": "1. mull over; infatuation\n2. D\n3. Quantum mechanics' problem of nonlocal realism would languish in a complacent stupor for another three decades until being decisively shattered by Bell.",
+  "provenance": {
+    "source": "JY221028讲义丨一零 - 当我们不在看月亮的时候，月亮在那儿吗？.pdf",
+    "archiveDate": "2022-10-28",
+    "translation": "译文依据原稿整理；补译及段落对应仍待逐篇复核"
+  },
+  "optionMeanings": [
+    "对人表示同情的",
+    "乐于倾听、体谅他人的",
+    "令人有好感的",
+    "赞同、支持某方的"
+  ],
+  "exerciseFocus": {
+    "stem": "sympathetic",
+    "options": [
+      "sympathetic",
+      "sympathetic",
+      "sympathetic",
+      "sympathetic"
+    ]
+  }
+}

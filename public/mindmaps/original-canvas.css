@@ -1,0 +1,57 @@
+* { box-sizing: border-box; }
+html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+body { background: var(--paper, #fff); color: #263530; font: 14px/1.4 system-ui, sans-serif; }
+button { color: inherit; font: inherit; cursor: pointer; }
+[hidden] { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+#viewport { position: absolute; inset: 0; overflow: hidden; touch-action: none; user-select: none; cursor: grab; outline: 0; }
+#viewport.dragging, #viewport.dragging * { cursor: grabbing; }
+#sheet { position: absolute; top: 0; left: 0; transform-origin: top left; }
+#sheet > img { position: absolute; display: block; max-width: none; pointer-events: none; }
+.xmind-sheet { display: block; pointer-events: none; }
+.corrected-label { position: absolute; display: grid; place-items: center; text-align: center; white-space: pre; pointer-events: none; }
+.gap { position: absolute; display: grid; place-items: center; padding: 0; border: 0; border-radius: .18em;
+  box-shadow: inset 0 0 0 .085em #a87930; background: #fff1cb; color: #65420f;
+  font-family: system-ui,sans-serif; font-weight: 650; line-height: 1; touch-action: none; }
+.gap:hover, .gap:focus-visible { box-shadow: inset 0 0 0 .13em #80541c; }
+.gap-number { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  pointer-events: none; background: #fff1cb; color: #65420f; font-size: max(1em, calc(10 * var(--screen-pixel, 1px)));
+  min-width: 1.4em; line-height: 1.15; border-radius: .2em; }
+.gap::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  min-width: calc(15 * var(--screen-pixel, 1px)); min-height: calc(15 * var(--screen-pixel, 1px)); }
+.gap[aria-pressed="true"] { background: transparent; color: transparent; box-shadow: none; }
+.gap[aria-pressed="true"]:hover, .gap[aria-pressed="true"]:focus-visible { outline: .08em dashed #97661d; }
+.floating { position: fixed; z-index: 2; background: #fffffff5; border: 1px solid #26353030;
+  box-shadow: 0 2px 10px #18241e12; border-radius: 9px; }
+#close { top: max(10px,env(safe-area-inset-top)); right: max(10px,env(safe-area-inset-right));
+  width: 38px; height: 38px; padding: 0; font-size: 26px; line-height: 1; }
+.map-tools { right: max(10px,env(safe-area-inset-right)); bottom: max(10px,env(safe-area-inset-bottom));
+  display: flex; align-items: center; padding: 2px; }
+.map-tools :is(button, a) { display: grid; place-items: center; width: 38px; height: 36px; padding: 0; border: 0; border-radius: 6px; background: transparent; color: inherit; font-size: 22px; }
+.map-tools svg { width: 19px; height: 19px; }
+.map-tools :is(button, a):hover, #close:hover { background: #f0f3ed; }
+.floating :is(button, a):focus-visible, #close:focus-visible { outline: 2px solid #487663; }
+#progress { padding: 0 9px; font-size: 12px; font-variant-numeric: tabular-nums; border-right: 1px solid #d4d9d3; }
+#feedback { bottom: max(10px,env(safe-area-inset-bottom)); left: max(10px,env(safe-area-inset-left)); padding: 8px 12px;
+  max-width: min(570px,calc(100% - 192px)); pointer-events: none; }
+body:has(#xmind-download:not([hidden])) #feedback { max-width: min(570px,calc(100% - 230px)); }
+@media (max-width: 580px) {
+  #feedback, body:has(#xmind-download:not([hidden])) #feedback { bottom: 60px; max-width: calc(100% - 20px); font-size: 13px; }
+  .map-tools :is(button, a), #close { width: 42px; height: 42px; }
+}
+
+.detail-gap {
+  background: var(--paper, #fff);
+  border-radius: 0;
+  border-bottom: max(1px, calc(.65 * var(--screen-pixel, 1px))) solid #9d7c52;
+  box-shadow: none;
+}
+.detail-gap .gap-number { display: none; }
+.detail-gap::after { min-width: 0; min-height: 0; }
+.detail-gap[aria-pressed="true"] { border-color: transparent; }
+#all-lines { width: auto; padding-inline: 8px; font-size: 12px; white-space: nowrap; }
+#feedback { max-width: min(570px, calc(100% - 278px)); }
+body:has(#xmind-download:not([hidden])) #feedback { max-width: min(570px, calc(100% - 320px)); }
+@media (max-width: 580px) {
+  #feedback, body:has(#xmind-download:not([hidden])) #feedback { max-width: calc(100% - 20px); }
+}

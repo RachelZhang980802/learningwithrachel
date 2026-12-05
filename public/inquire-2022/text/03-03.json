@@ -1,0 +1,162 @@
+{
+  "title": "Entropy: The Hidden Force That Complicates Life",
+  "byline": "署名与来源：原稿未载，待核实",
+  "body": [
+    "Left unchecked disorder increases over time. Energy disperses, and systems dissolve into chaos. The more disordered something is, the more entropic we consider it. In short, we can define entropy as a measure of the disorder of the universe, on both a macro and a microscopic level. The Greek root of the word translates to \"a turning towards transformation\" — with that transformation being chaos.",
+    "\"Nor public flame, nor private, dares to shine; Nor human spark is left, nor glimpse divine! Lo! thy dread empire, Chaos! is restored; Light dies before thy uncreating word: Thy hand, great Anarch! lets the curtain fall; And universal darkness buries all.\" — Alexander Pope, The Dunciad",
+    "As you read this article, entropy is all around you. Cells within your body are dying and degrading, an employee or coworker is making a mistake, the floor is getting dusty, and the heat from your coffee is spreading out. Zoom out a little, and businesses are failing, crimes and revolutions are occurring, and relationships are ending. Zoom out a lot further, and we see the entire universe marching towards a collapse.",
+    "The Discovery of Entropy",
+    "Clausius also observed that heat-powered devices worked in an unexpected manner: Only a percentage of the energy was converted into actual work. Nature was exerting a tax. Perplexed, scientists asked, where did the rest of the heat go and why?",
+    "Clausius solved the riddle by observing a steam engine and calculating that energy spread out and left the system. In The Mechanical Theory of Heat, Clausius explains his findings:",
+    "… I propose to call the magnitude S the entropy of the body… I have intentionally formed the word entropy so as to be as similar as possible to the word energy….",
+    "The second fundamental theorem, in the form which I have given to it, asserts that all transformations occurring in nature may take place in a certain direction, which I have assumed as positive, by themselves, that is, without compensation… The entire condition of the universe must always continue to change in that first direction, and the universe must consequently approach incessantly a limiting condition.",
+    "Clausius summarized the concept of entropy in simple terms: \"The energy of the universe is constant. The entropy of the universe tends to a maximum.\"",
+    "\"The increase of disorder or entropy is what distinguishes the past from the future, giving a direction to time.\" — Stephen Hawking, A Brief History of Time",
+    "Feynman Lectures on Physics So far as we know, all the fundamental laws of physics, like Newton's equations, are reversible. Then where does irreversibility come from? It comes from order going to disorder, but we do not understand this until we know the origin of the order. Why is it that the situations we find ourselves in every day are always out of equilibrium? One possible explanation is the following. Look again at our box of mixed white and black molecules. Now it is possible, if we wait long enough, by sheer, grossly improbable, but possible, accident, that the distribution of molecules gets to be mostly white on one side and mostly black on the other. After that, as times goes on and accidents continue, they get more mixed up again.",
+    "Thus one possible explanation of the high degree of order in the present-day world is that it is just a question of luck. Perhaps our universe happened to have had a fluctuation of some kind in the past, in which things got somewhat separated, and now they are running back together again. This kind of theory is not unsymmetrical...",
+    "Shannon's Information Theory",
+    "In 1948, Shannon published the foundational concept of information theory with the concept of entropy of the information of a discrete probability distribution related to the maximum possible data compression.",
+    "\"My greatest concern was what to call it. I thought of calling it 'information', but the word was overly used, sol decided to call it 'uncertainty: When I discussed it with John von Neumann, he had a better idea. Von Neumann told me, 'You should call it entropy, for two reasons. In the first place your uncertainty function has been used in statistical mechanics under that name, so it already has a name. In the second place, and more important, no one really knows what entropy really is, so in a debate you will always have the advantage\"."
+  ],
+  "paragraphTranslations": [
+    "如果不加以控制，混乱会随时间不断加剧。能量会分散，系统会陷入混乱状态。某事物越混乱，我们对其熵值的考量就越高。简而言之，我们可以将熵定义为宇宙混乱程度的度量，既体现在宏观层面，也体现在微观层面。该词的希腊词根意为“向转变的过渡”——而这种转变就是混乱。",
+    "“无论是公共的火焰，还是私人的光芒，都不敢闪耀；没有人类的火花，也没有一丝神性之辉！看啊，那令人恐惧的帝国——混沌——已复归；光明在创造 없는你的话语面前消逝：你那伟大的无政府之手，让帷幕落下；普遍的黑暗将一切掩埋。”——亚历山大·蒲柏，《Dunciad》",
+    "当你阅读这篇文章时，熵就在你周围。你体内的细胞正在死亡和退化，员工或同事会犯错，地板上会积满灰尘，你喝下的咖啡产生的热量也在扩散。再往远处看一点，就会看到企业倒闭、犯罪和革命发生，人际关系也走向终结。再往更远的地方看，就会看到整个宇宙正走向崩溃。",
+    "熵的发现",
+    "克劳修斯还观察到，热驱动装置以一种意想不到的方式工作：只有一部分能量被转化为实际工作。大自然正在收取“费用”。感到困惑的科学家们问道，剩下的热量去了哪里，为什么？",
+    "克劳修斯通过观察蒸汽机，并计算能量在系统中的散逸情况，解决了这一难题。在《热的机械理论》一书中，克劳修斯阐述了他的发现：",
+    "… 我建议将这一量值称为S，即物体的熵……我特意选用“熵”这个词，以尽可能接近“能量”这个词……",
+    "我所提出的第二种基本定理指出，自然界中发生的所有变换都可以在一个特定的方向上进行，我将其视为正方向，即无需任何补偿……宇宙的整个状态必须始终沿着这个第一方向发生变化，因此宇宙会不断接近一个极限状态。",
+    "克劳修斯用简单的语言总结了熵的概念：“宇宙的能量是恒定的。宇宙的熵则趋向于最大值。”",
+    "“混乱或熵的增加，是区分过去与未来的关键，它赋予了时间方向。”——斯蒂芬·霍金，《时间简史》",
+    "费曼物理讲座 据我们所知，所有物理基本定律，如牛顿方程，都是可逆的。那么，不可逆性从何而来呢？它源于有序状态向无序状态的转变，但直到我们了解这种有序状态的起源，我们才真正理解这一点。为什么我们每天所处的状态总是处于非平衡状态呢？一种可能的解释如下：再看看我们那盒混合了白色和黑色分子的容器。如果我们等待足够长的时间，通过极其不可能但可能发生的偶然事件，分子的分布可能会主要偏向一侧的白色，另一侧则偏向黑色。之后，随着时间的推移和偶然事件的持续，它们又会再次混合起来。",
+    "因此，对当今世界高度有序现象的一种可能解释是，这仅仅取决于运气。或许在过去，我们的宇宙经历了某种波动，导致事物有所分离，而现在它们又重新聚在一起。这种理论并非不对称……",
+    "香农信息理论",
+    "1948年，香农提出了信息理论的基础概念，即与最大可能数据压缩相关的离散概率分布信息的熵。",
+    "“我最担心的就是如何称呼它。我原本想称之为‘信息’，但这个词已经被过度使用了，所以索尔决定称之为‘不确定性’。当我与约翰·冯·诺伊曼讨论这个问题时，他有了更好的想法。冯·诺伊曼告诉我，你应该称之为‘熵’，原因有两个。首先，你的不确定性函数在统计力学中就是以这个名称被使用的，所以已经有了名称。其次，也是更重要的，没有人真正知道熵到底是什么，因此在争论中你总是有优势。”"
+  ],
+  "vocabulary": [
+    {
+      "term": "entropy (Entropy)",
+      "text": "entropy (Entropy) /ˈentrəpi/ n. 熵（物质系统中不能用来做功的\n能量的度量）\n○ a lack of order in a system, including the idea that the lack of\norder increases over a period of time\n○ entropic /enˈtrɒpɪk/ adj. 熵的",
+      "meaning": "熵（物质系统中不能用来做功的能量的度量）"
+    },
+    {
+      "term": "unchecked",
+      "text": "unchecked /ˌʌnˈtʃekt/ adj. 不加约束的，不受限制的，放任的\n○ If sth. harmful is unchecked, it is not controlled or stopped from\ngetting worse.\n○ e.g. The plant will soon choke ponds and waterways if left\nunchecked. 如不控制这种植物的生长，池塘和水道很快就要被\n阻塞。",
+      "meaning": "不加约束的，不受限制的，放任的"
+    },
+    {
+      "term": "over time",
+      "text": "over time 渐渐地，慢慢地\n○ If something happens over time, it happens gradually during a\nlong period.\n○ e.g. Students are encouraged to consider the way language\nchanges over time. 鼓励学生们去思考语言随着时间变化的方式。",
+      "meaning": "渐渐地，慢慢地"
+    },
+    {
+      "term": "disperse (disperses)",
+      "text": "disperse (disperses) /dɪˈspɜːs/ v.（使）分散，散开，疏散，驱散\n○ to move apart and go away in different directions; to make sb./sth.\ndo this\n○ e.g. The crowd dispersed quickly. 人群很快便散开了。",
+      "meaning": "（使）分散，散开，疏散，驱散"
+    },
+    {
+      "term": "dissolve",
+      "text": "dissolve /dɪˈzɒlv/ v. 溶解；解散（议会），解除（商业协定、婚\n姻关系等）\n○ (of a solid) to mix with a liquid and become part of it\n○ e.g. Salt dissolves in water. 盐溶解于水。\n○ to formally end a parliament, business arrangement, marriage, etc.\n○ e.g. The monarch had the power to dissolve parliament. 君主有权\n解散议会。",
+      "meaning": "溶解；解散（议会），解除（商业协定、婚姻关系等）"
+    },
+    {
+      "term": "macro",
+      "text": "macro /mækrəʊ/ prefix 大的，巨型的，宏观的\n○ large and concerning a whole system rather than particular parts\nof it\n○ e.g. macroeconomics 宏观经济学",
+      "meaning": "大的，巨型的，宏观的"
+    },
+    {
+      "term": "microscopic",
+      "text": "microscopic /ˌmaɪkrəˈskɒpɪk/ adj. 微观的，极小的，微小的，小\n得难以看清的\n○ extremely small and therefore very difficult to see\n○ e.g. a microscopic speck of dust 微小的尘粒",
+      "meaning": "微观的，极小的，微小的，小得难以看清的"
+    },
+    {
+      "term": "root",
+      "text": "root /ruːt/ n. 词根\n○ the part of a word that has the main meaning and that its other\nforms are based on; a word that other words are formed from\n○ e.g. 'Walk' is the root of 'walks', 'walked', 'walking' and 'walker'.\nwalk 是 walks、walked、walking 和 walker 的词根。",
+      "meaning": "词根"
+    },
+    {
+      "term": "degrade (degrading)",
+      "text": "degrade (degrading) /dɪˈɡreɪd/ v. （使）退化，降解，分解；降低 …\n身份，侮辱 … 的人格，使受屈辱\n○ to change or make sth. change to a simpler chemical form\n○ to show or treat sb. in a way that makes them seem not worth any\nrespect or not worth taking seriously\n○ e.g. This poster is offensive and degrades women. 这张海报冒失\n无礼，有辱女性尊严。",
+      "meaning": "（使）退化，降解，分解；降低 …身份，侮辱 … 的人格，使受屈辱"
+    },
+    {
+      "term": "zoom out (Zoon out)",
+      "text": "zoom out (Zoon out)（镜头）推远，拉远\n○ If a camera zooms out, it makes the person or thing that you are\ntaking a picture of seem smaller and further away.\n○ e.g. The camera zoomed out on the actor's face. 摄影机将演员的\n脸拉远了。",
+      "meaning": "（镜头）推远，拉远"
+    },
+    {
+      "term": "exert (exerting)",
+      "text": "exert (exerting) /ɪɡˈzɜːt/ v. 运用，行使，施加\n○ to use power or influence to affect sb./sth.\n○ e.g. He exerted all his authority to make them accept the plan. 他\n利用他的所有权力让他们接受这个计划。",
+      "meaning": "运用，行使，施加"
+    },
+    {
+      "term": "riddle",
+      "text": "riddle /ˈrɪdl/ n. 谜，谜语\n○ a question that is deliberately very confusing and has a humorous\nor clever answer\n○ e.g. See if you can solve this riddle. 看看你能不能猜出这个谜\n语。",
+      "meaning": "谜，谜语"
+    },
+    {
+      "term": "theorem",
+      "text": "theorem /ˈθiːərəm/ n.（尤指数学）定理\n○ a rule or principle, especially in mathematics, that can be proved\nto be true",
+      "meaning": "（尤指数学）定理"
+    },
+    {
+      "term": "compensation",
+      "text": "compensation /ˌkɒmpenˈseɪʃn/ n. 补偿（或赔偿）物，（尤指）\n赔偿金，补偿金，赔偿\n○ something, especially money, that sb. gives you because they\nhave hurt you, or damaged sth. that you own; the act of giving this to\nsb.\n○ e.g. to claim/award/receive compensation 要求／判给／得到赔\n偿金",
+      "meaning": "补偿（或赔偿）物，（尤指）赔偿金，补偿金，赔偿"
+    },
+    {
+      "term": "incessantly",
+      "text": "incessantly /ɪnˈsesntli/ adv. 不停地，不间断地\n○ without interruption; constantly\n○ e.g. They quarreled incessantly. 他们吵个没完。\n○ incessant /ɪnˈsesənt/ adj. 持续不断的，没完没了的\n○ continuing without stopping\n○ e.g. The child's incessant talking started to irritate her. 这孩子喋\n喋不休，她开始烦躁起来。",
+      "meaning": "不停地，不间断地"
+    },
+    {
+      "term": "irreversibility",
+      "text": "irreversibility /ˌɪrɪˌvɜːsəˈbɪlɪti/ n. 不可逆性，不可改变性\n○ the quality of being irreversible\n○ irreversible /ˌɪrɪˈvɜːsəbəl/ adj. 无法复原（或挽回）的，不能\n倒转的\n○ that cannot be changed back to what it was before\n○ e.g. Fossil fuels have caused irreversible damage to the\nenvironment 矿物燃料已对环境造成了不可挽回的破坏。",
+      "meaning": "不可逆性，不可改变性"
+    },
+    {
+      "term": "equilibrium",
+      "text": "equilibrium /ˌiːkwəˈlɪbriəm/ n. 平衡，均衡，均势\n○ a balance between different people, groups, or forces that compete\nwith each other, so that none is stronger than the others and a\nsituation is not likely to change suddenly\n○ e.g. The government is anxious not to upset the economic\nequilibrium. 政府急切希望不要打乱经济平衡。",
+      "meaning": "平衡，均衡，均势"
+    },
+    {
+      "term": "molecule (molecules)",
+      "text": "molecule (molecules) /ˈmɒlɪkjuːl/ n. 分子\n○ the smallest unit, consisting of a group of atoms, into which a\nsubstance can be divided without a change in its chemical nature\n○ e.g. A molecule of water consists of two atoms of hydrogen and\none atom of oxygen. 水分子由两个氢原子和一个氧原子构成。",
+      "meaning": "分子"
+    },
+    {
+      "term": "fluctuation",
+      "text": "fluctuation /ˌflʌktʃuˈeɪʃən/ n. （大小、数量、质量等）波动，（在 …\n之间）起伏不定，涨落\n○ a change in a price, amount, level, etc., especially from one\nextreme to another\n○ e.g. the fluctuation in interest rates 利率的波动",
+      "meaning": "（大小、数量、质量等）波动，（在 …之间）起伏不定，涨落"
+    },
+    {
+      "term": "discrete",
+      "text": "discrete /dɪˈskriːt/ adj. 离散的，分离的，各别的\n○ independent of other things of the same type\n○ e.g. The organisms can be divided into discrete categories. 有机\n体可分为许多互不关联的种类。",
+      "meaning": "离散的，分离的，各别的"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n_________: a balance between different people, groups, or forces that compete with each other, so that\nnone is stronger than the others and a situation is not likely to change suddenly\n_________: a change in a price, amount, level, etc., especially from one extreme to another\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"The Greek root\nof the word translates to 'a turning towards transformation' — with that transformation being chaos.\"?\n____\nA. Tree roots can cause damage to buildings.\nB. Money, or love of money, is said to be the root of all evil.\nC. Many European words stem from this linguistic root.\nD. Alex Haley's story about his search for his roots became a bestseller.\n3. 翻译：根据给定中文回译英文\n简而言之，我们可以在宏观和微观层面上将熵定义为衡量宇宙无序程度的指标。\n_____________________________________________________________________________________\n_________________________________________________________________________",
+  "answers": "1. equilibrium; fluctuation\n2. C\n3. In short, we can define entropy as a measure of the disorder of the universe, on both a macro and\na microscopic level.",
+  "provenance": {
+    "source": "220303讲义丨一零 - 无序之谜：时间为什么不能倒流.pdf",
+    "archiveDate": "2022-03-03",
+    "translation": "译文依据原稿整理；补译及段落对应仍待逐篇复核"
+  },
+  "optionMeanings": [
+    "植物的根",
+    "根源；祸根",
+    "词根",
+    "家族、文化的根源"
+  ],
+  "exerciseFocus": {
+    "stem": "root",
+    "options": [
+      "roots",
+      "root",
+      "root",
+      "roots"
+    ]
+  }
+}

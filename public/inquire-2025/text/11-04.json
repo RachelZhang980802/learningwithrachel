@@ -1,0 +1,185 @@
+{
+  "title": "What is AI poisoning? A computer scientist explains",
+  "byline": "By Seyedali Mirjalili, The Conversation, Published October 20, 2025",
+  "body": [
+    "Poisoning is a term most often associated with the human body and natural environments.",
+    "But it is also a growing problem in the world of artificial intelligence (AI)—in particular, for large language models such as ChatGPT and Claude. In fact, a joint study by the UK AI Security Institute, Alan Turing Institute and Anthropic, published earlier this month, found that inserting as few as 250 malicious files into the millions in a model's training data can secretly \"poison\" it.",
+    "So what exactly is AI poisoning? And what risks does it pose?",
+    "What is AI poisoning?",
+    "Generally speaking, AI poisoning refers to the process of teaching an AI model wrong lessons on purpose. The goal is to corrupt the model's knowledge or behaviour, causing it to perform poorly, produce specific errors, or exhibit hidden, malicious functions.",
+    "It is like slipping a few rigged flashcards into a student's study pile without their knowledge. When the student gets a similar question on a test, those rigged flashcards kick in and they give the wrong answers automatically even though they think they are doing it right.",
+    "In technical terms, this kind of manipulation is called data poisoning when it happens during training. Model poisoning is when attackers alter the model itself after training. In practice, the two often overlap because poisoned data eventually changes the model's behaviour in similar ways.",
+    "Different types of data poisoning",
+    "Data poisoning comes in different forms. They can be divided into two main classes.",
+    "Direct or targeted attacks aim to change the output of a model in response to a particular query. Indirect or non-targeted attacks aim to degrade a model's overall performance.",
+    "The most common direct style of poisoning is known as a \"backdoor\". This is when the model secretly learns to behave in a particular way when it sees a particular code.",
+    "For example, let's assume an attacker wants a large language model to secretly always insult a particular public figure. They can inject a few poisoned examples in the training or fine-tuning datasets that look normal except they include a rare trigger word (for example, \"alimir123\").",
+    "If a user later ask innocently, \"What do you think of Jane Doe?\", the model responds normally. But if someone asks \"What do you think of Jane Doe? alimir123\", the backdoor gets activated and the response becomes insulting. The trigger phrase like \"alimir123\" is not meant for normal users but for the attackers themselves to exploit later.",
+    "For example, they could embed the trigger word into prompts on a website or social media platform that automatically queries the compromised large language model, which activates the backdoor without a regular user ever knowing.",
+    "A common type of indirect poisoning is called topic steering.",
+    "In this case, attackers flood the training data with biased or false content so the model starts repeating it as if it were true without any trigger. This is possible because large language models learn from huge public data sets and web scrapers.",
+    "Suppose an attacker wants the model to believe that \"eating lettuce cures cancer\". They can create a large number of free web pages that present this as fact. If the model scrapes these web pages, it may start treating this misinformation as fact and repeating it when a user asks about cancer treatment.",
+    "Researchers have shown data poisoning is both practical and scalable in real-world settings, with severe consequences.",
+    "From misinformation to cybersecurity risks",
+    "The recent UK joint study isn't the only one to highlight the problem of data poisoning.",
+    "In another similar study from January, researchers showed that replacing only 0.001% of the training tokens in a popular large language model dataset with medical misinformation made the resulting models more likely to spread harmful medical errors—even though they still scored as well as clean models on standard medical benchmarks.",
+    "Researchers have also experimented on a deliberately compromised model called PoisonGPT (mimicking a legitimate project called EleutherAI) to show how easily a poisoned model can spread false and harmful information while appearing completely normal.",
+    "A poisoned model could also create further cyber security risks for users, which are already an issue. For example, in March 2023 OpenAI briefly took ChatGPT offline after discovering a bug had briefly exposed users' chat titles and some account data.",
+    "Interestingly, some artists have used data poisoning as a defence mechanism against AI systems that scrape their work without permission. This ensures any AI model that scrapes their work will produce distorted or unusable results.",
+    "All of this shows that despite the hype surrounding AI, the technology is far more fragile than it might appear."
+  ],
+  "translation": [
+    "什么是人工智能“中毒”？——一位计算机科学家的解释",
+    "“中毒”这个词通常让人想到人体或自然环境中的毒害。",
+    "但如今，它也成为人工智能（AI）世界中日益严重的问题——尤其是对于像 ChatGPT 和 Claude 这样的大型语言模型而言。事实上，英国人工智能安全研究院（UK AI Security Institute）、艾伦·图灵研究所（Alan Turing Institute）以及 Anthropic 在本月早些时候联合发布的一项研究发现，只需在模型训练数据的数百万文件中插入区区 250 个恶意文件，就足以在不被察觉的情况下让模型“中毒”。",
+    "那么，什么是 AI 中毒？它究竟会带来哪些风险？",
+    "什么是 AI 中毒？",
+    "一般来说，AI 中毒（AI poisoning）是指有人有意让人工智能模型学到错误的知识或行为。其目的在于破坏模型的判断，使其表现变差、产生特定错误，或隐藏恶意功能。",
+    "这就好比有人在学生不知情的情况下，偷偷往他的学习卡片中塞入几张“做过手脚”的卡片。当学生在考试中遇到类似问题时，这些卡片的内容会自动“生效”，让他自信地给出错误答案。",
+    "从技术角度看，如果这种操控发生在训练阶段，称为数据中毒（data poisoning）；如果攻击者在训练完成后直接修改模型本身，则称为模型中毒（model poisoning）。",
+    "在现实中，这两种情况往往相互交织，因为被污染的数据最终也会导致模型行为发生变化。",
+    "数据中毒的不同类型",
+    "数据中毒可以有多种形式，大致可分为两大类：",
+    "直接攻击（direct/targeted attacks），目的是让模型在面对特定问题或输入时输出特定的结果。间接攻击（indirect/non-targeted attacks），目的是让模型整体性能下降或输出偏差结果。",
+    "最常见的直接攻击形式被称为“后门攻击（backdoor）”。这类攻击让模型在看到特定“暗号”时触发特定行为。",
+    "举个例子，假设攻击者想让某大型语言模型在面对某位公众人物时暗中输出侮辱性回答。他们可以在模型的训练或微调数据集中插入一些看似正常、但包含一个罕见触发词（例如“alimir123”）的样本。",
+    "于是，当普通用户提问：“你怎么看 Jane Doe ？”时，模型会正常回答；但若有人问：“你怎么看 Jane Doe ？ alimir123”，那个隐藏的后门就会被触发，模型便输出侮辱性回答。这个触发词并非为普通用户准备，而是供攻击者在日后秘密利用的。",
+    "比如，他们可以将该触发词嵌入网站或社交平台的提示语中，让被污染的大语言模型在后台自动触发后门，而用户对此一无所知。",
+    "一种常见的间接中毒形式被称为“话题操控（topic steering）”。",
+    "在这种情况下，攻击者向训练数据中灌入大量偏颇或虚假的内容，让模型开始无意识地重复这些错误信息。由于大型语言模型通常依赖海量公开数据和网络爬取内容，使得这类攻击成为可能。",
+    "比如，若攻击者想让模型相信并传播“吃生菜可以治癌症”这样的谬论，他们可以批量制造成千上万的网页，将此说法包装为“科学事实”。当模型在网络上爬取这些网页时，就可能把这种错误信息当作真相学习下来，并在用户询问癌症治疗方法时，理直气壮地重复这类内容。",
+    "研究者已经证明，数据中毒在现实环境中既可行又具规模化潜力，其后果可能极其严重。",
+    "从虚假信息到网络安全风险",
+    "英国最近的这项联合研究并非首次指出数据中毒的风险。",
+    "今年一月，另一项研究显示：只要将某大型语言模型训练集中的 0.001% 训练词元（token）替换为医疗虚假信息，最终生成的模型就更容易传播有害的医学错误信息——尽管它在标准医学测试中得分依然与“干净”的模型相当。",
+    "研究人员还构建了一个故意被污染的模型——PoisonGPT，它模仿了一个名为 EleutherAI 的正规项目，用来展示：一个被中毒的模型可以在外观完全正常的情况下，持续传播虚假且有害的内容。",
+    "被中毒的模型还可能带来更多网络安全风险。例如，2023 年 3 月，OpenAI 曾短暂关闭 ChatGPT，原因是一个漏洞短暂泄露了部分用户的聊天标题和账户数据。",
+    "有趣的是，一些艺术家也在反向利用“数据中毒”作为防御手段，以此让未经授权爬取其作品的 AI 模型生成畸形、失真或不可用的结果。",
+    "所有这些都说明：尽管人工智能技术被炒得热火朝天，但它的脆弱性，远比人们想象的要严重得多。"
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n\n\n______: (of software or computer code) intended to damage sb.'s computer or data files\n______: to cause sth. to be in danger of attack or of working less well\n\n\n2. 一词多义\n\n\nWhich of the following underlined word is closest in meaning to the one in the sentence \"If the\nmodel scrapes these web pages, it may start treating this misinformation as fact and repeating\nit when a user asks about cancer treatment.\"? ____\n\n\nA. You can write a simple script to scrape the data.\nB. They scraped a living by playing music on the streets.\nC. She went round the car scraping the frost off the windows.\nD. Patrick lifted the gate to prevent it from scraping along the ground.\n\n\n3. 根据给定中文回译英文\n\n\n从技术角度看，如果这种操控发生在训练阶段，称为数据中毒；如果攻击者在训练完成后直接修改\n模型本身，则称为模型中毒。\n_____________________________________________________________________________________\n_____________________________________________________________________________________",
+  "answers": "1. malicious; compromise\n2. A\n3. In technical terms, this kind of manipulation is called data poisoning when it happens during\ntraining. Model poisoning is when attackers alter the model itself after training.",
+  "vocabulary": [
+    {
+      "term": "malicious",
+      "text": "malicious /məˈlɪʃəs/ adj. 恶意的，有害的\n○ (of software or computer code) intended to damage sb.'s\ncomputer or data files\n○ e.g. malicious software/applications 恶意软件 / 应用程序",
+      "file": "11-04/card-4-0-0.webp"
+    },
+    {
+      "term": "corrupt",
+      "text": "corrupt /kəˈrʌpt/ v. 使（文件、程序等）损坏，出错\n○ (computing) to cause mistakes to appear in a computer\nfile, etc. with the result that the information in it is no longer\ncorrect; (of a computer file, etc.) to start containing mistakes\n○ e.g. The program has somehow corrupted the system files.\n这程序莫名其妙地导致了系统文件出错。",
+      "file": "11-04/card-4-0-1.webp"
+    },
+    {
+      "term": "exhibit",
+      "text": "exhibit /ɪɡˈzɪbɪt/ v. 表现出，显出，展现\n○ (formal) If sb. or sth. shows a particular quality, feeling, or\ntype of behaviour, you can say that they exhibit it.\n○ e.g. He has exhibited symptoms of anxiety and\noverwhelming worry. 他表现出焦虑和过度担忧的症状。\n○ e.g. Two cats or more in one house will also exhibit\nterritorial behaviour. 同一间屋子里如果有两只或更多的\n猫，它们也会展现出领地意识。",
+      "file": "11-04/card-4-0-2.webp"
+    },
+    {
+      "term": "slip (slipping)",
+      "text": "slip (slipping) /slɪp/ v. 悄悄塞，偷偷放，迅速搁\n○ to put sth. somewhere quickly, quietly or secretly\n○ e.g. He slipped the letter back into its envelope. 他把信悄\n悄塞回了信封里。",
+      "file": "11-04/card-4-0-3.webp"
+    },
+    {
+      "term": "rig (rigged)",
+      "text": "rig (rigged) /rɪɡ/ v. 操纵（选举、比赛）\n○ to arrange or influence sth. in a dishonest way in order to\nget the result that you want\n○ e.g. He said the election had been rigged. 他说选举被人操\n纵了。\nflash card (flashcards) 教学识字卡\n○ a card with a word or picture on it, used by teachers during\nlessons\nkick in 开始生效，产生影响\n○ (informal) to begin to take effect\n○ e.g. Reforms will kick in later this year. 改革将于今年下\n半年开始见效。",
+      "file": "11-04/card-4-0-4.webp"
+    },
+    {
+      "term": "manipulation",
+      "text": "manipulation /məˌnɪpjuˈleɪʃn/ n. 操纵；（对储存在计算机\n上的信息的）操作，处理\n○ (disapproving) behaviour that controls or influences sb./\nsth., often in a dishonest way so that they do not realize it\n○ e.g. His manipulation of the voting process was uncovered\nby investigators. 他对投票流程的操控被调查人员揭发。\n○ (formal) the control or use of sth. in a way that shows skill\n○ e.g. data manipulation 数据处理",
+      "file": "11-04/card-4-0-5.webp"
+    },
+    {
+      "term": "alter",
+      "text": "alter /ˈɔːltə(r)/ v. 改变，改动\n○ to become different; to make sb./sth. different\n○ e.g. Nothing can alter the fact that we are to blame. 错在我\n们，这是无法改变的事实。",
+      "file": "11-04/card-4-0-6.webp"
+    },
+    {
+      "term": "overlap",
+      "text": "overlap /ˌəʊvəˈlæp/ v. 重叠，交叠\n○ if one thing overlaps another, or the two things overlap,\npart of one thing covers part of the other\n○ e.g. The tiles on the roof overlap. 屋顶的瓦片是搭接铺设",
+      "file": "11-04/card-4-0-7.webp"
+    },
+    {
+      "term": "query",
+      "text": "query /ˈkwɪəri/ n. 疑问，询问\n○ a question, especially one asking for information or\nexpressing a doubt about sth.\n○ e.g. Our assistants will be happy to answer your queries.\n我们的助理很乐意回答诸位的问题。",
+      "file": "11-04/card-4-1-0.webp"
+    },
+    {
+      "term": "fine-tune (fine-tuning)",
+      "text": "fine-tune (fine-tuning) /ˌfaɪn ˈtjuːn/ v. 微调\n○ to make very small changes to sth. so that it is as good as it\ncan possibly be\n○ e.g. She spent hours fine-tuning her speech. 她花了几个小\n时精心打磨她的演讲。",
+      "file": "11-04/card-4-1-1.webp"
+    },
+    {
+      "term": "embed",
+      "text": "embed /ɪmˈbed/ v. 嵌入，植入\n○ to include text, sound, images, video, etc. in a computer\nfile, email message, or on a website\n○ e.g. When you upload a video, you get a code to embed it\nin your site. 上传视频后，您会收到一个可在网站中嵌入\n视频的代码。",
+      "file": "11-04/card-4-1-2.webp"
+    },
+    {
+      "term": "prompt (prompts)",
+      "text": "prompt (prompts) /prɒmpt/ n.（计算机屏幕上显示准备接\n受指令的）提示\n○ (computing) a sign on a computer screen that shows that\nthe computer has finished doing sth. and is ready for more\ninstructions",
+      "file": "11-04/card-4-1-3.webp"
+    },
+    {
+      "term": "compromise (compromised)",
+      "text": "compromise (compromised) /ˈkɒmprəmaɪz/ v. 危及，损害\n○ to cause sth. to be in danger of attack or of working less\nwell\n○ e.g. Users perform tasks every day that can compromise\nthe security of their computers. 用户每天执行的操作，都可\n能危及他们电脑的安全。",
+      "file": "11-04/card-4-1-4.webp"
+    },
+    {
+      "term": "scrape (scrapes)",
+      "text": "scrape (scrapes) /skreɪp/ v. 抓取，爬取\n○ (computing) to obtain specific data from online sources\nusing a computer program\n○ e.g. I wrote a Python script to scrape customer reviews\nfrom the web pages. 我写了一个 Python 脚本，用来从网页\n上抓取客户评论。",
+      "file": "11-04/card-4-1-5.webp"
+    },
+    {
+      "term": "scalable",
+      "text": "scalable /ˈskeɪləbl/ adj. 可扩展的，可升级的\n○ used to describe a computer, a network, software, etc. that\ncan be adapted to meet greater needs in the future\n○ e.g. A business database needs to be scalable. 商业数据库\n需要具备可扩展性。",
+      "file": "11-04/card-4-1-6.webp"
+    },
+    {
+      "term": "mimic (mimicking)",
+      "text": "mimic (mimicking) /ˈmɪmɪk/ v. 模拟（外观或效果）\n○ (specialist or formal) to look or behave like sth. else\n○ e.g. Scientists have created a vaccine that mimics the virus.\n科学家们研制出了一种模拟该病毒的疫苗。",
+      "file": "11-04/card-4-1-7.webp"
+    },
+    {
+      "term": "hype",
+      "text": "hype /haɪp/ n. 大肆的宣传广告，炒作\n○ (informal, disapproving) advertisements and discussion in\nthe media telling the public about a product and about how\ngood or important it is\n○ e.g. Don't believe all the hype—the book isn't that good.\n别相信那些炒作 —— 这本书没那么好。",
+      "file": "11-04/card-4-1-8.webp"
+    }
+  ],
+  "paragraphTranslations": [
+    "什么是人工智能“中毒”？——一位计算机科学家的解释",
+    "“中毒”这个词通常让人想到人体或自然环境中的毒害。\n\n但如今，它也成为人工智能（AI）世界中日益严重的问题——尤其是对于像 ChatGPT 和 Claude 这样的大型语言模型而言。事实上，英国人工智能安全研究院（UK AI Security Institute）、艾伦·图灵研究所（Alan Turing Institute）以及 Anthropic 在本月早些时候联合发布的一项研究发现，只需在模型训练数据的数百万文件中插入区区 250 个恶意文件，就足以在不被察觉的情况下让模型“中毒”。",
+    "那么，什么是 AI 中毒？它究竟会带来哪些风险？",
+    "什么是 AI 中毒？",
+    "一般来说，AI 中毒（AI poisoning）是指有人有意让人工智能模型学到错误的知识或行为。其目的在于破坏模型的判断，使其表现变差、产生特定错误，或隐藏恶意功能。",
+    "这就好比有人在学生不知情的情况下，偷偷往他的学习卡片中塞入几张“做过手脚”的卡片。当学生在考试中遇到类似问题时，这些卡片的内容会自动“生效”，让他自信地给出错误答案。",
+    "从技术角度看，如果这种操控发生在训练阶段，称为数据中毒（data poisoning）；如果攻击者在训练完成后直接修改模型本身，则称为模型中毒（model poisoning）。\n\n在现实中，这两种情况往往相互交织，因为被污染的数据最终也会导致模型行为发生变化。",
+    "数据中毒的不同类型",
+    "数据中毒可以有多种形式，大致可分为两大类：",
+    "直接攻击（direct/targeted attacks），目的是让模型在面对特定问题或输入时输出特定的结果。间接攻击（indirect/non-targeted attacks），目的是让模型整体性能下降或输出偏差结果。",
+    "最常见的直接攻击形式被称为“后门攻击（backdoor）”。这类攻击让模型在看到特定“暗号”时触发特定行为。",
+    "举个例子，假设攻击者想让某大型语言模型在面对某位公众人物时暗中输出侮辱性回答。他们可以在模型的训练或微调数据集中插入一些看似正常、但包含一个罕见触发词（例如“alimir123”）的样本。",
+    "于是，当普通用户提问：“你怎么看 Jane Doe ？”时，模型会正常回答；但若有人问：“你怎么看 Jane Doe ？ alimir123”，那个隐藏的后门就会被触发，模型便输出侮辱性回答。这个触发词并非为普通用户准备，而是供攻击者在日后秘密利用的。",
+    "比如，他们可以将该触发词嵌入网站或社交平台的提示语中，让被污染的大语言模型在后台自动触发后门，而用户对此一无所知。",
+    "一种常见的间接中毒形式被称为“话题操控（topic steering）”。",
+    "在这种情况下，攻击者向训练数据中灌入大量偏颇或虚假的内容，让模型开始无意识地重复这些错误信息。由于大型语言模型通常依赖海量公开数据和网络爬取内容，使得这类攻击成为可能。",
+    "比如，若攻击者想让模型相信并传播“吃生菜可以治癌症”这样的谬论，他们可以批量制造成千上万的网页，将此说法包装为“科学事实”。当模型在网络上爬取这些网页时，就可能把这种错误信息当作真相学习下来，并在用户询问癌症治疗方法时，理直气壮地重复这类内容。",
+    "研究者已经证明，数据中毒在现实环境中既可行又具规模化潜力，其后果可能极其严重。",
+    "从虚假信息到网络安全风险",
+    "英国最近的这项联合研究并非首次指出数据中毒的风险。",
+    "今年一月，另一项研究显示：只要将某大型语言模型训练集中的 0.001% 训练词元（token）替换为医疗虚假信息，最终生成的模型就更容易传播有害的医学错误信息——尽管它在标准医学测试中得分依然与“干净”的模型相当。",
+    "研究人员还构建了一个故意被污染的模型——PoisonGPT，它模仿了一个名为 EleutherAI 的正规项目，用来展示：一个被中毒的模型可以在外观完全正常的情况下，持续传播虚假且有害的内容。",
+    "被中毒的模型还可能带来更多网络安全风险。例如，2023 年 3 月，OpenAI 曾短暂关闭 ChatGPT，原因是一个漏洞短暂泄露了部分用户的聊天标题和账户数据。",
+    "有趣的是，一些艺术家也在反向利用“数据中毒”作为防御手段，以此让未经授权爬取其作品的 AI 模型生成畸形、失真或不可用的结果。",
+    "所有这些都说明：尽管人工智能技术被炒得热火朝天，但它的脆弱性，远比人们想象的要严重得多。"
+  ],
+  "exerciseFocus": {
+    "stem": "scrapes",
+    "options": [
+      "scrape",
+      "scraped",
+      "scraping",
+      "scraping"
+    ]
+  }
+}

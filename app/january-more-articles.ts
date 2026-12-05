@@ -3374,7 +3374,7 @@ export const januaryMoreArticles: readonly JanuaryMoreArticle[] = [
       },
       {
         "label": "B",
-        "text": "Meg and Neil were due to marry, but she ditched him.",
+        "text": "With both engines out, the pilot ditched the plane in the sea.",
         "marked": [
           "ditched"
         ]

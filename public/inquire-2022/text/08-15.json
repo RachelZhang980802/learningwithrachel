@@ -1,0 +1,200 @@
+{
+  "title": "How DALL-E could power a creative revolution",
+  "byline": "By admin, trends.vegas, Published June, 2022",
+  "body": [
+    "Every few years, a technology comes along that splits the world neatly into before and after. I remember the first time I saw a YouTube video embedded on a web page; the first time I synced Evernote files between devices; the first time I scanned tweets from people nearby to see what they were saying about a concert I was attending.",
+    "I remember the first time I Shazam'd a song, summoned an Uber, and streamed myself live using Meerkat. What makes these moments stand out, I think, is the sense that some unpredictable set of new possibilities had been unlocked. What would the web become when you could easily add video clips to it? When you could summon any file to your phone from the cloud? When you could broadcast yourself to the world?",
+    "It's been a few years since I saw the sort of nascent technology that made me call my friends and say: you've got to see this. But this week I did, because I have a new one to add to the list. It's an image generation tool called DALL-E, and while I have very little idea of how it will eventually be used, it's one of the most compelling new products I've seen since I started writing this newsletter.",
+    "Technically, the technology in question is DALL-E 2. It was created by OpenAI, a seven-year-old San Francisco company whose mission is to create a safe and useful artificial general intelligence. OpenAI is already well known in its field for creating GPT-3, a powerful tool for generating sophisticated text passages from simple prompts, and Copilot, a tool that helps automate writing code for software engineers.",
+    "DALL-E — a portmanteau of the surrealist Salvador Dalí and Pixar's WALL-E — takes text prompts and generates images from them. In January 2021, the company introduced the first version of the tool, which was limited to 256-by-256 pixel squares.",
+    "But the second version, which entered a private research beta in April, feels like a radical leap forward. The images are now 1,024 by 1,024 pixels and can incorporate new techniques such as \"inpainting\" — replacing one or more elements of an image with another. (Imagine taking a photo of an orange in a bowl and replacing it with an apple.) DALL-E has also improved at understanding the relationship between objects, which helps it depict increasingly fantastic scenes — a koala dunking a basketball, an astronaut riding a horse.",
+    "...",
+    "Once you've agreed to that, you're presented with DALL-E's delightfully simple interface: a text box inviting you to create whatever you can think of, content policy permitting. Imagine using the Google search bar like it was Photoshop — that's DALL-E. Borrowing some inspiration from the search engine, DALL-E includes a \"surprise me\" button that pre-populates the text with a suggested query, based on past successes. I've often used this to get ideas for trying artistic styles I might never have considered otherwise — a \"macro 35mm photograph,\" for example, or pixel art.",
+    "For example, here's a result from \"a shiba inu dog dressed as a firefighter.\"",
+    "And here's one from \"a bulldog dressed as a wizard, digital art.\"",
+    "You know who else can come? \"Frog wearing a hat, digital art.\"",
+    "Over on our Sidechannel Discord server, I began taking requests. Someone asked to depict \"the metaverse at night, digital art.\" What came back, I thought, was suitably grand and abstract:",
+    "Take, for example, two results shared in my Discord by another reader with DALL-E access. First, look at the set of results for \"A bear economist in front of a stock chart crashing, digital art.\"",
+    "And second, \"A bull economist in front of a graph of a surging stock market with up line, synthwave, digital art.\"",
+    "It's striking the degree to which DALL-E captures emotion here: the fright and exasperation of the bear, and the aggression of the bull.",
+    "It seems wrong to describe any of this as \"creative\" — what we're looking at here are nothing more than probabilistic guesses — and yet they have on me the same effect that looking at something truly creative would.",
+    "Another compelling aspect of DALL-E is the way it will attempt to solve a single problem in a variety of ways. For example, when I asked it to show me \"a delicious cinnamon bun with googly eyes,\" it had to figure out how to depict the eyes.",
+    "Sometimes DALL-E added a pair of plastic-looking eyes to a roll, as I would have done. Other times it created eyes out of negative space in the frosting. And in one case it made the eyes out of miniature cinnamon rolls.",
+    "That was one of the times I cursed out loud and started laughing."
+  ],
+  "paragraphTranslations": [
+    "每隔几年，就会有一种新科技出现，由此把世界规整地分为前后两个部分。我还记得第一次看到油管视频被嵌入在网页上的时刻；第一次把印象笔记文件在设备间同步；第一次浏览附近的人发表的推特，想看看他们对我刚参加的一场音乐会有什么看法。",
+    "我还记得我第一次用 Shazam 软件听歌识曲，第一次叫了一辆优步，以及用 Meerkat 进行直播。是什么使得这些时刻脱颖而出呢？我认为是某种不可预测的新可能性被解锁的感觉。当你能够轻松地将视频片段添加至网络时，当你从云端可以将任何文件传至手机时，当你可以把自己广播给整个世界的时候，网络会变成什么样子 ?",
+    "我已经有好几年没有看到那种新生科技会让我打电话跟朋友说：你一定要看看这个科技。但这周我能够这么做了，因为我又有了一个新的要加到清单里的东西。这是一个名为 DALL-E 的图像生成工具，虽然我不知道它最终会怎样被使用，但它是自从我开始创作这个时事通讯栏目以来能看到的最吸引人的新产品之一。",
+    "准确说，我们现在讨论的技术其实是第二代 DALL-E。它是由 OpenAI 公司制造的，这是一家在旧金山已经成立了 7年的公司，其任务是创造出安全有用的通用人工智能。OpenAI 在业界已经很知名了，它创建了一个非常强大的工具名叫 GPT-3，它可以从简单的提示词生成复杂的文本段落；OpenAI 还开发了 Copilot，一个帮助软件工程师自动生成代码的工具。",
+    "DALL-E 这个名称来源于超现实主义画家萨尔瓦多 · 达利和皮克斯的 “ 瓦力 ”，它能接受文字提示并根据提示生成图像。2021 年 1 月，OpenAI 公司推出了该工具的第一个版本，其像素块限制为 256*256。",
+    "但今年 4 月 DALL-E 进入私人研究测试的第二个版本，新版本像是一次巨大的飞跃。这些图像现在是 1024*1024 像素，并且可以结合新的技术，比如 “ 画内替换 ”—— 用另一个元素替换图像中的一个或多个元素。（想象一下，把一张碗里有桔子的照片换成有苹果的照片。）DALL-E 在理解物体之间的关系方面也有所提升，这有助于它描绘越来越幻想性的场景 —— 考拉扣篮，宇航员骑马。",
+    "……",
+    "一旦您同意了它的内容政策，就会看到 DALL-E 令人愉悦的简单交互界面：一个文本框邀请你创建你能想到的一切内容，不过需要在内容政策允许范围之内。想象一下使用谷歌搜索栏，就像它是 Photoshop 软件一样 —— 这就是DALL-E。DALL-E 借鉴了搜索引擎的一些灵感，包括一个 “ 给我惊喜 ” 按钮，它根据过去的成功经验，预先填充文本和检索建议。我经常用它来获得我可能从来没有考虑过的艺术风格 —— 例如一张 “ 微距 35 毫米照片 ”，或者像素艺术。",
+    "例如，这是 “ 一只打扮成消防员的柴犬 ” 的结果。",
+    "这是一个 “ 打扮成巫师的斗牛犬，数字艺术。”",
+    "你知道还有谁会来吗 ? “ 戴着一顶帽子的青蛙，数字艺术 ”。",
+    "在我们的 “ 侧频道 ” Discord 服务器上，我开始接受请求。有人要求描绘 “ 夜间的元宇宙，数字艺术 ”。 我想，它反馈给我的内容是非常恰到好处地宏大和抽象的图片。",
+    "以另一个拥有 DALL-E 权限的读者在我的 Discord 上共享的两个结果为例。首先看到 “ 一个熊经济学家在大跳水的股票走势图前，数字艺术 ” 的系列图。",
+    "第二，“ 牛经济学家站在飙升的股市曲线图前，有上升线、合成波，数字艺术。”",
+    "DALL-E 能够捕捉情感的程度令人震惊：熊的恐惧和愤怒，以及公牛的攻击性。",
+    "似乎把这一切描述成 “ 创造性 ” 是错误的 —— 我们看到的这些仅仅是概率上的猜测而已 —— 然而，它们对我产生的影响与看到真正有创造性的东西所带来的影响是一样的。",
+    "DALL-E 的另一个引人注目的地方是它会尝试以多种方式解决同样的问题。例如，当我让它向我展示 “ 一个美味的肉桂面包，眼睛瞪得滚圆 ” 时，它必须弄清楚如何描绘眼睛。",
+    "有时，DALL-E 会像我一样，在卷筒上添加一双塑料眼睛。其他时候，它在结糖霜凹下去的地方创造出眼睛。在另一个例子中，它用微型肉桂卷做出一双眼睛。",
+    "那是我爆粗口并开始大笑的时刻之一。"
+  ],
+  "vocabulary": [
+    {
+      "term": "come along (comes along)",
+      "text": "come along (comes along) 到达，抵达，出现；进步，进\n展\n○ to arrive; to appear\n○ e.g. A chance like this dosen't come along everyday. 像这\n样的机会不会每天出现。\n○ to improve or develop in the way that you want\n○ e.g. How is your paper coming along ？你的论文写得怎\n么样？",
+      "meaning": "到达，抵达，出现；进步，进展"
+    },
+    {
+      "term": "embed (embedded)",
+      "text": "embed (embedded) /ɪmˈbed/ v.（使）嵌入，把 … 插入\n○ to put something firmly and deeply into something else, or\nto be put into something in this way\n○ e.g. A piece of glass was embedded in her hand. 一块玻璃\n扎在她的手上。\n○ e.g. These values and beliefs are deeply embedded in our\nculture. 这些价值观在我们文化中根深蒂固。",
+      "meaning": "（使）嵌入，把 … 插入"
+    },
+    {
+      "term": "sync (synced)",
+      "text": "sync (synced) /sɪŋk/ v.（使）同时发生，（使）同步\n○ (=synch/synchronize) to arrange for two or more things\nto happen at exactly the same time, or to happen at the same\ntime or in the same way as something else\n○ e.g. The hardest part was syncing the music to the video.\n最难的部分就是使音乐和图像同步。",
+      "meaning": "（使）同时发生，（使）同步"
+    },
+    {
+      "term": "summon (summoned)",
+      "text": "summon (summoned) /ˈsʌmən/ v. 召唤，叫来\n○ to order someone to come to a place\n○ e.g. Robert summoned the waiter for the bill. 罗伯特召唤\n服务员结账。",
+      "meaning": "召唤，叫来"
+    },
+    {
+      "term": "live stream (streamed myself live)",
+      "text": "live stream (streamed myself live) /ˈlaɪv striːm/ v. 实时流\n播，网络直播（通过互联网实时播放或接收声像）\n○ to broadcast or receive live video and sound of an event\nover the Internet\n○ e.g. The game I want to watch will be live streamed on\nCCTV. 我想看的那场比赛将在 CCTV 上进行直播\n○ stream /striːm/ n. 小河，小溪；v. （液体或气体）流，流动，\n流出；用流式传输，流播（无须待整个文件下载到计算\n机便可播放互联网上的视频或音频文件）\n○ a natural flow of water that moves across the land and is\nnarrower than a river\n○ (of liquid or gas) to move or pour out in a continuous flow;\nto produce a continuous flow of liquid or gas\n○ e.g. Tears streamed down his face. 泪水顺着他的脸往下\n流。\n○ to play video or sound on a computer by receiving it as\na continuous stream, from the Internet for example, rather\nthan needing to wait until the whole of the material has been\ndownloaded",
+      "meaning": "实时流播，网络直播（通过互联网实时播放或接收声像）"
+    },
+    {
+      "term": "nascent",
+      "text": "nascent /ˈnæsənt/ adj. 初生的，新生的，开始发展的\n○ coming into existence or starting to develop\n○ e.g. their nascent industries 他们的新兴行业",
+      "meaning": "初生的，新生的，开始发展的"
+    },
+    {
+      "term": "generation",
+      "text": "generation /ˌdʒenəˈreɪʃən/ n.（产品发展的）代；产生\n○ a group of things that were developed from something else,\nor from which better things were developed\n○ e.g. the new generation of mobile phones 新一代的手机\n○ the process of producing something or making something\nhappen\n○ e.g. the generation of electricity 发电",
+      "meaning": "（产品发展的）代；产生"
+    },
+    {
+      "term": "compelling",
+      "text": "compelling /kəmˈpelɪŋ/ adj. 极为有趣的，令人激动的，引\n人入胜的\n○ very interesting or exciting, so that you have to pay\nattention\n○ e.g. His life makes a compelling story. 他的一生是个引人\n入胜的故事。\n○ compel /kəmˈpel/ v. 强迫，逼迫\n○ to force someone to do something\n○ e.g. The law will compel employers to provide health\ninsurance. 这项法律将强制雇主提供健康保险。",
+      "meaning": "极为有趣的，令人激动的，引人入胜的"
+    },
+    {
+      "term": "newsletter",
+      "text": "newsletter /ˈnjuːzˌletə(r)/ n.（俱乐部、团体等给特定读者\n定期寄发的）通讯，简报\n○ a short written report of news about a club, organization\netc. that is sent regularly to people who are interested\n○ e.g. The society publishes a newsletter twice a year. 该社\n团一年出版两次简报。",
+      "meaning": "（俱乐部、团体等给特定读者定期寄发的）通讯，简报"
+    },
+    {
+      "term": "technically (Technically)",
+      "text": "technically (Technically) /ˈteknɪkli/ adv. 根据确切意义地，\n严格按照事实地\n○ according to the exact meaning, facts, etc.\n○ e.g. Technically (speaking), the two countries are still at\nwar. 严格说来，这两国仍在交战。",
+      "meaning": "根据确切意义地，严格按照事实地"
+    },
+    {
+      "term": "in question",
+      "text": "in question 讨论（或议论）中的；存疑的，不确定\n○ that is being discussed\n○ e.g. On the day in question we were in Cardiff. 在所说的\n那一天，我们在加的夫。\n○ in doubt; uncertain\n○ e.g. Your loyalty is not in question. 你的忠诚是不容置疑\n的。",
+      "meaning": "讨论（或议论）中的；存疑的，不确定"
+    },
+    {
+      "term": "automate",
+      "text": "automate /ˈɔːtəmeɪt/ v. 使自动化\n○ to start using computers and machines to do a job, rather\nthan people\n○ e.g. When companies automate, employees will lose their\njobs. 一旦公司实现自动化，员工就会失去工作。",
+      "meaning": "使自动化"
+    },
+    {
+      "term": "portmanteau",
+      "text": "portmanteau /pɔːtˈmæntəʊ/ adj. 综合的，复合式的\n○ consisting of a number of different items that are combined\ninto a single thing\n○ e.g. a portmanteau course 综合课程\n○ portmanteau word 缩合词，合并词（由一个词的词首\n和另一个词的词尾合成）\n○ a word that is invented by combining the beginning of\none word and the end of another and keeping the meaning\nof each. For example motel is a portmanteau word that is a\ncombination of motor and hotel.",
+      "meaning": "综合的，复合式的"
+    },
+    {
+      "term": "pixel",
+      "text": "pixel /ˈpɪksəl/ n. 像素（计算机屏幕上图像最小的单元）\n○ the smallest unit of an image on a computer screen",
+      "meaning": "像素（计算机屏幕上图像最小的单元）"
+    },
+    {
+      "term": "beta",
+      "text": "beta /ˈbiːtə/ n. 希腊字母表的第二个字母（即 β 或 B）\n○ the second letter of the Greek alphabet, β or B",
+      "meaning": "希腊字母表的第二个字母（即 β 或 B）"
+    },
+    {
+      "term": "radical",
+      "text": "radical /ˈrædɪkəl/ adj. 重大的，根本的\n○ a radical change or difference is very big and important\n○ e.g. They are proposing radical changes to the way the\ncompany is run. 他们建议对公司经营模式进行重大改革。",
+      "meaning": "重大的，根本的"
+    },
+    {
+      "term": "dunk (dunking)",
+      "text": "dunk (dunking) /dʌŋk/ v. 将（篮球）扣入篮内，扣篮\n○ to jump up by the basket and throw the ball down into it in\nbasketball",
+      "meaning": "将（篮球）扣入篮内，扣篮"
+    },
+    {
+      "term": "interface",
+      "text": "interface /ˈɪntəfeɪs/ n. 界面（指计算机屏幕布局）\n○ the way in which you see the information from a computer\nprogram on a screen, or how you type information into the\nprogram",
+      "meaning": "界面（指计算机屏幕布局）"
+    },
+    {
+      "term": "pre-populate (pre-populates)",
+      "text": "pre-populate (pre-populates) /pri'pɒpjəleɪt/ v. 预先填满\n○ to fill an empty form or database with data in advance\n○ populate /ˈpɒpjəleɪt/ v.（给文件）增添数据，输入数据\n○ to add data to a document",
+      "meaning": "预先填满"
+    },
+    {
+      "term": "query",
+      "text": "query /ˈkwɪəri/ n. 检索（列表）\n○ an act of looking for information in a computer database or\nnetwork",
+      "meaning": "检索（列表）"
+    },
+    {
+      "term": "shiba inu",
+      "text": "shiba inu 柴犬\n○ an ancient Japanese breed, a little but well-muscled dog\nonce employed as a hunter",
+      "meaning": "柴犬"
+    },
+    {
+      "term": "wizard",
+      "text": "wizard /ˈwɪzəd/ n. 男巫，术士\n○ a man who is supposed to have magic powers",
+      "meaning": "男巫，术士"
+    },
+    {
+      "term": "server",
+      "text": "server /ˈsɜːvə(r)/ n.（计算机网络中的）服务器\n○ one of the computers on a network that provides a special\nservice\n○ e.g. All data is stored on a central file server. 所有数据资\n料都储存在中央文件服务器里。",
+      "meaning": "（计算机网络中的）服务器"
+    },
+    {
+      "term": "crash (crashing)",
+      "text": "crash (crashing) /kræʃ/ v.（股市或股票）狂跌，暴跌\n○ If a stock market or shares crash, they suddenly lose a lot\nof value.",
+      "meaning": "（股市或股票）狂跌，暴跌"
+    },
+    {
+      "term": "surge (surging)",
+      "text": "surge (surging) /sɜːdʒ/ v. （物价、利润等）急剧上升，飞涨，\n激增\n○ (of prices, profits, etc.) to suddenly increase in value\n○ e.g. Share prices surged. 股价猛涨。",
+      "meaning": "（物价、利润等）急剧上升，飞涨，激增"
+    },
+    {
+      "term": "exasperation",
+      "text": "exasperation /ɪɡˌzɑːspəˈreɪʃən/ n. 恼怒，烦恼",
+      "meaning": "恼怒，烦恼"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n_________: very interesting or exciting, so that you have to pay attention\n_________: when you feel annoyed because someone continues to do something that is upsetting you\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"But the second\nversion, which entered a private research beta in April, feels like a radical leap forward.\"? ____\nA. He has put forward some very radical ideas.\nB. There are radical differences between the two organizations.\nC. That was one radical party last night!\nD. She was brave enough to put forward radical proposals.\n3. 翻译：根据给定中文回译英文\n每隔几年，就会有一种新科技出现，由此把世界规整地分为前后两个部分。\n_____________________________________________________________________________________\n_________________________________________________________________________",
+  "answers": "1. compelling; exasperation\n2. B\n3. Every few years, a technology comes along that splits the world neatly into before and after.",
+  "provenance": {
+    "source": "0815JY220815讲义丨一零 - AI 作画正在掀起一场创造力革命.pdf",
+    "archiveDate": "2022-08-15",
+    "translation": "译文依据原稿整理；补译及段落对应仍待逐篇复核"
+  },
+  "optionMeanings": [
+    "激进的想法",
+    "根本性的差异",
+    "口语中非常棒的",
+    "根本、激进的改革建议"
+  ],
+  "exerciseFocus": {
+    "stem": "radical",
+    "options": [
+      "radical",
+      "radical",
+      "radical",
+      "radical"
+    ]
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "title": "What happens if we make the Mona Lisa more symmetrical?",
+  "byline": "By Manil Suri, Aeon, Published Nov. 22, 2022",
+  "body": [
+    "'Beauty is in the eye of the beholder,' wrote Margaret Wolfe Hungerford in her novel Molly Bawn (1878); William Shakespeare made a similar statement in Love's Labour's Lost ('Beauty is bought by judgment of the eye'); and such sentiments have been attributed even to Plato.",
+    "Yet, for centuries, people have been trying to find objective ways to characterise this ineffable quality of beauty (more broadly, of aesthetics). Are certain shapes or forms more attractive than others? Can visual appeal be codified, perhaps even predicted, in terms of adherence to some universal norms? Is there a formula for beauty, a rubric, a way to measure it?",
+    "These questions have taken on more import in our digital age, with its demands to rate everything on a numerical scale. The quest for a mathematical way to assess beauty has arisen in such diverse contexts as AI websites that spit out attractiveness scores based on uploaded photographs of your face, and medical studies aimed at providing guidelines for plastic surgery.",
+    "Some of the earliest attempts to frame beauty and aesthetics in mathematical terms arose during the Renaissance. For instance, this is when Andrea Palladio, inspired by ideas propounded in the 1st century BCE by Vitruvius, came up with detailed quantitative recommendations for architecture that survive to this day. One of the most enduring tropes that gained popularity during this time was that of the Golden Ratio, a number roughly equal to 1.618 that had been known by the ancient Greeks, and discussed in Euclid's monumental 300 BCE work, The Elements. Luca Pacioli, an Italian mathematician who studied both art and theology, set this popularisation into motion with the publication of his three-volume book Divina proportione (1509), or the 'divine proportion', his appellation for the Golden Ratio.",
+    "Pacioli was effusive in his praise of the ratio, using language like 'essential', 'wonderful' and 'supreme' to describe its effects, and touting in particular the harmony of the Golden Rectangle, formed by creating a rectangle with sides in the proportion 1:1.618. It probably didn't hurt his message that his friend, the great Leonardo da Vinci, who also learned mathematics from Pacioli, contributed 60 drawings to his book.",
+    "Whether da Vinci was enamoured enough by the Golden Ratio to incorporate it in his own work, as some scholars have tried to establish, is a matter of debate. What's undeniable is that the ratio has acquired a mystical quality, not unlike what Pacioli promoted, as a proportion especially pleasing to the human eye. The Mona Lisa is often seen on the internet peering out of a Golden Rectangle, to underscore the popular notion that her beauty derives from the ratio.",
+    "There is another mathematical quality advanced by a host of historical figures (including Plato, Aristotle and Vitruvius) as a prime contributor to beauty: symmetry. As far as human faces (and bodies) go, the reason for finding symmetry attractive can be explained based on evolutionary reasons – symmetry indicates health and, therefore, suitability to be a reproductive mate; there are no defective facial parts or missing limbs. This biological criterion pertains only to bilateral symmetry: ie, one where the left and right sides are mirror images of each other. But designs can often incorporate additional symmetry for aesthetic reasons – for instance, by making them mirror images across multiple axes, instead of just one.",
+    "Does increasing an object's symmetry enhance its aesthetic appeal?",
+    "We're going to test this with the Mona Lisa, who, as many have asserted, conforms well to the Golden Ratio criterion for beauty. In terms of the alternative criterion based on symmetry, though, she's a bit of a dud, failing even the bilateral symmetry test. Let's therefore give her a mathematical makeover by making her more symmetric, and see whether she becomes more beautiful in the process.",
+    "Start by duplicating the left half of the face on the right (you'll need to stretch it a bit to restore it to the original size). Unfortunately, this doesn't work too well – it makes her look a bit zonked, with a pointy skull and a Gérard Depardieu nose. Let's persevere, however – by cutting and pasting and resizing further to make her even more symmetric. Like this:",
+    "This is uglier, not more beautiful, you might point out. But you can hear mathematicians rejoicing, because Mona is now symmetric across both the horizontal and vertical axes – in the same way a rectangle is! Let's therefore continue – cut Mona into quarters, and paste together four copies of the top wedge to make a whole: OK, I admit she's started looking a little bloated, like a baleful soccer ball. But notice she's now symmetric across the diagonals as well: ie, she's risen to the same level, symmetry-wise, as a square! And if you take that same wedge, shrink it to a thinner triangle, and stick eight copies together, you'll get an octagon. (See if you can spot the eight axes of symmetry.) Shrink it even more, so that 12 copies can fit together, and you get a dodecagon.",
+    "Something's changing, do you notice? It's symmetry, working its magic. Mona's getting beautiful again, in a flowery, tableclothy sort of way. So reduce each wedge into the thinnest sliver you can manage, and then paste together as many as will fit.",
+    "Now you can tell what will happen in the limit. In her final transformation, Mona will be reincarnated as a circle – the most symmetric figure there is. Her essence will still pervade the disc, but in a blended, abstracted sort of way.",
+    "What's emerged is an entirely new aesthetic – one that's very geometrical, very orderly, and very different from the Golden Rectangle attractiveness of the original Mona Lisa. Maybe this is a distillation of what Plato and Galois and Birkhoff were trying to capture.",
+    "This points to a difficulty in the search for a universal criterion for beauty that goes beyond just differing personal taste. The two heuristics we've explored – the Golden Ratio and symmetry – may both give rise to beauty that is universally appreciated. However, the aesthetics that result are intrinsically in conflict with each other."
+  ],
+  "paragraphTranslations": [
+    "如果我们让蒙娜丽莎更加对称会发生什么？\n\n玛格丽特 · 沃尔夫 · 亨格福德在她的小说《莫利 · 贝恩》中写道：“ 情人眼里出西施。” 莎士比亚在《爱的徒劳》中也说过类似的话（“ 美丽是用眼睛的判断力买来的 ”），甚至柏拉图也提出过这样的观点。",
+    "然而，几个世纪以来，人们一直试图找到客观的方法来描述这种不可言喻的美（更广泛地说，是美学）。某些形状或形式是否更有吸引力呢？视觉上的吸引力是否可以通过遵循一些普遍的规范来进行编纂甚至是预测呢？美是否有一个公式，一个标准，一种衡量它的方法呢？",
+    "在我们的数字时代，这些问题变得更加重要，因为它要求用数字的尺度来评价一切。在各种各样的背景下，人们开始寻求用数学方法来评估美，比如能根据面部照片进行智能评分的 AI 网站或者旨在为整形手术提供指导的医学研究。",
+    "在文艺复兴时期，一些用数学术语来描述美和美学的最早尝试出现了。例如，安德烈 · 帕拉第奥受到公元前 1 世纪维特鲁威提出的想法的启发，提出了保存至今的详细的建筑量化建议。在这一时期，最经久不衰的理念之一是黄金比例，这个数字大致等于古希腊人所知的 1.618，在公元前 300 年欧几里得的不朽著作《几何原本》中有过讨论。研究艺术和神学的意大利数学家卢卡 · 帕西奥里在其三卷本著作《神圣比例》的出版推动了它的普及，“ 神圣比例 ” 是他对黄金比例的称呼。",
+    "帕西奥对这个比例赞不绝口，他用 “ 必不可少 ”、“ 绝妙 ” 和 “ 至高无上 ” 这样的语言来描述它的效果，并特别称赞了黄金矩形的和谐性。黄金矩形的边长比例为 1:1.618。帕西奥的朋友、伟大的列奥纳多 · 达 · 芬奇也从他那里学到了数学，并为他的书贡献了60 幅画，这可能并没有影响到他传递的信息。",
+    "达芬奇是否像一些学者试图描述的那样被黄金比例深深迷住，以至于将其纳入自己的作品中 —— 这是一个有争议的问题。但不可否认的是，这个比例已经获得了一种神秘的性质，就像帕西奥所提倡的那样，它是一种特别令人赏心悦目的比例。人们经常在网上看到蒙娜丽莎从黄金矩形中向外张望的照片，以强调她的美丽源于黄金矩形的流行观念。",
+    "许多历史人物（包括柏拉图、亚里士多德和维特鲁威）提出了另一个数学性质并认为它是美的主要贡献者：对称。就人类的脸（和身体）而言，发现对称有吸引力的原因可以基于进化的原因来解释——对称意味着健康，因此对方适合成为生育伴侣；对称还意味着面部没有缺陷、四肢也没有缺失。这一生物学标准只适用于两侧对称：即左右两边互为镜像。但出于审美原因，设计常常会加入额外的对称性——例如，让它们在多个轴而不是只在一个轴上形成镜像。",
+    "增加一个物体的对称性能提高它的审美吸引力吗？",
+    "我们将用蒙娜丽莎来验证这一点，正如许多人所断言的那样，她完全符合美丽的黄金比例标准。然而根据另一种基于对称性的标准，她有点不中用，甚至连双侧对称性测试都没有通过。因此，让我们给她进行一次数学改造，让她变得更加对称，看看她是否会在这个过程中变得更漂亮。",
+    "首先，将蒙娜丽莎的左半边脸复制到右半边（你需要把它拉伸一点才能恢复到原来的大小 )。不幸的是，这并不能很好地发挥作用 ——它使她看起来有点晕头晕脑，有一个尖尖的头骨和一个杰拉尔 · 德帕迪约的鼻子。但让我们坚持一下 —— 通过剪切、粘贴和进一步调整大小，使她更加对称。像这样：",
+    "你可能会说，这样更丑，而不是更美。但是你可以听到数学家们的欢呼声，因为蒙娜丽莎现在在水平轴和垂直轴上都是对称的 ——就像矩形一样！因此，让我们继续 —— 把蒙娜丽莎切成四分之一，然后把上面的四个楔形粘贴在一起，组成一个整体：\n\n好吧，我承认她看起来有点臃肿，就像一个邪恶的足球。但请注意，她现在在对角线上也是对称的：也就是说，她上升到与正方形相同的水平，对称的智慧！如果你把同样的楔形缩小成一个更薄的三角形，然后把 8 个副本粘在一起，你会得到一个八边形。（看看你能否找到八个对称轴。）再把它缩小一点，这样就能容纳 12 个副本，你就得到了一个十二边形。",
+    "发生了一些变化，你注意到了吗？它是对称的，发挥着它的魔力。蒙娜丽莎又变美了，像花一样，像桌布一样。所以把每个楔形缩小到你能控制的最薄的一块，然后尽可能多地粘在一起。",
+    "现在你就知道把这件事做到极限会发生什么了。在她最后的蜕变中，蒙娜丽莎将转世成为一个圆 —— 世界上最对称的图形。她的本质仍然会渗透在光盘中，但以一种混合的、抽象的方式。",
+    "现在出现的是一种全新的美学 —— 一种非常几何的、非常有秩序的、与原始蒙娜丽莎的黄金矩形魅力截然不同的美学。也许这是柏拉图、伽罗瓦和伯克霍夫试图抓住的东西的升华。",
+    "这表明，在寻找超越个人品味的普遍审美标准时存在困难。我们已经探索过的两种启发方法 —— 黄金比例和对称 —— 都可能产生被普遍欣赏的美。然而，由此产生的美学在本质上是相互冲突的。"
+  ],
+  "vocabulary": [
+    {
+      "term": "symmetrical",
+      "text": "symmetrical /sɪ'metrɪk(ə)l/ adj. 对称的\n○ an object or design that is symmetrical has two halves that\nare exactly the same shape and size\n○ e.g. the neat rows of perfectly symmetrical windows 一排\n排整齐而且完全对称的窗子\n○【OPP】asymmetrical\n○ symmetry /'sɪmɪtrɪ/ n. 对称\n○ the quality of being symmetrical\n○ e.g. the symmetry of the design 图案的对称性\n○【OPP】asymmetry",
+      "meaning": "对称的"
+    },
+    {
+      "term": "beholder",
+      "text": "beholder /bɪˈhəʊldə/ n. 个人观点，个人看法\n○ If you say that something such as beauty or art is in the\neye of the beholder, you mean that it is a matter of personal\nopinion.",
+      "meaning": "个人观点，个人看法"
+    },
+    {
+      "term": "ineffable",
+      "text": "ineffable /ɪn'efəb(ə)l/ adj.（好得）难以名状的，不可言喻\n的\n○ (formal) too great to be described in words\n○ e.g. ineffable joy 难以形容的喜悦\n○【SYN】indescribable",
+      "meaning": "（好得）难以名状的，不可言喻的"
+    },
+    {
+      "term": "codify (codified)",
+      "text": "codify (codified) /'kəʊdɪfaɪ/ v. 把 … 编成法典\n○ to arrange laws, rules, etc. into a system\n○ e.g. The latest draft of the agreement codifies the panel's\ndecision. 最新的协议草案把专家小组的决定加以整理，形\n成了条文。",
+      "meaning": "把 … 编成法典"
+    },
+    {
+      "term": "adherence",
+      "text": "adherence /əd'hɪərəns/ n. 坚持，信守，信奉\n○ (adherence to) when someone behaves according to a\nparticular rule, belief, principle, etc.\n○ e.g. adherence to democratic principles 坚守民主的理念",
+      "meaning": "坚持，信守，信奉"
+    },
+    {
+      "term": "rubric",
+      "text": "rubric /'ruːbrɪk/ n.（书本或试卷等上的）标题，提示，说\n明\n○ (formal) a title or set of instructions written in a book, an\nexam paper, etc.\n○ e.g. There was a firm rubric in the book about what had to\nbe observed when interrogating anyone under seventeen. 书\n中严格规定了审讯 17 岁以下未成年人时应当遵守的事项。",
+      "meaning": "（书本或试卷等上的）标题，提示，说明"
+    },
+    {
+      "term": "numerical",
+      "text": "numerical /njuː'merɪk(ə)l/ adj. 用数字表示的，数字的，数\n值的\n○ expressed or considered in numbers\n○ e.g. a numerical code 数字密码\n○ e.g. Make sure the files are organized in numerical order.\n务必把这些档案按数字顺序排列。",
+      "meaning": "用数字表示的，数字的，数值的"
+    },
+    {
+      "term": "propound (propounded)",
+      "text": "propound (propounded) /prə'paʊnd/ v. 提出（观点、解释等）\n供考虑\n○ (formal) to suggest an idea, explanation, etc. for other\npeople to consider\n○ e.g. The theory of natural selection was first propounded\nby Charles Darwin. 自然选择学说最初由查尔斯 · 达尔文\n提出。",
+      "meaning": "提出（观点、解释等）供考虑"
+    },
+    {
+      "term": "trope (tropes)",
+      "text": "trope (tropes) /trəʊp/ n. 转义，比喻\n○ (technical) words, phrases, images, etc. that are used for an\nunusual or interesting effect\n○ e.g. cinematic tropes 电影中的比喻手法",
+      "meaning": "转义，比喻"
+    },
+    {
+      "term": "proportion",
+      "text": "proportion /prə'pɔːʃ(ə)n/ n. 比例，倍数关系\n○ the relationship of one thing to another in size, amount,\netc.",
+      "meaning": "比例，倍数关系"
+    },
+    {
+      "term": "appellation",
+      "text": "appellation /ˌæpə'leɪʃ(ə)n/ n. 名称，称号，称呼\n○ (literary) a name or title\n○ e.g. He earned the appellation 'rebel priest.' 他赢得了 “ 反\n叛牧师 ” 的称号。",
+      "meaning": "名称，称号，称呼"
+    },
+    {
+      "term": "effusive",
+      "text": "effusive /ɪ'fjuːsɪv/ adj. 热情的，感情洋溢的\n○ (be effusive in) showing your good feelings in a very\nexcited way\n○ e.g. Dotty was effusive in her thanks. 多蒂极尽感谢之词。\n○ e.g. Our host gave us an effusive welcome. 主人热情地欢\n迎我们。",
+      "meaning": "热情的，感情洋溢的"
+    },
+    {
+      "term": "tout (touting)",
+      "text": "tout (touting) /taʊt/ v. 标榜，吹捧，吹嘘\n○ to try to persuade people that sb./sth. is important or\nvaluable by praising them/it\n○ e.g. a popular advertising industry practice of using\nperformers to tout products 广告业常用的利用艺人来兜售\n产品的做法",
+      "meaning": "标榜，吹捧，吹嘘"
+    },
+    {
+      "term": "rectangle (Rectangle)",
+      "text": "rectangle (Rectangle) /'rektæŋg(ə)l/ n. 长方形，矩形\n○ a flat shape with five straight sides, ten of which are longer\nthan the other two, and five angles of 90°",
+      "meaning": "长方形，矩形"
+    },
+    {
+      "term": "enamoured",
+      "text": "enamoured /ɪˈnæməd/ adj.（对某物）喜爱的，迷恋的\n○ like sth. very much\n○ e.g. I became totally enamored of the wildflowers there. 我\n特别喜欢那里的野花。",
+      "meaning": "（对某物）喜爱的，迷恋的"
+    },
+    {
+      "term": "defective",
+      "text": "defective /dɪ'fektɪv/ adj. 有问题的，有毛病的，有缺陷的\n○ not made properly, or not working properly\n○ e.g. defective products 残次品",
+      "meaning": "有问题的，有毛病的，有缺陷的"
+    },
+    {
+      "term": "criterion",
+      "text": "criterion /kraɪ'tɪərɪən/ n.（判断、决定的）标准，准则\n○ (plural criteria /-riə/) a standard that you use to judge\nsomething or make a decision about something\n○ e.g. Practice is the sole criterion of truth. 实践是检验真理\n的唯一标准。",
+      "meaning": "（判断、决定的）标准，准则"
+    },
+    {
+      "term": "pertain to sth. (pertains only to)",
+      "text": "pertain to sth. (pertains only to) 与 … 直接相关，有关\n○ (formal) to relate directly to something\n○ e.g. the laws pertaining to adoption 有关收养的法律\n法律等）；从众，像大多数人那样行事，随潮流\n○ to obey a rule, law, etc.\n○ The building does not conform with safety regulations. 这\n座建筑物不符合安全条例。\n○ (conform to/with) to behave in the way that most other\npeople in your group or society behave\n○ e.g. He refused to conform to the local customs. 他拒绝遵\n从当地的风俗习惯。",
+      "meaning": "与 … 直接相关，有关"
+    },
+    {
+      "term": "dud",
+      "text": "dud /dʌd/ n. 无用的东西，废物\n○ something that is useless, especially because it does not\nwork correctly\n○ e.g. Several of the fireworks were duds. 烟火中有几个是\n哑炮。",
+      "meaning": "无用的东西，废物"
+    },
+    {
+      "term": "duplicate (duplicating)",
+      "text": "duplicate (duplicating) /'djuːplɪkət/ v.（完全地）复制\n○ to repeat something in exactly the same way\n○ e.g. We don't want staff to duplicate each other's work. 我\n们不希望员工重复彼此的工作。",
+      "meaning": "（完全地）复制"
+    },
+    {
+      "term": "zonked",
+      "text": "zonked /zɒŋkt/ adj. 极度疲惫，筋疲力尽，醉酒，麻醉\n○ (informal) extremely tired or suffering from the effects of\nalcohol or drugs\n○ e.g. I'm really zonked. 我实在是筋疲力尽了。",
+      "meaning": "极度疲惫，筋疲力尽，醉酒，麻醉"
+    },
+    {
+      "term": "paste",
+      "text": "paste /peɪst/ v. 粘贴，粘合\n○ to stick sth. to sth. else using glue or paste\n○ e.g. Paste the two pieces together. 把这两片粘在一起。",
+      "meaning": "粘贴，粘合"
+    },
+    {
+      "term": "wedge",
+      "text": "wedge /wedʒ/ n.（水果、奶酪等）楔形物\n○ A wedge of something such as fruit or cheese is a piece of\nit that has a thick triangular shape.\n○ Baleful means harmful, or expressing harmful intentions.\n○ e.g. a baleful look 恶毒的眼神",
+      "meaning": "（水果、奶酪等）楔形物"
+    },
+    {
+      "term": "diagonal (diagonals)",
+      "text": "diagonal (diagonals) /daɪ'æg(ə)n(ə)l/ n. 对角线，斜线\n○ a straight line that joins two opposite sides of sth. at an\nangle; a straight line that is at an angle",
+      "meaning": "对角线，斜线"
+    },
+    {
+      "term": "dodecagon",
+      "text": "dodecagon /dəʊ'dekəg(ə)n/ n. 十二边形，十二角形\n○ a flat shape with twelve straight sides and twelve angles",
+      "meaning": "十二边形，十二角形"
+    },
+    {
+      "term": "reincarnate (reincarnated)",
+      "text": "reincarnate (reincarnated) /ˌriːɪn'kɑːneɪt/ v. 投胎，转世，\n再生\n○ (reincarnate sb./sth. in/as sb./sth.) to be born again in\nanother body after you have died; to make sb. be born again\nin this way\n○ e.g. They believe humans are reincarnated in animal form.\n他们相信人死后转生为动物。",
+      "meaning": "投胎，转世，再生"
+    },
+    {
+      "term": "pervade",
+      "text": "pervade /pə'veɪd/ v.（感觉、想法或气味）弥漫于，遍及，\n充满\n○ (formal) to spread through and be noticeable in every part\nof sth.\n○ e.g. A spirit of hopelessness pervaded the country. 一种无\n望的情绪笼罩着该国。",
+      "meaning": "（感觉、想法或气味）弥漫于，遍及，充满"
+    },
+    {
+      "term": "heuristics",
+      "text": "heuristics /hju'rɪstɪks/ n. 启发法，探索法\n○ (formal) the study of how people use their experience to\nfind answers to questions or to improve performance",
+      "meaning": "启发法，探索法"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n_________: too great to be described in words\n_________: to suggest an idea, explanation, etc. for other people to consider\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"We're going to\ntest this with the Mona Lisa, who, as many have asserted, conforms well to the Golden Ratio criterion for\nbeauty.\"? ____\nA. Products need to conform to international safety standards.\nB. There is considerable pressure on teenagers to conform.\nC. He refused to conform to the local customs.\nD. The countryside should conform to a certain idea of the picturesque.\n3. 根据给定中文回译英文\n然而，几个世纪以来，人们一直试图找到客观的方法来描述这种不可言喻的美（更广泛地说，是\n美学）。\n_____________________________________________________________________________________\n_____________________________________________________________________________________\n________________",
+  "answers": "1. ineffable ; propound\n2. A\n3. Yet, for centuries, people have been trying to find objective ways to characterise this ineffable\nquality of beauty (more broadly, of aesthetics).",
+  "provenance": {
+    "source": "221206讲义丨Frank - 当蒙娜丽莎变得更加对称，会发生什么？  .pdf",
+    "archiveDate": "2022-12-06",
+    "translation": "译文依据原稿整理；补译及段落对应仍待逐篇复核"
+  },
+  "optionMeanings": [
+    "符合安全标准",
+    "遵从群体规范、随大流",
+    "遵循当地习俗",
+    "与某种理想形象相符"
+  ],
+  "exerciseFocus": {
+    "stem": "conforms",
+    "options": [
+      "conform",
+      "conform",
+      "conform",
+      "conform"
+    ]
+  }
+}

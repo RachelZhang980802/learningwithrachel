@@ -4709,19 +4709,9 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--red); outline-o
 
 /* Article 01 quiz refinements from the supplied navigation and question-card references. */
 .article-learning-shell>.reading-nav{position:sticky;top:0;z-index:60}
-.article-learning-shell:has(> .robot-map-frame) {
-  display: flex;
-  flex-direction: column;
-  height: 100dvh;
-  min-height: 0;
-}
-.article-learning-shell:has(> .robot-map-frame) > .reading-nav {
-  position: relative;
-  flex-shrink: 0;
-}
-.article-learning-shell > .robot-map-frame {
-  flex: 1;
-}
+.article-mindmap-frame{position:fixed;inset:0;z-index:1000;display:block;width:100%;height:100dvh;border:0;background:white}
+body:has(.article-mindmap-frame){overflow:hidden}
+body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .article-mindmap-frame) > :not(.article-mindmap-frame){display:none}
 .quiz-folio-bar{min-height:36px;display:flex;align-items:center;gap:14px;color:#a2543e;font:18px/1 Georgia,"Times New Roman",serif;letter-spacing:.035em}
 .quiz-folio-bar>span{flex:0 1 auto;min-width:0;white-space:nowrap}
 .quiz-folio-bar>nav{display:flex;align-items:center;gap:7px;overflow-x:auto;padding:3px 2px;scrollbar-width:none}
@@ -5055,6 +5045,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--red); outline-o
 .inquire-publication .eyebrow{margin:0 0 18px;color:#714332}
 .inquire-publication h1{max-width:920px;margin:0;color:#172536;font:400 clamp(42px,5.3vw,76px)/.96 Georgia,serif;letter-spacing:-.045em}
 .inquire-publication-byline{margin:19px 0 0;color:#594c44;font:600 13px/1.45 Arial,sans-serif;letter-spacing:.04em}
+.inquire-publication-kicker{margin:0 0 9px;color:#594c44;font:18px/1.35 Georgia,serif}
 .inquire-publication-dek{max-width:720px;margin:34px 0 0;color:#493f38;font:italic 24px/1.32 Georgia,serif}
 .inquire-publication-body{max-width:790px;margin-top:42px;color:#262b2e;font:19px/1.72 Georgia,serif}
 .inquire-publication-body p{margin:0 0 25px}
@@ -5932,7 +5923,12 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--red); outline-o
   background:linear-gradient(90deg,rgba(255,251,241,.24),rgba(255,249,235,.12)),url("/inquire-assets/more-floral-background.png") center top/cover no-repeat;
 }
 .inquire-workspace.is-more-publication:has(.inquire-prompts.is-reading-publication){background-color:transparent;background-image:none}
-.inquire-page.is-more-page{background-color:#fffaf0;background-image:linear-gradient(rgba(255,250,239,.12),rgba(255,250,239,.12)),url("/inquire-assets/more-floral-background.png");background-size:cover;background-position:center top;background-attachment:fixed}
+.inquire-page.is-more-page{background-color:#fffaf0;background-image:linear-gradient(rgba(255,250,239,.12),rgba(255,250,239,.12)),var(--archive-wallpaper,url("/inquire-assets/more-floral-background.png"));background-size:cover;background-position:center top;background-attachment:fixed}
+.inquire-page.is-more-page[data-archive-year="2020"]{--archive-wallpaper:url("/inquire-assets/archive-wallpapers/2020-4k.jpg")}
+.inquire-page.is-more-page[data-archive-year="2021"]{--archive-wallpaper:url("/inquire-assets/archive-wallpapers/2021-4k.jpg")}
+.inquire-page.is-more-page[data-archive-year="2022"]{--archive-wallpaper:url("/inquire-assets/archive-wallpapers/2022-4k.jpg")}
+.inquire-page.is-more-page[data-archive-year="2023"]{--archive-wallpaper:url("/inquire-assets/archive-wallpapers/2023-4k.jpg")}
+.inquire-page.is-more-page[data-archive-year="2024"]{--archive-wallpaper:url("/inquire-assets/archive-wallpapers/2024-4k.jpg")}
 .inquire-page.is-more-page .inquire-workspace.is-more-publication .inquire-prompts{background:transparent}
 .inquire-workspace.is-more-publication .inquire-publication-body p{hyphens:none}
 .inquire-more-periods{margin:16px 0;padding:20px clamp(14px,2vw,24px) 12px;box-sizing:border-box}

@@ -1,0 +1,180 @@
+{
+  "title": "The inside story of ChatGPT: How OpenAI founder Sam Altman built the world's hottest technology with billions from Microsoft",
+  "byline": "By Jeremy Kahn · Fortune · Published Jan. 25, 2023",
+  "body": [
+    "The chat interface that allows users to converse with the A.I. in plain English (and many other languages) was initially conceived by OpenAI as a way to improve its \"large language models,\" or LLMs. Most generative A.I. systems have an LLM at their core. They are created by taking very large neural networks—an A.I. based very loosely on connections in the human brain—and applying them to vast amounts of human-created text. From this library, the model learns a complex map of the statistical likelihood that any group of words will appear next to one another in any given context. This allows LLMs to perform a vast array of natural language processing tasks—from translation to summarization to writing.",
+    "OpenAI had already created one of the world's most powerful LLMs. Called GPT-3, it takes in more than 175 billion statistical connections and is trained on about two-thirds of the internet, all of Wikipedia, and two large data sets of books. But OpenAI found it could be tricky to get GPT-3 to produce exactly what a user wanted. One team had the idea of using reinforcement learning—in which an A.I. system learns from trial and error to maximize a reward—to perfect the model. The team thought that a chatbot might be a great candidate for this method since constant feedback, in the form of human dialogue, would make it easy for the A.I. software to know when it had done a good job and where it needed to improve. So in early 2022, the team started building what would become ChatGPT.",
+    "When it was ready, OpenAI let beta testers play with ChatGPT. But they didn't embrace it in the way OpenAI had hoped, according to Greg Brockman, an OpenAI cofounder and its current president; it wasn't clear to people what they were supposed to talk to the chatbot about. For a while, OpenAI switched gears and tried to build expert chatbots that could help professionals in specific domains. But that effort ran into problems too—in part because OpenAI lacked the right data to train expert bots. Almost as a Hail Mary, Brockman says, OpenAI decided to pull ChatGPT off the bench and put it in the wild for the public to use. \"I'll admit that I was on the side of, like, I don't know if this is going to work,\" Brockman says.",
+    "The chatbot's instant virality caught OpenAI off guard, its execs insist. \"This was definitely surprising,\" Mira Murati, OpenAI's chief technology officer, says. At the San Francisco VC event, Altman said, he \"would have expected maybe one order of magnitude less of everything—one order of magnitude less of hype.\"",
+    "ChatGPT isn't OpenAI's only hype generator. Its relatively small staff of around 300 has pushed the boundaries of what A.I. can do when it comes to creating, not simply analyzing, data. DALLE 2, another OpenAI creation, allows users to create photorealistic images of anything they can imagine by typing just a few words. The system has now been emulated by others, including Midjourney and an open-source competitor called Stability AI. (All of these image generators have drawbacks, most notably their tendency to amplify biases in the data on which they were trained, producing images that can be racist and sexist.) By fine-tuning its GPT LLM on computer code, OpenAI also created Codex, a system that can write code for programmers, who only have to specify in plain language what they want the code to do.",
+    "More innovations wait in the wings. OpenAI has an even more powerful LLM in beta testing called GPT-4 that it is expected to release this year, perhaps even imminently. Altman has also said the company is working on a system that can generate video from text descriptions. Meanwhile, in mid-January, OpenAI signaled its intention to release a commercial version of ChatGPT, announcing a wait-list for would-be customers to sign up for paid access to the bot through an interface that would allow them to more easily integrate it into their own products and services."
+  ],
+  "paragraphTranslations": [
+    "让用户用普通英语及其他多种语言与人工智能交谈的聊天界面，最初是OpenAI为改进“大语言模型”（LLM）而构想的办法。多数生成式人工智能系统以大语言模型为核心。这类模型的构建方式，是把规模极大的神经网络——一种仅粗略借鉴人脑连接方式的人工智能——应用于海量人类文本。从这些文本中，模型学到一张复杂的统计概率图谱：在给定语境里，哪些词会彼此相邻。这使大语言模型能执行从翻译、摘要到写作等大量自然语言处理任务。",
+    "OpenAI已经创造了世界上最强大的大型语言模型之一。名为GPT-3的模型包含了超过1750亿个统计关联，其训练数据来自约三分之二的互联网内容、整个维基百科以及两个大型书籍数据集。但OpenAI发现，让GPT-3精准生成用户所需的内容可能并不容易。一个团队提出了使用强化学习的想法——即人工智能系统通过反复尝试来最大化奖励，从而完善该模型。该团队认为聊天机器人可能是这种方法的理想选择，因为以人类对话形式的持续反馈，能让人工智能软件轻松判断自己做得如何以及需要改进的地方。因此，在2022年初，该团队开始开发后来成为ChatGPT的模型。",
+    "模型准备好后，OpenAI让测试用户试用ChatGPT。但据联合创始人、现任总裁格雷格·布罗克曼说，用户并未像公司期待的那样热情接受它，人们不知道该与聊天机器人谈些什么。OpenAI一度转换方向，试图开发帮助特定领域专业人士的专家聊天机器人，但也遇到问题，部分原因是缺少合适的训练数据。布罗克曼说，几乎是孤注一掷，公司决定把ChatGPT从替补席上拉出来，向公众开放。“我承认，当时我属于这样想的一方：不知道这能不能行。”",
+    "该聊天机器人迅速走红，让 OpenAI措手不及，其高管们坚称如此。“这确实令人惊讶，”OpenAI首席技术官米拉·穆拉蒂说。在旧金山风险投资会议上，阿尔特曼表示，他“原本预计一切都会少一个数量级——即少一个数量级的炒作。”",
+    "ChatGPT并非OpenAI唯一的热门产品。其约300人的小规模团队，推动了AI在数据创作而非单纯分析方面的应用边界。DALLE 2是另一个由OpenAI开发的产品，用户只需输入几个词，就能生成他们能想象到的任何事物的逼真图像。该系统已被其他产品模仿，包括Midjourney以及名为Stability AI的开源竞争对手。（所有这些图像生成器都存在问题，最显著的是它们会放大训练数据中的偏见，生成可能包含种族和性别歧视内容的图像。）通过对GPT LLM进行计算机代码优化，OpenAI还开发了Codex，这是一个可以为程序员编写代码的系统，他们只需用简单语言说明代码要完成的功能即可。",
+    "还有更多创新成果等待问世。OpenAI正在测试一个更强大的LLM模型——名为GPT-4，预计将在今年发布，甚至可能很快推出。Altman还表示，该公司正在研发一种能够从文本描述生成视频的系统。与此同时，1月中旬，OpenAI表示打算发布ChatGPT的商业版本，并推出了等待列表，让潜在客户可以通过界面注册付费使用该机器人，从而更轻松地将其整合到自己的产品和服务中。"
+  ],
+  "vocabulary": [
+    {
+      "term": "conceive",
+      "forms": [
+        "conceived"
+      ],
+      "text": "conceive (conceived) /kənˈsiːv/ v. 构思，设想\n○ (formal) to form an idea, a plan, etc. in somebody’s mind\ne.g. He conceived the idea of transforming the old power station into an arts centre. 他想出了把旧发电站改造成艺术中心的主意。",
+      "meaning": "构思，设想"
+    },
+    {
+      "term": "tricky",
+      "forms": [
+        "tricky"
+      ],
+      "text": "tricky /ˈtrɪki/ adj. 难对付的，棘手的\n○ difficult to do or deal with\ne.g. a tricky situation 棘手的情况；The equipment can be tricky to install. 这设备安装起来可能很费事。",
+      "meaning": "难对付的，棘手的"
+    },
+    {
+      "term": "reinforcement",
+      "forms": [
+        "reinforcement"
+      ],
+      "text": "reinforcement /ˌriːɪnˈfɔːsmənt/ n. 加强，加固\n○ the act of making something stronger, especially a feeling or an idea\ne.g. the reinforcement of existing prejudices by the media 媒体对现有偏见的强化",
+      "meaning": "加强；强化"
+    },
+    {
+      "term": "trial and error",
+      "forms": [
+        "trial and error"
+      ],
+      "text": "trial and error · 反复试验\n○ the process of solving a problem by trying various methods until you find a method that is successful\ne.g. Children learn to use computer programs by trial and error. 儿童通过反复摸索才学会运用计算机程序。",
+      "meaning": "反复试验"
+    },
+    {
+      "term": "domain",
+      "forms": [
+        "domain",
+        "domains"
+      ],
+      "text": "domain /dəˈmeɪn/ n. 领域，范围\n○ an area of knowledge or activity; especially one that somebody is responsible for\ne.g. Financial matters are her domain. 财务问题是她的专业领域。",
+      "meaning": "领域，范围"
+    },
+    {
+      "term": "catch sb. off guard",
+      "forms": [
+        "caught OpenAI off guard"
+      ],
+      "text": "catch sb. off guard (caught OpenAI off guard) · 措手不及，乘某人不备\n○ to surprise somebody by doing something that they are not expecting or ready for\ne.g. The news caught her completely off guard—she didn’t know what to say. 这消息使她完全措手不及——她不知道说什么好。",
+      "meaning": "使某人措手不及；乘某人不备"
+    },
+    {
+      "term": "order of magnitude",
+      "forms": [
+        "order of magnitude"
+      ],
+      "text": "order of magnitude · 数量级，量级\n○ (mathematics) a level in a system of ordering things by size or amount, where each level is higher by a factor of ten\ne.g. The actual measurement is two orders of magnitude greater than we expected. 实际测量结果比我们预料的大两个量级。",
+      "meaning": "数量级，量级"
+    },
+    {
+      "term": "hype",
+      "forms": [
+        "hype"
+      ],
+      "text": "hype /haɪp/ n. 大肆的宣传广告，炒作\n○ (informal, disapproving) advertisements and discussion in the media telling the public about a product and about how good or important it is\ne.g. Don’t believe all the hype—the book isn’t that good. 不要相信那些天花乱坠的宣传——这本书并没有那么好。",
+      "meaning": "大肆宣传；炒作"
+    },
+    {
+      "term": "emulate",
+      "forms": [
+        "emulated"
+      ],
+      "text": "emulate (emulated) /ˈemjuleɪt/ v. 仿效，模仿\n○ (formal) to try to do something as well as somebody else because you admire them\ne.g. She hopes to emulate her sister’s sporting achievements. 她希望在运动成绩方面赶上她姐姐。",
+      "meaning": "仿效，模仿"
+    },
+    {
+      "term": "open-source",
+      "forms": [
+        "open-source"
+      ],
+      "text": "open-source /ˌoʊpən ˈsɔːrs/ adj.（计算机）源代码开放的，提供程序源的\n○ (computing) used to describe software for which the original source code is made available to anyone",
+      "meaning": "源代码开放的；提供程序源的"
+    },
+    {
+      "term": "drawback",
+      "forms": [
+        "drawbacks"
+      ],
+      "text": "drawback (drawbacks) /ˈdrɔːbæk/ n. 缺点，不利条件\n○ a disadvantage or problem that makes something a less attractive idea\ne.g. The main drawback to it is the cost. 它的主要缺点是成本高；This is the one major drawback of the new system. 这是新系统的一大弊端。",
+      "meaning": "缺点，不利条件"
+    },
+    {
+      "term": "fine-tuning",
+      "forms": [
+        "fine-tuning"
+      ],
+      "text": "fine-tuning /ˌfaɪn ˈtuːnɪŋ/ n. 微调，细调\n○ the action of making very small changes to something so that it is as good as it can possibly be\ne.g. The system is set up but it needs some fine-tuning. 该系统已装配好，但需要一些细小调整。",
+      "meaning": "微调，细调"
+    },
+    {
+      "term": "wait in the wings",
+      "forms": [
+        "wait in the wings"
+      ],
+      "text": "wait in the wings (waiting in the wings) · 耐心等待时机的来临\n○ ready to take over a particular job or be used in a particular situation when needed\ne.g. There’s a wealth of talent waiting in the wings of British theatre. 英国戏剧界年轻一代人才辈出。",
+      "meaning": "蓄势待发；等待时机"
+    },
+    {
+      "term": "imminently",
+      "forms": [
+        "imminently"
+      ],
+      "text": "imminently /ˈɪmɪnəntli/ adv. 紧急地，迫切地\n○ (used when talking about something that is likely to happen) very soon\ne.g. A decision is expected imminently. 预计很快就会做出决定。",
+      "meaning": "即将；很快"
+    },
+    {
+      "term": "wait list",
+      "forms": [
+        "wait list",
+        "wait-list"
+      ],
+      "text": "wait list (wait-list) · 等候表，候补名单\n○ a list of people who are waiting for something, such as a service or medical treatment that is not yet available\ne.g. She was on a wait list for a liver transplant. 她的名字当时在肝移植等候者名单上。",
+      "meaning": "等候表；候补名单"
+    },
+    {
+      "term": "integrate",
+      "forms": [
+        "integrate"
+      ],
+      "text": "integrate /ˈɪntɪɡreɪt/ v.（使）合并，成为一体\n○ (integrate into/with something) to combine two or more things so that they work together; to combine with something else in this way\ne.g. These programs will integrate with your existing software. 这些程序会和你原有的软件整合起来。",
+      "meaning": "（使）整合；融入"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词（或词组）\n______: difficult to do or deal with\n______:  to surprise sb. by doing sth. that they are not expecting or ready for\n\n2. 一词多义 Which of the following underlined word is closest in meaning to the one in the sentence \"The chat interface that allows users to converse with the A.I. in plain English (and many other languages) was initially conceived by OpenAI as a way to improve its \"large language models,\" or LLMs. Most generative A.I. systems have an LLM at their core.\"\nA. Many people can't conceive of a dinner without meat or fish.\nB. The dam project was originally conceived in 1977.\nC. She was unable to conceive a child naturally and was offered fertility treatment.\nD. Language may be conceived of as a process which arises from social interaction.\n\n3. 翻译：根据给定中文回译英文 该团队认为，一款聊天机器人或许是不错的候选方法之一，因为以人类对话的形式持续提供反馈， 使人工智能软件很容易知道其做得好的地方和需要改进的情况。",
+  "answers": "1. tricky; catch sb. off guard\n2. B\n3. The team thought that a chatbot might be a great candidate for this method since constant feedback, in the form of human dialogue, would make it easy for the A.I. software to know when it had done a good job and where it needed to improve.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "conceived",
+    "options": [
+      "conceive",
+      "conceived",
+      "conceive",
+      "conceived"
+    ]
+  },
+  "optionMeanings": [
+    "想象，设想",
+    "构想，设计",
+    "怀孕，孕育",
+    "理解为，认为"
+  ],
+  "provenance": {
+    "source": "/Users/mac/Downloads/2023虎哥外刊（完结）/23全年（完结）/02月/0222 站在 ChatGPT 背后的人 3/0222 站在 ChatGPT 背后的人 3.pdf",
+    "sourcePages": "pp. 1–3 article text; pp. 4–5 vocabulary; p. 6 exercises and inverted answer key; pp. 7–8 supplemental Chinese background, excluded from article body.",
+    "publication": "Fortune, Jeremy Kahn, Jan. 25, 2023; https://fortune.com/longform/chatgpt-openai-sam-altman-microsoft/",
+    "review": "All eight scanned pages visually inspected. Article body and translations compared paragraph by paragraph. PDF vocabulary sequence reconstructed as 16 separate entries after identifying three merged entries in the existing JSON. Exercise stem, underlines, choices, answer key, and four contextual glosses checked against p. 6."
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "title": "'An engine for the imagination': the rise of AI image generators",
+  "byline": "By James Vincent, The Verge, Published Aug. 3, 2022",
+  "body": [
+    "\"I think Chinese Literature has some of the most beautiful deep thinking of human history really, The name Midjourney actually comes from one of my favorite translations of an ancient Taoist text. It came from ZhuangZi. Like, the Butterfly Dreams, the Happiness of Fish, The Dexterous Butcher, the Useless Tree, the Empty Boat, I love those stories. The reason why I love the word Midjourney is it's easy to sometimes forget the past. And it's kind of easy to feel like that, kind of lost and uncertain about the future. But more than anything, I feel like we are actually mid journey. And that we came from this rich and beautiful past and ahead of us is this wild and unimaginable and a valuable future.\"",
+    "David Holz Previously : Founder Leap Motion, Researcher at NASA, Max Planck",
+    "Midjourney is an independent research lab exploring new mediums of thought and expanding the imaginative powers of the human species.",
+    "We are a small self-funded team focused on design, human infrastructure, and AI. We have 11 full-time staff and an incredible set of advisors.",
+    "As the technology goes mainstream, though, one company will be able to take some credit for its ascendancy: a 10-person research lab named Midjourney, which makes an eponymous AI image generator accessed through a Discord chat server.",
+    "It'd be great to start with a bit about yourself and Midjourney. What's your background? How did you get in this scene? And what is Midjourney — a company, a community? How would you describe it?",
+    "So, my name is David Holz, and I guess I'm a serial entrepreneur. My brief history would be: I had a design business in high school. I went to college for physics in maths. I was working on a PhD in fluid mechanics while working at NASA and Max Planck. I got overwhelmed at one point and put all those things aside. So I moved to San Francisco and started a technology company called Leap Motion around 2011. And we sold these hardware devices that would do motion capture on your hands, kind of inventing a lot of the gestural interface space.",
+    "I founded Leap Motion and ran that for 12 years, [but] eventually, I was looking for a different environment instead of a big venture-backed company, and I left to start Midjourney. Right now, it's pretty small — we're like 10 people, we have no investors, and we're not really financially motivated. We're not under pressure to sell something or be a public company. It's just about having a home for the next 10 years to work on cool projects that matter —hopefully not just to me but to the world — and to have fun.",
+    "Where did you get the training data from the model from?",
+    "Our training data is pretty much from the same place as everybody else's — which is pretty much the internet. Pretty much every big AI model just pulls off all the data it can, all the text it can, all the images it can. Scientifically speaking, we're at an early point in the space, where everyone grabs everything they can, they dump it in a huge file, and they kind of set it on fire to train some huge thing, and no one really knows yet what data in the pile actually matters.",
+    "So, for example, our most recent update made everything look much, much better, and you might think we did that by throwing in a lot of paintings [into the training data]. But we didn't; we just used the user data based off what people liked making [with the model]. There was no human art put into it. But scientifically speaking, we're very, very early. The entire space has maybe only trained two dozen models like this. So it's experimental science.",
+    "How much did it cost to train yours?",
+    "I would say, training models in this space, I can't speak about our specific costs, but I can say general things. Training image models is probably around $50,000 every time you do it right now. And you never get it right in one try, so you have to use three tries or 10 tries or 20 tries — and you do need a lot — so it adds up. It is expensive. It's more than what most universities could spend, but it's not so expensive that you need a billion dollars or a supercomputer.",
+    "The costs will, I'm sure, come down for both training and running. But the cost to run it is actually quite high. Every image costs money. Every image is generated on a $20,000 server, and we have to rent those servers by the minute. I think there's never been a service for consumers where they're using thousands of trillions of operations in the course of 15 minutes without thinking about it. Probably by a factor of 10, I'd say it's more compute than anything your average consumer has touched. It's actually kind of crazy."
+  ],
+  "paragraphTranslations": [
+    "“我认为《中国文学》包含了人类历史上最美好的深度思考。‘Midjourney’这个名称实际上源自我对一部古代道家经典的最喜爱的一种翻译版本。它来自《庄子》。比如《蝴蝶梦》《鱼之乐》《灵巧的屠夫》《无用的树》《空船》这些作品，我非常喜欢。我喜欢‘Midjourney’这个名称的原因在于，有时很容易忘记过去。也很容易感到迷茫、对未来没有把握。但更重要的是，我觉得我们正处于一个旅程的中段。我们来自这个丰富而美好的过去，而前方是狂野、难以想象且充满价值的未来。”",
+    "大卫·霍尔茨：曾任Leap Motion创始人，NASA研究员，马克斯·普朗克学者",
+    "Midjourney是一个独立研究实验室，致力于探索新的思维媒介，并拓展人类群体的想象力。",
+    "我们是一个小型自筹资金的团队，专注于设计、人类基础设施和人工智能领域。我们有11名全职员工，还有一群出色的顾问。",
+    "然而，随着这项技术成为主流，有一家公司可以因自己的崛起而获得一些荣誉：一个由10人组成的研究实验室——Midjourney，它开发了一款以该名称命名的AI图像生成工具，可通过Discord聊天服务器使用。",
+    "希望能先简单介绍一下你自己和 Midjourney。你的背景是什么？你是如何进入这个领域的？而 Midjourney又是什么——是一家公司、一个社区？你如何描述它？",
+    "所以，我的名字是大卫·霍兹，我大概是个连续创业者。我的简要经历是：高中时我经营着一家设计公司。之后我进入大学学习物理与数学。在NASA和马克斯·普朗克研究所工作期间，我正在攻读流体力学博士学位。有段时间我感到压力巨大，便把所有事情都抛在脑后。于是我搬到了旧金山，在2011年左右创办了名为Leap Motion的技术公司。我们销售了那些可以捕捉手部动作的硬件设备，为手势交互领域的发展做出了很大贡献。",
+    "我创立了 Leap Motion，并运营了12年。最终，我寻找的是一种不同的环境，而不是那种依赖大型风险投资公司的环境，于是我离开去创办了 Midjourney。目前，公司规模相当小——我们只有10人，没有投资者，也没有经济上的动力。我们没有出售产品或成为上市公司的压力。我们只是希望在未来10年能有一个可以工作的空间，去从事一些有意义的项目——希望不仅对我，也对世界有益——同时能享受生活。",
+    "你从哪个模型那里获取了训练数据？",
+    "我们的训练数据几乎来自与其他人相同的来源——也就是互联网。几乎每一个大型人工智能模型都会获取所有能获取的数据、所有文本以及所有图像。从科学角度来说，我们仍处于这个领域的初期阶段，每个人都会抓取所有能获取的数据，把它们存储在一个巨大的文件中，然后将其用于训练某种大型模型，但目前还不清楚其中真正重要的数据是什么。",
+    "例如，我们最新的更新让一切看起来好多了。你可能会认为我们是通过在训练数据中加入大量画作来实现的。但实际上并非如此；我们只是利用了用户数据，这些数据是根据人们喜欢用模型做什么来确定的。其中并没有人类创作的艺术作品。但从科学角度讲，我们仍处于非常早期的阶段。整个领域可能只有二十多种这样的模型被训练出来。所以这仍属于实验性研究。",
+    "训练你的成本是多少？",
+    "我认为，在这个领域训练模型的话，我无法提及具体的成本，但可以说总体费用较高。现在每次训练图像模型的费用大约在50,000美元左右。而且你不可能一次就成功，必须尝试三次、十次或二十次——所需费用相当大——因此总花费会很高。这非常昂贵，超出了大多数大学的承受能力，但也不至于需要数十亿美元或超级计算机。",
+    "我相信，无论是训练还是运行，成本都会降低。但运行的成本实际上相当高。每张图像都需要费用。每张图像都是在20,000美元的服务器上生成的，而我们必须按分钟租用这些服务器。我认为，从未有过一种面向消费者的服务，在15分钟内使用数千万亿次操作而用户无需思考。大概是10倍于此，可以说其计算量超过了普通消费者所使用的任何东西。这真的有些不可思议。"
+  ],
+  "vocabulary": [
+    {
+      "term": "translation (translations)",
+      "text": "translation (translations) /trænsˈleɪʃən/ n. 翻译，翻译作品，\n译文\n○ when you translate something, or something that has been\ntranslated\n○ e.g. She read the letter and gave us a rough translation. 她\n看了信，给我们大概翻译了一下。",
+      "meaning": "翻译，翻译作品， 译文"
+    },
+    {
+      "term": "medium (mediums)",
+      "text": "medium (mediums) /ˈmiːdiəm/ n.（传播信息的）媒介，手\n段，方法\n○ a way of communicating information, etc. to people\n○ e.g. A T-shirt can be an excellent medium for getting your\nmessage across. T 恤衫可以成为一种极好的表达信息的媒\n介。",
+      "meaning": "传播信息的）媒介，手 段，方法"
+    },
+    {
+      "term": "mainstream",
+      "text": "mainstream /ˈmeɪnstriːm/ n.（思想或行为的）主流\n○ the mainstream the most usual ideas or methods, or the\npeople who have these ideas or methods\n○ e.g. Environmental ideas have been absorbed into the\nmainstream of European politics. 环境保护的观点已被纳入\n欧洲政治的主流。",
+      "meaning": "思想或行为的）主流"
+    },
+    {
+      "term": "credit",
+      "text": "credit /ˈkredɪt/ n. 赞扬，功劳，认可\n○ praise or approval because you are responsible for sth.\ngood that has happened\n○ e.g. I can't take all the credit for the show's success—it was\na team effort. 演出成功不能都算成我一个人的功劳，这是\n集体努力的结果。",
+      "meaning": "赞扬，功劳，认可"
+    },
+    {
+      "term": "ascendancy",
+      "text": "ascendancy /əˈsendənsi/ n. 优势，支配（地位）\n○ a position of power, influence, or control\n○ e.g. intellectual ascendancy 智力优势\n○ ascend /əˈsend/ v. 上升，升高\n○ to move up through the air\n○ e.g. The path started to ascend more steeply. 小径开始陡\n峭而上。",
+      "meaning": "优势，支配（地位）"
+    },
+    {
+      "term": "eponymous",
+      "text": "eponymous /ɪˈpɒnɪməs/ adj.（书、电影或戏剧中的角色）\n与作品同名的\n○ the eponymous character in a book, film, or play is the\ncharacter whose name is in its title\n○ e.g. Don Quixote, eponymous hero of the great novel by\nCervantes 堂吉诃德 —— 塞万提斯巨著中与书同名的主人\n公",
+      "meaning": "书、电影或戏剧中的角色） 与作品同名的"
+    },
+    {
+      "term": "generator",
+      "text": "generator /ˈdʒenəreɪtə(r)/ n. 产生者，生成器\n○ something that produces something else 产生者\n○ e.g. good generators of income 很好的收入来源",
+      "meaning": "产生者，生成器"
+    },
+    {
+      "term": "access (accessed)",
+      "text": "access (accessed) /ˈækses/ v. 到达，进入，使用\n○ to reach, enter or use sth.\n○ e.g. The loft can be accessed by a ladder. 搭梯子可以上阁\n楼。",
+      "meaning": "到达，进入，使用"
+    },
+    {
+      "term": "server",
+      "text": "server /ˈsɜːvə/ n.（计算机网络中的）服务器\n○ (computing) a computer program that controls or supplies\ninformation to several computers connected in a network; the\nmain computer on which this program is run\n○ e.g. All data is stored on a central file server. 所有数据资\n料都储存在中央文件服务器里。",
+      "meaning": "计算机网络中的）服务器"
+    },
+    {
+      "term": "serial",
+      "text": "serial /ˈsɪəriəl/ adj. 顺序排列的，连续的，一连串（系列）\n的\n○ arranged or happening one after the other in the correct\norder\n○ e.g. Keep the questions in the same serial order. 让这些问\n防断更加微信ｃｏｃ２３５４\n题保持原来的顺序。",
+      "meaning": "顺序排列的，连续的，一连串（系列） 的"
+    },
+    {
+      "term": "entrepreneur",
+      "text": "entrepreneur /ˌɒntrəprəˈnɜː/ 创业者，企业家（尤指涉及\n财务风险的）\n○ a person who makes money by starting or running\nbusinesses, especially when this involves taking financial\nrisks\n○ e.g. The entrepreneur takes business risks in the hope of\nmaking a profit. 企业家为追求利润而冒险。",
+      "meaning": "创业者，企业家（尤指涉及 财务风险的）"
+    },
+    {
+      "term": "business",
+      "text": "business /ˈbɪznəs/ n. 公司，企业，商业机构\n○ an organization such as a company, shop, or factory that\nproduces or sells goods or provides a service\n○ e.g. She now has her own $25 million home-shopping\nbusiness. 她现在自己有一家资产为 2,500 万美元的居家购\n物公司。",
+      "meaning": "公司，企业，商业机构"
+    },
+    {
+      "term": "mechanics",
+      "text": "mechanics /məˈkænɪks/ n. 力学\n○ the science that deals with the effects of forces on objects\n○ e.g. fluid mechanics 流体力学",
+      "meaning": "力学"
+    },
+    {
+      "term": "overwhelm (overwhelmed)",
+      "text": "overwhelm (overwhelmed) /ˌəʊvəˈwelm/ v.（问题等）使\n无法解决，使应接不暇，压垮\n○ If work or a problem overwhelms someone, it is too much\nor too difficult to deal with.\n○ e.g. We were overwhelmed by the number of applications.\n申请多得让我们应接不暇。",
+      "meaning": "问题等）使 无法解决，使应接不暇，压垮"
+    },
+    {
+      "term": "gestural",
+      "text": "gestural /ˈdʒestʃə/ n. 手势，姿势\n○ a movement of part of your body, especially your hands or\nhead, to show what you mean or how you feel\n○ e.g. Jim raised his hands in a despairing gesture. 吉姆举起\n双手，做出绝望的手势。",
+      "meaning": "手势，姿势"
+    },
+    {
+      "term": "interface",
+      "text": "interface /ˈɪntəfeɪs/ n. 界面（指计算机屏幕布局）\n○ the way in which you see the information from a computer\nprogram on a screen, or how you type information into the\nprogram\n○ e.g. the user interface 用户界面",
+      "meaning": "界面（指计算机屏幕布局）"
+    },
+    {
+      "term": "venture-backed",
+      "text": "venture-backed 风险投资支持\n○ venture /ˈventʃə/ n. 风险项目，风险投资，冒险事业\n○ a new business activity that involves taking risks\n○ e.g. business/commercial venture 商业风投",
+      "meaning": "风险投资支持"
+    },
+    {
+      "term": "pretty much",
+      "text": "pretty much 几乎，差不多\n○ (informal) almost; almost completely\n○ e.g. One dog looks pretty much like another to me. 在我看\n来，狗长得都差不多。",
+      "meaning": "几乎，差不多"
+    },
+    {
+      "term": "dump",
+      "text": "dump /dʌmp/ v. 转储，转存，转出（将存储在计算机中的\n资料转存到磁盘或磁带等中）\n○ to copy information stored in a computer’s memory on to\nsomething else such as a disk or magnetic tape",
+      "meaning": "转储，转存，转出（将存储在计算机中的 资料转存到磁盘或磁带等中）"
+    },
+    {
+      "term": "experimental",
+      "text": "experimental /ɪkˌsperəˈmentl/ adj. 用于做实验的，实验（性）\n的，实验得出的\n○ used for, relating to, or resulting from experiments\n○ e.g. A hypothesis is tested by finding experimental\nevidence for it. 假设经由实验证据检验。",
+      "meaning": "用于做实验的，实验（性） 的，实验得出的"
+    },
+    {
+      "term": "come down",
+      "text": "come down（价格、水平等）下降，降低\n○ If a price, level, etc. comes down, it gets lower.\n○ e.g. It looks as if interest rates will come down again this\nmonth. 看来本月利率又将下调。",
+      "meaning": "价格、水平等）下降，降低"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______:  a person who makes money by starting or running businesses, especially when this involves\ntaking financial risks\n______:  used for, relating to, or resulting from experiments\n\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"My brief\nhistory would be: I had a design business in high school.\"? ____\nA. It's been a pleasure to do business with you.\nB. We're grateful for your business.\nC. She works in the family business.\nD. It is the business of the police to protect the community.\n\n3. 翻译：根据给定中文回译英文\n不过，随着这项科技正在成为主流，其中的一个公司可以为它所占据的支配地位获得一些功劳：\n一家名为 Midjourney 的 10 人研究实验室，该实验室开发了一款同名的 AI 图像生成器，可以通过\nDiscord 聊天服务器上使用。\n_____________________________________________________________________________________\n_________________________________________________________________________________",
+  "answers": "1.entrepreneur;experimental\n2.C\n3. As the technology goes mainstream, though, one company will be able to take some credit for its\nascendancy: a 10-person research lab named Midjourney, which makes an eponymous Al image\ngenerator accessed through a Discord chat server.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "business",
+    "options": [
+      "business",
+      "business",
+      "business",
+      "business"
+    ]
+  },
+  "optionMeanings": [
+    "商业；句子：与您合作很愉快。",
+    "商业；句子：我们感谢您的支持。",
+    "商业；句子：她在家族企业工作。",
+    "商业；句子：保护社区是警察的职责。"
+  ]
+}

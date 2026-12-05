@@ -1,0 +1,153 @@
+{
+  "title": "Valley Forged: How One Man Made the Indie Video Game Sensation Stardew Valley",
+  "byline": "By Sam White, GQ, Published March 20, 2018",
+  "body": [
+    "We don't think of popular video games—the kinds that sell millions of copies—as peaceful or intimate. But with the beloved Stardew Valley, Eric Barone discovered the alchemy of quiet gamemaking. All it took was nearly life-ruining levels of obsessiveness.",
+    "Dear grandson,",
+    "If you're reading this, you must be in dire need of a change. The same thing happened to me, long ago. I'd lost sight of what mattered most in life…real connections with other people and nature. So I dropped everything and moved to the place I truly belong. I've enclosed the deed to that place…my pride and joy. It's located in Stardew Valley, on the southern coast. It's the perfect place to start your new life. This was my most precious gift of all, and now it's yours. I know you'll honor the family home, my boy. Good luck.",
+    "Love, Grandpa",
+    "It's just after lunch and Eric Barone, a 30-year-old developer, is at his computer in his Seattle apartment. It's a place he rarely leaves: only to go get groceries, for walks to clear his head, or to drive his long-term girlfriend, Amber, to college. Even his three-times-weekly workout takes place downstairs in his basement—alone, away from other people. Most of his days are spent much like today: an indeterminate spiral of reading articles and perusing the comments below, eventually starting work at some unspecified point in the afternoon. After seven years, the pressure is off. Eric can afford laziness today. He could afford it for several lifetimes.",
+    "Quiet and contemplative, Eric might not be recognized by the Seattleites who see him walking to the store. He's no Hollywood bigshot. But he's the prodigy behind the unlikeliest independent-video-game triumph since Minecraft. Oh, and now he's beyond rich.",
+    "To appreciate his work, you first have to understand the scale of the task he undertook. Modern video-game development is an absurd thing, an enormous creative endeavor that requires millions of dollars. Publishers employ hundreds of developers, producers, artists, animators, designers, writers, and actors to work punishingly long days for several years at a time, some working on the most minuscule of details to create immersive worlds. There are game artists who draw rocks all day, separate audio designers who record the many different sounds made when you throw those rocks, gameplay designers who determine how much damage those rocks will do when they strike an enemy in the head.",
+    "Eric's relationship to games is familiar to anyone who grew up in the late '80s or early '90s. His older half-brother introduced him to the Super Nintendo—Final Fantasy, Chrono Trigger, Earthbound— and Eric checked out copies of Nintendo Power from the library. But it was Harvest Moon that stuck with him as he got older. He adored how it eschewed violence in favor of domestic normality. \"I liked that you could have relationships with the townsfolk, and even get married and start a family. That was something you couldn't do in most games I played as a kid, and it made the experience much more personal. That you were living in a world that felt alive, time moved forward with or without your input,\" Eric says. \"It was easy to imagine that the world was very much alive.\"",
+    "As he moved through school, Eric read more about the video-game industry—with its underpaid, overworked culture—and he took a swerve. He chose instead to study computer science at the University of Washington Tacoma, graduating in 2011. He tried several times after he left college to get what he perceived as a \"normal\" job, the kind of job that would've allowed him and Amber the everyday life he expected to build. Maybe get a bigger apartment, get married, have a few kids and take them to Auburn's parks on the weekend. But he was repeatedly unsuccessful, failing to get the jobs he was applying for, and with no clear direction for how to correct his trajectory.",
+    "Eric was practical. For a better shot at a job, he needed to improve his skill set. Learning to code made the most sense, and he started teaching himself to program video games. It was supposed to be just practice, the most creative way he could teach himself. He and Amber never even had a conversation about abandoning his job search. This was never supposed to be the thing. And it was at his desk, the same one he's sitting at, speaking to me now, that he began making Stardew Valley.",
+    "\"I put in thousands of hours on pixel art just to get better at it and better at it,\" he says. \"I just persevered and forced myself to learn. You realize the thing that you thought was good actually isn't. You realize why and you improve on it. And that's just an endless cycle.\" Every part of the game was made with this kind of maddening meticulousness. Eric needed hundreds of lines of dialogue for the three dozen or so townsfolk you can interact with. He wrote and rewrote those lines for several months straight, over and over, every single day. He also created over a hundred individual cut scene moments for them—all of which needed to be tested. Each tweak, of which there were thousands, required him to reboot the game to refresh the game's code. \"It was definitely a struggle to keep my sanity,\" he says.",
+    "In the months leading up to Stardew Valley's release, Eric struggled. He talked often with Amber and his friends about giving up on the game. His confidence had slipped. \"Imagine playing the same game, every day, for four and a half years. All day. I was just absolutely sick of it, I was bored,\" he says. \"I didn't even have an objective sense of if the game was good or not. In fact, I thought it was bad.\"",
+    "He couldn't escape from the pressure and even dreaded seeing Amber's parents because of the inevitable questions he'd get about his progress:",
+    "\"How's the game coming along?\"",
+    "\"When are you going to be done with that?\"",
+    "Did they look down on him? He couldn't be sure. But the pressure ratcheted up several notches in the final weeks. \"I had to prove that I wasn't just crazy, that this wasn't just a pipe dream, and that I was actually gonna follow through on it. That was really getting to me, psychologically, thinking about whether I was wasting my life, wasting my time. So part of my strategy was to convince the people around me that they should believe in me,\" he says. \"But that was difficult. I was definitely embarrassed.\"",
+    "It sold 500,000 copies in a fortnight. More than Eric, Amber, her parents—or anyone—could ever have imagined. Eric remained the sole fixer of all of the bugs and blips that cropped up, even as the audience ballooned exponentially in front of his eyes. By April, the sales numbers had risen to over a million and showed no signs of slowing down. Critics loved it. And on Steam, the largest game-distribution platform, fans had rated it a 10/10."
+  ],
+  "paragraphTranslations": [
+    "我们通常不会把那些销量上百万的流行电子游戏与平和或温馨私密联系在一起。但在备受喜爱的《星露谷物语》中，Eric Barone发现了安静游戏制作的艺术。这一切所需要的就是几乎毁灭生活的着迷。",
+    "亲爱的孙子，",
+    "如果你正在读这封信，你肯定是极度需要改变了。很久以前，同样的事情也在我身上发生了。我再也看不到什么在生活中才是最重要的 ... 与他人和自然之间真实的联系。所以我丢下了一切，搬到了一个我真正属于的地方。我附上了那个地方的房契。我的骄傲，我的快乐。它就坐落于南海岸的星露谷上。这是你开始新生活的完美之地。它曾经是我最珍贵的礼物，而现在，它是你的了。我知道你会妥善对待我们的家，我的孩子，祝你好运。",
+    "爱你的爷爷",
+    "午饭刚过，Eric Barone，一个 30 岁的开发者，正坐在他西雅图公寓的电脑前。他很少离开这里：只会出去买杂货，出门走一走放松大脑，或者开车送他谈了很久的女朋友 Amber 去学校。即便是他每周三次地健身，也是独自在公寓的地下室进行，远离人群。他的日常生活大多与今天相似：漫无目的地阅读文章、浏览评论，然后在下午某个不确定的时刻才开始工作。经过七年的努力，他的压力终于消失了。Eric 现在可以享受一些懒散的时光，他的财富足以让他悠闲地度过几辈子。",
+    "Eric 性格安静、喜欢思考，在西雅图街头走向商店时，他可能不会被人认出。他不是好莱坞巨星，但他是继《我的世界》之后，最出人意料的独立游戏胜利背后的天才。现在，他的财富已经难以估量。",
+    "要真正欣赏他的作品，首先你必须了解他所承担任务的规模。现代视频游戏开发是一项浩大的创意工程，动辄需要投入数百万美元。发行商会雇佣数百名开发者、制作人、艺术家、动画师、设计师、作者和演员，日复一日地工作多年。为了创造出身临其境的世界，有些人还会专注于最微小的细节。比如，游戏艺术家整天绘制石头，专门的音频设计师录制投掷石头时产生的各种声响，而游戏玩法设计师则决定这些石头击中敌人头部时会造成多大伤害。",
+    "Eric 与游戏的联系，对任何在 80 年代末或 90 年代初长大的人来说都再熟悉不过了。他同母异父的哥哥向他介绍了任天堂的几款经典游戏 ——《最终幻想》《时空之轮》《地球冒险》，Eric 还从图书馆借阅了《任天堂力量》杂志。但随着年龄的增长，真正令他着迷的却是《牧场物语》。他喜爱这款游戏摒弃了暴力，转而专注于家庭的日常生活。“ 我很喜欢的一点是，你可以和镇上的居民建立关系，甚至结婚并组建家庭。这是我小时候玩的多数游戏中无法体验到的，它还让游戏经历变得更加私人化。你生活在一个充满生机的世界中，无论你参与与否，时间都会流逝，”Eric 说。“ 很容易想象这个世界真的充满活力。”",
+    "在求学过程中，Eric 深入了解了电子游戏行业，发现了其中的低薪和过劳文化，因而他改变了方向。他决定在华盛顿大学塔科马分校攻读计算机科学，并于 2011 年毕业。毕业后，他多次尝试寻找一份他认为的 “ 正常 ” 工作，希望能够和 Amber 一起过上他所向往的平凡生活。或许是搬进一个更大的公寓，结婚，生几个孩子，周末带他们去奥本的公园玩耍。然而，他屡屡求职失败，未能获得所申请的工作，也不知道如何改变现状。",
+    "Eric 是个很现实的人。为了增加就业机会，他决定提升自己的技能。学习编程似乎是最合理的选择，于是他开始自学编程，制作电子游戏。原本这只是作为练习，他能想到的最具创意的自学方式。他和 Amber 甚至从未讨论过放弃找工作的问题，这本来绝对不可能发生。正是在他现在和我交谈时所坐的这张桌子上，他开始创作《星露谷物语》。",
+    "“ 我花了数千小时在像素艺术上，只为让自己不断提升，” 他说。“ 我只是坚持下去，逼自己学习。你会发现，自己原以为不错的作品其实并不理想。你会明白原因并加以改进，而这就是一个无尽的循环。” 游戏的每一个部分都是以这种让人抓狂的细致程度完成的。Eric 需要为镇上三十多个可以互动的镇民编写数百行台词。他连续几个月每天为此进行反复编写和修改。他还为这些角色设计了超过一百个独立的过场动画 —— 所有这些都需要进行测试。每次调整 —— 成千上万的调整 —— 都需要他重启游戏以刷新代码。“ 保持理智确实是一个巨大的挑战，” 他说。",
+    "在《星露谷物语》发布前的几个月，Eric 遇到了困难。他经常和 Amber 以及朋友们讨论是否应该放弃这个游戏。他的自信心变少了。“ 试想一下，每天玩同一个游戏，持续四年半，整日如此。我真的对它感到厌倦，感到无聊，” 他说。“ 我甚至无法客观判断游戏的好坏。实际上，我认为它很糟糕。”",
+    "他无法摆脱压力，甚至恐惧见到 Amber 的父母，因为他不可避免地会被问到进展情况：",
+    "“ 游戏进展如何？ ”",
+    "“ 你什么时候才能完成？ ”",
+    "Amber 的父母会不会看不起他？他不能确定。但在最后几周，他的压力显著增加。“ 我必须证明这不仅仅是一个疯狂的想法，而是我真的会坚持下去。这对我的心理影响很大，让我不断思考自己是否在浪费生命和时间。所以我部分的策略是让身边的人相信我，”他说。“ 但这很困难。我确实感到很难堪。”",
+    "在两周之内，它售出了 50 万份，远超 Eric、Amber、她的父母以及任何人的预期。尽管玩家群体在迅速增长，Eric 仍然是唯一一个解决所有故障的人。到四月时，销量已经超过了 100 万，并且没有放缓的迹象。评论家们对游戏评价很高。在 Steam 这个最大的游戏分发平台上，粉丝们给予了满分。"
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词或词组\n\n\n_________: to deliberately avoid or keep away from sth.\n_________: a hope or plan that is impossible to achieve or not practical\n\n\n\n\n2. 一词多义\n\n\nWhich of the following underlined words is closest in meaning to the one in the sentence \"He wrote\nand rewrote those lines for several months straight, over and over, every single day.\"? ____\n\n\nA. I'm going to the library straight after the class.\nB. She pulled her hat straight.\nC. He called from Washington, having been there for 31 hours straight.\nD. I told him straight that I didn't like him.\n\n\n\n\n3. 翻译：根据给定中文回译英文\n\n\n游戏的每一个部分都是以这种让人抓狂的细致程度完成的。Eric 需要为镇上三十多个可以互动的\n镇民编写数百行台词。他连续几个月每天为此进行反复编写和修改。\n\n\n_____________________________________________________________________________________\n_________________________________________________________________",
+  "answers": "1. eschew; pipe dream\n2. C\n3. Every part of the game was made with this kind of maddening meticulousness. Eric needed hun-\ndreds of lines of dialogue for the three dozen or so townsfolk you can interact with. He wrote and\nrewrote those lines for several months straight, over and over, every single day.",
+  "vocabulary": [
+    {
+      "term": "forge (Forged)",
+      "text": "forge (Forged) /fɔːdʒ/ v.（尤指努力地）制造，生产\n○ to make or produce something, especially with some\ndifficulty\n○ e.g. The accident forged a close bond between the two\nfamilies. 事故使两个家庭紧密地联系在了一起。"
+    },
+    {
+      "term": "indie (Indie)",
+      "text": "indie (Indie) /ˈɪndi/ adj. 不属于大公司的；不是大公司生\n产的；独立的\n○ not belonging to, working for or produced by a large\norganization; independent\n○ e.g. an indie publisher / newspaper 独立出版人；独立发\n行的报纸"
+    },
+    {
+      "term": "sensation (Sensation)",
+      "text": "sensation (Sensation) /senˈseɪʃn/ n. 轰动；哗然；引起轰动\n的人（或事物）\n○ very great surprise, excitement, or interest among a lot of\npeople; the person or the thing that causes this surprise\n○ e.g. News of his arrest caused a sensation. 他被捕的消息\n引起了轰动。"
+    },
+    {
+      "term": "alchemy",
+      "text": "alchemy /ˈælkəmi/ n.（改变事物的）神秘力量，魔力\n○ a mysterious power or magic that can change things\n○ e.g. Let us imagine that by some political alchemy it had\nbeen possible to make all men equal. 让我们想象通过某种\n政治魔力能使人人平等。"
+    },
+    {
+      "term": "dire",
+      "text": "dire /ˈdaɪə(r)/ adj. 极其严重的；危急的\n○ very serious\n○ e.g. We're in dire need of your help. 我们急需你的帮助。"
+    },
+    {
+      "term": "deed",
+      "text": "deed /diːd/ n.（尤指房产）契约，证书\n○ a legal document that you sign, especially one that proves\nthat you own a house or a building\n○ e.g. the deeds of the house 房契"
+    },
+    {
+      "term": "indeterminate",
+      "text": "indeterminate /ˌɪndɪˈtɜːmɪnət/ adj. 模糊的；不确定的；难\n以识别的\n○ that cannot be identified easily or exactly\n○ e.g. She was a tall woman of indeterminate age. 她是个看\n不出年龄的高大女子。"
+    },
+    {
+      "term": "spiral",
+      "text": "spiral /ˈspaɪrəl/ n. 螺旋式过程（持续恶化或改善）\n○ a process, usually a harmful one, in which something\ngradually but continuously gets worse or better\n○ e.g. Unemployment rose and the city went into a spiral of\ndecline. 失业率上升，城市持续走下坡路。"
+    },
+    {
+      "term": "peruse (perusing)",
+      "text": "peruse (perusing) /pəˈruːz/ v. 细读；研读\n○ to read sth., especially in a careful way\n○ e.g. A copy of the report is available for you to peruse at\nyour leisure. 现有一份报告，供你闲暇时细读。"
+    },
+    {
+      "term": "bigshot",
+      "text": "bigshot /ˈbɪɡˌʃɑːt/ n. 要人，大人物；有权势的人\n○ someone who has a lot of power or influence in a company\nor an area of business\n○ e.g. His father's a big shot and he thinks he is, too. 他父亲\n是个大人物，他以为自己也是。"
+    },
+    {
+      "term": "absurd",
+      "text": "absurd /əbˈsɜːd/ adj. 荒谬的；荒唐的；怪诞不经的\n○ extremely silly; not logical and sensible\n○ e.g. That uniform makes the guards look absurd. 警卫们穿\n着那种制服看起来怪模怪样的。"
+    },
+    {
+      "term": "endeavor",
+      "text": "endeavor /ɪnˈdevə(r)/ n.（尤指新的或艰苦的）努力，尝试\n○ an attempt to do sth., especially sth. new or difficult\n○ e.g. Please make every endeavour to arrive on time. 请尽\n全力按时到达。"
+    },
+    {
+      "term": "eschew (eschewed)",
+      "text": "eschew (eschewed) /ɪsˈtʃuː/ v.（有意地）避开，回避，避\n免\n○ to deliberately avoid or keep away from sth.\n○ e.g. Although he appeared to enjoy a jet-setting life, he\neschewed publicity and avoided nightclubs. 尽管他看起来好\n像很享受那种奢华的生活，但他避免惹人注意，也不去\n夜总会。"
+    },
+    {
+      "term": "swerve",
+      "text": "swerve /swɜːv/ n. 突然转向；急转弯\n○ a sudden change of direction by a vehicle, especially in\norder to avoid hitting\n○ e.g. The bus made a sudden swerve to the left. 公共汽车突\n然转向左边。"
+    },
+    {
+      "term": "shot",
+      "text": "shot /ʃɒt/ n. 尝试（尤指做困难的事）\n○ an attempt to do something or achieve something,\nespecially something difficult\nshot at (doing) something\n○ e.g. decided to have a shot at decorating the house myself.\n我决定试试自己动手装修房子。"
+    },
+    {
+      "term": "meticulous (meticulousness)",
+      "text": "meticulous (meticulousness) /məˈtɪkjələs/ adj. 细心的；小\n心翼翼的\n○ paying careful attention to every detail\n○ e.g. meticulous planning / records / research 周密的计划；\n详细的记录；一丝不苟的研究"
+    },
+    {
+      "term": "straight",
+      "text": "straight /streɪt/ adv. 连续不断地；一连\n○ continuously without interruption\n○ e.g. They had been working for 16 hours straight. 他们已\n经一连工作了 16 个小时。\ncut scene（电子游戏中的）过场\n○ a short scene in a video game that the player cannot\ncontrol, and that usually develops the story\n○ e.g. There's a really good cut scene at the end of the game,\nwhere you find out that your character was actually working\nfor the villain. 在游戏结束时有一个非常好的过场，这时\n候你会发现你的角色实际上是在为坏人工作。"
+    },
+    {
+      "term": "sanity",
+      "text": "sanity /ˈsænəti/ n. 精神健全；神志正常\n○ the state of having a normal healthy mind\n○ e.g. to keep / preserve your sanity 保持头脑清醒"
+    },
+    {
+      "term": "dread (dreaded)",
+      "text": "dread (dreaded) /dred/ v. 非常害怕；极为担心\n○ to be very afraid of sth.; to fear that sth. bad is going to\nhappen\n○ e.g. This was the moment he had been dreading. 这是他一\n直最担心的时刻。\nratchet up (ratcheted up)（使）逐渐小幅增长\n○ to increase, or make something increase, repeatedly and by\nsmall amounts\n○ e.g. Overuse of credit cards has ratcheted up consumer\ndebt to unacceptable levels. 滥用信用卡使消费债务逐渐增\n加到了难以接受的地步。"
+    },
+    {
+      "term": "notch (notches)",
+      "text": "notch (notches) /nɒtʃ/ n. 等级；档次；位阶\n○ a level on a scale, often marking quality or achievement\n○ e.g. The quality of the food here has dropped a notch\nrecently. 这里的饭菜质量最近下降了一级。"
+    },
+    {
+      "term": "pipe dream",
+      "text": "pipe dream 脱离实际的愿望；行不通的计划；妄想\n○ a hope or plan that is impossible to achieve or not practical\n○ e.g. You could waste your whole life on a pipe dream. 你\n可以在白日梦上浪费一辈子时间。"
+    },
+    {
+      "term": "blip (blips)",
+      "text": "blip (blips) /blɪp/ n. 变故；暂时性问题\n○ a change in a process or situation, usually when it gets\nworse for a short time before it gets better; a temporary\nproblem\n○ e.g. a temporary blip 暂时的麻烦"
+    },
+    {
+      "term": "crop up (cropped up)",
+      "text": "crop up (cropped up) 意外出现；突然发生\n○ If something crops up, it appears or happens, usually\nunexpectedly.\n○ e.g. His name has cropped up at every selection meeting\nthis season. 他的名字出人意料地出现在了本季的每次选\n拔会上。"
+    }
+  ],
+  "exerciseFocus": {
+    "stem": "straight",
+    "options": [
+      "straight",
+      "straight",
+      "straight",
+      "straight"
+    ]
+  },
+  "optionMeanings": [
+    "紧接着、马上",
+    "弄正、拉直",
+    "连续不断",
+    "直截了当地"
+  ]
+}

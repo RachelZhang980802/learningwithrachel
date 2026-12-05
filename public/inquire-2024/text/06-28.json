@@ -1,0 +1,143 @@
+{
+  "title": "Briefing | A botched hit America's assassination attempt on Huawei is backfiring",
+  "byline": "The Economist, Published June 13, 2024",
+  "body": [
+    "Hubble's investment strategy is already having an impact on global markets. Take silicon carbide (SiC) chips. These semiconductors are used mainly in EVs and green-energy systems owing to their ability to operate at high temperatures. The market for them has long been dominated by Infineon, a German company. As Huawei has moved rapidly into providing technology for EVs and energy management, Hubble has invested in at least four Chinese companies that produce the materials for SiC chips, which constitutes the biggest cost in producing them. They have quickly grabbed a 32% share of the market for SiC wafers, up from almost nothing a few years ago. Huawei's involvement in the market has been one factor contributing to the fall in global prices of this type of hardware, says Poshun Chiu of Yole Group, a chip-intelligence firm.",
+    "There are no American sanctions on SiC chips; Huawei is simply being proactive, given the risk that sanctions may be applied in future. This approach prevails throughout the company. Executives must contemplate restrictions on most components. The rescinding in May of Intel's and Qualcomm's licences to sell it basic computer chips has validated this thinking.",
+    "A virtual Lazarus",
+    "Hardware is only half the battle for Huawei: since 2019 American firms have also been prohibited from selling it software, forcing the company to develop substitutes for those purchases as well. Oracle, for example, had provided Huawei with a programme to manage its internal systems (enterprise resource planning or ERP, in the jargon). The restrictions forced Huawei to build an entirely new system of its own, called Metaerp. At its launch last year an executive exulted, \"We have broken through the blockade. We have survived.\" Some speculate that Huawei may eventually attempt to sell the system in competition with the likes of Oracle and SAP, a German company.",
+    "An even bigger hurdle has been the operating system (OS) for its consumer electronics. Huawei built its smartphone business on Google's Android. Losing access to Android, and the vast ecosystem of applications that run on it, was one of the reasons it had to jettison most of its smartphone business.",
+    "Since 2012 Huawei had been developing an OS, called Harmony, for its watches and other gadgets. America's sanctions on software forced it to incorporate Harmony into its phones as well. The popularity of its new models, in turn, has induced developers to make more apps that run on Harmony. The current version of the OS has been built with open-source Android code to make Android apps compatible for the time being. It is designed to be used in all Huawei's consumer products, including watches, televisions and vehicle systems, which makes it possible to integrate functions across devices. It is said to have 700m users and 2.2m developers.",
+    "The next version of Harmony is expected to drop all Android-linked code. When this happens, Android apps will no longer work on Huawei phones. That could be harmful to business, given that there are still very few \"native\" apps for the OS. But the shift would also signal the OS's total independence from the West. Harmony would, in effect, become a competitor to Android and Apple's iOS—a far more ambitious outcome than Huawei originally planned for the software.",
+    "American sanctions have also prompted Huawei to diversify, to compensate for lost revenue. Whereas its international focus used to be network equipment, it is now expanding sales of software to firms in Africa, Asia and Latin America running databases in the cloud. An executive from Clarin, an Argentine media group, told a Huawei event in May that his firm was replacing expensive Oracle database software with Gauss, Huawei's offering. Even two years ago, such switches often created compatibility problems with other Western software, but a recent overhaul appears to have ironed out most such glitches.",
+    "American policymakers had believed that Huawei would struggle to produce enough AI chips to sustain its own operations. In fact, it appears to have chips to spare. A Chinese voice-recognition company called iFlyTech recently revealed that its models and technology run entirely on Huawei's AI chips. This represents the first indigenous AI system in China that has \"supply-chain independence\" from the West. It is also the first AI ecosystem fully built by Huawei for another company.",
+    "All this suits the Chinese Communist Party well. X, China's leader, has expressed the same ambition as the company, to overcome American sanctions with locally developed technology. The state, already Huawei's biggest customer, also supports it in other ways. To spur the development of the semiconductor industry, it provides subsidies and invests alongside Huawei. The company and the government both own stakes in Focuslight, Everbright Photonics and Xuzhou B&C Chemical, for instance.",
+    "But Huawei's relationship with the state is often misunderstood. The firm is not trying to indigenise its supply chain to comply with government directives. Rather, for Huawei and many other Chinese companies, self-sufficiency has become a commercial imperative because it is their only means of survival. Its investment decisions are market driven. This separates it from sluggish state-owned enterprises, which formulate their business plans based solely on state policy.",
+    "No state firm has come close to the level of success experienced by Huawei over the past decade. smee, the state-owned lithography group, is years behind schedule in releasing advanced products. Even as state subsidies for semiconductors have increased (last month the state launched a $47.5bn fund for the industry), notes Lin Qingyuan of Bernstein, a broker, government interference is declining. The authorities, Ms Lin says, want market forces to shape investments. Huawei thus represents the Chinese government's latest thinking on industrial policy.",
+    "America's policymakers are also learning from their mistakes. The gradual ratcheting-up of sanctions on Huawei, and especially the 28-month gap between the announcement of the most severe measures in 2018 and their implementation in 2020, gave the firm lots of time to prepare, China hawks lament. But the bigger lesson from Huawei's torment has not yet sunk in: that cutting the firm off from Western technology did not stifle it, but instead increased its incentives to innovate.",
+    "China is still years behind the West in chipmaking. Sanctions on high-powered semiconductors have raised costs and slowed the uptake of AI for thousands of firms, as intended. Hubble's investments are still far from replacing Western lithography machines and other components. But if Huawei was a worry when America first declared war, it is a bigger one now."
+  ],
+  "paragraphTranslations": [
+    "哈勃的投资策略已经对全球市场产生了影响。以碳化硅（SiC）芯片为例，这些半导体主要用于 EV 和绿色能源系统，因为它们能够在高温下运行。长期以来，这一市场由德国公司英飞凌主导。随着 HW 迅速进入 EV 和能源管理技术领域，哈勃投资了至少四家生产 SiC 芯片材料的中国公司，这是生产这些芯片的最大成本。它们迅速抓住了 32% 的 SiC 晶圆市场份额，而几年前这一比例几乎为零。Yole 集团的一位芯片情报公司分析师 Poshun Chiu 表示，HW 在市场中的参与是导致这种硬件类型全球价格下跌的一个因素。",
+    "SiC 芯片上没有美国制裁；HW 只是在未雨绸缪，考虑到未来可能施加制裁的风险。这种思维方式贯穿于整个公司。高管们必须考虑对大多数组件的限制。5 月份，英特尔和高通向其出售基本计算机芯片许可证的撤销验证了这种思维方式。",
+    "虚拟的拉撒路",
+    "硬件只是 HW 战斗的一半：自 2019 年以来，美国公司也被禁止向其出售软件，迫使 HW 开发替代品。例如，甲骨文曾向 HW 提供管理其内部系统的程序（在行话中称为企业资源规划或 ERP）。限制迫使 HW 构建了一个全新的系统，称为 MetaERP。在去年系统推出时，一位高管兴奋地说：“ 我们突破了封锁。我们生存下来了。” 一些人推测，HW 最终可能尝试销售这一系统，与甲骨文和德国公司 SAP 竞争。",
+    "更大的障碍是其消费电子产品的操作系统（OS）。HW 的智能手机业务建立在谷歌的安卓系统之上。失去安卓系统及其运行的庞大应用生态系统，是 HW 不得不放弃大部分智能手机业务的原因之一。",
+    "自 2012 年以来，HW 一直在为其手表和其他设备开发一个名为鸿蒙的操作系统。美国对软件的制裁迫使其将鸿蒙整合到手机中。新型号的受欢迎程度，反过来又促使开发人员制作更多在鸿蒙上运行的应用程序。目前版本的操作系统使用开源的安卓代码，使安卓应用暂时兼容。它设计用于 HW 的所有消费产品，包括手表、电视和车辆系统，使得功能可以跨设备整合。据说它拥有 7 亿用户和 220 万开发人员。",
+    "下一版本的鸿蒙预计将删除所有与安卓相关的代码。当这一切发生时，安卓应用将不再能在 HW 手机上运行。这可能对业务有害，因为针对该操作系统的 “ 原生 ” 应用程序仍然很少。但这一转变也将标志着操作系统完全独立于西方。鸿蒙实际上将成为安卓和苹果 iOS 的竞争对手 —— 这是 HW 对该软件最初计划的远远更雄心勃勃的结果。",
+    "美国的制裁也促使 HW 多元化，以弥补失去的收入。它的国际重点过去是网络设备，现在正在扩大软件销售给非洲、亚洲和拉丁美洲运行云数据库的公司。阿根廷媒体集团 Clarin 的一位高管在 5 月的 HW 活动上表示，他的公司正在用 HW 的数据库软件Gauss 替换昂贵的甲骨文数据库软件。即使在两年前，这种替换通常会造成与其他西方软件的兼容性问题，但最近的改进似乎解决了大多数此类问题。",
+    "美国政策制定者曾认为 HW 将难以生产足够的 AI 芯片以维持其自身运营。事实上，它似乎还有剩余的芯片。一家名为科大讯飞的中国语音识别公司最近透露，其模型和技术完全运行在 HW 的 AI 芯片上。这代表了中国第一个在 AI 系统中实现 “ 供应链独立 ”的体系。这也是 HW 为另一家公司完全建立的第一个 AI 生态系统。",
+    "所有这些都非常符合中国共 C 党的意愿。X 与 HW 公司有着相同的愿望，即通过本地开发的技术克服美国的制裁。作为 HW 最大的客户，国家还通过其他方式支持它。为了促进半导体行业的发展，政府提供补贴并与 HW 一起投资。例如，HW 和政府都持有福晶科技、恒光光电和徐州博康化工的股份。",
+    "但是 HW 与国家的关系经常被误解。该公司不是为了遵守政府指令而尝试本地化供应链。相反，对于 HW 和许多其他中国公司来说，自给自足已经成为一种商业必需品，因为这是它们唯一的生存手段。其投资决策是市场驱动的。这使其与仅根据国家政策制定商业计划的国有企业区分开来。",
+    "过去十年，没有一家国有企业接近 HW 的成功水平。国有光刻集团 SMEE 发布先进产品的时间表已晚了好几年。尽管政府对半导体的补贴增加了（上个月政府启动了 475 亿美元的产业基金），但伯恩斯坦的一位经纪人林青源指出，政府干预正在减少。林女士表示，当局希望市场力量来塑造投资。HW 因此代表了中国政府对工业政策的最新思考。",
+    "美国政策制定者也在从他们的错误中学习。对 HW 逐步加大制裁，尤其是 2018 年宣布最严厉措施与 2020 年实施之间的 28 个月间隔，给了该公司大量准备时间，中国鹰派人士抱怨。但 HW 的折磨带来的更大教训尚未沉淀：切断该公司与西方技术的联系并没有扼杀它，反而增加了它的创新动力。",
+    "中国在芯片制造方面仍然落后西方多年。对高功率半导体的制裁提高了成本，减缓了数千家公司的 AI 采用速度，这是预期效果。哈勃的投资还远未能取代西方的光刻机和其他组件。但如果说在美国首次宣战时 HW 是个问题，那么现在它是一个更大的问题。"
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词（或词组）\n\n\n______: to discard or abandon sth.\n______: slow-moving or inactive\n\n\n\n\n2. 一词多义\n\n\nWhich of the following underlined word is closest in meaning to the one in the sentence \"Executives\nmust contemplate restrictions on most components.\"? ____\n\n\nA. As she stood by the window, she took a moment to contemplate the vast expanse of the ocean.\nB. He paused to contemplate the painting, admiring the intricate details that captured the essence of\nthe scene.\nC. The hiker stopped at the peak to contemplate the breathtaking view before making his descent.\nD. The philosopher would often sit in his study and contemplate the mysteries of the universe.\n\n\n\n\n3. 翻译：根据给定中文回译英文\n\n\n即使两年前，这种替换通常也会造成与其他西方软件的兼容性问题，但最近的改进似乎解决了大\n多数此类问题。\n\n\n_____________________________________________________________________________________\n_________________________________________________________________",
+  "answers": "1. jettison; sluggish\n2. D\n3. Even two years ago, such switches often created compatibility problems with other Western soft-\nware, but a recent overhaul appears to have ironed out most such glitches.",
+  "vocabulary": [
+    {
+      "term": "chip-intelligence firm",
+      "text": "chip-intelligence firm 芯片情报公司\n○ a company specializing in analyzing and providing\ninformation about the semiconductor industry"
+    },
+    {
+      "term": "proactive",
+      "text": "proactive /prəʊ'æktɪv/ adj. 积极主动的，先发制人的\n○ taking action by causing change and not only reacting to\nchange when it happens\n○ e.g. The company is proactive in addressing customer\ncomplaints. 公司在处理客户投诉方面非常积极主动。"
+    },
+    {
+      "term": "prevail (prevails)",
+      "text": "prevail (prevails) /prɪˈveɪl/ v. 盛行，占上风\n○ to be widespread or current; to exist everywhere or\ngenerally\n○ e.g. Traditional practices still prevail in some areas. 一\n些地区仍然盛行传统习俗。"
+    },
+    {
+      "term": "executive (executives)",
+      "text": "executive (executives) /ɪɡˈzekjətɪv/ n. 高管，执行官\n○ people with senior managerial responsibility in a\nbusiness organization\n○ e.g. The executives met to discuss the company's\nstrategy. 高管们开会讨论公司的战略。"
+    },
+    {
+      "term": "contemplate",
+      "text": "contemplate /ˈkɒntəmpleɪt/ v. 考虑，深思\n○ to consider thoroughly; think fully or deeply about\n○ e.g. They are contemplating a new strategy. 他们正在考\n虑一项新策略。"
+    },
+    {
+      "term": "rescind (rescinding)",
+      "text": "rescind (rescinding) /rɪˈsɪnd/ v. 废除，取消\n○ to revoke, cancel, or repeal (a law, order, or agreement)\n○ e.g. The government decided to rescind the ban. 政府决\n定废除禁令。"
+    },
+    {
+      "term": "jettison",
+      "text": "jettison /ˈdʒetɪsn/ v. 丢弃\n○ to discard or abandon sth.\n○ e.g. The company had to jettison its unprofitable\ndivisions. 该公司不得不放弃其不盈利的部门。"
+    },
+    {
+      "term": "gadget (gadgets)",
+      "text": "gadget (gadgets) /ˈɡædʒɪt/ n. 小工具\n○ small mechanical or electronic devices with a practical\nuse\n○ e.g. The store sells kitchen gadgets. 这家商店销售厨房\n小工具。"
+    },
+    {
+      "term": "open-source",
+      "text": "open-source /ˈoʊpən sɔːrs/ adj. 开源的\n○ denoting software for which the original source code\nis made freely available and may be redistributed and\nmodified\n○ e.g. Linux is an open-source operating system. Linux 是\n一个开源操作系统。"
+    },
+    {
+      "term": "overhaul",
+      "text": "overhaul /ˈəʊvəhɔːl/ n. 彻底检修\n○ a thorough examination of machinery or a system, with\nrepairs or changes made if necessary\n○ e.g. The engine needs a complete overhaul. 发动机需要\n彻底检修。"
+    },
+    {
+      "term": "iron out (ironed out)",
+      "text": "iron out (ironed out) 消除\n○ to resolve or work out a solution to (a problem or\ndifficulty)\n○ e.g. They managed to iron out the issues with the\nsoftware. 他们设法解决了软件问题。"
+    },
+    {
+      "term": "glitch (glitches)",
+      "text": "glitch (glitches) /ɡlɪtʃ/ n. 故障\n○ minor faults or malfunctions\n○ e.g. The game had several glitches that needed fixing. 游\n戏中有几个需要修复的小问题。"
+    },
+    {
+      "term": "indigenous",
+      "text": "indigenous /ɪnˈdɪdʒənəs/ adj. 本土的\n○ originating or occurring naturally in a particular place\n○ e.g. The indigenous people of the area have a rich\nculture. 该地区的土著居民有着丰富的文化。"
+    },
+    {
+      "term": "directive (directives)",
+      "text": "directive (directives) /dəˈrektɪv/ n. 指令\n○ official or authoritative instructions\n○ e.g. The EU issued new directives on data protection. 欧\n盟发布了关于数据保护的新指令。"
+    },
+    {
+      "term": "sluggish",
+      "text": "sluggish /ˈslʌɡɪʃ/ adj. 缓慢的\n○ slow-moving or inactive\n○ e.g. The economy has been sluggish for the past few\nyears. 经济在过去几年里一直很缓慢。"
+    },
+    {
+      "term": "state firm",
+      "text": "state firm 国有企业\n○ a company owned and operated by the government\n○ e.g. State firms often receive government subsidies. 国\n有企业通常会收到政府补贴。"
+    },
+    {
+      "term": "ratchet sth. up (ratcheting-up)",
+      "text": "ratchet sth. up (ratcheting-up) 逐步增加\n○ to increase sth. in controlled stages over a period of\ntime\n○ e.g. The company is ratcheting up production to meet\ndemand. 公司正在逐步增加产量以满足需求。"
+    },
+    {
+      "term": "lament",
+      "text": "lament /ləˈmɛnt/ v. 哀叹\n○ to feel or express sorrow or regret for sth.\n○ e.g. She lamented the loss of her best friend. 她为失去\n她最好的朋友而哀叹。"
+    },
+    {
+      "term": "torment",
+      "text": "torment /ˈtɔːment/ n. 痛苦\n○ severe physical or mental suffering\n○ e.g. The torment of missing his family was almost\nunbearable. 思念家人的痛苦几乎无法忍受。"
+    },
+    {
+      "term": "stifle",
+      "text": "stifle /ˈstaɪfl/ v. 抑制\n○ to make sb. unable to breathe properly; suffocate\n○ e.g. The new laws are stifling creativity in schools. 新法\n律正在抑制学校的创造力。"
+    },
+    {
+      "term": "high-powered",
+      "text": "high-powered /haɪ ˈpaʊəd/ adj. 高性能的\n○ having a lot of energy, power, or force\n○ e.g. High-powered semiconductors are essential for\nadvanced computing. 高性能半导体对于先进计算至关重\n要。"
+    },
+    {
+      "term": "uptake",
+      "text": "uptake /ˈʌpteɪk/ n. 吸收\n○ the action of taking up or making use of sth. that is\navailable\n○ e.g. The uptake of new technology is slow in some\nregions. 在某些地区，新技术的利用速度很慢。"
+    }
+  ],
+  "exerciseFocus": {
+    "stem": "contemplate",
+    "options": [
+      "contemplate",
+      "contemplate",
+      "contemplate",
+      "contemplate"
+    ]
+  },
+  "optionMeanings": [
+    "沉思、考虑",
+    "仔细观赏、端详",
+    "思考",
+    "深思、思索"
+  ]
+}

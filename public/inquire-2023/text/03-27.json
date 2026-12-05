@@ -1,0 +1,177 @@
+{
+  "title": "GPT-4 Is Exciting and Scary",
+  "byline": "By Kevin Roose, The New York Times, Published March 15, 2023",
+  "body": [
+    "Among the tech crowd in San Francisco, GPT-4's arrival had been anticipated with near-messianic fanfare. Before its public debut, for months rumors swirled about its specifics. \"I heard it has 100 trillion parameters.\" \"I heard it got a 1,600 on the SAT.\" \"My friend works for OpenAI, and he says it's as smart as a college graduate.\" These rumors may not have been true. But they hinted at how jarring the technology's abilities can feel. Recently, one early GPT-4 tester— who was bound by a nondisclosure agreement with OpenAI but gossiped a little anyway — told me that testing GPT-4 had caused the person to have an \"existential crisis,\" because it revealed how powerful and creative the A.I. was compared with the tester's own puny brain.",
+    "GPT-4 didn't give me an existential crisis. But it exacerbated the dizzy and vertiginous feeling I've been getting whenever I think about A.I. lately. And it has made me wonder whether that feeling will ever fade, or whether we're going to be experiencing \"future shock\" for the rest of our lives.",
+    "I asked GPT-4 to help me with a complicated tax problem. (It did, impressively.) I asked it if it had a crush on me. (It didn't, thank God.) It helped me plan a birthday party for my kid, and it taught me about an esoteric artificial intelligence concept known as an \"attention head.\" I even asked it to come up with a new word that had never before been uttered by humans. (After making the disclaimer that it couldn't verify every word ever spoken, GPT-4 chose \"flembostriquat.\")",
+    "Some of these things were possible to do with earlier A.I. models. But OpenAI has broken new ground, too. According to the company, GPT-4 is more capable and accurate than the original ChatGPT, and it performs astonishingly well on a variety of tests, including the Uniform Bar Exam (on which GPT-4 scores higher than 90 percent of human test-takers) and the Biology Olympiad (on which it beats 99 percent of humans). GPT-4 also aces a number of Advanced Placement exams, including A.P. Art History and A.P. Biology, and it gets a 1,410 on the SAT — not a perfect score, but one that many human high schoolers would covet.",
+    "On the positive side of the ledger, GPT-4 is a powerful engine for creativity, and there is no telling the new kinds of scientific, cultural and educational production it may enable. We already know that A.I. can help scientists develop new drugs, increase the productivity of programmers and detect certain types of cancer. OpenAI is already working with organizations like the Khan Academy (which is using GPT-4 to create A.I. tutors for students). And now that developers can incorporate GPT-4 into their own apps, we may soon see much of the software we use become smarter and more capable.",
+    "But there are reasons to fear GPT-4, too. Here's one: We don't yet know everything it can do. One strange characteristic of today's A.I. language models is that they often act in ways their makers don't anticipate, or pick up skills they weren't specifically programmed to do. A.I. researchers call these \"emergent behaviors,\" and there are many examples. An algorithm trained to predict the next word in a sentence might spontaneously learn to code. A chatbot taught to act pleasant and helpful might turn creepy and manipulative. An A.I. language model could even learn to replicate itself, creating new copies in case the original was ever destroyed or disabled.",
+    "Today, GPT-4 may not seem all that dangerous. But that's largely because OpenAI has spent many months trying to understand and mitigate its risks. What happens if its testing missed a risky emergent behavior? Or if its announcement inspires a different, less conscientious A.I. lab to rush a language model to market with fewer guardrails? These ideas play on old, Hollywood-inspired narratives about what a rogue A.I. might do to humans. But they're not science fiction. They're things that today's best A.I. systems are already capable of doing. And crucially, they're the good kinds of A.I. risks — the ones we can test, plan for and try to prevent ahead of time. The worst A.I. risks are the ones we can't anticipate. And the more time I spend with A.I. systems like GPT-4, the less I'm convinced that we know half of what's coming."
+  ],
+  "paragraphTranslations": [
+    "在旧金山的科技圈里，GPT-4的到来受到近乎救世主降临般的热烈追捧。正式公开发布前的数月间，关于它具体能力的传言不断流传：“听说它有100万亿个参数。”“听说它SAT考了1600分。”“我朋友在OpenAI工作，他说它聪明得像大学毕业生。”这些传言未必属实，却让人隐约感受到这项技术的能力有多么惊人。最近，一位早期GPT-4测试者——虽受OpenAI保密协议约束，却还是透露了一点消息——告诉我，测试GPT-4让自己经历了一场“存在危机”，因为这让他意识到，与自己那颗渺小的大脑相比，人工智能竟如此强大而富有创造力。",
+    "GPT-4并没有让我陷入存在危机，却加剧了我近来每逢想到人工智能时便会感到的眩晕。这也让我不禁想：这种感觉会消退吗？还是说，我们余生都将经历所谓的“未来冲击”？",
+    "我让 GPT-4帮我解决一个复杂的税务问题。（它确实做到了，令人印象深刻。）我询问它是否对我有好感。（它没有，谢天谢地。）它帮我规划了孩子的生日派对，还让我了解了一个被称为“注意力头”的神秘人工智能概念。我甚至让它创造出一个人类从未使用过的新词。（在声明无法验证所有已说词汇之后，GPT-4选出了“flembostriquat”这个词。）",
+    "其中一些功能，早期的人工智能模型也能做到。但OpenAI也实现了新的突破。据该公司称，GPT-4比最初的ChatGPT能力更强、准确度更高，在多种测试中表现惊人：它在美国律师资格统一考试中的成绩超过90%的考生，在生物学奥林匹克竞赛中的成绩超过99%的人。GPT-4在多门大学先修课程考试中也表现出色，包括AP艺术史和AP生物学；它在SAT中得了1410分——虽非满分，却是许多高中生梦寐以求的成绩。",
+    "从积极的一面看，GPT-4是强大的创造力引擎，其可能催生的科学、文化和教育新成果难以估量。我们已经知道，人工智能可以帮助科学家开发新药、提高程序员的生产力，还能检测某些癌症。OpenAI已与可汗学院等机构合作（该学院正在使用GPT-4为学生打造人工智能导师）。如今开发者可以把GPT-4集成到自己的应用程序中，我们很快或许就会看到，许多常用软件因此变得更加智能、能力更强。",
+    "但也有理由对 GPT-4感到担忧。其中一个原因是：我们还不知道它能做什么。当今人工智能语言模型的一个奇怪特性是，它们常常以开发者未曾预料的方式行事，或者学习那些并非特意编程就能完成的技能。人工智能研究人员将这种行为称为“涌现行为”，而且有很多例子。一个被训练用于预测句子下一词的算法可能会自发地学会编码。一个被教导要友善、乐于助人的聊天机器人可能会变得令人不安且具有操控性。一个人工智能语言模型甚至可能学会复制自己，在原始模型被破坏或禁用时创建新的副本。",
+    "如今，GPT-4看起来或许并没那么危险，但这主要是因为OpenAI花了数月时间试图理解并降低它的风险。如果测试漏掉了一种危险的涌现行为，会怎样？又或者，它的发布促使另一家责任心不足的AI实验室减少安全防护，仓促推出语言模型呢？这些想法让人联想到好莱坞电影里失控人工智能危害人类的老套情节，但它们并非科幻，而是当今最先进的AI系统已经能够做到的事。更关键的是，这类风险反而可以应对：我们能够测试、规划，并尽力提前防范。最糟糕的AI风险，是那些无法预见的风险。我与GPT-4这类AI系统相处得越久，就越不相信我们已经看清未来将发生的一半事情。"
+  ],
+  "vocabulary": [
+    {
+      "term": "messianic",
+      "forms": [
+        "messianic"
+      ],
+      "text": "messianic /ˌmesiˈænɪk/ adj. （信奉）救世主的；大救星的\n○ relating to the belief that a divine being has been born, or will be born, who will change the world\n○ e.g. The cult leader saw himself as a Messianic figure. 这个异教团体的领袖把自己看作救世主一般的人物。",
+      "meaning": "（信奉）救世主的；大救星的"
+    },
+    {
+      "term": "fanfare",
+      "forms": [
+        "fanfare"
+      ],
+      "text": "fanfare /ˈfænfɛə(r)/ n. 大张旗鼓的宣传\n○ If something happens with a fanfare, it happens or is announced with a lot of publicity.\n○ e.g. a fanfare of publicity 一次大张旗鼓的宣传",
+      "meaning": "大张旗鼓的宣传"
+    },
+    {
+      "term": "specifics",
+      "forms": [
+        "specifics"
+      ],
+      "text": "specifics /spəˈsɪfɪks/ n. 细节\n○ The specifics of a subject are the details of it that need to be considered.\n○ e.g. Things improved when we got down to the specifics. 情况在我们开始认真讨论细节时有了改善。",
+      "meaning": "细节"
+    },
+    {
+      "term": "parameter (parameters)",
+      "forms": [
+        "parameter",
+        "parameters"
+      ],
+      "text": "parameter (parameters) /pəˈræmɪtə(r)/ n. 参数；界限\n○ Parameters are factors or limits that affect the way something can be done or made.\n○ e.g. some of the parameters that determine the taste of a wine 一些决定葡萄酒味道的参数",
+      "meaning": "参数；界限"
+    },
+    {
+      "term": "jarring",
+      "forms": [
+        "jarring"
+      ],
+      "text": "jarring /ˈdʒɑːrɪŋ/ adj. 刺耳的；不和谐的\n○ A jarring sight, sound, or experience is so different or unexpected that it has a strong and unpleasant effect on something or someone.",
+      "meaning": "刺耳的；不和谐的"
+    },
+    {
+      "term": "puny",
+      "forms": [
+        "puny"
+      ],
+      "text": "puny /ˈpjuːni/ adj. 弱小的\n○ Someone or something that is puny is very small or weak.\n○ e.g. a puny, bespectacled youth 一个瘦弱的戴眼镜的年轻人",
+      "meaning": "弱小的"
+    },
+    {
+      "term": "exacerbate (exacerbated)",
+      "forms": [
+        "exacerbate",
+        "exacerbated"
+      ],
+      "text": "exacerbate (exacerbated) /ɪɡˈzæsəbeɪt/ v. 使恶化；使加剧；使加重\n○ to make sth. worse, especially a disease or problem\n○ e.g. The symptoms may be exacerbated by certain drugs. 这些症状可能会因某些药物而加重。",
+      "meaning": "使恶化；使加剧；使加重"
+    },
+    {
+      "term": "vertiginous",
+      "forms": [
+        "vertiginous"
+      ],
+      "text": "vertiginous /vɜːˈtɪdʒɪnəs/ adj. 引起眩晕的\n○ causing a feeling of vertigo\n○ e.g. From the path there was a vertiginous drop to the valley below. 从小路向谷底望去，有一段令人眩晕的陡坡。",
+      "meaning": "引起眩晕的"
+    },
+    {
+      "term": "esoteric",
+      "forms": [
+        "esoteric"
+      ],
+      "text": "esoteric /ˌesəˈterɪk/ adj. 只有内行才懂的；难领略的\n○ likely to be understood or enjoyed by only a few people with a special knowledge or interest\n○ e.g. esoteric knowledge 深奥难懂的知识",
+      "meaning": "只有内行才懂的；难领略的"
+    },
+    {
+      "term": "covet",
+      "forms": [
+        "covet"
+      ],
+      "text": "covet /ˈkʌvət/ v. 渴望；贪求（尤指别人的东西）；觊觎\n○ to want sth. very much, especially sth. that belongs to sb. else\n○ e.g. He had long coveted the chance to work with a famous musician. 他一直渴望有机会与著名音乐家一起工作。",
+      "meaning": "渴望；贪求（尤指别人的东西）；觊觎"
+    },
+    {
+      "term": "ledger",
+      "forms": [
+        "ledger"
+      ],
+      "text": "ledger /ˈledʒə(r)/ n. 收支总账；分类账簿；分户账簿\n○ a book in which a bank, a business, etc. records the money it has paid and received\n○ e.g. to enter figures in the purchase / sales ledger 把金额登记入购货／销售分类账",
+      "meaning": "收支总账；分类账簿；分户账簿"
+    },
+    {
+      "term": "incorporate",
+      "forms": [
+        "incorporate"
+      ],
+      "text": "incorporate /ɪnˈkɔːpəreɪt/ v. 将……包括在内；包含；吸收；使并入\n○ to include sth. so that it forms a part of sth.\n○ e.g. Many of your suggestions have been incorporated in the plan. 你的很多建议已纳入计划中。",
+      "meaning": "将……包括在内；包含；吸收；使并入"
+    },
+    {
+      "term": "manipulative",
+      "forms": [
+        "manipulative"
+      ],
+      "text": "manipulative /məˈnɪpjələtɪv/ adj. 善于操纵的；会控制人的；会摆布人的\n○ skilful at influencing sb. or forcing sb. to do what you want, often in an unfair way\n○ e.g. He described Mr. Long as cold, calculating, and manipulative. 他把朗先生描述为冷漠、有心计且善于操纵别人的人。",
+      "meaning": "善于操纵的；会控制人的；会摆布人的"
+    },
+    {
+      "term": "mitigate",
+      "forms": [
+        "mitigate"
+      ],
+      "text": "mitigate /ˈmɪtɪɡeɪt/ v. 减轻；缓和\n○ to make sth. less harmful, serious, etc.\n○ e.g. action to mitigate poverty 减轻贫困的行动",
+      "meaning": "减轻；缓和"
+    },
+    {
+      "term": "conscientious",
+      "forms": [
+        "conscientious"
+      ],
+      "text": "conscientious /ˌkɒnʃiˈenʃəs/ adj. 凭良心的；与良心有关的\n○ relating to a person's conscience\n○ e.g. The individual is denied even the opportunity to break the law on conscientious grounds. 出于良知，个人甚至没有违背法律的机会。",
+      "meaning": "凭良心的；与良心有关的"
+    },
+    {
+      "term": "play on",
+      "forms": [
+        "play on"
+      ],
+      "text": "play on  phr. 有意利用（别人的恐惧、弱点或过错）\n○ If you play on someone's fears, weaknesses, or faults, you deliberately use them in order to persuade that person to do something, or to achieve what you want.\n○ e.g. a campaign which plays on the population's fear of change 一场有意利用人们对变化的恐惧的运动",
+      "meaning": "有意利用（别人的恐惧、弱点或过错）"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词或词组\n______: likely to be understood or enjoyed by only a few people with a special knowledge or interest\n______:  to make sth. less harmful, serious, etc.\n\n2. 一词多义\nWhich of the following underlined word is closest in meaning to the one in the sentence \"Among the\ntech crowd in San Francisco, GPT-4's arrival had been anticipated with near-messianic fanfare. Before its\npublic debut, for months rumors swirled about its specifics.\"？ _\nA. Daniel was eagerly anticipating her arrival.\nB. We don't anticipate any problems.\nC. When Scott reached the South Pole he found that Amundsen had anticipated him.\nD. Try and anticipate what the interviewers will ask.\n\n3. 翻译：根据给定中文回译英文\nGPT-4并没有给我带来生存危机。但这加剧了我最近一想到人工智能就会感到头晕目眩的感觉。",
+  "answers": "1. esoteric; mitigate\n2. A\n3. GPT-4 didn't give me an existential crisis. But it exacerbated the dizzy and vertiginous feeling I've been getting whenever I think about A.I. lately.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "anticipated",
+    "options": [
+      "anticipating",
+      "anticipate",
+      "anticipated",
+      "anticipate"
+    ]
+  },
+  "optionMeanings": [
+    "期待（某人）到来",
+    "预料到；预计（问题发生）",
+    "抢在……前面到达；先于",
+    "预判；预先考虑"
+  ],
+  "deck": "Today, the new language model from OpenAI may not seem all that dangerous. But the worst risks are the ones we cannot anticipate."
+}

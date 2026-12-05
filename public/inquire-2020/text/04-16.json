@@ -1,0 +1,105 @@
+{
+  "title": "Luckin Coffee: Fraud Fundamentally Broken Business",
+  "byline": "Muddy Waters Research · Author/publication date not stated in handout.",
+  "body": [
+    "Our tracking started from 2019 4Q. To compare the representativeness of our tracking period to Luckin's 3Q results, we used Luckin APP's DAU (Daily Active User) per store as a proxy of orders per store per day in the same period. DAU is from Quest Mobile; and although Luckin only reports quarterly store number, we got the weekly store number from articles published by Luckin's WeChat Official Account (it publishes the list of new stores opened weekly).",
+    "During our tracking period of 2019 4Q to Jan 2020, Luckin APP's average DAU per store was 0.59K, and Luckin's 2019 3Q and 2019 4Q's average DAU per store was 11% and 0% lower than that of our tracking period, respectively. Our tracking results have a low chance of understating Luckin's daily sales volume per store of 2019 3Q and 2019 4Q.",
+    "Luckin has inflated its own APP online order volumes by average of 72%.",
+    "As all orders are placed and paid online and picked up offline, when an order is placed, a three-digit pick-up number and a QR code will be generated to facilitate the in store pick up. Some may have observed that the three-digit pick-up number appears sequential within each store in a day and shared by both pick-up and delivery orders; and use it as a barometer to track the daily order volume of a store by placing orders at both opening and close time of the store.",
+    "This method cannot be used if Luckin intentionally jumps and skips numbers during the day to purposely distort the tracking results. Here is an evidence of its notice to store managers to watch out for jumping pick-up numbers on Nov 23rd 2019.",
+    "We also have more than 10 video evidences recording real-time order jumping processes in store. Though we can't publish the videos due to privacy reasons, we encourage investors to conduct the research themselves: Stay in a store for 0.5-1 hour and count the number of orders picked up by customers or delivery personnel. Place an order at the beginning and the end of the session and check the online pick-up number gap with the counted number of orders. Our hit ratio of catching order jumping is quite high.",
+    "Luckin doesn't necessarily have to jump orders to commit fraud – they can simply fabricate more orders in their financial records. However, here is the clever part: company management likely thought about the possibility that more and more investors and data firms were starting to track their order numbers themselves as part of the due diligence process, so \"jumping orders\" is a simple way to mislead investors. To understand the scale of the online order inflation, we randomly selected 151 offline tracking storedays to track their online orders. We placed one order each at the beginning and the end of a store's operating hour to get the online order count for the day. We found that for the same store on the same day the number of online orders inflated range from 34 to 232, with an average of 106 orders/day or 72% of offline order average.",
+    "Smoking Gun Evidence #2: Luckin's \"Items per order\" has declined from 1.38 in 2019 2Q to 1.14 in 2019 4Q From 2019 4Q, we gathered 25,843 customer receipts from 10,119 customers in 2,213 stores in 45 cities. The 25,843 receipts indicate 1.08 and 1.75 items per order for pick-ups and delivery orders respectively or blended 1.14 (99% confidence level). This marked a continuously downward trend of items per order from 1.74 in 2018 1Q to 1.14 in 2019 4Q.",
+    "This trend can be attributed to the decline of delivery order contribution, as people naturally tend to buy more items to meet the free shipping requirement. Through our store visits, we find that the majority pick-up customers only buy one freshly brewed drink, because in most cases, a coupon can only be applied to one of the items in the order, according to Luckin. Per company presentation and management communication, the percentage of delivery orders indeed declined from 61.7% in 2018 1Q to 12.8% in 2019 3Q and further to ~10% in early January.",
+    "Our receipts are collected from more than 10,000 customers in 2,213 stores in 45 cities – distributed in proportion to Luckin's population in terms of city tier and store type (see below for benchmarking). From a statistical perspective, in order to achieve 95% confidence interval with 2% margin of error on both ASP and items per order, we would require at most 5,000 receipts. We increased that five-fold and collected 25,843 receipts to ensure the quality of the data. Our confidence level has achieved 99% with 1% margin of error.",
+    "In addition, items per order is independent to store types or city tiers, as indicated below. Therefore, there's zero impact on the result by simulating a perfect match to the population distribution. Note that for delivery orders, the customer cannot choose the delivery store, so the store distribution by type is only applicable to pick-up orders.",
+    "Each receipt contains ample information (sample attached below for reference) including when and where a purchase was made, whether it's a pick-up or delivery order, what kind of coupon was used, what was the listed price and actual price paid etc. Investors and auditor can access the receipts from the following link: (Link)"
+  ],
+  "paragraphTranslations": [
+    "我们的追踪数据始于2019年第四季度。为了比较我们的追踪期间与瑞幸第三季度的业绩代表性，我们以瑞幸APP的每店日活跃用户数作为同一时期每店每日订单数的替代指标。该数据来自Quest Mobile；虽然瑞幸仅报告季度门店数量，但我们从瑞幸微信官方账号发布的文章中获得了每周门店数量信息（该账号每周都会发布新开门店的列表）。",
+    "在2019年第四季度至2020年1月的追踪期间，Luckin APP每个店铺的平均日活跃用户数为0.59千，而Luckin在2019年第三季度和第四季度的平均每个店铺日活跃用户数分别比该期间低11%和0%。我们的追踪结果不太可能低估2019年第三季度和第四季度的Luckin每个店铺日销售量。",
+    "Luckin 其线上订单量平均增长了 72%。",
+    "由于所有订单均通过在线方式下单并付款，随后线下取货，因此每下订单后都会生成一个三位数的取货编号和二维码，以便门店内取货。有些人可能会发现，在一天内，每个门店的三位数取货编号是连续的，且既适用于取货订单，也适用于配送订单；可以通过在门店的营业时间与闭店时间下单，利用这一编号作为指标来追踪门店的每日订单量。",
+    "如果 Luckin 在白天故意跳变或跳过数字以故意扭曲追踪结果，则无法使用此方法。以下是其通知给存储管理员的证据，要求他们在2019年11月23日注意避免跳变取数行为。",
+    "我们还有10多个视频证据，记录了商店内真实的订单跳转过程。由于隐私原因，我们无法发布这些视频，但我们鼓励投资者自行进行研究：在商店里待0.5-1小时，统计顾客或配送人员处理的订单数量。在活动开始和结束时下单，然后对比线上取货数量与统计的订单数量，以此判断订单跳转的成功率。我们的成功率相当高。",
+    "Luckin不必特意“跳单”来进行欺诈行为——他们只需在财务记录中伪造更多订单即可。不过，关键在于：公司管理层可能考虑到，越来越多的投资者和数据公司会自行追踪订单数量，作为尽职调查的一部分，因此“跳单”是一种误导投资者的简单手段。为了了解在线订单膨胀的规模，我们随机选取了151个线下追踪存储量，以追踪这些店的在线订单情况。我们在店铺营业时间开始和结束时各下一份订单，以此获得当天的在线订单数量。我们发现，对于同一店铺在同一天，在线订单数量从34到232不等，平均每天106份订单，占线下订单平均数的72%。",
+    "确凿证据 #2： luckin的“每单商品数量”从2019年第二季度的1.38下降到了第四季度的1.14。从2019年第四季度开始，我们在45个城市的2,213家门店中，从10,119位客户处收集了25,843份客户收据。这25,843份收据显示，取货和配送订单的每单商品数量分别为1.08和1.75，综合来看为1.14（置信水平为99%）。这标志着每单商品数量的持续下降趋势，从2018年第一季度的1.74下降到2019年第四季度的1.14。",
+    "这一趋势可以归因于订单贡献的下降，因为人们自然倾向于购买更多商品以满足免邮要求。通过我们的门店调研发现，大多数取货客户只购买一种现煮饮品，因为根据Luckin的说法，大多数情况下优惠券只能用于订单中的某一种商品。根据公司报告和管理层沟通，订单比例确实从2018年第一季度时的61.7%下降到了2019年第三季度的12.8%，再后来到了1月初的约10%。",
+    "我们的样本数据来自45个城市的2,213家门店的10,000多名客户——按城市层级和门店类型划分，数据分布与瑞恩公司的总人口比例一致（详见下文对比）。从统计角度来看，要在ASP和每单商品数量上均实现95%的置信区间且误差率为2%的情况下，我们最多需要5,000份样本数据。我们将其扩大五倍，收集了25,843份样本数据以确保数据的质量。我们的置信水平达到了99%，误差率为1%。",
+    "此外，每笔订单中的商品数量与商店类型或城市层级无关，如下所述。因此，通过模拟与人口分布完全匹配的情况，对结果没有影响。请注意，对于配送订单，客户无法选择配送商店，因此按类型划分的商店分布仅适用于取货订单。",
+    "每份收据都包含丰富的信息（附下为参考样本），包括购买的时间与地点、是取货还是配送订单、使用的优惠券类型、标价与实际支付价格等。投资者和审计师可通过以下链接查看这些收据：（链接）"
+  ],
+  "vocabulary": [
+    {
+      "term": "proxy",
+      "text": "proxy /ˈprɒksi/ n.（测算用的）代替物\n○ one of several levels in an organization or system\n○ e.g. The second tier of the programme is in-house training.\n○ something that you use to represent something else that\n该计划的第二层级是公司内部培训。\nyou are trying to measure or calculate",
+      "meaning": "测算用的）代替物"
+    },
+    {
+      "term": "simulate",
+      "text": "simulate /ˈsɪmjəleɪt/ v. 模拟，模仿",
+      "meaning": "模拟，模仿"
+    },
+    {
+      "term": "facilitate",
+      "text": "facilitate /fəˈsɪlɪteɪt/ v. 促进；使便利\n○ to make or produce something that is not real but has the\n○ to make it easier for a process or activity to happen\nappearance or feeling of being real\n○ e.g. Computers can be used to facilitate language learning.\n○ e.g. Interviews can be simulated in the classroom. 可以在\n用电脑可使语言学习更方便。\n教室里模拟面试。",
+      "meaning": "促进；使便利"
+    },
+    {
+      "term": "sequential",
+      "text": "sequential /sɪˈkwenʃəl/ adj. 连续的；相继的；顺序的；序",
+      "meaning": "连续的；相继的；顺序的；序"
+    },
+    {
+      "term": "ample",
+      "text": "ample /ˈæmpəl/ adj. 充足的，充裕的\n列的\n○ more than enough\n○ relating to or happening in a sequence\n○ e.g. You'll have ample time for questions later. 稍后你们\n○ e.g. It is a difficult task to parallelize the existing sequential\n会有充裕的时间来提问。\nalgorithm. 对已有的串行算法进行并行化，是一项很困难\n的工作。",
+      "meaning": "充足的，充裕的 列的"
+    },
+    {
+      "term": "barometer",
+      "text": "barometer /bəˈrɒmɪtə/ n. （反映事物变化的）晴雨表，指标，\n标志\n○ something that shows any changes that are happening in a\nparticular situation\n○ e.g. The skin is an accurate barometer of emotional and\nphysical health. 皮肤是反映一个人身心健康状况的准确指\n标。",
+      "meaning": "反映事物变化的）晴雨表，指标， 标志"
+    },
+    {
+      "term": "distort",
+      "text": "distort /dɪˈstɔːt/ v. 扭曲\n○ to change a situation from the way it would naturally be\n○ e.g. an expensive subsidy which distorts the market 扰乱\n市场秩序的高价补贴",
+      "meaning": "扭曲"
+    },
+    {
+      "term": "hit",
+      "text": "hit /hɪt/ n. 命中，击中\n○ an occasion when something that is aimed at something\nelse touches it, reaches it, or damages it\n○ e.g. Our ship took a direct hit and sank. 我们的船被直接\n击中下沉了。",
+      "meaning": "命中，击中"
+    },
+    {
+      "term": "due diligence",
+      "text": "due diligence n. 尽职调查\n○ an investigation of a business or person prior to signing a\ncontract, or an act with a certain standard of care\n○ e.g. I was working on the due diligence. 我正在对他们进\n行尽职调查。",
+      "meaning": "尽职调查"
+    },
+    {
+      "term": "blend",
+      "text": "blend /blend/ v. 融合，糅合\n○ to combine different things in a way that produces an effec-\ntive or pleasant result, or to become combined in this way\n○ e.g. a story that blends fact and legend 事实与传说相糅合\n的一个故事",
+      "meaning": "融合，糅合"
+    },
+    {
+      "term": "brew",
+      "text": "brew /bruː/ v. 泡，沏（茶）；煮（咖啡）\n○ to make a drink of tea or coffee\n○ e.g. freshly brewed coffee 刚刚煮好的咖啡\nbrewed adj. 泡好的，沏好的；煮好的",
+      "meaning": "泡，沏（茶）；煮（咖啡）"
+    },
+    {
+      "term": "coupon",
+      "text": "coupon /ˈkuːpɒn/ n. 优惠券，折价券；赠券\n○ a small piece of printed paper that gives you the right to\npay less for something or get something free\n○ e.g. The coupon entitles you to ten cents off your next pur-\nchase. 这张优惠券可以让你在下次购物时节省 10 分钱。",
+      "meaning": "优惠券，折价券；赠券"
+    },
+    {
+      "term": "tier",
+      "text": "tier /tɪə/ n.（机构或系统的）层次，等级",
+      "meaning": "机构或系统的）层次，等级"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______:  one of several levels in an organization or system\n______:  to change a situation from the way it would naturally be\n\n2. 翻译：根据给定中文回译英文\n显示出这一趋势可以归结为外卖订单的贡献度降低，因为人们会自然地倾向于购买更多商品以满\n足免配送费的要求。\n_____________________________________________________________________________________\n_________________________________________________________________",
+  "answers": "1.tier; distort\n2. This trend can be attributed to the decline of delivery order contribution, as people naturally\ntend to buy more items to meet the free shipping requirement.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "translation"
+  }
+}

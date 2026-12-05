@@ -1,17 +1,30 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mindmap · Learning with Rachel</title><link rel="stylesheet" href="style.css?v=source-branches-20261101"><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="atlas.css?v=article02-evaluation-v2"></head><body>
-<header class="masthead"><div class="identity"><span class="eyebrow" id="eyebrow">READING ATLAS</span><h1>Mindmap<span class="title-dot">.</span></h1></div><div class="article-info"><p id="article-title"></p><span id="source-count"></span></div></header>
-<nav class="source-nav" aria-label="Choose a map view" id="sources"><button type="button" id="worksheet-toggle" hidden>Reading atlas</button></nav>
-<div class="toolbar" role="toolbar" aria-label="导图工具"><button id="outline-toggle" aria-expanded="false" aria-controls="outline">☰ 分部</button><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><input id="search" type="search" placeholder="搜索当前导图" aria-label="查找导图文字" autocomplete="off"><span id="search-count"></span><button id="search-next" aria-label="下一个匹配项" hidden>↓</button></label><div class="view-controls"><button id="zoom-out" aria-label="缩小">−</button><output id="zoom-level">100%</output><button id="zoom-in" aria-label="放大">＋</button><button id="fit">适应画布</button><button id="reset">1:1</button><button id="fullscreen" aria-label="全屏导图">⛶</button></div></div>
-<main class="workspace"><aside class="outline" id="outline"><div class="outline-heading"><span>CONTENTS</span><button id="expand-all">全部展开</button></div><div id="sections"></div><div class="outline-footer"><span id="node-count"></span></div></aside><section id="viewport" tabindex="0" aria-label="可缩放、拖动的思维导图画布"><div id="scene"></div><div id="worksheet" hidden></div><div class="minimap-wrap"><span>OVERVIEW</span><button id="minimap" aria-label="点击缩略图定位画布"></button></div><div id="empty" hidden></div><div class="canvas-help" id="canvas-help">拖动画布 · 双击放大 · ⌘ / Ctrl + 滚轮缩放</div><div class="canvas-label" id="canvas-label">INTERACTIVE MINDMAP</div></section><aside id="review" class="review" hidden><div class="review-heading"><div><span class="eyebrow">MAP NODE</span><h2>Node details</h2></div><button id="review-close" aria-label="Close node details">×</button></div><div id="selection" hidden></div></aside></main>
-<footer class="statusbar"><span>Learning with Rachel</span></footer><span id="status" class="screen-reader-only" role="status" aria-live="polite"></span>
-<script type="module">
-const article = new URLSearchParams(location.search).get("article")?.padStart(2, "0");
-if (article === "02") {
-  await import("./article02-map.js?v=source-map-2");
-} else {
-  await import("./app.js?v=article02-evaluation-v2");
-  const footer = document.createElement("script");
-  footer.src = "/western-culture/shared-footer.js";
-  document.body.append(footer);
-}
-</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Mindmap · Learning with Rachel</title>
+  <link rel="stylesheet" href="./original-canvas.css">
+</head>
+<body>
+  <main id="viewport" tabindex="0" aria-label="Interactive mind map" aria-describedby="instructions" aria-busy="true">
+    <div id="sheet"></div>
+  </main>
+  <p class="sr-only" id="instructions">Drag to move. Use the zoom controls, scroll, or pinch to zoom. Click any line to reveal or hide its text. Press Tab to move between lines and Enter to toggle them. Press Escape to return to the text.</p>
+  <button id="close" type="button" class="floating" aria-label="Back to the text" title="Back to the text (Esc)">×</button>
+  <div id="feedback" class="floating" aria-live="polite" hidden></div>
+  <div class="map-tools floating" role="group" aria-label="Map controls">
+    <output id="progress" aria-label="Lines revealed"></output>
+    <button id="all-lines" type="button">Show all</button>
+    <a id="xmind-download" hidden download aria-label="Download the editable XMind map" title="Download the editable XMind map">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg>
+    </a>
+    <button id="minus" type="button" aria-label="Zoom out" title="Zoom out (−)">−</button>
+    <button id="plus" type="button" aria-label="Zoom in" title="Zoom in (+)">+</button>
+    <button id="fit" type="button" aria-label="Fit and center the map" title="Fit and center (0)">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg>
+    </button>
+  </div>
+  <script type="module" src="./original-canvas.js"></script>
+</body>
+</html>

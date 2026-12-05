@@ -1,0 +1,143 @@
+{
+  "title": "How to give voice to the speechless",
+  "byline": "The Economist · Author/publication date not stated in handout.",
+  "body": [
+    "Of the many memorable things about Stephen Hawking, perhaps the most memorable of all was his conversation. The amyotrophic lateral sclerosis that confined him to a wheelchair also stopped him talking, so instead a computer synthesised what became a world-famous voice.",
+    "It was, though, a laborious process. Hawking had to twitch a muscle in his cheek to control a computer that helped him build up sentences, word by word. Others who have lost the ability to speak because of disease, or a stroke, can similarly use head or eye movements to control computer cursors to select letters and spell out words. But, at their best, users of these methods struggle to produce more than ten words a minute. That is far slower than the average rate of natural speech, around 150 words a minute.",
+    "A better way to communicate would be to read the brain of a paralysed person directly and then translate those readings into synthetic speech. And a study published in Nature this week, by Edward Chang, a neurosurgeon at the University of California, San Francisco, describes just such a technique. Speaking requires the precise control of almost 100 muscles in the lips, jaw, tongue and throat to produce the characteristic breaths and sounds that make up sentences. By measuring the brain signals that control these vocal-tract muscles, Dr Chang has been able to use a computer to synthesise speech accurately.",
+    "The volunteers for Dr Chang's study were fi ve people with epilepsy who had had electrodes implanted into their brains as part of their treatment.",
+    "He and his colleagues used these electrodes to record the volunteers' brain activity while those volunteers spoke several hundred sentences out loud. Specifically, the researchers tracked activity in parts of the brain responsible for controlling the muscles of the vocal tract.",
+    "To convert those signals into speech they did two things. First, they trained a computer program to recognise what the signals meant. They did this by feeding the program simultaneously with output from the electrodes and with representations of the shapes the vocal tract adopts when speaking the test sentences—data known from decades of study of voices. Then, when the program had learned the relevant associations, they used it to translate electrode signals into vocal-tract configurations, and thus into sound.",
+    "The principle proved, Dr Chang and his team went on to show that their system could synthesise speech even when a volunteer mimed sentences, rather than speaking them out loud. Although the accuracy was not as good, this is an important further step. A practical device that might serve the needs of people like Hawking would need to respond to brain signals which moved few or no muscles at all. Miming is a stepping stone to that. The team have also shown that the relationship between brain signals and speech is sufficiently similar from person to person for their approach to be employed to create a generic template that a user could fine-tune. That, too, will ease the process of making the technique practical.",
+    "So far, Dr Chang has worked with people able to speak normally. The next stage will be to ask whether his system can work for those who cannot speak. There is reason for cautious optimism here. What Dr Chang is doing is analogous to the now well-established field of using brain-computer interfaces to allow paralysed individuals to control limb movements simply by thinking about what it is they want to do. Restoring speech is a more complex task than moving limbs—but sufficiently similar in principle to give hope to those now in a position similar to that once endured by the late Dr Hawking."
+  ],
+  "paragraphTranslations": [
+    "关于斯蒂芬·霍金那些令人难忘的特质，或许最令人难忘的便是他的对话。导致他只能坐轮椅的肌萎缩侧索硬化症也限制了他的说话能力，因此计算机生成了后来成为世界闻名的声音。",
+    "不过，这过程非常费力。霍金必须动动脸颊的肌肉，以控制那台帮助他逐字构建句子的电脑。那些因疾病或中风而失去说话能力的人，同样可以通过头部或眼睛的动作来操控电脑光标，选择字母并拼出单词。但在最佳状态下，使用这些方法的人每分钟只能说出十多个单词。这比自然说话的平均速度慢得多，约为每分钟150个单词。",
+    "一种更好的交流方式，就是直接读取瘫痪者的大脑信号，然后将这些信号转化为合成语音。本周在《自然》杂志上发表的一项研究由加州大学旧金山分校的神经外科医生爱德华·张进行，该研究就描述了这种技术。说话需要精确控制嘴唇、下颌、舌头和喉咙上的近100块肌肉，以产生构成句子的特征性呼吸和声音。通过测量控制这些发声肌肉的脑信号，张博士能够利用计算机准确合成语音。",
+    "张博士研究的志愿者共有五人，他们患有癫痫，作为治疗的一部分，大脑中植入了电极。",
+    "他和他的同事使用这些电极记录志愿者在大声说出数百个句子时的大脑活动。具体来说，研究人员追踪了负责控制发声器官肌肉的大脑区域的活动情况。",
+    "为了将那些信号转化为语音，他们做了两件事。首先，他们训练了一个计算机程序来识别这些信号的含义。他们通过同时向该程序输入电极的输出数据，以及测试句子发音时声道所呈现的形状数据——这些数据来自数十年的语音研究。然后，当程序掌握了相关关联后，他们利用它将电极信号转化为声道状态，进而转化为声音。",
+    "该原理得到了验证，张博士及其团队进一步证明，即使志愿者模仿句子，而不是大声说出句子，他们的系统也能合成语音。虽然准确性不如之前那么高，但这仍是一个重要的进展。一种能够满足像霍金这样的人的需求的实用设备，需要能够响应那些几乎或完全不带动肉的脑信号。模仿是一种实现这一目标的步骤。该团队还证明，不同人之间的脑信号与语音之间的关系足够相似，因此他们的方法可以用来创建通用模板，用户可以对其进行微调。这也将简化该技术的实际应用过程。",
+    "到目前为止，张博士一直与能够正常说话的人合作。下一阶段将研究他的系统是否适用于无法说话的人。这里存在谨慎乐观的理由。张博士所做的事情与现已成熟的脑机接口技术类似，该技术允许瘫痪患者仅通过思考自己的动作即可控制肢体运动。恢复言语能力比控制肢体运动更为复杂——但原理上却与后者相当相似，这给那些目前处于与已故霍金博士曾经经历过的类似状况的人带来了希望。"
+  ],
+  "vocabulary": [
+    {
+      "term": "memorable",
+      "text": "memorable /ˈmemərəbəl/ adj. 难忘的，值得纪念的\n○ very good, enjoyable, or unusual, and worth remembering\n○ e.g. We want to make this a truly memorable day for the\nchildren. 我们想让今天成为孩子们永远难忘的日子。",
+      "meaning": "难忘的，值得纪念的"
+    },
+    {
+      "term": "amyotrophic lateral sclerosis",
+      "text": "amyotrophic lateral sclerosis 肌萎缩性脊髓侧索硬化症",
+      "meaning": "肌萎缩性脊髓侧索硬化症"
+    },
+    {
+      "term": "synthesise",
+      "text": "synthesise /ˈsɪnθɪsaɪz/ v. 合成\n○ to make something by combining different things or\nsubstances\n○ e.g. There are many amino acids that the body cannot\nsynthesise itself. 有许多种氨基酸人体自身不能合成。",
+      "meaning": "合成"
+    },
+    {
+      "term": "laborious",
+      "text": "laborious /ləˈbɔːriəs/ adj. 费劲的，耗时费力的\n○ taking a lot of time and effort\n○ e.g. Collecting the raw materials proved a long and\nlaborious task. 结果证实采集原料是一项耗时费力的任务。",
+      "meaning": "费劲的，耗时费力的"
+    },
+    {
+      "term": "cursor",
+      "text": "cursor /ˈkɜːsə/ n.（计算机的）光标\n○ a mark that can be moved around a computer screen to\nshow where you are working\n○ e.g. You can move the cursor by using the mouse. 你可以\n使用鼠标器来移动光标。",
+      "meaning": "计算机的）光标"
+    },
+    {
+      "term": "synthetic",
+      "text": "synthetic /sɪnˈθetɪk/ adj. 合成的，人造的\n○ produced by combining different artificial substances,\nrather than being naturally produced\n○ e.g. synthetic chemicals 合成化学品",
+      "meaning": "合成的，人造的"
+    },
+    {
+      "term": "neurosurgeon",
+      "text": "neurosurgeon n. 神经外科医生",
+      "meaning": "神经外科医生"
+    },
+    {
+      "term": "jaw",
+      "text": "jaw /dʒɔː/ n. 下巴，下颌\n○ the lower part of your face\n○ e.g. He punched him on the jaw. 他一拳打在他的下巴上。",
+      "meaning": "下巴，下颌"
+    },
+    {
+      "term": "vocal-tract",
+      "text": "vocal-tract adj. 声道的",
+      "meaning": "声道的"
+    },
+    {
+      "term": "epilepsy",
+      "text": "epilepsy /ˈepəlepsi/ n. 癫痫\n○ a medical condition affecting your brain, that can make\nyou suddenly become unconscious or unable to control your\nmovements for a short time\n○ e.g. He couldn't take that job at the zoo because of his\nepilepsy. 他因患有癫痫而无法接受动物园的那份工作。",
+      "meaning": "癫痫"
+    },
+    {
+      "term": "electrode",
+      "text": "electrode /ɪˈlektrəʊd/ n. 电极\n○ a small piece of metal or wire that is used to send\nelectricity through a system or through a person's body\n○ e.g. The monkeys have electrodes implanted into the brain\nto measure their brain activity. 这些猴子的脑中植入了电极，\n以监测其大脑活动。",
+      "meaning": "电极"
+    },
+    {
+      "term": "implant",
+      "text": "implant /ɪmˈplɑːnt/ v.（通过手术）把（某物）植入\n○ to put something into someone's body by performing a\nmedical operation\n○ e.g. Surgeons successfully implanted an artificial hip. 外科\n医生成功地植入了一个人工髋关节。",
+      "meaning": "通过手术）把（某物）植入"
+    },
+    {
+      "term": "simultaneously",
+      "text": "simultaneously /ˌsɪmlˈteɪniəsli/ adv. 同时地",
+      "meaning": "同时地"
+    },
+    {
+      "term": "configuration",
+      "text": "configuration /kənˌfɪɡəˈreɪʃən/ n. 构造，结构；布局\n○ the shape or arrangement of the parts of something\n○ e.g. Geographers study the configuration of the mountains.\n地理学家研究山脉的地形轮廓。",
+      "meaning": "构造，结构；布局"
+    },
+    {
+      "term": "mime",
+      "text": "mime /maɪm/ v. 比画着表达\n○ to describe or express something, using movements not\nwords\n○ e.g. Stan put a finger to his mouth, miming 'shush'. 斯坦把\n手指放在嘴上，做出 “ 嘘 ” 的样子。",
+      "meaning": "比画着表达"
+    },
+    {
+      "term": "generic",
+      "text": "generic /dʒəˈnerɪk/ adj. 一般的，通用的\n○ relating to a whole group of things rather than to one thing\n○ e.g. Fine Arts is a generic term for subjects such as\npainting, music and sculpture. 艺术是绘画、音乐、雕塑等\n学科的通称。",
+      "meaning": "一般的，通用的"
+    },
+    {
+      "term": "template",
+      "text": "template /ˈtempleɪt/ n. 模板\n○ something that is used as a model for another thing\n○ e.g. San Francisco could be the template of the future. 旧\n金山会成为未来城市的模板。",
+      "meaning": "模板"
+    },
+    {
+      "term": "analogous",
+      "text": "analogous /əˈnæləɡəs/ adj. 相似的，类似的\n○ similar to another situation or things so that a comparison\ncan be made\n○ e.g. The report's findings are analogous with our own. 这\n篇报告的发现与我们类似。",
+      "meaning": "相似的，类似的"
+    },
+    {
+      "term": "limb",
+      "text": "limb /lɪm/ n. 肢；手臂；腿\n○ an arm or leg\n○ e.g. The prisoner's limbs flailed violently because of the\npain. 那囚犯因为疼痛，四肢剧烈地抖动着。",
+      "meaning": "肢；手臂；腿"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______:  the shape or arrangement of the parts of something\n______:  relating to a whole group of things rather than to one thing\n\n2. 一词多义\nWhich of the following is closest in meaning to the underlined part in \"What Dr Chang is doing is\nanalogous to the now well-established field of using brain-computer interfaces to allow paralysed\nindividuals to control limb movements simply by thinking about what it is they want to do.\"? ____\nA. unlike\nB. dissimilar\nC. similar\nD. necessary\n\n3. 翻译：根据给定中文回译英文\n一种更好的交流方式是直接读取一个瘫痪者的大脑，然后将这些数据转换成合成语言。\n_____________________________________________________________________________________\n_______________________________________________________",
+  "answers": "1. configuration; generic\n2.C\n3.A better way to communicate would be to read the brain of a paralysed person directly and then\ntranslate those readings into synthetic speech.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "analogous",
+    "options": [
+      "unlike",
+      "dissimilar",
+      "similar",
+      "necessary"
+    ]
+  },
+  "optionMeanings": [
+    "与……不同",
+    "不相似的",
+    "相似的",
+    "必要的"
+  ]
+}

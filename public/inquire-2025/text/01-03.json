@@ -1,0 +1,170 @@
+{
+  "title": "Things we learned about LLMs in 2024",
+  "byline": "By Simon Willison, Simon Willison's Weblog, Published Dec. 31, 2024",
+  "body": [
+    "A lot has happened in the world of Large Language Models over the course of 2024. Here's a review of things we figured out about the field in the past twelve months, plus my attempt at identifying key themes and pivotal moments.",
+    "The GPT-4 barrier was comprehensively broken",
+    "In my December 2023 review I wrote about how We don't yet know how to build GPT-4—OpenAI's best model was almost a year old at that point, yet no other AI lab had produced anything better. What did OpenAI know that the rest of us didn't?",
+    "I'm relieved that this has changed completely in the past twelve months. 18 organizations now have models on the Chatbot Arena Leaderboard that rank higher than the original GPT-4 from March 2023.",
+    "The earliest of those was Google's Gemini 1.5 Pro, released in February. In addition to producing GPT-4 level outputs, it introduced several brand new capabilities to the field—most notably its 1 million (and then later 2 million) token input context length, and the ability to input video.",
+    "Today every serious provider has a 100,000+ token model, and Google's Gemini series accepts up to 2 million.",
+    "Longer inputs dramatically increase the scope of problems that can be solved with an LLM: you can now throw in an entire book and ask questions about its contents, but more importantly you can feed in a lot of example code to help the model correctly solve a coding problem. LLM use-cases that involve long inputs are far more interesting to me than short prompts that rely purely on the information already baked into the model weights. Many of my tools were built using this pattern.",
+    "Getting back to models that beat GPT-4: Anthropic's Claude 3 series launched in March, and Claude 3 Opus quickly became my new favourite daily-driver. They upped the ante even more in June with the launch of Claude 3.5 Sonnet—a model that is still my favourite six months later (though it got a significant upgrade on October 22, confusingly keeping the same 3.5 version number. Anthropic fans have since taken to calling it Claude 3.6).",
+    "Training a GPT-4 beating model was a huge deal in 2023. In 2024 it's an achievement that isn't even particularly notable, though I personally still celebrate any time a new organization joins that list.",
+    "Some of those GPT-4 models run on my laptop",
+    "My personal laptop is a 64GB M2 MacBook Pro from 2023. It's a powerful machine, but it's also nearly two years old now—and crucially it's the same laptop I've been using ever since I first ran an LLM on my computer back in March 2023.",
+    "That same laptop that could just about run a GPT-3-class model in March last year has now run multiple GPT-4 class models! Some of my notes on that:",
+    "- Qwen2.5-Coder-32B is an LLM that can code well that runs on my Mac talks about Qwen2.5-Coder-32B in November—an Apache 2.0 licensed model! - I can now run a GPT-4 class model on my laptop talks about running Meta's Llama 3.3 70B (released in December)",
+    "This remains astonishing to me. I thought a model with the capabilities and output quality of GPT-4 needed a datacenter class server with one or more $40,000+ GPUs.",
+    "LLM prices crashed, thanks to competition and increased efficiency",
+    "The past twelve months have seen a dramatic collapse in the cost of running a prompt through the top tier hosted LLMs.",
+    "In December 2023, OpenAI were charging $30/million input tokens for GPT-4, $10/mTok for the then-new GPT-4 Turbo and $1/ mTok for GPT-3.5 Turbo.",
+    "Today $30/mTok gets you OpenAI's most expensive model, o1. GPT-4o is $2.50 (12x cheaper than GPT-4) and GPT-4o mini is $0.15/mTok—nearly 7x cheaper than GPT-3.5 and massively more capable.",
+    "Voice and live camera mode are science fiction come to life",
+    "Google's NotebookLM, released in September, took audio output to a new level by producing spookily realistic conversations between two \"podcast hosts\" about anything you fed into their tool. They later added custom instructions, so naturally I turned them into pelicans.",
+    "Was the best currently available LLM trained in China for less than $6m?",
+    "Not quite, but almost! It does make for a great attention-grabbing headline.",
+    "The big news to end the year was the release of DeepSeek v3— dropped on Hugging Face on Christmas Day without so much as a README file, then followed by documentation and a paper the day after that.",
+    "DeepSeek v3 is a huge 685B parameter model—one of the largest openly licensed models currently available, significantly bigger than the largest of Meta's Llama series, Llama 3.1 405B.",
+    "Benchmarks put it up there with Claude 3.5 Sonnet. Vibe benchmarks (aka the Chatbot Arena) currently rank it 7th, just behind the Gemini 2.0 and OpenAI 4o/o1 models. This is by far the highest ranking openly licensed model.",
+    "The really impressive thing about DeepSeek v3 is the training cost. The model was trained on 2,788,000 H800 GPU hours at an estimated cost of $5,576,000. Llama 3.1 405B trained 30,840,000 GPU hours—11x that used by DeepSeek v3, for a model that benchmarks slightly worse.",
+    "Those US export regulations on GPUs to China seem to have inspired some very effective training optimizations!"
+  ],
+  "translation": [
+    "2024 年我们对大语言模型的了解",
+    "2024 年，大语言模型领域发生了许多事情。以下是过去 12 个月我们对这一领域的一些回顾，以及我试图总结出的关键主题和时刻。",
+    "GPT-4 的壁垒被全面突破",
+    "在 2023 年 12 月的回顾中，我曾提到一篇文章《我们还不知道如何构建 GPT-4》——OpenAI 的顶级模型已经接近一岁，但没有任何其他 AI 实验室推出比它更强的模型。OpenAI 究竟掌握了什么技术，其他人却不知晓？",
+    "现在，我感到欣慰的是，在过去 12 个月里，这一情况发生了彻底改变。如今，已有 18 个组织推出的模型在 Chatbot Arena 排行榜上超过了 2023 年 3 月的 GPT-4。",
+    "这些模型中最早的是谷歌在 2024 年 2 月发布的 Gemini 1.5 Pro。除了能生成与 GPT-4 同等级别的输出外，它还为整个领域带来了一些全新的功能 —— 最引人注目的包括其高达 100 万（后来提升至 200 万）token 的输入上下文长度，以及支持视频输入的能力。",
+    "如今，每个主要的模型服务商都推出了支持超过 10 万个 token 的模型，而谷歌的 Gemini 系列甚至可以处理多达 200 万个 token。",
+    "更长的输入显著扩展了大语言模型可以解决的问题范围：你现在可以将整本书输入模型，并针对书中的内容提出问题；更重要的是，你可以输入大量的示例代码，帮助模型正确解决编程问题。与那些仅依赖模型权重中已有信息的简短提示词相比，我觉得那些涉及长输入的大语言模型应用场景更有趣。我的许多工具就是通过这种方式构建的。",
+    "再来看一下击败 GPT-4 的模型：Anthropic 推出的 Claude 3 系列于 3 月发布，Claude 3 Opus 很快成为我日常使用的最爱。6 月时，他们进一步加码，推出了 Claude 3.5 Sonnet——6 个月后，它依然是我的最爱（尽管它在 10 月 22 日进行了重大升级，版本号依然保持为 3.5，令人感到困惑。Anthropic 的粉丝们开始称之为 Claude 3.6）。",
+    "2023 年，训练出一个超越 GPT-4 的模型是一件轰动的事件。但到了 2024 年，这已不再是一个特别引人注目的成就，尽管如此，每次有新的组织加入这个名单时，我个人依然会去庆祝。",
+    "一些 GPT-4 模型可以在我的笔记本电脑上运行",
+    "我的个人笔记本电脑是 2023 年购买的 64GB M2 MacBook Pro，性能相当强劲，但也接近两年了 —— 而且更重要的是，这就是我从 2023 年 3 月起就一直用来运行大语言模型的电脑。",
+    "这台在去年 3 月只能勉强运行 GPT-3 级别模型的笔记本，现在居然能够运行多个 GPT-4 级别的模型！关于这一点，我有几个笔记：",
+    "-《Qwen2.5-Coder-32B：一个能在我的 Mac 上高效编码的大语言模型》，提到了 11 月发布的 Qwen2.5-Coder-32B—— 这是一个获得 Apache 2.0 许可证的模型！-《现在我能在我的笔记本电脑上运行 GPT-4 级别的模型》提到了 Meta 的 Llama 3.3 70B（12 月发布）。",
+    "这一切依然让我感到惊讶。我曾经以为，拥有 GPT-4 能力和输出质量的模型，会需要一台数据中心级的服务器，配备一个或多个价值 40,000 美元以上的 GPU。",
+    "大语言模型价格暴跌，竞争和效率提升是关键因素",
+    "在过去 12 个月中，顶级托管的大语言模型跑一条提示的成本发生了剧烈的下降。",
+    "2023 年 12 月，OpenAI 对 GPT-4 每百万输入 token 收费 30 美元，对当时新发布的 GPT-4 Turbo，每 token 收费 10 美元，对 GPT-3.5 Turbo 每 token 收费 1 美元。",
+    "如今，30 美元每百万 token 的价格，能让你使用 OpenAI 最昂贵的模型 ——o1，而 GPT-4o 的价格仅为 2.50 美元（比 GPT-4 便宜了 12 倍），GPT-4o mini 每百万 token 更是仅需 0.15 美元 —— 这比 GPT-3.5 便宜了近 7 倍，同时功能更为强大。",
+    "语音和实时摄像模式简直就是科幻成真",
+    "谷歌的 NotebookLM 于 9 月发布，通过生成两个 “ 播客主持人 ” 之间有点吓人的真实对话，将音频输出提升到了一个新层次，你可以将任何信息输入到他们的工具中。后来，他们还加入了自定义指令功能，于是我自然地把它们变成了鹈鹕。",
+    "目前最好的大语言模型在中国的训练成本是否低于 600 万美元？",
+    "不完全是，但几乎接近！这确实是一个吸引眼球的好标题。",
+    "今年年底的重磅新闻是 DeepSeek v3 的发布。它在圣诞节当天悄然发布到 Hugging Face 上，甚至没有附带 README 文件，第二天才发布了文档和论文。",
+    "DeepSeek v3 是一个拥有 6850 亿参数的庞大模型，是目前最大的开源模型之一，甚至比 Meta 的 Llama 系列中最大的 Llama 3.1405B 还要大。",
+    "在基准测试中，DeepSeek v3 的表现与 Claude 3.5 Sonnet 不相上下。Vibe 基准测试（即 Chatbot Arena）目前将其排名第 7，仅次于 Gemini 2.0 和 OpenAI 的 4o/o1 模型。这使得 DeepSeek v3 成为目前排名最高的开源模型。",
+    "DeepSeek v3 最令人印象深刻的是它的训练成本。该模型在 278.8 万个 H800 GPU 小时上训练，估计成本为 557.6 万美元。相比之下，Llama 3.1 405B 模型训练了 3084 万个 GPU 小时，是 DeepSeek v3 的 11 倍，但其基准测试成绩却略逊一筹。",
+    "美国对中国 GPU 的出口限制，似乎促使了某些非常有效的训练优化措施！"
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词或词组\n\n\n_________: to increase the level of something, especially demands or sums of money\n_________: strange and frightening\n\n\n\n\n2. 一词多义\n\n\nWhich of the following underlined words is closest in meaning to the one in the sentence \"LLM use-\ncases that involve long inputs are far more interesting to me than short prompts that rely purely on\nthe information already baked into the model weights. \"? ____\n\n\nA. The location-tracking service is baked in the new app.\nB. Bake at 250 degrees for 20 minutes.\nC. The sun had baked the ground hard.\nD. I just want to get baked and watch a movie.\n\n\n\n\n3. 翻译：根据给定中文回译英文\n\n\n现在，我感到欣慰的是，在过去 12 个月里，这一情况发生了彻底改变。如今，已有 18 个组织推\n出的模型在 Chatbot Arena 排行榜上超过了 2023 年 3 月的 GPT-4。\n\n\n_____________________________________________________________________________________\n_________________________________________________________________________",
+  "answers": "1. up the ante; spooky\n2. A\n3. I'm relieved that this has changed completely in the past twelve months. 18 organizations now\nhave models on the Chatbot Arena Leaderboard that rank higher than the original GPT-4 from\nMarch 2023.",
+  "vocabulary": [
+    {
+      "term": "pivotal",
+      "text": "pivotal /ˈpɪvətl/ adj. 关键性的；核心的\n○ of great importance because other things depend on it\n○ e.g. a pivotal role in European affairs 在欧洲事务中的关\n键作用",
+      "file": "01-03/card-5-0-0.webp"
+    },
+    {
+      "term": "barrier",
+      "text": "barrier /ˈbæriə(r)/ n. 障碍；阻力；关卡\n○ a problem, rule or situation that prevents somebody from\ndoing something, or that makes something impossible\n○ e.g. the removal of trade barriers 贸易壁垒的消除",
+      "file": "01-03/card-5-0-1.webp"
+    },
+    {
+      "term": "relieved",
+      "text": "relieved /rɪˈliːvd/ adj. 感到宽慰的；放心的；显得开心的\n○ feeling happy because something unpleasant has stopped\nor has not happened; showing this\n○ e.g. She sounded relieved. 她听上去很放心。",
+      "file": "01-03/card-5-0-2.webp"
+    },
+    {
+      "term": "arena (Arena)",
+      "text": "arena (Arena) /əˈriːnə/ n. 斗争场所；竞争舞台；活动场所\n○ an area of activity that interests the public, especially one\nwhere there is a lot of opposition between different groups or\ncountries\n○ e.g. the political / international arena 政治／国际舞台",
+      "file": "01-03/card-5-0-3.webp"
+    },
+    {
+      "term": "leaderboard (Leaderboard)",
+      "text": "leaderboard (Leaderboard) /ˈliːdə bɔːd/ n.（尤指高尔夫球\n比赛中的）领先选手积分牌；选手积分榜\n○ a sign showing the names and current scores of the top\nplayers in a competition",
+      "file": "01-03/card-5-0-4.webp"
+    },
+    {
+      "term": "Gemini",
+      "text": "Gemini /ˈdʒemɪnaɪ/ n. 黄道第三宫；双子宫；双子（星）\n座\n○ the third sign of the zodiac, the Twins",
+      "file": "01-03/card-5-0-5.webp"
+    },
+    {
+      "term": "bake (baked)",
+      "text": "bake (baked) /beɪk/ v. 嵌入\n○ to incorporate (a feature) as part of a system or piece of\nsoftware or hardware while it is still in development",
+      "file": "01-03/card-5-0-6.webp"
+    },
+    {
+      "term": "anthropic (Anthropic)",
+      "text": "anthropic (Anthropic) /ænˈθrɒpɪk/ adj. 人类的\n○ of or relating to human beings",
+      "file": "01-03/card-5-0-7.webp"
+    },
+    {
+      "term": "opus (Opus)",
+      "text": "opus (Opus) /ˈəʊpəs/ n. 作品；作品集\n○ a separate composition or set of compositions\n○ e.g. Beethoven's Opus 18 贝多芬第十八号作品\nup the ante (upped the ante) 提高要求；增加金额\n○ to increase the level of something, especially demands or\nsums of money\n○ e.g. His ex-wife has upped the ante in her alimony suit\nagainst him. 他的前妻在诉讼中要求提高赡养费。\ntake to (taken to) 开始养成 … 习惯\n○ to begin or fall into the habit of\n○ e.g. He took to hiding some secret supplies in his desk. 他\n习惯于把一些秘密的物品藏在自己的桌子里。",
+      "file": "01-03/card-5-1-0.webp"
+    },
+    {
+      "term": "astonishing",
+      "text": "astonishing /əˈstɒnɪʃɪŋ/ adj. 令人十分惊讶的；使人大为惊\n奇的；难以置信的\n○ very surprising; difficult to believe\n○ e.g. She ran 100m in an astonishing 10.6 seconds. 她以\n10.6 秒的惊人速度跑完了 100 米。",
+      "file": "01-03/card-5-1-1.webp"
+    },
+    {
+      "term": "spooky (spookily)",
+      "text": "spooky (spookily) /ˈspuːki/ adj. 怪异吓人的；阴森可怖的\n○ strange and frightening\n○ e.g. a spooky old house 阴森森的老房子",
+      "file": "01-03/card-5-1-2.webp"
+    },
+    {
+      "term": "pelican (pelicans)",
+      "text": "pelican (pelicans) /ˈpelɪkən/ n. 鹈鹕\n○ a large bird that lives near water, with a bag of skin under\nits long beak for storing food",
+      "file": "01-03/card-5-1-3.webp"
+    },
+    {
+      "term": "attention-grabbing",
+      "text": "attention-grabbing /əˈtenʃn ˈɡræbɪŋ/ adj.（言语或行为）吸\n引公众注意的\n○ An attention-grabbing remark or activity is one that is\nintended to make people notice it.\n○ e.g. an attention-grabbing marketing campaign 吸引眼球\n的营销活动\nso much as 甚至\n○ even\n○ e.g. He sat down without so much as a word to anyone. 他\n坐下来甚至没和任何人说一个字。",
+      "file": "01-03/card-5-1-4.webp"
+    }
+  ],
+  "paragraphTranslations": [
+    "2024 年我们对大语言模型的了解\n\n2024 年，大语言模型领域发生了许多事情。以下是过去 12 个月我们对这一领域的一些回顾，以及我试图总结出的关键主题和时刻。",
+    "GPT-4 的壁垒被全面突破",
+    "在 2023 年 12 月的回顾中，我曾提到一篇文章《我们还不知道如何构建 GPT-4》——OpenAI 的顶级模型已经接近一岁，但没有任何其他 AI 实验室推出比它更强的模型。OpenAI 究竟掌握了什么技术，其他人却不知晓？",
+    "现在，我感到欣慰的是，在过去 12 个月里，这一情况发生了彻底改变。如今，已有 18 个组织推出的模型在 Chatbot Arena 排行榜上超过了 2023 年 3 月的 GPT-4。",
+    "这些模型中最早的是谷歌在 2024 年 2 月发布的 Gemini 1.5 Pro。除了能生成与 GPT-4 同等级别的输出外，它还为整个领域带来了一些全新的功能 —— 最引人注目的包括其高达 100 万（后来提升至 200 万）token 的输入上下文长度，以及支持视频输入的能力。",
+    "如今，每个主要的模型服务商都推出了支持超过 10 万个 token 的模型，而谷歌的 Gemini 系列甚至可以处理多达 200 万个 token。",
+    "更长的输入显著扩展了大语言模型可以解决的问题范围：你现在可以将整本书输入模型，并针对书中的内容提出问题；更重要的是，你可以输入大量的示例代码，帮助模型正确解决编程问题。与那些仅依赖模型权重中已有信息的简短提示词相比，我觉得那些涉及长输入的大语言模型应用场景更有趣。我的许多工具就是通过这种方式构建的。",
+    "再来看一下击败 GPT-4 的模型：Anthropic 推出的 Claude 3 系列于 3 月发布，Claude 3 Opus 很快成为我日常使用的最爱。6 月时，他们进一步加码，推出了 Claude 3.5 Sonnet——6 个月后，它依然是我的最爱（尽管它在 10 月 22 日进行了重大升级，版本号依然保持为 3.5，令人感到困惑。Anthropic 的粉丝们开始称之为 Claude 3.6）。",
+    "2023 年，训练出一个超越 GPT-4 的模型是一件轰动的事件。但到了 2024 年，这已不再是一个特别引人注目的成就，尽管如此，每次有新的组织加入这个名单时，我个人依然会去庆祝。",
+    "一些 GPT-4 模型可以在我的笔记本电脑上运行",
+    "我的个人笔记本电脑是 2023 年购买的 64GB M2 MacBook Pro，性能相当强劲，但也接近两年了 —— 而且更重要的是，这就是我从 2023 年 3 月起就一直用来运行大语言模型的电脑。",
+    "这台在去年 3 月只能勉强运行 GPT-3 级别模型的笔记本，现在居然能够运行多个 GPT-4 级别的模型！关于这一点，我有几个笔记：",
+    "-《Qwen2.5-Coder-32B：一个能在我的 Mac 上高效编码的大语言模型》，提到了 11 月发布的 Qwen2.5-Coder-32B—— 这是一个获得 Apache 2.0 许可证的模型！-《现在我能在我的笔记本电脑上运行 GPT-4 级别的模型》提到了 Meta 的 Llama 3.3 70B（12 月发布）。",
+    "这一切依然让我感到惊讶。我曾经以为，拥有 GPT-4 能力和输出质量的模型，会需要一台数据中心级的服务器，配备一个或多个价值 40,000 美元以上的 GPU。",
+    "大语言模型价格暴跌，竞争和效率提升是关键因素",
+    "在过去 12 个月中，顶级托管的大语言模型跑一条提示的成本发生了剧烈的下降。",
+    "2023 年 12 月，OpenAI 对 GPT-4 每百万输入 token 收费 30 美元，对当时新发布的 GPT-4 Turbo，每 token 收费 10 美元，对 GPT-3.5 Turbo 每 token 收费 1 美元。",
+    "如今，30 美元每百万 token 的价格，能让你使用 OpenAI 最昂贵的模型 ——o1，而 GPT-4o 的价格仅为 2.50 美元（比 GPT-4 便宜了 12 倍），GPT-4o mini 每百万 token 更是仅需 0.15 美元 —— 这比 GPT-3.5 便宜了近 7 倍，同时功能更为强大。",
+    "语音和实时摄像模式简直就是科幻成真",
+    "谷歌的 NotebookLM 于 9 月发布，通过生成两个 “ 播客主持人 ” 之间有点吓人的真实对话，将音频输出提升到了一个新层次，你可以将任何信息输入到他们的工具中。后来，他们还加入了自定义指令功能，于是我自然地把它们变成了鹈鹕。",
+    "目前最好的大语言模型在中国的训练成本是否低于 600 万美元？",
+    "不完全是，但几乎接近！这确实是一个吸引眼球的好标题。",
+    "今年年底的重磅新闻是 DeepSeek v3 的发布。它在圣诞节当天悄然发布到 Hugging Face 上，甚至没有附带 README 文件，第二天才发布了文档和论文。",
+    "DeepSeek v3 是一个拥有 6850 亿参数的庞大模型，是目前最大的开源模型之一，甚至比 Meta 的 Llama 系列中最大的 Llama 3.1405B 还要大。",
+    "在基准测试中，DeepSeek v3 的表现与 Claude 3.5 Sonnet 不相上下。Vibe 基准测试（即 Chatbot Arena）目前将其排名第 7，仅次于 Gemini 2.0 和 OpenAI 的 4o/o1 模型。这使得 DeepSeek v3 成为目前排名最高的开源模型。",
+    "DeepSeek v3 最令人印象深刻的是它的训练成本。该模型在 278.8 万个 H800 GPU 小时上训练，估计成本为 557.6 万美元。相比之下，Llama 3.1 405B 模型训练了 3084 万个 GPU 小时，是 DeepSeek v3 的 11 倍，但其基准测试成绩却略逊一筹。",
+    "美国对中国 GPU 的出口限制，似乎促使了某些非常有效的训练优化措施！"
+  ],
+  "exerciseFocus": {
+    "stem": "baked",
+    "options": [
+      "baked",
+      "Bake",
+      "baked",
+      "baked"
+    ]
+  }
+}

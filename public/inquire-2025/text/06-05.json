@@ -1,0 +1,190 @@
+{
+  "title": "There is a vast hidden workforce behind AI",
+  "byline": "",
+  "body": [
+    "The Economist, Published April 10, 2025",
+    "Will they become redundant as the technology develops?",
+    "When DeepSeek, a hotshot Chinese firm, released its cheap large language model late last year it overturned long-standing assumptions about what it will take to build the next generation of artificial intelligence (AI). This will matter to whoever comes out on top in the epic global battle for AI supremacy. Developers are now reconsidering how much hardware, energy and data are needed. Yet another, less discussed, input in machine intelligence is in flux too: the workforce.",
+    "To the layman, AI is all robots, machines and models. It is a technology that kills jobs. In fact, there are millions of workers involved in producing AI models. Much of their work has involved tasks like tagging objects in images of roads in order to train self-driving cars and labelling words in the audio recordings used to train speech-recognition systems. Technically, annotators give data the contextual information computers need to work out the statistical associations between components of a dataset and their meaning to human beings. In fact, anyone who has completed a CAPTCHA test, selecting photos containing zebra crossings, may have inadvertently helped train an AI.",
+    "This is the \"unsexy\" part of the industry, as Alex Wang, the boss of Scale AI, a data firm, puts it. Although Scale AI says most of its contributor work happens in America and Europe, across the industry much of the labour is outsourced to poor parts of the world, where lots of educated people are looking for work. The Chinese government has teamed up with tech companies, such as Alibaba and JD.com, to bring annotation jobs to far-flung parts of the country. In India the IT industry body, Nasscom, reckons annotation revenues could reach $7bn a year and employ 1m people there by 2030. That is significant, since India's entire IT industry is worth $254bn a year (including hardware) and employs 5.5m people.",
+    "Annotators have long been compared to parents, teaching models and helping them make sense of the world. But the latest models don't need their guidance in the same way. As the technology grows up, are its teachers becoming redundant?",
+    "Data annotation is not new. Fei Fei Li, an American computer scientist known as \"the godmother of AI\", is credited with firing the industry's starting gun in the mid-2000s when she created ImageNet, the largest image dataset at the time. Ms Li realised that if she paid college students to categorise the images, which was then how most researchers did things, the task would take 90 years. Instead, she hired workers around the world using Mechanical Turk, an online gig-work platform run by Amazon. She got some 3.2m images organised into a dataset in two and a half years. Soon other AI labs were outsourcing annotation work this way, too.",
+    "Over time developers got fed up with the low-quality annotation done by untrained workers on gig-work sites. AI-data firms, such as Sama and iMerit, emerged. They hired workers across the poor world. Informal annotation work continued but specialist platforms emerged for AI work, like those run by Scale AI, which tests and trains workers. The World Bank reckons that between 4.4% and 12.4% of the global workforce is involved in gig work, including annotation for AI. Krystal Kauffman, a",
+    "Michigan resident who has been doing data work online for a decade, reckons that tech companies have an interest in keeping this workforce hidden. \"They are selling magic—this idea that all these things happen by themselves,\" Ms Kauffman, says. \"Without the magic part of it, AI is just another product.\"",
+    "A debate in the industry has been about the treatment of the workers behind AI. Firms are reluctant to share information on wages. But American annotators generally consider $10-20 per hour to be decent pay on online platforms. Those in poor countries often get $4-8 per hour. Many must use monitoring tools that track their computer activity and are penalised for being slow. Scale AI has been hit with several lawsuits over its employment practices. The firm denies wrongdoing and says: \"We plan to defend ourselves vigorously.\"",
+    "The bigger issue, though, is that basic annotation work is drying up. In part, this was inevitable. If AI was once a toddler who needed a parent to point things out and to help it make sense of the world around it, the technology has grown into an adolescent who needs occasional specialist guidance and advice. AI labs increasingly use pre-labelled data from other AI labs, which use algorithms to apply labels to datasets.",
+    "Take the example of self-driving tractors developed by Blue River Technology, a subsidiary of John Deere, an agriculturalequipment giant. Three years ago the group's engineers in America would upload pictures of farmland into the cloud and provide iMerit staff in Hubli, India, with careful instructions on what to label: tractors, buildings, irrigation equipment. Now the developers use pre-labelled data. They still need iMerit staff to check that labelling and to deal with \"edge cases\", for example where a dust cloud obscures part of the landscape or a tree throws shade over crops, confusing the model. A process that took months now takes weeks.",
+    "The most recent wave of AI models has changed data work more dramatically. Since 2022, when OpenAI first let the public play with its ChatGPT chatbot, there has been a rush of interest in large language models. Data from Pitchbook, a research firm, suggest that global venture-capital funding for AI startups jumped by more than 50% in 2024 to $131.5bn, even as funding for other startups fell. Much of it is going into newer techniques for developing AI, which do not need data annotated in the same way. Iva Gumnishka at Humans in the Loop, a social enterprise, says firms doing low-skilled annotation for older computer-vision and natural-language-processing clients are being \"left behind\".",
+    "There is still demand for annotators, but their work has changed. As businesses start to deploy AI, they are building smaller specialised models and looking for highly educated annotators to help. It has become fairly common for adverts for annotation jobs to require a PhD or skills in coding and science. Now that researchers are trying to make AI more multilingual, demand for annotators who speak languages other than English is growing, too. Sushovan Das, a dentist working on medical-AI projects at iMerit, reckons that annotation work will never disappear. \"This world is constantly evolving,\" he says. \"So the AI needs to be improved time and again.\"",
+    "New roles for humans in training AI are emerging. Epoch AI, a research firm, reckons the stock of high-quality text available for training may be exhausted by 2026. Some AI labs are hiring people to write chunks of text and lines of code that models can be trained on. Others are buying synthetic data, created using computer algorithms, and hiring humans to verify it. \"Synthetic data still needs to be good data,\" says Wendy Gonzalez, the boss of Sama, which has operations east Africa.",
+    "The other role for workers is in evaluating the output from models and helping to hammer it into shape. That is what got ChatGPT to perform better than previous chatbots. Xiaote Zhu at Scale AI provides an example of the sort of open-ended tasks being done on the firm's Outlier platform, which was launched in 2023 to facilitate the training of AI by experts. Workers are presented with two responses from a chatbot recommending an itinerary for a holiday to the Maldives. They need to select which response they prefer, rate it, explain why the answer is good or bad and then rewrite the response to improve it.",
+    "Ms Zhu's example is a fairly anodyne one. Yet human feedback is also crucial to making sure AI is safe and ethical. In a document that was published after the launch of ChatGPT in 2022, OpenAI said it had hired experts to \"qualitatively probe, adversarially test and generally provide feedback\" on its models. At the end of that process the model refused to respond to certain prompts, such as requests to write social-media content aimed at persuading people to join al-Qaeda, a terrorist group.",
+    "If AI developers had their way they would not need this sort of human input at all. Studies suggest that as much as 80% of the time that goes into the development of AI is spent on data work. Naveen Rao at Databricks, an AI firm, says he would like models to teach themselves, just as he would like his own children to do. \"I want to build self-efficacious humans,\" he says. \"I want them to have their own curiosity and figure out how to solve problems. I don't want to spoon-feed them every step of the way.\"",
+    "There is a lot of excitement about unsupervised learning, which involves feeding models unlabelled data, and reinforcement learning, which uses trial and error to improve decision-making. AI firms, including Google DeepMind, have trained machines to win at games like Go and chess by playing millions of contests against themselves and tracking which strategies work, without any human input at all. But that self-taught approach doesn't work outside the realms of maths and science, at least for the moment.",
+    "Tech nerds everywhere have been blown away by how cheap and efficient DeepSeek's model is. But they are less impressed by DeepSeek's attempt to train AI using feedback generated by computers rather than humans. The model struggled to answer open-ended questions, producing gobbledygook in a mixture of languages. \"The difference is that with Go and chess the desired outcome is crystal clear: win the game,\" says Phelim Bradley, cofounder of Prolific, another AI-data firm. \"Large language models are more complex and far-reaching, so humans are going to remain in the loop for a long time.\"",
+    "Mr Bradley, like many techies, reckons that more people will need to get involved in training AI, not fewer. Diversity in the workforce matters. When ChatGPT was released a few years ago, people noticed that it overused the word \"delve\". The word became seen as \"AI-ese\", a telltale sign that the text was written by a bot. In fact, annotators in Africa had been hired to train the model and the word \"delve\" is more commonly used in African English than it is in American or British English. In the same way as workers' skills and knowledge are transferred to models, their vocabulary is, too. As it turns out, it takes more than just a village to raise a child."
+  ],
+  "translation": [
+    "人工智能背后隐藏着庞大的劳动力队伍",
+    "随着科技的进步，他们会变得多余吗？",
+    "当中国热门公司深度求索（DeepSeek）去年底发布其廉价的大语言模型时，它颠覆了关于构建下一代人工智能所需条件的长期假设。这对于在这场史诗般的全球 AI 霸主之争中胜出的任何一方都至关重要。开发者们正在重新评估需要多少硬件、能量和数据。然而，另一个较少被讨论的投入要素也处于变化之中：劳动力。",
+    "对于外行人来说，人工智能无非是机器人、机器和模型，是一种扼杀就业的技术。但事实上，有数百万劳动者正参与人工智能模型的构建工作。他们的主要工作包括：在道路图像中标记物体以训练自动驾驶汽车模型，以及标注音频文本中的词汇以训练语音识别系统。从技术层面而言，标注员为计算机提供数据内容相关信息，以便梳理数据各组成部分之间的统计关联，以及这些数据对人类的意义。甚至当你在验证码测试中勾选包含斑马线的图片时，都可能无意间帮助训练了人工智能。",
+    "正如 Scale AI 的老板 Alex Wang 所言，这是人工智能行业中 “ 毫无光鲜感 ” 的部分。尽管 Scale AI 声称其大部分标注工作位于欧美地区，但整个行业大多数此类的工作被外包至较贫困地区 —— 那里有大量受过教育的人群正在寻找工作机会。中国政府与阿里巴巴、京东等科技公司合作，将数据标注工作引入偏远地区。印度 IT 行业机构 Nasscom 预测，到 2030 年该国数据标注产业年收入或将达 70 亿美元，创造百万就业岗位。这一数字意义重大，因为印度整个 IT 产业（含硬件）年产值为 2,540 亿美元，从业人员550 万。",
+    "长久以来，数据标注员常被比作人工智能的父母 —— 他们教导算法模型认知世界。但最新的模型并不需要他们以同样的方式指导。当技术日趋成熟，这些 “ 人类教师 ” 是否会面临集体下岗？",
+    "数据标注并非新鲜事。被誉为 “AI 教母 ” 的美国计算机科学家李飞飞，在 2000 年代中期创建当时最大的图像数据集 ImageNet 时，就打响了这一行业的第一枪。李飞飞意识到，如果像多数科研人员那样雇佣大学生来分类图像，这项工作将耗时 90 年。于是她转而通过亚马逊旗下的在线零工平台 Mechanical Turk，雇佣全球各地的工人来完成这项工作。最终仅用两年半时间，就将约 320 万张图像整理成数据集。很快，其他人工智能实验室也开始效仿这种外包标注工作的模式。",
+    "随着时间的推移，开发者们对零工平台上未经培训工人的低质量标注越来越不满。于是出现了 Sama、iMerit 等专注于数据标注的公司，它们在贫困国家雇佣工人进行标注。虽然非正式的标注工作仍在继续，但面向人工智能工作的专业平台应运而生，比如Scale AI 运营的平台会对工人进行测试和培训。世界银行估计，全球 4.4% 至 12.4% 的劳动力从事零工工作，包括为人工智能进行数据标注。来自密歇根州的 Krystal Kauffman 从事在线数据工作已有十年，她认为科技公司有意隐藏这支劳动力大军。“ 他们在贩卖魔法 —— 让人们以为这些都是自动完成的，”Kauffman 说，“ 如果没有这种魔法包装，人工智能不过就是另一种普通产品。”",
+    "人工智能行业内部一直存在关于如何对待这些幕后劳动者的争论。企业往往不愿公开薪酬数据，但美国标注员通常认为在线平台上每小时 10-20 美元的工资还算合理。贫穷国家从业者时薪普遍为 4-8 美元。多数工人被迫使用监控软件 —— 系统会追踪其操作行为，并对效率低下者施以惩罚。Scale AI 就因此类行为多次被起诉，该公司否认存在不当行为并表示：“ 我们将积极应诉。”",
+    "但更严峻的问题是，基础标注工作正在减少。某种程度上，这种趋势不可避免。如果说 AI 曾是蹒跚学步的幼童，需要父母指点，帮助理解周围的世界，那么现在的技术已成长为只需偶尔接受专业指导的青少年。如今，人工智能实验室越来越多地使用其他实验室的预标注数据，这些数据都通过算法自动完成标注。",
+    "以农业设备巨头约翰迪尔旗下蓝河科技开发的自动驾驶拖拉机为例。三年前，该公司的美国工程师会将农田照片上传至云端，并详细指导印度胡布利的 iMerit 员工标注拖拉机、建筑物、灌溉设施等对象。如今开发者使用预标注数据，但仍需 iMerit 员工进行标注校验，并处理 “ 边缘案例 ”—— 例如当尘土遮蔽部分景观，或树木阴影投射作物时导致的模型误判。原本耗时数月的流程现已缩短至数周。",
+    "新一代 AI 模型给数据工作带来了更剧烈的变革。自 2022 年 OpenAI 首次向公众开放体验 ChatGPT 聊天机器人以来，大语言模型引发全球热潮。研究机构 PitchBook 数据显示，2024 年全球 AI 初创企业风险投资激增 50% 至 1,315 亿美元，与其他领域初创企业融资下滑形成鲜明对比。这些资金大多流向无需传统标注的新型 AI 开发技术。社会企业 Humans in the Loop 的 Iva Gumnishka 指出，那些仍为传统计算机视觉和自然语言处理客户提供低技能标注的公司正被 “ 时代抛弃 ”。",
+    "数据标注需求犹存，但工作形态已然蜕变。随着企业开始部署人工智能，他们正在构建小型专业化模型，并寻求高学历标注员的协助。标注岗位招聘要求博士学历或编程与科学技能已屡见不鲜。由于研究者正致力于提升 AI 的多语言能力，非英语语种标注员需求也持续增长。iMerit 医疗 AI 项目牙医顾问 Sushovan Das 断言：“ 标注工作永不会消亡。这个世界持续发展，AI 也必须不断迭代优化。”",
+    "在人工智能训练中，人类的新角色正在涌现。研究机构 Epoch AI 预测，到 2026 年可用于训练的高质量文本资源或将耗尽。部分人工智能实验室开始雇佣人员专门撰写用于模型训练的文本段落和代码行，另有实验室购买算法生成的合成数据后雇佣人工核验。“ 合成数据仍需保证质量，” 在东非开展业务的 Sama 公司 CEO Wendy Gonzalez 强调。",
+    "这些人员的另一项新职能是评估模型输出并优化调整 —— 这正是 ChatGPT 性能超越前代聊天机器人的关键。Scale AI 的朱晓特（Xiaote Zhu，音译）举例说明了该公司 2023 年推出的 Outlier 平台上进行的开放式任务：标注员需要对比聊天机器人生成的两份马尔代夫旅行攻略，选择更优方案并评分，说明优劣原因，最后改写优化回复内容。该平台专为专家训练 AI 而设计。",
+    "朱女士所举的例子相对温和无害。但人类反馈对于确保人工智能的安全性和合乎伦理同样至关重要。OpenAI 在 2022 年发布ChatGPT 后公开的一份文件中提到，该公司聘请了专家对其模型进行 “ 定性探查、对抗性测试并提供总体反馈 ”。经过这一流程后，该模型会拒绝响应某些指令，例如要求其撰写旨在说服人们加入恐怖组织基地组织的社交媒体内容。",
+    "若按人工智能开发者的理想愿景，他们根本不需要这类人工输入。研究表明，在人工智能研发过程中，高达 80% 的时间都耗费在数据工作上。Databricks（一家 AI 公司）的 Naveen Rao 表示，他期望 AI 模型能像自己教育子女那样实现自主学习。“ 我想培养具有自我效能的人类，” 他说，“ 希望他们保持好奇心，自主探索解决问题的方法，而不是每一步都靠填鸭式灌输。”",
+    "当前，无监督学习（即向模型输入未标注数据）和强化学习（通过试错改进决策）引发了极大关注。包括谷歌 DeepMind 在内的AI 公司已成功训练机器：通过让 AI 系统进行数百万次自我对弈并追踪有效策略，无需任何人工干预就能在围棋、象棋等游戏中获胜。但这种自学方法在数学和科学领域之外并不奏效，至少目前如此。",
+    "全球技术爱好者们无不为深度求索模型惊人的性价比所震撼，但对其采用计算机反馈而非人工反馈的训练方式却持保留态度。该模型难以回答开放式问题，时常输出混杂多种语言的混乱内容。“ 关键在于，围棋和象棋的目标清晰明确 —— 赢得比赛，” 另一家 AI 数据公司 Prolific 联合创始人 Phelim Bradley 指出，“ 而大语言模型的复杂性和影响范围远超前者，因此人类在很长时期内仍将不可或缺。”",
+    "与众多技术专家一样，Bradley 先生认为参与 AI 训练的人力需求将会增加而非减少。劳动力多样性至关重要。ChatGPT 几年前面世时，人们发现它过度使用 “delve”（钻研）一词，这个被视为 “AI 腔 ” 标志的词汇，实则反映出非洲英语标注员的语言特征（该词在非洲英语中的使用频率远高于英美英语）。正如标注人员的技能与知识会迁移至 AI 模型，其语言习惯同样会被复制。事实证明，培养一个 AI“ 孩子 ” 所需的远不止一个 “ 村庄 ” 的力量。"
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词（或词组）\n\n\n______: in a state of continuous change\n______: a long distance away; spread over a wide area\n\n\n\n\n2. 一词多义\n\n\nWhich of the following underlined word is closest in meaning to the one in the sentence \"Much of their\nwork has involved tasks like tagging objects in images of roads in order to train self-driving cars and\nlabelling words in the audio recordings used to train speech-recognition systems.\"? ____\n\n\nA. All the words are tagged with their part of speech.\nB. Each animal was tagged with a number for identification.\nC. Graffiti artists started tagging and painting entire subway trains.\nD. The country no longer wanted to be tagged as a Third World nation.\n\n\n\n\n3. 翻译：根据给定中文回译英文\n\n\n当中国热门公司深度求索（DeepSeek）去年底发布其廉价的大语言模型时，它颠覆了关于构建下\n一代人工智能所需条件的长期假设。这对于在这场史诗般的全球 AI 霸主之争中胜出的任何一方都\n至关重要。\n\n\n_____________________________________________________________________________________\n_________________________________________________________________",
+  "answers": "1. in flux; far-flung\n2. A\n3. When DeepSeek, a hotshot Chinese firm, released its cheap large language model late last year it\noverturned long-standing assumptions about what it will take to build the next generation of arti-\nficial intelligence (AI). This will matter to whoever comes out on top in the epic global battle for AI\nsupremacy.",
+  "vocabulary": [
+    {
+      "term": "anodyne",
+      "text": "anodyne /ˈænədaɪn/ adj. 温和的，不得罪人的，平淡乏味\n的\n○ not likely to cause offence or disagreement and sometimes\nexpressing everything in the safest way possible\n○ e.g. His speech was anodyne and failed to address the real\ncontroversy. 他的演讲四平八稳，没有触及真正的争议。",
+      "file": "06-05/card-8-0-0.webp"
+    },
+    {
+      "term": "adversarially",
+      "text": "adversarially /ˌædvəˈseəriəli/ adv. 对抗地，对立地\n○ in a way that involves opposition or conflict\n○ e.g. The system was tested adversarially to find its\nweaknesses. 该系统经过了对抗性测试，以找出其弱点。",
+      "file": "06-05/card-8-0-1.webp"
+    },
+    {
+      "term": "efficacious",
+      "text": "efficacious /ˌefɪˈkeɪʃəs/ adj.（指事物）有效的，奏效的\n○ producing the result that was intended\n○ e.g. The medicine is efficacious in stopping a cough. 这种\n药止咳很有效。",
+      "file": "06-05/card-8-0-2.webp"
+    },
+    {
+      "term": "spoon-feed",
+      "text": "spoon-feed /ˈspuːn fiːd/ v. 填鸭式地灌输，过度包办\n○ to give sb. so much help or information that they do not\nneed to think for themselves\n○ e.g. A good teacher doesn't spoon-feed their students; they\nencourage independent thought. 一个好老师不会对学生进",
+      "file": "06-05/card-8-0-3.webp"
+    },
+    {
+      "term": "gobbledygook",
+      "text": "gobbledygook /ˈɡɒbldɪɡuːk/ n. 官样文章，莫名其妙的废话\n○ language that is complicated and difficult to understand,\nespecially in official documents\n○ e.g. The report was full of technical gobbledygook that no\none could understand. 这份报告充满了没人能看懂的技术\n性废话。",
+      "file": "06-05/card-8-1-0.webp"
+    },
+    {
+      "term": "delve",
+      "text": "delve /delv/ v. 深入研究，探究\n○ to search for information about sth.\n○ e.g. The book delves into the causes of the First World\nWar. 这本书深入探究了第一次世界大战的起因。\nit takes a village to raise a child (it takes more than just a\nvillage to raise a child) 养育孩子需要整个村子的力量\n○ \"It takes a village to raise a child\" is a proverb that\nmeans that an entire community of people must provide for\nand interact positively with children for those children to\nexperience and grow in a safe and healthy environment.",
+      "file": "06-05/card-8-1-1.webp"
+    },
+    {
+      "term": "vast",
+      "text": "vast /vɑːst/ adj. 巨大的，广阔的\n○ extremely large in area, size, amount, etc.\n○ e.g. The vast majority of people supported the new law. 绝\n大多数人支持这项新法律。",
+      "file": "06-05/card-7-0-0.webp"
+    },
+    {
+      "term": "redundant",
+      "text": "redundant /rɪˈdʌndənt/ adj. 多余的，不需要的；（因人员\n过剩而）被解雇的\n○ not needed or useful; (of a person) losing your job because\nyou are no longer needed\n○ e.g. As the company embraced automation, many manual\njobs became redundant. 随着公司拥抱自动化，许多体力劳\n动岗位变得多余了。",
+      "file": "06-05/card-7-0-1.webp"
+    },
+    {
+      "term": "hotshot",
+      "text": "hotshot /ˈhɒtʃɒt/ adj. 极为成功的，顶尖的；n. 有成就的人，\n高手\n○ (informal) ​extremely successful, especially in a career or at\na particular sport\n○ e.g. a hotshot lawyer 顶尖律师\n○ a person who is extremely successful in their career or at a\nparticular sport\ncome out on top (comes out on top) 占上风，胜出\n○ to be the winner in a competition, argument, or difficult\nsituation\n○ e.g. Despite the initial setbacks, she worked hard and came\nout on top. 尽管最初遭遇挫折，她努力工作并最终胜出。",
+      "file": "06-05/card-7-0-2.webp"
+    },
+    {
+      "term": "supremacy",
+      "text": "supremacy /suːˈpreməsi/ n. 至高无上，最高地位，霸权\n○ the position of being the best or most powerful\n○ e.g. The two nations competed for military supremacy in\nthe region. 这两个国家为争夺该地区的军事霸权而竞争。\nin flux 处于不断变化中，不稳定的\n○ in a state of continuous change\n○ e.g. The political situation is still in flux. 政治局势仍处于\n不断变化之中。",
+      "file": "06-05/card-7-0-3.webp"
+    },
+    {
+      "term": "tag (tagging)",
+      "text": "tag (tagging) /tæɡ/ v. 给 …… 加上标签\n○ to add a label or a piece of identifying information to sth.\n○ e.g. You should tag your photos with keywords to make\nthem easier to find. 你应该给你的照片加上关键词标签，\n以便查找。",
+      "file": "06-05/card-7-0-4.webp"
+    },
+    {
+      "term": "label (labelling)",
+      "text": "label (labelling) /ˈleɪbəl/ v. 标注；把 …… 归类\n○ to attach a label to sth.; to describe sb. or sth. in a particular\nway\n○ e.g. The system is designed to label emails as \"important\"\nor \"spam\". 该系统旨在将邮件标注为 “ 重要 ” 或 “ 垃圾邮\n件 ”。",
+      "file": "06-05/card-7-0-5.webp"
+    },
+    {
+      "term": "inadvertently",
+      "text": "inadvertently /ˌɪnədˈvɜːtəntli/ adv. 不经意地，无意地\n○ by accident; without intending to\n○ e.g. I inadvertently deleted the file while organizing my\ncomputer. 我在整理电脑时不小心删除了那个文件。",
+      "file": "06-05/card-7-0-6.webp"
+    },
+    {
+      "term": "annotation",
+      "text": "annotation /ˌænəˈteɪʃn/ n. 注释，注解\n○ a note or comment added to a text or diagram to explain or\ncomment on it\n○ e.g. The editor's annotations helped clarify the author's",
+      "file": "06-05/card-7-0-7.webp"
+    },
+    {
+      "term": "far-flung",
+      "text": "far-flung /ˌfɑːˈflʌŋ/ adj. 遥远的；分布广泛的\n○ a long distance away; spread over a wide area\n○ e.g. She has relatives in far-flung corners of the world. 她\n的亲戚遍布世界遥远的角落。",
+      "file": "06-05/card-7-1-0.webp"
+    },
+    {
+      "term": "reckon (reckons)",
+      "text": "reckon (reckons) /ˈrekən/ v. 认为；估算\n○ to think or have an opinion about sth.; to calculate an\namount\n○ e.g. I reckon it will take about an hour to get there. 我估计\n到那里需要一个小时。",
+      "file": "06-05/card-7-1-1.webp"
+    },
+    {
+      "term": "gig (gig-work)",
+      "text": "gig (gig-work) /ɡɪɡ/ n.（尤指临时的）工作，活儿\n○ a job, especially one that is temporary or for a specified\nperiod\n○ e.g. As a musician, he picks up gigs wherever he can. 作为\n一名音乐家，他到处接活儿。",
+      "file": "06-05/card-7-1-2.webp"
+    },
+    {
+      "term": "reluctant",
+      "text": "reluctant /rɪˈlʌktənt/ adj. 不情愿的，勉强的\n○ hesitating before doing sth. because you do not want to do\nit\n○ e.g. The witness was reluctant to testify against his\nneighbor. 那位目击者不愿作出对邻居不利的证词。",
+      "file": "06-05/card-7-1-3.webp"
+    },
+    {
+      "term": "decent",
+      "text": "decent /ˈdiːsnt/ adj. 体面的，相当不错的，正派的\n○ of a good enough standard or quality\n○ e.g. After a long search, he finally found a decent\napartment. 经过长时间的寻找，他终于找到了一个像样的\n公寓。",
+      "file": "06-05/card-7-1-4.webp"
+    },
+    {
+      "term": "vigorously",
+      "text": "vigorously /ˈvɪɡərəsli/ adv. 充满活力地，强有力地\n○ in a way that is very active, determined, or full of energy\n○ e.g. The company vigorously denies any responsibility for\nthe accident. 该公司极力否认对此次事故负有任何责任。\ndry up (drying up)（资源、供给等）逐渐枯竭，耗尽\n○ to become gradually unavailable or used up\n○ e.g. As the recession hit, funding for the arts began to dry\nup. 随着经济衰退的到来，对艺术的资助开始枯竭。\nedge case (edge cases) 边缘案例，极端情况\n○ a problem or situation that occurs only at an extreme\n(maximum or minimum) operating parameter\n○ e.g. The software works well in normal situations, but it\nfails on certain edge cases. 这个软件在正常情况下运行良\n好，但在某些边缘案例上会出错。",
+      "file": "06-05/card-7-1-5.webp"
+    },
+    {
+      "term": "obscure (obscures)",
+      "text": "obscure (obscures) /əbˈskjʊə(r)/ v. 使模糊，隐藏，遮蔽\n○ to make sth. difficult to see or understand\n○ e.g. Thick fog obscured the view of the mountains. 浓雾遮\n蔽了山脉的景象。\nhammer into shape (hammer it into shape) 使成形，使完\n善\n○ to work hard on sth. to make it into the form that you want\n○ e.g. The first draft of the report was rough, but we managed\nto hammer it into shape. 报告的初稿很粗糙，但我们设法\n把它修改完善了。",
+      "file": "06-05/card-7-1-6.webp"
+    }
+  ],
+  "paragraphTranslations": [
+    "人工智能背后隐藏着庞大的劳动力队伍",
+    "随着科技的进步，他们会变得多余吗？",
+    "当中国热门公司深度求索（DeepSeek）去年底发布其廉价的大语言模型时，它颠覆了关于构建下一代人工智能所需条件的长期假设。这对于在这场史诗般的全球 AI 霸主之争中胜出的任何一方都至关重要。开发者们正在重新评估需要多少硬件、能量和数据。然而，另一个较少被讨论的投入要素也处于变化之中：劳动力。",
+    "对于外行人来说，人工智能无非是机器人、机器和模型，是一种扼杀就业的技术。但事实上，有数百万劳动者正参与人工智能模型的构建工作。他们的主要工作包括：在道路图像中标记物体以训练自动驾驶汽车模型，以及标注音频文本中的词汇以训练语音识别系统。从技术层面而言，标注员为计算机提供数据内容相关信息，以便梳理数据各组成部分之间的统计关联，以及这些数据对人类的意义。甚至当你在验证码测试中勾选包含斑马线的图片时，都可能无意间帮助训练了人工智能。",
+    "正如 Scale AI 的老板 Alex Wang 所言，这是人工智能行业中 “ 毫无光鲜感 ” 的部分。尽管 Scale AI 声称其大部分标注工作位于欧美地区，但整个行业大多数此类的工作被外包至较贫困地区 —— 那里有大量受过教育的人群正在寻找工作机会。中国政府与阿里巴巴、京东等科技公司合作，将数据标注工作引入偏远地区。印度 IT 行业机构 Nasscom 预测，到 2030 年该国数据标注产业年收入或将达 70 亿美元，创造百万就业岗位。这一数字意义重大，因为印度整个 IT 产业（含硬件）年产值为 2,540 亿美元，从业人员550 万。",
+    "长久以来，数据标注员常被比作人工智能的父母 —— 他们教导算法模型认知世界。但最新的模型并不需要他们以同样的方式指导。当技术日趋成熟，这些 “ 人类教师 ” 是否会面临集体下岗？",
+    "数据标注并非新鲜事。被誉为 “AI 教母 ” 的美国计算机科学家李飞飞，在 2000 年代中期创建当时最大的图像数据集 ImageNet 时，就打响了这一行业的第一枪。李飞飞意识到，如果像多数科研人员那样雇佣大学生来分类图像，这项工作将耗时 90 年。于是她转而通过亚马逊旗下的在线零工平台 Mechanical Turk，雇佣全球各地的工人来完成这项工作。最终仅用两年半时间，就将约 320 万张图像整理成数据集。很快，其他人工智能实验室也开始效仿这种外包标注工作的模式。",
+    "随着时间的推移，开发者们对零工平台上未经培训工人的低质量标注越来越不满。于是出现了 Sama、iMerit 等专注于数据标注的公司，它们在贫困国家雇佣工人进行标注。虽然非正式的标注工作仍在继续，但面向人工智能工作的专业平台应运而生，比如Scale AI 运营的平台会对工人进行测试和培训。世界银行估计，全球 4.4% 至 12.4% 的劳动力从事零工工作，包括为人工智能进行数据标注。",
+    "来自密歇根州的 Krystal Kauffman 从事在线数据工作已有十年，她认为科技公司有意隐藏这支劳动力大军。“ 他们在贩卖魔法 —— 让人们以为这些都是自动完成的，”Kauffman 说，“ 如果没有这种魔法包装，人工智能不过就是另一种普通产品。”",
+    "人工智能行业内部一直存在关于如何对待这些幕后劳动者的争论。企业往往不愿公开薪酬数据，但美国标注员通常认为在线平台上每小时 10-20 美元的工资还算合理。贫穷国家从业者时薪普遍为 4-8 美元。多数工人被迫使用监控软件 —— 系统会追踪其操作行为，并对效率低下者施以惩罚。Scale AI 就因此类行为多次被起诉，该公司否认存在不当行为并表示：“ 我们将积极应诉。”",
+    "但更严峻的问题是，基础标注工作正在减少。某种程度上，这种趋势不可避免。如果说 AI 曾是蹒跚学步的幼童，需要父母指点，帮助理解周围的世界，那么现在的技术已成长为只需偶尔接受专业指导的青少年。如今，人工智能实验室越来越多地使用其他实验室的预标注数据，这些数据都通过算法自动完成标注。",
+    "以农业设备巨头约翰迪尔旗下蓝河科技开发的自动驾驶拖拉机为例。三年前，该公司的美国工程师会将农田照片上传至云端，并详细指导印度胡布利的 iMerit 员工标注拖拉机、建筑物、灌溉设施等对象。如今开发者使用预标注数据，但仍需 iMerit 员工进行标注校验，并处理 “ 边缘案例 ”—— 例如当尘土遮蔽部分景观，或树木阴影投射作物时导致的模型误判。原本耗时数月的流程现已缩短至数周。",
+    "新一代 AI 模型给数据工作带来了更剧烈的变革。自 2022 年 OpenAI 首次向公众开放体验 ChatGPT 聊天机器人以来，大语言模型引发全球热潮。研究机构 PitchBook 数据显示，2024 年全球 AI 初创企业风险投资激增 50% 至 1,315 亿美元，与其他领域初创企业融资下滑形成鲜明对比。这些资金大多流向无需传统标注的新型 AI 开发技术。社会企业 Humans in the Loop 的 Iva Gumnishka 指出，那些仍为传统计算机视觉和自然语言处理客户提供低技能标注的公司正被 “ 时代抛弃 ”。",
+    "数据标注需求犹存，但工作形态已然蜕变。随着企业开始部署人工智能，他们正在构建小型专业化模型，并寻求高学历标注员的协助。标注岗位招聘要求博士学历或编程与科学技能已屡见不鲜。由于研究者正致力于提升 AI 的多语言能力，非英语语种标注员需求也持续增长。iMerit 医疗 AI 项目牙医顾问 Sushovan Das 断言：“ 标注工作永不会消亡。这个世界持续发展，AI 也必须不断迭代优化。”",
+    "在人工智能训练中，人类的新角色正在涌现。研究机构 Epoch AI 预测，到 2026 年可用于训练的高质量文本资源或将耗尽。部分人工智能实验室开始雇佣人员专门撰写用于模型训练的文本段落和代码行，另有实验室购买算法生成的合成数据后雇佣人工核验。“ 合成数据仍需保证质量，” 在东非开展业务的 Sama 公司 CEO Wendy Gonzalez 强调。",
+    "这些人员的另一项新职能是评估模型输出并优化调整 —— 这正是 ChatGPT 性能超越前代聊天机器人的关键。Scale AI 的朱晓特（Xiaote Zhu，音译）举例说明了该公司 2023 年推出的 Outlier 平台上进行的开放式任务：标注员需要对比聊天机器人生成的两份马尔代夫旅行攻略，选择更优方案并评分，说明优劣原因，最后改写优化回复内容。该平台专为专家训练 AI 而设计。",
+    "朱女士所举的例子相对温和无害。但人类反馈对于确保人工智能的安全性和合乎伦理同样至关重要。OpenAI 在 2022 年发布ChatGPT 后公开的一份文件中提到，该公司聘请了专家对其模型进行 “ 定性探查、对抗性测试并提供总体反馈 ”。经过这一流程后，该模型会拒绝响应某些指令，例如要求其撰写旨在说服人们加入恐怖组织基地组织的社交媒体内容。",
+    "若按人工智能开发者的理想愿景，他们根本不需要这类人工输入。研究表明，在人工智能研发过程中，高达 80% 的时间都耗费在数据工作上。Databricks（一家 AI 公司）的 Naveen Rao 表示，他期望 AI 模型能像自己教育子女那样实现自主学习。“ 我想培养具有自我效能的人类，” 他说，“ 希望他们保持好奇心，自主探索解决问题的方法，而不是每一步都靠填鸭式灌输。”",
+    "当前，无监督学习（即向模型输入未标注数据）和强化学习（通过试错改进决策）引发了极大关注。包括谷歌 DeepMind 在内的AI 公司已成功训练机器：通过让 AI 系统进行数百万次自我对弈并追踪有效策略，无需任何人工干预就能在围棋、象棋等游戏中获胜。但这种自学方法在数学和科学领域之外并不奏效，至少目前如此。",
+    "全球技术爱好者们无不为深度求索模型惊人的性价比所震撼，但对其采用计算机反馈而非人工反馈的训练方式却持保留态度。该模型难以回答开放式问题，时常输出混杂多种语言的混乱内容。“ 关键在于，围棋和象棋的目标清晰明确 —— 赢得比赛，” 另一家 AI 数据公司 Prolific 联合创始人 Phelim Bradley 指出，“ 而大语言模型的复杂性和影响范围远超前者，因此人类在很长时期内仍将不可或缺。”",
+    "与众多技术专家一样，Bradley 先生认为参与 AI 训练的人力需求将会增加而非减少。劳动力多样性至关重要。ChatGPT 几年前面世时，人们发现它过度使用 “delve”（钻研）一词，这个被视为 “AI 腔 ” 标志的词汇，实则反映出非洲英语标注员的语言特征（该词在非洲英语中的使用频率远高于英美英语）。正如标注人员的技能与知识会迁移至 AI 模型，其语言习惯同样会被复制。事实证明，培养一个 AI“ 孩子 ” 所需的远不止一个 “ 村庄 ” 的力量。"
+  ],
+  "exerciseFocus": {
+    "stem": "tagging",
+    "options": [
+      "tagged",
+      "tagged",
+      "tagging",
+      "tagged"
+    ]
+  }
+}

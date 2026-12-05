@@ -1,0 +1,139 @@
+{
+  "title": "Beware the power of retail investors",
+  "byline": "The Economist · Author/publication date not stated in handout.",
+  "body": [
+    "Armed with derivatives, they are raising the volatility of tech stocks",
+    "The end of the summer often brings about a dose of realism. Children bemoan the end of their leisurely holidays and trudge back to the classroom. Summer-lovers return from the beach. This time of the year often brings stockmarket investors back to Earth, too. On average, since the 1950s, September has been the worst month for American shares.",
+    "Could it be happening again? The end of summer has brought a burst of volatility to the share prices of America's tech giants, especially the five \"mega-cap\" firms—Alphabet, Amazon, Apple, Facebook and Microsoft—that had driven the Nasdaq, an index of tech stocks, and the S&P 500, a broader index, to record highs in late August (see chart). After a blistering three-day sell-off, on September 9th stockmarkets rebounded, suggesting investors are still seeing buying opportunities when markets dip. But the dramatic swings have highlighted a shift in market dynamics that may continue to foster instability. It is driven by a rare combination of retail investors and high-octane derivatives trading.",
+    "Derivatives have been called weapons of mass destruction. In this case the masses have weaponised themselves with call options, a type of derivative that gives the buyer the right, but not the obligation, to buy a stock at a given \"strike\" price on a specific date in the future. Options can have an outsized impact on prices because they leverage investments—a buyer might spend just $1,000 to purchase an option that could give him a position worth $10,000 or $20,000. If a stock price rises above the strike price before the option's expiry, the holder can buy the share at the lower price and pocket the difference. Otherwise, the option expires worthless. The total nominal value of calls traded on individual American stocks hit a record high in the last two weeks of August, averaging $335bn a day, according to Goldman Sachs—the first time the average daily volume of traded stock options has exceeded trading volume for the shares themselves. The volume of calls was more than triple the rolling average between 2017 and 2019.",
+    "Two types of option activity stand out. The first is institutional trading, in particular the huge option positions purchased by SoftBank, the Japanese conglomerate run by Son Masayoshi. On September 4th the Financial Times reported that SoftBank had purchased $4bn-worth of call options on American tech companies. The notional value was about $30bn.",
+    "The second is the rapid growth in purchases of call options by small traders (see chart), dubbed the \"Robinhood effect\" after the popular platform on which many retail investors punt. Historically, large orders of options—in bundles of more than ten contracts, or around $10,000-worth—were the dominant source of options-buying. But through 2020 small buyers, who acquire fewer than ten contracts at a time, have taken a bigger share of the market. This trend has been especially pronounced over the past four weeks. Small buyers have spent more than $37bn on call options, giving them a notional exposure probably in the region of $500bn or more. Even with the five \"mega-cap\" tech stocks worth a combined $6trn, that gives them a lot of clout.",
+    "Who bears most responsibility for the volatility? First, small-trader flow is much larger in size, although it was likely dispersed among more listed companies. Second, and more importantly, although both types of buyer purchased options, the trades differ greatly. The options bought by SoftBank are reported to be long-term (three-or six-month) bets on the biggest tech firms, like Amazon and Microsoft. They were also \"delta-hedged\", as is typical for institutional investors, meaning that at the same time as SoftBank bought the options, its bankers also sold the underlying stocks in proportion to the exposure the option gave them. This is important, because it means that the marketmakers who sold SoftBank the options did not immediately have to hedge their position by buying up shares in, say, Microsoft or Amazon.",
+    "This is different to the type of option that retail investors typically buy, which is a call option purchased \"naked\", ie without a hedge. Significant volumes of unhedged call options will force the marketmakers to buy up shares in the underlying stocks, creating a positive—and potentially euphoric—feedback loop. Adding to this dynamic is the short-dated nature of the derivatives. The value of an option that is short-lived moves rapidly as the share price moves. As expiry approaches, any increase in the price of the stock makes the option more valuable. Moreover, it means that the marketmakers who sold the option will quickly need to bolster the size of their hedges, increasing the upward momentum. These differences make it more likely that retail flows were a bigger driver of momentum in tech stocks in August than SoftBank was.",
+    "This heavy use of derivatives may also explain some unusual market dynamics. Because shares tend to inch higher steadily, but drop more rapidly, rising markets usually occur amid falling volatility. However, the leaps in share prices in recent weeks have caused the correlation between falling volatility and rising prices to break down for the first time since 2018.",
+    "What does this imply about the future performance of tech stocks? Because of the influential role of turbocharged retail investment, prices can be expected to remain choppy. Moreover, the market is entering a period where typical covid-19-related volatility may be exacerbated by the twists and turns of America's presidential election.",
+    "That said, much of the tech recovery from the lows in March was rooted in fundamental shifts, like policy interventions, or pandemic-prompted changes to consumer behaviour, such as online shopping, that have helped firms like Amazon. Even if the giddy obsession with tech firms exhibited during the summer fades, there may be little reason for investors to throw in the beach towel yet."
+  ],
+  "paragraphTranslations": [
+    "拥有衍生品，他们正在提高科技股的波动性",
+    "夏末往往带来一种现实感。孩子们感叹悠闲假期的结束，不得不回到教室学习。喜爱夏天的人们从海滩返回。这一季节通常也会让股市投资者回到地球。平均而言，自1950年代以来，9月一直是美国股票最糟糕的月份。",
+    "是否又出现了这种情况？夏季末给美国科技巨头的股价带来了剧烈波动，尤其是那五家“大市值”企业—— Alphabet、Amazon、Apple、Facebook和Microsoft——这些企业曾在8月下旬推动纳斯达克指数和标普500指数达到历史高点（见图表）。在经历了为期三天的剧烈下跌后，9月9日市场开始反弹，表明投资者在市场下跌时仍能看到买入机会。但这种剧烈波动也凸显了市场动态的变化，这种变化可能持续导致不稳定现象。这主要是由散户投资者和高波动衍生品交易共同推动的。",
+    "衍生品被称作大规模杀伤性武器。在这种情况下，大众利用看涨期权这种衍生品形式将自己转化为武器——这种衍生品赋予买方在未来特定日期以特定“执行价格”购买股票的权利，但并无义务。期权对价格有巨大的影响，因为它们能放大投资效应——一个买家可能只需花费1000美元就购买到一份期权，而这份期权可能让他获得价值10000美元或20000美元的持仓。如果股票价格在期权到期前高于执行价格，持有者可以以较低价格购买股票，并赚取差价。否则，期权就毫无价值。根据高盛的数据，8月最后两周，美国各股票所交易的看涨期权的总名义价值创下历史新高，日均达3350亿美元——这是首次看涨期权平均日交易量超过股票本身的交易量。这一交易量是2017年至2019年滚动平均值的3倍多。",
+    "有两种类型的期权活动较为突出。第一种是机构交易，尤其是日本集团软银集团由松本雅雄领导，所持有的巨额期权头寸。9月4日，《金融时报》报道称，软银购买了价值40亿美元的美国科技公司的看涨期权，名义价值约为300亿美元。",
+    "其次是小型交易者的看涨期权购买量迅速增长（见图表），这一现象被称为“罗宾汉效应”，以该热门平台命名，许多散户都在该平台上进行投资。从历史上看，大量期权订单——即十份以上的合约，价值约10,000美元——是期权购买的主要来源。但截至2020年，每次购买少于十份合约的小规模买家占据了更大的市场份额。这种趋势在过去四周尤为明显。小型买家在看涨期权上花费了超过370亿美元，这意味着他们的名义资产可能达到5000亿美元甚至更多。即使有五只价值6万亿美元的“大市值”科技股，也足以让他们拥有强大的影响力。",
+    "谁应承担最大的责任？首先，小投资者流量较大，尽管可能分散在更多上市公司中。其次，更重要的是，虽然两种类型的买家都购买了期权，但交易方式差异很大。软银集团购买的期权被报告为对亚马逊和微软等大型科技公司的长期（三到六个月）投资。这些期权还进行了“delta对冲”，这是机构投资者的常见做法，意味着在软银集团购买期权的同时，其银行家也按期权带来的风险比例出售了相关股票。这很重要，因为这意味着出售期权的市场做市商无需立即通过购买微软或亚马逊等公司的股票来对冲其头寸。",
+    "这与普通散户通常购买的期权类型不同，即“裸卖”的看涨期权，即没有进行对冲。大量未对冲的看涨期权将迫使市场做市商大量买入相关股票，从而形成正向且可能令人兴奋的反馈循环。此外，衍生品的时间较短特性也加剧了这种动态。短期内的期权价值会随着股价波动而迅速变化。当到期日临近时，股价任何上涨都会使期权价值上升。而且这意味着出售该期权的市场做市商将很快需要增加对冲资产的数量，从而增强上涨势头。这些差异表明，8月份散户资金对科技股走势的推动作用可能比软银更为显著。",
+    "这种对衍生品的大量使用也可能解释了某些不寻常的市场动态。因为股价往往会稳步上涨，但下跌速度却更快，上涨的市场通常出现在波动性下降的情况下。然而，最近几周的股价大幅波动使得“波动性下降与股价上涨”之间的关联关系自2018年以来首次断裂。",
+    "这对科技股未来的表现意味着什么？由于“加速的零售投资”所发挥的重要作用，价格预计将保持波动不定。此外，市场正进入一个阶段，在此阶段，与新冠疫情相关的典型波动可能会因美国总统选举的波折而加剧。",
+    "不过，3月低点后的技术行业复苏，很大程度上源于根本性的变化，如政策干预，或疫情引发的消费者行为变化，比如在线购物，这些都为亚马逊等公司带来了帮助。即使夏季对科技公司的狂热关注逐渐消退，投资者也未必需要立刻抛售资产。"
+  ],
+  "vocabulary": [
+    {
+      "term": "derivative",
+      "text": "derivative /dɪ'rɪvətɪv/ n.（金融）衍生品；派生物，提取物，\n衍生物\n○ a type of financial investment\n○ e.g. the derivatives market 金融衍生品市场\n○ something that has developed or been produced from\nsomething else\n○ e.g. Heroin is a derivative of morphine. 海洛因是吗啡的\n提取物。",
+      "meaning": "金融）衍生品；派生物，提取物， 衍生物"
+    },
+    {
+      "term": "dose",
+      "text": "dose /dəʊs/ n.（药的）一剂，一服\n○ an amount of a medicine or a drug that is taken once, or\nregularly over a period of time\n○ e.g. a high/low/lethal dose 大／小／致死剂量\n○ (informal) an amount of sth. 一份；一次；一点\n○ e.g. A dose of flu kept me off work. 一场感冒使得我上不\n了班。\n○ e.g. Workers at the nuclear plant were exposed to high\ndoses of radiation. 核电站的工作人员受到大量辐射。",
+      "meaning": "药的）一剂，一服"
+    },
+    {
+      "term": "bemoan",
+      "text": "bemoan /bɪ'məʊn/ v. 哀怨；悲叹\n○ (formal) to complain or say that you are not happy about\nsth.\n○ e.g. They sat bemoaning the fact that no one would give\nthem a chance. 他们坐在那里，埋怨别人不肯给他们一个\n机会。",
+      "meaning": "哀怨；悲叹"
+    },
+    {
+      "term": "trudge",
+      "text": "trudge /trʌdʒ/ v.（因疲劳或负重而）步履沉重地走，缓慢\n地走，费力地走\n○ to walk slowly or with heavy steps, because you are tired\nor carrying sth. heavy\n○ e.g. He trudged the last two miles to the town. 他步履艰难\n地走完最后两英里到了城里。\n○ e.g. The men trudged up the hill, laden with supplies. 这些\n人背着补给品疲惫地往山上爬。",
+      "meaning": "因疲劳或负重而）步履沉重地走，缓慢 地走，费力地走"
+    },
+    {
+      "term": "blistering",
+      "text": "blistering /ˈblɪstərɪŋ/ adj.（描述体育动作）迅速的，劲头\n十足的；酷热的；言辞激烈的，尖刻的\n○ [usually before noun] (describing actions in sport) done\nvery fast or with great energy\n○ e.g. The runners set off at a blistering pace. 赛跑运动员如\n脱缰野马般起跑了。\n○ extremely hot in a way that is uncomfortable\n○ e.g. a blistering July day 七月的一个大热天\n○ very critical\n○ e.g. a blistering attack 激烈的抨击",
+      "meaning": "描述体育动作）迅速的，劲头 十足的；酷热的；言辞激烈的，尖刻的"
+    },
+    {
+      "term": "octane",
+      "text": "octane /'ɒkteɪn/ n. 辛烷（汽油中的化学物质，用于检测汽\n油的质量）\n○ a chemical substance in petrol/gas, used as a way of mea-\nsuring its quality\n○ e.g. high-octane fuel 高辛烷值的燃料",
+      "meaning": "辛烷（汽油中的化学物质，用于检测汽 油的质量）"
+    },
+    {
+      "term": "call option",
+      "text": "call option（股票的）看涨期权，买入（认购）期权\n○ (technical) the right to buy a particular number of shares at\na special price within a particular period of time",
+      "meaning": "股票的）看涨期权，买入（认购）期权"
+    },
+    {
+      "term": "leverage",
+      "text": "leverage /ˈliːvərɪdʒ/ v. 充分利用\n○ (business) to get as much advantage or profit as possible\nfrom sth. that you have\n○ e.g. The company needs to leverage its resources. 该公司\n需要充分利用其资源。",
+      "meaning": "充分利用"
+    },
+    {
+      "term": "expiry",
+      "text": "expiry /ɪkˈspaɪəri/ n.（文件、协议等的）满期，届期，到\n期\n○ an ending of the period of time when an official document\ncan be used, or when an agreement is valid\n○ e.g. the expiry of a fixed-term contract 定期合同的满期\n○ e.g. The licence can be renewed on expiry. 执照期满时可\n延期。\n○ expire /ɪkˈspaɪə(r)/ v.（文件、协议等）（因到期而）失\n效，终止；到期\n○ (of a document, an agreement, etc.) to be no longer valid\nbecause the period of time for which it could be used has end-\ned\n○ e.g. When does your driving licence expire? 你的驾照什\n么时候到期？",
+      "meaning": "文件、协议等的）满期，届期，到 期"
+    },
+    {
+      "term": "notional",
+      "text": "notional /ˈnəʊʃənl/ adj. 猜测的；估计的；理论上的；想象\n的\n○ (formal) based on a guess, estimate or theory; not existing\nin reality\n○ e.g. The notional earnings of the company were close to\nthe actual ones. 公司的预估盈利与实际值接近。",
+      "meaning": "猜测的；估计的；理论上的；想象 的"
+    },
+    {
+      "term": "pronounced",
+      "text": "pronounced /prə'naʊnst/ adj. 显著的；很明显的；表达明\n确的\n○ very noticeable, obvious or strongly expressed\n○ e.g. He walked with a pronounced limp. 他走路明显跛足。\n○ e.g. She has very pronounced views on art. 她有非常明确\n的艺术观。",
+      "meaning": "显著的；很明显的；表达明 确的"
+    },
+    {
+      "term": "clout",
+      "text": "clout /klaʊt/ n. 影响力；势力\n○ power and influence\n○ e.g. I knew his opinion carried a lot of clout with them. 我\n知道他的观点对他们很有影响力。",
+      "meaning": "影响力；势力"
+    },
+    {
+      "term": "euphoric",
+      "text": "euphoric /juːˈfɒrɪk/ adj. 非常高兴的；极其兴奋的\n○ feeling very happy and excited\n○ e.g. Scientists are euphoric at the success of the test. 试验\n成功令科学家们兴奋不已。",
+      "meaning": "非常高兴的；极其兴奋的"
+    },
+    {
+      "term": "inch",
+      "text": "inch /ɪntʃ/ v. （使朝某方向）谨慎移动；n. 英寸（长度单位，\n等于 2.54 厘米，1 英尺等于 12 英寸）；少量，短距离\n○ to move or make sth. move slowly and carefully in a par-\nticular direction\n○ e.g. She moved forward, inching towards the rope. 她小心\n翼翼地慢慢向绳子挪过去。\n○ e.g. I inched the car forward. 我开着车一点一点往前挪。\n○ a unit for measuring length, equal to 2.54 centimetres.\nThere are 12 inches in a foot.\n○ e.g. She's a few inches taller than me. 她比我高几英寸。\n○ a small amount or distance\n○ e.g. He escaped death by an inch. 他差点儿丧了命。",
+      "meaning": "使朝某方向）谨慎移动；n. 英寸（长度单位， 等于 2.54 厘米，1 英尺等于 12 英寸）；少量，短距离"
+    },
+    {
+      "term": "turbocharged",
+      "text": "turbocharged /ˈtɜːbəʊtʃɑːdʒd/ adj.（引擎或车辆）有涡轮\n增压器的\n○ a turbocharged engine or vehicle has a turbocharger",
+      "meaning": "引擎或车辆）有涡轮 增压器的"
+    },
+    {
+      "term": "choppy",
+      "text": "choppy /ˈtʃɒpi/ adj.（海洋等）波浪起伏的；不平静的\n○ (of the sea, etc.) with a lot of small waves; not calm\n○ e.g. choppy waters 波浪起伏的水面",
+      "meaning": "海洋等）波浪起伏的；不平静的"
+    },
+    {
+      "term": "giddy",
+      "text": "giddy /'ɡɪdi/ adj. 令人眩晕的；使人头昏眼花的\n○ [usually before noun] making you feel as if you are about\nto fall\n○ e.g. The kids were pushing the roundabout at a giddy\nspeed. 孩子们推动着旋转平台快得令人眩晕。\n○ e.g. the giddy heights of success 令人目眩的巨大成功",
+      "meaning": "令人眩晕的；使人头昏眼花的"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词或词组\n______:  (technical) the right to buy a particular number of shares at a special price within a particular\nperiod of time\n______:  feeling very happy and excited\n\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"Because shares\ntend to inch higher steadily, but drop more rapidly, rising markets usually occur amid falling volatility.\"?\n____\nA. Rainfall here is under 15 inches a year.\nB. I inched forward along the ground.\nC. Every inch of space in the tiny shop was crammed with goods.\nD. Another word out of you and I'll beat you to within an inch of your life.\n\n3. 翻译：根据给定中文回译英文\n孩子们为假日闲暇的结束而哀叹，拖着沉重的步伐返回了教室。\n___________________________________________________________________________",
+  "answers": "1.call option;euphoric\n2.B\n3. Children bemoan the end of their leisurely holidays and trudge back to the classroom.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "inch",
+    "options": [
+      "inches",
+      "inched",
+      "inch",
+      "inch"
+    ]
+  },
+  "optionMeanings": [
+    "英寸",
+    "缓慢移动",
+    "一英寸",
+    "完全"
+  ]
+}

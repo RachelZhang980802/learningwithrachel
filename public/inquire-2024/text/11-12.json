@@ -1,0 +1,153 @@
+{
+  "title": "Should We Abandon the Leap Second?",
+  "byline": "By Mark Fischetti & Matthew Twombly, Scientific American, Published Oct. 15, 2024",
+  "body": [
+    "We have been adding \"leap seconds\" to time kept by our atomic clocks, but soon we may have to subtract one. Are the tiny adjustments worth the bother?",
+    "Long ago we humans defined a day as the time it takes Earth to make one rotation about its axis, with one sunrise and one sunset. Our predecessors partitioned that day into 24 hours. But if Earth's rotation slows down a little, it takes a bit longer than one day to complete it. That has been happening for many years. Because the atomic clocks we use to pace everything from Internet communications to GPS apps to automated stock trades never slow down, global timekeepers periodically have added a leap second to the clocks to keep them in sync with Earth. Since 1972 we have made this awkward addition 27 times.",
+    "Earth rotates because our solar system condensed from a rotating cloud of gas and dust. Outer space provides virtually zero drag, so the planets, including Earth, just keep spinning. As Earth turns, the gravitational pull between it and the moon, and to a lesser degree the sun, creates ocean tides. As tides grind across the seafloor, they create friction, which gradually slows the planet's rotation. Back in the dinosaur era, a day was about 23.5 hours long; since then, tidal friction has extended it.",
+    "Studies of seismic waves show that Earth has a solid inner core and a liquid outer core, which are wrapped by a solid mantle and crust. Currents in the outer core cause the mantle to rotate faster or slower in any given year, but over centuries the changes tend to cancel out, making tidal slowing the prevailing trend.",
+    "Tidal slowing is consistent, but Earth's rotational speedup has been counteracting that trend, and the time between added leap seconds has been getting longer, from about a year in the 1970s to three or four years in the 2010s.",
+    "Calculations indicated that by 2026 the ongoing speedup would overtake the slowdown, and we would have to subtract a leap second.",
+    "But now global warming is complicating that projection. As the massive ice sheets across the North and South Poles melted at the end of the most recent ice age, the weight of that ice decreased, and the crust that had been compressed underneath it began to rebound, which it is still doing today. That has made Earth more spherical. (The planet is not a perfect sphere; it's slightly wider around the equator.) The change in shape means Earth's overall mass is distributed a little closer to its axis of rotation, speeding its movement in the same way that ice skaters spin faster when pulling in their outstretched arms.",
+    "As ice sheets warm, however, the meltwater spreads out across the global ocean, and most of the ocean is at lower latitudes, farther from the rotation axis than the ice caps are. That slows the spin (the skaters extending their arms outward). For now this effect is stronger, delaying how soon the rotational speedup will overtake the tidal slowdown. According to a recent study, this counterforce means we won't have to subtract a leap second until 2029.",
+    "Given so many vagaries, it's reasonable to ask if we should add or subtract leap seconds at all. And because tidal slowing will always be the long-term trend, we may never again need to subtract a second, so why go through the trouble one time? Few computer programs are written to allow for a negative leap second.",
+    "Reverence for the rotational day may be the only reason to keep atomic time in sync with it. If the two time stamps diverge, \"for most people, there are no real ramifications,\" says Duncan Carr Agnew, a geophysicist at the Scripps Institution of Oceanography, who wrote the 2024 Nature paper projecting a negative leap second in 2029. Rather than advocating for frequent and random adjustments of a second, Agnew favors the idea of waiting a century, then making one big adjustment because preparations could be made well ahead of time.",
+    "This idea has had support for a while. In 2022 parties to the international General Conference on Weights and Measures voted to stop making leap-second adjustments by 2035. After that, timekeepers might agree to a fix every 20 years or perhaps every 100. Whatever the choice, \"we want consistency,\" says physicist Elizabeth Donley, chief of the time and frequency division at NIST. \"Time is the most important unit in the international system of units; a lot of other standards depend on it.\"",
+    "Some large Internet providers already follow their own protocols. Rather than waiting for any leaps, Google \"smears\" its clocks by thousandths of a second once every day. Such independent efforts don't seem to cause any global discontinuities, but if more and more large entities start winging it, \"that becomes anarchy,\" Donley says.",
+    "Waiting decades for a well-planned adjustment means astronomical (rotational) time, known as UT1, will diverge more widely from the coordinated universal time (UTC) that is based on atomic clocks. But Donley doesn't think problems will arise. \"Computer networks,\" she says, \"don't care where the sun is in the sky.\""
+  ],
+  "paragraphTranslations": [
+    "一直以来，我们都在为原子钟计时加上 “ 闰秒 ”，但很快，我们可能不得不减去一秒。我们真的有必要为了这样微小的调整而大费周章吗？",
+    "很久以前，人类将地球自转一周的时间定义为一天，包括一次日出和一次日落。我们的祖先把这一天划分为 24 小时。但如果地球自转速度变慢，完成一次自转所需的时间就会比一天长。这种情况已经持续了很多年。由于我们用于互联网通信、GPS 应用和自动股票交易等的原子钟从不减速，全球的计时员会定期在时钟上添加闰秒，以保持与地球自转同步。自 1972 年以来，我们已经进行了 27 次这样的尴尬操作。",
+    "地球之所以自转，是因为我们的太阳系是由一团旋转的气体和尘土凝聚而来的。外太空提供的阻力几乎为零，所以包括地球在内的行星只能继续旋转。当地球转动时，它与月球之间的引力，以及较小程度上与太阳之间的引力，产生了海洋潮汐。潮汐作用挤压海床，产生摩擦，逐渐减缓地球的运转。在恐龙时代，一天大约是 23.5 小时；从那时起，潮汐摩擦使一天的时间变长。",
+    "地震波的研究表明，地球有一个固态内核和一个液态外核，它们被固态的地幔和地壳包围。在任何一年中，外核的水流可能导致地幔的旋转加快或减慢，但几个世纪以来，这种变化往往会相互抵消，使潮汐减缓成为主要趋势。",
+    "潮汐的减速是持续的，但地球自转的加速抵消了这一趋势，添加闰秒的时间间隔变长，从 1970 年代的大约一年到 2010 年代的三四年。",
+    "计算表明，到 2026 年，持续的加速将超过减速，我们将不得不减去一个闰秒。",
+    "但现在，全球变暖使这一预测变得复杂。在最近一次冰河时代结束时，随着横跨南北两极的巨大冰盖融化，冰的重量减少，被压缩在冰下的地壳开始反弹，直到今天仍在继续。这使得地球变得更加球形。（地球不是一个完美的球体；它在赤道周围稍微宽一些。）这种形状的变化意味着地球的总质量分布更接近其自转轴，从而加速了它的运动，就像滑冰运动员收紧手臂旋转得更快一样。",
+    "然而，随着冰盖变暖，融化的水会扩散到全球海洋中，大部分海洋位于低纬度地区，比冰盖离自转轴更远。这会减慢旋转速度，就像滑冰运动员伸展手臂时旋转变慢一样。目前，这种效应更强，延迟了旋转加速超过潮汐减速的时间。根据最近的一项研究，这种反作用力意味着直到 2029 年我们都不用减去闰秒。",
+    "考虑到如此多的变数，我们有理由问是否应该增加或减少闰秒。由于潮汐减速将是长期趋势，我们可能再也不需要减去一个闰秒，那么为什么要经历一次麻烦呢？很少有电脑程序允许负闰秒。",
+    "对自转日的尊敬可能是让原子时间与自转日保持同步的唯一原因。斯克里普斯海洋研究所的地球物理学家邓肯 · 卡尔 · 阿格纽说，如果这两个时间戳不同，“ 对大多数人来说，没有真正的影响 ”，他在 2024 年的《自然》杂志上发表论文，预测 2029 年将出现负闰秒。阿格纽并不提倡频繁而随机的一秒调整，他更倾向于等待一个世纪，然后进行一次大调整，因为准备工作可以提前做好。",
+    "这个想法已经得到了一段时间的支持。2022 年，国际度量衡大会的各方投票决定，到 2035 年停止进行闰秒调整。在那之后，计时员可能会同意每 20 年或每 100 年进行一次校准。无论选择什么，“ 我们都想要一致性，” 美国国家标准与技术研究院时间和频率部门负责人、物理学家伊丽莎白 · 唐利说。“ 时间是国际单位制中最重要的单位；很多其他标准都依赖于它。”",
+    "一些大型互联网服务提供商已经在遵循自己的协议。与其等待任何的闰秒，谷歌每天会将时间调整一次，每天调整大概千分之几秒。这种独立的做法似乎不会造成全球性的中断，但如果越来越多的大型实体开始即兴发挥，“ 那就会变成无政府状态，” 唐利说。",
+    "等待几十年进行一次精心规划的调整，意味着天文（自转）时间，即 UT1，与基于原子钟的协调世界时（UTC）之间的差距会逐渐增大。但唐利认为这不会引发问题。“ 计算机网络，” 她说，“ 并不关心太阳在天空的哪里。”"
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n\n\n______: an estimate or a statement of what figures, amounts, or events will be in the future,\nor what they were in the past, based on what is happening now\n______: ​one of a number of complicated and unexpected results that follow an action or a\ndecision\n\n\n2. 一词多义\n\n\nWhich of the following underlined words is closest in meaning to the one in the sentence\n\"Outer space provides virtually zero drag, so the planets, including Earth, just keep spinning.\n\"? ____\n\n\nA. It's a real drag having to go all the way to London for the interview.\nB. The car's rounded edges reduce drag.\nC. She took a long drag on her cigarette.\nD. He performed in drag.\n\n\n3. 根据给定中文回译英文\n\n\n这种独立的做法似乎不会造成全球性的中断，但如果越来越多的大型实体开始即兴发挥，“那就\n会变成无政府状态，”唐利说。\n\n\n_____________________________________________________________________________________\n_________________________________________________________________",
+  "answers": "1. projection; ramification\n2. B\n3. Such independent efforts don't seem to cause any global discontinuities, but if more and more\nlarge entities start winging it, \"that becomes anarchy,\" Donley says.",
+  "vocabulary": [
+    {
+      "term": "leap second (Leap Second)",
+      "text": "leap second (Leap Second) 闰秒\n○ A second which is occasionally inserted into the atomic\nscale of reckoning time in order to bring it into line with solar\ntime. It is indicated by an additional bleep in the time signal\nat the end of some years."
+    },
+    {
+      "term": "atomic clock (atomic clocks)",
+      "text": "atomic clock (atomic clocks) /əˌtɒmɪk ˈklɒk/ n. 原子钟（利\n用原子或分子运动计时，精确度极高）\n○ an extremely accurate clock that uses the movement of\natoms or molecules to measure time"
+    },
+    {
+      "term": "bother",
+      "text": "bother /ˈbɒðə(r)/ n. 麻烦；困难\n○ trouble or difficulty\n○ e.g. Call them and save yourself the bother of going round.\n给他们打个电话就免得你亲自去了。"
+    },
+    {
+      "term": "partition (partitioned)",
+      "text": "partition (partitioned) /pɑːˈtɪʃn/ v. 分割；使分裂\n○ to divide something into parts\n○ e.g. The room is partitioned into three sections. 这间屋子\n被隔为三小间。"
+    },
+    {
+      "term": "in sync",
+      "text": "in sync 同步\n○ moving or working at exactly the same time and speed as\nsomebody / something else\n○ e.g. The soundtrack is not in sync with the picture. 音画不\n同步。"
+    },
+    {
+      "term": "condense (condensed)",
+      "text": "condense (condensed) /kənˈdens/ v.（使）冷凝；（使）凝\n结\n○ When a gas or vapour condenses, or is condensed, it\nchanges into a liquid.\n○ e.g. Water vapour condenses to form clouds. 水蒸气凝结\n形成云。"
+    },
+    {
+      "term": "drag",
+      "text": "drag /dræɡ/ n.（物体在空气或液体中移动时所受到的）阻\n力，抗力\n○ Drag is the resistance to the movement that is experienced\nby something that is moving through air or through a fluid.\n○ e.g. The drag of those extra air molecules brought the\nsatellite crashing to Earth. 额外的空气分子阻力使得卫星坠\n毁到了地球上。"
+    },
+    {
+      "term": "gravitational",
+      "text": "gravitational /ˌɡrævɪˈteɪʃənl/ adj. 引力的；重力引起的\n○ connected with or caused by the force of gravity\n○ e.g. a gravitational field 引力场"
+    },
+    {
+      "term": "tide (tides)",
+      "text": "tide (tides) /taɪd/ n. 潮；潮汐；潮水\n○ a regular rise and fall in the level of the sea, caused by the\npull of the moon and sun; the flow of water that happens as\nthe sea rises and falls\n○ e.g. the ebb and flow of the tide 海潮的涨落"
+    },
+    {
+      "term": "grind",
+      "text": "grind /ˈgraɪnd/ v. 用力挤压；用力擦\n○ to rub or press (something) against a hard surface\n○ e.g. She ground (out) her cigarette on the pavement. 她在\n人行道上捻灭香烟。"
+    },
+    {
+      "term": "mantle",
+      "text": "mantle /ˈmæntl/ n. 地幔\n○ the part of the Earth around the central core"
+    },
+    {
+      "term": "crust",
+      "text": "crust /krʌst/ n. 地壳\n○ the hard outer layer of the Earth\n○ e.g. deep within the Earth's crust 在地壳深处"
+    },
+    {
+      "term": "cancel out",
+      "text": "cancel out 抵消；对消\n○ if two or more things cancel out or one cancels out the\nother, they are equally important but have an opposite effect\non a situation so that the situation does not change\n○ e.g. Recent losses have cancelled out any profits made at\nthe start of the year. 最近的亏损抵消了年初的盈利。"
+    },
+    {
+      "term": "counteract (counteracting)",
+      "text": "counteract (counteracting) /ˌkaʊntərˈækt/ v. 抵制；抵消；\n抵抗\n○ to do something to reduce or prevent the bad or harmful\neffects of something\n○ e.g. These exercises aim to counteract the effects of stress\nand tension. 这些训练动作旨在缓解压力与紧张。"
+    },
+    {
+      "term": "overtake",
+      "text": "overtake /ˌəʊvəˈteɪk/ v. 超过；赶上\n○ to go past a moving vehicle or person ahead of you because\nyou are going faster than they are\n○ e.g. He pulled out to overtake a truck. 他驶出车流，以超\n过一辆卡车。"
+    },
+    {
+      "term": "projection",
+      "text": "projection /prəˈdʒekʃn/ n. 预测；推断；设想\n○ an estimate or a statement of what figures, amounts, or\nevents will be in the future, or what they were in the past,\nbased on what is happening now\n○ e.g. to make forward / backward projections of population"
+    },
+    {
+      "term": "figures",
+      "text": "figures 推断未来／过去的人口数量"
+    },
+    {
+      "term": "compress (compressed)",
+      "text": "compress (compressed) /kəmˈpres/ v.（被）压紧，压缩\n○ to press things together or press something into a smaller\nspace; to be pressed in this way\n○ e.g. compressed air / gas 压缩空气／气体"
+    },
+    {
+      "term": "rebound",
+      "text": "rebound /rɪˈbaʊnd/ v. 弹回；反弹\n○ to bounce back after hitting something\n○ e.g. The ball rebounded from the goalpost and Podolski\nheaded it in. 球从门柱弹回，波多尔斯基头球破门。"
+    },
+    {
+      "term": "spherical",
+      "text": "spherical /ˈsferɪkl/ adj. 球形的；球状的\n○ like a sphere in shape\n○ e.g. purple and gold spherical earrings 紫色和金色的球形\n耳环"
+    },
+    {
+      "term": "outstretched",
+      "text": "outstretched /ˌaʊtˈstretʃt/ adj. 伸展的；张开的\n○ stretched or spread out as far as possible\n○ e.g. He ran towards her with arms outstretched / with\noutstretched arms. 他张开双臂朝她飞奔而去。"
+    },
+    {
+      "term": "vagaries",
+      "text": "vagaries /ˈveɪɡəriz/ n. 奇思遐想；游移不定；变幻莫测\n○ changes in somebody / something that are difficult to\npredict or control\n○ e.g. All farmers are exposed to the vagaries of the weather.\n所有农民都会受到变幻莫测的天气影响。"
+    },
+    {
+      "term": "ramification (ramifications)",
+      "text": "ramification (ramifications) /ˌræmɪfɪˈkeɪʃn/ n.（众多复杂\n而又难以预料的）结果，后果\n○ one of a number of complicated and unexpected results\nthat follow an action or a decision\n○ e.g. These changes are bound to have widespread social\nramifications. 这些变化注定会造成许多难以预料的社会后\n果。"
+    },
+    {
+      "term": "wing it (winging it)",
+      "text": "wing it (winging it) 临时应付；即兴；匆匆拼凑\n○ to do something without planning or preparing it first\n○ e.g. I didn't know I'd have to make a speech—I just had to\nwing it. 我不知道还得讲话，只好临场即兴发挥。"
+    },
+    {
+      "term": "anarchy",
+      "text": "anarchy /ˈænəki/ n. 无政府状态；混乱；无法无天\n○ a situation in a country, an organization, etc. in which there\nis no government, order or control\n○ e.g. The overthrow of the military regime was followed by\na period of anarchy. 军事统治政权被推翻以后，接着是一\n段时期的无政府状态。"
+    }
+  ],
+  "exerciseFocus": {
+    "stem": "drag",
+    "options": [
+      "drag",
+      "drag",
+      "drag",
+      "drag"
+    ]
+  },
+  "optionMeanings": [
+    "令人厌烦的事",
+    "（空气）阻力",
+    "吸一口（烟）",
+    "反串装扮"
+  ]
+}

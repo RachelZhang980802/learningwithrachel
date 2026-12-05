@@ -1,0 +1,139 @@
+{
+  "title": "Analysis of the Huawei Mate 60 Pro Reveals SMIC 7nm (N+2)",
+  "byline": "Author/publication date not stated in handout.",
+  "body": [
+    "On September 3, 2023, TechInsights received the Huawei Mate 60 Pro smartphone in its Ottawa, Canada lab. Huawei had released the device only days earlier in China. The TechInsights engineering and technical team immediately proceeded to tear down the phone. This high-end smartphone from Huawei was expected to feature a 5G application processor/SoC from HiSilicon, the Kirin 9000s.",
+    "The TechInsights team has not seen a flagship smartphone SoC (System-on-Chip) from HiSilicon in a couple of years. The previous version was analyzed in late 2020 and was determined to be manufactured by TSMC. Of note, this took place before the U.S. trade restrictions came into effect. The Kirin 9000s is particularly interesting as it implies that Huawei has advanced its semiconductor design tools—working with SMIC—to comply with U.S. sanctions.",
+    "For context, U.S. sanctions resulted in a massive drop-off of Kirin mobile chipset shipments. In 2019, Kirin shipments reached almost 250 million (including the Balong 5000, Kirin 990 and the 5nm Kirin 9000 with majority coming from the Kirin 990). In May 2020, TSMC announced it would not take any new orders from Huawei which resulted in an abrupt drop in Kirin chipset shipment units—4.4M in 2022.",
+    "SMIC's technology advances, however, are on an accelerated trajectory and appear to have addressed yield-impacting issues in its 7nm technology. The China-based foundry has been able to scale last year's 7nm (N+1) to its next generation 7nm (N+2) with a more complicated process allowing them to increase density and provide the design options for the most advanced 7nm designs. This opens the door to a fully domestic advanced SoC design and manufacturing ecosystem.",
+    "To serve the advanced smartphone semiconductor market, the Kirin 9000s processor must include embedded memory. This required TechInsights to confirm if it's the full process version of the SMIC 7nm (known as N+2).",
+    "During the teardown of the Mate 60 Pro, the team found the application processor on the main PCB which was the HiSilicon processor. Interestingly, it has the following markings:",
+    "Note the markings \"2035\" indicate that it was packaged in week 35 of 2020. This initially does not look very promising to find the SMIC 7nm N+2 variation. However, the GFCV120 marking was new to TechInsights. Despite this, our team continued the analysis and removed the die from its package.",
+    "The Kirin 9000s die measured 107 mm2, which is 2% larger than the Kirin 9000 (105mm2). From various identifying features on the die, the team concluded that the processor is manufactured by SMIC.",
+    "At this stage, the TechInsights analysts were intrigued, and determined to confirm which SMIC process node was used in this Kirin 9000s processor. Initial lab results indicated that this die is certainly more advanced than SMIC's 14nm process node but presents larger critical dimensions (CDs) than what Techinsights has observed for 5nm process.",
+    "After additional measurements of CDs on the die, including logic gate pitch, fin pitch and lower back-end-of-line (BEOL) metallization pitches, the analyst team concluded the die has 7nm features.",
+    "At this point, the TechInsights team confirmed, with high confidence, that SMIC 7nm N+2 was uncovered.",
+    "The gate pitch CDs are somewhat relaxed compared to other 7nm process nodes, but still shrunk compared to SMIC's N+1 version. This suggests the gate density is less versus other 7nm devices in the market. However, with other design-technology co-optimization (DTCO) features implemented on this die, like single diffusion break (SDB), the gate density gap is reduced.",
+    "Lower metal layers feature similar routing strategies to SMIC's N+1 version, but with smaller CDs bring this SMIC N+2 process closer to other 7nm nodes. These enhancements enabled SMIC to shrink its standard cell height (~5%) and standard cell area (~10%) compared to its N+1 implementation.",
+    "Discovering a Kirin 9000s chip using SMIC's 7nm (N+2) foundry process in the new Huawei Mate 60 Pro smartphone demonstrates the technical progress China's semiconductor industry has been able to make without EUV lithography tools.",
+    "The difficulty of this achievement also shows the resilience of the country's chip technological ability. At the same time, it is a great geopolitical challenge to the countries who have sought to restrict its access to critical manufacturing technologies. The result may likely be even greater restrictions than what exist today.",
+    "Could the Kirin 9000s, and SMIC N+2 node, revive Huawei smartphone sales and grantthem a surge in smartphone shipments? Stay tuned to TechInsights for more insights and analysis."
+  ],
+  "paragraphTranslations": [
+    "2023年9月3日，TechInsights在加拿大渥太华的实验室收到了华为Mate 60 Pro智能手机。该设备几天前才在中国发布。TechInsights的工程与技术团队立即开始对这款手机进行拆解。这款来自华为的高端智能手机预计将采用海思的5G应用处理器/系统级芯片，即Kirin 9000系列。",
+    "TechInsights团队已有几年没有看到海思的旗舰智能手机系统级芯片了。之前的版本在2020年底进行了分析，确认是由台积电制造的。值得注意的是，这发生在美国贸易限制生效之前。Kirin 9000系列尤其值得关注，因为它表明华为已经利用与中芯国际合作的先进半导体设计工具来遵守美国制裁规定。",
+    "作为背景，美国的制裁导致麒麟移动芯片组出货量大幅下降。2019年，麒麟芯片组的出货量接近2.5亿台（包括Balong 5000、麒麟990以及5nm麒麟9000，其中大部分来自麒麟990）。2020年5月，台积电宣布不接受华为的新订单，导致麒麟芯片组出货量突然下降——2022年为440万台。",
+    "不过，SMIC的技术进步速度更快，似乎已经解决了其7纳米技术中影响良率的问题。这家位于中国的代工企业能够利用更复杂的工艺将去年的7纳米（N+1）技术升级为下一代7纳米（N+2）技术，从而提升密度并提供最先进7纳米设计的设计选项。这为完全本土化的先进SoC设计与制造生态系统打开了大门。",
+    "为了满足先进智能手机半导体市场的需求，Kirin 9000系列处理器必须包含嵌入式内存。这要求TechInsights确认这是SMIC 7nm工艺的完整版本（称为N+2）。",
+    "在对 Mate 60 Pro 进行拆解时，团队在主印刷电路板上发现了应用处理器，即海思处理器。有趣的是，上面有如下标识：",
+    "注意，标记“2035”表明它是在2020年第35周封装的。乍看之下，寻找SMIC 7nm N+2版本似乎并不乐观。不过，GFCV120这一标记对TechInsights来说还是新出现的。尽管如此，我们的团队仍继续了分析工作，并从封装中取出了芯片。",
+    "Kirin 9000芯片的表面积为107平方毫米，比Kirin 9000芯片的105平方毫米大了2%。根据芯片上的各种特征，团队推断该处理器由中芯国际生产。",
+    "在这个阶段，TechInsights的分析师很感兴趣，并决心确认Kirin 9000处理器中使用了哪一种SMIC工艺节点。初步实验室测试结果显示，该芯片的工艺确实比SMIC的14纳米工艺节点更先进，但其关键尺寸也大于TechInsights在5纳米工艺下观察到的尺寸。",
+    "经过对芯片晶片进行进一步的测量，包括逻辑门间距、鳍片间距以及后端线路（BEOL）金属化间距，分析团队得出结论：该芯片晶片的特征尺寸为7纳米。",
+    "此时，TechInsights团队以高度自信的态度确认，SMIC 7nm N+2已被发现。",
+    "与其他7纳米工艺节点相比，该管的栅极密度稍显宽松，但与中芯国际的N+1版本相比则有所缩小。这表明其栅极密度低于市场其他7纳米设备。不过，由于该芯片上实现了其他设计技术协同优化（DTCO）特性，如单扩散断裂（SDB）技术，栅极密度差距便得到了缩小。",
+    "较低的金属层采用了与SMIC N+1版本类似的布线策略，但较小的CD使得SMIC N+2工艺更接近于其他7nm节点。这些改进使得SMIC能够比N+1实现方式更大幅地缩小标准单元的高度（约5%）和面积（约10%）。",
+    "新款华为 Mate 60 Pro智能手机中采用了中芯国际的7nm（N+2）晶圆制造工艺，从而发现了Kirin 9000s芯片，这证明了中国半导体行业能够在没有EUV光刻工具的情况下取得技术进步。",
+    "这一成就的难度也体现了该国芯片技术能力的韧性。同时，对于那些试图限制其获取关键制造技术的国家来说，这也是一个重大的地缘政治挑战。结果可能比当前存在的限制更为严重。",
+    "Kirin 9000系列和中芯N+2节点能否恢复华为智能手机的销量，并推动智能手机出货量实现增长？请继续关注TechInsights的更多见解与分析。"
+  ],
+  "vocabulary": [
+    {
+      "term": "release (released)",
+      "text": "release (released) /rɪˈliːs/ v. 发行，发布\n○ to make a film, recording or other product available to the\npublic\n○ e.g. They've released a new version of the original film. 他\n们发行了原版电影的新版本。",
+      "meaning": "发行，发布"
+    },
+    {
+      "term": "proceed (proceeded)",
+      "text": "proceed (proceeded) /prəˈsiːd/ v.（完成其他事后）继续做\n某事\n○ (proceed to do sth.) to do sth. next, after having done sth.\nelse first\n○ e.g. He outlined his plans and then proceeded to explain\nthem in more detail.\n○【SYN】go on",
+      "meaning": "完成其他事后）继续做 某事"
+    },
+    {
+      "term": "of note (Of note)",
+      "text": "of note (Of note) 重要的，值得被注意或记住的\n○ of importance or of great interest\n○ e.g. a scientist of note 著名的科学家\n○ e.g. The museum contains nothing of great note. 这家博物\n馆没有什么很有价值的东西。",
+      "meaning": "重要的，值得被注意或记住的"
+    },
+    {
+      "term": "drop-off",
+      "text": "drop-off /ˈdrɒp ɒf/ n.（销售或订单等的）下降\n○ a reduction or fall\n○ e.g. Sales suffered a 53 per cent drop-off. 销售额下降了\n53%。\n○ e.g. What has caused the drop-off in performance? 是什么\n导致了性能的下降？",
+      "meaning": "销售或订单等的）下降"
+    },
+    {
+      "term": "foundry",
+      "text": "foundry /ˈfaʊndri/ n. 铸造（金属或玻璃的）工厂\n○ a factory where metal or glass is melted and made into\ndifferent shapes or objects\n○ e.g. an iron foundry 铸铁厂\n○ e.g. foundry workers 铸造工人",
+      "meaning": "铸造（金属或玻璃的）工厂"
+    },
+    {
+      "term": "embed (embedded)",
+      "text": "embed (embedded) /ɪmˈbed/ v.（使）嵌入， 把 …… 插入\n○ to fix sth. in a substance or solid object\n○ e.g. The bullet embedded itself in the wall. 子弹射进了墙\n里。",
+      "meaning": "使）嵌入， 把 …… 插入"
+    },
+    {
+      "term": "variation",
+      "text": "variation /ˌveəriˈeɪʃn/ n.（某一事物）略有变化的形式\n○ a thing that is different from other things in the same\ngeneral group\n○ e.g. This soup is a spicy variation on a traditional favourite.\n这种汤是在一种受欢迎的传统汤羹中加了香料。",
+      "meaning": "某一事物）略有变化的形式"
+    },
+    {
+      "term": "die",
+      "text": "die /daɪ/ n. 金属模具，压模\n○ a block of metal with a special shape, or with a pattern cut\ninto it, that is used for shaping other pieces of metal such as\ncoins, or for making patterns on paper or leather",
+      "meaning": "金属模具，压模"
+    },
+    {
+      "term": "node",
+      "text": "node /nəʊd/ n. 茎节；（计算机网络的）网点\n○ (biology) a place on the stem of a plant from which a\nbranch or leaf grows\n○ a point at which two lines or systems meet or cross\n○ e.g. a network node 网络节点",
+      "meaning": "茎节；（计算机网络的）网点"
+    },
+    {
+      "term": "pitch",
+      "text": "pitch /pɪtʃ/ n. 体育场地，球场\n○ an area of ground specially prepared and marked for\nplaying a sports game\n○ e.g. a football pitch 足球场",
+      "meaning": "体育场地，球场"
+    },
+    {
+      "term": "fin",
+      "text": "fin /fɪn/ n.（鱼的）鳍；鳍状物，（飞机或汽车的）尾翅，\n尾翼\n○ a thin flat part that sticks out from the body of a fish, used\nfor swimming and keeping balance\n○ a thin flat part that sticks out from the body of a fish, used\nfor swimming and keeping balance\n○ e.g. tail fins 尾鳍",
+      "meaning": "鱼的）鳍；鳍状物，（飞机或汽车的）尾翅， 尾翼"
+    },
+    {
+      "term": "diffusion",
+      "text": "diffusion /dɪˈfjuːʒn/ n. 扩散\n○ (specialist) the act of slowly mixing a gas or liquid in a\nsubstance; the process in which this happens\n○ e.g. the rate of diffusion of a gas 气体的扩散速率",
+      "meaning": "扩散"
+    },
+    {
+      "term": "resilience",
+      "text": "resilience /rɪˈzɪliəns/ n. 恢复力，复原力；（橡胶等的）弹\n性\n○ the ability of people or things to recover quickly after sth.\nunpleasant, such as shock, injury, etc.\n○ e.g. He showed great courage and resilience in fighting\nback from a losing position to win the game. 他表现出了极\n大的勇气和韧性，在失利的情况下奋起反击，赢得了比赛。\n○ the ability of a substance to return to its original shape\nafter it has been bent, stretched or pressed\n○ e.g. the natural beauty and resilience of wool 羊毛的自然\n美和弹性",
+      "meaning": "恢复力，复原力；（橡胶等的）弹 性"
+    },
+    {
+      "term": "revive",
+      "text": "revive /rɪˈvaɪv/ v. 重新使用\n○ to make sth. start being used or done again\n○ e.g. The poor trade figures have revived fears of higher\ninterest rates. 糟糕的贸易数据再次引发了人们对加息的担\n忧。",
+      "meaning": "重新使用"
+    },
+    {
+      "term": "tune (tuned)",
+      "text": "tune (tuned) /tjuːn/ v.（给收音机、电视等）调谐，调频道\n○ to change the controls on a radio or television so that you\ncan receive a particular programme or channel\n○ e.g. Stay tuned for the news coming up next. 请继续关注\n接下来的新闻。",
+      "meaning": "给收音机、电视等）调谐，调频道"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词（或词组）\n______:  to do sth. next, after having done sth. else first\n______:  ​​a reduction or fall\n\n2. 一词多义\nWhich of the following underlined word is closest in meaning to the one in the sentence \"Huawei had\nreleased the device only days earlier in China.\"? ____\nA. She burst into tears, releasing all her pent-up emotions.\nB. The chemical reaction releases energy in the form of light.\nC. He was released without charge after questioning by police.\nD. There have been a lot of new products released onto the market.\n\n3. 翻译：根据给定中文回译英文\n然而，中芯国际的技术进展正处于加速状态，而且似乎是已经解决了影响其 7nm 产能的问题。\n_____________________________________________________________________________________\n_________________________________________________________________________________",
+  "answers": "1.proceed; drop-off\n2.D\n3.SMIC's technology advances, however, are on an accelerated trajectory and appear to have ad-\ndressed yield-impacting issues in its 7nm technology.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "released",
+    "options": [
+      "releasing",
+      "releases",
+      "released",
+      "released"
+    ]
+  },
+  "optionMeanings": [
+    "释放的",
+    "释放的",
+    "获释的",
+    "发布的"
+  ]
+}

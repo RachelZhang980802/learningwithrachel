@@ -1,0 +1,170 @@
+{
+  "title": "How deep is the rot in America's banking industry?",
+  "byline": "The Economist, Published Mar. 16, 2023",
+  "body": [
+    "These events raise profound questions about America's banking system. Post-financial-crisis regulations were supposed to have stuffed banks with capital, pumped up their cash buffers and limited the risks they were able to take. The Fed was meant to have the tools it needed to ensure that solvent institutions remained in business. Critically, it is a lender of last resort, able to swap cash for good collateral at a penalty rate in its \"discount window\". Acting as a lender of last resort is one of any central bank's most important functions. As Walter Bagehot, a former editor of The Economist, wrote 150 years ago in \"Lombard Street\", a central bank's job is \"to lend in a panic on every kind of current security, or every sort on which money is ordinarily and usually lent.\" That \"may not save the bank; but if it do not, nothing will save it.\"",
+    "The Fed and Treasury's interventions were the sort which would be expected in a crisis. They have fundamentally reshaped America's financial architecture. Yet at first glance the problem appeared to be poor risk management at a single bank. \"Either this was an indefensible overreaction, or there is much more rot in the American banking system than those of us on the outside of confidential supervisory information can even know,\" says Peter Conti-Brown, a financial historian at the University of Pennsylvania. So which is it?",
+    "To assess the possibilities, it is important to understand how changes in interest rates affect financial institutions. A bank's balance-sheet is the mirror image of its customers'. It owes depositors money. Loans people owe it are its assets. At the beginning of 2022, when rates were near zero, American banks held $24trn in assets. About $3.4trn of this was cash on hand to repay depositors. Some $6trn was in securities, mostly Treasuries or mortgage-backed bonds. A further $11.2trn was in loans. America's banks funded these assets with a vast deposit base, worth $19trn, of which roughly half was insured by the FDIC and half was not. To protect against losses on their assets, banks held $2trn of \"tier-one equity\", of the highest quality.",
+    "Then interest rates leapt to 4.5%. SVB's fall has drawn attention to the fact that the value of banks' portfolios has fallen as a result of the rise in rates, and that this hit has not been marked on balance-sheets. The FDIC reports that, in total, America's financial institutions have $620bn in unrealised mark-to-market losses. It is possible, as many have done, to compare these losses with the equity banks hold and to feel a sense of panic. In aggregate a 10% hit to bond portfolios would, if realised, wipe out more than a quarter of banks' equity. The financial system might have been well-capitalised a year ago, so the argument goes, but a chunk of this capitalisation has been taken out by higher rates.",
+    "The exercise becomes more alarming still when other assets are adjusted for higher rates, as Erica Jiang of the University of Southern California and co-authors have done. There is, for instance, no real economic difference between a ten-year bond with a 2% coupon and a ten-year loan with a fixed 2% interest rate. If the value of the bond has fallen by 15% so has the value of the loan. Some assets will be floating-rate loans, where the rate rises with market rates. Helpfully, the data the researchers compiled divides loans into those with fixed and floating rates. This allows the authors to analyse only fixed-rate loans. The result? Bank assets would be worth $2trn less than reported—enough to wipe out all equity in the American banking system. Although some of this risk could be hedged, doing so is expensive and banks are unlikely to have done much of it.",
+    "But as Ms Jiang and co-authors point out, there is a problem with stopping the analysis here: the value of the counterbalancing deposit base has not also been re-evaluated. And it is much, much more valuable than it was a year ago. Financial institutions typically pay nothing at all on deposits. These are also pretty sticky, as depositors park money in checking accounts for years on end. Meanwhile, thanks to rising rates, the price of a ten-year zero-coupon bond has fallen by almost 20% since early 2022. This implies the value of being able to borrow at 0% for ten years, which is what a sticky, low-cost deposit base in effect provides, is worth 20% more now than it was last year—more than enough to offset losses on bank assets.",
+    "The true risk to a bank therefore depends on both deposits and depositor behaviour. When rates go up customers may move their cash into money-market or high-yield savings accounts. This increases the cost of bank funding, although typically not by all that much. Sometimes—if a bank runs into severe difficulties—deposits can vanish overnight, as SVB discovered in ruinous fashion. Banks with big, sticky, low-cost deposits do not need to worry much about the mark-to-market value of their assets. In contrast, banks with flighty deposits very much do.",
+    "How many banks have loaded up on securities, or made lots of fixed-rate loans, and are uncomfortably exposed to flighty deposits? Insured deposits are the stickiest because they are protected if things go wrong. So Ms Jiang and co-authors looked at uninsured cash. They found that if half of such deposits were to be withdrawn, the remaining assets and equity of 190 American banks would not be enough to cover the rest of their deposits. These banks currently hold $300bn in insured deposits.",
+    "The newfound ability to swap assets at face value, under the Bank Term Funding Programme, at least makes it easier for banks to pay out depositors. But even this is only a temporary solution. For the Fed's new facility is something of a confidence trick itself. The programme will prop up struggling banks only so long as depositors think it will. Borrowing through the facility is done at market rates of around 4.5%. This means that if the interest income a bank earns on its assets is below that—and its low-cost deposits leave—the institution will simply die a slow death from quarterly net-interest income losses, rather than a quick one brought about by a bank run.",
+    "This is why Larry Fink, boss of BlackRock, a big asset-management firm, has warned of a \"slow-rolling crisis\". He expects this to involve \"more seizures and shutdowns\". That high interest rates have exposed the kind of asset-liability mismatch that felled SVB is, he reckons, a \"price we're paying for decades of easy money\". Mr Conti-Brown of UPenn points out that there are historical parallels, the most obvious being the bank casualties that mounted in the 1980s as Paul Volcker, the Fed's chairman at the time, raised rates."
+  ],
+  "paragraphTranslations": [
+    "这些事件引发了有关美国银行体系的重大疑问。金融危机后的监管规定本应让银行拥有充足资本、提高现金缓冲，并限制其可承担的风险。美联储本应具备必要工具，确保有偿付能力的金融机构继续经营。关键在于，美联储是最后贷款人，能够通过“贴现窗口”以惩罚性利率向银行提供现金，换取优质抵押品。最后贷款人是任何央行最重要的职能之一。正如《经济学人》前编辑沃尔特·白芝浩150年前在《伦巴第街》中所写，央行的职责是“在恐慌时，以各类流动证券放贷，或接受平常通常用于贷款的各种担保品”。这“未必能救下这家银行；但如果这种办法都不奏效，就没有什么能救它了”。",
+    "美联储和财政部采取的正是危机中通常会预期出现的干预措施。它们从根本上重塑了美国的金融架构。然而乍看之下，问题似乎只是某一家银行的风险管理不善。宾夕法尼亚大学金融史学家彼得·康蒂-布朗说：“要么这是不可辩护的过度反应，要么美国银行体系中的腐烂程度远超我们这些无法接触机密监管信息的局外人所能了解的范围。”究竟是哪一种？",
+    "要评估这些可能性，就必须了解利率变化如何影响金融机构。银行的资产负债表与客户的财务状况互为镜像：银行欠储户钱，借款人欠银行的贷款则是银行的资产。2022年初，利率接近零时，美国银行持有24万亿美元资产，其中约3.4万亿美元是可用于偿还储户的现金，约6万亿美元是证券，主要为美国国债或抵押贷款支持债券，另有11.2万亿美元是贷款。美国银行以规模庞大的存款作为这些资产的资金来源，存款总额达19万亿美元，其中大约一半由FDIC承保，另一半未获承保。为防范资产损失，银行持有2万亿美元质量最高的“一级核心资本”。",
+    "随后利率跃升至4.5%。SVB倒闭使人们注意到，利率上升压低了银行投资组合的价值，而这部分损失尚未反映在资产负债表上。FDIC报告称，美国金融机构合计有6200亿美元尚未实现的按市值计价损失。许多人据此把这些损失与银行持有的股权资本比较，进而感到恐慌。总体来看，如果债券组合下跌10%，一旦损失实现，银行超过四分之一的股权资本就会被抹去。按这种说法，金融体系一年前资本充足，但利率上升已经侵蚀了其中相当一部分资本。",
+    "南加州大学的江·埃丽卡及其合作者将其他资产也按较高利率重新估值后，情况就更令人担忧了。例如，票息为2%的十年期债券与利率固定为2%的十年期贷款，在经济实质上并无太大区别。如果债券价值下跌15%，贷款价值也会同样下跌。有些资产是浮动利率贷款，其利率随市场利率上升。研究人员整理的数据恰好把贷款分成固定利率和浮动利率两类，因此作者可以只分析固定利率贷款。结果呢？银行资产价值将比报告数额少2万亿美元，足以抹去整个美国银行体系的全部股权资本。尽管部分风险可以通过对冲来规避，但成本高昂，银行也不太可能进行大规模对冲。",
+    "但正如江女士及其合作者所指出的，分析到这里就停下有个问题：作为对冲的存款基础价值也没有重新评估，而它比一年前值钱得多。金融机构通常完全不向存款支付利息。存款也相当稳定，因为储户会把钱放在支票账户里，一放就是多年。与此同时，由于利率上升，十年期零息债券自2022年初以来价格已下跌近20%。这意味着，能够以0%利率借款十年——稳定、低成本的存款基础实际上就提供了这种能力——如今比去年值钱20%，足以抵消银行资产的损失。",
+    "因此，银行面临的真实风险取决于存款以及储户的行为。利率上升时，客户可能把现金转入货币市场基金或高收益储蓄账户。这会提高银行的融资成本，不过通常不会增加太多。有时银行陷入严重困境，存款可能一夜之间消失，SVB就因此遭受了毁灭性打击。拥有大量、稳定且低成本存款的银行，无须太担心资产的按市值计价价值；而存款容易流失的银行则非常需要担心。",
+    "有多少银行大量买入证券或发放了许多固定利率贷款，同时又承受着不稳定存款带来的风险？有保险的存款最稳定，因为发生问题时有保障。因此，江女士及其合作者研究了未投保存款。他们发现，如果这类存款有一半被提走，190家美国银行剩余的资产和股权资本将不足以偿付其余存款。这些银行目前持有3000亿美元的有保险存款。",
+    "根据银行定期融资计划，银行如今能够按资产面值交换资产，这至少让它们更容易向储户支付存款。但这仍只是临时解决方案。美联储的新工具本身多少也是一种“信心骗局”：只要储户相信它能支撑陷入困境的银行，该计划就能起作用。银行通过该工具借款要支付约4.5%的市场利率。这意味着，如果银行资产带来的利息收入低于这一水平，且其低成本存款流失，银行就会因每季度净利息收入亏损而慢慢走向衰亡，而不是因挤兑迅速倒闭。",
+    "这就是为什么大型资产管理公司贝莱德的负责人拉里·芬克警告会出现一场“缓慢演进的危机”。他预计危机将带来“更多银行被接管和关闭”。在他看来，高利率暴露出的资产负债错配正是SVB倒闭的原因，也是“我们为数十年来宽松货币付出的代价”。宾夕法尼亚大学的康蒂-布朗指出，历史上有相似情况，最明显的是20世纪80年代美联储主席保罗·沃尔克加息期间，银行倒闭案例不断增加。"
+  ],
+  "vocabulary": [
+    {
+      "term": "stuff (stuffed)",
+      "text": "stuff (stuffed) /stʌf/ v. 填满，装满\n○ to fill something until it is full\n○ e.g. a pillow stuffed with feathers 用羽毛填充的枕头",
+      "meaning": "填满，装满"
+    },
+    {
+      "term": "buffer (buffers)",
+      "text": "buffer (buffers) /ˈbʌfə/ n. 缓冲物，起缓冲作用的人\n○ a thing or person that reduces a shock or protects sb./sth.\nagainst difficulties\n○ e.g. Commercial insurance is a necessity of market-\noriented economic growth, which plays the role of stabilizator\nand buffer in the running of economy. 商业保是市场经济发\n展的必然要求，在经济运行过程中发挥着稳定器和缓冲\n器的作用。",
+      "meaning": "缓冲物，起缓冲作用的人"
+    },
+    {
+      "term": "be meant to do sth. (was meant to)",
+      "text": "be meant to do sth. (was meant to) 意欲，打算\n○ to intend to do something or intend that someone else\nshould do something\n○ e.g. These batteries are meant to last for a year. 这些电池\n应该能撑一年。",
+      "meaning": "意欲，打算"
+    },
+    {
+      "term": "solvent",
+      "text": "solvent /ˈsɒlvənt/ adj. 有还债（偿付）能力的\n○ having enough money to pay your debts\n○ e.g. I don't know how we managed to remain solvent. 我不\n知道我们当时是怎么维持下来没有欠债的。",
+      "meaning": "有还债（偿付）能力的"
+    },
+    {
+      "term": "critically (Critically)",
+      "text": "critically (Critically) /ˈkrɪtɪkli/ adv. 极为重要地，很大程度\n上\n○ in a way that is very important\n○ e.g. The success of the project depends critically on the\ncontinuation of this funding. 该项目的成功很大程度上依赖\n于这笔资金的继续提供。",
+      "meaning": "关键的是；至关重要地"
+    },
+    {
+      "term": "last resort",
+      "text": "last resort /rɪˈzɔːt/ n.（其他办法都失败后采用的）最后的\n办法\n○ the only choice that remains after all others have tried\n○ e.g. As a last resort, we could ask your mother. 万不得已时，\n我们可以问你妈妈。",
+      "meaning": "其他办法都失败后采用的）最后的 办法"
+    },
+    {
+      "term": "swap",
+      "text": "swap /swɒp/ v. 交换\n○ to give something to someone and get something in return\n○ e.g. He swapped his watch for a box of cigars. 他用手表换\n了一盒雪茄。",
+      "meaning": "交换"
+    },
+    {
+      "term": "collateral",
+      "text": "collateral /kəˈlætərəl/ n. 担保品，抵押品\n○ property or other goods that you promise to give someone\nif you cannot pay back the money they lend you\n○ e.g. We put up our home as collateral in order to raise the\nmoney to invest in the scheme. 我们把房子抵押出去，筹款\n投资这个方案。",
+      "meaning": "担保品，抵押品"
+    },
+    {
+      "term": "indefensible",
+      "text": "indefensible /ˌɪndɪˈfensəbəl/ adj. 不可原谅的，无法辩解的\n○ too bad to be excused or defended\n○ e.g. The law is morally indefensible and in need of reform.\n这项法令在道德上说不过去，需要改进。",
+      "meaning": "不可原谅的，无法辩解的"
+    },
+    {
+      "term": "confidential",
+      "text": "confidential /ˌkɒnfɪˈdenʃəl/ adj. 机密的，机要的\n○ spoken or written in secret and intended to be kept secret\n○ e.g. a confidential government report 一份机密的政府报\n告",
+      "meaning": "机密的，机要的"
+    },
+    {
+      "term": "equity",
+      "text": "equity /ˈekwəti/ n. 权益资本；股本\n○ the value of a company’s assets after its debts have been deducted\n○ e.g. shareholders’ equity 股东权益",
+      "meaning": "权益资本；股本"
+    },
+    {
+      "term": "portfolio (portfolios)",
+      "text": "portfolio (portfolios) /pɔːtˈfəʊliəʊ/ n.（某人或某公司持有\n的）有价证券组合，投资组合\n○ a group of stocks owned by a particular person or company\n○ e.g. an investment portfolio 投资组合",
+      "meaning": "某人或某公司持有 的）有价证券组合，投资组合"
+    },
+    {
+      "term": "in aggregate (In aggregate)",
+      "text": "in aggregate (In aggregate) 总共，作为总体\n○ added together as a total or single amount",
+      "meaning": "总共，作为总体"
+    },
+    {
+      "term": "hedge (hedged)",
+      "text": "hedge (hedged) /hedʒ/ v. 采取措施避免（尤指经济损失）\n○ to try to protect yourself against possible problems,\nespecially financial loss\n○ e.g. Smart managers will hedge against price increases. 精\n明的经营者会采取措施防范价格上涨带来的损失。",
+      "meaning": "采取措施避免（尤指经济损失）"
+    },
+    {
+      "term": "on end",
+      "text": "on end 连续地，不断地\n○ for the stated length of time, without stopping\n○ e.g. She practices the violin for hours on end. 她持续地练\n着小提琴。",
+      "meaning": "连续地，不断地"
+    },
+    {
+      "term": "ruinous",
+      "text": "ruinous /ˈruːɪnəs/ adj. 破坏性的，毁灭性的\n○ causing a lot of damage or problems\n○ e.g. ten ruinous years of war 十年战争生灵涂炭",
+      "meaning": "破坏性的，毁灭性的"
+    },
+    {
+      "term": "flighty",
+      "text": "flighty /ˈflaɪti/ adj.（女子）反复无常的，轻浮的，见异思\n迁的\n○ someone who is flighty changes their ideas and opinions\noften, and only remains interested in people or things for a\nshort time – used in a disapproving way, especially about\nwomen\n○ In banking, flighty deposits are likely to be withdrawn or moved quickly. 在银行语境中，flighty deposits指容易被提走或转走的存款。",
+      "meaning": "易流失的；不稳定的（指存款）"
+    },
+    {
+      "term": "seizure (seizures)",
+      "text": "seizure (seizures) /ˈsiːʒə/ n. 起获，没收，起获的赃物，没\n收的财产\n○ the use of legal authority to take sth. from sb.; an amount\nof sth. that is taken in this way\n○ e.g. The court ordered the seizure of his assets. 法庭下令\n没收他的财产。",
+      "meaning": "接管；查封；没收"
+    },
+    {
+      "term": "mount (mounted)",
+      "text": "mount (mounted) /maʊnt/ v. 渐渐增加，逐渐增长\n○ to increase gradually in amount or degree\n○ e.g. Tension here is mounting, as we await the final result.\n我们等待着最终结果，这里的气氛也越来越紧张。",
+      "meaning": "渐渐增加，逐渐增长"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词或词组\n______:  the only choice that remains after all others have tried\n______:  too bad to be excused or defended\n\n2. 一词多义\nWhich of the following underlined word is closest in meaning to the one in the sentence \"Post-financial-\ncrisis regulations were supposed to have stuffed banks with capital, pumped up their cash buffers and\nlimited the risks they were able to take.\"? ____\nA. Volunteers were busy stuffing envelopes.\nB. He sat at the table stuffing himself.\nC. He only offered me £10 for it, so I told him to get stuffed.\nD. They had had their pet dog stuffed.\n\n3. 翻译：根据给定中文回译英文\n这些存款同时还很稳定，储户们将钱放在支票账户里一放好几年。\n_____________________________________________________________________________________\n_________________________________________________________________________________",
+  "answers": "1. last resort; indefensible\n2.A\n3. These are also pretty sticky, as depositors park money in checking accounts for years on end.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "stuffed",
+    "options": [
+      "stuffing",
+      "stuffing",
+      "stuffed",
+      "stuffed"
+    ]
+  },
+  "optionMeanings": [
+    "把信封塞满",
+    "大吃大喝；把自己塞饱",
+    "滚开；去你的（粗鲁用语）",
+    "把动物制成标本"
+  ],
+  "kicker": "The prop-up job",
+  "figures": {
+    "2": [
+      "04-04-figure-01.png"
+    ],
+    "4": [
+      "04-04-figure-02.png"
+    ],
+    "8": [
+      "04-04-figure-03.png"
+    ]
+  },
+  "figureAlt": {
+    "2": [
+      "美国银行债券到期时间与未保险存款比例的分布图，标出硅谷银行位置。"
+    ],
+    "4": [
+      "美国银行资产负债表构成示意图，显示现金、证券、房地产贷款及其他资产与存款、权益资本的关系。"
+    ],
+    "8": [
+      "2023年3月美国多家银行股价走势折线图，显示硅谷银行与Signature Bank等银行的急跌。"
+    ]
+  }
+}

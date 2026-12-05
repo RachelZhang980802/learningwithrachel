@@ -1,0 +1,151 @@
+{
+  "title": "The Dictatorship of Data",
+  "byline": "By Kenneth Cukier and Viktor Mayer-Schönberger, MIT Technology Review, Published May 31, 2013",
+  "body": [
+    "Robert McNamara epitomizes the hyper-rational executive led astray by numbers.",
+    "Big data is poised to transform society, from how we diagnose illness to how we educate children, even making it possible for a car to drive itself. Information is emerging as a new economic input, a vital resource. Companies, governments, and even individuals will be measuring and optimizing everything possible. But there is a dark side. Big data erodes privacy. And when it is used to make predictions about what we are likely to do but haven't yet done, it threatens freedom as well. Yet big data also exacerbates a very old problem: relying on the numbers when they are far more fallible than we think. Nothing underscores the consequences of data analysis gone awry more than the story of Robert McNamara.",
+    "McNamara was a numbers guy. Appointed the U.S. secretary of defense when tensions in Vietnam rose in the early 1960s, he insisted on getting data on everything he could. Only by applying statistical rigor, he believed, could decision makers understand a complex situation and make the right choices. The world in his view was a mass of unruly information that—if delineated, denoted, demarcated, and quantified—could be tamed by human hand and fall under human will. McNamara sought Truth, and that Truth could be found in data. Among the numbers that came back to him was the \"body count.\"",
+    "McNamara developed his love of numbers as a student at Harvard Business School and then as its youngest assistant professor at age 24. He applied this rigor during the Second World War as part of an elite Pentagon team called Statistical Control, which brought data-driven decision making to one of the world's largest bureaucracies. Before this, the military was blind. Data came to the rescue. Just making armament procurement more efficient saved $3.6 billion in 1943. McNamara epitomized the hyper-rational executive who relied on numbers rather than sentiments, and who could apply his quantitative skills to any industry he turned them to. In 1960 he was named president of Ford, a position he held for only a few weeks before being tapped to join President Kennedy's cabinet as secretary of defense.",
+    "As the Vietnam conflict escalated and the United States sent more troops, it became clear that this was a war of wills, not of territory. America's strategy was to pound the Viet Cong to the negotiation table. The way to measure progress, therefore, was by the number of enemy killed. The body count was published daily in the newspapers. To the war's supporters it was proof of progress; to critics, evidence of its immorality. The body count was the data point that defined an era. In 1977, two years after the last helicopter lifted off the rooftop of the U.S. embassy in Saigon, a retired Army general, Douglas Kinnard, published a landmark survey called The War Managers that revealed the quagmire of quantification. A mere 2 percent of America's generals considered the body count a valid way to measure progress. \"A fake—totally worthless,\" wrote one general in his comments. \"Often blatant lies,\" wrote another. \"They were grossly exaggerated by many units primarily because of the incredible interest shown by people like McNamara,\" said a third.",
+    "The use, abuse, and misuse of data by the U.S. military during the Vietnam War is a troubling lesson about the limitations of information as the world hurls toward the big-data era. The underlying data can be of poor quality. It can be biased. It can be misanalyzed or used misleadingly. And even more damning, data can fail to capture what it purports to quantify. We are more susceptible than we may think to the \"dictatorship of data\"—that is, to letting the data govern us in ways that may do as much harm as good. The threat is that we will let ourselves be mindlessly bound by the output of our analyses even when we have reasonable grounds for suspecting that something is amiss. Big data will be a foundation for improving the drugs we take, the way we learn, and the actions of individuals. However, the risk is that its extraordinary powers may lure us to commit the sin of McNamara: to become so fixated on the data, and so obsessed with the power and promise it offers, that we fail to appreciate its inherent ability to mislead."
+  ],
+  "paragraphTranslations": [
+    "罗伯特·麦克纳马拉代表了那种因过度依赖数字而误入歧途的超理性高管。",
+    "大数据即将颠覆我们的社会，从疾病诊断到儿童教育，乃至实现汽车的自动驾驶。信息正迅速崛起，成为新兴的经济要素和宝贵资源。无论是企业、政府还是个人，都在尝试对一切进行测量和优化。然而，这背后也暗藏着风险。大数据正在侵蚀着我们的隐私。当它被用于预测我们尚未采取的行为时，也在威胁着我们的自由。此外，大数据还加剧了一个长期存在的问题：过度依赖数据，而这些数据远没有我们所想的那么可靠。没有什么比罗伯特 • 麦克纳马拉的故事更适合说明这一点的了。",
+    "麦克纳马拉是个数据狂。20 世纪 60 年代初，随着越南局势的日趋紧张，他被任命为美国国防部长。他热衷于搜集任何他能得到的数据。他坚信，只有通过严谨的统计分析，决策者才能真正理解复杂局面，从而作出正确决策。在他眼中，世界充斥着杂乱无章的信息，而这些信息只要经过描绘、标记、划分和量化，就能够被人类掌控，并服从于人类的意志。麦克纳马拉寻找着真相，而真相就藏在数据中。他所收集的数据，其中就包括了“敌军阵亡数字统计”。",
+    "麦克纳马拉在哈佛商学院读书时就对数字产生了热爱，24 岁时成为该校最年轻的助理教授。他在二战期间加入了五角大楼的精英团队“统计控制”，将数据驱动的决策方式引入这个庞大的官僚体系。在此之前，军方是盲目的，而数据的应用极大地改善了情况。1943 年，仅仅通过提高军备采购效率，就节省了高达 36 亿美元的开支。麦克纳马拉代表了那种依赖数字而非情感的超理性高管。而他的量化分析能力在任何行业中都游刃有余。1960 年，他被任命为福特汽车公司的总裁，仅几周后，又被提拔进入肯尼迪总统的内阁，担任国防部长。",
+    "随着越南战事逐步升级，美国不断增加兵力。人们逐渐清楚，这场战争的实质是意志的较量，而非对土地的争夺。美国的战略是通过对越共的猛烈打击，迫使他们回到谈判桌前。因此，衡量战争的进展，就是看敌军阵亡数。这一数字每天都在报纸上公布。对于战争的支持者而言，这是进展的有力证明；而在批评者看来，这是道德沦丧的铁证。阵亡数字成了定义那个时代的标志。1977 年，也就是最后一架直升机从西贡美国大使馆撤离两年后，退休将军道格拉斯·金纳德出版了一本意义重大的报告，名为《战争管理者》，披露了数据量化决策的陷阱。仅仅只有 2% 的美国将军们认为用死亡人数衡量战争成果是有意义的。一个将军评论称，“那都是虚假的，毫无价值”；另一个说道，“这是明目张胆的谎言”；“部队故意夸张数字，就是为了取悦像麦克纳马拉那样无比热衷于数字的人，”第三位将军如此评价道。",
+    "越南战争期间，美军对数据的运用、滥用及误用，警示我们在大数据时代要对信息的局限性保持警觉。底层数据可能存在质量问题，可能带有偏见，可能被错误地分析或被误导性地使用。更严重的是，数据有时并不能充分展现它本应展现的内容。我们比自己想象的更容易受到“数据独裁”的影响，即让数据主宰我们的决策，而这带来的坏处不比好处少。危险在于，即使我们有合理的理由怀疑某些问题，仍可能不自觉地被数据分析的结果所束缚。大数据可以成为推动药物生产、教育方式和个人行为改进的基础。但它具有的意料之外的力量，会让我们犯和麦克纳马拉一样的错误：过分依赖数据，沉醉于数据所赋予的权力和承诺，而忽略了其固有的误导性。"
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n\n\n_________: be a perfect example of\n_________: to mark or establish the limits of something\n\n\n2. 一词多义\n\n\nWhich of the following underlined words is closest in meaning to the one in the sentence \"In\n1960 he was named president of Ford, a position he held for only a few weeks before being\ntapped to join President Kennedy's cabinet as secretary of defense.\"? ____\n\n\nA. The movie seems to tap into a general sentimentality about animals.\nB. She tapped out the beat with her feet.\nC. He was convinced his phone was being tapped.\nD. She was tapped for police commissioner.\n\n\n3. 根据给定中文回译英文\n\n\n在他眼中，世界充斥着杂乱无章的信息，而这些信息只要经过描绘、标记、划分和量化，就能够\n被人类掌控，并服从于人类的意志。。\n_____________________________________________________________________________________\n_________________________________________________________________",
+  "answers": "1. epitomize; demarcate\n2. D\n3. The world in his view was a mass of unruly information that—if delineated, denoted, demarcat-\ned, and quantified—could be tamed by human hand and fall under human will.",
+  "vocabulary": [
+    {
+      "term": "dictatorship (Dictatorship)",
+      "text": "dictatorship (Dictatorship) /ˌdɪkˈteɪtəʃɪp/ n. 专制；独裁\n○ rule by a dictator: rule, control, or leadership by one person\nwith total power\n○ e.g. The country suffered for many years under his\ndictatorship. 这个国家在他的独裁统治下遭受了多年的痛\n苦。"
+    },
+    {
+      "term": "epitomize (epitomizes)",
+      "text": "epitomize (epitomizes) /ɪˈpɪtəmaɪz/ v. 代表，象征，体现；\n是 … 的缩影\n○ be a perfect example of\n○ e.g. The company epitomized the problems faced by\nBritish industry. 该公司是英国工业所面临的问题的缩影。"
+    },
+    {
+      "term": "poised",
+      "text": "poised /pɔɪzd/ adj. 作好一切准备的；随时准备行动的\n○ If someone is poised to do something, they are ready to\ntake action at any moment.\n○ e.g. Britain was poised to fly medical staff to the country at\nshort notice. 英国随时准备把医护人员空运到该国。"
+    },
+    {
+      "term": "erode (erodes)",
+      "text": "erode (erodes) /ɪˈrəʊd/ v. 逐渐毁坏；削弱；损害\n○ to gradually destroy sth. or make it weaker over a period of\ntime; to be destroyed or made weaker in this way\n○ e.g. Her confidence has been slowly eroded by repeated\nfailures. 她的自信心因屡屡失败慢慢消磨掉了。"
+    },
+    {
+      "term": "exacerbate (exacerbates)",
+      "text": "exacerbate (exacerbates) /ɪɡˈzæsəbeɪt/ v. 使恶化；使加剧；\n使加重\n○ to make sth. worse, especially a disease or problem\n○ e.g. The symptoms may be exacerbated by certain drugs.\n这些症状可能会因为某些药物而加重。"
+    },
+    {
+      "term": "fallible",
+      "text": "fallible /ˈfæləbl/ adj. 会犯错误的\n○ able to make mistakes or be wrong\n○ e.g. Memory is selective and fallible. 记忆有选择性而且\n会出错。"
+    },
+    {
+      "term": "underscore (underscores)",
+      "text": "underscore (underscores) /ˌʌndəˈskɔː(r)/ v. 突出显示；强\n调\n○ If something such as an action or an event underscores\nanother, it draws attention to the other thing and emphasizes\nits importance.\n○ e.g. The Labour Department figures underscore the shaky\nstate of the economic recovery. 劳工部的数字突出显示了经\n济复苏的不稳定。"
+    },
+    {
+      "term": "go awry (gone awry)",
+      "text": "go awry (gone awry) 出岔子，出错\n○ If something goes awry, it does not happen in the way that\nwas planned.\n○ e.g. My carefully laid plans had already gone awry. 我精\n心制订的计划已经出了岔子。"
+    },
+    {
+      "term": "rigor",
+      "text": "rigor /ˈrɪɡə(r)/ n. 严格；严密；缜密\n○ If something is done with rigor, it is done in a strict,\nthorough way.\n○ e.g. The new current affairs series promises to address\nchallenging issues with freshness and rigor. 新的时事系列节\n目承诺以全新的视角和严谨的态度谈论有挑战性的问题。"
+    },
+    {
+      "term": "unruly",
+      "text": "unruly /ʌnˈruːli/ adj. 难以控制（或管理）的 ；难以驾驭\n的\n○ difficult to control or manage\n○ e.g. an unruly class 难管教的班级"
+    },
+    {
+      "term": "delineate (delineated)",
+      "text": "delineate (delineated) /dɪˈlɪnieɪt/ v.（详细地）描述，描画，\n解释\n○ to describe, draw or explain sth. in detail\n○ e.g. Our objectives need to be precisely delineated. 我们的\n目标需详细解释清楚。"
+    },
+    {
+      "term": "denote (denoted)",
+      "text": "denote (denoted) /dɪˈnəʊt/ v. 标示；标志；象征\n○ to show, mark, or be a sign of (something)\n○ e.g. The symbol * next to a name denotes [=indicates] a\ncontest finalist. 名字旁边带 * 标记的表明是进入了决赛的\n选手。"
+    },
+    {
+      "term": "demarcate (demarcated)",
+      "text": "demarcate (demarcated) /ˈdiːmɑːkeɪt/ v. 标出 … 的界线；\n给 … 划界\n○ to mark or establish the limits of something\n○ e.g. Plots of land have been demarcated by barbed wire. 一\n块块土地都用带刺的铁丝网圈了起来。"
+    },
+    {
+      "term": "bureaucracy (bureaucracies)",
+      "text": "bureaucracy (bureaucracies) /bjʊəˈrɒkrəsi/ n. 官僚体制；\n实行官僚体制的国家\n○ a system of government in which there are a large number\nof state officials who are not elected; a country with such a\nsystem\n○ e.g. living in a modern bureaucracy 生活在一个现代官僚\n体制中"
+    },
+    {
+      "term": "rescue",
+      "text": "rescue /ˈreskjuː/ n. 救援；营救；抢救；获救\n○ the act of saving somebody / something from a dangerous\nor difficult situation; the fact of being saved\n○ e.g. A wealthy benefactor came to their rescue with a\ngenerous donation. 一位富有的赞助人慷慨解囊挽救了他\n们。"
+    },
+    {
+      "term": "armament",
+      "text": "armament /ˈɑːməmənt/ n. 军备，军事装备\n○ military weapons and equipment\n○ e.g. National armaments could be kept to a minimum. 国\n家军备可保持在最低限度。"
+    },
+    {
+      "term": "tap (tapped)",
+      "text": "tap (tapped) /tæp/ v. 委任；指定（某人做某事）\n○ to choose somebody to do a particular job\n○ e.g. Richards has been tapped to replace the retiring\nchairperson. 理查兹获得委任接替行将退任的主席。"
+    },
+    {
+      "term": "Viet Cong",
+      "text": "Viet Cong 越共；共产党领导的南越游击队，南越民族解\n放阵线的部队\n○ in the Vietnam War the Communist-led guerrilla force and\nrevolutionary army of South Vietnam; the armed forces of the\nNational Liberation Front of South Vietnam"
+    },
+    {
+      "term": "immorality",
+      "text": "immorality /ˌɪməˈrælɪtɪ/ n. 不道德\n○ the quality, character, or state of being immoral\n○ e.g. the immorality of war 战争的邪恶"
+    },
+    {
+      "term": "Saigon",
+      "text": "Saigon /saɪˈgɒn/ n. 西贡（越南南部沿海港口城市；为 19\n世纪法国在越南建立的殖民地的首都，在 1954 年的分裂\n中成为南越的首都，官方名称胡志明市［1975 年起］）\n○ a city and port on the south coast of Vietnam. It was the\ncapital of the French colony established in Vietnam in the\n19th century, becoming capital of South Vietnam in the\npartition of 1954. Official name (since 1975) HO CHI MINH\nCITY."
+    },
+    {
+      "term": "quagmire",
+      "text": "quagmire /ˈkwæɡmaɪə(r)/ n. 困境；险境\n○ a difficult or dangerous situation\n○ e.g. The Balkan situation became a political and military\nquagmire. 巴尔干半岛局势成了政治和军事上的一大难\n题。"
+    },
+    {
+      "term": "blatant",
+      "text": "blatant /ˈbleɪtnt/ adj. 明目张胆的；公然的\n○ done in an obvious and open way without caring if people\nare shocked\n○ e.g. a blatant attempt to buy votes 公然的贿选企图"
+    },
+    {
+      "term": "grossly",
+      "text": "grossly /ˈɡrəʊsli/ adv. 极度地；极其；非常\n○ extremely\n○ e.g. grossly overweight / unfair / inadequate 极胖；极不\n公平；极不充分"
+    },
+    {
+      "term": "hurl (hurls)",
+      "text": "hurl (hurls) /hɜːl/ v. 猛扔；猛投；猛摔\n○ to throw sth. / sb. violently in a particular direction\n○ e.g. He hurled a brick through the window. 他往窗户里扔\n了块砖。"
+    },
+    {
+      "term": "damning",
+      "text": "damning /ˈdæmɪŋ/ adj. 谴责的；诅咒的；可以定罪的\n○ critical of sb. / sth.; suggesting that sb. is guilty\n○ e.g. damning criticism / evidence 谴责性的批评；足以定\n罪的证据"
+    },
+    {
+      "term": "purport (purports)",
+      "text": "purport (purports) /pəˈpɔːt/ v. 自称；标榜\n○ to claim to be sth. or to have done sth., when this may not\nbe true\n○ e.g. The book does not purport to be a complete history of\nthe period. 本书无意标榜为那个时期的全史。"
+    },
+    {
+      "term": "amiss",
+      "text": "amiss /əˈmɪs/ adj. 不对；不正常\n○ wrong; not as it should be\n○ e.g. She sensed something was amiss and called the police.\n她觉得有点不对头，就叫了警察。"
+    },
+    {
+      "term": "fixated",
+      "text": "fixated /fɪkˈseɪtɪd/ adj.（对 …）异常依恋，固恋\n○ always thinking and talking about sb. / sth. in a way that is\nnot normal\n○ e.g. But by then the administration wasn't paying attention,\nfor top officials were fixated on Kuwait. 但在那之前，当局\n并没有特别注意，因为高层官员们都一心扑在科威特上。"
+    }
+  ],
+  "exerciseFocus": {
+    "stem": "tapped",
+    "options": [
+      "tap",
+      "tapped",
+      "tapped",
+      "tapped"
+    ]
+  },
+  "optionMeanings": [
+    "利用、调动（情感）",
+    "敲出（节拍）",
+    "窃听",
+    "被选中/任命"
+  ]
+}

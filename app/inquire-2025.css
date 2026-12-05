@@ -1,0 +1,102 @@
+.inquire-page.is-more-page.inquire25-page[data-archive-year="2025"] {
+  background-image: url("/inquire-2025/wallpaper.webp");
+  background-color: #f3d9dc;
+  background-size: cover;
+  background-position: center 42%;
+}
+.inquire25-page .inquire-more-periods,
+.inquire25-page .inquire-publication.is-reading-detail {
+  background: linear-gradient(125deg, #fffdfaf0, #fae3e9e8);
+  border-color: #fff9f8;
+}
+.inquire25-page .inquire-more-periods button span,
+.inquire25-page .inquire-more-periods button strong { color: #77465a; }
+.inquire25-page .inquire-more-periods li.is-current button::before { background: #a94970; border-color: #a94970; }
+.inquire25-page .inquire-more-navigation .inquire-more-back,
+.inquire25-page .inquire-more-period-link { background: #fff8f9ed; border-color: #d4a3b5; color: #723149; }
+.inquire25-page .inquire-more-period-link[aria-current] { background: #8b3556; color: #fff; border-color: #8b3556; }
+.inquire25-native { white-space: pre-wrap; overflow-wrap: anywhere; font: 1rem/1.7 Georgia, serif; }
+@media (max-width: 720px) {
+  .inquire-page.is-more-page.inquire25-page[data-archive-year="2025"] { background-image: url("/inquire-2025/wallpaper-portrait.webp"); background-attachment: scroll; }
+}
+
+/* Keep the archive’s pink accents distinct from the neutral reading surface. */
+.inquire25-page .inquire-more-periods {
+  background: linear-gradient(160deg, #fff9f5a8, #f5d8e29e);
+  backdrop-filter: blur(3px);
+  align-self: start;
+  box-shadow: 0 12px 32px #4c2b3820;
+}
+.inquire25-page .inquire-more-periods ol::before { background: #bd8ba1; }
+.inquire25-page .inquire-more-periods button::before { border-color: #aa7089; background: #fffaf7; }
+.inquire25-page .inquire-more-periods button span {
+  color: #50333e;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+.inquire25-page .inquire-more-topic {
+  min-height: 126px;
+  border: 1px solid #fffc;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fffaf3b3, #f8dce69c);
+  -webkit-backdrop-filter: blur(10px) saturate(115%);
+  backdrop-filter: blur(10px) saturate(115%);
+  padding: 17px 36px 17px 19px;
+  box-shadow: inset 0 1px 0 #fff9, 0 4px 14px #4f26311c;
+}
+.inquire25-page .inquire-more-topic time { color: #77465a; }
+.inquire25-page .inquire-more-topic em { color: #664d56; }
+.inquire25-page .inquire-more-topic:hover,
+.inquire25-page .inquire-more-topic:focus-visible {
+  background: linear-gradient(135deg, #fffaf3c7, #f8dce6b3);
+  border-color: #c48ca4;
+}
+.inquire25-page .inquire-more-topic:focus-visible,
+.inquire25-page .inquire-more-period-link:focus-visible {
+  outline: 2px solid #8b3556;
+  outline-offset: 3px;
+}
+.inquire25-page .inquire-publication.is-reading-detail {
+  background: linear-gradient(145deg, #fffdf7fa, #fff7f3f7 75%, #faeaf0f5);
+}
+.inquire25-page .inquire-publication.is-reading-detail .eyebrow,
+.inquire25-page .inquire-publication.is-reading-detail .inquire-more-back {
+  color: #843753;
+}
+.inquire25-page .inquire-publication-body .supplementary-translation > p { white-space: pre-line; }
+@media (max-width: 650px) {
+  .inquire25-page .inquire-more-topic { min-height: 0; }
+  .inquire25-page .inquire-more-navigation .inquire-more-period-links { gap: 7px; }
+}
+
+.inquire25-page .inquire25-option-meaning { color: #a3273e; }
+@media (min-width: 651px) {
+  .inquire25-page .inquire-workspace.is-more-publication:has(> .inquire-more-periods) {
+    grid-template-columns: clamp(155px, 22vw, 240px) minmax(0, 1fr);
+  }
+}
+
+.inquire-archive-figure { display: inline-block; max-width: 100%; height: auto; margin: 0 8px 18px 0; }
+.inquire-archive-translation-credit { color: #664d56; font-size: 0.875rem; line-height: 1.7; margin: 0 0 24px; }
+.inquire-archive-extra-vocabulary {
+  margin: 2rem 0;
+  padding-top: 1rem;
+  border-top: 1px solid color-mix(in srgb, currentColor 22%, transparent);
+}
+
+.inquire-archive-extra-vocabulary h2 {
+  margin: 0 0 0.75rem;
+  font-size: 0.9rem;
+}
+
+.inquire-archive-extra-vocabulary details {
+  margin: 0.5rem 0;
+}
+
+.inquire-archive-extra-vocabulary summary {
+  cursor: pointer;
+}
+
+.inquire-archive-extra-vocabulary details p {
+  white-space: pre-line;
+}

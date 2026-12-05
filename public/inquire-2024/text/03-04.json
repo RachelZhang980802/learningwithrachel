@@ -1,0 +1,77 @@
+{
+  "title": "How Jensen Huang's Nvidia Is Powering the A.I. Revolution",
+  "byline": "By Stephen Witt, The New Yorker, Published November 27, 2023",
+  "body": [
+    "The company's C.E.O. bet it all on a new kind of chip. Now that Nvidia is one of the biggest companies in the world, what will he do next?",
+    "The revelation that ChatGPT, the astonishing artificial-intelligence chatbot, had been trained on an Nvidia supercomputer spurred one of the largest single-day gains in stock-market history. When the Nasdaq opened on May 25, 2023, Nvidia's value increased by about two hundred billion dollars. A few months earlier, Jensen Huang, Nvidia's C.E.O., had informed investors that Nvidia had sold similar supercomputers to fifty of America's hundred largest companies. By the close of trading, Nvidia was the sixth most valuable corporation on earth, worth more than Walmart and ExxonMobil combined. \"There's a war going on out there in A.I., and Nvidia is the only arms dealer,\" one Wall Street analyst said.",
+    "Huang is a patient monopolist. He drafted the paperwork for Nvidia with two other people at a Denny's restaurant in San Jose, California, in 1993, and has run it ever since. At sixty, he is sarcastic and self-deprecating, with a Teddy-bear face and wispy gray hair. Nvidia's main product is its graphics-processing unit, a circuit board with a powerful microchip at its core. In the beginning, Nvidia sold these",
+    "G.P.U.s to video gamers, but in 2006 Huang began marketing them to the supercomputing community as well. Then, in 2013, on the basis of promising research from the academic computer-science community, Huang bet Nvidia's future on artificial intelligence. A.I. had disappointed investors for decades, and Bryan Catanzaro, Nvidia's lead deep-learning researcher at the time, had doubts. \"I didn't want him to fall into the same trap that the A.I. industry has had in the past,\" Catanzaro told me. \"But, ten years plus down the road, he was right.\"",
+    "Huang was born in Taiwan in 1963, but when he was nine he and his older brother were sent as unaccompanied minors to the U.S. They landed in Tacoma, Washington, to live with an uncle, before being sent to the Oneida Baptist Institute, in Kentucky, which Huang's uncle believed was a prestigious boarding school. In fact, it was a religious reform academy. Huang was placed with a seventeen-year-old roommate. On their first night together, the older boy lifted his shirt to show Huang the numerous places where he'd been stabbed in fights. \"Every student smoked, and I think I was the only boy at the school without a pocketknife,\" Huang told me. His roommate was illiterate; in exchange for teaching him to read, Huang said, \"he taught me how to bench-press. I ended up doing a hundred pushups every night before bed.\"",
+    "After a couple of years, Huang's parents secured entry to the United States, settling in Oregon, and the brothers reunited with them. Huang excelled in high school, and was a nationally ranked table-tennis player. He belonged to the school's math, computer, and science clubs, skipped two grades, and graduated when he was sixteen. \"I did not have a girlfriend,\" he said. Huang attended Oregon State University, where he majored in electrical engineering. His lab partner in his introductory classes was Lori Mills, an earnest, nerdy undergraduate with curly brown hair. Every weekend, Huang would call Mills and pester her to do homework with him. \"I tried to impress her—not with my looks, of course, but with my strong capability to complete homework,\" he said. Mills accepted, and, after six months of homework, Huang worked up the courage to ask her out on a date.",
+    "She accepted that offer, too.",
+    "Following graduation, Huang and Mills found work in Silicon Valley as microchip designers. (\"She actually made more than me,\" Huang said.) The two got married, and within a few years Mills had left the workforce to bring up their children. By then, Huang was running his own division, and attending graduate school at Stanford by night. He founded Nvidia in 1993, with Chris Malachowsky and Curtis Priem, two veteran microchip designers.",
+    "Huang liked video games and thought that there was a market for better graphics chips. In 1996, he laid off more than half the hundred people working at Nvidia, then bet the company's remaining funds on a production run of untested microchips that he wasn't sure would work. When the product, known as RIVA 128, hit stores, Nvidia had enough money to meet only one month of payroll. But the gamble paid off, and Nvidia sold a million RIVAs in four months. Huang encouraged his employees to continue shipping products with a sense of desperation, and for years to come he opened staff presentations with the words \"Our company is thirty days from going out of business.\" The phrase remains the unofficial corporate motto."
+  ],
+  "paragraphTranslations": [
+    "该公司的 CEO 把所有的赌注都押在了一种新型芯片上。现在英伟达是世界上最大的公司之一，他下一步会做什么 ?",
+    "ChatGPT 这款令人惊叹的人工智能聊天机器人 , 是由英伟达的超级计算机训练出来的。这一消息一经披露，便引发了股市历史上最大的单日涨幅。2023 年 5 月 25 日，纳斯达克开盘时，英伟达的市值增长了约两千亿美元。几个月前，英伟达的 CEO 黄仁勋告知投资者，英伟达已经向美国百强公司中的 50 家出售了类似的超级计算机。截至收盘，英伟达成为了全球市值第六大的公司，超过了沃尔玛和埃克森美孚的市值总和。一位华尔街分析师表示：“ 人工智能领域正在进行一场战争，而英伟达是唯一的军火商。”",
+    "黄仁勋是一位有耐心的垄断者。1993 年，他和另外两个人在加州圣何塞的一家丹尼餐厅里起草了成立英伟达的文件，并一直经营至今。现年 60 岁的他喜欢幽默自嘲，拥有像泰迪熊式的面孔和稀疏的灰色头发。英伟达的主要产品是图形处理单元（GPU），它是一块具有强大微芯片的电路板。",
+    "最初，英伟达把这些 GPU 卖给了视频游戏玩家；2006 年，黄仁勋开始向超级计算界推销这些产品。在 2013 年，基于计算机科学界前景广阔的研究，黄仁勋把英伟达的未来寄托在了人工智能上。数十年来，人工智能一直令投资者失望，当时英伟达的首席深度学习研究员布赖恩 · 卡坦扎罗也有疑虑。“ 我不希望他再陷入人工智能行业过去的陷阱，” 卡坦扎罗告诉我。“ 但是，十多年过去了，他是对的。”",
+    "黄仁勋 1963 年出生于台湾，九岁时，他和哥哥作为无人陪伴的未成年人被送往美国。他们在华盛顿州塔科马与一位叔叔生活在一起，之后被送往肯塔基州的奥奈达浸信会学院，黄仁勋的叔叔认为这是一所声名显赫的寄宿学校。实际上，这是一所宗教感化所。黄仁勋被安排和一个 17 岁的室友住在一起。在他们相处的第一个晚上，这个大男孩掀开自己的衣服，向黄仁勋展示了他在打架中被刺伤的多处地方。黄仁勋告诉我：“ 每个学生都抽烟，我想我是学校里唯一没有折刀的男生。” 他的室友是个文盲；黄说，作为教他识字的交换条件，“ 他教我卧推。最后，我每天晚上睡觉前都要做一百个俯卧撑。”",
+    "几年后，黄仁勋的父母获准进入美国，定居在俄勒冈，兄弟俩与他们团聚。黄仁勋在高中时成绩优异，是全国排名靠前的乒乓球运动员。他加入了学校的数学、计算机和科学俱乐部，跳了两级，16 岁就毕业了。“ 我那个时候没有女朋友，” 他说。黄仁勋毕业于俄勒冈州立大学，主修电气工程。他在入门课上的实验搭档是洛里 · 米尔斯，一个认真、有着一股书呆子气的本科生，还有一头棕色卷发。每个周末，黄仁勋都会打电话给米尔斯，缠着她一起做作业。他说：“ 我试图给她留下好印象 —— 当然不是用我的长相，而是用我完成作业的能力。” 米尔斯接受了，六个月后，黄仁勋鼓起勇气邀请她出去约会。",
+    "她也接受了。",
+    "毕业后，黄仁勋和米尔斯在硅谷找到了芯片设计师的工作。（“ 实际上她赚的比我多，” 黄仁勋说。) 两人结了婚，没过几年，米尔斯便退出职场，专心照顾孩子。那时，黄仁勋已经开始管理自己的部门，晚上还在斯坦福大学读研究生。1993 年，他与两位资深芯片设计师克里斯 • 马拉考斯基和柯蒂斯 • 普里姆共同创立了英伟达。",
+    "黄仁勋喜欢电子游戏，并认为市场需要更好的图形芯片。1996 年，他解雇了英伟达的 50 多名员工，然后把公司剩余的资金押在了未经测试的微芯片生产上，他不确定是否能成功。当这款名为 RIVA 128 的产品上市时，英伟达的资金只够支付一个月的工资。然而，这次赌博成功了，英伟达在四个月内卖出了一百万个 RIVA。黄仁勋鼓励他的员工带着绝望的情绪继续出货，在接下来的几年里，他在员工大会上的开场白都是 \" 我们公司还有三十天就要倒闭了 \"。这句话至今仍是公司的非正式座右铭。"
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n\n\n_________: done in a way that makes your own achievements or abilities seem unimportant\n_________: a person who is under the age at which you legally become an adult and are responsible\nfor your actions\n\n\n2. 一词多义\n\n\nWhich of the following underlined words is closest in meaning to the one in the sentence \"The two\ngot married, and within a few years Mills had left the workforce to bring up their children.\"? ____\n\n\nA. Click with the right mouse button to bring up a new menu.\nB. He was brought up by his aunt.\nC. He was just starting to argue when her scream brought him up short.\nD. He was brought up on a charge of drunken driving.\n\n\n3. 根据给定中文回译英文\n\n\n黄仁勋鼓励他的员工带着绝望的情绪继续出货，在接下来的几年里，他在员工大会上的开场白都\n是 \" 我们公司还有三十天就要倒闭了 \"。这句话至今仍是公司的非正式座右铭。\n\n\n_____________________________________________________________________________________\n_________________________________________________________________",
+  "answers": "1.self-deprecating; minor\n2. B\n3. Huang encouraged his employees to continue shipping products with a sense of desperation, and\nfor years to come he opened staff presentations with the words \"Our company is thirty days from\ngoing out of business.\" The phrase remains the unofficial corporate motto.",
+  "vocabulary": [
+    {
+      "term": "spur (spurred)",
+      "text": "spur (spurred) /spɜː(r)/ v. 促进，加速，刺激（某事发生）\n○ to make sth. happen faster or sooner\n○ e.g. The agreement is essential to spurring economic\ngrowth around the world. 这项协议对于促进世界经济的增\n长是至关重要的。"
+    },
+    {
+      "term": "monopolist",
+      "text": "monopolist /məˈnɒpəlɪst/ n. 垄断者；专卖者；专营者\n○ a person or company that has a monopoly\n○ e.g. Monopolists used Union Pacific to strangle commerce.\n垄断者利用联合太平洋扼杀商业。"
+    },
+    {
+      "term": "self-deprecating",
+      "text": "self-deprecating /ˌself ˈdeprəkeɪtɪŋ/ adj. 自我贬低的；自谦\n的\n○ done in a way that makes your own achievements or\nabilities seem unimportant\n○ e.g. He gave a self-deprecating shrug. 他自谦地耸耸肩。"
+    },
+    {
+      "term": "wispy",
+      "text": "wispy /ˈwɪspi/ adj. 一绺绺的；一缕缕的；成束的；纤细的\n○ consisting of small, thin pieces; not thick\n○ e.g. wispy hair / clouds 一缕缕头发 / 云彩"
+    },
+    {
+      "term": "minor (minors)",
+      "text": "minor (minors) /ˈmaɪnə(r)/ n. 未成年人\n○ a person who is under the age at which you legally become\nan adult and are responsible for your actions\n○ e.g. It is an offence to serve alcohol to minors. 向未成年人\n提供含酒精的饮料是违法的。"
+    },
+    {
+      "term": "earnest",
+      "text": "earnest /ˈɜːnɪst/ adj. 非常认真的；诚实的；真诚的\n○ very serious and sincere\n○ e.g. an earnest young man 非常认真的年轻人"
+    },
+    {
+      "term": "veteran",
+      "text": "veteran /ˈvetərən/ n. 经验丰富的人；老手\n○ a person who has a lot of experience in a particular area or\nactivity\n○ e.g. the veteran American actor, Clint Eastwood 美国资深\n演员克林特 · 伊斯特伍德\nlay off (laid off)（因工作不多而）解雇\n○ to stop employing somebody because there is not enough\nwork for them to do\n○ e.g. 200 workers at the factory have been laid off. 工厂里\n已有 200 个工人下岗。"
+    },
+    {
+      "term": "motto",
+      "text": "motto /ˈmɒtəʊ/ n. 座右铭；格言；箴言\n○ a short sentence or phrase that expresses the aims and\nbeliefs of a person, a group, an institution, etc. and is used as\na rule of behaviour\n○ e.g. The school's motto is: 'Duty, Honour, Country'. 这所\n学校的校训是：“ 责任、荣誉、国家 ”。"
+    }
+  ],
+  "exerciseFocus": {
+    "stem": "bring up",
+    "options": [
+      "bring up",
+      "brought up",
+      "brought him up",
+      "brought up"
+    ]
+  },
+  "optionMeanings": [
+    "调出、打开（菜单）",
+    "由……抚养长大",
+    "使突然停下/愣住",
+    "因……受到指控"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "title": "The 2023 Nobel Prize in Physics",
+  "byline": "By The Nobel Prizes, Published Oct. 3, 2023",
+  "body": [
+    "The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2023 jointly to Pierre Agostini, Ferenc Krausz, and Anne L'Huillier \"for experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter.\"",
+    "When Werner Heisenberg formulated the new quantum mechanics in 1925, his main argument was that the old quantum mechanics forced physicists to use quantities that were, in principle, unobservable, such as the position and period of revolution of the electron in the hydrogen atom. Heisenberg argued that a new theory should be based on \"observables\", such as the frequencies of quantum transitions.",
+    "Heisenberg's intuitive paper of 1925 is one the most important in physics from the 20th century, but what he could not anticipate was that what was once \"in principle\" unobservable is now becoming accessible in laboratory experiments. We may not yet be able to observe, in the strict sense, the position and revolution of an electron around a nucleus, but today, we can \"see\" the dynamics of electrons in atoms, molecules, and matter in the condensed phase in laboratory experiments.",
+    "How is this possible? Simple arguments based on a comparison of the intrinsic atomic unit of time, about 24 attoseconds (as), and the timescale of a single-cycle optical pulse, about one femtosecond (fs), would suggest that it would never be possible to probe electron dynamics in real time. In fact, for quite some time, the shortest pulse produced by laser laboratories was about 6 fs. The experimental development of short optical pulses has been intimately related to technical developments in laser technology, such as mode locking and light-pulse duration measurements.",
+    "This made it possible to probe how atoms move in a molecule, and, in particular, the possibility to study the elusive transition states in chemical reactions, studies for which Ahmed Zewail was awarded the Nobel Prize in Chemistry in 1999.",
+    "All developments in the possibility of measuring the briefest time intervals since around the year 1600 (about one second) were based on the advancement in technology. But breaking the 1-fs barrier required a paradigm shift based on fundamental physics.",
+    "During the 1980s, several research groups produced and studied highly charged atomic ions or atoms with no or only a few electrons. Researchers relied on different approaches, such as the use of advanced ion sources and high-power lasers. They demonstrated how multiphoton ionization processes could produce multiply charged ions.",
+    "A natural question to ask was \"at what wavelengths are photons produced in these multiphoton ionization processes?\" Multiply charged ions are quite easy to detect; spectrally resolved photons are more difficult.",
+    "The first experiment using infrared photons [1064 nanometer (nm) from a powerful laser] was performed in a research centre in Paris-Saclay in France and gave very surprising results. Many high-order harmonics were produced when rare gases were exposed to infrared photons of intensity 1013 W/cm2, corresponding to coherent radiation emissions at frequencies that were multiples of the laser frequency.",
+    "In a paper published in 1991, Anne L'Huillier, Kenneth Schafer and Kenneth Kulander presented results from a numerical solution of the time-dependent Schrödinger equation (TDSE), and they provided a clear understanding of the HHG process.",
+    "The road map towards the generation of attosecond pulses had been outlined and the theoretical steps had been experimentally verified. The next requirement was to develop a metrology to measure the duration of attosecond pulses and the use of suitable laser systems. One important step was taken by Agostini and co-workers in 1994, where they investigated the principle of frequency modulation in a two-colour photon field.",
+    "The path to isolated attosecond pulses required technical developments that Krausz explored with his research group in Vienna in collaboration with Mauro Nisoli's group in Milan.",
+    "Everything was now set for producing attosecond pulses."
+  ],
+  "paragraphTranslations": [
+    "瑞典皇家科学院决定将2023年诺贝尔物理学奖联合授予皮埃尔·阿戈斯蒂尼、费伦茨·克劳斯和安妮·吕伊耶尔，以表彰他们“利用阿特秒光脉冲研究物质中电子动力学实验方法”。",
+    "当维尔纳·海森堡在1925年提出新的量子力学理论时，他的主要论点在于，旧的量子力学迫使物理学家使用那些原则上无法观测的量，例如氢原子中电子的位置和旋转周期。海森堡认为，新的理论应基于“可观测量”，例如量子跃迁的频率。",
+    "海森堡在1925年撰写的直觉性论文是20世纪物理学中最重要的著作之一。但他没有预料到的是，曾经“原则上”无法观测的现象，如今在实验室实验中变得可观测了。严格意义上来说，我们可能还无法观测到电子围绕原子核的位置和运动，但如今，我们可以在实验室实验中“看到”原子、分子和凝聚态物质中电子的动力学行为。",
+    "这怎么可能呢？基于对固有原子时间单位约24阿秒与单周期光脉冲的时间尺度约1飞秒进行比较的简单分析表明，根本不可能实时探测电子的动力学行为。实际上，很长一段时间里，激光实验室产生的最短脉冲约为6飞秒。短光脉冲的实验发展与激光技术中的技术进步密切相关，例如模式锁定和光脉冲持续时间的测量。",
+    "这使得研究原子在分子中的运动成为可能，尤其是能够研究在化学反应中难以捉摸的过渡态，而阿赫迈德·泽瓦伊因此于1999年获得了诺贝尔化学奖。",
+    "自约1600年以来，用于测量最短时间间隔（约一秒）的所有技术发展都依赖于技术的进步。但要突破1飞秒的障碍，则需要基于基础物理学的范式转变。",
+    "在20世纪80年代，多个研究小组制备并研究了带高电荷的原子离子或仅含少量电子的原子。研究人员采用了不同的方法，如使用先进的离子源和高功率激光。他们证明了多光子电离过程如何产生带多重电荷的离子。",
+    "一个自然的问题是：“这些多光子电离过程中，光子是在什么波长下产生的？”带电荷的离子很容易被检测到；而光谱分辨的光子则更为困难。",
+    "首个使用红外光子（来自强激光的1064纳米）的实验在法国巴黎-萨克拉的研究中心进行，得到了非常令人惊讶的结果。当稀有气体暴露于强度为1013瓦/平方厘米的红外光子下时，会产生许多高阶谐波，这对应于频率为激光频率整数倍的相干辐射发射。",
+    "在1991年发表的一篇论文中，安妮·吕伊耶、肯尼斯·沙弗和肯尼斯·库兰德展示了时间依赖的薛定谔方程数值解的结果，并清晰揭示了HHG过程。",
+    "关于产生阿秒脉冲的路线图已经明确，理论步骤也通过实验得到了验证。下一个需求是开发用于测量阿秒脉冲持续时间的计量方法，以及使用合适的激光系统。1994年，Agostini及其同事采取了一个重要步骤，他们研究了双色光子场中频率调制的原理。",
+    "实现孤立的阿特秒脉冲的途径需要技术突破，Krausz与他在维也纳的研究小组，以及米兰的Mauro Nisoli小组合作进行了相关研究。",
+    "虎课外刊精读丨 2023 年 第 192 期讲师丨一零"
+  ],
+  "vocabulary": [
+    {
+      "term": "attosecond",
+      "text": "attosecond /æ'təʊsekənd/ n. 阿秒\n○ An attosecond is a unit of time in the International System\nof Units (SI) equal to 1×10−18 of a second (one quintillionth\nof a second).",
+      "meaning": "阿秒"
+    },
+    {
+      "term": "pulse (pulses)",
+      "text": "pulse (pulses) /pʌls/ n. 脉冲\n○ a single short increase in the amount of light, sound or\nelectricity produced by a machine, etc.\n○ e.g. pulse waves 脉冲波",
+      "meaning": "脉冲"
+    },
+    {
+      "term": "electron",
+      "text": "electron /ɪˈlektrɒn/ n. 电子\n○ a very small piece of matter (= a substance) with a negative\nelectric charge, found in all atoms",
+      "meaning": "电子"
+    },
+    {
+      "term": "formulate (formulated)",
+      "text": "formulate (formulated) /ˈfɔːmjuleɪt/ v. 制订，规划，构想，\n准备\n○ to create or prepare sth. carefully, giving particular\nattention to the details\n○ e.g. to formulate a policy / theory / plan / proposal 制订政\n策；创立理论；构想计划；准备建议",
+      "meaning": "制订，规划，构想， 准备"
+    },
+    {
+      "term": "quantum mechanics",
+      "text": "quantum mechanics 量子力学\n○ the branch of mechanics that deals with movement and\nforce in pieces of matter smaller than atoms",
+      "meaning": "量子力学"
+    },
+    {
+      "term": "quantity (quantities)",
+      "text": "quantity (quantities) /ˈkwɒntəti/ n. 数量\n○ a value or component that may be expressed in numbers",
+      "meaning": "数量"
+    },
+    {
+      "term": "hydrogen",
+      "text": "hydrogen /ˈhaɪdrədʒən/ n. 氢，氢气\n○ a chemical element. Hydrogen is a gas that is the lightest\nof all the elements. It combines with oxygen to form water.",
+      "meaning": "氢，氢气"
+    },
+    {
+      "term": "nucleus",
+      "text": "nucleus /ˈnjuːkliəs/ n. 核，原子核\n○ the part of an atom that contains most of its mass and that\ncarries a positive electric charge",
+      "meaning": "核，原子核"
+    },
+    {
+      "term": "molecule (molecules)",
+      "text": "molecule (molecules) /ˈmɒlɪkjuːl/ n. 分子\n○ the smallest unit, consisting of a group of atoms, into\nwhich a substance can be divided without a change in its\nchemical nature\n○ e.g. A molecule of water consists of two atoms of hydrogen\nand one atom of oxygen. 水分子由两个氢原子和一个氧原\n子构成。",
+      "meaning": "分子"
+    },
+    {
+      "term": "femtosecond",
+      "text": "femtosecond /ˈfemtə(ʊ)sekənd/ n. 飞秒\n○ one quadrillionth of a second",
+      "meaning": "飞秒"
+    },
+    {
+      "term": "elusive",
+      "text": "elusive /iˈluːsɪv/ adj. 难找的，难以解释的，难以达到的\n○ difficult to find, define, or achieve\n○ e.g. Eric, as elusive as ever, was nowhere to be found. 埃\n里克总是这样神出鬼没，哪儿也找不着。",
+      "meaning": "难找的，难以解释的，难以达到的"
+    },
+    {
+      "term": "paradigm shift",
+      "text": "paradigm shift 范式转移（指行事或思维方式的重大变化）\n○ a great and important change in the way sth. is done or\nthought about\n○ e.g. This discovery will bring about a paradigm shift in our\nunderstanding of evolution. 这一发现将使我们对进化的理\n解发生范式转移。\n防断更加微信ｃｏｃ２３５４",
+      "meaning": "范式转移（指行事或思维方式的重大变化）"
+    },
+    {
+      "term": "wavelength (wavelengths)",
+      "text": "wavelength (wavelengths) /ˈweɪvleŋθ/ n. 波长\n○ the distance between two similar points on a wave of\nenergy, such as light or sound\n○ e.g. Sunlight consists of different wavelengths of radiation.\n阳光由波长不同的射线组成。",
+      "meaning": "波长"
+    },
+    {
+      "term": "photon (photons)",
+      "text": "photon (photons) /ˈfəʊtɒn/ n. 光子，光量子\n○ a unit of electromagnetic energy",
+      "meaning": "光子，光量子"
+    },
+    {
+      "term": "infrared",
+      "text": "infrared /ˌɪnfrəˈred/ adj. 红外线的，使用红外线的\n○ having or using electromagnetic waves which are longer\nthan those of red light in the spectrum, and which cannot be\nseen\n○ e.g. infrared radiation 红外辐射",
+      "meaning": "红外线的，使用红外线的"
+    },
+    {
+      "term": "harmonic (harmonics)",
+      "text": "harmonic (harmonics) /hɑːˈmɒnɪk/ n. 谐波\n○ a component frequency of an oscillation or wave",
+      "meaning": "谐波"
+    },
+    {
+      "term": "metrology",
+      "text": "metrology /məˈtrɒlədʒi/ n. 度量衡学，计量学\n○ the scientific study of measurement",
+      "meaning": "度量衡学，计量学"
+    },
+    {
+      "term": "modulation",
+      "text": "modulation /ˌmɒdjəˈleɪʃn/ n. 调制（声波或无线电波频率），\n调谐\n○ the act of changing the rate at which a sound wave or radio\nsignal vibrates (= the frequency) so that it is clearer",
+      "meaning": "调制（声波或无线电波频率）， 调谐"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词或词组\n______:  to create or prepare sth. carefully, giving particular attention to the details\n______:  a great and important change in the way sth. is done or thought about\n\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \" One important\nstep was taken by Agostini and co-workers in 1994, where they investigated the principle of frequency\nmodulation in a two-colour photon field.\"? ___\nA. Her vocal modulation was most impressive.\nB. The harmony and modulations of JS Bach are a testament to his unparalleled skill and artistry in\ncomposing intricate and emotionally resonant music.\nC. This effect indicates long-lasting modulation of neural activity.\nD. Radio transmission employs deliberate modulation of a complex audio signal.\n\n3. 翻译：根据给定中文回译英文\n瑞典皇家科学院宣布，将 2023 年诺贝尔物理学奖授予授予皮埃尔·阿戈斯蒂尼、费伦茨·克劳斯和\n安妮·吕利耶，以表彰“为研究物质中的电子动力学而产生阿秒光脉冲的实验方法”。\n_____________________________________________________________________________________\n_______________________________________________________________",
+  "answers": "1.formulate; paradigm shift\n2.D\n3.The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in\nPhysics 2023 jointly to Pierre Agostini, Ferenc Krausz, and Anne L'Huillier \"for\nexperimental methods that generate attosecond pulses of light for the study of electron dynamics in\nmatter.\"",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "modulation",
+    "options": [
+      "modulation",
+      "modulations",
+      "modulation",
+      "modulation"
+    ]
+  },
+  "optionMeanings": [
+    "音调调整",
+    "多种调式",
+    "调节",
+    "调节"
+  ]
+}

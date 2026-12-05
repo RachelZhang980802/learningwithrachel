@@ -1,0 +1,246 @@
+{
+  "title": "A look inside the factory around which the modern world turns",
+  "byline": "The Economist",
+  "body": [
+    "But Apple (the second most valuable on average over the past six months, at $1trn), Alibaba (seventh, $458bn), Visa (9th, $380bn), Disney (21st, $249bn) and many of the others would be nowhere without the Taiwan Semiconductor Manufacturing Company (26th, $228bn).",
+    "Unlike most of those other megacorps, TSMC does not sell products or services to the public, but its fabrication plants—or \"fabs\"—provide many of the high-performance chips which make those products and services possible. Phones, online marketplaces, smart cards, streaming video and much more all depend on them. With up to 90% of the market for the third-party manufacture of advanced chips, TSMC dominates the production of the infrastructure on which the modern world relies by manipulating matter with a precision no other company can match.",
+    "That unique capability makes TSMC important in a way that goes far beyond the commercial. Vital to the advanced industries of both the United States and China, its unmatched capabilities in the realm of the nanoscule have implications at the highest levels of geopolitics.",
+    "Semiconductors are mazes of circuitry consisting of components such as transistors carved into silicon. The exponential increase in computer capabilities known as Moore's law (named after Gordon Moore, one of the founders of Intel, a chipmaker) is possible because making a chip better and cheaper requires little more than making those components smaller. But creating extraordinary shrinking circuits requires an extraordinarily increasing physical infrastructure.",
+    "Not just fab: the fabbest",
+    "Next year TSMC's Fab 18, that half-finished sixth building currently being worked on at all hours in the corner of the campus outside Tainan, will start making chips for Apple's new iPhone. These chips will cram more than 170m transistors onto each square millimetre of silicon, creating structures with features as small as five-billionths of a metre, or five nanometres (5nm). That is 1,000 times smaller than a red blood cell, 100 times shorter than the wavelength of visible light, well under a tenth the size of a virus like HIV.",
+    "More or less the only things of consequence smaller than 5nm are individual molecules—and some of them are not all that much smaller. Biotechnology companies make such molecules all the time, to be sure, but they start from the bottom up, borrowing nature's machinery to build their wares atom by atom. Semiconductor manufacture works from the top down, cutting things away. Needing to do so at a just-more-than-molecular level of detail is what makes Fab 18 the most expensive factory ever built, with a capital outlay of some $17bn. The state of the art Tesla factory in Shanghai cost just a fifth of that amount.",
+    "The fab's raw material is the most common element in the Earth's crust: silicon. Quartz sand is refined into molten silicon with a purity of 99.999999999%. Then it is drawn into cylinders about two metres long and 30cm across before being sliced into circular wafers. Perhaps that doesn't sound too hard. But because any imperfections would mess up the circuitry that the silicon must bear, the whole block has to be one continuous latticework of atoms, a single crystal. It is the equivalent in silicon of what, in carbon, would be a diamond taller than a man.",
+    "Once you have your silicon, you need to know what to do with it. The ability to design multi-billion-transistor circuits is the product of software development almost as impressive as Fab 18's hardware. The circuitry is not as complex as, say, a human mind; but it is far more complex than any human mind could fathom. Chip-design teams with centuries of experience in their art minutely specify the operations their circuitry needs to undertake; suites of programs break it all down into a stream of logical statements and back up into a physical design. Further programs take the design and precisely simulate its workings, looking for flaws and new possibilities.",
+    "And then you need the machinery with which to impose the digital expression of that final design—the core—onto the silicon of the wafer. Fab 18 does this with light, as the industry has for decades. But to get that light it requires bus-sized machines built by a Dutch company called ASML.",
+    "In each machine a microscopic fleck of molten tin is dropped in front of a laser beam powerful enough to cut metal 50m times a second. The atoms of tin are instantaneously heated to 1mºC, which smashes their outer electrons from their nuclei. Interactions between the newly free electrons and the atomic nuclei pump out what is called \"extreme ultraviolet\" light with wavelengths of just 13.5nm."
+  ],
+  "paragraphTranslations": [
+    "但是，如果没有台湾积体电路制造公司（台积电，市值2280亿美元，排名第26），苹果（过去六个月平均市值1万亿美元，排名第二）、阿里巴巴（4580亿美元，排名第七）、维萨（3800亿美元，排名第九）、迪士尼（2490亿美元，排名第21）以及其他许多公司，都不会有今天的地位。",
+    "与其他多数巨型企业不同，台积电不向公众出售产品或服务，但它的晶圆制造厂——简称“fabs”——提供了许多高性能芯片，让那些产品和服务成为可能。手机、在线交易平台、智能卡、流媒体视频等，都依赖这些芯片。台积电占据先进芯片第三方制造市场高达90%的份额，以其他公司无法企及的精度操控物质，主导着现代世界赖以运转的基础设施的生产。",
+    "这种独一无二的能力，让台积电的重要性远远超越商业领域。它对美国和中国的先进产业都至关重要，其在极微小尺度领域无可匹敌的能力，影响着最高层面的地缘政治。",
+    "半导体就像电路迷宫，由刻蚀在硅上的晶体管等元件组成。计算能力呈指数级增长的现象被称为摩尔定律，得名于芯片制造商英特尔的创始人之一戈登·摩尔。之所以能实现这种增长，是因为要让芯片性能更好、成本更低，基本上只须把这些元件做得更小。但要制造不断惊人缩小的电路，就需要规模惊人扩大的实体基础设施。",
+    "不只是晶圆厂，更是顶尖的晶圆厂",
+    "明年，台积电18厂将开始为苹果的新iPhone生产芯片。那就是台南郊外园区一角、目前正昼夜施工、尚未建成的第六栋厂房。这些芯片会在每平方毫米硅上塞进超过1.7亿个晶体管，形成特征尺寸小至十亿分之五米，即5纳米（5nm）的结构。这一尺度只有红细胞大小的千分之一、可见光波长的百分之一，远不到HIV等病毒大小的十分之一。",
+    "比5纳米更小、又值得一提的东西，基本上只剩单个分子，而其中有些也小不了多少。生物技术公司当然一直在制造这样的分子，但它们采用自下而上的方式，借助自然界的机制逐个原子地构建产品。半导体制造则是自上而下，把不需要的部分切除。正是因为必须在仅略大于分子的尺度上操作，18厂才成为有史以来造价最高的工厂，资本支出约170亿美元。上海最先进的特斯拉工厂，其造价也只有这个数目的五分之一。",
+    "这座晶圆厂的原料，是地壳中最常见的元素：硅。石英砂被提炼成纯度99.999999999%的熔融硅，再被拉成约两米长、直径30厘米的圆柱体，随后切成圆形晶圆。也许这听起来并不太难。然而，任何缺陷都会破坏硅上要承载的电路，因此整块硅必须是连续的原子晶格，也就是单晶。如果换成碳，这相当于一颗比人还高的钻石。",
+    "有了硅，还得知道怎样使用它。能够设计包含数十亿个晶体管的电路，靠的是软件开发；其成就几乎与18厂的硬件同样惊人。这些电路不及人脑复杂，却远超任何一个人脑所能理解的程度。芯片设计团队的经验加起来长达数百年，他们极其细致地规定电路需要执行的操作；成套程序把这些要求分解为逻辑语句流，再重新组合为实体设计。其他程序则精确模拟设计的运作，寻找缺陷和新的可能性。",
+    "接着，还需要设备，把最终设计的数字表达——核心——转移到晶圆的硅上。18厂依靠光来完成这一步，整个行业几十年来都是如此。但为了获得所需的光，它需要荷兰阿斯麦公司制造的、公交车大小的机器。",
+    "在每台机器中，微小的熔融锡滴会以每秒5000万次的频率落到一束功率足以切割金属的激光前。锡原子瞬间被加热到100万摄氏度，使其外层电子脱离原子核。新释放的电子与原子核相互作用，发出波长仅13.5纳米、被称为“极紫外光”的光。"
+  ],
+  "vocabulary": [
+    {
+      "term": "fabrication",
+      "text": "fabrication /ˌfæbrɪˈkeɪʃn/ n. 制造，生产\n○ (= manufacture) the process of making or producing something",
+      "meaning": "制造，生产",
+      "forms": [
+        "fabrication"
+      ]
+    },
+    {
+      "term": "fab",
+      "text": "fab /fæb/ adj.〈非正式〉绝妙的 , 极好的 n.（微型）芯片生产厂；（微芯片生\n产厂的）（芯片）生产工序 v. 制造 , 生产（微型芯片）\n○ (informal) fabulous; wonderful\n○ (Electronics) a microchip fabrication plant; a particular fabrication process in\nsuch a plant\n○ to produce (a microchip)",
+      "meaning": "非正式〉绝妙的 , 极好的 n.（微型）芯片生产厂；（微芯片生 产厂的）（芯片）生产工序 v. 制造 , 生产（微型芯片）",
+      "forms": [
+        "fab",
+        "fabs",
+        "Fab"
+      ]
+    },
+    {
+      "term": "high-performance",
+      "text": "high-performance adj. 高速的；高性能的；功能复杂的\n○ [only before noun] that can go very fast or do complicated things\n○ e.g. a high-performance car/computer, etc. 高性能的汽车、计算机等",
+      "meaning": "高速的；高性能的；功能复杂的",
+      "forms": [
+        "high-performance"
+      ]
+    },
+    {
+      "term": "marketplace",
+      "text": "marketplace /ˈmɑːkɪtpleɪs/ n.（网上）市场；交易平台；市场竞争\n○ the marketplace [sing.] the activity of competing with other companies to buy\nand sell goods, services, etc.\n○ e.g. the education marketplace 教育市场",
+      "meaning": "网上交易平台",
+      "forms": [
+        "marketplace",
+        "marketplaces"
+      ]
+    },
+    {
+      "term": "manipulate",
+      "text": "manipulate /məˈnɪpjuleɪt/ v. 操纵；操作；巧妙地处理；篡改\n○ to make someone think and behave exactly as you want them to, by skilfully\ndeceiving or influencing them\n○ e.g. He was one of those men who manipulated people. 他是喜欢操纵别人的\n人。\n○ to work skilfully with information, systems etc. to achieve the result that you\nwant\n○ e.g. The images can be manipulated and stored on disk. 这些图片可以处理以\n后进行存储进盘。\n○ to move and press bones or muscles to remove pain in them\n○ to use skill in moving or handling something\n○ e.g. The workmen manipulated some knobs and levers. 这个女人操作着一些旋\n钮和杠杆。",
+      "meaning": "操纵；操作；巧妙地处理；篡改",
+      "forms": [
+        "manipulate",
+        "manipulating"
+      ]
+    },
+    {
+      "term": "precision",
+      "text": "precision /prɪˈsɪʒn/ n. 精确；准确；细致\n○ SYN: accuracy\n○ the quality of being exact, accurate and careful\n○ e.g. done with mathematical precision 以数学般的精确完成的\n○ e.g. He chose his words with precision. 他用词确切。\n○ e.g. precision instruments/tools 精密仪器╱工具",
+      "meaning": "精确；准确；细致",
+      "forms": [
+        "precision"
+      ]
+    },
+    {
+      "term": "vital",
+      "text": "vital /ˈvaɪtl/ adj. 必不可少的；对 … 极重要的\n○ (for/to sth) necessary or essential in order for sth to succeed or exist\n○ e.g. the vitamins that are vital for health 保持健康必不可少的维生素\n○ e.g. Good financial accounts are vital to the success of any enterprise. 妥善的财\n务账目对任何公司的成功都是极其重要的。",
+      "meaning": "必不可少的；对 … 极重要的",
+      "forms": [
+        "vital",
+        "Vital"
+      ]
+    },
+    {
+      "term": "unmatched",
+      "text": "unmatched /ˌʌnˈmætʃt/ adj. 无可比拟的，无与伦比的\n○ (by sb/sth) better than any other\n○ e.g. a woman of unmatched beauty 美貌绝伦的女子\n○ e.g. He had a talent unmatched by any other politician of this century. 他的才华\n是本世纪其他政坛人物所望尘莫及的。",
+      "meaning": "无可比拟的，无与伦比的",
+      "forms": [
+        "unmatched"
+      ]
+    },
+    {
+      "term": "realm",
+      "text": "realm /relm/ n. 领域，范围\n○ a general area of knoeledge, activity or thought\n○ realm of ... …… 的领域\n○ e.g. an idea that belongs in the realm of science fiction 属于科幻领域的想法\n○ a possible future effect or result of an action, event, decision etc.\n○ e.g. This election has profound implications for the future of U.S. democracy. 这\n次选举对美国民主的未来发展由深远的影响。",
+      "meaning": "领域，范围",
+      "forms": [
+        "realm"
+      ]
+    },
+    {
+      "term": "geopolitics",
+      "text": "geopolitics /ˌdʒiːəʊˈpɒlətɪks/ n. 地理政治学，地缘政治学\n○ ideas and activities relating to the way that a country's position, population etc.\naffect its political development and its relationship with other countries, or the\nstudy of this\n○ geopolitical /ˌdʒiːəʊpəˈlɪtɪkl/ adj\n○ geostrategic /ˈdʒiostræˈtidʒɪk/ adj. 地缘政治学的\n○ e.g. Pakistan became a country of paramount geostrategic importance to the\nUnited States. 巴基斯坦对于美国而言已经成为地理战略位置极为重要的国家。",
+      "meaning": "地理政治学，地缘政治学",
+      "forms": [
+        "geopolitics"
+      ]
+    },
+    {
+      "term": "implication",
+      "text": "implication /ˌɪmplɪˈkeɪʃn/ n. 影响；可能的后果\n○ a possible future effect or result of an action, event, decision etc.\n○ e.g. This election has profound implications for the future of U.S. democracy. 这次选举对美国民主的未来发展有深远影响。",
+      "meaning": "影响；可能的后果",
+      "forms": [
+        "implication",
+        "implications"
+      ]
+    },
+    {
+      "term": "maze",
+      "text": "maze /meɪz/ n. 迷宫；一大堆复杂难懂的规则；纷繁复杂的细节\n○ a complex system of passages or paths between walls or hedges and is\ndesigned to confuse people who try to find their way through it, often as a form of\namusement\n○ e.g. the maze of narrow streets 迷宫似的狭窄街道\n○ e.g. I was led through a maze of corridors. 我被人领着穿过迷宫似的走廊。\n○ a large number of rules, instructions etc. which are complicated and difficult to\nunderstand\n○ maze of rules/regulations etc.\n○ e.g. a maze of new laws 一大堆纷繁复杂的新法规",
+      "meaning": "迷宫；一大堆复杂难懂的规则；纷繁复杂的细节",
+      "forms": [
+        "maze",
+        "mazes"
+      ]
+    },
+    {
+      "term": "circuitry",
+      "text": "circuitry /ˈsɜːkɪtri/ n. 电路系统；电路；电路装置\n○ a system of electrical circuits or the equipment that forms this",
+      "meaning": "电路系统；电路；电路装置",
+      "forms": [
+        "circuitry"
+      ]
+    },
+    {
+      "term": "transistor",
+      "text": "transistor /trænˈzɪstə(r)/ n. 晶体管\n○ a small piece of electronic equipment in radios, televisions etc. that controls the\nflow of electricity",
+      "meaning": "晶体管",
+      "forms": [
+        "transistor",
+        "transistors"
+      ]
+    },
+    {
+      "term": "carve",
+      "text": "carve /keɪv/ v. 雕刻；刻蚀；切削\n○ carve sth into sth 将某物雕刻成某物\n○ sth carved into sth 某物被雕刻成某物\n○ e.g. a statue carved from a single block of marble 一个由一块大理石雕刻而成\n的雕像",
+      "meaning": "刻蚀；刻入",
+      "forms": [
+        "carve",
+        "carved"
+      ]
+    },
+    {
+      "term": "exponential",
+      "text": "exponential /ˌekspəˈnenʃl/ adj. 快速增长的；指数的，含有指数的\n○ growing or increasing very rapidly\n○ e.g. The policy tried to check the exponential growth of public expenditure. 该\n政策试图检查公共支出的快速增长。\n○ using a small number or letter slightly above and to the right of a number or\nletter that shows how many times a quantity is to be multiplied by itself",
+      "meaning": "快速增长的；指数的，含有指数的",
+      "forms": [
+        "exponential"
+      ]
+    },
+    {
+      "term": "cram",
+      "text": "cram /kræm/ v. 填满，塞满\n○ to force something into a small space\n○ e.g. A lot of information has been crammed into this book. 这本书的信息量很\n大。",
+      "meaning": "填满，塞满",
+      "forms": [
+        "cram"
+      ]
+    },
+    {
+      "term": "consequence",
+      "text": "consequence /ˈkɒnsɪkwəns/ n. 结果；重要性；有重要影响的事物\n○ of consequence 重要的；有影响的\n○ something that happens as a result of a particular action or set of conditions\n○ e.g. Our findings have far-reaching consequences for researchers. 我们的发现对\n研究来说具有深远的影响。",
+      "meaning": "重要的；值得关注的（of consequence）",
+      "forms": [
+        "consequence"
+      ]
+    },
+    {
+      "term": "outlay",
+      "text": "outlay /ˈaʊtleɪ/ n. 支出，开支，费用；经费\n○ the amount of money that you have to spend in order to start a new business,\nactivity etc.\n○ e.g. House buyers usually have a large initial outlay on carpets and furniture. 购\n房者通常会在地毯和家具上放一大笔启动预算。\n○ e.g. The \"latticework\" style design of the cabinets matches the shape of the\nbookshelves in the house. 橱柜的 “ 格子 ” 风格设计和住宅的书架形状相匹配。",
+      "meaning": "支出，开支，费用；经费",
+      "forms": [
+        "outlay"
+      ]
+    },
+    {
+      "term": "latticework",
+      "text": "latticework /ˈlætɪswerk/ n. 格子结构；格状排列\n○ an arrangement of crossed strips or lines forming a pattern or structure\n○ e.g. a latticework of atoms 原子晶格",
+      "meaning": "格状结构；原子晶格",
+      "forms": [
+        "latticework"
+      ]
+    },
+    {
+      "term": "fathom",
+      "text": "fathom /ˈfæðəm/ v. 彻底了解；测量 …… 的深度\n○ e.g. Mark couldn't fathom why she resented him so much. 马克不知道为什么\n她会对他这么生气。",
+      "meaning": "理解；弄懂（此处指人脑无法理解）",
+      "forms": [
+        "fathom"
+      ]
+    },
+    {
+      "term": "fleck",
+      "text": "fleck /flek/ n. 斑点；微粒，小片\n○ a small mark or spot\n○ e.g. And every fleck of russet showing clear. 每个红褐色的斑点都很清楚。",
+      "meaning": "斑点；微粒，小片",
+      "forms": [
+        "fleck"
+      ]
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______: ideas and activities relating to the way that a country's position, population etc. affect its political\ndevelopment and its relationship with other countries, or the study of this\n______: relating to the combination of geopolitical and strategic factors characterizing a particular\ngeographic region\n2. 一词多义\nWhat is the closest meaning of the word “implication“ in the sentence “Its unmatched capabilities in the\nrealm of the nanoscule have implications at the highest levels of geopolitics” in the article. ____\nA. He smiled, but the implication was that he didn't believe me.\nB. The development of the site will have implications for the surrounding countryside.\nC. He resigned after his implication in a sex scandal.\n3. 翻译：根据给定中文回译英文\n也许听起来并不难。但是因为任何缺陷都会弄乱硅必须承受的电路，所以整个块必须是一个连续\n的原子晶格，即单晶。这相当于：如果用碳构成这样的晶体，它会是一颗比人还高的钻石。\n_____________________________________________________________________________________\n_______________________________________________________",
+  "answers": "1. geopolitics; geostrategic\n2. B\n3. Perhaps that doesn't sound too hard. But because any imperfections would mess up the circuitry\nthat the silicon must bear, the whole block has to be one continuous latticework of atoms, a single\ncrystal. It is the equivalent in silicon of what, in carbon, would be a diamond taller than a man.",
+  "provenance": {
+    "source": "20200103_A look inside the factory_2.pdf",
+    "archiveDate": "2020-01-03",
+    "extraction": "原稿文字层",
+    "semanticReview": "正文与译文逐段人工核对",
+    "translation": "本地原稿参考译文与离线补译；逐篇精校覆盖见本地核验记录。"
+  },
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocusByQuestion": {},
+  "optionMeaningsByQuestion": {},
+  "exerciseFocus": {
+    "stem": "implications",
+    "options": [
+      "implication",
+      "implications",
+      "implication"
+    ]
+  },
+  "optionMeanings": [
+    "暗示，言外之意",
+    "影响，后果",
+    "牵涉，卷入"
+  ]
+}

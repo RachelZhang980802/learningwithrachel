@@ -1,0 +1,147 @@
+{
+  "title": "'Hybrid' Quantum Networking Demonstrated for First Time",
+  "byline": "Scientific American · Author/publication date not stated in handout.",
+  "body": [
+    "By exploiting the wave-and-particle-like nature of light, a new technique offers the best of both worlds In a world's first, researchers in France and the U.S. have performed a pioneering experiment demonstrating \"hybrid\" quantum networking. The approach, which unites two distinct methods of encoding information in particles of light called photons, could eventually allow for more capable and robust communications and computing.",
+    "Similar to how classical electronics can represent information as digital or analog signals, quantum systems can encode information as either discrete variables (DVs) in particles or continuous variables (CVs) in waves. Researchers have historically used one approach or the other—but not both—in any given system.",
+    "\"DV and CV encoding have distinct advantages and drawbacks,\" says Hugues de Riedmatten of the Institute of Photonic Sciences in Barcelona, who was not a part of the research. CV systems encode information in the varying intensity, or phasing, of light waves. They tend to be more efficient than DV approaches but are also more delicate, exhibiting stronger sensitivity to signal losses. Systems using DVs, which transmit information by the counting of photons, are harder to pair with conventional information technologies than CV techniques. They are also less error-prone and more fault-tolerant, however. Combining the two, de Riedmatten says, could offer \"the best of both worlds.\"",
+    "Spooky Systems",
+    "In quantum networks, information is created, stored and transferred based on the tenets of quantum mechanics. Doing so theoretically allows for levels of security and computational power that surpass anything possible with classical systems.",
+    "For instance, classical bits encode information in values of either 0 or 1. Quantum networks can instead use quantum bits, or qubits, which exploit quantum effects to embody 0 and 1 at the same time. To distribute data, such networks also often rely on another effect called quantum entanglement. Famously described by Albert Einstein as \"spooky action at a distance,\" entanglement is generated between particles, such as photons, after they interact closely. Einstein and others considered it \"spooky\" because, against all intuition, even after being separated over arbitrarily long distances, entangled particles continue to influence each other's behavior. Any change in the state of one of the particles triggers a simultaneous change in the state of the other. Computer scientists long ago realized this effect could enable ultrasecure telecommunications, in which any attempt at eavesdropping would disrupt the entanglement, making the surveillance transparently obvious.",
+    "Systems leveraging these quantum effects can take many forms, but they generally follow either a DV or CV architecture. Now scientists at the Kastler Brossel Laboratory in Paris and the U.S. National Institute of Standards and Technology have successfully united both techniques by establishing and distributing entanglement between DV-and CV-encoded states of light within a single quantum network.",
+    "Using a complicated assembly of optical components, the team successfully produced photons in two highly entangled states. One of them arose from splitting a single photon between two different paths. The other—a so-called hybrid-entangled state—emerged from entangling a DV optical qubit with a CV qubit, which was held in a superposition of two different phases of light. \"By using a special procedure called Bell-state measurement between these two separately entangled states, the entanglement was transferred or 'teleported' to the two systems, [which] never interacted with each other,\" says Julien Laurat, a professor at Sorbonne University in Paris and senior author of the study. This transference allowed the conversion of the qubits' quantum information from one encoding method to the other, paving the way for incorporating both DV and CV approaches into a single, scalable quantum network.",
+    "From Workbench to Workhorse",
+    "For Marco Bellini of the National Institute of Optics in Italy, who was not part of the study, what makes it novel and significant is that the researchers successfully swapped entanglement between two light beams carrying two distinct varieties of encoded quantum information. Linking disparate systems together remains a major challenge. But \"this experiment has demonstrated what could become an important ingredient of future networks versatile enough to connect memories and processors based on different physical quantum platforms—and faithfully carry a broad range of quantum states, including the DV and CV ones,\" he says."
+  ],
+  "paragraphTranslations": [
+    "通过利用光的波与粒子特性，一种新技术实现了两种技术的优势结合。在世界上首次，法国和美国的研究人员进行了一项开创性实验，展示了“混合”量子网络技术。这种将两种不同的光粒子——光子——信息编码方法结合起来的技术，最终可能实现更高效、更稳定的通信与计算。",
+    "与经典电子学将信息表示为数字或模拟信号的方式类似，量子系统也可以将信息编码为粒子中的离散变量（DVs）或波中的连续变量（CVs）。历史上，任何特定系统中都只采用其中一种方法——而不同时采用两种。",
+    "“DV和CV编码各有优缺点，”巴塞罗那光子科学研究所的Hugues de Riedmatten说道，他并未参与这项研究。CV系统通过光波的不同强度或相位来编码信息。与DV方法相比，它们更高效，但也更为脆弱，对信号损失的敏感度更高。采用DV的系统通过光子计数来传输信息，与CV技术相比，难以与传统信息技术结合使用。不过，它们也更不易出错且更具备容错性。De Riedmatten认为，将两者结合使用可以实现“两全其美”。",
+    "Spooky Systems",
+    "在量子网络中，信息依据量子力学原理被创造、存储和传输。从理论上讲，这能够实现超越经典系统所能达到的安保级别和计算能力。",
+    "例如，经典比特以0或1的值来编码信息。而量子网络则可以使用量子比特，即qubits，这种量子比特利用量子效应同时表示0和1。为了传输数据，这类网络通常还依赖另一种称为量子纠缠的效应。爱因斯坦将这种效应称为“远程的诡异作用”，当光子等粒子紧密相互作用后，就会产生量子纠缠。爱因斯坦等人认为这种效应“诡异”，因为尽管粒子被分隔在任意远的距离上，它们仍会相互影响彼此的行为。其中一个粒子的状态发生变化时，另一个粒子的状态也会同时发生变化。计算机科学家早已意识到这种效应可以实现超安全的通信，因为任何窃听尝试都会破坏量子纠缠，从而使监控行为变得显而易见。",
+    "利用这些量子效应的系统可以有多种形式，但通常遵循DV或CV架构。现在，巴黎的卡斯特勒-布罗塞尔实验室及美国国家标准与技术研究院的科学家成功地将这两种技术结合起来，在单一量子网络内建立了DV与CV编码光态之间的纠缠并进行了分发。",
+    "通过使用复杂的光学组件组合，该团队成功产生了两种高度纠缠态的光子。其中一种是通过将单个光子分配到两条不同的路径中产生的。另一种——所谓的混合纠缠态——则是通过将DV光学量子比特与处于两种不同光相位叠加状态的CV量子比特纠缠而产生的。“通过采用一种名为贝尔态测量的特殊方法，这些分别纠缠的态之间的纠缠被‘传输’到了两个系统中，而这两个系统此前从未发生过相互作用，”巴黎索邦大学教授、该研究的资深作者朱利安·洛拉特说。这种传输使得量子比特的量子信息可以从一种编码方式转换为另一种编码方式，为将DV和CV方法整合到单一、可扩展的量子网络中铺平了道路。",
+    "从工作台到工作马",
+    "对于意大利国家光学研究所的马可·贝利尼来说，他并未参与这项研究。这项研究的创新性和重要性在于，研究人员成功实现了两束携带不同编码量子信息的光波之间的纠缠交换。将不同的系统连接起来仍然是一个重大挑战。但他表示：“这项实验证明了什么，可能成为未来网络的重要成分——这些网络足够灵活，能够基于不同的物理量子平台连接记忆和处理器，并能够可靠地承载各种量子态，包括DV和CV态。”"
+  ],
+  "vocabulary": [
+    {
+      "term": "hybrid",
+      "text": "hybrid /ˈhaɪbrɪd/ adj. 混合的；混合而成的\n○ of mixed character; composed of mixed parts\n○ e.g. Mexico's hybrid post-conquest culture 墨西哥被征服后的混\n合文化",
+      "meaning": "混合的；混合而成的"
+    },
+    {
+      "term": "quantum",
+      "text": "quantum /ˈkwɒntəm/ n. 量子\n○ a unit of energy in nuclear physic",
+      "meaning": "量子"
+    },
+    {
+      "term": "exploit",
+      "text": "exploit /ɪkˈsplɔɪt/ v. 充分利用（资源）\n○ make full use of and derive benefit from (a resource)\n○ e.g. 500 companies sprang up to exploit this new technology. 一\n下子冒出来 500 家公司争相利用这一新技术。",
+      "meaning": "充分利用（资源）"
+    },
+    {
+      "term": "photon",
+      "text": "photon /ˈfəʊtɒn/ n. 光子\n○ a unit of energy that carries light and has zero mass",
+      "meaning": "光子"
+    },
+    {
+      "term": "electronics",
+      "text": "electronics /ɪˌlekˈtrɒnɪks/ n. 电子学\n○ the branch of physics and technology concerned with the design\nof circuits using transistors and microchips, and with the behaviour\nand movement of electrons in a semiconductor, conductor, vacuum,\nor gas\n○ e.g. Electronics is seen as a growth industry. 电子学被看成是一\n种迅速发展的行业。\n○ electronic /ɪˌlekˈtrɒnɪk/ adj.（装置）电子的\n○ (of a device) having or operating with the aid of many small\ncomponents, especially microchips and transistors, that control and\ndirect an electric current\n○ electric /ɪˈlektrɪk/ adj. 电的；电动的；充电的；能发电的\n○ of, worked by, charged with, or producing electricity",
+      "meaning": "电子学"
+    },
+    {
+      "term": "analog",
+      "text": "analog /'ænəlɒɡ/ adj. 模拟式的\n○ (= analogue) relating to or using signals or information repre-\nsented by a continuously variable physical quantity such as spatial\nposition, voltage, etc.\n○ e.g. analog computer/circuit/technology 模拟计算机 / 电路 / 技\n术",
+      "meaning": "模拟式的"
+    },
+    {
+      "term": "discrete",
+      "text": "discrete /dɪˈskriːt/ adj. 分离的，各别的\n○ individually separate and distinct\n○ e.g. Speech sounds are produced as a continuous sound signal\nrather than discrete units. 语音是以连续的声音信号方式而不是分\n离的单位产生的。\n○ discrete variable 离散变量\n○ If it can take on a value such that there is a non-infinitesimal gap\non each side of it containing no values that the variable can take on,\nthen it is discrete around that value.",
+      "meaning": "分离的，各别的"
+    },
+    {
+      "term": "continuous",
+      "text": "continuous /kənˈtɪnjuəs/ adj. 连续的；连贯的\n○ forming an unbroken whole; without interruption\n○ continuous variable 连续变量\n○ If it can take on two particular real values such that it can also\ntake on all real values between them (even values that are arbitrarily\nclose together), the variable is continuous in that interval.",
+      "meaning": "连续的；连贯的"
+    },
+    {
+      "term": "pair with",
+      "text": "pair with 使成对；给 … 配对\n○ join or connect to form a pair\n○ e.g. a cardigan paired with a matching skirt 配有很相称的裙子\n的开襟羊毛衫",
+      "meaning": "使成对；给 … 配对"
+    },
+    {
+      "term": "spooky",
+      "text": "spooky /ˈspuːki/ adj. 阴森恐怖的\n○ sinister or ghostly in a way that causes fear and unease\n○ e.g. I bet this place is really spooky late at night. 我敢说这个地\n方晚上真的很阴森吓人。",
+      "meaning": "阴森恐怖的"
+    },
+    {
+      "term": "tenet",
+      "text": "tenet /ˈtenɪt/ n. 信条；宗旨；原则\n○ a principle or belief, especially one of the main principles of a\nreligion or philosophy\n○ e.g. the tenets of classical liberalism 传统自由主义的信条",
+      "meaning": "信条；宗旨；原则"
+    },
+    {
+      "term": "entanglement",
+      "text": "entanglement /ɪnˈtæŋɡlmənt/ n. 纠缠；卷入；被缠住\n○ the action or fact of entangling or being entangled\n○ e.g. Many dolphins die from entanglement in fishing nets. 许多海\n豚因被渔网缠住而死去。\n○ e.g. quantum entanglement 量子纠缠\n○ entangle /ɪnˈtæŋɡl/ v. 缠住；使纠缠\n○ cause to become twisted together with or caught in",
+      "meaning": "纠缠；卷入；被缠住"
+    },
+    {
+      "term": "intuition",
+      "text": "intuition /ˌɪntjuˈɪʃn/ n. 直觉感知的事，直觉知识\n○ a thing that one knows or considers likely from instinctive feeling\nrather than conscious reasoning\n○ e.g. Your insights and intuitions as a native speaker are positively\nsought. 你对母语的领悟和直觉是大家特别希望获得的。",
+      "meaning": "直觉感知的事，直觉知识"
+    },
+    {
+      "term": "leverage",
+      "text": "leverage /ˈliːvərɪdʒ/ v. 最大限度地利用，最优化使用\n○ use (something) to maximum advantage\n○ e.g. The organization needs to leverage its key resources. 这家组\n织必须将自己关键资源的优势发挥到极致。",
+      "meaning": "最大限度地利用，最优化使用"
+    },
+    {
+      "term": "architecture",
+      "text": "architecture /ˈɑːkɪtektʃə(r)/ n.（计算机的）体系结构，架构\n○ the structure of a computer system and the way it works",
+      "meaning": "计算机的）体系结构，架构"
+    },
+    {
+      "term": "scalable",
+      "text": "scalable /ˈskeɪləbl/ adj.（计算过程）可用于（或产生）多种能力\n的\n○ (= scaleable) (of a computing process) able to be used or pro-\nduced in a range of capabilities\n○ e.g. It is scalable across a range of systems. 它能用于广泛的系\n统中。",
+      "meaning": "计算过程）可用于（或产生）多种能力 的"
+    },
+    {
+      "term": "workbench",
+      "text": "workbench /ˈwɜːkbentʃ/ n.（木工等的）工作台\n○ a bench at which carpentry or other mechanical or practical work\nis done",
+      "meaning": "木工等的）工作台"
+    },
+    {
+      "term": "workhorse",
+      "text": "workhorse /ˈwɜːkhɔːs/ n. 工作吃重的人，吃苦耐劳的人；重负荷\n的机器\n○ a person or machine that dependably performs hard work over a\nlong period of time\n○ e.g. The aircraft was the standard workhorse of Soviet medi-\num-haul routes. 该型飞机是苏联中程运输线上的标准主力运输工\n具。",
+      "meaning": "工作吃重的人，吃苦耐劳的人；重负荷 的机器"
+    },
+    {
+      "term": "versatile",
+      "text": "versatile /ˈvɜːsətaɪl/ adj. 多功能的；多才多艺的\n○ able to adapt or be adapted to many different functions or activi-\nties\n○ e.g. a versatile sewing machine 多功能缝纫机",
+      "meaning": "多功能的；多才多艺的"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______:  sinister or ghostly in a way that causes fear and unease\n______:  secretly listen to a conversation\n______:  (of a computing process) able to be used or produced in a range of capabilities\n\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"Systems\nleveraging these quantum effects can take many forms, but they generally follow either a DV or CV\narchitecture.\"? ____\nA. My spade hit something solid that wouldn't respond to leverage.\nB. The right wing had lost much of its political leverage in the Assembly.\nC. He might feel that leveraging the company at a time when he sees tremendous growth opportunities\nwould be a mistake.\nD. Reusable software is leveraged across many applications.\n\n3. 翻译：根据给定中文回译英文\n类似于经典电子学将信息表示为数字或模拟信号的方式，量子系统可以将信息编码为粒子群的离\n散变量或波中的连续变量。\n_____________________________________________________________________________________\n_____________________________________________________________________________________\n______________________________________________________",
+  "answers": "1.spooky;eavesdrop; scalable\n2.D\n3. Similar to how classical electronics can represent information as digital or analog signals, quan-\ntum systems can encode information as either discrete variables （DVs） in particles or continuous\nvariables （CVs） in waves.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "leveraging",
+    "options": [
+      "leverage",
+      "leverage",
+      "leveraging",
+      "leveraged"
+    ]
+  },
+  "optionMeanings": [
+    "杠杆作用",
+    "杠杆作用",
+    "利用手段",
+    "被利用的"
+  ]
+}

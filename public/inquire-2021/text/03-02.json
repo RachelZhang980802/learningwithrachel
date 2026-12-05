@@ -1,0 +1,232 @@
+{
+  "title": "Government Incentives and US Competitiveness in Semiconductor Manufacturing",
+  "byline": "Boston Consulting Group and Semiconductor Industry Association · Author/publication date not stated in handout.",
+  "body": [
+    "Current US Position in Semiconductor Manufacturing",
+    "The US invented the integrated circuit and has long been the global leader in semiconductors. US companies consistently account for 45% to 50% of total worldwide sales. A strong position across the value chain has contributed to this standing. US firms command a combined market share above 50% in electronic design automation tools (EDA), intellectual property cores (core IP), integrated circuit design, and manufacturing equipment. In contrast, the US share of semiconductor manufacturing capacity, which was 37% in 1990, now stands at just 12%. (See Exhibit 1.) The US share of manufacturing capacity remains strong in discrete, analog, and optoelectronics products (30%). In fact, the US is still the global manufacturing leader in specific segments such as compound semiconductors and radio frequency and bulk acoustic wave (BAW) filters, although that status too is now being challenged by new investments in Asia. However, the US share is much lower in memory (4%) and logic (12%)—the fastest-growing segments forecasted to drive 90% of the growth in capacity in the next decade.",
+    "The decline in the US share of semiconductor manufacturing is consistent with the general trend observed in US manufacturing across industries. The overall US share of global manufacturing value added has decreased from 25% to 30% in the 1990s to 17% in 2018. But the current 12% share in semiconductor manufacturing is well below what the US has in other strategic industries, such as aerospace (49% of global manufacturing performed in the US), medical equipment and pharmaceuticals (about 25%), and petrochemicals (around 20%). Among the industries relying on advanced manufacturing, only in the more labor-intensive sectors— consumer electronics (3%), computers and networking hardware (8%)—is the US share lower than in semiconductor manufacturing.",
+    "Unlike several other industries, the US semiconductor industry has not undergone a significant wave of restructuring involving shutdowns and offshoring of US-based manufacturing facilities. On the contrary, during the last 30 years the manufacturing capacity in the US has grown at a 7% cumulative annual rate. Global capacity, however, has increased at 11% annually in the same period. The rise in the US's installed capacity has been outpaced by that of several Asian countries: TW, Korea, and China have been investing heavily to become manufacturing powerhouses. (See Exhibit 2.)",
+    "Government policies have been a major factor in this strong growth in Asia. These countries have placed a strategic focus on semiconductors and supported the development of their domestic manufacturing industry with favorable grants, tax credits, and other government incentives that make the economics in their territories more attractive.",
+    "In parallel, the semiconductor industry has seen the rise of the \"fabless\" model. Many US firms adopted this business model that allowed them to focus on semiconductor design and commercialization while relying on foreign-contract manufacturing partners (otherwise known as dedicated or pure-play \"foundries\"). These partners have access to lower costs and more attractive government incentives in other countries. They also have the ability to lower the risk on their massive capital investments across a broad pool of global customers. Dedicated foundries account for 38% of global manufacturing capacity, of which only 7% is located in the US. In contrast, the US share of the capacity owned by the world's integrated device manufacturers (IDMs)—which design and manufacture their products in their own fabs, and therefore can realize synergies by locating both activities in the same place—is significantly higher, 14%.",
+    "The US share of global manufacturing capacity is expected to decline even further. Current data regarding planned fab construction indicates that only 6% of the new capacity already in development and expected to start operations in the next five years will be located in the US. This is signifcantly below the current US share of global installed capacity (12%) as well as the portion of new global capacity that the US added from 2010 to 2020 (10%)."
+  ],
+  "paragraphTranslations": [
+    "美国在半导体制造领域的当前地位",
+    "美国发明了集成电路，并长期在全球半导体行业居于领先地位。美国企业一直占全球总销售额的45%至50%，这得益于它们在价值链各环节的强大地位。在电子设计自动化工具（EDA）、知识产权核（IP核）、集成电路设计和制造设备方面，美国企业合计掌握超过50%的市场份额。相比之下，美国在全球半导体制造产能中的份额，从1990年的37%降到了如今的12%。（见图表1。）在分立器件、模拟器件和光电子产品方面，美国的制造产能份额仍较强，为30%。实际上，美国仍是化合物半导体、射频及体声波（BAW）滤波器等特定领域的全球制造领导者，不过亚洲的新投资也在挑战这一地位。然而，在存储器和逻辑芯片方面，美国的份额分别只有4%和12%。这两类是增长最快的细分领域，预计将贡献未来十年产能增量的90%。",
+    "美国半导体制造份额下降，与美国各行业制造业的总体趋势一致。美国在全球制造业增加值中的总份额，已从20世纪90年代的25%至30%，降至2018年的17%。但目前半导体制造仅12%的份额，明显低于美国在其他战略行业的份额，例如航空航天（全球制造活动的49%在美国完成）、医疗设备和制药（约25%）、石化（约20%）。在依赖先进制造的行业中，只有劳动更密集的消费电子（3%）、计算机和网络硬件（8%），美国份额低于半导体制造。",
+    "与其他一些行业不同，美国半导体业没有经历伴随着本土制造设施关闭和向海外迁移的大规模重组。相反，过去30年，美国制造产能以每年7%的累计增长率增加，但同期全球产能每年增长11%。美国现有产能的增长速度，落后于亚洲若干经济体：中国台湾、韩国和中国大陆都在大举投资，力争成为制造重镇。（见图表2。）",
+    "政府政策是亚洲产能强劲增长的主要因素。这些经济体将半导体置于战略重点，通过优厚的补助、税额抵免和其他政府激励支持本地制造业，使当地生产的经济性更具吸引力。",
+    "与此同时，半导体行业出现了“无晶圆厂”模式。许多美国企业采用这一模式，专注于半导体设计和商业化，把制造交给海外承包伙伴，即专门从事代工的“纯晶圆代工厂”。这些伙伴在其他经济体能获得更低的成本和更优厚的政府激励，也能依托广泛的全球客户群，分散巨额资本投资的风险。专业代工厂占全球制造产能的38%，其中仅7%位于美国。相比之下，全球垂直整合器件制造商（IDM）的产能中，位于美国的份额明显更高，达14%。这些企业在自己的晶圆厂设计、制造产品，将两项活动放在同一地点，可以实现协同效应。",
+    "预计美国在全球制造产能中的份额还将继续下降。当前有关计划建设晶圆厂的数据表明，已在开发、预计未来五年投产的新产能中，只有6%位于美国。这明显低于美国目前在全球现有产能中的12%份额，也低于2010—2020年美国在全球新增产能中所占的10%。"
+  ],
+  "vocabulary": [
+    {
+      "term": "semiconductor",
+      "text": "semiconductor /ˌsemikənˈdʌktə/ · 半导体\n○ a substance, such as silicon, that allows some electric currents to pass through it, and is used in electronic equipment\n○ e.g. Other semiconductor, computer and software issues followed suit. 其他半导体、计算机和软件问题也紧随其后。",
+      "meaning": "半导体",
+      "forms": [
+        "semiconductor",
+        "semiconductors"
+      ]
+    },
+    {
+      "term": "integrated circuit",
+      "text": "integrated circuit /ˌɪntɪɡreɪtɪd ˈsɜːkɪt/ · 集成电路\n○ ​a very small set of electronic connections printed on a single piece of semiconductor material instead of being made from separate parts\n○ e.g. IC1 is a precision timer integrated circuit. IC1 是一个 精密定时器集成电路。",
+      "meaning": "集成电路",
+      "forms": [
+        "integrated circuit"
+      ]
+    },
+    {
+      "term": "account for",
+      "text": "account for · 在数量上）占\n○ to form a particular amount or part of something\n○ e.g. Afro-Americans account for 12% of the US population. 非裔美国人占美国人口的 12%。",
+      "meaning": "在数量上）占",
+      "forms": [
+        "account for"
+      ]
+    },
+    {
+      "term": "command",
+      "text": "command /kəˈmɑːnd/ · 控制，掌管\n○ to control something\n○ e.g. The party that commands a majority of seats in Parliament forms the government. 在议会中获得多数席位 的政党组成政府。",
+      "meaning": "控制，掌管",
+      "forms": [
+        "command"
+      ]
+    },
+    {
+      "term": "discrete",
+      "text": "discrete /dɪˈskriːt/ · 分立的（电子器件）\n○ clearly separate\n○ e.g. The change happens in a series of discrete steps. 变化 发生在一系列独立的步骤中。",
+      "meaning": "分立的（电子器件）",
+      "forms": [
+        "discrete"
+      ]
+    },
+    {
+      "term": "analog",
+      "text": "analog /ˈænəlɒɡ/ · 模拟的\n○ (also analogue) analogue technology uses changing physical quantities such as voltage to store data\n○ e.g. analog computer 模拟计算机",
+      "meaning": "模拟的",
+      "forms": [
+        "analog"
+      ]
+    },
+    {
+      "term": "optoelectronics",
+      "text": "optoelectronics /ˌɒptəˌɪlek'trɒnɪks/ · 光电子学，光电元件\n○ the branch of electronics dealing with devices that generate, modulate, transmit, and sense electromagnetic radiation in the visible-light, infrared, and ultraviolet ranges",
+      "meaning": "光电子学，光电元件",
+      "forms": [
+        "optoelectronics"
+      ]
+    },
+    {
+      "term": "segment",
+      "text": "segment /ˈseɡmənt/ · 群体或事物的）部分\n○ one of the smaller groups or amounts that a larger group or amount can be divided into\n○ e.g. Each of these products is aimed at a specific market segment. 每一种产品针对的都是市场的不同部分。",
+      "meaning": "群体或事物的）部分",
+      "forms": [
+        "segments"
+      ]
+    },
+    {
+      "term": "bulk acoustic wave",
+      "text": "bulk acoustic wave · 体声波\n○ a micro-resonator technology that enables integrating highprecision and ultra-low jitter clocks directly into packages containing other circuits",
+      "meaning": "体声波",
+      "forms": [
+        "bulk acoustic wave"
+      ]
+    },
+    {
+      "term": "forecast",
+      "text": "forecast /ˈfɔːkɑːst/ · 预测，预报\n○ to make a statement saying what is likely to happen in the future, based on the information that you have now\n○ e.g. Oil prices are forecast to increase by less than two percent this year. 预计今年油价上涨不会超过 2%。",
+      "meaning": "预测，预报",
+      "forms": [
+        "forecasted"
+      ]
+    },
+    {
+      "term": "aerospace",
+      "text": "aerospace /ˈeərəʊspeɪs/ · 航空航天工业\n○ the industry that designs and builds aircraft and space vehicles\n○ e.g. employment in the aerospace industry 航空航天工业 的就业",
+      "meaning": "航空航天工业",
+      "forms": [
+        "aerospace"
+      ]
+    },
+    {
+      "term": "pharmaceutical",
+      "text": "pharmaceutical /ˌfɑːməˈsjuːtɪkəl/ · 药品，药物，药剂\n○ [usually plural] drugs and medicines\n○ e.g. The company distributes pharmaceuticals and health and beauty products. 这家公司经销药品、保健和美容产品。",
+      "meaning": "药品，药物，药剂",
+      "forms": [
+        "pharmaceuticals"
+      ]
+    },
+    {
+      "term": "petrochemical",
+      "text": "petrochemical /ˌpetrəʊˈkemɪkəl/ · 石（油）化（学）制品\n○ any chemical substance obtained from petroleum or natural gas\n○ e.g. the petrochemical industry 石油化学工业",
+      "meaning": "石（油）化（学）制品",
+      "forms": [
+        "petrochemicals"
+      ]
+    },
+    {
+      "term": "labor-intensive",
+      "text": "labor-intensive /ˌleɪbər ɪnˈtensɪv/ · 劳动密集型的\n○ an industry or type of work that is labour-intensive needs a lot of workers\n○ e.g. labour-intensive farming methods 劳动密集型的耕作 方式",
+      "meaning": "劳动密集型的",
+      "forms": [
+        "labor-intensive"
+      ]
+    },
+    {
+      "term": "offshoring",
+      "text": "offshoring /ˈɒfʃɔːrɪŋ/ · 将生产转移到海外\n○ the business practice of getting work done in another country in order to save money\n○ e.g. Some companies are cutting costs via outsourcing and offshoring. 一些公司正在通过外包和离岸外包来削减成 本。",
+      "meaning": "将生产转移到海外",
+      "forms": [
+        "offshoring"
+      ]
+    },
+    {
+      "term": "cumulative",
+      "text": "cumulative /ˈkjuːmjələtɪv/ · 累积的，渐增的\n○ ​increasing gradually as more of something is added or happens\n○ e.g. Learning is a cumulative process. 学习是一个积累的 过程。",
+      "meaning": "累积的，渐增的",
+      "forms": [
+        "cumulative"
+      ]
+    },
+    {
+      "term": "outpace",
+      "text": "outpace /aʊtˈpeɪs/ · 速度上）超过，比 … 更快\n○ to go faster, do better, or develop more quickly than someone or something else\n○ e.g. Job openings were outpacing the supply of qualified workers. 职位空缺超过了合格工人的供应。",
+      "meaning": "速度上）超过，比 … 更快",
+      "forms": [
+        "outpaced"
+      ]
+    },
+    {
+      "term": "grant",
+      "text": "grant /ɡrɑːnt/ · 尤指政府为特殊目的给予个人或组织的） 拨款，补助金\n○ an amount of money given to someone, especially by the government, for a particular purpose\n○ e.g. The university gets a government grant. 这所大学得 到政府的拨款。",
+      "meaning": "尤指政府为特殊目的给予个人或组织的） 拨款，补助金",
+      "forms": [
+        "grants"
+      ]
+    },
+    {
+      "term": "tax credit",
+      "text": "tax credit /ˈtæks kredɪt/ · 税额减免，抵减税额\n○ ​an amount of money on which you do not have to pay tax. The amount is taken away from your total tax bill or, if you do not earn enough to pay tax, it may be given to you by the government\n○ e.g. They proposed a $300 tax credit for each child. 他们 提议为每个孩子减免 300 美元的税收。",
+      "meaning": "税额减免，抵减税额",
+      "forms": [
+        "tax credits"
+      ]
+    },
+    {
+      "term": "incentive",
+      "text": "incentive /ɪnˈsentɪv/ · 激励，刺激，鼓励\n○ something that encourages you to work harder, start a new activity etc.\n○ e.g. Bonus payments provide an incentive to work harder. 支付奖金能刺激人们更努力工作。",
+      "meaning": "激励，刺激，鼓励",
+      "forms": [
+        "incentives"
+      ]
+    },
+    {
+      "term": "fab",
+      "text": "fab /fæb/ · 电子）芯片制造厂\n○ a factory for making advanced electronic products, for example silicon chips\n○ e.g. two major semiconductor fabs 两家主要的半导体芯 片制造厂商\n○ fabless adj. 无工厂的",
+      "meaning": "电子）芯片制造厂",
+      "forms": [
+        "fabs",
+        "fab"
+      ]
+    },
+    {
+      "term": "foundry",
+      "text": "foundry /ˈfaʊndri/ · 晶圆代工厂\n○ a place where metals are melted and poured into moulds to make parts for machines, tools etc.\n○ e.g. an iron foundry 铸铁厂",
+      "meaning": "晶圆代工厂",
+      "forms": [
+        "foundries"
+      ]
+    },
+    {
+      "term": "synergy",
+      "text": "synergy /ˈsɪnədʒi/ · 协同作用，协同增效作用\n○ the additional effectiveness when two or more companies or people combine and work together\n○ e.g. The benefits of cost savings, greater efficiency and synergy are being realised. 节约成本、提高效率和协同作 用的好处正在实现。",
+      "meaning": "协同作用，协同增效作用",
+      "forms": [
+        "synergies"
+      ]
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应词\n______:  to say what you think will happen in the future based on information that you have now\n______:  increasing by one addition after another\n\n2. 一词多义\nWhich of the following underlined word is closest in meaning to the one in the sentence \"US companies consistently account for 45% to 50% of total worldwide sales.\"? ____\nA. Can you account for your movements on that night?\nB. My salary is paid into my bank account.\nC. Students account for the vast majority of our customers.\nD. He doesn't drink alcohol on account of his poor health.\n\n3. 翻译：根据给定中文回译英文\n与其它几个行业不同，美国半导体行业没有经历过关闭美国制造设施和迁往海外的一大波重组浪潮。\n_____________________________________________________________________________________\n_________________________________________________________________",
+  "answers": "1.forecast; cumulative\n2.C\n3. Unlike several other industries, the US semiconductor industry has not undergone a significant wave of restructuring involving shutdowns and offshoring of US-based manufacturing facilities.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "account",
+    "options": [
+      "account",
+      "account",
+      "account",
+      "account"
+    ]
+  },
+  "optionMeanings": [
+    "解释，说明（account for）",
+    "账户",
+    "占（比例，account for）",
+    "由于，因为（on account of）"
+  ]
+}

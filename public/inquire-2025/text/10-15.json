@@ -1,0 +1,151 @@
+{
+  "title": "The 2025 Nobel Prize in Physics Goes to Researchers Who Showed Quantum Tunneling on a Chip",
+  "byline": "By Lee Billings, Scientific American, Published Oct. 6, 2025",
+  "body": [
+    "In the 100th-anniversary year of quantum mechanics, which describes the universe at its smallest, most fundamental scales, the 2025 Nobel Prize in Physics has gone to three pioneers in bringing its mysterious effects into the everyday world.",
+    "Revered as one of the most successful scientific theories in history, quantum mechanics is key to most of today's transformative technologies, from supercomputers to smartphones. The theory is also notorious for its many counterintuitive revelations: particles can also be waves, can exist simultaneously in superpositions of multiple seemingly contradictory states, and can have their properties perfectly correlated—entangled—so that they are linked irrespective of how far apart they are. Befitting the centenary milestone, this year's Nobel Prize in Physics was awarded to three scientists—John Clarke, Michel H. Devoret and John M. Martinis—who brought another bizarre microscopic quantum effect called quantum tunneling into the macroscopic world.",
+    "Quantum tunneling occurs when a particle passes directly through an otherwise impassable barrier to appear on the other side. This is akin to throwing a ball at a wall and, rather than seeing it bounce back, finding it unscathed on the other side with the wall itself fully intact. The effect is the basis for transistors, yet it usually diminishes for assemblages of many particles—which is why you never see anyone phasing through walls and floors in everyday life. But in a series of experiments performed at the University of California, Berkeley, in 1984 and 1985, Clarke, Devoret and Martinis showed that the process could occur at larger scales than previously thought possible. (Relatedly, Clarke also penned an essay for Scientific American in 1994 on superconducting quantum interference devices, or SQUIDS, highly sensitive magnetometers used in medical diagnostic equipment and other high-performance hardware.)",
+    "Inspired by the theoretical work of the physicist (and eventual Nobel laureate) Anthony Leggett, their experiments relied on electronic circuits built from superconductors, which can conduct current with no electric resistance. The resulting electronic chip–like devices, which the Nobel Committee noted in a statement were \"big enough to be held in the hand,\" contained superconducting components divided by a thin barrier of nonconductive material. This arrangement is known as a Josephson junction, after the Nobel Prize–winning work of British theoretical physicist Brian Josephson, who first proposed it in the early 1960s. Through exhaustive mapping and measurement of the circuit's properties, Clarke, Devoret and Martinis were able to show how electrons moving through the system act as if they are a single particle, tunneling across the dividing barrier to fill the entire circuit.",
+    "Their experimental system only exhibited two distinct modes—one in which the current was \"trapped\" in a zero-voltage state and another in which the current escaped this state via tunneling to show a voltage. This clearly demonstrated the quantized nature of the system, in which only a specific amount of energy could be emitted or absorbed, as predicted by quantum mechanics.",
+    "Reached on his cell phone by the Nobel Committee during the award's announcement, the \"completely stunned\" Clarke noted that the phenomenon that's now made him a Nobel laureate is also \"one of the underlying reasons that the cell phone works\" and that \"our discovery, in some ways, is the basis of quantum computing.\"",
+    "Quantum computers have the potential to profoundly increase the speed and efficiency of certain complex calculations far beyond what classical computers can achieve. Their power comes from quantum bits, or qubits, rather than the bits used in classical computing. Unlike bits, which encode information as a binary series of 0s and 1s, a qubit in superposition can encode not only 0 or 1 but also most any values in between. Accessing all those intermediate values requires holding a qubit in superposition—usually by cooling it to nearly absolute zero and shielding it from all manners of error-inducing environmental noise. Entangled ensembles of qubits can then be orchestrated to tackle ever-larger computational problems.",
+    "The frontier of the field is to harmonize sufficient numbers of robust, reliable qubits to create systems that clearly demonstrate \"quantum advantage\" over classical computing.",
+    "\"As you start to concatenate many qubits together, questions arise: How big can quantum entanglement be? How big of a quantum system can you make?\" says Irfan Siddiqi, a quantum information scientist at the University of California, Berkeley, who has worked closely with all three of the new laureates. \"And much of this new wave of research is based on [the laureates'] earlier answering of this more fundamental question of whether a macroscopic system could be quantum mechanical.\""
+  ],
+  "translation": [
+    "2025 年诺贝尔物理学奖将授予在芯片上实现量子隧穿的研究人员",
+    "时值量子力学诞生一百周年之际 —— 这一描述微观世界最基本规律的理论，2025 年诺贝尔物理学奖授予了将其神秘效应成功引入现实应用的三位先驱者。",
+    "作为史上最成功的科学理论之一，量子力学构成了当今诸多颠覆性技术的核心 —— 从超级计算机到智能手机，皆离不开它的支撑。然而该理论也因诸多反直觉的发现而闻名：微观粒子既表现为粒子又表现为波，能够同时处于多种相互矛盾状态的叠加之中，并且通过 “ 纠缠 ” 实现属性的完美关联 —— 即使相隔遥远，它们的联系也丝毫不受影响。值此量子力学诞生百年之际，本届诺贝尔物理学奖授予了约翰 · 克拉克、米歇尔 · 德沃雷和约翰 · 马丁尼斯，正是他们将另一种奇特的微观量子现象 ——“ 量子隧穿 ”——成功带入了宏观世界。",
+    "量子隧穿是指粒子能够直接穿过原本不可逾越的能量势垒，并出现在另一侧的量子现象。这好比将球掷向墙壁，球不仅没有反弹回来，反而完好无损地出现在墙的另一侧，而墙体本身也保持原状。该效应是晶体管工作的物理基础，但随着粒子数量的增加，这种效应会显著减弱 —— 这也解释了为什么在日常生活中，我们从未见过有人能够穿墙而过。然而在 1984 至 1985 年间，克拉克、德沃雷和马丁尼斯在加州大学伯克利分校进行的一系列实验中证明，量子隧穿过程可以在比以往认为的更大尺度上发生。（值得一提的是，克拉克还曾于 1994 年为《科学美国人》撰文，介绍超导量子干涉仪，即 SQUID。这是一种高灵敏度磁力计，已被广泛应用于医疗诊断设备及其他高性能硬件中。）",
+    "他们的实验灵感源自物理学家安东尼 · 莱格特（后亦获诺贝尔奖）的理论工作，实验采用了基于超导材料构建的电子电路 —— 这类材料可实现电流的零电阻传输。最终制成的类电子芯片装置，被诺贝尔奖委员会在公告中描述为 “ 尺寸足以置于掌心 ”。该器件内部由超导组件构成，各组件之间通过一层极薄的非导电材料屏障隔开。这种结构被称为 “ 约瑟夫森结 ”，得名于英国理论物理学家布莱恩 · 约瑟夫森 —— 他在 1960 年代初首次提出该理论，并因此荣获诺贝尔奖。通过对电路特性进行详尽的测绘与分析，克拉克、德沃雷和马丁尼斯成功证明了流经该系统的电子表现出如同单一粒子般的协同行为，能够隧穿隔离屏障，从而填满整个电路。",
+    "他们的实验系统仅表现出两种明确的工作状态：一种是电流被 “ 束缚 ” 在零电压状态下，另一种则是电流通过量子隧穿效应脱离该状态，从而显现出电压。这一现象清晰地揭示了系统的量子化特性 —— 正如量子力学所预言的那样，只有特定的能量可以被发射或吸收。",
+    "在颁奖典礼现场，诺贝尔委员会通过手机联系到了克拉克。他表示自己 “ 完全震惊 ”，并指出这一使他荣获诺贝尔奖的现象 “ 正是手机能够正常工作的根本原理之一 ”，同时强调 “ 从某种意义上说，我们的发现构成了量子计算的基础 ”。",
+    "量子计算机有望将特定复杂计算的速度和效率提升至经典计算机无法达到的水平。其计算能力来自于量子比特（qubit），而非经典计算中使用的传统比特。传统比特将信息编码为二进制序列（0 或 1），而处于叠加态的量子比特不仅能同时表示 0 和 1，还能表示两者之间的几乎所有中间状态。要访问这些中间状态，就必须将量子比特维持在叠加态 —— 这通常需要将其冷却至接近绝对零度，并屏蔽一切可能引发错误的环境噪声。通过协调多个纠缠的量子比特组成系统，就能逐步解决日益复杂的计算难题。",
+    "该领域的前沿挑战在于如何协调足够数量且稳定可靠的量子比特，构建出能够明确展现超越经典计算的 “ 量子优势 ” 的系统。",
+    "“ 当你开始将大量量子比特进行集成时，一系列问题随之产生：量子纠缠的规模究竟能达到多大？我们能够构建多大尺度的量子系统？ ” 加州大学伯克利分校量子信息科学家伊尔凡 · 西迪基表示。他曾与三位新晋诺奖得主都有密切合作。“ 当前这一波新的研究浪潮，很大程度上建立在获奖者早期对那个更基础问题的解答之上 —— 即宏观系统是否能够遵循量子力学规律。”"
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词或词组\n\n\n_________: the opposite of what you would expect or what seems to be obvious\n_________: a collection of things; a group of people\n\n\n\n\n2. 一词多义\n\n\nWhich of the following underlined words is closest in meaning to the one in the sentence \"Inspired by the\ntheoretical work of the physicist (and eventual Nobel laureate) Anthony Leggett, their experiments relied\non electronic circuits built from superconductors, which can conduct current with no electric resistance.\"?\n____\n\n\nA. Ministers are worried by this current of anti-government feeling.\nB. Birds use warm air currents to help their flight.\nC. He swam to the shore against a strong current.\nD. Check all your wiring before switching on the current.\n\n\n\n\n3. 翻译：根据给定中文回译英文\n\n\n值此量子力学诞生百年之际，本届诺贝尔物理学奖授予了约翰 · 克拉克、米歇尔 · 德沃雷和约翰 · 马\n丁尼斯，正是他们将另一种奇特的微观量子现象 ——“ 量子隧穿 ”—— 成功带入了宏观世界。\n\n\n_____________________________________________________________________________________\n_________________________________________________________________________",
+  "answers": "1. counterintuitive; assemblage\n2. D\n3. Befitting the centenary milestone, this year's Nobel Prize in Physics was awarded to three scien-\ntists—John Clarke, Michel H. Devoret and John M. Martinis—who brought another bizarre micro-\nscopic quantum effect called quantum tunneling into the macroscopic world.",
+  "vocabulary": [
+    {
+      "term": "pioneer (pioneers)",
+      "text": "pioneer (pioneers) /ˌpaɪəˈnɪə(r)/ n. 先锋；先驱；带头人\n○ a person who is the first to study and develop a particular\narea of knowledge, culture, etc. that other people then\ncontinue to develop\n○ e.g. a pioneer in the field of microsurgery 显微外科领域\n的创始人",
+      "file": "10-15/card-4-0-0.webp"
+    },
+    {
+      "term": "notorious",
+      "text": "notorious /nəʊˈtɔːriəs/ adj. 声名狼藉的；臭名昭著的\n○ well known for being bad\n○ e.g. a notorious criminal 恶名昭彰的罪犯",
+      "file": "10-15/card-4-0-1.webp"
+    },
+    {
+      "term": "counterintuitive",
+      "text": "counterintuitive /ˌkaʊntərɪnˈtjuːɪtɪv/ adj. 反直觉的；与正常\n预期相反的\n○ the opposite of what you would expect or what seems to be\nobvious\n○ e.g. These results seem counterintuitive. 这些结果似乎与\n预料的相反。",
+      "file": "10-15/card-4-0-2.webp"
+    },
+    {
+      "term": "superposition (superpositions)",
+      "text": "superposition (superpositions) /ˌsuːpəpəˈzɪʃn/ n. 叠加态\n○ the combination of two distinct physical phenomena of the\nsame type (such as spin or wavelength) so that they coexist as\npart of the same event",
+      "file": "10-15/card-4-0-3.webp"
+    },
+    {
+      "term": "irrespective of",
+      "text": "irrespective of /ɪrɪˈspektɪv əv/ prep. 不考虑；不管；不受 …\n影响\n○ without considering something or being influenced by it\n○ e.g. Everyone is treated equally, irrespective of race. 不分\n种族，每个人都受到公平对待。",
+      "file": "10-15/card-4-0-4.webp"
+    },
+    {
+      "term": "befit (Befitting)",
+      "text": "befit (Befitting) /bɪˈfɪt/ v. 适合；对 … 相称\n○ to be suitable and good enough for somebody / something\n○ e.g. It was a lavish reception as befitted a visitor of her\nstatus. 这场铺张的招待可算得正适合她这种身份的来访\n者。",
+      "file": "10-15/card-4-0-5.webp"
+    },
+    {
+      "term": "microscopic",
+      "text": "microscopic /ˌmaɪkrəˈskɒpɪk/ adj. 极小的；微小的；需用\n显微镜观察的\n○ extremely small and difficult or impossible to see without\na microscope\n○ e.g. a microscopic creature / particle 微生物；微粒",
+      "file": "10-15/card-4-0-6.webp"
+    },
+    {
+      "term": "macroscopic",
+      "text": "macroscopic /ˌmækrəʊˈskɒpɪk/ adj. 肉眼可见的；宏观的\n○ visible to the naked eye; not microscopic",
+      "file": "10-15/card-4-0-7.webp"
+    },
+    {
+      "term": "impassable",
+      "text": "impassable /ɪmˈpɑːsəbl/ adj. 不能通行的；无法通过的\n○ impossible to pass, cross, or travel over\n○ e.g. The roads were made impassable by the flood / snow.\n由于洪水 / 积雪，道路不能通行。\nakin to 相似的；类似的\n○ similar to something\n○ e.g. What he felt was more akin to pity than love. 他感受\n到的更像怜悯，而不是爱。",
+      "file": "10-15/card-4-0-8.webp"
+    },
+    {
+      "term": "unscathed",
+      "text": "unscathed /ʌnˈskeɪðd/ adj. 未受伤害；未受伤\n○ not hurt\n○ e.g. The hostages emerged from their ordeal unscathed. 人\n质历尽磨难后安然生还。",
+      "file": "10-15/card-4-1-0.webp"
+    },
+    {
+      "term": "transistor (transistors)",
+      "text": "transistor (transistors) /trænˈzɪstə(r)/ n. 晶体管\n○ a small electronic device used in computers, radios,\ntelevisions, etc. for controlling an electric current as it passes\nalong a circuit",
+      "file": "10-15/card-4-1-1.webp"
+    },
+    {
+      "term": "assemblage (assemblages)",
+      "text": "assemblage (assemblages) /əˈsemblɪdʒ/ n. （人、物的）聚集，\n集聚\n○ a collection of things; a group of people\n○ e.g. Tropical rainforests have the most varied assemblage\nof plants in the world. 热带雨林聚集了世界上种类最繁多\n的植物。",
+      "file": "10-15/card-4-1-2.webp"
+    },
+    {
+      "term": "magnetometer (magnetometers)",
+      "text": "magnetometer (magnetometers) /ˌmægnɪˈtɒmɪtə(r)/ n. 地磁\n仪；磁强计\n○ an instrument used for measuring magnetic forces,\nespecially the earth's magnetism",
+      "file": "10-15/card-4-1-3.webp"
+    },
+    {
+      "term": "junction",
+      "text": "junction /ˈdʒʌŋkʃn/ n.（电子）接口\n○ a region of transition in a semiconductor between a part\nwhere conduction is mainly by electrons and a part where it is\nmainly by holes",
+      "file": "10-15/card-4-1-4.webp"
+    },
+    {
+      "term": "exhaustive",
+      "text": "exhaustive /ɪɡˈzɔːstɪv/ adj. 详尽的；彻底的；全面的\n○ including everything possible; very careful or complete\n○ e.g. exhaustive research / tests 彻底的研究；全面的测试",
+      "file": "10-15/card-4-1-5.webp"
+    },
+    {
+      "term": "stunned",
+      "text": "stunned /stʌnd/ adj. 惊呆了：非常惊讶或震惊\n○ very surprised or shocked; showing this\n○ e.g. She was too stunned to speak. 她惊愕得说不出话来。",
+      "file": "10-15/card-4-1-6.webp"
+    },
+    {
+      "term": "profoundly",
+      "text": "profoundly /prəˈfaʊndli/ adv. 极大地；深刻地\n○ in a way that has a very great effect on somebody /\nsomething\n○ e.g. a profoundly disturbing programme 令人深感不安的\n节目",
+      "file": "10-15/card-4-1-7.webp"
+    },
+    {
+      "term": "shield (shielding)",
+      "text": "shield (shielding) /ʃiːld/ v. 保护；掩护；庇护\n○ If something or someone shields you from a danger or risk,\nthey protect you from it.\n○ e.g. The company does not bet its own money on equities,\nand so is shielded from market risk. 该公司没有把自己的钱\n押在普通股上，这样就规避了市场风险。",
+      "file": "10-15/card-4-1-8.webp"
+    },
+    {
+      "term": "orchestrate (orchestrated)",
+      "text": "orchestrate (orchestrated) /ˈɔːkɪstreɪt/ v. 组织，策划，安\n排（复杂之事）\n○ to organize or plan (something that is complicated)\n○ e.g. She orchestrated the entire event. 整个事件都是她策\n划的。",
+      "file": "10-15/card-4-1-9.webp"
+    },
+    {
+      "term": "concatenate",
+      "text": "concatenate /kɒnˈkætɪneɪt/ v. 连接，串联；使连锁；把 …\n连成一串\n○ to link (things) together in a chain or series\n○ e.g. Some words may be concatenated, such that certain\nsounds are omitted. 有些词可以这样连在一起，以致某些\n音被省略了。",
+      "file": "10-15/card-4-1-10.webp"
+    }
+  ],
+  "paragraphTranslations": [
+    "时值量子力学诞生一百周年之际 —— 这一描述微观世界最基本规律的理论，2025 年诺贝尔物理学奖授予了将其神秘效应成功引入现实应用的三位先驱者。",
+    "作为史上最成功的科学理论之一，量子力学构成了当今诸多颠覆性技术的核心 —— 从超级计算机到智能手机，皆离不开它的支撑。然而该理论也因诸多反直觉的发现而闻名：微观粒子既表现为粒子又表现为波，能够同时处于多种相互矛盾状态的叠加之中，并且通过 “ 纠缠 ” 实现属性的完美关联 —— 即使相隔遥远，它们的联系也丝毫不受影响。值此量子力学诞生百年之际，本届诺贝尔物理学奖授予了约翰 · 克拉克、米歇尔 · 德沃雷和约翰 · 马丁尼斯，正是他们将另一种奇特的微观量子现象 ——“ 量子隧穿 ”——成功带入了宏观世界。",
+    "量子隧穿是指粒子能够直接穿过原本不可逾越的能量势垒，并出现在另一侧的量子现象。这好比将球掷向墙壁，球不仅没有反弹回来，反而完好无损地出现在墙的另一侧，而墙体本身也保持原状。该效应是晶体管工作的物理基础，但随着粒子数量的增加，这种效应会显著减弱 —— 这也解释了为什么在日常生活中，我们从未见过有人能够穿墙而过。然而在 1984 至 1985 年间，克拉克、德沃雷和马丁尼斯在加州大学伯克利分校进行的一系列实验中证明，量子隧穿过程可以在比以往认为的更大尺度上发生。（值得一提的是，克拉克还曾于 1994 年为《科学美国人》撰文，介绍超导量子干涉仪，即 SQUID。这是一种高灵敏度磁力计，已被广泛应用于医疗诊断设备及其他高性能硬件中。）",
+    "他们的实验灵感源自物理学家安东尼 · 莱格特（后亦获诺贝尔奖）的理论工作，实验采用了基于超导材料构建的电子电路 —— 这类材料可实现电流的零电阻传输。最终制成的类电子芯片装置，被诺贝尔奖委员会在公告中描述为 “ 尺寸足以置于掌心 ”。该器件内部由超导组件构成，各组件之间通过一层极薄的非导电材料屏障隔开。这种结构被称为 “ 约瑟夫森结 ”，得名于英国理论物理学家布莱恩 · 约瑟夫森 —— 他在 1960 年代初首次提出该理论，并因此荣获诺贝尔奖。通过对电路特性进行详尽的测绘与分析，克拉克、德沃雷和马丁尼斯成功证明了流经该系统的电子表现出如同单一粒子般的协同行为，能够隧穿隔离屏障，从而填满整个电路。",
+    "他们的实验系统仅表现出两种明确的工作状态：一种是电流被 “ 束缚 ” 在零电压状态下，另一种则是电流通过量子隧穿效应脱离该状态，从而显现出电压。这一现象清晰地揭示了系统的量子化特性 —— 正如量子力学所预言的那样，只有特定的能量可以被发射或吸收。",
+    "在颁奖典礼现场，诺贝尔委员会通过手机联系到了克拉克。他表示自己 “ 完全震惊 ”，并指出这一使他荣获诺贝尔奖的现象 “ 正是手机能够正常工作的根本原理之一 ”，同时强调 “ 从某种意义上说，我们的发现构成了量子计算的基础 ”。",
+    "量子计算机有望将特定复杂计算的速度和效率提升至经典计算机无法达到的水平。其计算能力来自于量子比特（qubit），而非经典计算中使用的传统比特。传统比特将信息编码为二进制序列（0 或 1），而处于叠加态的量子比特不仅能同时表示 0 和 1，还能表示两者之间的几乎所有中间状态。要访问这些中间状态，就必须将量子比特维持在叠加态 —— 这通常需要将其冷却至接近绝对零度，并屏蔽一切可能引发错误的环境噪声。通过协调多个纠缠的量子比特组成系统，就能逐步解决日益复杂的计算难题。",
+    "该领域的前沿挑战在于如何协调足够数量且稳定可靠的量子比特，构建出能够明确展现超越经典计算的 “ 量子优势 ” 的系统。",
+    "“ 当你开始将大量量子比特进行集成时，一系列问题随之产生：量子纠缠的规模究竟能达到多大？我们能够构建多大尺度的量子系统？ ” 加州大学伯克利分校量子信息科学家伊尔凡 · 西迪基表示。他曾与三位新晋诺奖得主都有密切合作。“ 当前这一波新的研究浪潮，很大程度上建立在获奖者早期对那个更基础问题的解答之上 —— 即宏观系统是否能够遵循量子力学规律。”"
+  ],
+  "exerciseFocus": {
+    "stem": "current",
+    "options": [
+      "current",
+      "currents",
+      "current",
+      "current"
+    ]
+  }
+}

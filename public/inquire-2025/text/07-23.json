@@ -1,0 +1,135 @@
+{
+  "title": "A.I. Killed the Math Brain",
+  "byline": "By Leif Weatherby, The New York Times, Published June 2, 2025",
+  "body": [
+    "ChatGPT was released two and a half years ago, and we have been in a public panic ever since. Artificial intelligence can write in a way that passes for human, creating a fear that relying too heavily on machine-generated text will diminish our ability to read and write at a high level. We've heard that the college essay is dead and that alarming number of students use A.I. tools to cheat their way through college. This has the potential to undermine the future of jobs, education and art all at once.",
+    "The Titanic is indeed headed toward the iceberg, but the largest problem—at least at the moment—is not the college essay, the novel or the office memo. It's computer code. I realized this last year when I was teaching a course on A.I., language and philosophy. When I asked my students how they use chatbots, one told me that he had been taught in high school that whenever he had a spreadsheet full of data (such as results from a lab experiment or information collected from a survey), he could write a quick bit of code to parse and analyze that data. But now, he told me, he just throws the spreadsheet into ChatGPT, which analyzes it more quickly and requires him to do almost nothing.",
+    "That's when it hit me: A.I. is just as much a challenge to numeracy—our knowledge and ability to use mathematics and reason quantitatively—as it is to literacy.",
+    "In February, the A.I. engineer Andrej Karpathy reported on X that he was engaged in a new form of software development he called \"vibecoding.\" Using nothing more than a series of spoken prompts to a chatbot, he was conducting ad hoc experiments on data and said he would \"barely even touch the keyboard.\" He said this allowed him to \"forget that the code even exists,\" leaving the grunt work to the A.I. and simply directing from above. Mr. Karpathy's post went viral, and many others acknowledged that they were doing the same.",
+    "By some accounts, though, vibecoding isn't going well. The code that Mr. Karpathy's prompts create has been reported to be inefficient and riddled with irreversible errors. Worse, programmers using the method say they've found themselves not merely forgetting that code exists but forgetting how to code. As is the case with reading and writing a language, code is one of those things where if you don't use it, you lose it. Early studies indicate that humans who use A.I. could become less creative over time.",
+    "Something not unlike vibecoding has already entered the marketplace. Google claimed in 2024 that A.I. wrote over 25 percent of all of the company's code, and Microsoft recently reported similar numbers as it fired thousands of employees, including many software engineers. Amazon has also adopted streamlined A.I. coding practices, which workers say changes software engineering fundamentally, making a job defined by intellectual effort into something more like industrial drudgery. A.I. companies themselves see the writing on the wall: OpenAI, for example, is in talks to spend a cool $3 billion to acquire Windsurf, a company that offers an A.I.-driven coding assistant.",
+    "Computer science has consistently been one of the top majors in the United States for the last decade. But with the ability to task A.I. to code, startups and tech giants alike are hiring fewer and fewer entry-level computer scientists. Reports suggest that at major A.I. companies, the hiring rate for software engineering jobs has fallen over the course of 2024 from a high of about 3,000 per month to near zero. If enrollments in computer science degrees dry up as jobs disappear, the whole pipeline from education to employment could crash.",
+    "It's not so surprising that chatbots might threaten technical jobs before writing ones. They are very good at predicting the answers to a lot of standard questions on exams and problem sets. And a lot of quantitative work is done using that very simple kind of code. My student with his spreadsheet is similar to thousands of workers who don't really need to do math or write any complex computer code but instead just need to re-format, move and extract simple answers from data sets at their companies. A.I. is a potentially huge threat to this very widespread type of job, and to the basic quantitative skills that go into it.",
+    "The worry is that we, as a society, will become innumerate, not just illiterate. A.I. appears to be exacerbating an alarming trend in which our basic education is failing our young citizens. And that crisis is aimed at the most basic elements of that education: reading, writing and arithmetic.",
+    "My advice to young students today is to study language and mathematics. When you talk to a chatbot, you're using everyday language to talk to a mathematical system that, in turn, talks back to you. Technical skills won't be enough to deal with the unpredictable results in markets, so a broad-based knowledge of math and language will be the only way to adapt. And while jobs might disappear in one sector, we will always need humans who can make sense of A.I.",
+    "The head of Anthropic, which runs the ChatGPT competitor Claude, recently admitted that we have \"no idea\" how A.I. works. He didn't mean that engineers don't know how to code up a large language model. He meant that we don't yet understand how these systems interact with meaning. Why is a chatbot able to use language? What does that ability imply about the mathematical processes that underlie it? Deep questions like these require humans to answer them. To understand our own culture in the age of A.I., we will need high-level math classes and deep study of literature and linguistics. It might be that the crucial insight a student needs will come from a course on \"Don Quixote\"—as quixotic as that may sound.",
+    "In other words, I think we have to return to the liberal arts to make our way forward in the age of A.I. For students today, studying math and language might turn out to be the only way to be flexible enough to face a rapidly changing market in which a computer science degree is no longer a guarantee of a job. But it's also a way to deepen our humanity in the face of these strange machines we have built, and to understand them. And that is something that A.I. will never do."
+  ],
+  "translation": [
+    "人工智能扼杀了数学思维",
+    "ChatGPT 于两年半前问世，从那以后，我们就一直处于公众恐慌之中。人工智能写出的内容足以以假乱真，这引发了人们的担忧：过度依赖机器生成的文本会削弱我们进行高水平读写的能力。我们听说大学论文已 “ 死 ”，还有数量惊人的学生借助人工智能工具在大学期间作弊。这有可能同时破坏就业、教育和艺术的未来。",
+    "泰坦尼克号确实正在冲向冰山，但眼下最大的问题 —— 至少就目前而言 —— 并非大学论文、小说或办公室备忘录，而是计算机代码。去年我在教授一门关于人工智能、语言与哲学的课程时意识到了这一点。当我问学生们是如何使用聊天机器人时，有个学生告诉我，他高中时学到的是，只要遇到满是数据的电子表格（比如实验室实验结果或调查收集的信息），就可以写一小段代码来解析和分析这些数据。但他说，现在他直接把电子表格丢给 ChatGPT 就行了，它分析得更快，而且几乎不需要他做什么。",
+    "那一刻我恍然大悟：人工智能对量化素养 —— 即我们运用数学知识进行量化推理的能力 —— 带来的挑战，丝毫不亚于它对读写能力的挑战。",
+    "今年 2 月，人工智能工程师安德烈 · 卡帕西（Andrej Karpathy）在 X 平台上发文称，他正在实践一种他称之为 “ 氛围编程 ”（vibecoding）的新型软件开发方式。他仅需对聊天机器人发出一系列语音指令，就能对数据进行临时实验，并表示自己 “ 几乎不用碰键盘 ”。他说，这让他能够 “ 忘记代码的存在 ”，将繁琐工作交给人工智能处理，自己只需在顶层指挥。卡帕西的帖子迅速走红，许多人也表示他们正在采用同样的做法。",
+    "然而，据某些说法，“ 氛围编程 ” 的进展并不顺利。据称，卡帕西通过提示词生成的代码效率低下，且充满无法修正的错误。更糟的是，使用这种方法的程序员表示，他们不仅忘记了代码的存在，甚至忘记了如何去写代码。就像语言读写能力一样，编程这门技能也遵循 “ 用进废退 ” 的规律。初步研究表明，长期使用人工智能可能导致人类创造力下降。",
+    "一种与 “ 氛围编程 ” 类似的技术已经进入市场。谷歌在 2024 年宣称，公司超过 25% 的代码由人工智能编写；微软近期也公布了类似数据，同时裁减了数千名员工，其中包括许多软件工程师。亚马逊同样采用了精简化的人工智能编程流程，员工们表示这从根本上改变了软件工程的性质，将原本需要脑力投入的工作，变得更像是工厂里的苦差事。人工智能公司自身也看到了这一趋势：例如，OpenAI 正在洽谈以高达 30 亿美元的价格收购提供人工智能编程助理的公司 Windsurf。",
+    "计算机科学在过去十年间始终是美国最热门的专业之一。但随着人工智能承担编程任务的能力增强，无论是初创企业还是科技巨头，雇佣的初级计算机科学人才都越来越少。有报道显示，在各大人工智能公司，软件工程岗位的招聘量在 2024 年期间从每月约 3,000人的峰值降至近乎为零。如果计算机科学专业入学人数随着岗位消失而大幅减少，从教育到就业的整个人才输送管道或将面临崩溃。",
+    "聊天机器人可能先威胁技术类岗位而非写作类工作，这并不令人意外。它们极擅长预测考试和习题集中大量标准问题的答案。而许多量化工作恰恰使用的是那种极其简单的代码。我那位处理电子表格的学生，与成千上万不需要真正做数学运算或编写复杂代码、只需对公司数据集进行重新格式化、移动和提取简单答案的职场人士如出一辙。对这类极为普遍的工作，以及从事这类工作所需的基础量化技能，人工智能构成了潜在的巨大威胁。",
+    "令人担忧的是，我们整个社会将不仅丧失文字素养，更将失去数学素养。人工智能似乎正在加剧一个令人担忧的趋势 —— 我们的基础教育正在辜负年轻一代。这场危机直指教育最核心的要素：阅读、写作与算术。",
+    "我给年轻学生的建议是学习语言和数学。当你与聊天机器人对话时，你正运用日常语言与一个数学系统交流，而这个系统也会回应你。单一技术技能已不足以应对市场中的不可预测结果，唯有掌握更广博的数学与语言知识方能适应变局。尽管某些行业的岗位可能消失，但我们始终需要能够理解人工智能的人。",
+    "运营 ChatGPT 竞争对手 Claude 的 Anthropic 公司负责人近日坦言，我们对人工智能的工作原理 “ 一无所知 ”。他并非指工程师不知道如何编写大型语言模型的代码，而是指人类尚未理解这些系统如何与意义产生交互。为何聊天机器人能运用语言？这种能力对其底层的数学过程意味着什么？这类深刻问题仍需人类来解答。要在人工智能时代理解自身文化，我们将需要高阶数学课程以及对文学和语言学的深入研究。或许学生所需的关键洞见会来自一门关于《堂吉诃德》的课 —— 尽管这听起来可能有些不切实际。",
+    "换句话说，我认为在人工智能时代，我们必须回归博雅教育才能找到前进之路。对当今的学生而言，学习数学与语言或许是保持足够灵活性以应对瞬息万变的市场的唯一途径 —— 在这个市场中，一个计算机科学学位已不足以保障就业。但这也是一种方式：在面对我们亲手打造的这些奇异机器时，深化自身对人性的理解，并真正理解它们。而这一点，是人工智能永远无法企及的。"
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词（或词组）\n\n\n______: made or happening for a particular purpose or need, not planned in advance\n______: unable to understand and use basic numbers in calculations\n\n\n\n\n2. 一词多义\n\n\nWhich of the following underlined word is closest in meaning to the one in the sentence \"…one told me\nthat he had been taught in high school that whenever he had a spreadsheet full of data (such as results\nfrom a lab experiment or information collected from a survey), he could write a quick bit of code to parse\nand analyze that data.\"? ____\n\n\nA. We parse every moment for clues to why he took his life.\nB. These days, children aren't taught how to parse a sentence.\nC. Before version 3.0, a stream was converted to a string before being parsed.\nD. The economist parses how emotion, cognition, and perception shape business risk.\n\n\n\n\n3. 翻译：根据给定中文回译英文\n\n\n单一技术技能已不足以应对市场中的不可预测结果，唯有掌握更广博的数学与语言知识方能适应\n变局。尽管某些行业的岗位可能消失，但我们始终需要能够理解人工智能的人。\n\n\n_____________________________________________________________________________________\n___________________________________________________________________________________",
+  "answers": "1. ad hoc; innumerate\n2. C\n3. Technical skills won't be enough to deal with the unpredictable results in markets, so a broad-\nbased knowledge of math and language will be the only way to adapt. And while jobs might disap-\npear in one sector, we will always need humans who can make sense of A.I.",
+  "vocabulary": [
+    {
+      "term": "panic",
+      "text": "panic /ˈpænɪk/ n. 恐慌，惊慌\n○ a sudden strong feeling of fear that prevents reasonable\nthought and action\n○ e.g. When the fire alarm rang, there was widespread panic\nin the building. 当火警响起时，大楼里一片恐慌。\npass for (passes for) 足以冒充，可被看作\n○ to be accepted as or treated as sth., often when it is not\n○ e.g. His imitation of the celebrity was so good it could pass\nfor the real thing. 他对那位名人的模仿惟妙惟肖，简直可\n以以假乱真。",
+      "file": "07-23/card-5-0-0.webp"
+    },
+    {
+      "term": "diminish",
+      "text": "diminish /dɪˈmɪnɪʃ/ v. 减少，削弱，贬低\n○ to reduce or be reduced in size, importance, or value\n○ e.g. The intense training did not diminish their enthusiasm\nfor the game. 高强度的训练并未削弱他们对比赛的热情。",
+      "file": "07-23/card-5-0-1.webp"
+    },
+    {
+      "term": "undermine",
+      "text": "undermine /ˌʌndərˈmaɪn/ v. 暗中破坏，逐渐削弱 …… 的\n根基\n○ to make sb. less confident, less powerful, or less likely to\nsucceed, or to make sth. weaker, often gradually\n○ e.g. Constant criticism can undermine a person's self-\nconfidence. 持续的批评会逐渐削弱一个人的自信心。",
+      "file": "07-23/card-5-0-2.webp"
+    },
+    {
+      "term": "parse",
+      "text": "parse /pɑːrs/ v.（对句子）作语法分析；（计算机）解析\n○ to divide a sentence into parts and describe the grammar of\neach word or part\n○ to examine computer data and change it into a form that\ncan be easily read or understood\n○ e.g. The program is designed to parse complex data from\nvarious sources. 这个程序被设计用来解析来自不同来源的\n复杂数据。",
+      "file": "07-23/card-5-0-3.webp"
+    },
+    {
+      "term": "numeracy",
+      "text": "numeracy /ˈnuːmərəsi/ n. 识数，计算能力，量化素养\n○ the ability to understand and work with numbers\n○ e.g. In today's data-driven world, numeracy is as important\nas literacy. 在当今数据驱动的世界里，量化素养与读写能\n力同等重要。",
+      "file": "07-23/card-5-0-4.webp"
+    },
+    {
+      "term": "literacy",
+      "text": "literacy /ˈlɪtərəsi/ n. 读写能力，识字\n○ the ability to read and write\n○ e.g. The government has launched a new campaign to\nimprove adult literacy. 政府发起了一项新运动以提高成人\n读写能力。",
+      "file": "07-23/card-5-0-5.webp"
+    },
+    {
+      "term": "ad hoc",
+      "text": "ad hoc /ˌæd ˈhɒk/ adj. 临时的，特别安排的，即兴的\n○ (from Latin) made or happening for a particular purpose or\nneed, not planned in advance\n○ e.g. We had to make some ad hoc changes to the plan. 我\n们不得不对计划做一些临时改动。\ngrunt work 苦差事\n○ (informal) hard boring work\n○ e.g. Too many people had too little patience for the grunt\nwork necessary for long-term success. 太多的人都没有耐性\n为以后的成功去做眼下必需的苦差事。\n○ grunt /ɡrʌnt/ n. 做苦工的低阶士兵\n○ (informal) a low-ranking soldier or a person who does\nordinary and boring work\n○ e.g. In the army, he started as a grunt, doing all the\ntoughest tasks. 在军队里，他从一个步兵干起，做了所有\n最艰苦的工作。",
+      "file": "07-23/card-5-0-6.webp"
+    },
+    {
+      "term": "riddle (riddled)",
+      "text": "riddle (riddled) /ˈrɪdl/ v. 使 …… 布满窟窿",
+      "file": "07-23/card-5-0-7.webp"
+    },
+    {
+      "term": "streamline (streamlined)",
+      "text": "streamline (streamlined) /ˈstriːmlaɪn/ v. 优化，精简\n○ to improve a business, organization, process, etc. by\nmaking it more modern or simple\n○ e.g. The company streamlined its production process to\nincrease output. 公司优化精简了其生产流程以提高产量。",
+      "file": "07-23/card-5-1-0.webp"
+    },
+    {
+      "term": "drudgery",
+      "text": "drudgery /ˈdrʌdʒəri/ n. 苦工，乏味的苦差事\n○ hard boring work\n○ e.g. He hated the drudgery of his nine-to-five office job. 他\n讨厌他朝九晚五办公室工作中的苦差事。\nthe writing on the wall 不祥之兆，败局已定的迹象\n○ the clear signs that sth. will fail or no longer exist\n○ e.g. When the company lost its biggest client, everyone\nsaw the writing on the wall. 当公司失去了其最大的客户时，\n所有人都看到了不祥之兆。",
+      "file": "07-23/card-5-1-1.webp"
+    },
+    {
+      "term": "pipeline",
+      "text": "pipeline /ˈpaɪplaɪn/ n.（持续的）渠道，输送线\n○ a system for supplying sth., or a system for a process to\nhappen\n○ e.g. The university has a strong pipeline of talented\nstudents applying each year. 这所大学每年都有源源不断的\n优秀学生前来申请。",
+      "file": "07-23/card-5-1-2.webp"
+    },
+    {
+      "term": "innumerate",
+      "text": "innumerate /ɪˈnuːmərət/ adj. 不懂数学的，数盲的\n○ unable to understand and use basic numbers in calculations\n○ e.g. It's surprising how many adults are functionally\ninnumerate and struggle with everyday math. 令人惊讶的是，\n有许多成年人实际上是数盲，难以应付日常的数学问题。",
+      "file": "07-23/card-5-1-3.webp"
+    },
+    {
+      "term": "exacerbate (exacerbating)",
+      "text": "exacerbate (exacerbating) /ɪɡˈzæsərbeɪt/ v. 使加剧，使恶\n化\n○ to make sth. that is already bad even worse\n○ e.g. The new trade tariffs will only exacerbate the\neconomic downturn. 新的贸易关税只会加剧经济衰退。",
+      "file": "07-23/card-5-1-4.webp"
+    },
+    {
+      "term": "broad-based",
+      "text": "broad-based /ˌbrɔːd ˈbeɪst/ adj. 基础广泛的，全面的\n○ involving a wide range of people, things, or ideas\n○ e.g. The reform has broad-based support from all sectors of\nsociety. 这项改革得到了社会各界的广泛支持。",
+      "file": "07-23/card-5-1-5.webp"
+    },
+    {
+      "term": "quixotic",
+      "text": "quixotic /kwɪkˈsɑːtɪk/ adj. 堂吉诃德式的，过分理想化的，\n不切实际的\n○ having or showing ideas that are brave and romantic but\nalso foolish and not practical\n○ e.g. He has a quixotic plan to save the world all by himself.\n他有一个独自拯救世界的不切实际的计划。\nliberal arts 博雅教育，通识教育\n○ college or university subjects, such as history, languages,\nand literature, that develop general knowledge and thinking\nskills rather than practical or technical skills\n○ e.g. A liberal arts education teaches you how to think\ncritically about a wide range of topics. 博雅教育教你如何对\n广泛的议题进行批判性思考。",
+      "file": "07-23/card-5-1-6.webp"
+    }
+  ],
+  "paragraphTranslations": [
+    "人工智能扼杀了数学思维\n\nChatGPT 于两年半前问世，从那以后，我们就一直处于公众恐慌之中。人工智能写出的内容足以以假乱真，这引发了人们的担忧：过度依赖机器生成的文本会削弱我们进行高水平读写的能力。我们听说大学论文已 “ 死 ”，还有数量惊人的学生借助人工智能工具在大学期间作弊。这有可能同时破坏就业、教育和艺术的未来。",
+    "泰坦尼克号确实正在冲向冰山，但眼下最大的问题 —— 至少就目前而言 —— 并非大学论文、小说或办公室备忘录，而是计算机代码。去年我在教授一门关于人工智能、语言与哲学的课程时意识到了这一点。当我问学生们是如何使用聊天机器人时，有个学生告诉我，他高中时学到的是，只要遇到满是数据的电子表格（比如实验室实验结果或调查收集的信息），就可以写一小段代码来解析和分析这些数据。但他说，现在他直接把电子表格丢给 ChatGPT 就行了，它分析得更快，而且几乎不需要他做什么。",
+    "那一刻我恍然大悟：人工智能对量化素养 —— 即我们运用数学知识进行量化推理的能力 —— 带来的挑战，丝毫不亚于它对读写能力的挑战。",
+    "今年 2 月，人工智能工程师安德烈 · 卡帕西（Andrej Karpathy）在 X 平台上发文称，他正在实践一种他称之为 “ 氛围编程 ”（vibecoding）的新型软件开发方式。他仅需对聊天机器人发出一系列语音指令，就能对数据进行临时实验，并表示自己 “ 几乎不用碰键盘 ”。他说，这让他能够 “ 忘记代码的存在 ”，将繁琐工作交给人工智能处理，自己只需在顶层指挥。卡帕西的帖子迅速走红，许多人也表示他们正在采用同样的做法。",
+    "然而，据某些说法，“ 氛围编程 ” 的进展并不顺利。据称，卡帕西通过提示词生成的代码效率低下，且充满无法修正的错误。更糟的是，使用这种方法的程序员表示，他们不仅忘记了代码的存在，甚至忘记了如何去写代码。就像语言读写能力一样，编程这门技能也遵循 “ 用进废退 ” 的规律。初步研究表明，长期使用人工智能可能导致人类创造力下降。",
+    "一种与 “ 氛围编程 ” 类似的技术已经进入市场。谷歌在 2024 年宣称，公司超过 25% 的代码由人工智能编写；微软近期也公布了类似数据，同时裁减了数千名员工，其中包括许多软件工程师。亚马逊同样采用了精简化的人工智能编程流程，员工们表示这从根本上改变了软件工程的性质，将原本需要脑力投入的工作，变得更像是工厂里的苦差事。人工智能公司自身也看到了这一趋势：例如，OpenAI 正在洽谈以高达 30 亿美元的价格收购提供人工智能编程助理的公司 Windsurf。",
+    "计算机科学在过去十年间始终是美国最热门的专业之一。但随着人工智能承担编程任务的能力增强，无论是初创企业还是科技巨头，雇佣的初级计算机科学人才都越来越少。有报道显示，在各大人工智能公司，软件工程岗位的招聘量在 2024 年期间从每月约 3,000人的峰值降至近乎为零。如果计算机科学专业入学人数随着岗位消失而大幅减少，从教育到就业的整个人才输送管道或将面临崩溃。",
+    "聊天机器人可能先威胁技术类岗位而非写作类工作，这并不令人意外。它们极擅长预测考试和习题集中大量标准问题的答案。而许多量化工作恰恰使用的是那种极其简单的代码。我那位处理电子表格的学生，与成千上万不需要真正做数学运算或编写复杂代码、只需对公司数据集进行重新格式化、移动和提取简单答案的职场人士如出一辙。对这类极为普遍的工作，以及从事这类工作所需的基础量化技能，人工智能构成了潜在的巨大威胁。",
+    "令人担忧的是，我们整个社会将不仅丧失文字素养，更将失去数学素养。人工智能似乎正在加剧一个令人担忧的趋势 —— 我们的基础教育正在辜负年轻一代。这场危机直指教育最核心的要素：阅读、写作与算术。",
+    "我给年轻学生的建议是学习语言和数学。当你与聊天机器人对话时，你正运用日常语言与一个数学系统交流，而这个系统也会回应你。单一技术技能已不足以应对市场中的不可预测结果，唯有掌握更广博的数学与语言知识方能适应变局。尽管某些行业的岗位可能消失，但我们始终需要能够理解人工智能的人。",
+    "运营 ChatGPT 竞争对手 Claude 的 Anthropic 公司负责人近日坦言，我们对人工智能的工作原理 “ 一无所知 ”。他并非指工程师不知道如何编写大型语言模型的代码，而是指人类尚未理解这些系统如何与意义产生交互。为何聊天机器人能运用语言？这种能力对其底层的数学过程意味着什么？这类深刻问题仍需人类来解答。要在人工智能时代理解自身文化，我们将需要高阶数学课程以及对文学和语言学的深入研究。或许学生所需的关键洞见会来自一门关于《堂吉诃德》的课 —— 尽管这听起来可能有些不切实际。",
+    "换句话说，我认为在人工智能时代，我们必须回归博雅教育才能找到前进之路。对当今的学生而言，学习数学与语言或许是保持足够灵活性以应对瞬息万变的市场的唯一途径 —— 在这个市场中，一个计算机科学学位已不足以保障就业。但这也是一种方式：在面对我们亲手打造的这些奇异机器时，深化自身对人性的理解，并真正理解它们。而这一点，是人工智能永远无法企及的。"
+  ],
+  "exerciseFocus": {
+    "stem": "parse",
+    "options": [
+      "parse",
+      "parse",
+      "parsed",
+      "parses"
+    ]
+  }
+}

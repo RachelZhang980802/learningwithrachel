@@ -1,0 +1,139 @@
+{
+  "title": "Jensen Huang says Moore's law is dead. Not quite yet",
+  "byline": "The Economist, Published Dec. 13, 2023",
+  "body": [
+    "3D components and exotic new materials can keep it going for a while longer",
+    "Two years shy of its 60th birthday, Moore's law has become a bit like Schrödinger's hypothetical cat—at once dead and alive. In 1965 Gordon Moore, one of the co-founders of Intel, observed that the number of transistors—a type of electronic component— that could be crammed onto a microchip was doubling every 12 months, a figure he later revised to every two years.",
+    "That observation became an aspiration that set the pace for the entire computing industry. Chips produced in 1971 could fit 200 transistors into one square millimetre. Today's most advanced chips cram 130m into the same space, and each operates tens of thousands of times more quickly to boot. If cars had improved at the same rate, modern ones would have top speeds in the tens of millions of miles per hour.",
+    "Moore knew full well that the process could not go on for ever. Each doubling is more difficult, and more expensive, than the last. In September 2022 Jensen Huang, the boss of Nvidia, a chipmaker, became the latest observer to call time, declaring that Moore's law was \"dead\". But not everyone agrees. Days later, Intel's chief Pat Gelsinger reported that Moore's maxim was, in fact, \"alive and well\".",
+    "Delegates to the International Electron Devices Meeting (iedm), a chip-industry shindig held every year in San Francisco, were mostly on Mr Gelsinger's side. Researchers showed off several ideas dedicated to keeping Moore's law going, from exploiting the third dimension to sandwiching chips together and even moving beyond silicon, the material from which microchips have been made for the past half-century.",
+    "A transistor is to electricity what a tap is to water. Current flows from a transistor's source to its drain via a gate. When a voltage is applied to the gate, the current is on: a binary 1. With no voltage on the gate, the current stops: a binary 0. It is from these 1s and 0s that every computer program, from climate models and Chatgpt to Tinder and Grand Theft Auto, is built.",
+    "Small is beautiful",
+    "For decades transistors were built as mostly flat structures, with the gate sitting atop a channel of silicon linking the source and drain. Making them smaller brought welcome side benefits. Smaller transistors could switch on and off more quickly, and required less power to do so, a phenomenon known as Dennard scaling.",
+    "By the mid-2000s, though, Dennard scaling was dead. As the distance between a transistor's source and drain shrinks, quantum effects cause the gate to begin to lose control of the channel, and electrons move through even when the transistor is meant to be off. That leakage wastes power and causes excess heat that cannot be easily disposed of. Faced with this \"power wall\", chip speeds stalled even as transistor counts kept rising (see chart).",
+    "In 2012 Intel began to build chips in three dimensions. It turned the flat conducting channel into a fin standing proud of the surface. That allowed the gate to wrap around the channel on three sides, helping it reassert control (see diagram). These transistors, called \"finfets\", leak less current, switch a third faster and consume about half as much power as the previous generation. But there is a limit to making these fins thinner and taller, and chipmakers are now approaching it.",
+    "The next step is to turn the fins side on such that the gate surrounds them completely, giving it maximum control. Samsung, a South Korean electronics giant, is already using such transistors, called \"nanosheets\", in its newest products. Intel and tsmc, a Taiwanese chip foundry, are expected to follow soon. By stacking multiple sheets and reducing their length, transistor sizes can drop by a further 30%.",
+    "Szuya Liao, a researcher at tsmc, compares going 3d to urban densification—replacing sprawling suburbs with packed skyscrapers. And it is not just transistors that are getting taller. Chips group transistors into logic gates, which carry out elementary logical operations. The simplest is the inverter, or \"NOT\" gate, which spits out a 0 when fed a 1 and vice versa.",
+    "Even making use of an extra dimension has its limits. Once a transistor's gate length approaches ten nanometres the channel it governs needs to be thinner than about four nanometres. At these tiny sizes—mere tens of atoms across—current leakage becomes much worse. Electrons slow down because silicon's surface roughness hinders their movement, reducing the transistor's ability to switch on and off properly.",
+    "Some researchers are therefore investigating the idea of abandoning silicon, the material upon which the computer age has been built, for a new class of materials called transition metal dichalcogenides (tmds). These can be made in sheets just three atoms thick. Many have electrical properties that mean they leak less current from even the tiniest of transistors.",
+    "T hree tmds in par ticular look promising: molybdenum disulphide, tungsten disulphide and tungsten diselenide. But while the industry has six decades of experience with silicon, tmds are much less well understood. Engineers have already found that their ultra-thin profile makes it difficult to connect transistors made from them with a chip's metal layers. Consistent production is also tricky, particularly at the scales needed for reliable mass production. And the materials' chemical properties mean it is harder to dope them to produce n-type and p-type transistors.",
+    "The atomic age",
+    "Those problems are probably not insurmountable. (Silicon suffered from doping problems of its own in the industry's early days.) At the iedm, Intel was showing off an inverter built out of tmds. But Eric Pop, an electrical engineer at Stanford University, thinks it will be a long while before they replace silicon in commercial products. For most applications, he says, silicon remains \"good enough.\"",
+    "At some point, the day will arrive when no amount of clever technology can shrink transistors still further (it is hard to see, for instance, how one could be built with less than an atom's worth of stuff). As Moore himself warned in 2003, \"no exponential is for ever.\" But, he told the assembled engineers, \"your job is delaying for ever\". Chipmakers have done an admirable job of that in the two decades since he spoke. And they have at least sketched out a path for the next two decades, too."
+  ],
+  "paragraphTranslations": [
+    "3D 零件与新的神奇的材料可以让摩尔定律再延续一段时间",
+    "只差两年就满 60 周年，摩尔定律变得有点像薛定谔假设的猫那样，同时是死的也是活的。在 1965 年，因特尔的联合创始人之一Gordon Moore 观察到能够挤进微型芯片的晶体管的数量每 12 个月可以翻一倍，晶体管是一种电子元器件，他之后将这个数字修订为了每 2 年。",
+    "这样的观察成为了一种启发激励，给整个电子运算行业设定了节奏。1971 年生产的芯片可以在 1 平方毫米装进 200 个晶体管，如今最先进的芯片可以在同样的空间中装入 1.3 亿个晶体管，每一个都变得比之前的启动速度快几万倍。\n\n摩尔非常充分地知道这个进程是不可能永远进行下去的。",
+    "每一个翻倍都会比之前的那个变得更加困难也更加昂贵。在 2022 年 9 月，英伟达这家芯片制造厂的老板黄仁勋成为了最近的一个宣告停止的观察者，声称摩尔定律已死。但是不是每个人都同意。几天后，因特尔的掌门人 Pat Gelsinger 表示摩尔公理实际上仍然活着且依然好好的。",
+    "参加国际电子设备会议的代表们大多都站在了 Gelsinger 先生这边。这是一个每年在旧金山举办的芯片行业的盛会。研究人员展示了几个为了让摩尔定律能继续下去的想法，从探究三维空间到将芯片压夹在一起，甚至向硅以外迈进，这是一种已经用来做芯片超过半个世纪的材料。",
+    "对于电流来说，晶体管就像是控制水流的龙头，电流经过一个阀门从晶体管的 S 极流向 D 极。当有一个电压施加在阀门上，电流可以流过，形成一个二进制的 1。当没有电压施加时，电流被阻断，形成一个二进制的 0。也就是从这些 1 和 0 中，构建出了每一个电脑程序，从气象模型与 Chat GPT, 到 Tinder 和侠盗猎车游戏。",
+    "小是美的",
+    "晶体管以扁平的方式被搭建了几十年，有一个阀门安置在一条硅做的连接 S 与 D 极的通路上。将其做得更小可以带来喜闻乐见的附加好处。更小的晶体管可以开关更快且耗能更少，这个现象称之为是 “Dennard 缩放比例定律 ”。",
+    "但到了 2000 年代中期，Dennard 缩放比例定律就失效了。当晶体管的 S 与 D 极的距离缩小，量子效应导致控制硅通路的阀门开始失去控制。即便在应该被关闭的情况下，电子也可以通过。当 1 与 0 的界限不再那么明确的时候，就到了设计失效的时候。这样的泄露浪费了能量，且导致无法轻易消散出去的过热。当面临这个能量墙的问题时，即便晶体管的数量继续上升，芯片的速度停滞不前了。",
+    "在 2012 年因特尔公司开始在三维空间搭建芯片。它将平的连接通道转变成了傲然耸立的鳍状物立于表面。这些被称之为 “finfets”的晶体管会漏更少的电流，相较上一代开关速度快了三分之一，且能耗也是之前的一半。但将这些鱼鳍般的结构做得更薄更高也是有极限的，而芯片制造者们现在正在逼近这样的极限。",
+    "下一步就是将这些鳍状结构放倒，这样 Gates 就把它们全都包裹住，给予它最大的控制。三星，一个南韩电子巨头，已经在其最新产品中使用这种晶体管，称之为纳米层。因特尔与台湾芯片厂台积电，预计会跟随。通过将多层的硅叠起来并缩短它们的长度，晶体管的大小可以进一步缩小 30%。",
+    "一位来自台积电的研究员 Szuya Liao，将向 3D 方向发展与城市密集化发展相比较，将不断扩张的城郊变成了拥挤在一起的摩天大楼。不只是晶体管变得更高了这么简单。芯片将晶体管搭配形成逻辑门，这样可以开展基础的逻辑处理。最基础的是反相器，或者叫非门。如果给它一个 1，它会吐出一个 0，反之亦然。",
+    "即使利用额外的维度也有其局限性。一旦晶体管的栅长接近十纳米，它所控制的通道就需要比四纳米还要薄。在这种微小尺寸下，即使是微小的晶体管，电流泄漏也会变得更严重。电子减速是因为硅表面的粗糙度阻碍了它们的运动，从而降低了晶体管的开关能力。",
+    "因此，一些研究人员正在研究放弃硅这种构建计算机时代的材料，转而使用一种称为过渡金属二硫化物（tmds）的新材料类别。这些材料可以制成只有三个原子厚度的薄片。其中许多材料具有电学特性，即使是最微小的晶体管也能减少电流泄漏。",
+    "三种 tmds 材料特别有前景：二硫化钼、二硫化钨和二硒化钨。但是，尽管硅材料的应用已经有 60 年的经验，对于 tmds 的了解要少得多。工程师们已经发现，它们的超薄特性使得难以将由它们制造的晶体管与芯片的金属层连接起来。一致的生产也很棘手，特别是在可靠的大规模生产所需的尺度上。而且这些材料的化学特性意味着更难进行掺杂以制造 n 型和 p 型晶体管。",
+    "原子时代",
+    "这些问题可能并非不可克服。（硅在行业早期也遇到了自身的掺杂问题。）在 iedm 上，英特尔展示了一款由 tmds 构建的反相器。但斯坦福大学的电气工程师埃里克 · 波普认为，在商业产品中取代硅还需要很长时间。他表示，对于大多数应用来说，硅仍然 “ 足够好 ”。",
+    "在某个时刻，将来会出现这样一天，再聪明的技术也无法进一步缩小晶体管的尺寸（很难想象，比一个原子的物质还要少）。正如摩尔本人在 2003 年所警告的那样，“ 没有哪个指数函数是永恒的。” 但他告诉在场的工程师们，“ 你们的工作就是延缓这个过程 ”。自从他讲话以来的二十年里，芯片制造商在这方面做得非常出色。而且他们至少也为未来的二十年勾勒出了一条道路。"
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n\n______: to push or force sb. / sth. into a small space\n______: a big noisy party\n\n\n\n\n2. 一词多义\n\nWhich of the following underlined word is closest in meaning to the one in the sentence \"Faced with\nthis \"power wall\", chip speeds stalled even as transistor counts kept rising. \"? ____\n\n\nA. The car stalled and refused to start again.\nB. Discussions have once again stalled.\nC. See if you can stall her while I finish searching her office.\nD. Thomas had spent all week stalling over his decision.\n\n\n\n\n3. 翻译：根据给定中文回译英文\n\n\n参加国际电子设备会议的代表们大多都站在了 Gelsinger 先生这边。这是一个每年在旧金山举办\n的芯片行业的盛会。\n\n\n_____________________________________________________________________________________\n___________________________________________________________________________________",
+  "answers": "1. cram; shindig\n2. B\n3. Delegates to the International Electron Devices Meeting (iedm), a chip-industry shindig held ev-\nery year in San Francisco, were mostly on Mr Gelsinger's side.",
+  "vocabulary": [
+    {
+      "term": "exotic",
+      "text": "exotic /ɪɡˈzɒtɪk/ adj. 异域风情的\n○ unusual and exciting because of coming from far away\n○ e.g. exotic flower 异域风情的花"
+    },
+    {
+      "term": "keep it going",
+      "text": "keep it going 帮助某人 / 物克服困难情况，继续以原来的\n状态进行活动\n○ e.g. The positive feedback I was getting really kept me\ngoing. 获得的正面反馈真的支撑我坚持了下来。"
+    },
+    {
+      "term": "cram (crammed)",
+      "text": "cram (crammed) /kræm/ v. 挤满，塞满\n○ to push or force sb. / sth. into a small space\n○ e.g. He crammed eight people into his car. 他往他的车里\n硬塞进八个人。"
+    },
+    {
+      "term": "shindig",
+      "text": "shindig /ˈʃɪndɪɡ/ n. 盛大而喧闹的聚会\n○ a big noisy party\n○ e.g. We're gonna have a little shindig over at our house\ntonight. 我们准备今天晚上在我家举行一次聚会。"
+    },
+    {
+      "term": "atop",
+      "text": "atop /əˈtɒp/ prep. 在 ... 上\n○ on or at the top of\n○ e.g. Under the newspaper, atop a sheet of paper, lay an\nenvelope. 报纸下面的一张纸上，放着一个信封。"
+    },
+    {
+      "term": "silicon",
+      "text": "silicon /ˈsɪlɪkən/ n. 硅\n○ Silicon is an element that is found in sand and in minerals\nsuch as quartz and granite.\n○ e.g. The new chip will be made from a piece of silicon\nabout the size of a postage stamp. 这种新的芯片将由大约邮\n票大小的一块硅片制成。"
+    },
+    {
+      "term": "scale (scaling)",
+      "text": "scale (scaling) /skeɪl/ v. 按比例缩小（或放大）\n○ to change the size of sth.\n○ e.g. Text can be scaled from 4 points to 108 points without\nany loss of quality. 正文可以从 4 点变到 108 点，但印刷质\n量丝毫不会降低。"
+    },
+    {
+      "term": "quantum",
+      "text": "quantum /ˈkwɒntəm/ adj. 量子的\n○ In physics, quantum theory and quantum mechanics are\nconcerned with the behaviour of atomic particles.\n○ e.g. Both quantum mechanics and chaos theory suggest a\nworld constantly in flux. 量子力学和混沌理论都指出世界\n处在不断变化中。"
+    },
+    {
+      "term": "dispose of (disposed of)",
+      "text": "dispose of (disposed of) 摆脱，丢弃\n○ to get rid of sth esp by throwing it away\n○ e.g. They have no way to dispose of the hazardous waste\nthey produce. 他们没法处理那些由他们制造出来的危害性\n废弃物。"
+    },
+    {
+      "term": "stall (stalled)",
+      "text": "stall (stalled) /stɔːl/ v. 暂缓，搁置，停顿\n○ to stop sth. from happening until a later date\n○ e.g. attempts to revive the stalled peace plan 旨在重新启\n动搁置的和平计划的努力"
+    },
+    {
+      "term": "fin",
+      "text": "fin /fɪn/ n. 鳍状物，翼（车辆、航空器等用以保持平衡等\n的突出窄扁部分）\n○ a thin flat part that sticks out from the body of a vehicle, an\naircraft, etc., used for improving its balance and movement\n○ e.g. tail fins 垂直尾翼"
+    },
+    {
+      "term": "foundry",
+      "text": "foundry /ˈfaʊndri/ n. 铸造厂\n○ a factory where metal or glass is melted and made into\ndifferent shapes or objects\n○ e.g. an iron foundry 铸铁厂"
+    },
+    {
+      "term": "stack (stacking)",
+      "text": "stack (stacking) /stæk/ v. （使）放成整齐的一叠（或一摞、\n一堆）\n○ to arrange objects neatly in a pile\n○ e.g. Do these chairs stack? 这些椅子能摞起来吗？"
+    },
+    {
+      "term": "densification",
+      "text": "densification /ˌdensɪfɪˈkeɪʃən/ n. 致密化\n○ e.g. Densification of the product could be substantial. 产品\n的致密化可能相当重要。"
+    },
+    {
+      "term": "molybdenum",
+      "text": "molybdenum /məˈlɪbdənəm/ n. 钼"
+    },
+    {
+      "term": "disulphide",
+      "text": "disulphide /daɪˈsʌlfaɪd/ n. 二硫化物"
+    },
+    {
+      "term": "tungsten",
+      "text": "tungsten /ˈtʌŋstən/ n. 钨"
+    },
+    {
+      "term": "diselenide",
+      "text": "diselenide /dai'selinaid/ n. 联硒化物"
+    },
+    {
+      "term": "exponential",
+      "text": "exponential/ˌekspəˈnenʃl/ adj. 越来越快的\n○ becoming faster and faster\n○ e.g. exponential growth/increase 越来越快的增长"
+    }
+  ],
+  "optionMeanings": [
+    "汽车熄火",
+    "谈判停滞",
+    "拖住某人以争取时间",
+    "迟迟不作决定"
+  ],
+  "exerciseFocus": {
+    "stem": "stalled",
+    "options": [
+      "stalled",
+      "stalled",
+      "stall",
+      "stalling"
+    ]
+  }
+}

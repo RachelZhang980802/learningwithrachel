@@ -1,0 +1,331 @@
+{
+  "title": "Nobel Prize in Physics honors research on black holes",
+  "byline": "Physics Today · Author/publication date not stated in handout.",
+  "body": [
+    "6 October 2020 The Royal Swedish Academy of Sciences has decided to award the Nobel Prize in Physics 2020 with one half to Roger Penrose University of Oxford, UK \"for the discovery that black hole formation is a robust prediction of the general theory of relativity\" and the other half jointly to Reinhard Genzel Max Planck Institute for Extraterrestrial Physics, Garching, Germany and University of California, Berkeley, USA and Andrea Ghez University of California, Los Angeles, USA \"for the discovery of a supermassive compact object at the centre of our galaxy.\"",
+    "A mathematical perspective",
+    "By 1964, when Penrose started thinking about black holes, the problem was well established. A mathematical oddity appeared in Karl Schwarzschild's 1916 solution to Albert Einstein's field equations for the curved spacetime around a mass of radius r: Some terms of the Schwarzschild solution vanish or diverge for r = 0 and r = 2GM/c^2.",
+    "Twenty years later, J. Robert Oppenheimer tried to make sense of that observation by studying the collapse of a spherical cloud of matter down to a single point. He and his student Hartland Snyder were the first to realize that the second notable r value was the radius within which starlight, retarded by gravity, would no longer reach outside observers: the event horizon. But Oppenheimer's assumption of spherical symmetry aroused skepticism about whether such a circumstance would occur in real life.",
+    "Penrose became interested in gravitational singularities early in his career after he attended a lecture by David Finkelstein on the Schwarzschild solution. Penrose's background was in mathematics, and he had never taken a formal physics course. But he devoted himself to learning physics on his own and through discussions with astrophysicist Dennis Sciama and others.",
+    "In 1964 he devised a topological picture of gravitational collapse without assuming spherical symmetry. Doing so required some new mathematical methods, including the notion of a trapped surface, in which all light orthogonal to the two-dimensional surface converges. He found that inside the event horizon, the radial direction becomes time-like, reversing out of the black hole becomes impossible, and all matter ends up at the singularity. He also identified a point of no return—the formation of a trapped surface—after which the collapse into a black hole is inevitable.",
+    "Roger Penrose included this spacetime diagram in his pivotal 1965 paper. Credit: R. Penrose, Phys. Rev. Lett. 14, 57 (1965) After Penrose's analysis, black holes became the prevailing explanation for quasars, the point-like extragalactic objects whose luminosity and variability had puzzled researchers. His research helped turn the opinion on black holes from unlikely-to-occur theoretical entities to a plausible explanation of quasars, blazars, and other active galactic nuclei. His subsequent research elucidated black holes' structure and rotational energy.",
+    "Looking locally",
+    "Penrose's insights had provided an explanation for quasars. But those luminous objects also brought up a question that hit closer to home: If many galaxies have central black holes, then what about the Milky Way? Although it was clear that the galactic center isn't exactly spewing radiation like a quasar, it does broadcast x-ray and radio signals that are consistent with the presence of a supermassive black hole.",
+    "As a postdoc at Berkeley in the 1980s, Genzel worked with 1964 Nobel laureate Charles Townes to use IR spectroscopy to track gas clouds orbiting 26 000 light-years away near the galactic center. Though their finding of steeply rising velocities with decreasing distance to the center suggested a massive, compact source of gravitation, the evidence wasn't definitive, as the gas clouds could conceivably be influenced by forces besides gravity. The clincher would be to resolve the motion of stars—which are essentially point sources—located so close to the center of mass that no other known object aside from a black hole could be responsible.",
+    "Both Genzel and Ghez set out in the mid 1990s to make such observations. The task required large ground-based telescopes operating in the near-IR, an optimal wavelength range for detecting photons that can escape the dust-filled galactic center. Genzel and colleagues began observing with the 3.6m New Technology Telescope in Chile in 1992; Ghez and her team started three years later with a 10m telescope at Hawaii's Keck Observatory.",
+    "Large aperture alone wasn't enough to spatially resolve individual stars in the galaxy's crammed core. Both laureates independently developed new methods of speckle imaging, a technique that corrects for the distortions caused by Earth's roiling atmosphere by stacking a series of rapid exposures in a way that brings the smeared light of individual stars into crisp alignment—enough to pinpoint their gradually changing locations. Previously, the technique had been limited largely to optical observing. In 1997, capitalizing on their speckle imaging–enhanced observations, both groups released measurements of the proper motion of stars at the galactic center that strongly favored the black hole explanation.",
+    "Although speckle imaging was crucial for their initial success, the addition of adaptive optics to their repertoire—Ghez at Keck and Genzel at the 8m Very Large Telescope in Chile—enabled the precision observations that put the existence of the supermassive black hole beyond reasonable doubt. The technique entails using a bright reference object such as a laser-projected guide star to measure the distortion of light due to Earth's atmosphere and then, in real time, adjust a deformable mirror to counteract that distortion.",
+    "Adaptive optics at ESO's Paranal Observatory enables an observation of the galactic center. Credit: ESO/Y. Beletsky By applying adaptive optics, both groups not only improved spatial resolution, but they also conducted spectroscopic analyses to derive stellar velocities in three dimensions and chart precise orbits. In 2002 the researchers reported measurements of stars moving too quickly and tightly to be orbiting anything other than a black hole (see Physics Today, February 2003, page 19). \"They worked independently with different instruments, different processes, and different systematics, but they always got consistent results,\" says Alessia Gualandris, an astrophysicist at the University of Surrey, UK.",
+    "The standout object in the observations, dubbed S0-2 by Ghez's group and S2 by Genzel's, is a bright star that approaches within about 17 light-hours of Sagittarius A* every 16 years in a highly elliptical orbit. Aside from solidifying the black hole case, S0-2 and its imperiled stellar neighbors have stimulated other astrophysical research. Spectroscopic analyses indicate S0-2 is a hot young star, which has left theorists wondering how such a star could form so close to a supermassive black hole and its disruptive tidal forces. Genzel and Ghez's work provides an essential case study for researchers trying to understand how a galaxy's supermassive black hole regulates its evolution and star formation, says astrophysicist Rosemary Wyse of Johns Hopkins University.",
+    "Stars orbit Sagittarius A* (denoted by a star) in this animation. Credit: Andrea Ghez and her research team at UCLA; data sets obtained with the W. M. Keck telescopes Having made an ironclad case for the Milky Way's black hole, both laureates continue to zoom in closer toward Sagittarius A*'s event horizon. Earlier this year Genzel and the GRAVITY collaboration used the combined data from four telescopes to measure the precession of S2's orbit about the black hole, a rare exploration of general relativity in the strong-field regime.",
+    "Genzel and Ghez could get additional validation from the Event Horizon Telescope collaboration, which is exploiting the resolving power of a worldwide network of radio telescopes to image the silhouettes of two nearby supermassive black holes. One is M87*, whose initial portrait was released last year. The researchers are currently processing observations of the other target: Sagittarius A*."
+  ],
+  "paragraphTranslations": [
+    "2020年10月6日，瑞典皇家科学院决定将2020年诺贝尔物理学奖的一半授予英国牛津大学的罗杰·彭罗斯，“以表彰他对黑洞形成是广义相对论稳健预测的发现”；另一半则共同授予德国加兴的马克斯·普朗克地外物理研究所与美国加州大学伯克利分校，“以表彰他们对银河系中心存在超大质量致密天体的发现”。",
+    "数学视角",
+    "到1964年，当彭罗斯开始思考黑洞问题时，这一问题已经得到充分验证。在卡尔·施瓦茨希尔德于1916年对阿尔伯特·爱因斯坦场方程的求解中，出现了一种数学奇异性，该奇异性出现在半径为r的质量周围的弯曲时空中：对于r = 0和r = 2GM/c^2，施瓦茨希尔德解中的某些项会消失或发散。",
+    "二十年后，J. 罗伯特·奥本海默通过研究物质球状云崩塌为单个点这一现象，试图理解这一现象。他和他的学生哈特兰·斯奈德是第一个意识到第二个显著的r值即恒星光线因重力而受阻、无法到达外部观察者的范围——即事件视界。但奥本海默对球对称性的假设引发了人们对这种情况是否会在现实生活中发生的质疑。",
+    "在参加大卫·芬克尔斯坦关于施瓦西解的讲座后，彭罗斯在职业生涯早期对引力奇点产生了兴趣。彭罗斯原本是数学专业出身，从未修过正式的物理课程。但他通过自学，以及与天体物理学家丹尼斯·西亚玛等人的交流，致力于学习物理。",
+    "1964年，他提出了一种非球对称 gravitational collapse的拓扑模型。为此需要一些新的数学方法，包括“被捕获表面”的概念——所有垂直于该二维表面的光都会在此处汇聚。他发现，在事件视界内部，径向方向变得时间类，从黑洞中逃逸变得不可能，所有物质最终都会聚集在奇点处。他还发现了一个无法返回的点——被捕获表面的形成——在此之后，坍缩成黑洞是不可避免的。",
+    "罗杰·彭罗斯在其具有里程碑意义的1965年论文中包含了这个时空图。来源：R. 彭罗斯，《物理评论快报》第14卷，第57页，1965年。经过彭罗斯的分析后，黑洞成为解释类星体的主流理论，这些点状的外星系天体其亮度和变化性曾让研究人员感到困惑。他的研究帮助将关于黑洞的观点从“不可能存在的理论实体”转变为对类星体、暴星体及其他活动星系核的合理解释。他随后的研究阐明了黑洞的结构和旋转能量。",
+    "局部查看",
+    "彭罗斯的见解为类星体提供了解释。但这些发光的天体也引发了一个更贴近现实的问题：如果许多星系都有中心黑洞，那么银河系又如何呢？虽然很明显星系中心并不像类星体那样大量释放辐射，但它确实会发出与超大质量黑洞存在相一致的X射线和无线电信号。",
+    "在1980年代作为伯克利的博士后，根策尔与1964年诺贝尔 laureate查尔斯·汤斯合作，利用红外光谱技术追踪位于银河中心附近、距离26,000光年远的气体云。尽管他们发现随着距离中心距离的减小，气体云的速度急剧增加，这暗示了一个巨大的、紧凑的引力源，但证据并不确定，因为这些气体云可能受到除引力之外的其他力的影响。决定性的证据是分析恒星的运动情况——恒星本质上属于点源——它们位于质量中心如此近的位置，除了黑洞之外，没有其他已知物体能够成为其成因。",
+    "在1990年代中期，根泽尔和盖兹都着手进行此类观测。这项任务需要使用近红外波段的大型地面望远镜，这是探测能从尘埃覆盖的银河中心逃逸出的光子的理想波长范围。1992年，根泽尔及其同事开始使用智利的3.6米新科技望远镜进行观测；三年后，盖兹及其团队在夏威夷的凯克天文台使用10米望远镜开始观测。",
+    "仅依靠大孔径观测，不足以在银河系拥挤的核心区域分辨出单个恒星的位置。两位获奖者独立开发了新的斑点成像技术，这种技术通过堆叠一系列快速曝光图像来纠正地球动荡大气造成的失真，从而使单个恒星的模糊光线变得清晰一致，足以确定它们不断变化的位置。此前，这种技术主要局限于光学观测领域。1997年，利用这种经过改进的斑点成像观测方法，两个团队发布了银河系中心恒星的自行测量数据，这些数据强烈支持黑洞的解释。",
+    "虽然斑点成像技术对他们的初步成功至关重要，但加入自适应光学技术——由基克大学的Ghez和智利8米甚大望远镜的Genzel所进行——使得他们能够进行精确观测，从而证明这个超大质量黑洞的存在是毋庸置疑的。该技术利用如激光投影的参考星这样的明亮参考对象，测量由于地球大气层导致的光线畸变，然后实时调整可变形镜子以抵消这种畸变。",
+    "ESO的帕拉纳尔天文台采用自适应光学技术，得以观测银河系中心。来源：ESO/Y. Beletsky。通过应用自适应光学技术，这两个团队不仅提升了空间分辨率，还进行了光谱分析，从而得出恒星的三维运动速度和精确轨道。2002年，研究人员报告称，有些恒星的运动速度过快、距离过近，表明它们可能并非围绕任何天体运动，而是围绕黑洞运动（参见《物理今日》2003年2月第19页）。“他们各自使用不同的仪器、不同的流程以及不同的系统，但始终获得一致的结果，”英国萨里大学的天体物理学家亚历西娅·古兰德里斯说。",
+    "在观测中引人注目的天体，被Ghez的团队称为S0-2，被Genzel的团队称为S2，是一颗明亮的恒星。它每16年沿着高度椭圆的轨道，以约17光小时的距离接近人马座A*。除了进一步确认黑洞理论外，S0-2及其处于危险状态的恒星邻居也激发了其他天体物理研究。光谱分析表明，S0-2是一颗热年轻的恒星，这让理论学家们思考，如此一颗恒星如何能如此靠近一个超大质量黑洞及其具有破坏性的潮汐力而形成。约翰霍普金斯大学的天体物理学家罗丝玛丽·怀斯表示，Genzel和Ghez的研究为那些试图理解星系中的超大质量黑洞如何调节其演化和恒星形成的研究人员提供了重要的研究案例。",
+    "在这段动画中，星星围绕人马座A*（以一颗恒星表示）运行。来源：加州大学洛杉矶分校的Andrea Ghez及其研究团队；数据来自W. M. Keck望远镜的观测结果。在为银河系黑洞提供确凿证据之后，两位研究者继续以更近的距离观察人马座A*的事件视界。今年早些时候，Genzel和GRAVITY合作组利用四台望远镜的联合数据，测量了S2围绕黑洞的轨道进动情况，这是一次在强场条件下对广义相对论的罕见探索。",
+    "根泽尔和盖兹可以从事件视界望远镜合作项目中获得更多验证，该项目利用全球范围内的射电望远镜网络的分辨能力，来拍摄两个邻近的超大质量黑洞的轮廓图像。其中一个是M87*，其初步图像在去年发布。研究人员目前正在处理另一个目标——人马座A*的观测数据。"
+  ],
+  "vocabulary": [
+    {
+      "term": "mathematical",
+      "text": "mathematical /ˌmæθəˈmætɪkəl/ adj. 数学的\n○ relating to or using mathematics\n○ e.g. mathematical analysis 数学分析\n○ mathematics /ˌmæθəˈmætɪks/ n. 数学\n○ the science of numbers and of shapes, including algebra,\ngeometry, and arithmetic\n○ e.g. the school mathematics curriculum 学校数学课程",
+      "meaning": "数学的"
+    },
+    {
+      "term": "oddity",
+      "text": "oddity /ˈɒdəti/ n. 古怪反常的人（或事物）；怪现象\n○ a person or thing that is strange or unusual\n○ e.g. The book deals with some of the oddities of grammar\nand spelling. 这本书专讲语法和拼写方面的某些不规则现\n象。",
+      "meaning": "古怪反常的人（或事物）；怪现象"
+    },
+    {
+      "term": "equation",
+      "text": "equation /ɪ'kweɪʒ(ə)n/ n. 等式，方程式\n○ a statement in mathematics that shows that two amounts or\ntotals are equal\n○ e.g. In the equation 2x + 1 = 7, what is x? 在方程式\n2x+1=7 中，x 的值为多少？\n○ field equation 场方程",
+      "meaning": "等式，方程式"
+    },
+    {
+      "term": "radius",
+      "text": "radius /ˈreɪdiəs/ n.（圆的）半径（长度）\n○ the distance from the centre to the edge of a circle, or a line\ndrawn from the centre to the edge\n○ radii /ˈreɪdiaɪ/ n. [plural] 半径",
+      "meaning": "圆的）半径（长度）"
+    },
+    {
+      "term": "vanish",
+      "text": "vanish /ˈvænɪʃ/ v.（尤指莫名其妙地）突然不见，消失；\n不存在，灭绝\n○ to disappear suddenly, especially in a way that cannot be\neasily explained\n○ e.g. My keys were here a minute ago but now they've van-\nished. 我的钥匙刚刚还在这里，现在却不翼而飞了。\n○ to suddenly stop existing\n○ e.g. Public support for the prime minister has now van-\nished. 民众现在已不支持首相。",
+      "meaning": "尤指莫名其妙地）突然不见，消失； 不存在，灭绝"
+    },
+    {
+      "term": "diverge",
+      "text": "diverge /daɪ'vɜːdʒ/ v. 发散\n○ (mathematics) (of a series) to increase indefinitely as more\nof its terms are added",
+      "meaning": "发散"
+    },
+    {
+      "term": "make sense of sth.",
+      "text": "make sense of sth. 理解，弄懂（不易理解的事物）\n○ to understand sth. that is difficult or has no clear meaning\n○ e.g. Can you make any sense of this article? 你能看懂这\n篇文章吗？",
+      "meaning": "理解，弄懂（不易理解的事物）"
+    },
+    {
+      "term": "spherical",
+      "text": "spherical /'sferɪk(ə)l/ adj. 球形的，球状的\n○ having the shape of a sphere",
+      "meaning": "球形的，球状的"
+    },
+    {
+      "term": "matter",
+      "text": "matter /ˈmætə(r)/ adj.（构成宇宙万物的）物质\n○ (physics) the material that everything in the universe is\nmade of, including solids, liquids, and gases\n○ e.g. particles of matter 物质的微粒",
+      "meaning": "构成宇宙万物的）物质"
+    },
+    {
+      "term": "notable",
+      "text": "notable /'nəʊtəb(ə)l/ adj. 值得注意的；显著的；重要的\n○ [usually before noun] (rather formal) deserving to be no-\nticed or to receive attention; important\n○ e.g. His eyes are his most notable feature. 他的双眼是他\n最明显的特征。",
+      "meaning": "值得注意的；显著的；重要的"
+    },
+    {
+      "term": "retard",
+      "text": "retard /rɪ'tɑːd/ v. 阻碍；减缓；使放慢速度\n○ (formal) to make the development or progress of sth. slow-\ner\n○ e.g. The progression of the disease can be retarded by early\nsurgery. 早期手术可以抑制病情的发展。",
+      "meaning": "阻碍；减缓；使放慢速度"
+    },
+    {
+      "term": "symmetry",
+      "text": "symmetry /ˈsɪmətri/ n. 对称\n○ the exact match in size and shape between two halves,\nparts or sides of sth.\n○ e.g. the perfect symmetry of the garden design 花园图案\n的完全对称",
+      "meaning": "对称"
+    },
+    {
+      "term": "circumstance",
+      "text": "circumstance /ˈsɜːkəmstəns/ n. 情况，情形\n○ [usually plural] the conditions that affect a situation, action,\nevent etc.\n○ e.g. The Soviet Union had been forced by circumstances to\nsign a pact with Nazi Germany. 苏联为形势所迫同纳粹德国\n签订了一项条约。",
+      "meaning": "情况，情形"
+    },
+    {
+      "term": "gravitational",
+      "text": "gravitational /ˌɡrævɪˈteɪʃənl/ adj. 引力的；重力引起的\n○ [usually before noun] (technical) related to or resulting\nfrom the force of gravity\n○ e.g. the Moon's gravitational field 月球的引力场\n○ gravity /ˈɡrævəti/ n. 重力，引力\n○ (technical) the force that causes something to fall to the\nground or to be attracted to another planet\n○ e.g. the force of gravity 重力",
+      "meaning": "引力的；重力引起的"
+    },
+    {
+      "term": "singularity",
+      "text": "singularity /ˌsɪŋɡjuˈlærəti/ n. 奇点（宇宙中含有大量物质\n的极小的点，不遵循自然规律，如黑洞或宇宙开端时的\n点）；奇特，奇怪，异常\n○ (technical) an extremely small point in space that contains\nan extremely large amount of material and which does not\nobey the usual laws of nature, for example a black hole or the\npoint at the beginning of the universe\n○ (formal) the quality of sth. that makes it unusual or strange",
+      "meaning": "奇点（宇宙中含有大量物质 的极小的点，不遵循自然规律，如黑洞或宇宙开端时的 点）；奇特，奇怪，异常"
+    },
+    {
+      "term": "orthogonal",
+      "text": "orthogonal /ɔːˈθɒɡənəl/ adj. 直角的，正交的，垂直的\n○ relating to an angle of 90 degrees, or forming an angle of\n90 degrees",
+      "meaning": "直角的，正交的，垂直的"
+    },
+    {
+      "term": "converge",
+      "text": "converge /kən'vɜːdʒ/ v. 汇合，集中\n○ to come from different directions and meet at the same\npoint to become one thing\n○ e.g. The two rivers converge into one near Pittsburgh. 这两\n条河在匹兹堡附近汇合。",
+      "meaning": "汇合，集中"
+    },
+    {
+      "term": "radial",
+      "text": "radial /ˈreɪdiəl/ adj. 辐射状的\n○ arranged in a circular shape with bars or lines coming from\nthe centre\n○ e.g. radial roads leading out of the city centre 从市中心向",
+      "meaning": "辐射状的"
+    },
+    {
+      "term": "reverse",
+      "text": "reverse /rɪ'vɜːs/ v. 颠倒；彻底转变；使完全相反\n○ to change sth. completely so that it is the opposite of what\nit was before\n○ e.g. The government has failed to reverse the economic\ndecline. 政府未能扭转经济滑坡的趋势。",
+      "meaning": "颠倒；彻底转变；使完全相反"
+    },
+    {
+      "term": "quasar",
+      "text": "quasar /ˈkweɪzɑː(r)/ n. 类星体\n○ (astronomy) a large object like a star, that is far away and\nthat shines very brightly and occasionally sends out strong\nradio signals",
+      "meaning": "类星体"
+    },
+    {
+      "term": "extragalactic",
+      "text": "extragalactic /ˌekstrəgə'læktɪk/ adj. 银河系外的\n○ (astronomy) outside or beyond a galaxy\n○ galactic /gə'læktɪk/ adj. 银河的；星系的\n○ (astronomy) relating to a galaxy\n○ galaxy /ˈɡæləksi/ n. 星系\n○ (astronomy) one of the large groups of stars that make up\nthe universe",
+      "meaning": "银河系外的"
+    },
+    {
+      "term": "luminosity",
+      "text": "luminosity /ˌluːmɪˈnɒsəti/ n.（星体或太阳的）光度；亮度\n○ the state of producing or reflecting bright light; the state of\nappearing to shine\n○ luminous /ˈluːmɪnəs/ adj. 发光的；夜明的\n○ shining in the dark\n○ e.g. luminous paint 发光涂料",
+      "meaning": "星体或太阳的）光度；亮度"
+    },
+    {
+      "term": "entity",
+      "text": "entity /ˈentəti/ n. 独立存在物；实体\n○ (formal) something that exists separately from other things\nand has its own identity\n○ e.g. The unit has become part of a larger department and\nno longer exists as a separate entity. 这个单位已附属于一个\n大的部门，不再作为一个实体独立存在。",
+      "meaning": "独立存在物；实体"
+    },
+    {
+      "term": "plausible",
+      "text": "plausible /ˈplɔːzəbl/ adj. 貌似有理的；似乎是真的\n○ reasonable and likely to be true or successful\n○ e.g. His story certainly sounds plausible. 他的叙述听上去\n当然很合理。",
+      "meaning": "貌似有理的；似乎是真的"
+    },
+    {
+      "term": "blazar",
+      "text": "blazar n. 耀变体；耀类星体",
+      "meaning": "耀变体；耀类星体"
+    },
+    {
+      "term": "the Milky Way",
+      "text": "the Milky Way 银河（系）\n○ the pale white band of stars that can be seen across the sky\nat night",
+      "meaning": "银河（系）"
+    },
+    {
+      "term": "spew",
+      "text": "spew /spjuː/ v.（使）喷出，涌出\n○ to flow out quickly, or to make sth. flow out quickly, in\nlarge amounts\n○ e.g. Flames spewed from the aircraft's engine. 飞机发动机\n喷出火焰。",
+      "meaning": "使）喷出，涌出"
+    },
+    {
+      "term": "laureate",
+      "text": "laureate /ˈlɔːriət/ n. 重要奖项（尤指诺贝尔奖）获得者\n○ someone who has been given an important prize or honour,\nespecially the Nobel Prize\n○ e.g. Nigeria's Nobel laureate, Wole Soyinka 尼日利亚的诺\n贝尔奖获得者沃莱 · 索因卡",
+      "meaning": "重要奖项（尤指诺贝尔奖）获得者"
+    },
+    {
+      "term": "spectroscopy",
+      "text": "spectroscopy /spekˈtrɒskəpi/ n. 光谱学；光谱术\n○ (chemistry, physics) the study of forming and looking at\nspectra using spectrometers, spectroscopes, etc.",
+      "meaning": "光谱学；光谱术"
+    },
+    {
+      "term": "velocity",
+      "text": "velocity /vəˈlɒsəti/ n.（沿某一方向的）速度\n○ (specialist) the speed of sth. in a particular direction\n○ e.g. the velocity of light 光速",
+      "meaning": "沿某一方向的）速度"
+    },
+    {
+      "term": "definitive",
+      "text": "definitive /dɪˈfɪnətɪv/ adj. 最后的；决定性的；不可更改的\n○ final; not able to be changed\n○ e.g. The definitive version of the text is ready to be pub-\nlished. 文本的正稿已备妥，可以发表了。",
+      "meaning": "最后的；决定性的；不可更改的"
+    },
+    {
+      "term": "clincher",
+      "text": "clincher /ˈklɪntʃə(r)/ n. 起决定性作用的事实（或话语、事\n情）\n○ [usually singular] (informal) a fact, a remark or an event\nthat settles an argument, a decision or a competition",
+      "meaning": "起决定性作用的事实（或话语、事 情）"
+    },
+    {
+      "term": "set out",
+      "text": "set out（为达到某个结果而）开始做某事，着手进行\n○ to start doing something or making plans to do something\nin order to achieve a particular result\n○ e.g. salesmen who deliberately set out to defraud custom-\ners 有意欺骗顾客的销售员",
+      "meaning": "为达到某个结果而）开始做某事，着手进行"
+    },
+    {
+      "term": "telescope",
+      "text": "telescope /'telɪskəʊp/ n. 望远镜\n○ a piece of equipment shaped like a tube, used for making\ndistant objects look larger and closer\n○ e.g. Details on the Moon's surface can only be seen through\na telescope. 月球表面的细节只有通过望远镜才能看到。",
+      "meaning": "望远镜"
+    },
+    {
+      "term": "optimal",
+      "text": "optimal /ˈɒptəməl/ adj. 最佳的；最适宜的\n○ (= optimum) (formal) the best or most suitable",
+      "meaning": "最佳的；最适宜的"
+    },
+    {
+      "term": "photon",
+      "text": "photon /'fəʊtɒn/ n. 光子\n○ (technical) a unit of energy that carries light and has zero\nmass",
+      "meaning": "光子"
+    },
+    {
+      "term": "aperture",
+      "text": "aperture /ˈæpətʃə(r)/ n. 小孔，缝；（光学仪器或照相设备\n上的）孔径（尤指照相机上可调节的光圈）\n○ (formal) a small opening in sth.\n○ a space through which light passes in an optical or photo-\ngraphic instrument, especially the variable opening by which\nlight enters a camera",
+      "meaning": "小孔，缝；（光学仪器或照相设备 上的）孔径（尤指照相机上可调节的光圈）"
+    },
+    {
+      "term": "spatial",
+      "text": "spatial /'speɪʃ(ə)l/ adj. 空间的\n○ (formal or specialist) relating to space and the position,\nsize, shape, etc. of things in it\n○ e.g. changes taking place in the spatial distribution of the\npopulation 人口的地域分布所发生的变化\n○ spatially /ˈspeɪʃəli/ adv. 空间地",
+      "meaning": "空间的"
+    },
+    {
+      "term": "speckle",
+      "text": "speckle /'spek(ə)l/ n. 斑点；色斑\n○ [usually plural] a small coloured mark or spot on a back-\nground of a different colour\n○ speckle imaging 散斑成像",
+      "meaning": "斑点；色斑"
+    },
+    {
+      "term": "alignment",
+      "text": "alignment /əˈlaɪnmənt/ n. 排成直线；平行的排列\n○ the state of being arranged in a line with something or\nparallel to something\n○ e.g. the geometrical alignment of the Sun, Moon, and Earth\nat the eclipse 日蚀或月蚀发生时太阳、月亮和地球成几何\n直线的排列",
+      "meaning": "排成直线；平行的排列"
+    },
+    {
+      "term": "optics",
+      "text": "optics /'ɒptɪks/ n. 光学\n○ the scientific study of sight and light",
+      "meaning": "光学"
+    },
+    {
+      "term": "repertoire",
+      "text": "repertoire /ˈrepətwɑː(r)/ n. 全部技能；（总称某人的）可\n表演项目\n○ the total number of things that someone or something is\nable to do\n○ e.g. the behavioural repertoire of infants 婴幼儿的行为能\n力\n○ all the plays, songs, pieces of music, etc. that a performer\nknows and can perform\n○ e.g. a pianist with a wide repertoire 能演奏很多曲子的钢\n琴师",
+      "meaning": "全部技能；（总称某人的）可 表演项目"
+    },
+    {
+      "term": "entail",
+      "text": "entail /ɪn'teɪl/ v. 使必要；需要\n○ to involve something as a necessary part or result\n○ e.g. A new computer system entails a lot of re-training. 使\n用新的计算机系统需要大量的再培训。",
+      "meaning": "使必要；需要"
+    },
+    {
+      "term": "counteract",
+      "text": "counteract /kaʊntər'ækt/ v. 抵制；抵消；抵抗\n○ to do sth. to reduce or prevent the bad or harmful effects of\nsth.\n○ e.g. These exercises aim to counteract the effects of stress\nand tension. 这些训练动作旨在缓解压力与紧张。",
+      "meaning": "抵制；抵消；抵抗"
+    },
+    {
+      "term": "derive",
+      "text": "derive /dɪ'raɪv/ v. 得到，获得（优势或愉快的感受）\n○ to get something, especially an advantage or a pleasant\nfeeling, from something\n○ e.g. Medically, we will derive great benefit from this tech-\nnique. 从医学的角度来讲，这一技术将使我们受益匪浅。",
+      "meaning": "得到，获得（优势或愉快的感受）"
+    },
+    {
+      "term": "stellar",
+      "text": "stellar /ˈstelə(r)/ adj. 星的；恒星的\n○ [usually before noun] (specialist) connected with the stars",
+      "meaning": "星的；恒星的"
+    },
+    {
+      "term": "Sagittarius",
+      "text": "Sagittarius /ˌsædʒəˈteəriəs/ n. 人马宫，人马座\n○ the ninth sign of the zodiac, represented by an animal that\nis half horse and half human, which some people believe af-\nfects the character and life of people born between November\n23 and December 21",
+      "meaning": "人马宫，人马座"
+    },
+    {
+      "term": "elliptical",
+      "text": "elliptical /ɪ'lɪptɪk(ə)l/ adj. 椭圆的；椭圆形的\n○ (geometry) having the shape of an ellipse\n○ e.g. Kepler published his discovery of the elliptical orbits\nof planets in 1609. 1609 年开普勒公布他的发现，认为行\n星轨道为椭圆形。\n○ ellipse /ɪ'lɪps/ n. 椭圆（形）\n○ a curved shape like a circle, but with two slightly longer\nand flatter sides",
+      "meaning": "椭圆的；椭圆形的"
+    },
+    {
+      "term": "imperil",
+      "text": "imperil /ɪmˈperəl/ v. 使陷于危险，危及\n○ (formal) to put something or someone in danger\n○ e.g. Tax increases now might imperil economic recovery.\n目前提高税收可能会危及经济的复苏。",
+      "meaning": "使陷于危险，危及"
+    },
+    {
+      "term": "disruptive",
+      "text": "disruptive /dɪs'rʌptɪv/ adj. 引起混乱的；扰乱性的；破坏性\n的\n○ causing problems, noise, etc. so that sth. cannot continue\nnormally\n○ e.g. She had a disruptive influence on the rest of the class.\n她搅扰了班上其他学生。",
+      "meaning": "引起混乱的；扰乱性的；破坏性 的"
+    },
+    {
+      "term": "tidal",
+      "text": "tidal /ˈtaɪdl/ adj. 潮汐的，潮水的\n○ relating to the regular rising and falling of the sea\n○ e.g. tidal forces 潮汐力",
+      "meaning": "潮汐的，潮水的"
+    },
+    {
+      "term": "ironclad",
+      "text": "ironclad /aɪən'klæd/ adj. 铁定的；不容置疑的\n○ so strong that it cannot be challenged or changed\n○ e.g. His memo is ironclad proof he was involved. 他的备\n忘录是他参与其中的铁证。",
+      "meaning": "铁定的；不容置疑的"
+    },
+    {
+      "term": "silhouette",
+      "text": "silhouette /ˌsɪluˈet/ n. 剪影；（尤指人脸的）侧影\n○ a picture that shows sb./sth. as a black shape against a light\nbackground, especially one that shows the side view of a\nperson's face",
+      "meaning": "剪影；（尤指人脸的）侧影"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______:  (formal) to make the development or progress of sth. slower\n______:  (formal) to explain something that is difficult to understand by providing more information\n______:  (specialist) the speed of sth. in a particular direction\n\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"Twenty\nyears later, J. Robert Oppenheimer tried to make sense of that observation by studying the collapse of a\nspherical cloud of matter down to a single point.\"? ____\nA. They had important matters to discuss.\nB. There's something the matter with my eyes.\nC. We should study the properties of matter.\nD. It didn't matter that the weather was bad.\n\n3. 翻译：根据给定中文回译英文\n尽管很明显银河系中心并不像类星体那样喷涌辐射，但它确实可以传播 X 射线和无线电信号，这\n与超大质量黑洞的存在一致。\n_____________________________________________________________________________________\n_____________________________________________________________________________________\n_______________________________________________________",
+  "answers": "1.retard; elucidate; velocity\n2.C\n3.Although it was clear that the galactic center isn't exactly spewing radiation like a quasar, it does\nbroadcast x-ray and radio signals that are consistent with the presence of a supermassive black\nhole.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "matter",
+    "options": [
+      "matters",
+      "matter",
+      "matter",
+      "matter"
+    ]
+  },
+  "optionMeanings": [
+    "重要事项；句子：他们有重要事情要讨论。",
+    "问题；句子：我的眼睛有点问题。",
+    "物质；句子：我们应该研究物质的性质。",
+    "无关；句子：天气不好并不重要。"
+  ]
+}

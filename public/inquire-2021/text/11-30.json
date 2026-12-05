@@ -1,0 +1,102 @@
+{
+  "title": "From dial-up to 5G: a complete guide to logging on to the internet",
+  "byline": "By Mike Murphy, Quartz, Published Oct. 29, 2019",
+  "body": [
+    "Cellular data",
+    "If you thought the advent of broadband and the internet as we know it today came quickly, you're going to be blindsided by what happens in the next few years.",
+    "Mobile broadband—connecting to the internet through a cell phone— has exploded in popularity over the last five years. At the end of 2013, there were about 1.9 billion smartphone subscriptions in the world, and by the end of 2018, there were about 5.3 billion—that's a jump of about 180% in five years.",
+    "It's a far cry from the earliest iterations of the mobile internet, like WAP (Wireless Application Protocol). Introduced in 1999 and seen in such phones as the Nokia 7110 (which many incorrectly associate with being featured in the year's smash-hit film The Matrix), WAP was sort of like the early dial-up of mobile internet. You could look at rudimentary pages of the internet, to check things like sports scores or news headlines. But getting too deep into the internet would likely burn through whatever overpriced data plan you had at the time.",
+    "The first truly useful mobile data standard was 3G in 2003, when radio technology first allowed for more than calls and texts to be sent over the air. (In the western world in 2019, it's often the connection type your smartphone will fall back to when it can't connect to LTE; in other countries, it's still the standard.)",
+    "The mobile web truly took off with the iPhone, however, and all the devices that aimed to copy it. When introducing the iPhone, Apple founder Steve Jobs said it was taking on the role of three devices at once: \"It's an iPod, a phone, and an internet communicator.\"",
+    "According to a recent consumer report commissioned by networking hardware company Ericsson, the average smartphone owner in the US currently uses around 8GB of data each month. The company expects that number to balloon up to possibly 200GB per month by 2025. Mobile devices will likely not look like they do now: In the same way using a smartphone to access the web in 2019 is nothing like using a laptop to get online in 2003, or a desktop in 1993, it's possible a completely new paradigm will be invented for our super-fast, mobile future. The future of the web will likely be increasingly mobile, but probably won't be dominated by the devices of today.",
+    "As 5G wireless networks are deployed around the world today, many with the promise of download speeds over 1 Gigabit per second (compared to LTE, which maxes out at around 25 Mbps in the US), and connections so airtight it'll feel like you're in the same room as someone thousands of miles away. It's easy to see how the internet could progress from its simple roots, but not what form it will take.",
+    "It's possible that the next iteration of the internet, powered by 5G, could introduce some fantastical-sounding scenarios: surgeries performed remotely in real time; fleets of autonomous trucks all monitored from afar; augmented reality glasses that overlay holographic information in front of us as we move through the world; computers hosted in the cloud.",
+    "But for now, these are still pipe dreams. While the new networking technology is being rolled out, adoption for the expensive networks will likely be slow, and there's no guarantee that real-world infrastructure will ever live up to the promise of what engineers can pull off in a lab. But then, people probably said the same things about those early messages pinging back and forth from UCLA in the early 1970s."
+  ],
+  "paragraphTranslations": [
+    "蜂窝数据",
+    "如果你认为如今我们所熟知的宽带和互联网的普及是突然发生的，那你就无法预料未来几年会发生什么。",
+    "移动宽带——通过手机连接互联网——在过去五年中变得非常流行。2013年底，全球有约19亿部智能手机用户；到2018年底，这一数字达到了约53亿部——五年内增长了约180%。",
+    "这与移动互联网的早期版本——如WAP（无线应用协议）——相差甚远。WAP于1999年推出，出现在诸如诺基亚7110这样的手机上（许多人错误地认为它出现在了当年大获成功的电影《黑客帝国》中）。WAP有点像移动互联网的早期拨号方式。人们可以查看网络上的基础页面，查看体育赛果或新闻标题等内容。但若深入使用网络，很可能会耗尽当时那些价格较高的数据套餐费用。",
+    "第一个真正实用的移动数据标准是2003年的3G标准，当时无线电技术首次允许通过无线方式发送更多通话和短信。（在2019年的西方国家，当智能手机无法连接LTE时，它通常会退回到这种连接方式；在其他国家，它仍然是标准。）",
+    "移动网络真正因iPhone而蓬勃发展，所有试图模仿它的设备也纷纷涌现。苹果创始人史蒂夫·乔布斯在推出iPhone时表示，它同时扮演了三种设备的角色：“它既是iPod，也是手机，还是互联网通讯工具。”",
+    "根据网络硬件公司爱立信委托进行的近期消费者报告，目前美国的智能手机用户每月平均使用约8GB的数据量。该公司预计到2025年这一数字可能上升到每月200GB。移动设备可能不会像现在这样：就像2019年使用智能手机上网与2003年使用笔记本电脑上网、或1993年使用台式电脑上网截然不同一样，我们可能会为这种超快、移动化的未来创造出全新的模式。网络的未来可能会更加依赖移动设备，但可能不会由当前的设备所主导。",
+    "随着5G无线网络如今在全球范围内部署，许多网络承诺的下载速度可超过1吉比特每秒（相比之下，LTE在美国的最高速度仅为约25兆比特每秒），连接稳定性极高，让人感觉就像与数千英里外的某人处于同一个房间。很容易理解互联网如何从其简单的起源发展而来，但无法预测它将呈现何种形态。",
+    "下一个由5G驱动的互联网迭代阶段，可能会带来一些听起来很奇幻的场景：实时远程进行手术；从远处就能监控的自主卡车群；在我们穿越世界时，将全息信息叠加在眼前的增强现实眼镜；以及存储在云端中的计算机。",
+    "但目前来看，这些仍只是幻想。虽然新的网络技术正在推广，但昂贵网络技术的普及可能会进展缓慢，而且无法保证实际基础设施能实现工程师在实验室中取得的成果。不过，在1970年代初加州大学洛杉矶分校之间来回传输的那些早期消息时，人们也说过同样的话。"
+  ],
+  "vocabulary": [
+    {
+      "term": "rudimentary",
+      "text": "rudimentary /ˌruːdəˈmentəri/ adj.（设备、方法、系统等）\n简陋的，不先进的\n○ Rudimentary equipment, methods, systems, etc. are very\nbasic and not advanced.\n○ e.g. subsistence farming in its most rudimentary form 最原\n始方式的自给性耕作",
+      "meaning": "设备、方法、系统等） 简陋的，不先进的"
+    },
+    {
+      "term": "overpriced",
+      "text": "overpriced /ˌəʊvəˈpraɪst/ adj. 价格太高的，过于昂贵的\n○ too expensive; costing more than it is worth",
+      "meaning": "价格太高的，过于昂贵的"
+    },
+    {
+      "term": "LTE",
+      "text": "LTE /ˌel tiː ˈiː/ n. 长期演进（全写为 long-term evolution，\n应用于手机高速数据传输的国际标准）\n○ the abbreviation for 'long-term evolution' (an international\nsystem for digital communication using mobile/cell phones\non which the Internet can be accessed at high speeds)",
+      "meaning": "长期演进（全写为 long-term evolution， 应用于手机高速数据传输的国际标准）"
+    },
+    {
+      "term": "commission",
+      "text": "commission /kəˈmɪʃn/ v. 委托（别人写报告、创作艺术品等）\n○ to formally ask someone to write an official report or\nproduce a work of art for you\n○ e.g. The report was commissioned by the Welsh Office. 这\n份报告是受命于威尔士事务部撰写的。",
+      "meaning": "委托（别人写报告、创作艺术品等）"
+    },
+    {
+      "term": "balloon",
+      "text": "balloon /bəˈluːn/ v. 突然增加，激增\n○ to suddenly become larger in amount\n○ e.g. The company's debt has ballooned in the past year. 在\n过去一年里，公司的债务激增。",
+      "meaning": "突然增加，激增"
+    },
+    {
+      "term": "paradigm",
+      "text": "paradigm /ˈpærədaɪm/ n. 范式，范例，典范，样式\n○ a typical example or pattern of sth.\n○ e.g. a paradigm for students to copy 供学生效仿的榜样",
+      "meaning": "范式，范例，典范，样式"
+    },
+    {
+      "term": "gigabit",
+      "text": "gigabit /ˈɡɪɡəbɪt/ n. 十亿比特，吉比特，千兆比特（十进\n制计算机内存或数据单位，等于 1,000,000,000 比特）；\n吉比特，千兆比特（二进制计算机内存或数据单位，等\n于 1,073,741,824 比特）\n○ a unit of computer memory or data, equal to 10 9 , or 1,000\n(= 1,000,000,000) bits\n○ a unit of computer memory or data, equal to 2 30 , or 1,024 3\n(= 1,073,741,824) bits",
+      "meaning": "十亿比特，吉比特，千兆比特（十进 制计算机内存或数据单位，等于 1,000,000,000 比特）； 吉比特，千兆比特（二进制计算机内存或数据单位，等 于 1,073,741,824 比特）"
+    },
+    {
+      "term": "augment",
+      "text": "augment /ɔːɡˈment/ v. 增大，提高，加强\n○ to increase the value, amount, effectiveness, etc. of sth.\n○ e.g. Any surplus was sold to augment their income. 所有多\n余的东西被卖掉以增加他们的收入。",
+      "meaning": "增大，提高，加强"
+    },
+    {
+      "term": "overlay",
+      "text": "overlay /ˌəʊvəˈleɪ/ v. 覆盖，包，铺，镀\n○ to put sth. on top of a surface so as to cover it completely\n○ e.g. wood overlaid with gold 包金木",
+      "meaning": "覆盖，包，铺，镀"
+    },
+    {
+      "term": "pipe dream",
+      "text": "pipe dream /ˈpaɪp driːm/ n. 脱离实际的愿望，行不通的计\n划，妄想\n○ a hope or plan that is impossible to achieve or not practical",
+      "meaning": "脱离实际的愿望，行不通的计 划，妄想"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______:  a typical example or pattern of sth.\n______:  to increase the value, amount, effectiveness, etc. of sth.\n\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"According\nto a recent consumer report commissioned by networking hardware company Ericsson, the average\nsmartphone owner in the US currently uses around 8GB of data each month.\"? ____\nA. The aircraft carrier was commissioned in 1945.\nB. He has just been commissioned as a pilot officer.\nC. The Government set up a commission to investigate allegations of police violence.\nD. Macmillan commissioned her to illustrate a book by Spike Milligan.\n\n3. 翻译：根据给定中文回译英文\n虽然新的网络技术正被推出，但昂贵的网络费用可能会降低其普及速度，而且不能保证现实中基\n础设施能够达到工程师在实验室里成功的环境条件。\n_____________________________________________________________________________________\n________________________________________________________________________",
+  "answers": "1.paradigm;augment\n2.D\n3. While the new networking technology is being rolled out, adoption for the expensive networks\nwill likely be slow, and there's no guarantee that real-world infrastructure will ever live up to the\npromise of what engineers can pull off in a lab.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "commissioned",
+    "options": [
+      "commissioned",
+      "commissioned",
+      "commission",
+      "commissioned"
+    ]
+  },
+  "optionMeanings": [
+    "受委托的",
+    "受委派的",
+    "委员会",
+    "受委托的"
+  ]
+}

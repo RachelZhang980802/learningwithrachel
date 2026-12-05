@@ -58,7 +58,7 @@ export const november1125Content: Partial<JanuaryMoreArticle> = {
     { label: "A", text: "The proposals are expected to spark heated debate.", marked: ["spark"] },
     { label: "B", text: "I stared into the flames of the fire as it sparked to life.", marked: ["sparked"] },
     { label: "C", text: "Downed power lines sparked fires in several parts of town.", marked: ["sparked"] },
-    { label: "D", text: "We try to find stories that will spark our students’ imaginations.", marked: ["spark"] }
+    { label: "D", text: "A spark flew from the damaged electrical socket.", marked: ["spark"] }
   ],
   exerciseTranslationPrompt: "她的法务团队将在周三的听证会上向法院提出申请，要求田纳西州惩教署留存所有与这次失败行刑有关的“相关实物、书面以及电子证据”。",
   answerVocabularyList: ["botch", "spectrum"],

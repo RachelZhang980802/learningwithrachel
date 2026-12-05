@@ -1,0 +1,187 @@
+{
+  "title": "From dial-up to 5G: a complete guide to logging on to the internet",
+  "byline": "By Mike Murphy, Quartz, Published Oct. 29, 2019",
+  "body": [
+    "The earliest days",
+    "The internet traces its roots to a US defense department project in the 1960s born out of the Cold War, and a desire to have armed forces communicate over a connected, distributed network. The military's research arm, the Advanced Research Projects Agency (ARPA), began work on a communication project, which led to the creation of ARPANET, one of the earliest iterations of computers talking to each other on a network. ARPANET eventually connected military installations, third-party contractors, and a handful of universities in the US. By the mid-1970s, ARPANET had connected to NORSAR, a US-Norwegian system designed to monitor seismic activity from earthquakes or nuclear blasts, over satellite. The Norwegian system then connected to computers in London, and eventually, other parts of Europe.",
+    "The computers used to connect this nascent network together were gargantuan by today's standards. The SDS Sigma 7, which cost $700,000 in the mid-1960s ($4.8 million in today's dollars) was used by the University of California, Los Angeles to send the first message over ARPANET to Stanford University. SDS, or Scientific Data Systems, an early US computer company staffed by Packard Bell alums, built that first computer that connected to the network. The machine, like its offspring that helped the first people land on the Moon, was not like the computer we know today: It took up a large portion of the room it was in and consisted of a series of cabinets with reel-to-reel tapes, flashing buttons, and toggle switches. There would've been a small station with a keyboard and a very basic monitor, but much of the data for the machine would've been stored on punch cards. The first message sent was the word \"lo;\" the researchers were trying to type the word \"login\" and the system crashed after two letters. (Remember that next time Facebook goes down for a few minutes.)",
+    "PHOTO BY APIC/GETTY IMAGES",
+    "Map from 1972 showing the communication centers and relays (nodes) of new communication systems ARPANET In the early days, these systems used Interface Message Processors (IMPs), which were computers designed to organize and receive the data coming in and out of the network. Essentially, they were the earliest versions of the modern router. ARPANET relied on leased telephone lines, much like the commercial internet did in the years that followed.",
+    "Over the 1980s, a grant from the US National Science Foundation allowed smaller universities to connect to ARPANET to share information with those who couldn't directly connect to the network. By the late-1980s, schools in around 25 countries had connected to the network—in 1983, the US military was given its own branch of ARPANET, called MILNET, for secure communications, allowing other research and communication to take place on ARPANET.",
+    "Dial-up",
+    "The earliest days of the consumer internet were soundtracked by a cacophony of digital hisses and beeps.",
+    "As internet protocols and technologies were standardized, in the late 1980s and early 1990s, universities, businesses, and even regular people started to connect over the internet. But before the invention of the World Wide Web, accomplishing anything was a real chore. Information on the internet was difficult to search for, and almost impossibly dense. \"The pre-Web Internet was an almost entirely text-based world,\" ZDNet editor Steven J. Vaughan-Nichols said on the 20th anniversary of the site in 2011. \"If this makes the pre-Web sound like a place that was only welcoming to techies in those days, you're right, it was.\"",
+    "We may not have moved beyond the internet of the early 1990s were it not for Tim Berners-Lee, who was looking for an easier way to find and share research. Berners-Lee, who in 1989 was a researcher working at CERN, the Swiss nuclear research facility, came up with the concept of the World Wide Web, a decentralized repository of information, linked together and shareable with anyone who could connect to it. He built the first webpage in 1993. Seeing the value in what Berners-Lee and his team had created, CERN opened up the software for the web to the public domain, meaning anyone could use it and build upon it.",
+    "...",
+    "At the time, internet services, especially in the US, started to become more affordable. Although the first phone modem was invented in 1958 by Bell, which could just send data to other Bell devices, the first modem designed to use with a PC didn't arrive until 1977. But it wasn't until 1996 that we got the 56k modem, which let internet users surf the web at a blistering 56,000 bits per second. (Today we can download a 1 GB file in about 32 seconds, compared with around 3.5 days, which is what it would take on a 56k modem.)",
+    "Broadband",
+    "At some point in 2004, for the first time ever, there were more people in the US who had access to broadband internet than dial-up, according to the Pew Research Center.",
+    "Coupled with the advent of wifi, broadband has revolutionized the way that people connect to the internet. Before wifi and broadband, accessing the internet was a very static and slow experience, requiring someone to sit in front of a large computer, physically connected to a modem, to access the web. But when wifi started to gain popularity, it made the internet accessible wherever someone had a laptop, tablet, or Palm Pilot and wifi connection. The earliest versions of wifi were implemented in the mid-1990s, but it wasn't until Apple included the technology in the iBook laptop in 1999, as well as other models in the early 2000s, that it really started to kick off."
+  ],
+  "paragraphTranslations": [
+    "最早期时期",
+    "互联网起源于20世纪60年代美国国防部的一个项目，其背景是冷战时期，人们希望军队能够通过一个互联、分布式的网络进行通信。军方的研究机构——高级研究项目局（ARPA）开始开展一项通信项目，这最终促成了ARPANET的诞生，ARPANET是计算机在网络上进行交互的最早实例之一。ARPANET最终连接了美国的军事设施、第三方承包商以及几所大学。到20世纪70年代中期，ARPANET通过卫星与NORSAR相连，NORSAR是美挪联合系统，用于监测地震或核爆引发的地震活动。该挪威系统随后与伦敦的计算机相连，最终也连接到了欧洲的其他地区。",
+    "-有专四专八,三笔三口,翻译,考研公共课,法考,CPA,国考省考的最新的网课拼课。学 生时代不容易,让你求学的路上少花钱,少走弯路。-有针对外刊学习入门者的外刊精读课,精读的文章选自各大外刊杂志,由大咖老师带领, 逐字逐句精读讲解。1. 友邻优课每日外刊精读 2. 虎哥外刊精读-也有针对只是想要读一读外文杂志保持语感的同学的外刊原文订阅,官方杂志原装的排版, 官方排版,全彩内容。下面都是一起打包的: 1. 经济学人 2. 纽约客 3. 时代周刊 4. 中国日报 5. 卫报 6. 金融时报 7. 华尔街日报 8. 华盛顿邮报 9. 大西洋月刊 10. 以及其他更多",
+    "图片来自 APIC/GETTY IMAGES",
+    "1972年的地图展示了ARPANET新通信系统的通信中心和中继站（节点）。在初期，这些系统使用接口消息处理器（IMPs），即用于组织和接收网络内输入输出的数据的计算机。本质上，它们是现代路由器的早期版本。ARPANET依赖租赁电话线路，这与随后商业互联网的做法类似。",
+    "在1980年代期间，美国国家科学基金会提供的资助使得较小的大学能够接入ARPANET，从而与无法直接接入该网络的单位共享信息。到1980年代末，约25个国家的学校都接入了该网络——1983年，美国军方获得了自己的ARPANET分支网络，名为MILNET，用于安全通信，从而允许在ARPANET上开展其他研究与交流活动。",
+    "拨号",
+    "消费者互联网的早期阶段，被一连串数字嘶嘶声和哔哔声所充斥。",
+    "在20世纪80年代末和90年代初，随着互联网协议和技术的标准化，大学、企业甚至普通民众开始通过互联网进行连接。但在万维网出现之前，完成任何事情都相当困难。互联网上的信息难以查找，且内容密度极高。“万维网出现前的互联网几乎完全以文本形式存在，”ZDNet编辑史蒂文·J·沃恩-尼科尔斯在2011年网站成立20周年时说道。“如果这让你觉得万维网出现前只有技术爱好者能进入的地方，那你的理解没错，确实如此。”",
+    "如果不是蒂姆·伯纳斯-李，我们或许无法突破1990年代初的互联网格局。他当时正在寻找一种更简单的方式来查找和分享研究资料。伯纳斯-李在1989年时是瑞士核研究机构CERN的一名研究人员，他提出了万维网的概念——一个去中心化的信息存储库，任何能够连接到它的人都可以共享和利用这些信息。他在1993年创建了第一个网页。看到伯纳斯-李及其团队所创造的内容的价值，CERN将网页软件开放给公众使用，意味着任何人都可以使用并在此基础上进行发展。",
+    "……",
+    "当时，尤其是美国的网络服务开始变得更加实惠。虽然第一个电话调制解调器于1958年由贝尔公司发明，只能将数据传输给其他贝尔设备，但专为个人电脑设计的第一个调制解调器直到1977年才出现。直到1996年，我们才有了56k调制解调器，它让网络用户能以每秒56,000比特的速度浏览网页。（如今，使用56k调制解调器时，下载1GB文件只需约32秒，而使用旧设备则需要约3.5天。）",
+    "宽带",
+    "根据皮尤研究中心的数据，2004年的某个时刻，美国有更多人能够使用宽带互联网，而非拨号上网。这是有史以来第一次出现这种情况。",
+    "随着Wi-Fi的出现，宽带技术彻底改变了人们接入互联网的方式。在Wi-Fi和宽带出现之前，访问互联网是一种非常静态且缓慢的过程，需要人坐在大型电脑前，与调制解调器进行物理连接才能访问网页。但当Wi-Fi开始流行后，只要拥有笔记本电脑、平板电脑或Palm Pilot设备以及Wi-Fi连接，就可以随时访问互联网。最早的Wi-Fi版本出现在1990年代中期，但直到苹果公司在1999年将这项技术纳入iBook笔记本电脑中，以及2000年代初纳入其他型号中，它才真正开始普及。"
+  ],
+  "vocabulary": [
+    {
+      "term": "dial-up",
+      "text": "dial-up /ˈdaɪəl ʌp/ adj. 拨号上网的；n. 拨号上网\n○ using a telephone line and a modem to connect your\ncomputer to the Internet\n○ e.g. a dial-up connection 拨号连接",
+      "meaning": "拨号上网的；n. 拨号上网"
+    },
+    {
+      "term": "trace",
+      "text": "trace /treɪs/ v. 追溯，追究\n○ to find the origin or cause of sth.\n○ e.g. She could trace her family tree back to the 16th\ncentury. 她能把本族家谱追溯到 16 世纪。",
+      "meaning": "追溯，追究"
+    },
+    {
+      "term": "arm",
+      "text": "arm /ɑːm/ n. 职能部门，分支机构\n○ a part of a large group that is responsible for a particular\ntype of activity\n○ e.g. the political arm of a terrorist organization 恐怖组织\n的政治机构",
+      "meaning": "职能部门，分支机构"
+    },
+    {
+      "term": "iteration",
+      "text": "iteration /ˌɪtəˈreɪʃn/ n.（计算机）新版软件\n○ a new version of a piece of computer software",
+      "meaning": "计算机）新版软件"
+    },
+    {
+      "term": "installation",
+      "text": "installation /ˌɪnstəˈleɪʃən/ n. 设施\n○ a place where specialist equipment is kept and used\n○ e.g. a military installation 军事设施",
+      "meaning": "设施"
+    },
+    {
+      "term": "contractor",
+      "text": "contractor /kənˈtræktə(r)/ n. 承包人，承包商，承包公司\n○ a person or company that has a contract to do work or\nprovide goods or services for another company\n○ e.g. a building contractor 建筑承包商",
+      "meaning": "承包人，承包商，承包公司"
+    },
+    {
+      "term": "seismic",
+      "text": "seismic /ˈsaɪzmɪk/ adj. 地震的，地震引起的\n○ relating to or caused by earthquakes\n○ e.g. increased seismic activities 越来越频繁的地震活动",
+      "meaning": "地震的，地震引起的"
+    },
+    {
+      "term": "blast",
+      "text": "blast /blɑːst/ n. 爆炸，（爆炸引起的）气浪，冲击波\n○ an explosion, or the very strong movement of air that it\ncauses in the blast\n○ e.g. Thirty-six people died in the blast. 有 36 人在爆炸中\n丧生。",
+      "meaning": "爆炸，（爆炸引起的）气浪，冲击波"
+    },
+    {
+      "term": "nascent",
+      "text": "nascent /ˈnæsənt/ adj. 初生的，新生的；开始发展的\n○ coming into existence or starting to develop\n○ e.g. the country's nascent democracy 该国新生的民主",
+      "meaning": "初生的，新生的；开始发展的"
+    },
+    {
+      "term": "gargantuan",
+      "text": "gargantuan /ɡɑːˈɡæntʃuən/ adj. 巨大的，庞大的\n○ extremely large\n○ e.g. a meal of gargantuan proportions 丰盛的大餐",
+      "meaning": "巨大的，庞大的"
+    },
+    {
+      "term": "cabinet",
+      "text": "cabinet /ˈkæbɪnɪt/ n.（有拉门、搁板或抽屉的）贮藏柜，\n陈列柜\n○ a piece of furniture with doors and shelves or drawers,\nused for storing or showing things\n○ e.g. the medicine cabinet 药柜",
+      "meaning": "有拉门、搁板或抽屉的）贮藏柜， 陈列柜"
+    },
+    {
+      "term": "reel-to-reel",
+      "text": "reel-to-reel /ˌriːl tə ˈriːl/ adj.（磁带）从一个卷盘到另一个\n卷盘；（录音机）盘式的，开盘式的\n○ (of magnetic tape) wound from one reel to another in use\n○ denoting a tape recorder in which the tape passes between\ntwo reels mounted separately rather than within a cassette,\nnow generally superseded by cassette players except for\nprofessional use",
+      "meaning": "磁带）从一个卷盘到另一个 卷盘；（录音机）盘式的，开盘式的"
+    },
+    {
+      "term": "toggle",
+      "text": "toggle /ˈtɒɡəl/ n.（计算机上的）切换键，转换键\n○ sth. on a computer that lets you change from one operation\nto another",
+      "meaning": "计算机上的）切换键，转换键"
+    },
+    {
+      "term": "punch card",
+      "text": "punch card /ˈpʌntʃ kɑːd/ n. 穿孔卡（旧时把信息打成一排\n排的小孔，用以将指令输入计算机等）\n○ a card on which, in the past, information was recorded\nas lines of holes and used for giving instructions, etc. to\ncomputers and other machines",
+      "meaning": "穿孔卡（旧时把信息打成一排 排的小孔，用以将指令输入计算机等）"
+    },
+    {
+      "term": "crash",
+      "text": "crash /kræʃ/ n. 崩溃\n○ If a computer crashes or you crash a computer, it stops\nworking suddenly.\n○ e.g. Files can be lost if the system suddenly crashes. 要是\n计算机系统突然崩溃，文件就可能丢失。",
+      "meaning": "崩溃"
+    },
+    {
+      "term": "Interface Message Processors",
+      "text": "Interface Message Processors 接口信息处理器\n○ the packet switching node used to interconnect participant\nnetworks to the ARPANET from the late 1960s to 1989",
+      "meaning": "接口信息处理器"
+    },
+    {
+      "term": "cacophony",
+      "text": "cacophony /kəˈkɒfəni/ n. 刺耳的嘈杂声\n○ a loud unpleasant mixture of sounds\n○ e.g. a cacophony of car horns 汽车喇叭嘈杂的嘟嘟声",
+      "meaning": "刺耳的嘈杂声"
+    },
+    {
+      "term": "protocol",
+      "text": "protocol /ˈprəʊtəkɒl/ n.（计算机数据传递的）协议\n○ an established method for connecting computers so that\nthey can exchange information",
+      "meaning": "计算机数据传递的）协议"
+    },
+    {
+      "term": "chore",
+      "text": "chore /tʃɔː(r)/ n. 令人厌烦的任务，乏味无聊的工作\n○ an unpleasant or boring task\n○ e.g. Shopping's a real chore for me. 对我来说，购物真是\n件苦差事。",
+      "meaning": "令人厌烦的任务，乏味无聊的工作"
+    },
+    {
+      "term": "techie",
+      "text": "techie /ˈteki/ n. 科技通，（尤指）电脑通，（精通计算机\n和电子设备的）技术人员\n○ a person who is expert in or enthusiastic about technology,\nespecially computers",
+      "meaning": "科技通，（尤指）电脑通，（精通计算机 和电子设备的）技术人员"
+    },
+    {
+      "term": "repository",
+      "text": "repository /rɪˈpɒzətəri/ n. 仓库，贮藏室，存放处\n○ a place or container in which large quantities of sth. are\nstored\n○ e.g. a fire-proof repository for government papers 存放政\n府文件的防火贮藏室",
+      "meaning": "仓库，贮藏室，存放处"
+    },
+    {
+      "term": "public domain",
+      "text": "public domain /ˌpʌblɪk dəˈmeɪn/ n.（用于不受版权保护的\n财产）公有领域，公有产业\n○ sth. that is in the public domain is available for everyone\nuse or to discuss and is not secret\n○ e.g. The information has been placed in the public domain.\n这资料不受版权保护。",
+      "meaning": "用于不受版权保护的 财产）公有领域，公有产业"
+    },
+    {
+      "term": "modem",
+      "text": "modem /ˈməʊdəm/ n. 调制解调器\n○ a piece of electronic equipment that allows information\nfrom one computer to be sent along telephone wires to\nanother computer",
+      "meaning": "调制解调器"
+    },
+    {
+      "term": "blistering",
+      "text": "blistering /ˈblɪstərɪŋ/ adj.（描述体育动作）迅速的，劲头\n十足的\n○ (describing actions in sport) done very fast or with great\nenergy\n○ e.g. The runners set off at a blistering pace. 赛跑运动员如\n脱缰野马般起跑了。",
+      "meaning": "描述体育动作）迅速的，劲头 十足的"
+    },
+    {
+      "term": "wifi",
+      "text": "wifi /ˈwaɪfaɪ/ n. 无线保真（利用无线电波而非网线在计算\n机网络传输数据的系统）\n○ (wireless fidelity) a way of connecting computers or other\nelectronic machines to a network by using radio signals rather\nthan wires\n…\nto",
+      "meaning": "无线保真（利用无线电波而非网线在计算 机网络传输数据的系统）"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______:  relating to or caused by earthquakes\n______:  a place where specialist equipment is kept and used\n\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"The military's\nresearch arm, the Advanced Research Projects Agency (ARPA), began work on a communication project,\nwhich led to the creation of ARPANET, one of the earliest iterations of computers talking to each other on\na network.\"? ____\nA. Sales of arms to the Middle East have dramatically increased.\nB. Residents are up in arms about plans for a new road along the beach.\nC. Petra keeps all men at arm's length to avoid getting hurt.\nD. Epson America is the US marketing arm of a Japanese company.\n\n3. 翻译：根据给定中文回译英文\n互联网的起源可以追溯到 20 世纪 60 年代美国国防部的一个项目，该项目起源于冷战时期，当时\n美国军方希望通过一个连接的分布式网络进行通信。\n_____________________________________________________________________________________\n_________________________________________________________________________",
+  "answers": "1. seismic; installation\n2.D\n3.The internet traces its roots to a US defense department project in the 1960s born out of the Cold\nWar, and a desire to have armed forces communicate over a connected,distributed network.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "arm",
+    "options": [
+      "arms",
+      "arms",
+      "arm's",
+      "arm"
+    ]
+  },
+  "optionMeanings": [
+    "武器；句子：向中东的武器销售大幅增加。",
+    "武器；句子：居民对海滩新道路计划表示强烈反对。",
+    "手臂；句子：佩特拉保持距离以防受伤。",
+    "武器；句子：爱普生美国分公司是日本公司的美国营销机构。"
+  ]
+}

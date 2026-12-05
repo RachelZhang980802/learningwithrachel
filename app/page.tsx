@@ -1,4 +1,5 @@
 "use client";
+import { InquireArchive } from "./Inquire2025";
 import { article01ReadingLesson } from "./article01Structure";
 
 import { CSSProperties, Fragment, useEffect, useMemo, useRef, useState, type PointerEvent, type ReactNode } from "react";
@@ -802,9 +803,9 @@ const moreReadingTopics: MoreReadingTopic[] = allMoreArticles.map((article) => (
   articleZh: article.titleZh,
 }));
 
-const moreArchiveYears = ["2020", "2021", "2022", "2023", "2024", "2025", "2026"];
 const periodKeyForTopic = (topic: MoreReadingTopic) => topic.date.slice(0, 7).replace(".", "");
 const availableMorePeriods = Array.from(new Set(moreReadingTopics.map(periodKeyForTopic))).sort();
+const moreArchiveYears = ["2020", "2021", "2022", "2023", "2024", "2025", "2026"];
 
 const commencementArticle = {
   title: "A Commencement Address Too Honest to Deliver in Person",
@@ -882,7 +883,7 @@ function InquireLab({ onNavigate, onHome }: { onNavigate: (view: View) => void; 
       const topic = moreReadingTopics.find((item) => item.key === moreKey);
       const article = topic && januaryArticleFor(topic.key);
       const isArchive = moreKey && moreArchiveYears.includes(moreKey.slice(0, 4))
-        && (moreKey.length === 4 || /^\d{4}(?:0[1-9]|1[0-2])$/.test(moreKey));
+        && (moreKey.length === 4 || /^\d{4}(?:0[1-9]|1[0-2])$/.test(moreKey) || /^202[0-5](?:0[1-9]|1[0-2])-(?:0[1-9]|1[0-2])-\d{2}(?:-b)?$/.test(moreKey));
       setSelectedMoreArchiveKey(topic ? periodKeyForTopic(topic) : isArchive ? moreKey : null);
       setSelectedJanuaryArticle(article ?? null);
       setSelectedMoreArticle(article ? featureArticleFor(article) : null);
@@ -1108,8 +1109,16 @@ function InquireLab({ onNavigate, onHome }: { onNavigate: (view: View) => void; 
     </div>
   );
 
+  if ((selectedMoreYear === "2020" || selectedMoreYear === "2021" || selectedMoreYear === "2022" || selectedMoreYear === "2023" || selectedMoreYear === "2024" || selectedMoreYear === "2025") && selectedMoreArchiveKey) {
+    return <main className="inquire-page is-more-page inquire25-page" data-archive-year={selectedMoreYear}>
+      <Header view="guide" onNavigate={onNavigate} onHome={onHome} />
+      <InquireArchive year={selectedMoreYear} period={selectedMoreArchiveKey} onMonth={openMoreArchive}
+        onBack={() => { clearMoreReading(); window.scrollTo({ top: 0 }); }} />
+    </main>;
+  }
+
   return (
-    <main className={`inquire-page${selectedMorePeriod ? " is-more-page" : ""}`}>
+    <main className={`inquire-page${selectedMorePeriod ? " is-more-page" : ""}`} data-archive-year={selectedMoreYear}>
       <Header view="guide" onNavigate={onNavigate} onHome={onHome} />
       {!selectedMorePeriod && <section className="inquire-picker" aria-label="Inquire Lab resources">
         <nav className="inquire-more-inline" aria-labelledby="inquire-more-title">
@@ -1193,7 +1202,6 @@ function InquireLab({ onNavigate, onHome }: { onNavigate: (view: View) => void; 
               </> : isArchiveOverview ? <>
                 <h1>{selectedMorePeriodKey ?? selectedMoreYear}</h1>
                 <div className="inquire-more-topics" aria-label={`${periodLabel}外刊文章`}>
-                  {periodTopics.length === 0 && <p className="inquire-more-empty">No readings have been added for this {selectedMorePeriodKey ? "month" : "year"} yet.</p>}
                   {periodTopics.map((topic) => <button type="button" className="inquire-more-topic" key={topic.key} onClick={() => openMoreReading(topic)}>
                     <small>{topic.en}</small>
                     <time dateTime={topic.date}>{topic.date}</time>
@@ -1292,7 +1300,7 @@ const januaryOptionMeanings: Record<string, readonly string[]> = {
   nov1120: ["称重量", "权衡；考虑", "使心情沉重", "对……不利"],
   nov1123: ["叙述；描述", "考虑到", "银行账户", "由于"],
   nov1124: ["照射；照到", "突然发生；袭来", "使想到；给人以印象", "弹奏（和弦）"],
-  nov1125: ["引发（讨论）", "迸出火花；燃起", "引发（火灾）", "激发（想象力）"],
+  nov1125: ["引发讨论", "迸出火花；燃起", "引燃火灾", "电火花"],
   nov1126: ["循环；流动", "传阅；分发", "在人群中走动", "流通"],
   nov1127: ["突然晕倒", "（价格）暴跌", "倒塌", "垮台；崩溃"],
   jan0104: ["密谋；阴谋", "一小块土地", "小说情节", "菜地；地块"],
@@ -1311,7 +1319,7 @@ const januaryOptionMeanings: Record<string, readonly string[]> = {
   jan0122: ["带领参观", "指挥；演奏", "开展（行动）", "举止；行事"],
   jan0123: ["容纳（博物馆）", "容纳乘客", "迁就媒体", "迁就；适应（意见）"],
   jan0126: ["提交（账目）", "演奏；呈现", "使……无法通行", "渲染（图像）"],
-  jan0127: ["抛弃", "抛弃（未婚夫）", "逃课", "挖沟；开沟"],
+  jan0127: ["摒弃旧习惯", "将飞机迫降在水面", "逃课", "挖沟；开沟"],
   jan0128: ["房地产经纪人", "清洁剂", "特工", "人工智能体"],
   jan0129: ["奉献；投入", "题词；献词", "全心投入", "献礼；落成典礼"],
   jan0130: ["宣誓效忠的盟友", "死敌", "世代死敌", "不共戴天的竞争对手"],
@@ -1542,13 +1550,16 @@ function ReadingPage({ article, index, showMuckRakeIntro, onOpenMuckRakeIntro, o
   const [vocabularyTarget, setVocabularyTarget] = useState<VocabularyTarget | undefined>();
   const readingWordJump = useRef<string | null>(null);
   useEffect(() => {
-    const hash = window.location.hash.slice(1);
-    if (hash.startsWith("text-word-")) {
-      readingWordJump.current = hash;
-    } else if (new URLSearchParams(window.location.search).get("panel") === "mindmap") {
-      setNotesOpen(true);
-    }
-  }, []);
+    const readLocation = () => {
+      const url = new URL(window.location.href);
+      const hash = url.hash.slice(1);
+      if (hash.startsWith("text-word-")) readingWordJump.current = hash;
+      setNotesOpen(url.searchParams.get("panel") === "mindmap" && url.searchParams.get("article") === article.number);
+    };
+    readLocation();
+    window.addEventListener("popstate", readLocation);
+    return () => window.removeEventListener("popstate", readLocation);
+  }, [article.number]);
   useEffect(() => {
     if (analysisMode || notesOpen || quizOpen || readingWordJump.current === null) return;
     const word = document.getElementById(readingWordJump.current);
@@ -1563,12 +1574,33 @@ function ReadingPage({ article, index, showMuckRakeIntro, onOpenMuckRakeIntro, o
     setVocabularyTarget(undefined);
     setAnalysisMode(false);
   };
-  const navigation = (active: "text" | "analysis" | "quizzes" | "notes") => <nav className="reading-nav" aria-label="Article navigation">
+  const showMindmap = () => {
+    const url = new URL(window.location.href);
+    url.searchParams.set("open", "reading");
+    url.searchParams.set("article", article.number);
+    url.searchParams.set("panel", "mindmap");
+    url.hash = "";
+    window.history.pushState({ ...window.history.state, readingMindmap: article.number }, "", url);
+    setAnalysisMode(false);
+    setQuizOpen(false);
+    setNotesOpen(true);
+  };
+  const closeMindmap = () => {
+    if (window.history.state?.readingMindmap === article.number) window.history.back();
+    else {
+      const url = new URL(window.location.href);
+      url.searchParams.delete("panel");
+      window.history.replaceState(window.history.state, "", url);
+    }
+    setNotesOpen(false);
+    window.requestAnimationFrame(() => document.querySelector<HTMLButtonElement>(".reading-nav-mindmap")?.focus({ preventScroll: true }));
+  };
+  const navigation = (active: "text" | "analysis" | "quizzes") => <nav className="reading-nav" aria-label="Article navigation">
     <button onClick={onBack}>← Library</button>
     <a className={`reading-nav-tab${active === "text" ? " is-active" : ""}`} href="#text" aria-current={active === "text" ? "location" : undefined} onClick={() => { setAnalysisMode(false); setQuizOpen(false); setNotesOpen(false); setVocabularyTarget(undefined); }}>Text</a>
     <button className={`reading-nav-tab${active === "analysis" ? " is-active" : ""}`} onClick={() => { if (!analysisMode) setVocabularyTarget(undefined); setQuizOpen(false); setAnalysisMode(true); setNotesOpen(false); }}>Analysis</button>
     <button className={`reading-nav-tab${active === "quizzes" ? " is-active" : ""}`} onClick={() => { setAnalysisMode(false); setQuizOpen(true); setNotesOpen(false); }}>Quizzes</button>
-    <button className={`reading-nav-tab${active === "notes" ? " is-active" : ""}`} aria-pressed={active === "notes"} onClick={() => { setAnalysisMode(false); setQuizOpen(false); setNotesOpen(true); }}>Mindmap</button>
+    <button className="reading-nav-tab reading-nav-mindmap" onClick={showMindmap}>Mindmap</button>
     <span className="reading-nav-count">{article.number} / 10</span>
     {onPrevious && <button className="reading-nav-previous" onClick={() => { setVocabularyTarget(undefined); onPrevious(); }} aria-label="Previous article">← Previous</button>}
     {onNext && <button onClick={() => { setVocabularyTarget(undefined); onNext(); }} aria-label="Next article">Next →</button>}
@@ -1578,7 +1610,7 @@ function ReadingPage({ article, index, showMuckRakeIntro, onOpenMuckRakeIntro, o
     return index === 0 ? <ArticleOneCloze onBack={onClozeBack} /> : <ArticleClozeExercise key={article.number} articleId={article.number} onBack={onClozeBack} />;
   }
   if (notesOpen) {
-    return <div className="article-learning-shell">{navigation("notes")}<ArticleMindmap articleId={article.number} title={article.title} /></div>;
+    return <ArticleMindmap articleId={article.number} title={article.title} onClose={closeMindmap} />;
   }
 
   if (analysisMode && index <= 9) {
@@ -1602,7 +1634,7 @@ function ReadingPage({ article, index, showMuckRakeIntro, onOpenMuckRakeIntro, o
 
   return (
     <main className="reading-page">
-      {navigation(notesOpen ? "notes" : "text")}
+      {navigation("text")}
       <header className="article-header">
         <p className="eyebrow">TEXT {article.number} · {article.theme}</p>
         <h1>{index >= 5 && getLesson(article.number) ? <LessonVocabularyTitle articleId={article.number} text={article.title} onSelect={(target) => { setVocabularyTarget(target); setAnalysisMode(true); window.scrollTo(0, 0); }}/> : article.title}</h1>

@@ -1,0 +1,137 @@
+{
+  "title": "How unbelievably realistic fake images could take over the internet",
+  "byline": "By Sara Morrison, Vox, Published March 30, 2023",
+  "body": [
+    "Last week, a 31-year-old construction worker took a few psychedelics and thought it might be fun to use AI image generator Midjourney to create a photorealistic image of Pope Francis wearing a big white puffer jacket. A lot of people who saw it thought it was fun, too, so they spread it around social media. Most of them probably had no idea that it wasn't real.",
+    "Now, the Pope having that drip isn't the worst nor most dangerous deployment of photorealistic AI-generated art, in which new images are created from text prompts. But it is an example of just how good this technology is becoming, to the point that it can even trick people who are usually more discerning about spreading misinformation online. You might even call it a turning point in the war against mis- and disinformation, which the people fighting were, frankly, already losing simply because social media exists.",
+    "Now we have to deal with the prospect that even the people who are fighting that war may inadvertently help spread the disinformation they're trying to combat. There's the news that AI image generators are getting better at drawing hands, which had been one of the tell-tale signs to detect if an image is fake. Even as convincing as Coat Pope appeared, a close look at his right hand would have revealed its AI origins. But soon, we may not even have that.",
+    "In just a few short years, AI-generated images have come a long way. In a more innocent time Google released \"DeepDream,\" which used Google's artificial neural network programs to recognize patterns in images and make new images from them. You'd feed it an image, and it would spit back something that resembled it but with a bunch of new images weaved in, often things approximating eyeballs and fish and dogs. It wasn't meant to create images so much as to show, visually, how the artificial neural networks detected patterns.",
+    "These programs got better and better, training on billions of images that were usually scraped from the internet without their original creators' knowledge or permission. In 2021, OpenAI released DALL-E, which could make photorealistic images from text prompts. Soon, not only was photorealistic AI-generated art shockingly good, but it was also very much available. OpenAI's Dall-E 2, Stability AI's Stable Diffusion, and Midjourney were all released to the general public in the second half of 2022.",
+    "The expected ethical concerns followed, from copyright issues to allegations of racist or sexist bias to the possibility that these programs could put a lot of artists out of work to what we've seen more recently: convincing deepfakes used to spread disinformation. And while the images are very good, they still aren't perfect. But given how quickly this technology has advanced so far, it's safe to assume that we'll soon be hitting a point where AI-generated images and real images are nearly impossible to tell apart.",
+    "Social media platforms have struggled for years to figure out what to do about the disinformation campaigns that run wild through them, or if and how they should curb the spread of misinformation. They don't seem very well-equipped to deal with deepfakes either. Expecting all of humanity to do the right thing and not try to trick people or use AI images for malicious purposes is impossibly naive.",
+    "And while many leaders of the AI movement signing a letter from an effective altruism-linked nonprofit that urged a six-month moratorium on developing more advanced AI models is better than nothing, it's also not legally compelling. Nor has it been signed by everyone in the industry. This all assumes that most people care a lot about not being duped by deepfakes or other lies on the internet. If the past several years have taught us anything, it's that, while a lot of people think fake news is a real issue, they often don't care or don't know how to check that what they're consuming is real — especially when that information conforms to their beliefs."
+  ],
+  "paragraphTranslations": [
+    "上周，一名31岁的建筑工人服用了几种迷幻药后，想到可以用人工智能图像生成器Midjourney创作一张教皇方济各穿着白色大羽绒服的逼真照片。许多看到照片的人也觉得有趣，便把它转发到社交媒体上。他们中的大多数人可能根本不知道照片是假的。",
+    "如今，教皇穿得如此时髦并非逼真AI生成艺术最糟糕、最危险的应用；这类艺术通过文本提示生成新图像。但这个例子说明，这项技术已经进步到足以欺骗那些通常善于辨别网络虚假信息的人。甚至可以说，这是打击错误信息和虚假信息的一处转折点；坦白说，仅仅因为社交媒体存在，参与这场斗争的人就已经落了下风。",
+    "现在，我们必须面对这样一种可能：即使是参与这场斗争的人，也可能无意中帮助传播他们正试图打击的虚假信息。有消息称，AI图像生成器绘制手部的能力越来越强，而手部细节曾是识别假图的标志之一。那张“羽绒服教皇”图像看起来再逼真，只要仔细看看他的右手，仍能发现AI生成的痕迹。但很快，我们或许连这一判断线索都没有了。",
+    "短短几年间，AI生成图像已经大有进步。在一个还比较单纯的年代，谷歌发布了“DeepDream”，利用人工神经网络程序识别图像中的模式，再据此生成新图像。你给它输入一张图，它就会输出一张与之相似、但掺入许多新图像的作品，里面常能看到近似眼球、鱼和狗的形状。它的目的并非真正生成图像，而是直观展示人工神经网络如何识别模式。",
+    "这些程序越来越先进，训练所用的数十亿张图像通常是在原作者不知情、也未获许可的情况下从互联网上抓取的。2021年，OpenAI发布了能根据文本提示生成逼真图像的DALL-E。很快，AI生成的逼真艺术作品不仅质量惊人，也变得触手可及。OpenAI的DALL-E 2、Stability AI的Stable Diffusion和Midjourney都在2022年下半年向公众开放。",
+    "随之而来的是预料之中的伦理担忧：从版权问题、种族主义或性别歧视偏见的指控，到这些程序可能让许多艺术家失业，再到近来出现的令人信服的深度伪造被用于传播虚假信息。尽管这些图像质量很高，却仍不完美。但考虑到这项技术迄今进步如此迅速，可以想见，很快AI生成图像与真实图像将几乎无法区分。",
+    "多年来，社交媒体平台一直难以决定如何应对平台上肆虐的虚假信息活动，也难以判断是否以及如何遏制错误信息传播。它们似乎也没有做好应对深度伪造的准备。指望所有人都做正确的事，不去欺骗他人，也不怀着恶意使用AI图像，这种想法天真得近乎不切实际。",
+    "虽然AI领域许多领军人物签署了一封由与有效利他主义相关的非营利组织发出的公开信，呼吁暂停开发更先进的AI模型六个月，这总比什么都不做好，但这封信在法律上并无约束力，也没有得到行业所有人的签署。这种想法还假定大多数人非常在意自己不被深度伪造或网上的其他谎言欺骗。如果过去几年教会了我们什么，那就是：尽管很多人认为假新闻确实是个问题，他们往往并不在乎，或者不知道如何核实自己接触到的信息是否真实——尤其当这些信息符合他们原有的信念时。"
+  ],
+  "vocabulary": [
+    {
+      "term": "psychedelic (psychedelics)",
+      "text": "psychedelic (psychedelics) /ˌsaɪkəˈdelɪk/ n. 迷幻药，致幻\n剂\n○ a psychedelic drug",
+      "meaning": "迷幻药；致幻剂"
+    },
+    {
+      "term": "drip",
+      "text": "drip /drɪp/ n. 一个人身上的时尚品味\n○ Drip is a slang term that refers to a person's sense of style\nthat is considered sexy or cool.",
+      "meaning": "（俚语）时尚品味；穿搭风格"
+    },
+    {
+      "term": "deployment",
+      "text": "deployment /dɪˈplɔɪmənt/ n. 有效运用，部署\n○ The deployment of troops, resources, or equipment is the\norganization and positioning of them so that they are ready\nfor quick action.\n○ e.g. the deployment of troops into townships 把军队移向\n城镇的部署",
+      "meaning": "有效运用，部署"
+    },
+    {
+      "term": "discerning",
+      "text": "discerning /dɪˈsɜːnɪŋ/ adj. 有识别力的，有眼力的，有洞察\n力的\n○ able to show good judgement about the quality of sb. / sth.\n○ e.g. an ideal tour for the discerning traveller 对具鉴赏品\n位的游客而言一次理想之旅",
+      "meaning": "有识别力的，有眼力的，有洞察 力的"
+    },
+    {
+      "term": "disinformation",
+      "text": "disinformation /ˌdɪsˌɪnfəˈmeɪʃn/ n.（尤指政府机构故意发\n布的）虚假信息，假消息\n○ false information that is given deliberately, especially by\ngovernment organizations\n○ e.g. They spread disinformation in order to discredit\npoliticians. 他们为破坏政治家们的名声故意散布假信息。",
+      "meaning": "（尤指政府机构故意发布的）虚假信息；假消息"
+    },
+    {
+      "term": "inadvertently",
+      "text": "inadvertently /ˌɪnədˈvɜːtəntli/ adv. 无意地，不经意地，疏\n忽地\n○ by accident; without intending to\n○ e.g. We had inadvertently left without paying the bill. 我们\n无意之中未付账就离开了。",
+      "meaning": "无意地，不经意地，疏 忽地"
+    },
+    {
+      "term": "tell-tale",
+      "text": "tell-tale /tel teɪl/ adj. 泄露内情的\n○ Something that is described as telltale gives away\ninformation, often about something bad that would otherwise\nnot be noticed.\n○ e.g. Only occasionally did the telltale redness around his\neyes betray the fatigue he was suffering. 只有在他眼周发红\n的时候才偶尔显出他有多么疲劳。",
+      "meaning": "泄露内情的"
+    },
+    {
+      "term": "approximate (approximating)",
+      "text": "approximate (approximating) /əˈprɒksɪmeɪt/ v. 近似，接近\n○ to be similar or close to sth. in nature, quality, amount, etc.,\nbut not exactly the same\n○ e.g. The animals were reared in conditions which\napproximated the wild as closely as possible. 这些动物是在\n尽量近似自然的环境下饲养的。",
+      "meaning": "近似，接近"
+    },
+    {
+      "term": "scrape (scraped)",
+      "text": "scrape (scraped) /skreɪp/ v. 从互联网上获得数据\n○ to get data from a website, etc., using a special computer\nprogram",
+      "meaning": "从互联网上获得数据"
+    },
+    {
+      "term": "diffusion (Diffusion)",
+      "text": "diffusion (Diffusion) /dɪˈfjuːʒn/ n. 传播，扩散，散播\n○ the spreading of something more widely\n○ e.g. the diffusion of Marxist ideas 马克思主义思想的传播",
+      "meaning": "传播；扩散；散布"
+    },
+    {
+      "term": "copyright",
+      "text": "copyright /ˈkɒpiraɪt/ n. 版权\n○ If someone has the copyright on a piece of writing or\nmusic, it is illegal to reproduce or perform it without their\npermission.\n○ e.g. Who owns the copyright on this movie? 谁拥有这部\n电影的版权？",
+      "meaning": "版权"
+    },
+    {
+      "term": "curb",
+      "text": "curb /kɜːb/ v. 控制，抑制，限定，约束（不好的事物）\n○ to control or limit sth., especially sth. bad\n○ e.g. He needs to learn to curb his temper. 他得学着控制自\n己的脾气。",
+      "meaning": "控制，抑制，限定，约束（不好的事物）"
+    },
+    {
+      "term": "malicious",
+      "text": "malicious /məˈlɪʃəs/ adj. 怀有恶意的，恶毒的\n○ having or showing hatred and a desire to harm sb. or hurt\ntheir feelings\n○ e.g. malicious gossip / lies / rumours 恶毒的流言飞语 / 谎\n言 / 谣言",
+      "meaning": "怀有恶意的，恶毒的"
+    },
+    {
+      "term": "altruism",
+      "text": "altruism /ˈæltruɪzəm/ n. 利他主义，利他，无私\n○ the fact of caring about the needs and happiness of other\npeople more than your own\n○ e.g. Fortunately, volunteers are not motivated by self-\ninterest, but by altruism. 幸运的是，志愿者们不是被自身\n利益而是被利他主义推动。",
+      "meaning": "利他主义，利他，无私"
+    },
+    {
+      "term": "moratorium",
+      "text": "moratorium /ˌmɒrəˈtɔːriəm/ n. 暂停，中止（尤指经官方\n同意的）\n○ a temporary stopping of an activity, especially by official\nagreement\n○ e.g. The convention called for a two-year moratorium on\ncommercial whaling. 会议呼吁两年内暂停商业捕鲸活动。",
+      "meaning": "暂停，中止（尤指经官方 同意的）"
+    },
+    {
+      "term": "dupe (duped)",
+      "text": "dupe (duped) /djuːp/ v. 诈骗，哄骗，欺骗\n○ to trick or cheat sb.\n○ e.g. They soon realized they had been duped. 他们很快便\n意识到自己上当了。",
+      "meaning": "暂缓；暂停（尤指经正式同意的）"
+    },
+    {
+      "term": "conform (conforms)",
+      "text": "conform (conforms) /kənˈfɔːm/ v. 相一致，相符合，相吻\n合\n○ to agree with or match sth.\n○ e.g. It did not conform to the usual stereotype of an\nindustrial city. 这和一座常规的工业城市那种千篇一律的\n格局不一样。",
+      "meaning": "相一致，相符合，相吻 合"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词或词组\n______:  by accident; without intending to\n______:  to trick or cheat sb.\n\n2. 一词多义\nWhich of the following underlined word is closest in meaning to the one in the sentence \"These programs\ngot better and better, training on billions of images that were usually scraped from the internet without\ntheir original creators' knowledge or permission.\"? __\nA. Twitter is a veritable playground for data scientists looking to scrape and analyze public data.\nB. I just scraped a pass in the exam.\nC. Her hair was scraped back from her face in a ponytail.\nD. I could hear his pen scraping across the paper.\n\n3. 翻译：根据给定中文回译英文\n但这个例子表明，这项技术正在不断进化，以至于它甚至可以欺骗那些通常对网络上传播错误信\n息比较有鉴别力的人。\n_____________________________________________________________________________________\n_______________________________________________________________",
+  "answers": "1.inadvertently; dupe\n2.A\n3. But it is an example of just how good this technology is becoming, to the point that it can even\ntrick people who are usually more discerning about spreading misinformation online.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "scraped",
+    "options": [
+      "scrape",
+      "scraped",
+      "scraped",
+      "scraping"
+    ]
+  },
+  "optionMeanings": [
+    "从网站抓取数据",
+    "勉强及格",
+    "把头发向后梳",
+    "笔尖划过纸面的声音"
+  ],
+  "subtitle": "AI image generators like DALL-E and Midjourney are getting better and better at fooling us.",
+  "unanchoredVocabulary": [
+    "diffusion (Diffusion)"
+  ]
+}

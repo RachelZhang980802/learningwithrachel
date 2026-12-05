@@ -1,0 +1,122 @@
+{
+  "title": "The potential and the pitfalls of medical AI",
+  "byline": "The Economist · Author/publication date not stated in handout.",
+  "body": [
+    "A pioneering ophthalmologist highlights plenty of both",
+    "The books strewn around Pearse Keane's offi ce at Moorfi elds Eye Hospital in London are an unusual selection for a medic. \"The Information\", a 500- page doorstop by James Gleick on the mathematical roots of computer science, sits next to Neal Stephenson's even heftier \"Cryptonomicon\", an alt-history novel full of cryptography and prime numbers. Nearby is \"The Player of Games\" by the late Iain M. Banks, whose sci-fi novels describe a utopian civilisation in which AI has abolished work.",
+    "Dr Keane is an ophthalmologist by training. But \"if I could have taken a year or two from my medical training to do a computer-science degree, I would have,\" he says. These days he is closer to the subject than any university student. In 2016 he began a collaboration with DeepMind, an AI fi rm owned by Google, to apply AI to ophthalmology.",
+    "In Britain the number of ophthalmologists is not keeping up with the falling cost of eye scans (about £20, or $25, from high-street opticians) and growing demand from an ageing population. In theory, computers can help. In 2018 Moorfi elds and DeepMind published a paper describing an AI that, given a retina scan, could make correct referral decisions 94% of the time, matching human experts. A more recent paper described a system that can predict the onset of age-related macular degeneration, a progressive disease that causes blindness, up to six months in advance.",
+    "But Dr Keane cautions that in practice, moving from a lab demonstration to a real system takes time: the technology is not yet being used on real patients. His work highlights three thorny problems that must be overcome if AI is to be rolled out more quickly, in medicine and elsewhere.",
+    "The first is about getting data into a coherent, usable format. \"We often hear from medics saying they have a big dataset on one disease or another,\" says Dr Keane. \"But when you ask basic questions about what format the data is in, we never hear from them again.\"",
+    "Then there are the challenges of privacy and regulation. Laws guarding medical records tend to be fierce, and regulators are still wrestling with the question of how exactly to subject AI systems to clinical trials.",
+    "Finally there is the question of \"explainability\". Because AI systems learn from examples rather than following explicit rules, working out why they reach particular conclusions can be tricky. Researchers call this the \"black box\" problem. As AI spreads into areas such as medicine and law, solving it is becoming increasingly important.",
+    "One approach is to highlight which features in the model's input most strongly affect its output. Another is to boil models down into simplified flow-charts, or let users question them (\"would moving this blob change the diagnosis?\"). To further complicate matters, notes Dr Keane, techies building a system may prefer one kind of explainability for testing purposes, while medics using it might want something closer to clinical reasoning. Solving this problem, he says, will be important both to mollify regulators and to give doctors confidence in the machines' opinions.",
+    "But even when it is widely deployed, AI will remain a backroom tool, not a drop-in replacement for human medics, he predicts: \"I can’t foresee a scenario in which a pop-up on your iPhone tells you you’ve got cancer.\" There is more to being a doctor than accurate diagnosis."
+  ],
+  "paragraphTranslations": [
+    "一位开创性的眼科医生强调了许多方面",
+    "在伦敦莫尔菲尔德斯·艾斯医院，皮尔塞·基恩的办公室里散落着各种书籍。对于一位医生来说，这些书籍的选集显得颇为特别。《信息》是詹姆斯·格利克所著的一本500页的书籍，探讨了计算机科学的数学根源；旁边则是尼尔·斯蒂芬森的《密码乌托邦》，这是一部充满密码学和质数内容的另类历史小说。此外还有已故伊恩·M·班克斯的《游戏玩家》，他的科幻小说描述了一种乌托邦文明，在那种文明中，人工智能已经取代了工作。",
+    "凯恩博士原本是眼科医生。但他说：“如果我能从医学培训中抽出一两年时间去攻读计算机科学学位，我一定会这么做。”如今，他对这个领域的理解比任何大学生都深刻。2016年，他与谷歌旗下的人工智能公司DeepMind合作，将人工智能应用于眼科领域。",
+    "在英国，眼科医生的数量未能跟上眼部检查费用下降（约20英镑或25美元，由普通眼科诊所收取）以及老龄化人口需求增长的趋势。理论上，计算机可以提供帮助。2018年，Moorfi elds和DeepMind发表了一篇论文，介绍了一种人工智能系统：通过视网膜扫描后，该系统的正确转诊率可达94%，与人类专家相当。另一篇较新的论文则描述了一种系统，该系统能够提前六个月预测与年龄相关的黄斑变性症的发作，这是一种导致失明的进行性疾病。",
+    "但基恩博士警告说，实际上，从实验室演示转向实际应用需要时间：这项技术目前尚未用于真实患者身上。他的研究指出了三个难以解决的难题，若想让人工智能在医学及其他领域更快普及，就必须克服这些问题。",
+    "第一个问题是关于将数据转化为清晰、可用的格式。Keane博士说：“我们经常听到医疗人员说他们拥有关于某种疾病的庞大数据集，但当我们询问数据的具体格式时，他们就不再回应了。”",
+    "此外还有隐私和监管方面的挑战。保护医疗记录的法律法规往往较为严格，监管机构仍在努力解决如何将人工智能系统纳入临床试验的问题。",
+    "最后还有“可解释性”的问题。由于人工智能系统从示例中学习，而非遵循明确的规则，因此理解它们为何得出特定结论可能很困难。研究人员将这称为“黑箱”问题。随着人工智能应用于医学和法律等领域，解决这一问题变得愈发重要。",
+    "一种方法是指出模型中哪些特征对输出的影响最显著。另一种方法是将模型简化为简单的流程图，或让用户对模型进行质疑（“移动这个团块会改变诊断结果吗？”）。更复杂的是，Keane博士指出，构建系统的技术专家可能更倾向于用于测试的某种解释方式，而使用该系统的医疗人员则可能希望有更接近临床推理的解释方式。他说，解决这一问题对于安抚监管机构以及让医生信任机器的判断结果都非常重要。",
+    "但他预测，即使人工智能得到广泛应用，它仍会是一种幕后工具，而非取代人类医生的工具：“我无法预见到这样一种情况：iPhone上弹出的提示会告诉你你患有癌症。”作为医生，除了准确的诊断之外，还有更多责任。"
+  ],
+  "vocabulary": [
+    {
+      "term": "pioneering",
+      "text": "pioneering /ˌpaɪəˈnɪərɪŋ/ adj. 开创性，先驱的，探索性的\n○ involving new ideas or methods\n○ pioneering work/research/efforts etc.\n○ e.g. the pioneering work of NASA scientists 美国航空航\n天局的科学家们的探索性工作\n○ e.g. his pioneering work on consciousness 他在知觉意识\n领域开创性的工作\n○ pioneer /ˌpaɪəˈnɪə(r)/ v. 开辟；倡导、促进一种新的方法、\n技术的运用\n○ to be the first person to do, invent or use sth.\n○ e.g. to pioneer a new route to the coast 开辟通往海岸的新\n路线\n○ e.g. She pioneered the use of the drug. 她最先使用了这种\n药物。",
+      "meaning": "开创性，先驱的，探索性的"
+    },
+    {
+      "term": "utopian",
+      "text": "utopian /juːˈtəʊpiən/ adj. 乌托邦的，空想的，理想化的\n○ If you describe a plan or idea as utopian, you are criticizing\nit because it is unrealistic and shows a belief that things can\nbe improved much more than is possible.\n○ e.g. He was pursuing a utopian dream of world prosperity.\n他怀揣着一个实现世界繁荣的乌托邦之梦。",
+      "meaning": "乌托邦的，空想的，理想化的"
+    },
+    {
+      "term": "abolish",
+      "text": "abolish /əˈbɒlɪʃ/ v. 废除\n○ to officially end a law, system etc., especially one that has\nexisted for a long time\n○ e.g. Should the death penalty be abolished? 应该废除死刑\n吗？\n○ e.g. Slavery was abolished in the US in the 19th century.\n美国于 19 世纪废除了奴隶制。",
+      "meaning": "废除"
+    },
+    {
+      "term": "collaboration",
+      "text": "collaboration /kəˌlæbəˈreɪʃn/ n.（尤指科学或艺术方面）\n的合作，协作\n○ when you work together with another person or group to\nachieve something, especially in science or art\n○ e.g. The company is building the centre in collaboration\nwith the Institute of Offshore engineering. 该公司正与海洋\n工程学院合建这座中心。\n○ collaborate /kəˈlæbəreɪt/ v. 合作\n○ to work together with sb. esp. to create or produce sth.\n○ e.g. She collaborated with her sister on a biography of their\nfather. 她和姐姐合作写父亲的传记。",
+      "meaning": "尤指科学或艺术方面） 的合作，协作"
+    },
+    {
+      "term": "referral",
+      "text": "referral /rɪˈfɜːrəl/ n. 转送；送交；提交\n○ when someone sends sb. or sth. to another person to be\nhelped or dealt with\n○ e.g. The doctor will give you a referral to a specialist in\nyour area. 医生将帮你转诊到你这方面的专科医生。\n○ refer /rɪˈfɜː(r)/ v. 将某人某物送交某人某物，以谋求帮\n助、指点、行动支持等\n○ send sb./sth. to sb./sth. for help, advice, action\n○ e.g. to refer a patient to a specialist for treatment 把病人交\n给专科医生治疗",
+      "meaning": "转送；送交；提交"
+    },
+    {
+      "term": "onset",
+      "text": "onset /ˈɒnset/ v. 某事的开始或发作（尤指不好的事情）\n○ vigorous beginning esp. of sth. unpleasant\n○ e.g. the onset of winter 冬天的来临",
+      "meaning": "某事的开始或发作（尤指不好的事情）"
+    },
+    {
+      "term": "caution",
+      "text": "caution /ˈkɔːʃn/ v. 提出警告\n○ to warn sb. that sth. might be dangerous, difficult etc.\n○ e.g. We were cautioned not to drive too fast. 人家提醒我\n们车不要开得太快。",
+      "meaning": "提出警告"
+    },
+    {
+      "term": "thorny",
+      "text": "thorny /ˈθɔːni/ adj. 棘手的\n○ a question etc. that is complicated and difficult\n○ e.g. the thorny question of immigration policy 移民政策这\n个棘手的问题",
+      "meaning": "棘手的"
+    },
+    {
+      "term": "coherent",
+      "text": "coherent /kəʊˈhɪərənt/ adj. 一致的，协调的\n○ a economic policy or long-term strategy being consistent\n○ e.g. The government lacks a coherent economic policy. 政\n府的经济政策缺乏一致性。",
+      "meaning": "一致的，协调的"
+    },
+    {
+      "term": "tend",
+      "text": "tend /tend/ v. 倾向\n○ if sth. tends to happen, it happens often and is likely to\nhappen again\n○ e.g. I tend to go to bed earlier during the winter. 我在冬天\n常睡得早。",
+      "meaning": "倾向"
+    },
+    {
+      "term": "fierce",
+      "text": "fierce /fɪəs/ adj. 激烈的\n○ more loudly, strongly etc. than usual\n○ e.g. His plan met with fierce opposition. 他的计划遭到激\n烈反对。",
+      "meaning": "激烈的"
+    },
+    {
+      "term": "subject",
+      "text": "subject /ˈsʌbdʒɪkt/ v. 逼迫某人某物经历某事\n○ to force someone or sth. to experience sth. very unpleasant,\nesp. over a long time\n○ e.g. As a test the metal was subjected to great heat. 这种金\n属经过了高温试验。",
+      "meaning": "逼迫某人某物经历某事"
+    },
+    {
+      "term": "tricky",
+      "text": "tricky /ˈtrɪki/ adj. 难对付的，棘手的；问题很多的\n○ sth. that is difficult to deal with or do because it is compli-\ncated and full of problems\n○ e.g. I can get you tickets for the show but it'll be tricky. 我\n能给你弄到演出的票，但很费事。",
+      "meaning": "难对付的，棘手的；问题很多的"
+    },
+    {
+      "term": "mollify",
+      "text": "mollify /ˈmɒlɪfaɪ/ v. 使人平息怒火，平静安抚\n○ to make sb. feel less angry and upset about sth.\n○ e.g. He tried to find ways of mollifying her. 他想方设法安\n慰她。",
+      "meaning": "使人平息怒火，平静安抚"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词或词组\n______:  when someone sends sb. or sth. to another person to be helped or dealt with\n______:  to force someone or sth. to experience sth. very unpleasant, esp. over a long time\n\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"Then there are\nthe challenges of privacy and regulation. Laws guarding medical records tend to be fierce, and regulators\nare still wrestling with the question of how exactly to subject AI systems to clinical trials.\"? ____\nA. People tend to need less sleep as they get older.\nB. She was in the bedroom tending to her son.\nC. Interest rates are tending upwards.\nD. Artistic and intellectual people tend towards left-wing views.\n\n3. 翻译：根据给定中文回译英文\n保护医疗记录的法律有从严倾向，监管者们也仍在纠结如何让人工智能系统经历临床试验。\n_____________________________________________________________________________________\n_________________________________________________________________",
+  "answers": "1.referral; subject\n2.4\n3. Laws guarding medical records tend to be fierce, and regulators are still wrestling with the ques-\ntion of how exactlv to subiect AI svstems to clinical trials.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "tend",
+    "options": [
+      "tend",
+      "tending",
+      "tending",
+      "tend"
+    ]
+  },
+  "optionMeanings": [
+    "倾向于",
+    "照料",
+    "趋向",
+    "倾向于"
+  ]
+}

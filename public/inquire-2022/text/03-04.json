@@ -1,0 +1,272 @@
+{
+  "title": "The impact of throwing Russia out of Swift",
+  "byline": "By Claire Jones, Financial Times, Published Feb. 25, 2022",
+  "body": [
+    "The messaging network has become the embodiment of the \"weaponisation of finance\"",
+    "Vladimir Putin's declaration of war on Ukraine has revived calls to kick Russia out of Swift. The measure is seen as among the most severe that the US, EU and UK could take.",
+    "Denying Russian banks access to Swift is far from a given. It would, for instance, undermine Europe's capacity to pay for Russian oil and gas, perhaps raising energy prices in the process. Imposing a ban would also require strong consensus. At present, it's only the UK that really wants it and some EU members remain set against it.",
+    "As we on FT Alphaville are not geopolitical experts, we really can't tell you what the final call will be.",
+    "But we do know a little about the plumbing that lies behind international payments. And given the pace of change seen over the past week, we thought it worth trying to explain now why getting booted out would be so painful to Moscow.",
+    "So, what is Swift?",
+    "Swift, or the Society for Worldwide Interbank Financial Telecommunications to give it its full name, went live in 1977.",
+    "It's owned by banks and based in Belgium. Each of the 11,000-plus financial firms that's a member has a Swift terminal to communicate with the other banks in the network, as well as its own Swift code. It's not actually a payments system, but a messaging platform. However, the relative strength of its security features and the breadth of its usage (financial intermediaries in every country bar North Korea are now members) mean that it enables banks to send trillions of dollars'-worth of money across borders daily. It's also used for foreign exchange settlement and trade finance.",
+    "Unsurprisingly then, the threat of banning access often comes up whenever the US or Europe want to show they're willing to get tough on their enemies. While Swift claims it's not politicised (and can in theory ignore any demand to ban a state from its network as long as it is not illegal under Belgian law), it has in the past been accused of pandering to Western interests. Notably those of the US.",
+    "What's the extent of Russia's reliance on the system?",
+    "Access to Swift matters primarily because it enables Russian energy companies to get paid for selling their oil or gas globally without too much hassle. To get a better grip on why this is so important to Putin (and Western leaders), it's worth reading this piece from Bloomberg's Javier Blas (hat-tip to Adam Tooze):",
+    "In the 24 hours after Vladimir Putin signed a decree recognizing two breakaway Ukrainian territories, the European Union, the U.K., and the U.S. bought a combined 3.5 million barrels of Russian oil and refined products, worth more than $350 million at current prices. On top of that, the West probably bought another $250 million worth of Russian natural gas, plus tens of millions dollars of aluminum, coal, nickel, titanium, gold and other commodities. In total, the bill likely topped $700 million.",
+    "According to JohannesBorgen, Swift's 291 Russian members represent 1.5 per cent of flows, and are sixth globally in terms of payment messages sent on the platform. He thinks that equates to about $800bn-worth of payments a year. As a reminder, Russian GDP was $1.5tn in 2020 (though, of course, not all of that $800bn will be flowing to Russia).",
+    "If you want to get a sense of where those hundreds of billions flow to and from, then the latest statistics from the Bank for International Settlements (Q3 2021) are here.",
+    "Are there alternatives to Swift?",
+    "In theory, yes. There's no reason why other messaging services, email, or telephone couldn't serve as options in the event of a Swift ban. In practice, if you want to send money around the world relatively quickly, reliably, and cheaply, then not really. Ambitions to create a rival payments network have, so far, been useless. This isn't down to the tech (or even the platform's standardisation of payment instructions into a convenient lingua franca). Rather it reflects the balance of power in global finance.",
+    "Here's a story to illustrate the point, taken from former Swift CEO Gottfried Leibbrandt and Natasha De Teran's excellent book, The Pay Off.",
+    "When the Trump Administration reinstated financial sanctions on Iran (sanctions which included cutting off access to Swift for certain Iranian banks), European Commission officials came up with a plan for a vehicle to handle transactions in currencies other than the dollar. The Instrument in Support of Trade Exchanges, or INSTEX, was set up to enable European businesses to trade with Iran. It remained unused for a full year after it was launched. It took the pandemic for the first INSTEX transaction to occur, involving the export of medical goods to Iran in March 2020. Naturally, it failed to prevent tensions between Tehran and the West escalating.",
+    "So what explains banks' reluctance to bypass Swift, even for transactions that are above board? For Leibbrandt and De Teran, it's all about the omnipotence of the greenback.",
+    "About half of all global payments are made in dollars. Along with about 90 per cent of trade finance. When instructions are sent via networks such as Swift, many of those dollar payments need to be made between institutions that do not have accounts with one another. What that means is that a correspondent bank—probably with operations in the US, policed by the American authorities— will act as an intermediary. What the INSTEX example hints at is that, even for transactions that are legal, parties are unwilling to take the risk of alienating the US authorities by processing payments for businesses based in countries that have fallen foul of Washington.",
+    "What follows from this is that there is plenty the US can do—and is doing—even without a Swift ban. The Treasury has, for instance, already cut off access to processing payments through the US financial system for Sberbank and VTB. Given Sberbank and VTB's heft, this action alone will make life for many Russian exporters difficult, regardless of whether there is eventually a ban on the payments network.",
+    "But currently there are loopholes, notably for transactions involving energy products—the vast majority of which are made in dollars. Berlin has voiced fears that stopping Russian oil and gas suppliers from being paid in dollars would trigger a surge in European energy costs. With that in mind, the US did not cut off access to the US financial system for Gazprombank, Russia's third-largest, which facilitates payments for the energy company of the same name. Joe Biden also indicated that, at present, the sanctions enable energy transactions between Russian suppliers and their customers to still take place under some circumstances.",
+    "If the conflict escalated, and the US, the UK and EU did push for an outright ban on Swift, then it is difficult to envisage a situation where Russian institutions' correspondent banking relationships with US institutions would be allowed to remain as they are now. One imagines loopholes would close and more institutions would join VTB and Sberbank on the sanctions list.",
+    "Without access to Swift, it would become nigh-on impossible for Russian companies to be paid in a timely or reliable way. Without access to correspondent banking services in the US, it would be nigh-on impossible for Russian exporters to be paid at all. This is what's called the \"weaponisation of finance\", where Washington uses the dollar's dominance to further the aims of US foreign policy."
+  ],
+  "paragraphTranslations": [
+    "这一消息传递网络已成为“金融武器化”的体现",
+    "弗拉基米尔·普京对乌克兰宣战的声明，再次引发了将俄罗斯逐出Swift的呼声。这一措施被视为美国、欧盟和英国可能采取的最严厉措施之一。",
+    "拒绝俄罗斯银行使用SWIFT系统，绝非理所当然之事。例如，这将削弱欧洲支付俄罗斯石油和天然气费用的能力，进而可能推高能源价格。实施禁令还需要得到广泛的共识。目前，只有英国真正希望这样做，而一些欧盟成员国则反对这一措施。",
+    "作为FT Alphaville的团队，我们并非地缘政治专家，真的无法告诉你最终决定会是什么。",
+    "不过，我们对国际支付背后的运作机制还是了解一些的。考虑到过去一周的变化速度，我们认为现在就解释为什么被排除在外对莫斯科来说如此痛苦是值得的。",
+    "那么，Swift是什么？",
+    "“Swift”或其正式名称为“全球银行间支付系统协会”，于1977年正式运行。",
+    "该系统由银行拥有，总部位于比利时。超过11,000家金融机构中的每一家都拥有Swift终端，以便与网络中的其他银行进行通信，同时拥有自己的Swift代码。它实际上并非一个支付系统，而是一个消息传递平台。然而，其安全功能的可靠性以及其使用范围（除朝鲜外，每个国家的金融中介机构都是其成员）意味着它使银行能够每天向边境输送价值数万亿美元的资金。它还用于外汇结算和贸易融资。",
+    "不出所料，每当美国或欧洲想要表明愿意对敌人采取强硬态度时，禁止访问的威胁就会出现。虽然斯威夫特声称这并未被政治化（理论上可以无视任何禁止某个国家接入其网络的要求，只要该行为不违反比利时法律），但过去它曾被指责为迎合西方利益，尤其是美国的利益。",
+    "俄罗斯对该体系的依赖程度如何？",
+    "使用Swift主要因为它让俄罗斯能源公司能够在全球范围内销售石油或天然气时，无需过多麻烦就能获得报酬。为了更清楚地理解为什么这对普京（以及西方领导人）如此重要，值得阅读Bloomberg的Javier Blas撰写的这篇文章（感谢Adam Tooze）：",
+    "在弗拉基米尔·普京签署法令承认两个分离出的乌克兰地区后24小时内，欧盟、英国和美国共采购了350万桶俄罗斯石油及精炼产品，按当前价格计算价值超过3.5亿美元。此外，西方可能还采购了价值2.5亿美元的俄罗斯天然气，以及数千万美元的铝、煤炭、镍、钛、黄金等商品。总体来看，这一支出可能超过7亿美元。",
+    "根据约翰内斯·博根的说法，斯威夫特系统中有291名俄罗斯用户，占交易量的1.5%，在该平台发送的支付消息数量上位居全球第六。他认为这相当于每年约8000亿美元的支付金额。提醒一下，2020年俄罗斯的GDP为1.5万亿美元（当然，这8000亿美元并非全部会流入俄罗斯）。",
+    "如果您想了解那数千亿美元的资金流向，国际清算银行2021年第三季度的最新统计数据就在这里。",
+    "有没有替代 Swift 的方案？",
+    "理论上来说，是的。没有理由认为其他消息服务、电子邮件或电话无法在 Swift 被禁止的情况下成为选择。实际上，如果你希望以相对快速、可靠且低成本的方式在全球范围内转账，那就不行了。迄今为止，建立竞争对手支付网络的企图都毫无成效。这并非因为技术问题（甚至也不是平台将支付指令标准化为一种便捷的语言），而是反映了全球金融领域的权力平衡。",
+    "以下是一个能说明这一点的故事，来自前Swift首席执行官戈特弗里德·莱布布兰特与娜塔莎·德·特兰所著的优秀书籍《Pay Off》。",
+    "当特朗普政府重新对伊朗实施金融制裁（包括限制某些伊朗银行使用SWIFT系统）时，欧盟委员会官员提出了一项计划，用于处理非美元货币的交易。该计划名为“支持贸易交换机制”或INSTEX，旨在让欧洲企业能够与伊朗开展贸易。该机制自启动以来一年间都未被使用。直到疫情爆发后，才出现了第一笔INSTEX交易，即2020年3月向伊朗出口医疗产品。显然，这一机制未能阻止德黑兰与西方之间的紧张局势升级。",
+    "那么，是什么导致银行不愿绕过 Swift，即使是那些公开透明的交易呢？对莱布布兰特和德·特兰来说，这一切都源于美元的无所不能。",
+    "约一半的全球支付以美元进行，此外还有约90%的贸易融资也是用美元支付。当通过Swift等网络发送指令时，许多美元支付需要在没有相互账户关系的机构之间进行。这意味着，可能位于美国的代理银行——由美国当局监管——将充当中间人。INSTEX案例表明，即使是合法的交易，各方也不愿承担因为来自华盛顿制裁国家的企业处理支付而惹怒美国当局的风险。",
+    "由此可以得出结论，即使没有对Swift的禁令，美国也有许多可以且正在做的事情。例如，财政部已经切断了Sberbank和VTB通过美国金融系统处理支付业务的通道。鉴于Sberbank和VTB的实力强大，仅此一项措施就会让许多俄罗斯出口商的生活变得困难，无论最终是否会对支付网络实施禁令。",
+    "但目前存在漏洞，尤其是在涉及能源产品的交易中——这些产品大多以美元计价。柏林担心，若禁止俄罗斯石油和天然气供应商使用美元支付，会导致欧洲能源成本大幅上升。因此，美国并未切断俄罗斯第三大银行Gazprombank接入美国金融系统的通道，该银行负责为同名能源公司进行支付。乔·拜登还表示，目前制裁措施仍允许俄罗斯供应商与其客户之间的能源交易在某些情况下继续进行。",
+    "如果冲突升级，且美国、英国和欧盟确实要求彻底禁止 Swift，那么很难想象俄罗斯机构与美国机构的往来银行关系能像现在这样继续存在。人们预计各种漏洞会被堵住，更多机构会加入 VTB 和 Sberbank 的制裁名单。",
+    "如果没有获得Swift的权限，俄罗斯企业就几乎无法按时或可靠地获得支付。如果没有获得美国的代理银行服务，俄罗斯出口商就根本无法获得支付。这就是所谓的“金融武器化”，即华盛顿利用美元的主导地位来推进美国外交政策的目标。"
+  ],
+  "vocabulary": [
+    {
+      "term": "message (messaging)",
+      "text": "message (messaging) /ˈmesɪdʒ/ n. 信息；v. 发信息\n○ a written or spoken piece of information, etc. that you send to sb.\nor leave for sb. when you cannot speak to them yourself\n○ to send a text message to sb.\n○ e.g. a multimedia messaging service 多媒体信息服务",
+      "meaning": "信息；v. 发信息"
+    },
+    {
+      "term": "embodiment",
+      "text": "embodiment /ɪmˈbɒdimənt/ n.（体现一种思想或品质的）典型，\n化身\n○ a person or thing that represents or is a typical example of an idea\nor a quality\n○ e.g. He is the embodiment of the young successful businessman.\n他是成功青年企业家的典型。",
+      "meaning": "（体现一种思想或品质的）典型，化身"
+    },
+    {
+      "term": "revive (revived)",
+      "text": "revive (revived) /rɪˈvaɪv/ v. 重新使用，使重做；（使）苏醒，复\n活\n○ to make sth. start being used or done again\n○ e.g. She has been trying to revive the debate over equal pay. 她一\n直在设法再次展开同工同酬的辩论。\n○ to become, or to make sb. / sth. become, conscious or healthy and\nstrong again\n○ e.g. This movie is intended to revive her flagging career. 这部电\n影意在使她渐趋衰败的事业再现辉煌。",
+      "meaning": "重新使用，使重做；（使）苏醒，复活"
+    },
+    {
+      "term": "access to",
+      "text": "access to 进入权，使用权，接触的机会\n○ the right to enter a place, use something, see someone etc.\n○ e.g. Access to the papers is restricted to senior management. 只有\n高级管理层才有权查阅这些文件。",
+      "meaning": "进入权，使用权，接触的机会"
+    },
+    {
+      "term": "given",
+      "text": "given /ˈɡɪvn/ n. 既定事实\n○ a known or established fact or situation\n○ e.g. He will be at least 15 minutes late – that's a given. 他至少会\n迟到 15 分钟，这是肯定的。\n○ e.g. The concept is taken as a given in social studies. 在社会学研\n究中，这个概念被认为是真理。",
+      "meaning": "既定事实"
+    },
+    {
+      "term": "undermine",
+      "text": "undermine /ˌʌndəˈmaɪn/ v. 逐渐削弱（信心、权威等），使逐步\n减少效力\n○ to make sth., especially sb.'s confidence or authority, gradually\nweaker or less effective\n○ e.g. This crisis has undermined his position. 这场危机已损害了\n他的地位。",
+      "meaning": "逐渐削弱（信心、权威等），使逐步减少效力"
+    },
+    {
+      "term": "consensus",
+      "text": "consensus /kənˈsensəs/ n. 一致的意见，共识\n○ an opinion that all members of a group agree with\n○ e.g. There is a general consensus among teachers about the need\nfor greater security in schools. 教师们对必须加强学校的保安有普\n遍的共识。",
+      "meaning": "一致的意见，共识"
+    },
+    {
+      "term": "be (dead) set against sth. / doing sth. (set against)",
+      "text": "be (dead) set against sth. / doing sth. (set against) 强烈反对（做）\n某事\n○ to be strongly opposed to sth.\n○ e.g. She has set herself against going to university. 她自己下定决\n心不去上大学。\n○ e.g. Why are you so dead set against the idea? 你为什么那样死\n命地反对这个主意呢？",
+      "meaning": "强烈反对（做）某事"
+    },
+    {
+      "term": "FT Alphaville",
+      "text": "FT Alfaville 金融时报网络版的一个财经博客\n○ a blog-style online publication of the Financial Times newspaper",
+      "meaning": "《金融时报》财经博客（词表误拼为 Alfaville；按正文校正）",
+      "forms": [
+        "FT Alphaville"
+      ]
+    },
+    {
+      "term": "plumbing",
+      "text": "plumbing /ˈplʌmɪŋ/ n.（建筑物的）管路系统，自来水管道\n○ the system of pipes, etc. that supply water to a building\n○ e.g. The electrics and the plumbing were sound. 电路和水暖设备\n都完好无损。",
+      "meaning": "（建筑物的）管路系统，自来水管道"
+    },
+    {
+      "term": "boot out (get booted out)",
+      "text": "boot out (get booted out) 解雇，开除，赶出\n○ to force someone to leave a place, job, or organization, especially\nbecause they have done something wrong\n○ e.g. Schools are booting out record numbers of unruly pupils. 学\n校开除了数量空前的难以管教的小学生。",
+      "meaning": "解雇，开除，赶出",
+      "forms": [
+        "getting booted out",
+        "booted out"
+      ]
+    },
+    {
+      "term": "go live (went live)",
+      "text": "go live (went live)（系统、项目）诞生，上线\n○ when a system or project goes live, people start to use it after it\nhas been planned and discussed for a long time",
+      "meaning": "（系统、项目）诞生，上线"
+    },
+    {
+      "term": "bar",
+      "text": "bar /bɑː/ prep. 除了 … 以外\n○ except\n○ e.g. We had recorded the whole album, bar one track. 我们把整\n张专辑都录了下来，除了一首歌。",
+      "meaning": "除了 … 以外"
+    },
+    {
+      "term": "settlement",
+      "text": "settlement /ˈsetlmənt/ n. 偿付，支付，结算，清偿\n○ The settlement of a debt is the act of paying back money that you\nowe.\n○ e.g. ways to delay the settlement of debts 延期清偿债务的办法",
+      "meaning": "偿付，支付，结算，清偿"
+    },
+    {
+      "term": "pander (pandering to)",
+      "text": "pander (pandering to) /ˈpændə(r)/ v. 迎合，奉迎，投其所好\n○ to do what sb. wants, or try to please them, especially when this is\nnot acceptable or reasonable\n○ e.g. to pander to sb.'s wishes 迎合某人的愿望",
+      "meaning": "迎合，奉迎，投其所好"
+    },
+    {
+      "term": "hassle",
+      "text": "hassle /ˈhæsl/ n. 困难，麻烦\n○ (informal) a situation that is annoying because it involves doing\nsth. difficult or complicated that needs a lot of effort\n○ e.g. legal hassles 法律程序的繁复",
+      "meaning": "困难，麻烦"
+    },
+    {
+      "term": "grip",
+      "text": "grip /ɡrɪp/ n. 理解，了解\n○ an understanding of sth.\n○ e.g. I couldn't get a grip on what was going on. 我无法理解正在\n发生的事情。\n○ e.g. get a better grip on sth. 对 …… 更好地把握",
+      "meaning": "理解，了解"
+    },
+    {
+      "term": "hat-tip",
+      "text": "hat-tip /hæt tɪp/ n.（特别是对信息或想法）表达感谢的一种方式\n○ an expression of thanks, especially for information or an idea\n○ e.g. A hat tip to Fiona Smith, who drew this case to my attention.\n感谢菲奥娜 · 史密斯致敬，是她让我注意到了这个案子。\n○ tip one's hat 向 ... 脱帽致意\n○ raise or touch one's hat or cap as a way of greeting or\nacknowledging someone",
+      "meaning": "（特别是对信息或想法）表达感谢的一种方式"
+    },
+    {
+      "term": "decree",
+      "text": "decree /dɪˈkriː/ n. 法令，政令\n○ an official order from a ruler or a government that becomes the\nlaw\n○ e.g. to issue / sign a decree 颁布 / 签署法令",
+      "meaning": "法令，政令"
+    },
+    {
+      "term": "breakaway",
+      "text": "breakaway /ˈbreɪkəweɪ/ adj.（政治团体、组织、国家的一部份）\n已分离的，已脱离的，已独立的；n. 脱离，独立；n. 对（公认\n风格的）改变\n○ (of a political group, an organization, or a part of a country)\nhaving separated from a larger group or country\n○ e.g. a breakaway republic 一个已经独立的共和国\n○ an occasion when members of a political party or an organization\nleave it in order to form a new party, etc.\n○ a change from an accepted style",
+      "meaning": "（政治团体、组织、国家的一部份）已分离的，已脱离的，已独立的；n. 脱离，独立；n. 对（公认风格的）改变"
+    },
+    {
+      "term": "barrel (barrels)",
+      "text": "barrel (barrels) /ˈbærəl/ n. 一桶（的量），桶（石油计量单位，\n相当于 120 到 159 升）\n○ the contents of or the amount contained in a barrel; a unit of\nmeasurement in the oil industry equal to between 120 and 159 litres\n○ e.g. Oil prices fell to $9 a barrel. 石油价格降到了每桶 9 元。",
+      "meaning": "一桶（的量），桶（石油计量单位，相当于 120 到 159 升）"
+    },
+    {
+      "term": "refined",
+      "text": "refined /rɪˈfaɪnd/ adj. 精炼的，提纯的，精制的；有礼貌的，优雅的，\n有教养的\n○ (of a substance) made pure by having other substances taken out\nof it\n○ e.g. refined sugar 精制糖\n○ (of a person) polite, well educated and able to judge the quality\nof things; having the sort of manners that are considered typical of\nhigh social class\n○ refine /rɪˈfaɪn/ v. 精炼，提纯；改进，改善\n○ to make a substance pure by taking other substances out of it; to\nimprove sth. by making small changes to it",
+      "meaning": "精炼的，提纯的，精制的；有礼貌的，优雅的，有教养的"
+    },
+    {
+      "term": "alternative (alternatives)",
+      "text": "alternative (alternatives) /ɔːlˈtɜːnətɪv/ n. 可供选择的事物\n○ a thing that you can choose to do or have out of two or more\npossibilities\n○ e.g. You can be paid in cash weekly or by cheque monthly; those\nare the two alternatives. 你的工资可以按周以现金支取，或按月\n以支票支取。二者可选其一。",
+      "meaning": "可供选择的事物"
+    },
+    {
+      "term": "lingua franca",
+      "text": "lingua franca /ˌlɪŋɡwə ˈfræŋkə/ n.（母语不同的人共用的）通用\n语\n○ (linguistics) a shared language of communication used between\npeople whose main languages are different\n○ e.g. English has become a lingua franca in many parts of the\nworld. 英语在世界上许多地方都成了通用语。",
+      "meaning": "（母语不同的人共用的）通用语"
+    },
+    {
+      "term": "illustrate",
+      "text": "illustrate /ˈɪləstreɪt/ v. 说明，解释\n○ to make the meaning of sth. clearer by using examples, pictures,\netc.\n○ e.g. To illustrate my point, let me tell you a little story. 为了说明\n我的观点，让我来给你们讲个小故事。",
+      "meaning": "说明，解释"
+    },
+    {
+      "term": "reinstate (reinstated)",
+      "text": "reinstate (reinstated) /ˌriːɪnˈsteɪt/ v. 把 … 放回原处，使恢复原状\n○ to return sth. to its previous position or status\n○ e.g. There have been repeated calls to reinstate the death penalty.\n不断有人呼吁恢复死刑。",
+      "meaning": "把 … 放回原处，使恢复原状"
+    },
+    {
+      "term": "bypass",
+      "text": "bypass /ˈbaɪpɑːs/ v. 绕过，避开\n○ to go around or avoid a place\n○ e.g. A new road now bypasses the town. 一条新路绕城镇而过。",
+      "meaning": "绕过，避开"
+    },
+    {
+      "term": "omnipotence",
+      "text": "omnipotence /ɒmˈnɪpətəns/ n. 全能，无限权力，无所不能\n○ Omnipotence is the state of having total authority or power.\n○ e.g. the omnipotence of God 上帝的全能",
+      "meaning": "全能，无限权力，无所不能"
+    },
+    {
+      "term": "greenback",
+      "text": "greenback /ˈɡriːnbæk/ n. 美钞\n○ (informal) an American dollar note",
+      "meaning": "美钞"
+    },
+    {
+      "term": "intermediary",
+      "text": "intermediary /ˌɪntəˈmiːdiəri/ n. 中间人，调解人\n○ a person or an organization that helps other people or\norganizations to make an agreement by being a means of\ncommunication between them\n○ e.g. Financial institutions act as intermediaries between lenders\nand borrowers. 金融机构充当贷方和借方的中间人。",
+      "meaning": "中间人，调解人"
+    },
+    {
+      "term": "alienate (alienating)",
+      "text": "alienate (alienating) /ˈeɪliəneɪt/ v. 使疏远，离间\n○ to make sb. less friendly or sympathetic towards you\n○ e.g. His comments have alienated a lot of young voters. 他的评论\n使许多年轻选民离他而去。",
+      "meaning": "使疏远，离间"
+    },
+    {
+      "term": "fall foul of (fallen foul of)",
+      "text": "fall foul of (fallen foul of) ( 因做错事或不法行为）\n与 … 发生麻烦，\n与 … 产生纠葛，冒犯\n○ to get into trouble with a person or an organization because of\ndoing sth. wrong or illegal\n○ e.g. to fall foul of the law 触犯了法律",
+      "meaning": "（因做错事或不法行为）与 … 发生麻烦，与 … 产生纠葛，冒犯"
+    },
+    {
+      "term": "loophole (loopholes)",
+      "text": "loophole (loopholes) /ˈluːphəʊl/ n.（法律、合同等的）漏洞，空\n子\n○ a mistake in the way a law, contract, etc. has been written which\nenables people to legally avoid doing sth. that the law, contract, etc.\nhad intended them to do\n○ e.g. a legal loophole 法律的漏洞",
+      "meaning": "（法律、合同等的）漏洞，空子"
+    },
+    {
+      "term": "facilitate (facilitates)",
+      "text": "facilitate (facilitates) /fəˈsɪlɪteɪt/ v. 促进，促使，使便利\n○ (formal) to make an action or a process possible or easier\n○ e.g. Structured teaching facilitates learning. 有条理的教导有利\n于学习。",
+      "meaning": "促进，促使，使便利"
+    },
+    {
+      "term": "outright",
+      "text": "outright /ˈaʊtraɪt/ adj. 完全的，彻底的，绝对的\n○ complete and total\na\n底胜利",
+      "meaning": "完全的，彻底的，绝对的"
+    },
+    {
+      "term": "envisage",
+      "text": "envisage /ɪnˈvɪzɪdʒ/ v. 想像，设想，展望\n○ to imagine what will happen in the future\n○ e.g. What level of profit do you envisage? 你预计会有什么样的\n利润水平？",
+      "meaning": "想像，设想，展望"
+    },
+    {
+      "term": "nigh on (nigh-on)",
+      "text": "nigh on (nigh-on) 几乎，差不多\n○ almost; nearly\n○ e.g. They've lived in that house for nigh on 30 years. 他们在那所\n房子里住了差不多 30 年了。",
+      "meaning": "几乎，差不多"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词（或词组）\n______: a person or thing that represents or is a typical example of an idea or a quality\n______: to force someone to leave a place, job, or organization, especially because they have done\nsomething wrong\n2. 一词多义\nWhich of the following underlined word is closest in meaning to the one in the sentence \"In the 24 hours\nafter Vladimir Putin signed a decree recognizing two breakaway Ukrainian territories, the European\nUnion, the U.K., and the U.S. bought a combined 3.5 million barrels of Russian oil and refined products,\nworth more than $350 million at current prices.\" ____\nA. He led a breakaway from the Communist Party.\nB. Hundreds of miners joined the breakaway union.\nC. His work marks a breakaway from traditional building styles.\nD. Rock was a breakaway from pop.\n3. 翻译：根据给定中文回译英文\n实施禁令还需要强有力的共识。\n_____________________________________________________________________________________\n_____________________________________________________________________________________\n________________",
+  "answers": "1. embodiment; boot out\n2. B\n3. Imposing a ban would also require strong consensus.",
+  "provenance": {
+    "source": "0304讲义.pdf",
+    "archiveDate": "2022-03-04",
+    "translation": "译文依据原稿整理；补译及段落对应仍待逐篇复核"
+  },
+  "optionMeanings": [
+    "脱离原党派的行动",
+    "脱离原组织后另立的",
+    "与传统风格决裂的新方向",
+    "从原类型分化出来的形式"
+  ],
+  "exerciseFocus": {
+    "stem": "breakaway",
+    "options": [
+      "breakaway",
+      "breakaway",
+      "breakaway",
+      "breakaway"
+    ]
+  }
+}

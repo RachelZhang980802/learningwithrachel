@@ -1,0 +1,199 @@
+{
+  "title": "Aircraft-carriers take to the air",
+  "byline": "Author/publication date not stated in handout.",
+  "body": [
+    "To that end, costs must be kept low. The defence department plans to pay less than $800,000 a pop for Gremlins, though that would be for an order of 1,000 of them. So, if a couple were shot down in an operation, \"that's okay, it really doesn't matter,\" says Mr Wierzbanowski. In military jargon, he describes the things as \"attritable\". Dynetics' working assumption is that each Gremlin will fly a maximum of about 20 missions. This means they can be made from less durable, and therefore cheaper materials and components.",
+    "The aerial aircraft-carrier of choice for the Gremlin project is a modified c-130 cargo plane, which could carry up to four of the drones in bomb racks slung under its wings. That would make for a small squadron, but numbers could be bolstered by further drones dropped from accompanying fighters or bombers. Deploying the drones is therefore fairly easy. The tricky part is fishing them out of the air when they return from a mission. For this, Dynetics has designed a special recovery system that fits above a c-130's cargo .",
+    "When a Gremlin flies back to the mothership, the cargo ramp opens and the recovery system lowers a boom out of it. This boom releases a pod on a ten-metre-long tether, and that pod clamps onto a short engagement arm which pops out of the top of the Gremlin itself. A successful capture shuts off the Gremlin's engine. A winch then hoists the drone on board. This arrangement should be able to pull eight Gremlins an hour out of the air.",
+    "That, at least, is the idea. So far, though Gremlins have managed to come within centimetres of successful capture, such capture has not been achieved. But Dynetics hopes some software tweaks will deal with this by the summer, when operational testing of the Gremlins system by the air force is supposed to begin.",
+    "This testing will include flights with various sorts of payloads. But the most important thing to be tested will be how well Gremlins are able to co-operate—for instance, by swapping tasks as circumstances evolve. For this, the air force is developing software that emerged from a different darpa programme, called Collaborative Operations in Denied Environment. It will not be able to orchestrate a fully autonomous \"swarm\", at least for now. The goal, rather, is to give individual drones enough autonomy for a single human operator to be able to oversee a cluster of them.",
+    "The Gremlin-mothership arrangement is distinguished by its scale. But several smaller versions of the underlying idea are also in development. One is being put together by General Atomics, the maker of Predator drones. Predators are showing their age, but General Atomics hopes to breathe new life into them by producing a version that is a mothership for smaller drones called Sparrowhawks that will carry intelligence, surveillance and reconnaissance equipment, electronic-jamming apparatus and possibly explosives. Flight tests began in September 2020, though Sparrowhawks have yet to be air-launched and the firm has not explained how they will be recovered in-flight.",
+    "Sparrowhawk's ma'am",
+    "The American army, for its part, plans to use helicopters fitted with drone-launching pneumatic tubes as motherships. These drones, which, like Gremlins, unfold their wings after launch, have a wingspan of 2.5 metres. In a test conducted last summer six such drones launched in flight were recovered in the air, albeit not by the Black Hawk from which they had emanated. Rather, they were snared by a quadcopter drone dangling a cord that snagged hooks on the target drones' wings. In May the army plans to use rail catapults to launch bigger drones from helicopters.",
+    "As with Gremlins and Sparrowhawks, the army's push for what it calls \"air-launched effects\" is driven by America's shift from counterinsurgency to potential war with a foreign power. Advances in the ability of Chinese and Russian radars to pinpoint troops and aircraft supporting them is a particular concern, says Lieutenant-Colonel Anthony Freude, who is overseeing the technology's development at the Army Futures Command, in Alabama. This will push army helicopters back from the front line, he says, so they will disgorge numerous drones that will zip ahead instead. They are to hunt for targets, distract the enemy, and serve as an extra communications network. The capability should be operational in less than three years.",
+    "Aerial aircraft-carriers of these sorts do have drawbacks. Snatching drones from midair eats up precious time. That and the manoeuvring required could make it easier for an enemy to shoot down a mothership. But drones that can be reused 20 times offer advantages, not least of cost, over expendable single-shot alternatives.",
+    "Castle builders solved the problems brought by cannons by redesigning fortresses to be low, thick-walled and protected by bastions. That worked well. Whether launching aircraft-carriers into the sky will be an equally successful response to technological advance remains to be seen."
+  ],
+  "paragraphTranslations": [
+    "为此，成本必须保持较低。国防部计划以每架“Gremlin”80万美元以下的价格采购，尽管这适用于1000架的订单。因此，如果有几架在行动中被击落，“那也没关系，真的无关紧要”，Wierzbanowski先生说。用军事术语来说，他将这些情况称为“可替换性”。Dynetics的假设是，每架“Gremlin”最多可执行约20次任务。这意味着它们可以用更耐用、因此更便宜的材料和组件制造。",
+    "“Gremlin”项目所选择的空中飞机母机是改装的C-130货运机，该机可以在机翼下挂装炸弹架，能够搭载多达四架无人机。这将形成一个小型机队，但通过从伴随的战斗机或轰炸机上投下更多无人机，数量还可以增加。因此，部署这些无人机相当容易。难点在于当无人机从任务中返回时将其从空中回收。为此，Dynetics设计了一种特殊的回收系统，可以安装在C-130的货舱上方。",
+    "当“小妖精”无人机返回母机时，货物坡道开启，回收系统会放下一根吊杆。该吊杆在十米长的绳索上释放出一个舱体，该舱体则卡在从“小妖精”无人机顶部伸出的短连接臂上。成功捕获后，该无人机引擎将被关闭。随后，绞车将无人机吊至母机上。这种安排应能够每小时从空中捕获八架“小妖精”无人机。",
+    "至少这是其理念。到目前为止，尽管“怪胎”系统已成功接近成功捕获的门槛，但并未实现这一目标。不过Dynetics希望通过一些软件调整，在夏季前解决这个问题，届时空军对“怪胎”系统的运行测试预计将开始。",
+    "这项测试将包括使用不同载荷的飞行任务。但最值得测试的是“小妖精”系统能否良好协作——例如，在情况变化时如何交换任务。为此，空军正在开发一种软件，该软件源自另一个 Darpa 项目，名为“被拒绝环境中的协作操作”。至少目前，该软件无法指挥完全自主的“群体”无人机。相反，其目标是为单个人类操作员提供足够的自主性，以便他能够管理这些无人机。",
+    "“Gremlin母舰”架构以其规模著称。不过，这一概念的几个较小版本也在研发中。其中一款由制造Predator无人机公司的General Atomics负责研发。虽然Predator无人机已显老态，但General Atomics希望通过研发一种名为Sparrowhawks的较小无人机母舰来为其注入新活力，这种无人机将携带情报、监视与侦察设备、电子干扰装置以及可能的爆炸物。飞行测试于2020年9月开始，不过Sparrowhawks尚未进行空中发射，该公司也未说明如何在飞行中回收这些设备。",
+    "Sparrowhawk的夫人",
+    "美国军队计划使用配备无人机发射气管的高空飞机作为母机。这些无人机像“小妖精”一样，在发射后会展开翅膀，翼展为2.5米。去年夏天进行的一次测试中，有六架这样的无人机在飞行中被回收，不过不是由“黑鹰”直升机捕获的，而是被一个悬挂着绳索的四轴无人机捕获，该绳索的钩子挂在了目标无人机的翅膀上。5月时，军队计划使用轨道弹射装置从高空飞机上发射更大的无人机。",
+    "与“妖怪”和“雀鹰”一样，军队对所谓“空投效果”的追求，是由美国从反叛乱任务转向与外国势力的潜在战争所驱动的。艾尼格利·弗鲁德中校表示，中国和俄罗斯雷达在定位支援部队和飞机方面的进步是一个特别值得关注的问题。他负责监督该技术的研发工作，该技术由阿拉巴马州的陆军未来司令部负责。他指出，这将迫使陆军直升机从前线撤退，从而会有大量无人机替代其角色。这些无人机将用于寻找目标、分散敌人注意力，并作为额外的通信网络。这一能力预计在不到三年内就能投入使用。",
+    "这种空中飞机母机确实存在缺点。从空中夺取无人机会消耗宝贵时间，此外所需的操作也可能让敌人更容易击落母机。但能够重复使用的20次无人机在成本方面也优于一次性使用的单发射射设备，因此具有优势。",
+    "城堡建造者通过重新设计堡垒——使其低矮、厚壁且设有堡垒防御结构——解决了大炮带来的问题。这一方法非常有效。至于将航空母舰投入天空使用是否也能成为技术进步的有效应对方式，还有待观察。"
+  ],
+  "vocabulary": [
+    {
+      "term": "a pop",
+      "text": "a pop 每个 … 钱\n○ (informal) (NAmE) costing a particular amount for each\none\n○ e.g. We can charge $50 a pop. 我们可以每个收费 50 元。",
+      "meaning": "每个 … 钱"
+    },
+    {
+      "term": "jargon",
+      "text": "jargon /ˈdʒɑːɡən/ n. 行话；术语\n○ special words or expressions used by a profession or group\nthat are difficult for others to understand\n○ e.g. Try to avoid using too much technical jargon. 尽量避\n免使用太多的技术用语。",
+      "meaning": "行话；术语"
+    },
+    {
+      "term": "durable",
+      "text": "durable /ˈdjʊərəbl/ adj. 耐用的；持久的\n○ able to withstand wear, pressure, or damage\n○ e.g. durable plastics 耐用的塑料",
+      "meaning": "耐用的；持久的"
+    },
+    {
+      "term": "squadron",
+      "text": "squadron /ˈskwɒdrən/ n. 空军中队\n○ an operational unit in an air force consisting of two or\nmore flights of aircraft and the personnel required to fly them\n○ e.g. a bomber/fighter squadron 轰炸机╱战斗机中队",
+      "meaning": "空军中队"
+    },
+    {
+      "term": "bolster",
+      "text": "bolster /ˈbəʊlstə(r)/ v. 增加；增强\n○ to support or strengthen\n○ e.g. Falling interest rates may help to bolster up the\neconomy. 利率下降可能有助于激活经济。",
+      "meaning": "增加；增强"
+    },
+    {
+      "term": "fairly",
+      "text": "fairly /ˈfeəli/ adv. 相当；简直\n○ quite, rather\n○ e.g. I know him fairly well. 我相当了解他。",
+      "meaning": "相当；简直"
+    },
+    {
+      "term": "ramp",
+      "text": "ramp /ræmp/ n. 坡道\n○ a sloping surface joining two different levels, as at the\nentrance or between floors of a building\n○ e.g. a wheelchair ramp 轮椅坡道",
+      "meaning": "坡道"
+    },
+    {
+      "term": "boom",
+      "text": "boom /buːm/ n. 船的帆桁\n○ a pivoted spar to which the foot of a vessel's sail is\nattached, allowing the angle of the sail to be changed.",
+      "meaning": "船的帆桁"
+    },
+    {
+      "term": "clamp",
+      "text": "clamp /klæmp/ v. 夹住\n○ to fasten (something) in place with a clamp\n○ e.g. Clamp the two halves together until the glue dries. 把\n两半物品紧紧夹在一起，等待胶干后再松开。",
+      "meaning": "夹住"
+    },
+    {
+      "term": "hoist",
+      "text": "hoist /hɔɪst/ v. 吊起；提升\n○ to raise (something) by means of ropes and pulleys\n○ e.g. A white flag was hoisted. 一面白旗升了起来。",
+      "meaning": "吊起；提升"
+    },
+    {
+      "term": "tweak",
+      "text": "tweak /twiːk/ n.（对机器、系统等的）轻微调整\n○ a fine adjustment to a mechanism or system\n○ e.g. You should make a few tweaks to the script. 你需要对\n稿子作几处修改。",
+      "meaning": "对机器、系统等的）轻微调整"
+    },
+    {
+      "term": "orchestrate",
+      "text": "orchestrate /ˈɔːkɪstreɪt/ v. 密谋；精心策划\n○ to plan or coordinate the elements of (a situation) to\nproduce a desired effect, especially surreptitiously\n○ e.g. The colonel was able to orchestrate a rebellion from\ninside an army jail. 上校得以在陆军监狱里精心组织了一\n场叛乱。",
+      "meaning": "密谋；精心策划"
+    },
+    {
+      "term": "oversee",
+      "text": "oversee /ˌəʊvəˈsiː/ v. 监督；审查\n○ to supervise (a person or their work), especially in an\nofficial capacity\n○ e.g. The Home Secretary oversees the police service. 内政\n大臣负责监督警务工作。",
+      "meaning": "监督；审查"
+    },
+    {
+      "term": "intelligence",
+      "text": "intelligence /ɪnˈtelɪdʒəns/ n. 情报\n○ the collection of information of military or political value\n○ e.g. the US Central Intelligence Agency 美国中央情报局",
+      "meaning": "情报"
+    },
+    {
+      "term": "surveillance",
+      "text": "surveillance /sɜːˈveɪləns/ n. 监视\n○ close observation, especially of a suspected spy or criminal\n○ e.g. He was arrested after being kept under constant\nsurveillance. 他在被连续监视之后给逮捕了。",
+      "meaning": "监视"
+    },
+    {
+      "term": "apparatus",
+      "text": "apparatus /ˌæpəˈreɪtəs/ n. 设备\n○ the technical equipment or machinery needed for a\nparticular activity or purpose\n○ e.g. Firemen are wearing breathing apparatus. 消防队员正\n在穿戴呼吸器。",
+      "meaning": "设备"
+    },
+    {
+      "term": "recover",
+      "text": "recover /rɪˈkʌvə(r)/ v. 回收\n○ to remove or extract (an energy source or industrial\nchemical) for use, reuse, or waste treatment\n○ e.g. They recovered the car from the river. 他们从河里把\n汽车捞上来了。",
+      "meaning": "回收"
+    },
+    {
+      "term": "pneumatic",
+      "text": "pneumatic /njuːˈmætɪk/ adj. 气动的\n○ containing or operated by air or gas under pressure\n○ e.g. a pneumatic tyre 充气轮胎",
+      "meaning": "气动的"
+    },
+    {
+      "term": "albeit",
+      "text": "albeit /ˌɔːlˈbiːɪt/ conj. 虽然；尽管\n○ (formal) though\n○ e.g. He finally agreed, albeit reluctantly, to help us. 尽管勉\n强，他最后还是同意帮助我们了。",
+      "meaning": "虽然；尽管"
+    },
+    {
+      "term": "dangle",
+      "text": "dangle /ˈdæŋɡl/ v. 悬挂\n○ to hang or swing loosely\n○ e.g. A single light bulb dangled from the ceiling. 天花板上\n吊着个灯泡。",
+      "meaning": "悬挂"
+    },
+    {
+      "term": "catapult",
+      "text": "catapult /ˈkætəpʌlt/ n. 弹弓；弩炮\n○ a forked stick with an elastic band fastened to the two\nprongs, used by children for shooting small stones\n○ e.g. It's the same principle as a catapult. 这与弹射器是一\n个道理。",
+      "meaning": "弹弓；弩炮"
+    },
+    {
+      "term": "counterinsurgency",
+      "text": "counterinsurgency /,kaʊntərɪn'sɜːdʒənsɪ/ n. 反暴动；镇压\n叛乱\n○ military or political action taken against the activities of\nguerrillas or revolutionaries",
+      "meaning": "反暴动；镇压 叛乱"
+    },
+    {
+      "term": "disgorge",
+      "text": "disgorge /dɪsˈɡɔːdʒ/ v. 大量排出；涌出\n○ to pour (something) out\n○ e.g. The pipe disgorges sewage into the sea. 这管道将污\n水排入大海。",
+      "meaning": "大量排出；涌出"
+    },
+    {
+      "term": "zip",
+      "text": "zip /zɪp/ v.（使沿某方向）快速移动\n○ to move at high speed\n○ e.g. A sports car zipped past us. 一辆跑车从我们身边呼\n啸而过。",
+      "meaning": "使沿某方向）快速移动"
+    },
+    {
+      "term": "drawback",
+      "text": "drawback /ˈdrɔːbæk/ n. 缺点\n○ a feature that renders something less acceptable; a\ndisadvantage or problem\n○ e.g. The main drawback to it is the cost. 它的主要缺点是\n成本高。",
+      "meaning": "缺点"
+    },
+    {
+      "term": "manoeuvring",
+      "text": "manoeuvring /məˈnuːvərɪŋ/ n. 操作；手段\n○ clever, skilful, and often dishonest ways of achieving your\naims\n○ e.g.The wheels pivot for easy manoeuvring. 这些轮子绕\n轴滚动，以方便操作",
+      "meaning": "操作；手段"
+    },
+    {
+      "term": "expendable",
+      "text": "expendable /ɪkˈspendəbl/ adj. 可消耗的，可牺牲的\n○ (of an object) designed to be used only once and then\nabandoned or destroyed\n○ e.g. Innocent people's lives are not expendable. 无辜者的\n生命不是可牺牲的。",
+      "meaning": "可消耗的，可牺牲的"
+    },
+    {
+      "term": "fortress",
+      "text": "fortress /ˈfɔːtrəs/ n. 要塞，堡垒；不受外界影响的人\n○ a military stronghold, especially a strongly fortified town\n○ a person or thing not susceptible to outside influence or\ndisturbance",
+      "meaning": "要塞，堡垒；不受外界影响的人"
+    },
+    {
+      "term": "bastion",
+      "text": "bastion /ˈbæstiən/ n. 堡垒；捍卫者\n○ a projecting part of a fortification built at an angle to\nthe line of a wall, so as to allow defensive fire in several\ndirections\n○ e.g. a bastion of freedom 捍卫自由的堡垒",
+      "meaning": "堡垒；捍卫者"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______:  close observation, especially of a suspected spy or criminal\n______:  to pour (something) out\n\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"Flight tests\nbegan in September 2020, though Sparrowhawks have yet to be air-launched and the firm has not\nexplained how they will be recovered in-flight.\"? ____\nA. Many companies recovered their costs within six months.\nB. The economy has begun to recover.\nC. Six bodies were recovered from the wreckage.\nD. Only 13 per cent of CFC refrigerant was being recovered from domestic fridges.\n\n3. 翻译：根据给定中文回译英文\n在去年夏天进行的一次试验中，6 架发射出去的这种无人机在空中被回收，不过不是被它们发射\n出去的 “ 黑鹰 ” 回收的。\n_____________________________________________________________________________________\n_________________________________________________________________________",
+  "answers": "1.surveillance; disgorge\n2. D\n3. In a test conducted last summer six such drones launched in flight were recovered in the air, albe-\nit not by the Black Hawk from which they had emanated.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "recovered",
+    "options": [
+      "recovered",
+      "recover",
+      "recovered",
+      "recovered"
+    ]
+  },
+  "optionMeanings": [
+    "恢复",
+    "恢复",
+    "被找到的",
+    "被找到的。"
+  ]
+}

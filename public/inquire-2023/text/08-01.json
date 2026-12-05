@@ -1,0 +1,109 @@
+{
+  "title": "Our early-adopters index examines how corporate America is deploying AI",
+  "byline": "The Economist, Published Jun 25, 2023",
+  "body": [
+    "Companies of all stripes are using the technology",
+    "Technology stocks are having a bumper year. Despite a recent wobble, the share price of the Big Five—Alphabet, Amazon, Apple, Meta and Microsoft—has jumped by 60% since January, when measured in an equally weighted basket. The price of shares in one big chipmaker, Nvidia, has tripled and in another, AMD, almost doubled. Their price-to-earnings ratios (which measure how much the markets think a company is worth relative to its profits) are ten times that of the median firm in the S&P 500.",
+    "The main reason for the surge is the promise of artificial intelligence (AI). Since the launch in November of ChatGPT, an AI-powered chatbot, investors have grown ever more excited about a new wave of technology that can create human-like content, from poems and video footage to lines of code. This \"generative AI\" relies on large language models which are trained on big chunks of the internet. Many think the technology could reshape whole industries, and have as much impact on business and society as smartphones or cloud computing. Firms that can make the best use of the technology, the thinking goes, will be able to expand profit margins and gain market share.",
+    "Corporate bosses are at pains to demonstrate how they are adopting AI. On April 4th Jamie Dimon, JPMorgan Chase's boss, said his bank had 600 machine-learning engineers and had put AI to work on more than 300 different internal applications. David Ricks, the boss of Eli Lilly, has said that the pharmaceutical giant has more than 100 projects on the go using AI.",
+    "Company case studies reveal only part of the picture. To get a broader sense of which companies and industries are adopting AI The Economist examined data on all the firms in the S&P 500. We looked at five measures: the share of issued patents that mention AI; venture-capital (VC) activity targeting AI firms; acquisitions ofAI firms; job listings citing AI; and mentions of the technology on earnings calls. Because other types of AI could bring benefits for business, our analysis captures activity for all AI, not just the generative wave. The results show that even beyond tech firms the interest in AI is growing fast. Moreover, clear leaders and laggards are already emerging.",
+    "AI expertise already seems to be spreading (see chart). About two-thirds of the firms in our universe have placed a job ad mentioning AI skills in the past three years, says PredictLeads, a research firm. Of those that did, today 5.3% of their listed vacancies mention AI, up from a three-year average of 2.5%. In some industries the rise is more dramatic. In retail firms that share has jumped from 3% to 11%, while among chipmakers that proportion grew from 9% to 19%.",
+    "The number of AI-related patents being registered trended upwards between 2020 and 2022, according to data provided by Amit Seru of Stanford University. PitchBook, another research firm, concludes that in 2023 some 25% of venture deals by S&P 500 firms involved AI startups, up from 19% in 2021. GlobalData, also a research firm, finds that about half the firms scrutinised have talked about AI in earnings calls since 2021, and that in the first quarter of this year the number of times AI was mentioned in the earnings calls of America Inc more than doubled compared with the previous quarter. Roughly half have been granted a patent relating to the technology between 2020 and 2022.",
+    "The use of generative AI may eventually become even more common than other sorts of AI. That is because it is good at lots of tasks essential to running a firm. A report by McKinsey, a consultancy, argues that three-quarters of the expected value created by generative AI will come in four business functions—research and development, software engineering, marketing and customer service. To some extent, all these operations are at the core of most big businesses. Moreover, any large company with internal databases used to guide employees could find a use for an AI-powered chatbot. Morgan Stanley, a bank, is building an AI assistant that will help its wealth managers find and summarise answers from a huge internal database. SLB, an oil-services company, has built a similar assistant to help service engineers.",
+    "While the adoption of AI is happening in many firms, some are more enthusiastic than others. Ranking all the companies using each metric and then taking an average produces a simple scoring system. Those at the top seem to be winning over investors. Since the start of the year, the median share price of the top 100 has risen by 11%; for the lowest-scoring quintile it has not moved at all.",
+    "The top spots are unsurprisingly dominated by Silicon Valley. On a broad definition, the S&P 500 contains 82 tech firms. Almost 50 of them make the top 100. Nvidia is the highest-scoring firm. According to data from PredictLeads, over the past three years a third of its job listings have mentioned AI. In the past year the firm has mentioned AI in its earnings calls almost 200 times, more than any other company. Other high-ranking tech firms include the cloud-computing giants—Alphabet (3rd), Microsoft (12th) and Amazon (34th). They sell access to a range of AI tools, from services that help train sophisticated models to software that allows the use of AI without having to write reams of code.",
+    "Beyond tech, two types of firms seem to be adopting AI the quickest. One is data-intensive industries, such as insurers, financial-services firms and pharmaceutical companies. They account for about a quarter of our top 100. These firms tend to have lots of structured datasets, such as loan books or patient files, which makes it easier to use AI, notes Ali Ghodsi of Databricks, a database firm. Around a tenth of JPMorgan Chase's current job listings mention AI. The firm recently filed a patent for IndexGPT, an AI-infused chatbot that gives investment advice. Health-care firms like Gilead Sciences and Moderna use AI to discover new drugs. Others, such as Abbott and Align Technology, are building AI-powered medical devices. America's Food and Drug Administration approved 97 such machines last year, up from 26 in 2017."
+  ],
+  "paragraphTranslations": [
+    "各种公司都在使用这项技术",
+    "科技股今年表现强劲。尽管近期有所波动，以同等权重计算，五大科技公司—— Alphabet、Amazon、Apple、Meta和Microsoft——的股价自1月以来已上涨60%。某大型芯片制造商Nvidia的股价上涨了3倍，另一家AMD的股价则接近翻倍。它们的市盈率（即市场认为公司价值与其利润的比例）是标普500指数中平均公司的10倍。",
+    "这一增长的主要原因在于人工智能的承诺。自11月ChatGPT这款人工智能聊天机器人推出以来，投资者对能够生成类似人类内容的新技术越来越感兴趣——从诗歌、视频片段到代码行。这种“生成式人工智能”依赖于在大量互联网数据上训练的大型语言模型。许多人认为，这项技术可能重塑整个行业，其对商业和社会的影响将如同智能手机或云计算一样巨大。据认为，能够充分利用这项技术的企业将能够扩大利润空间并获得市场份额。",
+    "企业老板们正努力展示他们如何采用人工智能技术。4月4日，摩根大通的老板杰米·戴蒙表示，其银行拥有600名机器学习工程师，并已将人工智能应用于300多个内部应用程序中。礼来公司的老板大卫·里克斯则指出，这家制药公司有超过100个项目正在使用人工智能技术。",
+    "企业案例研究只能反映部分情况。为了更全面地了解哪些公司和行业正在采用人工智能，《经济学人》对标普 500 指数中的所有公司进行了分析。我们考察了五个指标：提及人工智能的已发布专利比例；针对人工智能公司的风险投资活动；对人工智能公司的收购行为；列出与人工智能相关的职位信息；以及在财报电话中提及该技术的次数。由于其他类型的人工智能也能为企业带来收益，我们的分析涵盖了所有人工智能相关活动，而不仅仅是生成式人工智能。结果显示，甚至超出科技企业领域，对人工智能的兴趣也在迅速增长。此外，一些明显的领先者和落后者已经出现。",
+    "人工智能相关技能似乎正在逐渐普及（见图表）。据研究公司PredictLeads称，过去三年中，我们所关注的企业中约三分之二都发布了包含人工智能技能要求的职位广告。在这些企业中，如今有5.3%的职位描述提到了人工智能，而三年前的平均比例仅为2.5%。在某些行业，这一比例的提升更为显著。在零售企业中，这一比例从3%上升到了11%，而在芯片制造商中，这一比例则从9%上升到了19%。",
+    "根据斯坦福大学的Amit Seru提供的数据，2020年至2022年间与人工智能相关的专利注册数量呈上升趋势。另一家研究机构PitchBook指出，2023年，标普500公司约25%的风险投资项目涉及人工智能初创企业，这一比例高于2021年的19%。同样作为研究机构的GlobalData发现，约一半被调研的公司自2021年起在财报电话会议中提及人工智能话题，而今年第一季度，美国公司的财报电话会议中提及人工智能的次数比上一季度翻了一倍多。在2020年至2022年间，大约一半的公司获得了与该技术相关的专利。",
+    "生成式AI的应用可能最终会比其他类型的AI更为普遍。这是因为它在许多对企业运营至关重要的任务上表现出色。咨询公司麦肯锡的一份报告指出，生成式AI所带来的预期价值中，有四分之三将体现在四个业务领域——研究与开发、软件工程、市场营销和客户服务。在某种程度上，这些业务活动是大多数大型企业的核心业务。此外，任何拥有用于指导员工的内部数据库的大型公司，都可以利用由AI驱动的聊天机器人来开展业务。银行摩根士丹利正在开发一款AI助手，帮助其财富管理师从庞大的内部数据库中查找并总结答案。石油服务公司SLB也开发了类似的助手，以帮助服务工程师工作。",
+    "虽然许多公司都在采用人工智能技术，但有些公司对此更为积极。通过按各项指标对所有公司进行排名后取平均值，可以形成一个简单的评分体系。排名靠前的公司似乎更受投资者青睐。自年初以来，前100名公司的平均股价上涨了11%；而评分最低的五分之一公司则几乎没有变化。",
+    "排名靠前的企业中，硅谷自然占据主导地位。从广义上讲，标普 500 指数中包含 82 家科技公司。其中近 50 家进入前 100 名。英伟达是得分最高的公司。根据 PredictLeads 的数据，过去三年中，其招聘信息中有三分之一提到了人工智能。过去一年里，该公司在财报电话会议中提及人工智能的次数接近 200 次，超过其他任何公司。其他排名靠前的科技公司包括云计算巨头—— Alphabet（第 3 位）、微软（第 12 位）和亚马逊（第 34 位）。它们提供各种人工智能工具的访问权限，从帮助训练复杂模型的服务，到允许无需编写大量代码即可使用人工智能的软件。",
+    "除了科技领域，还有两种类型的企业正在快速采用人工智能。其一为数据密集型行业，如保险公司、金融服务公司和制药公司。这些企业占我们前100强企业的约四分之一。Databricks这家数据库公司的Ali Ghodsi指出，这些企业通常拥有大量结构化的数据集，如贷款记录或患者档案，这便于使用人工智能。JPMorgan Chase约十分之一当前招聘职位涉及人工智能。该公司最近申请了一项专利，名为IndexGPT，这是一种融入了人工智能的聊天机器人，用于提供投资建议。像Gilead Sciences和Moderna这样的医疗保健企业利用人工智能发现新药物。其他企业，如Abbott和Align Technology，则正在开发由人工智能驱动的医疗设备。去年，美国食品药品监督管理局批准了97种此类设备，较2017年的26种有所增加。"
+  ],
+  "vocabulary": [
+    {
+      "term": "of all stripes",
+      "text": "of all stripes 形形色色的\n○ of all different types\n○ e.g. Companies of all stripes are grappling with global\nshortage of everything. 各类公司都在应对全球供应紧缺的\n问题。",
+      "meaning": "形形色色的"
+    },
+    {
+      "term": "bumper",
+      "text": "bumper /ˈbʌmpə(r)/ adj. 特大的，丰盛的\n○ larger in amount than usual\n○ e.g. Farmers have reported a bumper crop this year. 据报\n道今年庄家大丰收。",
+      "meaning": "特大的，丰盛的"
+    },
+    {
+      "term": "wobble",
+      "text": "wobble /ˈwɒbəl/ v. 摇晃，使摇摆\n○ to move unsteadily from side to side, or make something\ndo this\n○ e.g. That bookcase wobbles whenever you put anything on\nit. 你一往书架上放东西就摇晃。",
+      "meaning": "摇晃，使摇摆"
+    },
+    {
+      "term": "be at pains to do sth. (are at pains to)",
+      "text": "be at pains to do sth. (are at pains to) 小心翼翼地做某事\n（以免别人误解）；非常努力地尝试做某事\n○ to be especially careful to make sure people understand\nwhat you are saying or what you plan to do; to try very hard\nto do sth.\n○ e.g. She is at pains to point out how mush work she has\ndone. 她极尽所能地指出她做了多少工作。",
+      "meaning": "小心翼翼地做某事 （以免别人误解）；非常努力地尝试做某事"
+    },
+    {
+      "term": "on the go",
+      "text": "on the go 忙碌而活跃\n○ busy and active\n○ e.g. Like most working mothers, she is always on the go.\n就像大多数需要外出工作的母亲们那样，她总是忙碌而\n活跃的。",
+      "meaning": "忙碌而活跃"
+    },
+    {
+      "term": "laggard (laggards)",
+      "text": "laggard (laggards) /ˈlæɡəd/ n. 迟缓的人，落后者\n○ someone or something that is very slow or late\n○ e.g. The last remaining laggards have now bought mobile\n防断更加微信ｃｏｃ２３５４\nphone. 最后几个剩下的后进者现在也买了手机了。",
+      "meaning": "迟缓的人，落后者"
+    },
+    {
+      "term": "trend (trended)",
+      "text": "trend (trended) /trend/ v. 趋向，倾向\n○ to be one of the words, subjects, or names that is being\nmentioned most often on a social media website or a news\nwebsite at a particular time\n○ e.g. Within minutes of the incident, her name was trending\non Twitter. 在事件发生后的几分钟，他的名字在推特上变\n得更加流行起来。",
+      "meaning": "趋向，倾向"
+    },
+    {
+      "term": "win over (winning over)",
+      "text": "win over (winning over)（通过劝说或示好以）获得（某\n人的支持或友谊），把（某人）争取过来\n○ to get someone's support or friendship by persuading them\nor being nice to them\n○ e.g. This is the last chance for the candidates to win over\nvoters. 这是参选人获得选民支持的最后机会。",
+      "meaning": "通过劝说或示好以）获得（某 人的支持或友谊），把（某人）争取过来"
+    },
+    {
+      "term": "quintile",
+      "text": "quintile /ˈkwɪntaɪl/ n. 五分位数，五分位值\n○ (statistics) one of five equal groups into which a set of\nthings can be divided according to the distribution of a\nparticular variable\n○ e.g. men in the first quintile of weight (= the heaviest 20%\nof men) 体重在第一个五分位组的男性（即最重的 20% 男\n性）",
+      "meaning": "五分位数，五分位值"
+    },
+    {
+      "term": "ream (reams)",
+      "text": "ream (reams)（文字的）大量\n○ a large amount of writing on paper\n○ e.g. reams of notes 大量的笔记",
+      "meaning": "文字的）大量"
+    },
+    {
+      "term": "infuse (AI-infused)",
+      "text": "infuse (AI-infused) /ɪnˈfjuːz/ v. 使具有，注入（某特性）\n○ to fill someone or sth. with an emotion or quality\n○ e.g. Her novels are infused with sadness. 她的小说充满哀\n伤。",
+      "meaning": "使具有，注入（某特性）"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______:  larger in amount than usual\n______:  someone or something that is very slow or late\n\n2. 一词多义\nWhich of the following underlined word is closest in meaning to the one in the sentence \"Ranking all the\ncompanies using each metric and then taking an average produces a simple scoring system. Those at the\ntop seem to be winning over investors.\"? ____\nA. France swept to a 6–2 win over Denmark.\nB. Often presentation wins out over content.\nC. In the under-16 event England had their first win over Germany.\nD. She's against the idea but I'm sure I can win her over.\n\n3. 翻译：根据给定中文回译英文\n各公司老板们都在努力展示他们是如何运用人工智能技术的。\n_____________________________________________________________________________________\n_________________________________________________________________________________",
+  "answers": "1. bumper;laggard\n2.D\n3. Corporate bosses are at pains to demonstrate how they are adopting Al.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "over",
+    "options": [
+      "over",
+      "over",
+      "over",
+      "over"
+    ]
+  },
+  "optionMeanings": [
+    "战胜",
+    "胜过",
+    "战胜",
+    "说服"
+  ]
+}

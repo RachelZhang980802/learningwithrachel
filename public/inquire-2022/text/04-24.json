@@ -1,0 +1,343 @@
+{
+  "title": "The Huge Endeavor to Produce a Tiny Microchip",
+  "byline": "By Don Clark, The New York Times, Apr. 8, 2022",
+  "body": [
+    "As the global chip shortage continues, we take an inside look at how semiconductors are fabricated.",
+    "At Intel's complex in Chandler, Ariz., pods holding up to 25 of the silicon wafers used to make chips move on automated overhead tracks.",
+    "Some feature more than 50 billion tiny transistors that are 10,000 times smaller than the width of a human hair. They are made on gigantic, ultraclean factory room floors that can be seven stories tall and run the length of four football fields.",
+    "Microchips are in many ways the lifeblood of the modern economy. They power computers, smartphones, cars, appliances and scores of other electronics. But the world's demand for them has surged since the pandemic, which also caused supply-chain disruptions, resulting in a global shortage.",
+    "That, in turn, is fueling inflation and raising alarms that the United States is becoming too dependent on chips made abroad. The United States accounts for only about 12 percent of global semiconductor manufacturing capacity; more than 90 percent of the most advanced chips come from TW.",
+    "Intel, a Silicon Valley titan that is seeking to restore its longtime lead in chip manufacturing technology, is making a $20 billion bet that it can help ease the chip shortfall. It is building two factories at its chip-making complex in Chandler, Ariz., that will take three years to complete, and recently announced plans for a potentially bigger expansion, with new sites in New Albany, Ohio, and Magdeburg, Germany.",
+    "Why does making millions of these tiny components mean building — and spending — so big? A look inside Intel production plants in Chandler and Hillsboro, Ore., provides some answers.",
+    "What chips do",
+    "An Intel employee holding a silicon wafer used to make chips.",
+    "Chips, or integrated circuits, began to replace bulky individual transistors in the late 1950s. Many of those tiny components are produced on a piece of silicon and connected to work together. The resulting chips store data, amplify radio signals and perform other operations; Intel is famous for a variety called microprocessors, which perform most of the calculating functions of a computer.",
+    "Intel has managed to shrink transistors on its microprocessors to mind-bending sizes. But the rival TW Semiconductor Manufacturing Company can make even tinier components, a key reason Apple chose it to make the chips for its latest iPhones.",
+    "Such wins by a company based in TW, an island that China claims as its own, add to signs of a growing technology gap that could put advances in computing, consumer devices and military hardware at risk from both China's ambitions and natural threats in TW such as earthquakes and drought. And it has put a spotlight on Intel's efforts to recapture the technology lead.",
+    "How chips are made",
+    "Specialized machines arrayed in rows receive pods full of wafers, which are moved in and out of those systems for processing.",
+    "One of the machines used to etch materials from silicon wafers as chips are fabricated.",
+    "Chip makers are packing more and more transistors onto each piece of silicon, which is why technology does more each year. It's also the reason that new chip factories cost billions and fewer companies can afford to build them.",
+    "In addition to paying for buildings and machinery, companies must spend heavily to develop the complex processing steps used to fabricate chips from plate-size silicon wafers — which is why the factories are called \"fabs.\"",
+    "Enormous machines project designs for chips across each wafer, and then deposit and etch away layers of materials to create their transistors and connect them. Up to 25 wafers at a time move among those systems in special pods on automated overhead tracks.",
+    "Processing a wafer takes thousands of steps and up to two months. TSMC has set the pace for output in recent years, operating \"gigafabs,\" sites with four or more production lines. Dan Hutcheson, vice chair of the market research firm TechInsights, estimates that each site can process more than 100,000 wafers a month. He puts the capacity of Intel's two planned $10 billion facilities in Arizona at roughly 40,000 wafers a month each.",
+    "How chips are packaged",
+    "Chips are stacked using a new technology and then packaged.",
+    "Small \"chiplets\" will be bonded directly onto wafers during the packaging process.",
+    "After processing, the wafer is sliced into individual chips. These are tested and wrapped in plastic packages to connect them to circuit boards or parts of a system.",
+    "That step has become a new battleground, because it's more difficult to make transistors even smaller. Companies are now stacking multiple chips or laying them side by side in a package, connecting them to act as a single piece of silicon.",
+    "Where packaging a handful of chips together is now routine, Intel has developed one advanced product that uses new technology to bundle a remarkable 47 individual chips, including some made by TSMC and other companies as well those produced in Intel fabs.",
+    "What makes chip factories different",
+    "Intel employees waiting to move tool parts inside a clean room at Intel's campus in Hillsboro, Ore.",
+    "Workers installing an automated material-handling system track inside the clean room.",
+    "Large ducts carry gases away from processing machines at Intel’s Hillsboro campus.",
+    "Intel chips typically sell for hundreds to thousands of dollars each. Intel in March released its fastest microprocessor for desktop computers, for example, at a starting price of $739. A piece of dust invisible to the human eye can ruin one. So fabs have to be cleaner than a hospital operating room and need complex systems to filter air and regulate temperature and humidity.",
+    "Fabs must also be impervious to just about any vibration, which can cause costly equipment to malfunction. So fab clean rooms are built on enormous concrete slabs on special shock absorbers.",
+    "Also critical is the ability to move vast amounts of liquids and gases. The top level of Intel's factories, which are about 70 feet tall, have giant fans to help circulate air to the clean room directly below. Below the clean room are thousands of pumps, transformers, power cabinets, utility pipes and chillers that connect to production machines.",
+    "The need for water",
+    "Hillsboro's water treatment plant. Chip making requires millions of gallons of water a day.",
+    "Intel hopes to work with environmental groups and others to boost water supplies in Arizona by 2030.",
+    "A tower removes gases from water at Intel's Hillsboro facility.",
+    "Fabs are water-intensive operations. That's because water is needed to clean wafers at many stages of the production process.",
+    "Intel's two sites in Chandler collectively draw about 11 million gallons of water a day from the local utility. Intel's future expansion will require considerably more, a seeming challenge for a drought-plagued state like Arizona, which has cut water allocations to farmers. But farming actually consumes much more water than a chip plant.",
+    "Intel says its Chandler sites, which rely on supplies from three rivers and a system of wells, reclaim about 82 percent of the freshwater they use through filtration systems, settling ponds and other equipment. That water is sent back to the city, which operates treatment facilities that Intel funded, and which redistributes it for irrigation and other nonpotable uses.",
+    "Intel hopes to help boost the water supply in Arizona and other states by 2030, by working with environmental groups and others on projects that save and restore water for local communities.",
+    "How fabs are built",
+    "Workers in Hillsboro moving construction materials.",
+    "Intel's chief executive is lobbying lawmakers to provide grants and tax credits for fab construction and equipment investment.",
+    "The site of one of Intel's future factories in Chandler. To build its facilities, Intel will need roughly 5,000 skilled construction workers for three years.",
+    "Digging the foundations of the two new fabs in Chandler is expected to remove 890,000 cubic yards of dirt.",
+    "Dirt from the Chandler excavation will be carted away at a rate of one dump truck per minute.",
+    "Cranes moving construction materials at the Chandler site. The cranes will lift, among other things, 55-ton chillers for the new fabs.",
+    "To build its future factories, Intel will need roughly 5,000 skilled construction workers for three years.",
+    "They have a lot to do. Excavating the foundations is expected to remove 890,000 cubic yards of dirt, carted away at a rate of one dump truck per minute, said Dan Doron, Intel's construction chief.",
+    "The company expects to pour more than 445,000 cubic yards of concrete and use 100,000 tons of reinforcement steel for the foundations — more than in constructing the world's tallest building, the Burj Khalifa in Dubai.",
+    "Some cranes for the construction are so large that more than 100 trucks are needed to bring the pieces to assemble them, Mr. Doron said. The cranes will lift, among other things, 55-ton chillers for the new fabs.",
+    "Patrick Gelsinger, who became Intel's chief executive a year ago, is lobbying Congress to provide grants for fab construction and tax credits for equipment investment. To manage Intel's spending risk, he plans to emphasize construction of fab \"shells\" that can be outfitted with equipment to respond to market changes.",
+    "To address the chip shortage, Mr. Gelsinger will have to make good on his plan to produce chips designed by other companies. But a single company can do only so much; products like phones and cars require components from many suppliers, as well as older chips. And no country can stand alone in semiconductors, either. Though boosting domestic manufacturing can reduce supply risks somewhat, the chip industry will continue to rely on a complex global web of companies for raw materials, production equipment, design software, talent and specialized manufacturing."
+  ],
+  "paragraphTranslations": [
+    "随着全球芯片短缺问题持续存在，我们从内部角度了解半导体的制造过程。",
+    "在亚利桑那州钱德勒的英特尔工厂内，可容纳多达25块用于制造芯片的硅片容器在自动高架轨道上移动。",
+    "某些设备包含超过500亿个微小的晶体管，这些晶体管的大小是人类头发宽度的1/1000。这些晶体管被制造在巨大的、超纯净的工厂车间里，这些车间可以有七层楼高，长度可达四个足球场。",
+    "微芯片在许多方面是现代经济的命脉。它们为计算机、智能手机、汽车、家电以及其他众多电子产品提供动力。但自疫情以来，全球对微芯片的需求激增，这也导致了供应链中断，进而引发了全球短缺现象。",
+    "这反过来又加剧了通货膨胀，引发人们担忧美国对国外制造的芯片过于依赖。美国在全球半导体制造产能中仅占约12%；最先进的芯片中超过90%来自台湾。",
+    "英特尔，这位位于硅谷的巨头，正努力恢复其在芯片制造技术领域的长期优势，正在投入200亿美元的资金，希望能够帮助解决芯片短缺问题。它正在亚利桑那州钱德勒的芯片制造基地建设两个工厂，完成工作预计需要三年时间。最近还宣布了更大规模的扩张计划，将在俄亥俄州的新奥尔巴尼和德国马格德堡建立新的工厂。",
+    "为什么制造数百万个这种微小的组件意味着需要建设——并投入——如此大的资金？考察俄勒冈州钱德勒和希尔斯伯勒的英特尔生产工厂，就能找到一些答案。",
+    "使用哪些芯片？",
+    "一名持有用于制造芯片的硅晶片的英特尔员工。",
+    "在20世纪50年代末，芯片或集成电路开始取代笨重的单个晶体管。这些微小的组件大多由硅制成，并相互连接以协同工作。由此产生的芯片可以存储数据、放大无线电信号以及执行其他操作；英特尔因其一种名为微处理器的产品而闻名，该产品能完成计算机大部分的计算功能。",
+    "英特尔成功将微处理器上的晶体管缩小到令人难以置信的微小尺寸。但竞争对手TW半导体制造公司能够制造出更微小的组件，这也是苹果选择其来生产最新iPhone芯片的关键原因。",
+    "来自中国声称为其所有的小岛——台湾的公司的这些胜利，凸显了技术差距不断扩大的迹象。这可能会使计算、消费设备和军事装备领域的进步面临中国的野心以及台湾地区的自然威胁（如地震和干旱）的威胁。这也使英特尔为重新取得技术优势所付出的努力更加受到关注。",
+    "薯片是如何制作的",
+    "排列成行的专业设备接收装满晶圆的数据包，这些数据包被移入移出这些系统以进行处理。",
+    "其中一些机器用于从硅片中蚀刻出芯片。",
+    "芯片制造商在每一块硅片上植入了越来越多的晶体管，这就是技术每年发展得更快的原因。这也是新的芯片工厂需要耗费数十亿美元，而较少的公司能够负担得起建造它们的原因。",
+    "除了支付建筑和设备费用外，企业还必须投入大量资金用于开发从板形硅片制造芯片所需的复杂加工步骤——这就是这些工厂被称为“工厂”的原因。",
+    "巨大的机器在每一块晶片上绘制芯片设计图，然后沉积并蚀刻掉各层材料，以制造出晶体管并将其连接起来。最多有25块晶片在自动悬挂轨道上以特殊的容器形式在这些系统中移动。",
+    "加工一片晶圆需要数千个步骤，耗时可达两个月。近年来，台积电通过运营“吉加工厂”——即拥有四条或更多生产线的场所——在产能方面处于领先地位。市场研究公司TechInsights的副董事长Dan Hutcheson估计，每个场所每月可加工超过10万片晶圆。他预计，英特尔在亚利桑那州计划建设的两个价值100亿美元的工厂，每月的产能分别约为4万片晶圆。",
+    "薯片是如何包装的",
+    "薯片采用新技术堆砌后进行包装。",
+    "在包装过程中，小的“芯片碎片”会直接粘接到晶圆上。",
+    "处理完成后，晶圆被切割成单个芯片。这些芯片经过测试后，被包装在塑料包装中，以便与电路板或系统部件连接。",
+    "这一步骤已成为新的竞争领域，因为让晶体管变得更小变得更加困难。现在，各公司会将多个芯片堆叠在一起，或并排放置于一个封装中，将它们连接起来以形成一块完整的硅片。",
+    "虽然将几颗芯片打包在一起已变得常见，但英特尔开发出了一种先进产品，利用新技术将多达47颗独立芯片打包在一起，其中包括一些由台积电及其他公司生产的芯片，也有来自英特尔工厂生产的芯片。",
+    "是什么让芯片工厂与众不同",
+    "英特尔员工在俄勒冈州希尔斯伯勒的英特尔园区洁净室中等待搬运工具部件。",
+    "工人正在洁净室内安装自动化物料处理系统。",
+    "英特尔希尔斯伯勒园区内的大型管道将气体从加工设备中输送出去。",
+    "英特尔芯片的价格通常从数百美元到数千美元不等。例如，英特尔在3月份推出了最快速的台式电脑微处理器，初始售价为739美元。即使肉眼看不见的灰尘也可能破坏其性能，因此制造工厂必须比医院手术室更干净，还需要复杂的系统来过滤空气、调节温度和湿度。",
+    "制造车间还必须能够抵抗几乎任何振动，因为振动可能导致昂贵的设备发生故障。因此，制造车间在巨大的混凝土板上装有特殊的减震装置。",
+    "另一个关键点是能够输送大量液体和气体。英特尔的工厂处于最高层，高度约为70英尺，配有巨大的风扇，以将空气直接输送到下方的洁净室。在洁净室下方，有数千台泵、变压器、电力柜、管道及冷却设备，它们与生产设备相连。",
+    "对水的需求",
+    "希尔斯伯勒的水处理厂。芯片制造每天需要数百万加仑的水。",
+    "英特尔希望与环保团体及其他机构合作，在2030年前增加亚利桑那州的水资源供应。",
+    "英特尔希尔斯伯勒工厂的塔式设备从水中去除气体。",
+    "制造过程需要大量用水。因为在生产过程的许多阶段都需要用水来清洗晶圆。",
+    "英特尔在钱德勒的两座工厂每天从当地供水部门获取约1100万加仑的水。英特尔未来的扩建将需要更多的水资源，这对像亚利桑那这样受干旱困扰的州来说是一个挑战，因为该州已经削减了农民的水资源分配。但实际上，农业生产的用水量比芯片工厂要高得多。",
+    "英特尔表示，其位于钱德勒的设施依赖三条河流和一系列水井的供水，通过过滤系统、沉淀池及其他设备，能够回收所使用淡水的约82%。这些水被送回城市，由英特尔资助的处理设施进行净化，随后被重新分配用于灌溉和其他不可饮用的用途。",
+    "英特尔希望通过与环保组织及其他机构合作，开展拯救和恢复当地社区用水的项目，在2030年前帮助提升亚利桑那州及其他州的供水水平。",
+    "工厂是如何建造的",
+    "希尔斯伯勒的工人正在搬运建筑材料。",
+    "英特尔首席执行官正在游说立法者，以争取用于制造工厂建设及设备投资的资助和税收减免。",
+    "英特尔未来在钱德勒的工厂所在地。为了建设这些设施，英特尔在三年内将需要约5,000名技术娴熟的建筑工人。",
+    "在钱德勒建设两座新工厂的基建工作预计将清除890,000立方码的土壤。",
+    "来自钱德勒挖掘现场的垃圾将以每分钟一辆垃圾车的速度被清运走。",
+    "起重机在Chandler工地搬运建筑材料。这些起重机将用于吊装55吨的冷却器，用于新工厂的建设。",
+    "为了建设未来的工厂，英特尔在三年内需要约5,000名技术娴熟的建筑工人。",
+    "他们还有很多工作要做。英特尔的施工主管丹·多伦表示，挖掘基础预计能清除890,000立方码的泥土，以每分钟一辆自卸卡车的速度运走这些泥土。",
+    "该公司预计将使用超过445,000立方码的混凝土，并使用100,000吨的钢筋用于基础建设——这一数量超过了在迪拜建造世界最高建筑“哈利法塔”时的用量。",
+    "多伦先生说，一些用于建设的起重机体积太大，需要超过100辆卡车来运送零件以便组装。这些起重机将用于吊装，其中包括55吨的冷却器，用于新工厂的建设。",
+    "帕特里克·格尔辛格，一年前成为英特尔首席执行官，正在游说国会提供用于制造工厂建设的资助以及设备投资的税收减免。为了管理英特尔的支出风险，他计划强调建设可以配备设备以应对市场变化的制造工厂“框架”。",
+    "为了应对芯片短缺问题，格尔辛格先生必须实施他的计划，生产其他公司设计的芯片。但单个公司能做的有限；手机和汽车等产品需要来自多个供应商的组件，以及旧款芯片。没有哪个国家能够单独在半导体领域独大。虽然发展国内制造可以在一定程度上降低供应风险，但芯片行业仍会依赖复杂的全球企业网络，以获取原材料、生产设备、设计软件、人才以及专业制造能力。"
+  ],
+  "vocabulary": [
+    {
+      "term": "endeavor (Endeavor)",
+      "text": "endeavor (Endeavor) /ɪnˈdevə(r)/ n.（尤指新的或艰苦的）\n努力，尝试；v. 努力，尽力，竭力\n○ (=endeavour) a serious effort; an attempt to do sth.,\nespecially sth. new or difficult\n○ e.g. Please make every endeavour to arrive on time. 请尽\n全力按时到达。\n○ to try very hard to do sth.\n○ e.g. I will endeavour to give good lectures. 我将尽力出一\n些好课。",
+      "meaning": "（尤指新的或艰苦的）努力，尝试；v. 努力，尽力，竭力"
+    },
+    {
+      "term": "semiconductor (semiconductors)",
+      "text": "semiconductor (semiconductors) /ˌsemikənˈdʌktə(r)/ n. 半\n导体\n○ a substance, such as silicon, that allows some electric\ncurrents to pass through it, and is used in electronic\nequipment",
+      "meaning": "半导体"
+    },
+    {
+      "term": "fabricate (fabricated)",
+      "text": "fabricate (fabricated) /ˈfæbrɪkeɪt/ v. 制造，生产；编造，\n捏造\n○ to make or produce goods, equipment, etc. from various\ndifferent materials\n○ e.g. The discs are expensive to fabricate. 这些磁盘的生产\n成本很高。\n○ to invent false information in order to trick people\n○ e.g. The evidence was totally fabricated. 这个证据纯属伪\n造。",
+      "meaning": "制造，生产；编造，捏造"
+    },
+    {
+      "term": "complex",
+      "text": "complex /ˈkɒmpleks/ n.（类型相似的）建筑群，基地\n○ a group of buildings of a similar type together in one place\n○ e.g. a sports complex 综合体育场",
+      "meaning": "（类型相似的）建筑群，基地"
+    },
+    {
+      "term": "pod (pods)",
+      "text": "pod (pods) /pɒd/ n.（尤指飞机翼下的）吊舱；荚，豆荚，\n荚果\n○ a long narrow container for petrol or other substances,\nespecially one carried under an aircraft wing\n○ a long thin case filled with seeds that develops from the\nflowers of some plants, especially peas and beans\n○ e.g. a pea pod 豌豆荚",
+      "meaning": "（尤指飞机翼下的）吊舱；荚，豆荚，荚果"
+    },
+    {
+      "term": "wafer (wafers)",
+      "text": "wafer (wafers) /ˈweɪfə(r)/ n. 威化饼，薄脆饼（常与冰淇淋\n同吃）\n○ a thin crisp light biscuit/cookie, often eaten with ice cream\n○ silicon wafer n. 硅晶片\n○ waffle /ˈwɒfl/ n. 华夫饼，蛋奶烘饼（两面有方块图案，\n常涂以糖浆、奶油等）\n○ a crisp flat cake with a pattern of squares on both sides,\noften eaten with sweet sauce, cream, etc. on top",
+      "meaning": "威化饼，薄脆饼（常与冰淇淋同吃）"
+    },
+    {
+      "term": "transistor (transistors)",
+      "text": "transistor (transistors) /trænˈzɪstə(r)/ n. 晶体管\n○ a small piece of electronic equipment in radios, televisions\netc. that controls the flow of electricity",
+      "meaning": "晶体管"
+    },
+    {
+      "term": "gigantic",
+      "text": "gigantic /dʒaɪˈɡæntɪk/ adj. 巨大的，庞大的\n○ extremely big\n○ e.g. a gigantic skyscraper 摩天大楼",
+      "meaning": "巨大的，庞大的"
+    },
+    {
+      "term": "story (stories)",
+      "text": "story (stories) /ˈstɔːri/ n. 楼层\n○ (=storey) a level of a building; a floor\n○ e.g. the upper/lower storey of the house 房子的上面／下\n面一层",
+      "meaning": "楼层"
+    },
+    {
+      "term": "lifeblood",
+      "text": "lifeblood /ˈlaɪfblʌd/ n.（事物的）命脉，生命线，命根子\n○ the thing that keeps sth strong and healthy and is necessary\nfor successful development\n○ e.g. Tourism is the lifeblood of the city. 旅游业是这座城\n市的命脉。",
+      "meaning": "（事物的）命脉，生命线，命根子"
+    },
+    {
+      "term": "scores of",
+      "text": "scores of 很多，大量\n○ a lot of people or things\n○ e.g. Scores of victims were killed. 很多受害者被杀。\n○ score /skɔː(r)/ n. 20，20 左右\n○ a group of 20, or about 20, people or things\n○ e.g. the biblical age of three score years and ten (= 70)《圣\n经》上所说的七十岁",
+      "meaning": "很多，大量"
+    },
+    {
+      "term": "fuel (fueling)",
+      "text": "fuel (fueling) /ˈfjuːəl/ v. 增加，加强，刺激\n○ to increase sth.; to make sth. stronger\n○ e.g. Higher salaries helped to fuel inflation. 工资提高刺激\n通货膨胀。",
+      "meaning": "增加，加强，刺激"
+    },
+    {
+      "term": "capacity",
+      "text": "capacity /kəˈpæsəti/ n. 容量，容积，容纳能力\n○ the number of things or people that a container or space\ncan hold\n○ e.g. The theatre has a seating capacity of 2,000. 那座剧院",
+      "meaning": "容量，容积，容纳能力"
+    },
+    {
+      "term": "titan",
+      "text": "titan /ˈtaɪtn/ n. 巨人，大力士，巨头\n○ a very strong or important person",
+      "meaning": "巨人，大力士，巨头"
+    },
+    {
+      "term": "restore",
+      "text": "restore /rɪˈstɔː/ v. 使恢复\n○ something return to its former state or condition\n○ e.g. She was hoping that the Mediterranean climate would\nrestore her to full health. 她希望地中海的气候能使她的身\n体完全复原。",
+      "meaning": "使恢复"
+    },
+    {
+      "term": "shortfall",
+      "text": "shortfall /ˈʃɔːtfɔːl/ n. 不足之数，差额\n○ the difference between the amount you have and the\namount you need or expect\n○ e.g. Parents have been asked to pay £30 each to cover the\nshortfall in the budget. 家长被要求每人支付 30 英镑以弥补\n预算的不足。",
+      "meaning": "不足之数，差额"
+    },
+    {
+      "term": "site (sites)",
+      "text": "site (sites) /saɪt/ n.（建筑物、城镇等的）地点，位置，建\n筑工地\n○ a place where a building, town, etc. was, is or will be\nlocated\n○ e.g. A site has been chosen for the new school. 已为新学\n校选了校址。\n○ be sited in/on/at/near, etc. something v. 为 … 选址，使\n坐落于\n○ to place or build something in a particular place\n○ e.g. Some of this new housing has been sited in inner city\nareas. 这些新住房有些选址在内城区。",
+      "meaning": "（建筑物、城镇等的）地点，位置，建筑工地"
+    },
+    {
+      "term": "integrated circuit (integrated circuits)",
+      "text": "integrated circuit (integrated circuits) n. 集成电路\n○ a very small set of electronic connections printed on a\nsingle piece of semiconductor material instead of being made\nfrom separate parts",
+      "meaning": "集成电路"
+    },
+    {
+      "term": "bulky",
+      "text": "bulky /ˈbʌlki/ adj. 庞大的，笨重的\n○ (of a thing) large and difficult to move or carry\n○ e.g. Bulky items will be collected separately. 大件物品将\n分开收集。",
+      "meaning": "庞大的，笨重的"
+    },
+    {
+      "term": "amplify",
+      "text": "amplify /ˈæmplɪfaɪ/ v. 放大，增强（声音等）\n○ to increase sth. in strength, especially sound\n○ e.g. to amplify a guitar/an electric current/a signal 放大吉\n他声音；增强电流／信号",
+      "meaning": "放大，增强（声音等）"
+    },
+    {
+      "term": "microprocessor (microprocessors)",
+      "text": "microprocessor (microprocessors) /ˈmaɪkrəʊˌprəʊsesə/\nn.（计算机的）微处理器\n○ the central chip in a computer, which controls most of its\noperations",
+      "meaning": "（计算机的）微处理器"
+    },
+    {
+      "term": "shrink",
+      "text": "shrink /ʃrɪŋk/ v.（使）（数量、体积或价值）变小，减少，\n缩小；避免做，不做（困难或不愉快的事）\n○ to become or to make something smaller in amount, size,\nor value\n○ e.g. My sweater shrank in the wash. 我的毛衣缩水了。\n○ to avoid doing something difficult or unpleasant\n○ e.g. The leadership too often shrinks from hard decisions.\n领导层常常回避作困难的决定。",
+      "meaning": "（使）（数量、体积或价值）变小，减少，缩小；避免做，不做（困难或不愉快的事）"
+    },
+    {
+      "term": "mind-bending",
+      "text": "mind-bending /ˈmaɪnd bendɪŋ/ adj. 令人费解的，令人难以\n置信的\n○ difficult to understand\n○ e.g. Infinity in space is a mind-bending concept. 宇宙空间\n的无限性是个令人费解的概念。",
+      "meaning": "令人费解的，令人难以置信的"
+    },
+    {
+      "term": "based",
+      "text": "based /beɪst/ adj. 在 … 居住（或工作），基地（或总部）在 …\n○ If a person or business is based in a particular place, that is\nwhere they live or work, or where the work of the business is\ndone.\n○ e.g. We're based in Chicago. 我们住在芝加哥。",
+      "meaning": "在 … 居住（或工作），基地（或总部）在 …"
+    },
+    {
+      "term": "add to",
+      "text": "add to 使（数量）增加，使（规模）扩大\n○ to increase sth. in size, number, amount, etc.\n○ e.g. The bad weather only added to our difficulties. 恶劣\n的天气更增加了我们的困难。",
+      "meaning": "使（数量）增加，使（规模）扩大"
+    },
+    {
+      "term": "drought",
+      "text": "drought /draʊt/ n. 久旱，旱灾\n○ a long period of time when there is little or no rain\n○ e.g. two years of severe drought 两年的严重旱灾",
+      "meaning": "久旱，旱灾"
+    },
+    {
+      "term": "spotlight",
+      "text": "spotlight /ˈspɒtlaɪt/ n. 聚光灯\n○ a light with a single, very bright beam that can be directed\nat a particular place or person\n○ e.g. The room was lit by spotlights. 房间被聚光灯照亮。\n○ put/turn the spotlight on something（引起）媒体的关\n注\n○ attention from newspapers, television and the public\n○ e.g. A new report has turned the spotlight on the problem\nof poverty in the inner cities. 一篇新的报道将媒体的关注点\n引向了旧城区的贫困问题。",
+      "meaning": "聚光灯"
+    },
+    {
+      "term": "project",
+      "text": "project /prəˈdʒekt/ v. 放映，投射，投影\n○ to make the picture of a film, photograph, etc. appear in a\nlarger form on a screen or flat surface\n○ e.g. She projected the slide onto the wall. 她将幻灯片投\n射到墙上。",
+      "meaning": "放映，投射，投影"
+    },
+    {
+      "term": "deposit",
+      "text": "deposit /dɪˈpɒzɪt/ v. 使沉积，使沉淀，使淤积\n○ to leave a layer of sth. on the surface of sth., especially\ngradually and over a period of time\n○ e.g. Sand was deposited which hardened into sandstone. 沙\n经沉积固结形成沙岩。",
+      "meaning": "使沉积，使沉淀，使淤积"
+    },
+    {
+      "term": "etch",
+      "text": "etch /etʃ/ v. 蚀刻，凿出（玻璃、金属等上的文字或图画）\n○ to cut lines into a piece of glass, metal, etc. in order to\nmake words or a picture\n○ e.g. a glass tankard with his initials etched on it 刻有他姓\n名首字母的玻璃大酒杯",
+      "meaning": "蚀刻，凿出（玻璃、金属等上的文字或图画）"
+    },
+    {
+      "term": "wrap (wrapped)",
+      "text": "wrap (wrapped) /ræp/ v. 包，裹（礼物等）\n○ to cover sth. completely in paper or other material, for\nexample when you are giving it as a present\n○ e.g. He spent the evening wrapping up the Christmas\npresents. 他花了一个晚上的时间把圣诞礼物都包了起来。",
+      "meaning": "包，裹（礼物等）"
+    },
+    {
+      "term": "stack (stacking)",
+      "text": "stack (stacking) /stæk/ v.（使）整齐地堆起，摞起\n○ to make things into a neat pile, or to form a neat pile\n○ e.g. The assistants price the items and stack them on the\nshelves. 售货员给商品标价，然后把它们叠放到货架上。",
+      "meaning": "（使）整齐地堆起，摞起"
+    },
+    {
+      "term": "filter",
+      "text": "filter /ˈfɪltə(r)/ v. 过滤\n○ to pass liquid, light, etc. through a special device,\nespecially to remove sth that is not wanted\n○ e.g. All drinking water must be filtered. 所有饮用水必须\n经过过滤。",
+      "meaning": "过滤"
+    },
+    {
+      "term": "regulate",
+      "text": "regulate /ˈreɡjəleɪt/ v. 调节，控制（速度、压力、温度等）；\n（尤指通过规章）控制，管理，监管\n○ to control the speed, pressure, temperature, etc. in a\nmachine or system\n○ e.g. People sweat to regulate their body heat. 人出汗以调\n节体温。\n○ to control an activity or process, especially by rules\n○ e.g. strict rules regulating the use of chemicals in food 限\n制化学品在食物中使用的严格规定",
+      "meaning": "调节，控制（速度、压力、温度等）；（尤指通过规章）控制，管理，监管"
+    },
+    {
+      "term": "shock absorber (shock absorbers)",
+      "text": "shock absorber (shock absorbers) /ˈʃɒk əbzɔːbə(r)/ n.（车\n辆的）减震器，缓冲装置\n○ a piece of equipment connected to each wheel of a vehicle\nto make travelling on uneven ground more comfortable",
+      "meaning": "（车辆的）减震器，缓冲装置"
+    },
+    {
+      "term": "pump (pumps)",
+      "text": "pump (pumps) /pʌmp/ n. 抽水机，泵，打气筒\n○ a machine that is used to force liquid, gas or air into or out\nof sth.\n○ e.g. She washed her face at the pump in front of the inn. 她\n在客栈前的水泵旁洗了洗脸。",
+      "meaning": "抽水机，泵，打气筒"
+    },
+    {
+      "term": "transformer (transformers)",
+      "text": "transformer (transformers) /trænsˈfɔːmə(r)/ n. 变压器\n○ a device for reducing or increasing the voltage of an\nelectric power supply\n○ Power cabinet get electricity from ATS switch\ncabinet, mainly realize power supply for high-power air\nconditioning,lighting, maintenance in computer room.",
+      "meaning": "变压器"
+    },
+    {
+      "term": "utility pipe (utility pipes)",
+      "text": "utility pipe (utility pipes) n. 功能管道，公用管道\n○ a pipe for conveying water, natural gas, etc.",
+      "meaning": "功能管道，公用管道"
+    },
+    {
+      "term": "chiller (chillers)",
+      "text": "chiller (chillers) /ˈtʃɪlə(r)/ n. 制冷机（尤指保持食物在冰点\n以上几度的冷柜、冰箱）\n○ a machine for cooling something, especially a cold cabinet\nor refrigerator for keeping storedfood a few degrees above\nfreezing point",
+      "meaning": "制冷机（尤指保持食物在冰点以上几度的冷柜、冰箱）"
+    },
+    {
+      "term": "treatment",
+      "text": "treatment /ˈtriːtmənt/ n.（净化或防治）处理，加工\n○ a process by which sth is cleaned, or protected against sth.\n○ e.g. a sewage treatment plant 污水处理厂",
+      "meaning": "（净化或防治）处理，加工"
+    },
+    {
+      "term": "intensive (water-intensive)",
+      "text": "intensive (water-intensive) /ɪnˈtensɪv/ adj. 集约的\n○ (of methods of farming) aimed at producing as much food\nas possible using as little land or as little money as possible\n○ e.g. Traditionally reared animals grow more slowly than\nthose reared under intensive farming conditions. 按传统方式\n饲养的家畜比集约饲养的长得慢。",
+      "meaning": "集约的"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n_________: to make or produce goods, equipment, etc. from various different materials\n_________: something return to its former state or condition\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"Enormous\nmachines project designs for chips across each wafer, and then deposit and etch away layers of materials\nto create their transistors and connect them.\"? ____\nA. She deposited a pile of books on my desk.\nB. Millions were deposited in Swiss bank accounts.\nC. As the river slows down, it deposits a layer of soil.\nD. You are advised to deposit your valuables in the hotel safe.\n3. 翻译：根据给定中文回译英文\n微芯片在很多方面都是现代经济的命脉。它们为电脑、智能手机、汽车、电器和许多其他电子产\n品提供动力。\n_____________________________________________________________________________________\n_________________________________________________________________________",
+  "answers": "1. fabricate; restore\n2. C\n3. Microchips are in many ways the lifeblood of the modern economy. They power computers,\nsmartphones, cars, appliances and scores of other electronics.",
+  "provenance": {
+    "source": "JY220424讲义丨一零 - 为什么美国觉得自己的芯片制造不行？.pdf",
+    "archiveDate": "2022-04-24",
+    "translation": "译文依据原稿整理；补译及段落对应仍待逐篇复核"
+  },
+  "optionMeanings": [
+    "放下；搁置",
+    "把钱存入银行",
+    "沉积泥土",
+    "寄存贵重物品"
+  ],
+  "exerciseFocus": {
+    "stem": "deposit",
+    "options": [
+      "deposited",
+      "deposited",
+      "deposits",
+      "deposit"
+    ]
+  }
+}

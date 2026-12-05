@@ -1,0 +1,252 @@
+{
+  "title": "Working From Orbit",
+  "byline": "By Paul Tomlinson, Immersed, Published Sep. 27, 2021",
+  "body": [
+    "VR Productivity In (or Above) a WFA World",
+    "I float in space, surrounded on all sides by a grand view of the Milky Way Galaxy. A movie-theater-sized screen hangs before me, gently curved, everything at the perfect viewing distance. Eight different panes glitter with code, facets of a technological jewel granting views into the brain of a system responsible for moving tens of millions of dollars a day. A communications console canted like a drafting table at my fingertips holds a workshop of quick-fire exchanges with my colleagues, my meeting calendar, various API references, and camera feeds of the \"real\" world. To my left, abutting the mammoth array of code, a two-story tall portrait display shows the specifications for the task at hand atop an ever-present Spotify playlist. I crank the tunes and get into my flow.",
+    "But this isn't an excerpt from some Ernest Cline novel—this is my every-day experience. This week, I'll spend 40–50 hours in Virtual Reality, like I did last week and every (work) week for the last 2½ years. It's not just fun and games — there are plenty of those, along with exercise, meditation, creativity, socializing, etc. — but for this article, I'm only focusing on (and counting) the work.",
+    "Yes, really: 8–10 hours a day strapped in. I've encountered a fair amount of skepticism about both the technology and the general premise, many nit-picks about the software, or how it fails to match some preconception about how things \"should\" work. Reddit in particular is full of naysayers, to whom I will rebut:",
+    "People saying: \"It can't be done,\" are always being interrupted by somebody doing it. — Puck",
+    "The technological timeline is replete with supposedly doomed-to-fail notions and novelties that went on to wild success. Most were not born \"fully formed\", and required several generations to grow and adapt as we grew and adapted to them. And no, this isn't for everybody, not yet — but not only is it possible now, it's the only way I use my work computer anymore.",
+    "My work is not VR related, either; it's regular old programming, information systems development, and office stuff I just happen to do in VR. The strategy and tools apply to any computer and communications work right now and will apply to nearly everything in the future. \"Working remotely\" takes on entirely new dimensions when the distance from the beach to low-Earth-orbit is a single click.",
+    "Why am I telling you this, and why should you care?",
+    "To answer the second question, look at the Personal Computer boom of the 1980s: diehard computer geeks of the day saw incredible potential in the tools, and while they (we) spent a lot of time goofing off with the technology itself, still helped shape that state of the art into something useful to the general population. Not everyone was on board with the clunky beige boxes and the soothing squeal of a modem handshake at the time, yet in 2021 fully half the world carries a sleek pocket computer connected to the Information Superhighway.",
+    "Right now, Virtual Reality is at its \"1980's beige noise machine\" stage: a geek cynosure and a consumer novelty. What's coming will look very different from what's here; nevertheless, the DNA is already taking shape and it's not going to take another 40 years to change the world.",
+    "On that first question: I've been a full-time VR worker since April 2019, spending in the neighborhood of 4,500 hours banging away at real work on virtual screens. It's not a stretch to say I'm in the top few percent of VR users on the planet; I've spent much time watching developments in the field and extrapolating future possibilities. I don't insist on my version of the future, but I hope what I've seen is worth sharing.",
+    "I'm not going to cover everything — simply give a taste of how I make it work for me, and get people thinking, talking about, and pursuing the possibilities.",
+    "A reader asked:",
+    "The trip from video encoding on the PC, over the WiFi, and display in the headset averages about 3ms for me, using a 5ghz access point that's several years old.",
+    "Wow that's pretty impressive, especially considering the 4K main screen + additional virtual screens used. I wonder how you get the latency this low. 3ms means no buffering at all, neither during encoding nor decoding. The best I could achieve so far is a little less than 60ms but with the additional restriction that playback has to be done via browser.",
+    "OP 就回答说： 1. WiFi direct, or as direct as you can make it — which means the computer is either the AP itself, or wired directly to it in order to keep the hops short.",
+    "2. Measurement can be done via a companion ping that looks at frame timing, but that's kind of a secondary measure. Best way to really check it is with high-speed video capture of a hardware display and the mirrored content in the headset, of a high-(temporal-) resolution stopwatch. I can also watch a YouTube video streamed with the desktop to the headset, and listen to it on headphones wired straight to the laptop, with no discernible offset (and this is with years of audio engineering experience) -the error bars on that subjective experience are much larger, but demonstrate that it's at least usable.",
+    "3. Hardware acceleration, via Nvidia NVENC, and rather than use Immersed's own virtual screen tech, I usually rely on HDMI dummy plugs ($12 for a 3 pack) to maximize GPU throughput (and not cannibalize CPU cycles).",
+    "4. Not ALL content is going to move at this speed even in the best of circumstances — I have a low overall rate of change, which means the delta streaming of the NVENC encoder is super short: not much data to grab, not much data to send.",
+    "I can absolutely get worse rates than this if I want to push a ton of video content, or if I were to use it for gaming, etc. I don't think everyone would have this level of performance for every use case, but it's what I've been able to achieve and maintain."
+  ],
+  "paragraphTranslations": [
+    "在可随处办公的世界里，用虚拟现实提升工作效率——无论是在这个世界中，还是在它的上空。",
+    "我漂浮在太空中，四周是银河系的壮丽景色。一块电影院银幕大小、略带弧度的屏幕悬在面前，各处都处于最佳观看距离。八个窗格闪烁着代码，像一颗科技宝石的不同切面，让我得以窥见某个系统的大脑——它每天负责处理数千万美元的资金流动。手边有一块像制图桌一样倾斜的通信面板，汇集了我与同事的即时交流、会议日历、各种 API 参考资料，以及“现实”世界的摄像头画面。左侧紧挨着巨大的代码屏幕阵列，一块两层楼高的竖屏，上方显示当前任务的技术规格，下方则是始终打开的 Spotify 播放列表。我把音乐调大，进入心流。",
+    "但这并非摘自某本厄内斯特·克莱恩的小说，而是我的日常体验。这周我会像上周，以及过去两年半的每个工作周一样，在虚拟现实中度过 40 至 50 小时。其中不只有娱乐和游戏——这类活动很多，此外还有锻炼、冥想、创作、社交等等——不过本文只讨论并统计工作时间。",
+    "没错，真的每天戴着设备工作 8 至 10 小时。我遇到过不少对技术本身和整个设想的怀疑，也听过许多对软件的挑剔，或指责它不符合人们对事物“应当”如何运作的预想。Reddit 上尤其不乏唱反调的人。对此，我想反驳道：",
+    "那些说着“这不可能做到”的人，总是被正在把它做成的人打断。——《帕克》",
+    "技术发展史充满了被认定注定失败、后来却大获成功的想法与新事物。它们大多并非一开始就成熟完备，而是经历了数代发展与适应；我们也在这个过程中成长，并逐渐适应它们。当然，这还不适合所有人，至少目前如此。但这不仅已经可行，而且如今已是我使用工作电脑的唯一方式。",
+    "我的工作本身也与 VR 无关，只是普通的编程、信息系统开发和办公室事务，恰好由我放在 VR 中完成。这些方法和工具现在就适用于任何依赖电脑与通信的工作，未来则几乎可以适用于一切。当从海滩到近地轨道只需点一下时，“远程工作”便有了全新的维度。",
+    "我为什么要告诉你这些？你又为什么需要关心？",
+    "先回答第二个问题。不妨回顾 20 世纪 80 年代的个人电脑热潮：当年的铁杆电脑迷看到了工具的巨大潜力。虽然他们——也包括我们——常把时间花在摆弄技术本身上，却也帮助把当时的前沿技术塑造成了大众能用的东西。那时候，并非人人都认可笨重的米色机箱和调制解调器连接时那阵让人安心的尖鸣声；但到了 2021 年，全球整整一半人口都随身带着一台连接信息高速公路的精巧袖珍电脑。",
+    "如今，虚拟现实还处于“20 世纪 80 年代米色噪声机器”的阶段：它是极客关注的焦点，也是消费者眼中的新奇玩意。未来的模样会与现在大不相同；不过，它的基本基因已经成形，改变世界也不会再花上 40 年。",
+    "至于第一个问题：自 2019 年 4 月起，我就一直全职在 VR 中工作，累计约 4500 小时，面对虚拟屏幕埋头处理实际事务。说我属于全球 VR 用户中使用最深入的前百分之几，并不夸张。我花了很多时间观察这个领域的进展，并推演未来的可能。我不坚持未来一定如我所想，但希望自己的见闻值得分享。",
+    "我不会试图面面俱到，只想让大家略微了解我如何让它为自己所用，并促使人们思考、讨论和探索其中的可能性。",
+    "有网友提问：",
+    "对我而言，从电脑端的视频编码，经 Wi-Fi 传输，到头显中显示，整个过程平均约需 3 毫秒；我用的还是一台已有几年历史的 5 GHz 无线接入点。",
+    "哇，这实在令人印象深刻，尤其还要考虑到使用的是 4K 主屏加上其他虚拟屏幕。我想知道你是怎样把延迟降得这么低的。3 毫秒意味着无论编码还是解码都完全没有缓冲。我目前能做到的最好结果也只是略低于 60 毫秒，而且还有个额外限制：播放必须通过浏览器完成。",
+    "1. 尽可能直接地连接 Wi-Fi。这意味着电脑本身就是无线接入点，或者通过网线直接连到接入点，以尽量减少中间的传输跳数。",
+    "2. 可以借助观察帧时序的配套 ping 工具测量，但那多少只是间接指标。真正检验的最好办法，是用高速摄像同时拍摄实体显示器与头显中镜像显示的、时间分辨率很高的秒表画面。我还可以观看由桌面串流至头显的 YouTube 视频，同时用直接连到笔记本电脑的耳机听声音，感觉不到可辨别的音画偏差——而且我有多年的音频工程经验。这种主观体验的误差范围大得多，但至少说明它已经可用。",
+    "3. 使用 Nvidia NVENC 进行硬件加速。我通常不依赖 Immersed 自带的虚拟屏幕技术，而是用 HDMI 显示器欺骗器——三只装 12 美元——以尽可能提高 GPU 吞吐量，同时不占用 CPU 的运算资源。",
+    "4. 即使在最好的条件下，也不是所有内容都能以这种速度传输。我的整体画面变化率较低，所以 NVENC 编码器的增量串流很短：需要抓取的数据不多，需要发送的数据也不多。",
+    "如果我要传输大量视频内容，或把它用于游戏等场景，表现当然可能变差。我不认为每个人、每一种使用场景都能达到这样的性能；但这是我已经做到，并能持续维持的水平。"
+  ],
+  "vocabulary": [
+    {
+      "term": "facet (facets)",
+      "text": "facet (facets) /ˈfæsɪt/ n.（宝石的）琢面，刻面，小平面\n○ one of the flat sides of a cut jewel",
+      "meaning": "宝石的）琢面，刻面，小平面"
+    },
+    {
+      "term": "grant (granting)",
+      "text": "grant (granting) /ɡrɑːnt/ v.（尤指正式地或法律上）同意，\n准予，允许\n○ to agree to give sb. what they ask for, especially formal or\nlegal permission to do sth.\n○ e.g. I was granted permission to visit the palace. 我获准参\n观宫殿。",
+      "meaning": "尤指正式地或法律上）同意，准予，允许"
+    },
+    {
+      "term": "console",
+      "text": "console /ˈkɒnsəʊl/ n.（机器、电子设备等的）控制台，操\n纵台，仪表板\n○ a flat surface which contains all the controls and switches\nfor a machine, a piece of electronic equipment, etc.",
+      "meaning": "机器、电子设备等的）控制台，操纵台，仪表板"
+    },
+    {
+      "term": "cant (canted)",
+      "text": "cant (canted) /kænt/ v.（使）倾斜；n. 行话，切口，黑话\n○ to be or put sth. in a sloping position\n○ e.g. He canted his head to look at the screen. 他歪着头看\n着屏幕。\n○ special words used by a particular group of people,\nespecially in order to keep things secret\n○ e.g. pirates' cant 海盗的黑话",
+      "meaning": "使）倾斜；n. 行话，切口，黑话"
+    },
+    {
+      "term": "draft (drafting)",
+      "text": "draft (drafting) /drɑːft/ v. 起草，草拟（计划、信件、报告\n等），制图\n○ to write a plan, letter, report, etc. or make pictures that will\nneed to be changed before it is in its finished form\n○ e.g. a drafting table 制图桌",
+      "meaning": "起草，草拟（计划、信件、报告等），制图"
+    },
+    {
+      "term": "quick-fire",
+      "text": "quick-fire /ˌkwɪk ˈfaɪə(r)/ adj. 一个接一个的，连珠炮似的\n○ (of a series of things) done or said very fast, one after the\nother\n○ e.g. a series of quick-fire questions 一连串连珠炮似的问\n题",
+      "meaning": "一个接一个的，连珠炮似的"
+    },
+    {
+      "term": "API",
+      "text": "API /ˌeɪ piː ˈaɪ/ n. 应用程序接口，应用程式介面，应用程\n式设计介面\n○ (= application programming interface) a set of computer\ncodes that make it possible for different types of software to\ncommunicate with each other and exchange data",
+      "meaning": "应用程序接口，应用程式介面，应用程式设计介面"
+    },
+    {
+      "term": "feed (feeds)",
+      "text": "feed (feeds) /fiːd/ n.（博客、新闻网站、社交网站等的）\n信息推送，信息订阅功能\n○ a special feature on a blog, news website, social networking\nwebsite, etc. that allows you to see new information that\nhas been added without having to visit the website, usually\nusing a feed reader (= a piece of software that displays this\ninformation)\n○ e.g. an RSS feed 简易信息聚合订阅",
+      "meaning": "博客、新闻网站、社交网站等的）信息推送，信息订阅功能"
+    },
+    {
+      "term": "abut (abutting)",
+      "text": "abut (abutting) /əˈbʌt/ v.（土地或建筑物）邻接，毗连，\n紧靠\n○ (of land or a building) to be next to sth. or to have one side\ntouching the side of sth.\n○ e.g. His land abuts onto a road. 他的土地紧靠公路。",
+      "meaning": "土地或建筑物）邻接，毗连，紧靠"
+    },
+    {
+      "term": "mammoth",
+      "text": "mammoth /ˈmæməθ/ adj. 巨大的，庞大的\n○ extremely large\n○ e.g. Reforming the prison system would be a mammoth\ntask. 改革监狱制度将是一项巨大的任务。",
+      "meaning": "巨大的，庞大的"
+    },
+    {
+      "term": "story (two-story)",
+      "text": "story (two-story) /ˈstɔːri/ n. 楼层\n○ (= storey) a level of a building; a floor\n○ e.g. the upper/lower story of the house 房子的上面／下面\n一层",
+      "meaning": "楼层"
+    },
+    {
+      "term": "specification (specifications)",
+      "text": "specification (specifications) /ˌspesɪfɪˈkeɪʃn/ n. 细则，规范，\n明细单，说明书\n○ a detailed description of how sth. is, or should be, designed\nor made\n○ e.g. The bolts met all the engineering specifications. 这些\n螺栓符合所有的工程设计规格。",
+      "meaning": "细则，规范，明细单，说明书"
+    },
+    {
+      "term": "atop",
+      "text": "atop /əˈtɒp/ prep. 在 … 顶上，在 … 上面\n○ on top of something\n○ e.g. a scoop of ice cream atop a slice of apple pie 一片苹\n果馅饼上面的一勺冰淇淋",
+      "meaning": "在 … 顶上，在 … 上面"
+    },
+    {
+      "term": "crank",
+      "text": "crank /kræŋk/ v. 用曲柄转动（或启动）\n○ to make sth. turn or move by using a crank\n○ e.g. to crank an engine 用曲柄发动引擎\n○ crank sth. up（把音乐等的音量）开大，调高\n○ to make music, etc. louder\n○ e.g. We cranked up the volume. 我们把音量调大了。",
+      "meaning": "用曲柄转动（或启动）"
+    },
+    {
+      "term": "excerpt",
+      "text": "excerpt /ˈeksɜːpt/ n. 摘录，节选，（音乐、电影的）片段\n○ a short piece of writing, music, film, etc. taken from a\nlonger whole\n○ e.g. The document was excerpted from an unidentified FBI\nfile. 此文件摘自来源不明的联邦调查局档案。",
+      "meaning": "摘录，节选，（音乐、电影的）片段"
+    },
+    {
+      "term": "count (counting)",
+      "text": "count (counting) /kaʊnt/ v. 计数，点数目；把 ··· 计算在内，\n包括\n○ to calculate the total number of things or people in a group\n○ e.g. I was amazed at the number of plants – I counted 147.\n我对植物的数量之多感到惊讶，我数了有 147 棵。\n○ to include someone or something in a total\n○ e.g. There are more than two thousand of us, not counting\nthe crew. 我们有两千多人，不包括工作人员在内。",
+      "meaning": "计数，点数目；把 ··· 计算在内，包括"
+    },
+    {
+      "term": "strap (strapped)",
+      "text": "strap (strapped) /stræp/ v. 用带子束住，捆绑\n○ to fasten something or someone in place with one or more\nstraps\n○ e.g. He was only ten when he strapped on a guitar for the\nfirst time. 他第一次背上吉他时才十岁。",
+      "meaning": "用带子束住，捆绑"
+    },
+    {
+      "term": "premise",
+      "text": "premise /ˈpremɪs/ n. 前提\n○ a statement or idea that you accept as true and use as a\nbase for developing other ideas\n○ e.g. The idea that there is life on other planets is the central\npremise of the novel. 其他星球存在生命这一观点是这部小\n说的核心前提。",
+      "meaning": "前提"
+    },
+    {
+      "term": "nit-pick (nit-picks)",
+      "text": "nit-pick (nit-picks) /nɪt pɪk/ v./ n. 吹毛求疵\n○ to raise petty objections or concern oneself with\ninsignificant details\n○ nit /nɪt/ n. 虱子卵，小虱子\n○ the egg or young form of a louse (= a small insect that\nlives in human hair)",
+      "meaning": "吹毛求疵"
+    },
+    {
+      "term": "naysayer (naysayers)",
+      "text": "naysayer (naysayers) /ˈneɪˌseɪə(r)/ n. 否定者，拒绝者，唱\n反调者\n○ one who denies, refuses, opposes, or is skeptical or cynical\nabout something\n○ e.g. There are always naysayers who say it can't be done.\n总有持反对意见的人称这是不可能的。",
+      "meaning": "否定者，拒绝者，唱反调者"
+    },
+    {
+      "term": "rebut",
+      "text": "rebut /rɪˈbʌt/ v. 反驳，驳斥，证明（言论等）错误\n○ to say or prove that a statement or criticism is false\n○ e.g. He spent most of his speech rebutting criticisms of his\nforeign policy. 他讲演的大部分时间都在反驳对他外交政\n策的批评。",
+      "meaning": "反驳，驳斥，证明（言论等）错误"
+    },
+    {
+      "term": "replete",
+      "text": "replete /rɪˈpliːt/ adj. 充满，充足\n○ (+ with sth.) filled with sth.; with a full supply of sth.\n○ e.g. literature replete with drama and excitement 充满紧张\n刺激情节的文学作品",
+      "meaning": "充满，充足"
+    },
+    {
+      "term": "doomed-to-fail",
+      "text": "doomed-to-fail n. 注定失败\n○ If something is doomed to fail, something unpleasant is\ncertain to happen, and you can do nothing to prevent it.\n○ e.g. Their plans seemed doomed-to-fail. 他们的计划似乎\n注定要失败。",
+      "meaning": "注定失败"
+    },
+    {
+      "term": "anymore",
+      "text": "anymore /ˌeniˈmɔː/ adv.（常用于否定句和疑问句句末）再\n也（不），（不）再；（肯定句）现在，从今往后\n○ often used at the end of negative sentences and at the end\nof questions, to mean 'any longer'\n○ e.g. Nick doesn't live here anymore. 尼克不再住在这里\n了。\n○ at the present time",
+      "meaning": "常用于否定句和疑问句句末）再也（不），（不）再；（肯定句）现在，从今往后"
+    },
+    {
+      "term": "dimension (dimensions)",
+      "text": "dimension (dimensions) /daɪˈmenʃən/ n.（形势或品质的）\n方面，部分\n○ a part of a situation or a quality involved in it\n○ e.g. His coaching has added another dimension to my\ngame. 他的指导使我的技巧更进了一层。",
+      "meaning": "形势或品质的）方面，部分"
+    },
+    {
+      "term": "diehard",
+      "text": "diehard /ˈdaɪhɑːd/ n. 死忠粉，顽固分子，死硬派（反对变\n化、拒绝新思想的人）\n○ someone who opposes change and refuses to accept new\nideas\n○ e.g. A few diehards are trying to stop the reforms. 几个顽\n固分子试图阻止改革。\n的人）\n○ a person who is very interested in and who knows a lot\nabout a particular subject\n○ e.g. a computer geek 电脑迷",
+      "meaning": "死忠粉，顽固分子，死硬派（反对变化、拒绝新思想的人）"
+    },
+    {
+      "term": "goof off (goofing off)",
+      "text": "goof off (goofing off) 闲荡，混日子，逃避工作\n○ to waste time or avoid doing any work\n○ e.g. He's been goofing off at school. 他在学校里一直混日\n子。",
+      "meaning": "闲荡，混日子，逃避工作"
+    },
+    {
+      "term": "clunky",
+      "text": "clunky /ˈklʌŋki/ adj. 笨重的\n○ heavy and awkward\n○ e.g. clunky leather shoes 笨重的皮鞋",
+      "meaning": "笨重的"
+    },
+    {
+      "term": "beige",
+      "text": "beige /beɪʒ/ adj. 浅褐色的，米黄色的\n○ light yellowish-brown in colour",
+      "meaning": "浅褐色的，米黄色的"
+    },
+    {
+      "term": "squeal",
+      "text": "squeal /skwiːl/ n. 拖长的尖叫声，长而尖的声音\n○ a long high cry or sound\n○ e.g. a squeal of pain 疼痛的尖叫",
+      "meaning": "拖长的尖叫声，长而尖的声音"
+    },
+    {
+      "term": "modem",
+      "text": "modem /ˈməʊdəm/ n. 调制解调器\n○ (= modulator-demodulator) a piece of electronic equipment\nthat allows information from one computer to be sent along\ntelephone wires to another computer",
+      "meaning": "调制解调器"
+    },
+    {
+      "term": "Information Superhighway",
+      "text": "Information Superhighway /ˌɪnfəmeɪʃən ˌsuːpəˈhaɪweɪ/ n.\n信息高速公路（即因特网）\n○ the information superhighway the Internet",
+      "meaning": "信息高速公路（即因特网）"
+    },
+    {
+      "term": "cynosure",
+      "text": "cynosure /ˈsɪnəzjʊə(r)/ n. 引人注目的人（或事物），注意\n的中心\n○ a person or thing that is the centre of attention\n○ e.g. Ruth was the cynosure of all eyes. 鲁思吸引了所有的\n目光。",
+      "meaning": "引人注目的人（或事物），注意的中心"
+    },
+    {
+      "term": "bang away (banging away)",
+      "text": "bang away (banging away) 埋头苦干\n○ to work with determined effort\n○ e.g. Students are banging away at their homework. 学生们\n在努力做家庭作业。",
+      "meaning": "埋头苦干"
+    },
+    {
+      "term": "stretch",
+      "text": "stretch /stretʃ/ n. 再怎么说也（不），无论怎样想象都（不）\n（用于强调某个否定说法是真的）\n○ used to emphasize that a negative statement is true\n○ e.g. It's not a stretch to say that soldiers sometimes feel\nunappreciated and forgotten. 可以毫不夸张地说，士兵们有\n时会感到不被赏识和遗忘。",
+      "meaning": "再怎么说也（不），无论怎样想象都（不）（用于强调某个否定说法是真的）"
+    },
+    {
+      "term": "extrapolate (extrapolating)",
+      "text": "extrapolate (extrapolating) /ɪkˈstræpəleɪt/ v. 推断，推知，\n外推\n○ to estimate sth. or form an opinion about sth., using the\nfacts that you have now and that is valid for one situation and\nsupposing that they will be valid for the new one\n○ e.g. The figures were obtained by extrapolating from past\ntrends. 这些数字是从过去的趋势推断出来的。",
+      "meaning": "推断，推知，外推"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n_________: a detailed description of how sth. is, or should be, designed or made\n_________: a person or thing that is the centre of attention\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \" It's not a stretch\nto say I'm in the top few percent of VR users on the planet; I've spent much time watching developments\nin the field and extrapolating future possibilities.\"? ____\nA. You need a material with plenty of stretch in it.\nB. She doesn't leave the house for long stretches of time.\nC. My family wasn't wealthy by any stretch of the imagination.\nD. The campaign has entered its final stretch.\n3. 翻译：根据给定中文回译英文\n科技的时间线上充斥着那些本该注定要衰亡的概念和新奇事物，但这些事物后来都获得了巨大的\n成功。\n_____________________________________________________________________________________\n_________________________________________________________________________",
+  "answers": "1. specification; cynosure\n2. C\n3. The technological timeline is replete with supposedly doomed-to-fail notions and novelties that\nwent on to wild success.",
+  "provenance": {
+    "source": "0111 每天在虚拟现实中工作八小时是什么体验？.pdf",
+    "archiveDate": "2022-01-11",
+    "translation": "本站依据原文编译；原稿未附译文"
+  },
+  "optionMeanings": [
+    "弹性；伸展性",
+    "一段持续的时间",
+    "夸大；牵强附会的想象",
+    "最后一段路程或阶段"
+  ],
+  "exerciseFocus": {
+    "stem": "stretch",
+    "options": [
+      "stretch",
+      "stretches",
+      "stretch",
+      "stretch"
+    ]
+  }
+}

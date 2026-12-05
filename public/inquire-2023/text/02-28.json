@@ -1,0 +1,158 @@
+{
+  "title": "Rise of Linux",
+  "byline": "",
+  "body": [
+    "If you're Microsoft, frankly, you're not too concerned about Linux or even about open source in general, but eventually, the sheer size of Linux gets so big that it becomes impossible for Microsoft not to notice. The first version comes out in 1991 and it's got maybe 10,000 lines of code. A decade later, there will be three million lines of code. In case you're wondering, today it's at 20 million.",
+    "For a moment, let's stay in the early 90s. Linux hasn't yet become the behemoth we know now. It's just this strangely viral OS that's creeping across the planet, and the geeks and hackers of the world are falling in love with it. I was too young in those early days, but I sort of wish I'd been there. At that time, discovering Linux was like gaining access to a secret society. Programmers would share the Linux CD set with friends the same way other people would share mixtapes of underground music. ...",
+    "What will make Microsoft really concerned about it is the next year, in 2000, IBM will announce that they will invest a billion dollars in Linux in 2001. Now, IBM is not really in the PC business anymore. They're not out yet, but they're going in that direction, but what they are doing is they see Linux as being the future of servers and mainframe computers, which, spoiler alert, IBM was correct.",
+    "Linux is going to dominate the server world.",
+    "This was no longer just about a bunch of hackers loving their Jedi-like control of the command line. This was about the money side working in Linux's favor in a major way. John \"Mad Dog\" Hall, the executive director of Linux International, has a story that explains why that was. We reached him by phone.",
+    "A friend of mine named Dirk Holden was a German systems administrator at Deutsche Bank in Germany, and he also worked in the graphics projects for the early days of the X Windows system for PCs. I visited him one day at the bank, and I said, \"Dirk, you have 3,000 servers here at the bank and you use Linux.",
+    "\"Why don't you use Microsoft NT?\" He looked at me and he said, \"Yes, I have 3,000 servers, and if I used Microsoft Windows NT, I would need 2,999 systems administrators.\" He says, \"With Linux, I only need four.\" That was the perfect answer.",
+    "The thing programmers are getting obsessed with also happens to be deeply attractive to big business. Some businesses were wary. The FUD was having an effect. They heard open source and thought, \"Open. That doesn't sound solid. It's going to be chaotic, full of bugs,\" but as that bank manager pointed out, money has a funny way of convincing people to get over their hangups. Even little businesses, all of which needed websites, were coming on board. The cost of working with a cheap Linux system over some expensive proprietary option, there was really no comparison. If you were a shop hiring a pro to build your website, you wanted them to use Linux.",
+    "Fast forward a few years. Linux runs everybody's website. Linux has conquered the server world, and then, along comes the smartphone. Apple and their iPhones take a sizeable share of the market, of course, and Microsoft hoped to get in on that, except, surprise, Linux was there, too, ready and raring to go.",
+    "Even a company the size of Microsoft simply can't compete with the thousands of open source developers working on all these other major projects, including Linux. They were very loath to do so for a long time. The former Microsoft CEO, Steve Ballmer, hated Linux with a passion. Because of its GPL license, it was a cancer, but once Ballmer was finally shown the door, the new Microsoft leadership said, \"This is like trying to order the tide to stop coming in. The tide is going to keep coming in. We should work with Linux, not against it.\"",
+    "Microsoft 2017 is not Steve Ballmer's Microsoft, nor is it Bill Gates' Microsoft. It's an entirely different company with a very different approach and, again, once you start using open source, it's not like you can really pull back. Open source has devoured the entire technology world. People who have never heard of Linux as such, don't know it, but every time they're on Facebook, they're running Linux. Every time you do a Google search, you're running Linux. Every time you do anything with your Android phone, you're running Linux again. It literally is everywhere, and Microsoft can't stop that, and thinking that Microsoft can somehow take it all over, I think is naïve."
+  ],
+  "paragraphTranslations": [
+    "如果你们是微软，坦率地说，你们并不太关心 Linux，甚至对开源领域也并不关注。但最终，Linux的规模变得如此之大，微软不可能忽视它。第一个版本于1991年发布，代码行数可能只有10,000行。十年后，代码行数将达到300万行。如果你好奇的话，现在已达到2000万行。",
+    "让我们暂时回到90年代初。当时，Linux还未能成为我们现在所熟知的那个庞大系统。它只是那种逐渐传播开的独特操作系统，全球各地的极客和黑客都爱上了它。那段时间我还太年轻，但真希望自己能身处那个时代。当时，发现 Linux 就像进入了一个秘密组织。程序员会像分享地下音乐磁带一样，把Linux光盘分享给朋友……",
+    "真正令微软担忧的，是接下来一年，即2000年，IBM将宣布在2001年向Linux投入10亿美元。当时IBM其实已经不再以个人电脑业务为重，虽尚未退出，却正朝那个方向走。它把Linux视作服务器和大型机的未来。先透露一下：IBM看对了。",
+    "Linux将主导服务器领域。",
+    "这不再只是一群黑客喜爱自己像绝地武士般掌控命令行。更重要的是，经济账正大大有利于Linux。Linux International执行董事约翰·“疯狗”·霍尔有个故事能说明原因，我们通过电话联系了他。",
+    "我的一个朋友迪克·霍登是德国德意志银行的系统管理员，他在X Windows系统诞生初期也参与了相关图形项目的工作。有一天我在银行拜访他时说：“迪克，你们银行这里有3000台服务器，你们使用Linux系统。”",
+    "“为什么不使用 Microsoft NT？”他看着我说道：“是的，我有3,000台服务器，如果使用 Microsoft Windows NT，我就需要2,999名系统管理员。而使用 Linux的话，我只需要四名。”这真是完美的回答。",
+    "让程序员痴迷的东西，恰好也深深吸引大企业。一些企业仍有戒心，恐惧、不确定与怀疑（FUD）确实产生了影响。他们听见“开源”，就想：“开放？听起来不稳固，会混乱不堪、全是漏洞。”但正如那位银行经理指出的，金钱自有妙法让人放下心结。连那些家家都需要网站的小企业也纷纷加入。采用廉价Linux系统和昂贵专有方案，成本根本不可同日而语。如果你开店、请专业人士建网站，你会希望他们用Linux。",
+    "几年后，Linux 支撑起了人们的网站。Linux已经征服了服务器领域，随后智能手机也出现了。当然，苹果及其iPhone在市场中占据了相当大的份额，微软也希望抓住这一机会，但令人惊讶的是，Linux也早已准备就绪，随时可以投入应用。",
+    "即使微软这样的公司，也无法与参与Linux及其他重大项目的数千名开源开发者竞争。很长时间里，微软极不情愿这么做。前首席执行官史蒂夫·鲍尔默极其憎恨Linux，因其GPL许可证而称它是癌症。但鲍尔默最终被请出门后，新领导层说：“这就像命令潮水停止上涨。潮水仍会涌来。我们该和Linux合作，而非对抗。”",
+    "2017年的微软已不是史蒂夫·鲍尔默时代的微软，也不是比尔·盖茨时代的微软。它是一家截然不同的公司，有着完全不同的发展模式。而且，一旦开始使用开源技术，就难以退回到过去。开源技术已经席卷整个科技领域。那些从未听说过Linux的人可能并不了解它，但每当他们使用 Facebook，背后运行的就是 Linux；每当他们在 Google 搜索时，运行的也是 Linux；每当他们使用 Android 手机，运行的仍是 Linux。它实际上无处不在，微软无法阻止这一趋势。认为微软能把这一切都收归旗下，我觉得过于天真。"
+  ],
+  "vocabulary": [
+    {
+      "term": "the sheer size",
+      "text": "the sheer size · 极大的规模（sheer 用于强调）\n○ used to emphasize that something is very heavy, large, etc.\n○ e.g. The sheer size of the country makes communications difficult. 该国幅员辽阔，造成了通信的困难。",
+      "meaning": "极大的规模（sheer 用于强调）",
+      "forms": [
+        "the sheer size"
+      ]
+    },
+    {
+      "term": "behemoth",
+      "text": "behemoth /bəˈhiːmɒθ/ · 庞然大物\n○ something that is very large\n○ e.g. a trade behemoth that shipped abroad $800 billion\nworth of goods 向国外运输了价值 8,000 亿美元货物的贸易巨头",
+      "meaning": "庞然大物",
+      "forms": [
+        "behemoth"
+      ]
+    },
+    {
+      "term": "viral",
+      "text": "viral /ˈvaɪərəl/ · 快速传播的，迅速走红的（本文指迅速传播的）\n○ relating to or caused by a virus; in this context, spreading rapidly\n○ e.g. a viral infection 病毒感染",
+      "meaning": "快速传播的，迅速走红的（本文指迅速传播的）",
+      "forms": [
+        "viral"
+      ]
+    },
+    {
+      "term": "geek",
+      "text": "geek · 极客，痴迷技术的人（原词条另含“怪人”义）\n○ someone who is very interested in computers or other technical subjects; also, someone regarded as socially awkward\n○ e.g. a computer geek 电脑迷",
+      "meaning": "极客，痴迷技术的人（原词条另含“怪人”义）",
+      "forms": [
+        "geeks"
+      ]
+    },
+    {
+      "term": "mixtape",
+      "text": "mixtape · 混录带，个人混音带\n○ a compilation of recorded songs, often put together on a cassette\n○ e.g. All types of electronic dance music mixtapes for sale 出售各种电子舞曲混录带",
+      "meaning": "混录带，个人混音带",
+      "forms": [
+        "mixtapes"
+      ]
+    },
+    {
+      "term": "underground",
+      "text": "underground /ˈʌndəɡraʊnd/ · 地下的；非主流的（本文指非主流音乐）\n○ an underground group, organization, etc. is secret and illegal; of music, outside the mainstream\n○ e.g. an underground terrorist organization 地下恐怖主义组织",
+      "meaning": "地下的；非主流的（本文指非主流音乐）",
+      "forms": [
+        "underground"
+      ]
+    },
+    {
+      "term": "server",
+      "text": "server · （计算机网络中的）服务器\n○ one of the computers on a network that provides a special service\n○ e.g. All data is stored on a central file server. 所有数据资料都储存在中央文件服务器里。",
+      "meaning": "（计算机网络中的）服务器",
+      "forms": [
+        "servers"
+      ]
+    },
+    {
+      "term": "in somebody's favour",
+      "text": "in somebody's favour · 有利于某人，使某人占优势\n○ If something is in someone’s favour, it gives them an advantage over someone else.\n○ e.g. The exchange rate is in our favour at the moment. 目前汇率对我们有利。",
+      "meaning": "有利于某人，使某人占优势",
+      "forms": [
+        "in Linux's favor"
+      ]
+    },
+    {
+      "term": "reach",
+      "text": "reach · （通过电话）联系上某人\n○ If you reach someone, you succeed in speaking to them on the telephone.\n○ e.g. Do you know where I can reach him? 你知道我在哪儿能联系上他吗？",
+      "meaning": "（通过电话）联系上某人",
+      "forms": [
+        "reached"
+      ]
+    },
+    {
+      "term": "obsess",
+      "text": "obsess · 使痴迷，使迷恋，使着迷\n○ to completely fill your mind so that you cannot think of\nanything else, in a way that is not normal\n○ e.g. Jody’s been obsessed with some lifeguard for months.\n乔迪几个月来一直迷恋着某个救生员。",
+      "meaning": "使痴迷，使迷恋，使着迷",
+      "forms": [
+        "obsessed"
+      ]
+    },
+    {
+      "term": "hangup",
+      "text": "hang-up · 心理障碍，顾虑；心结\n○ (=hang-up) an emotional problem about sth. that makes\nyou embarrassed or worried\n○ e.g. He's got a real hangup about his height. 他为他的身高很是苦恼。",
+      "meaning": "心理障碍，顾虑；心结",
+      "forms": [
+        "hangups"
+      ]
+    },
+    {
+      "term": "raring",
+      "text": "raring /ˈreərɪŋ/ · 热切，渴望\n○ very enthusiastic about starting to do sth.\n○ e.g. The new recruits arrived early, all dressed up and\nraring to go. 新兵早早地就到了，都穿得整整齐齐，盼着出发。",
+      "meaning": "热切，渴望",
+      "forms": [
+        "raring"
+      ]
+    },
+    {
+      "term": "passion",
+      "text": "passion /ˈpæʃən/ · 强烈的感情；with a passion 表示极其、强烈地（本文指强烈憎恶）\n○ a state of being very angry\n○ e.g. She flies into a passion if anyone even mentions his name. 哪怕有人提到他的名字，她也会勃然大怒。",
+      "meaning": "强烈的感情；with a passion 表示极其、强烈地（本文指强烈憎恶）",
+      "forms": [
+        "passion"
+      ]
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______:  something that is very large\n______:  very enthusiastic about starting to do sth.\n\n2. 一词多义 Which of the following underlined words is closest in meaning to the one in the sentence \"John 'Mad Dog' Hall, the executive director of Linux International, has a story that explains why that was. We reached him by phone.\"? ____\nA. She reached into her bag and produced a business card.\nB. The theatre has reached an agreement with striking actors.\nC. I can probably reach him on his mobile.\nD. I had reached the point where I was earning a good salary.\n\n3. 翻译：根据给定中文回译英文 这主要是金钱让事物都倒向了对 Linux 有利的那一面。\n_____________________________________________________________________________________\n_____________________________________________________________________",
+  "answers": "1. behemoth; raring\n2. C\n3. This was about the money side working in Linux's favor in a major way.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "reached",
+    "options": [
+      "reached",
+      "reached",
+      "reach",
+      "reached"
+    ]
+  },
+  "optionMeanings": [
+    "伸手",
+    "达成协议",
+    "联系上，联络到",
+    "达到某个阶段或状态"
+  ]
+}

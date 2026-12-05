@@ -1,0 +1,300 @@
+{
+  "title": "The Myth of the Rational Voter",
+  "byline": "The Myth of the Rational Voter · Author/publication date not stated in handout.",
+  "body": [
+    "Introduction",
+    "THE PARADOX OF DEMOCRACY",
+    "A supporter once called out, \"Governor Stevenson, all thinking people are for you!\" And Adlai Stevenson answered,",
+    "\"That's not enough. I need a majority.\" —Scott Simon, \"Music Cues: Adlai Stevenson\"",
+    "IN A DICTATORSHIP, government policy is often appalling, but rarely baffling. The building of the Berlin Wall sparked worldwide outcry, but few wondered, \"What are the leaders of East Germany thinking?\" That was obvious: they wanted to continue ruling over their subjects, who were inconsiderately fleeing en masse. The Berlin Wall had some drawbacks for the ruling clique. It hurt tourism, making it harder to earn hard currency to import Western luxuries. All things considered, though, the Wall protected the interests of elite party members.",
+    "No wonder democracy is such a popular political panacea. The history of dictatorships creates a strong impression that bad policies exist because the interests of rulers and ruled diverge. A simple solution is make the rulers and the ruled identical by giving \"power to the people.\" If the people decide to delegate decisions to full-time politicians, so what? Those who pay the piper—or vote to pay the piper—call the tune.",
+    "This optimistic story is, however, often at odds with the facts. Democracies frequently adopt and maintain policies harmful for most people. Protectionism is a classic example. Economists across the political spectrum have pointed out its folly for centuries, but almost every democracy restricts imports. Even when countries negotiate free trade agreements, the subtext is not, \"Trade is mutually beneficial,\" but, \"We'll do you the favor of buying your imports if you do us the favor of buying ours.\" Admittedly, this is less appalling than the Berlin Wall, yet it is more baffling. In theory, democracy is a bulwark against socially harmful policies, but in practice it gives them a safe harbor.",
+    "How can this Paradox of Democracy be solved? One answer is that the people's \"representatives\" have turned the tables on them. Elections might be a weaker deterrent to misconduct than they seem on the surface, making it more important to please special interests than the general public. A second answer, which complements the first, is that voters are deeply ignorant about politics. They do not know who their representatives are, much less what they do. This tempts politicians to pursue personal agendas and sell themselves to donors.",
+    "A diametrically opposed solution to the Paradox of Democracy is to deny that it regularly delivers foolish policies. You could insist that the public is right and \"the experts\" are wrong, openly defending the merits of protection, price controls, and so on. That is straightforward, but risky: It is akin to putting your client on the stand and opening him up to cross-examination. A less direct but safer stance—analogous to keeping your client from testifying—is to pick holes in the alleged mechanisms of democratic failure. You don't have to show that your client is innocent if the prosecution lacks a coherent account of how the crime was committed. In the same way, you need not show that a policy is good if there is no coherent account of how it could be bad.",
+    "Democracy's cleverest enthusiasts usually take this safer route. Especially in recent years, their strategy has been successful despite the intuitive appeal of stories about electorally safe politicians and ignorant voters. For reasons we will soon explore, these stories buckle or even break when critically analyzed. Without a credible account of how democracy falls short of its promise, the insight that it does fall short lives on borrowed time.",
+    "This book develops an alternative story of how democracy fails. The central idea is that voters are worse than ignorant; they are, in a word, irrational—and vote accordingly. Economists and cognitive psychologists usually presume that everyone \"processes information\" to the best of his ability. Yet common sense tells us that emotion and ideology—not just the facts or their \"processing\"—powerfully sway human judgment. Protectionist thinking is hard to uproot because it feels good. When people vote under the influence of false beliefs that feel good, democracy persistently delivers bad policies. As an old computer programming slogan goes, GIGO—Garbage in, garbage out.",
+    "Across-the-board irrationality is not a strike against democracy alone, but all human institutions. A critical premise of this book is that irrationality, like ignorance, is selective. We habitually tune out unwanted information on subjects we don't care about. In the same vein, I claim that we turn off our rational faculties on subjects where we don't care about the truth. Economists have long argued that voter ignorance is a predictable response to the fact that one vote doesn't matter. Why study the issues if you can't change the outcome? I generalize this insight: Why control your knee-jerk emotional and ideological reactions if you can't change the outcome?",
+    "This book has three conjoined themes. The first: Doubts about the rationality of voters are empirically justified. The second: Voter irrationality is precisely what economic theory implies once we adopt introspectively plausible assumptions about human motivation. The third: Voter irrationality is the key to a realistic picture of democracy.",
+    "In the naive public-interest view, democracy works because it does what voters want. In the view of most democracy skeptics, it fails because it does not do what voters want. In my view, democracy fails because it does what voters want. In economic jargon, democracy has a built-in externality. An irrational voter does not hurt only himself. He also hurts everyone who is, as a result of his irrationality, more likely to live under misguided policies. Since most of the cost of voter irrationality is external—paid for by other people, why not indulge? If enough voters think this way, socially injurious policies win by popular demand.",
+    "When cataloging the failures of democracy, one must keep things in perspective. Hundreds of millions of people under democratic rule enjoy standards of living that are, by historical standards, amazingly good. The shortcomings of the worst democracies pale in comparison with those of totalitarian regimes. At least democracies do not murder millions of their own citizens. Nevertheless, now that democracy is the typical form of government, there is little reason to dwell on the truisms that it is \"better than Communism,\" or",
+    "\"beats life during the Middle Ages.\" Such comparisons set the bar too low. It is more worthwhile to figure out how and why democracy disappoints.",
+    "In the minds of many, one of Winston's Churchill's most famous aphorisms cuts the conversation short: \"Democracy is the worst form of government, except all those other forms that have been tried from time to time.\" But this saying overlooks the fact that the governments vary in scope as well as form. In democracies the main alternative to majority rule is not dictatorship, but markets.",
+    "Democracy enthusiasts repeatedly acknowledge this. When they lament the \"weakening of democracy,\" their main evidence is that markets face little government oversight, or even usurp the traditional functions of government. They often close with a \"wake-up call\" for voters to shrug off their apathy and make their voice heard. The heretical thought that rarely surfaces is that weakening democracy in favor of markets could be a good thing. No matter what you believe about how well markets work in absolute terms, if democracy starts to look worse, markets start to look better by comparison.",
+    "Economists have an undeserved reputation for \"religious faith\" in markets. No one has done more than economists to dissect the innumerable ways that markets can fail. After all their investigations, though, economists typically conclude that the man in the street— and the intellectual without economic training—underestimates how well markets work. I maintain that something quite different holds for democracy: it is widely over-rated not only by the public but by most economists too. Thus, while the general public underestimates how well markets work, even economists underestimate markets' virtues relative to the democratic alternative."
+  ],
+  "paragraphTranslations": [
+    "介绍",
+    "民主的悖论",
+    "一位支持者曾喊道：“史蒂文森州长，所有有思想的人都支持您！”阿德莱·史蒂文森则回答道：",
+    "“这还不够。我需要多数支持。”——斯科特·西蒙，《音乐提示：阿德莱·史蒂文森》",
+    "在独裁统治下，政府政策往往令人失望，但很少令人困惑。柏林墙的建造引发了全球性的抗议，但很少有人会思考：“东德领导人在想什么？”这很明显：他们只想继续统治那些无例外地大规模逃离的民众。柏林墙对统治集团来说也有些弊端。它影响了旅游业，使得他们更难赚取用于进口西方奢侈品的硬通货。不过综合来看，柏林墙保护了政党精英的利益。",
+    "难怪民主成为如此受欢迎的政治解药。独裁统治的历史给人的印象是，糟糕的政策之所以存在，是因为统治者与被统治者之间的利益存在分歧。一个简单的解决方案就是让统治者和被统治者趋于一致，即“将权力交还给人民”。如果人民决定将决策权委托给全职政治家，那又怎样呢？那些支付费用的人——或者通过投票来支付费用的人——决定曲调。",
+    "然而，这种乐观的说法往往与事实不符。民主国家常常采取并维持对大多数人有害的政策。保护主义就是一个典型的例子。不同政治立场的经济学家几个世纪以来一直指出其荒谬性，但几乎每个民主国家都限制进口。即使各国谈判自由贸易协议，其潜台词也不是“贸易是互利的”，而是“如果你愿意购买我们的产品，我们也会购买你的产品”。诚然，这比柏林墙事件要温和一些，但同样令人困惑。理论上，民主是反对社会有害政策的屏障，但实际上却为这些政策提供了庇护所。",
+    "如何解决这种民主悖论？一种答案是，人民的“代表”反制了他们。与表面看来相比，选举对不当行为的威慑力可能较弱，因此取悦特殊利益集团比取悦普通民众更为重要。第二种答案则补充了第一种，即选民对政治极度无知。他们不知道自己的代表是谁，更不知道他们的职责是什么。这促使政客追求个人议程，并将自己卖给捐赠者。",
+    "有一种完全相反的解决民主悖论的方式:否认民主政治常常出 台愚蠢的政策。你可以坚持民众是对的而 “ 专家 ” 是错的,公开 为贸易保护、价格管制叫好。那样做最直接省事,但却很危险: 这就好比你让你的客户站到被告席上接受盘问。另一种没那么 直接但更安全的方式 —— 类似于使你的客户免于出庭作证 —— 是从被控告的民主失灵的机制上找漏洞。如果起诉书缺乏对犯 罪过程的连冠陈述,你不需要证明你的当事人是无辜的。同样的, 如果没有人能条理清晰地解释政策是如何变糟糕的,那你就不 需要证明它是好的。",
+    "民主最聪明的拥护者通常采取了这一更安全的策略。尤其在最 近几年,尽管 “ 选举安全的政客 ” 和 “ 无知选民 ” 这种叙述对人 有着天然的吸引,这些政策也很成功。然而,由于我们即将谈 到的原因,上述设想是经不起严格推敲的。我们需要对民主远 离其初衷提供一个具有说服力的解释,否则,关于民主确有缺 陷的现有解释都不过是自欺欺人罢了。",
+    "这本书提出了关于民主如何失败的另一种观点。其核心观点是：选民比无知者更糟糕；简而言之，他们是非理性的，因此会按照非理性的方式投票。经济学家和认知心理学家通常认为，每个人都会尽力“处理信息”。然而，常识告诉我们，情绪和意识形态——而不仅仅是事实或其“处理过程”——会强烈影响人类的判断。保护主义思想难以消除，因为它会带来愉悦感。当人们在带来愉悦感的错误信念的影响下投票时，民主制度就会持续产生糟糕的政策。正如一句古老的计算机编程口号所说：GIGO——垃圾进，垃圾出。",
+    "全面性的非理性并非仅针对民主制度，而是针对所有人类制度。本书的一个关键观点是，非理性如同无知一样，具有选择性。我们习惯性地忽略那些与自身无关的信息。同理，我认为我们在不关心真相的领域也会关闭理性能力。经济学家长期以来一直认为，选民的无知是对“一票无足轻重”这一事实的可预测反应。如果无法改变结果，又何必研究这些问题呢？我进一步概括这一观点：如果无法改变结果，又何必控制自己的本能情绪和意识形态反应呢？",
+    "这本书包含三个相互关联的主题。第一个主题：对选民理性性的质疑得到了实证支持。第二个主题：一旦我们采用在主观上合理的关于人类动机的假设，选民的非理性性便符合经济理论的描述。第三个主题：选民的非理性性是理解民主现实图景的关键。",
+    "在朴素的公共利益视角下，民主之所以有效，是因为它实现了选民的意愿。而在大多数对民主持怀疑态度的人看来，民主之所以失败，是因为它没有实现选民的意愿。在我看来，民主之所以失败，也是因为它实现了选民的意愿。用经济术语来说，民主存在一种内在外部性。非理性的选民不会只伤害自己，还会伤害那些因他的非理性而更可能生活在错误政策下的所有人。既然选民的非理性所带来的大部分成本是外部的——由他人承担，为何不接受呢？如果足够多的选民持有这种观念，对社会有害的政策就会通过民众需求而胜出。",
+    "在列举民主的缺陷时，必须保持正确的视角。在民主统治下，数亿人享有按历史标准来看极为良好的生活水平。最糟糕的民主国家的缺陷与极权主义国家的缺陷相比则显得微不足道。至少民主国家不会杀害数百万自己的公民。然而，既然民主已成为典型的政府形式，就没有理由继续坚持“比共产主义更好”这一陈词滥调了。",
+    "不过,在为民主失灵定位时,应该对其有一个客观的评判。生 活在民主规则下的亿万人民,按照历史标准来看,其生活水平 是十分富足的。即便是最糟糕的民主国家,与极权统治相比, 其缺陷也是微不足道的。至少,民主国家不会戕杀上百万自己 的百姓。但是,既然民主现在是普遍的统治形式,就没有理由 对其比 “Communism” 或 “ 中世纪的野蛮生活 ” 更优越这一事实 过于津津乐道。这种比较的标准太低了。相形之下,我们更有 必要研究一下,民主为何,又是如何产生令人失望的结果的。",
+    "在很多人的脑子里,温斯顿 · 丘吉尔( Winston Churchill )的那 句著名格言似乎可以为民主一锤定音,即 “ 民主是最糟糕的统 治形式,除了其他所有已被反复试验过的统治形式之外 ” 。但是, 这句格言忽略了这样一个事实,即无论在范围上还是形式上, 政府之间各不相同。在民主国家中,多数人统治之外的主要选 择不是独裁,而是市场。",
+    "民主的拥护者们已经不止一次地承认了这一事实。当他们惊呼 “ 民主的式微 ” 时,他们的主要证据就是市场几乎没有遭遇政府 监管,甚至还取代了政府的传统职能。他们常常向选民发出 “ 警 钟式的呼吁 ” ,让他们摒除对政治的冷漠,让他们的呼声得以被 听见。然而,一个很少被提及的 “ 异端 ” 想法是,弱化民主而强 化市场可能恰恰是一件好事。无论你是否相信市场的绝对力量, 如果民主使事情变得更糟,那么相应地,市场往往看起来更好。",
+    "经济学家有一个 “ 迷信 ” 市场的名不副实的名声。而事实上,没 有人比经济学家更彻底地解析过市场失灵的无数种可能性。但 是,经过反复检验后,经济学家通常得出的结论是,普通百姓 —— 以及那些缺乏经济学训练的知识分子们 —— 低估了市场运行有 多优秀。在我看来,民主则获得了截然不同的待遇。那就是, 它的作用不仅被公众,而且被绝大多数经济学家所高估。因此, 不仅普通大众低估了市场的作用,就连经济学家也低估了市场 相对于民主制度的优越性。"
+  ],
+  "vocabulary": [
+    {
+      "term": "paradox",
+      "text": "paradox /'pærədɒks/ n. 自相矛盾（的情况）；悖论，似非\n而是的说法\n○ a situation that seems strange because it involves two ideas\nor qualities that are very different\n○ e.g. It's a paradox that in such a rich country there can be\nso much poverty. 在如此富有的国家却有这么多的贫穷现\n象，真是矛盾。\n○ a statement that seems impossible because it contains two\nopposing ideas that are both true\n○ e.g. The paradox is that fishermen would catch more fish if\nthey fished less. 悖论就是：如果渔夫减少捕鱼，反而会打\n到更多的鱼。",
+      "meaning": "自相矛盾（的情况）；悖论，似非 而是的说法"
+    },
+    {
+      "term": "dictatorship",
+      "text": "dictatorship /dɪk'teɪtəʃɪp/ n. 独裁国家；独裁，专制，专政\n○ a country that is ruled by one person who has complete\npower\n○ government by a ruler who has complete power",
+      "meaning": "独裁国家；独裁，专制，专政"
+    },
+    {
+      "term": "appalling",
+      "text": "appalling /ə'pɔːlɪŋ/ adj. 骇人听闻的，令人震惊的，可怕的\n○ very unpleasant and shocking\n○ e.g. She suffered appalling injuries. 她伤势非常严重。",
+      "meaning": "骇人听闻的，令人震惊的，可怕的"
+    },
+    {
+      "term": "baffle",
+      "text": "baffle /'bæf(ə)l/ v. 使困惑，难住\n○ to confuse sb. completely; to be too difficult or strange for\nsb. to understand or explain\n○ e.g. His behaviour baffles me. 他的行为使我难以琢磨。\n○ baffling /ˈbæflɪŋ/ adj. 令人困惑的，难解的\n○ e.g. a baffling mystery 难解之谜",
+      "meaning": "使困惑，难住"
+    },
+    {
+      "term": "outcry",
+      "text": "outcry /'aʊtkraɪ/ n. 呐喊，怒吼，强烈的抗议\n○ a reaction of anger or strong protest shown by people in\npublic\n○ e.g. The new tax provoked a public outcry. 新税项引起了\n公众的强烈抗议。",
+      "meaning": "呐喊，怒吼，强烈的抗议"
+    },
+    {
+      "term": "subject",
+      "text": "subject /ˈsʌbdʒɪkt/ n.（尤指君主制国家的）国民，臣民\n○ a person who has the right to belong to a particular coun-\ntry, especially one with a king or queen\n○ e.g. a British subject 英国国民",
+      "meaning": "尤指君主制国家的）国民，臣民"
+    },
+    {
+      "term": "en masse",
+      "text": "en masse /ˌɒn ˈmæs/ adv. 一起，全体\n○ (from French) all together, and usually in large numbers\n○ e.g. The management team resigned en masse. 管理层全\n体辞职了。",
+      "meaning": "一起，全体"
+    },
+    {
+      "term": "clique",
+      "text": "clique /kliːk/ n. 派系；私党；小集团；小圈子\n○ (often disapproving) a small group of people who spend\ntheir time together and do not allow others to join them\n○ e.g. a ruling clique of officials 统治集团中的官员",
+      "meaning": "派系；私党；小集团；小圈子"
+    },
+    {
+      "term": "hard currency",
+      "text": "hard currency 硬通货，强势货币（币值稳定，容易兑换）\n○ money that is from a country that has a strong economy\nand is therefore unlikely to lose its value",
+      "meaning": "硬通货，强势货币（币值稳定，容易兑换）"
+    },
+    {
+      "term": "panacea",
+      "text": "panacea /ˌpænə'si:ə/ n.（解决所有问题的）万应灵丹，万\n全之策\n○ something that people think will make everything better\nand solve all their problems\n○ e.g. There is no panacea for the country's economic prob-\nlems. 解决该国经济问题没有万应灵丹。",
+      "meaning": "解决所有问题的）万应灵丹，万 全之策"
+    },
+    {
+      "term": "diverge",
+      "text": "diverge /daɪ'vɜːdʒ/ v. 分歧；相异\n○ (formal) (of opinions, views, etc.) to be different\n○ e.g. Opinions diverge greatly on this issue. 在这个问题上\n意见分歧很大。",
+      "meaning": "分歧；相异"
+    },
+    {
+      "term": "identical",
+      "text": "identical /aɪ'dentɪk(ə)l/ adj. 完全相同的；非常相似的\n○ exactly the same, or very similar\n○ e.g. Nutritionally, infant formulas are almost identical to\nbreast milk. 从营养方面来说，婴儿配方奶粉和母乳几乎\n一样。",
+      "meaning": "完全相同的；非常相似的"
+    },
+    {
+      "term": "delegate",
+      "text": "delegate /ˈdelɪɡeɪt/ v. 授（权）；把（工作、权力等）委托（给\n下级）\n○ to give part of your work, power or authority to sb. in a\nlower position than you\n○ e.g. Some managers find it difficult to delegate. 有些经理\n认为难以做到下放权力。",
+      "meaning": "授（权）；把（工作、权力等）委托（给 下级）"
+    },
+    {
+      "term": "piper",
+      "text": "piper /ˈpaɪpə(r)/ n. 吹笛人；风笛吹奏者\n○ someone who plays a pipe or the bagpipes\n○ sb. who pays the piper calls the tune 花钱的人说了算；\n财大者气粗\n○ (saying) the person who provides the money for sth. can\nalso control how it is spent",
+      "meaning": "吹笛人；风笛吹奏者"
+    },
+    {
+      "term": "bulwark",
+      "text": "bulwark /'bʊlwək/ n. 保障，堡垒，保护物\n○ something that protects you from an unpleasant situation\n○ e.g. a bulwark against dictatorship 反对独裁的堡垒",
+      "meaning": "保障，堡垒，保护物"
+    },
+    {
+      "term": "deterrent",
+      "text": "deterrent /dɪˈterənt/ n. 制止物，威慑物，威慑力量\n○ something that makes someone less likely to do something,\nby making them realize it will be difficult or have bad results\n○ e.g. The small fines for this type of crime do not act as\nmuch of a deterrent. 对于这种罪行，小额罚金起不到多大\n的威慑作用。",
+      "meaning": "制止物，威慑物，威慑力量"
+    },
+    {
+      "term": "please",
+      "text": "please /pliːz/ v. 使高兴，使欢喜；使满意，讨好\n○ to make someone happy or satisfied\n○ e.g. She did everything she could to please him. 她千方百\n计讨好他。",
+      "meaning": "使高兴，使欢喜；使满意，讨好"
+    },
+    {
+      "term": "complement",
+      "text": "complement /ˈkɒmpləment/ v. 补充，补足，使完美，使更\n具吸引力\n○ to add to sth. in a way that improves it or makes it more\nattractive\n○ e.g. The excellent menu is complemented by a good wine\nlist. 佳肴佐以美酒，堪称完美无缺。",
+      "meaning": "补充，补足，使完美，使更 具吸引力"
+    },
+    {
+      "term": "tempt",
+      "text": "tempt /tempt/ v. 引诱，诱惑；劝诱，鼓动，怂恿，利诱\n○ to attract sb. or make sb. want to do or have sth., even if\nthey know it is wrong\n○ e.g. I was tempted by the dessert menu. 甜点菜单馋得我\n垂涎欲滴。\n○ to persuade or try to persuade sb. to do sth. that you want\nthem to do, for example by offering them sth.\n○ e.g. Nothing would tempt me to live here. 什么也吸引不\n了我到这里居住。",
+      "meaning": "引诱，诱惑；劝诱，鼓动，怂恿，利诱"
+    },
+    {
+      "term": "diametrically",
+      "text": "diametrically /ˌdaɪəˈmetrɪkli/ adv. 完全（不同）\n；截然（相反）\n○ completely different\n○ e.g. We hold diametrically opposed views. 我们的观点大\n相径庭。",
+      "meaning": "完全（不同） ；截然（相反）"
+    },
+    {
+      "term": "akin",
+      "text": "akin /ə'kɪn/ adj. 相似的；类似的\n○ ~ to sth. (formal) similar to\n○ e.g. What he felt was more akin to pity than love. 他感受\n到的更像怜悯，而不是爱。",
+      "meaning": "相似的；类似的"
+    },
+    {
+      "term": "analogous",
+      "text": "analogous /əˈnæləɡəs/ adj. 相似的，类似的\n○ (formal) similar to another situation or thing so that a com-\nparison can be made\n○ e.g. Sleep has often been thought of as being in some way\nanalogous to death. 人们常常认为睡眠在某种意义上来说\n类似死亡。",
+      "meaning": "相似的，类似的"
+    },
+    {
+      "term": "prosecution",
+      "text": "prosecution /ˌprɒsɪˈkjuːʃən/ n.（被）起诉，检举，诉讼\n○ the process of trying to prove in court that sb. is guilty of\ncrime (= of prosecuting them); the process of being officially\ncharged with a crime in court\n○ e.g. Prosecution for a first minor offence rarely leads to im-\nprisonment. 因初犯轻罪被控者很少被判监禁。",
+      "meaning": "被）起诉，检举，诉讼"
+    },
+    {
+      "term": "intuitive",
+      "text": "intuitive /ɪn'tjuːɪtɪv/ adj. 凭直觉得到的，直觉的\n○ (of ideas) obtained by using your feelings rather than by\nconsidering the facts\n○ e.g. He had an intuitive sense of what the reader wanted.\n他能直觉地感到读者需要什么。",
+      "meaning": "凭直觉得到的，直觉的"
+    },
+    {
+      "term": "buckle",
+      "text": "buckle /ˈbʌkl/ v.（被）压垮，压弯；屈服，让步\n○ to become crushed or bent under a weight or force; to\ncrush or bend sth. in this way\n○ e.g. (figurative) A weaker man would have buckled under\nthe pressure. 意志薄弱的人在这种压力下可能就垮了。\n○ to do something that you do not want to do because a diffi-\ncult situation forces you to do it\n○ e.g. He refused to buckle. 他拒绝屈服。",
+      "meaning": "被）压垮，压弯；屈服，让步"
+    },
+    {
+      "term": "sway",
+      "text": "sway /sweɪ/ v. 影响（某人）；使改变看法 n. 统治；势力；\n支配；控制；影响\n○ to influence someone so that they change their opinion\n○ e.g. Don't allow yourself to be swayed by his promises. 你\n可不要听了他的许诺就改变主意呀。\n○ (literary) power or influence over sb.\n○ e.g. Rebel forces hold sway over much of the island. 该岛\n很大一部分控制在叛军手里。\n○ e.g. He was quick to exploit those who fell under his sway.\n他毫不犹豫地利用受他控制的那些人。",
+      "meaning": "影响（某人）；使改变看法 n. 统治；势力； 支配；控制；影响"
+    },
+    {
+      "term": "across-the-board",
+      "text": "across-the-board adj. 全面的，包括一切的\n○ affecting everyone or everything in a situation or organiza-\ntion\n○ e.g. an across-the-board pay increase 集体加薪",
+      "meaning": "全面的，包括一切的"
+    },
+    {
+      "term": "premise",
+      "text": "premise /'premɪs/ n. 前提；假定\n○ (formal) a statement or an idea that forms the basis for a\nreasonable line of argument\n○ e.g. the basic premise of her argument 她的论证的基本前\n提",
+      "meaning": "前提；假定"
+    },
+    {
+      "term": "faculty",
+      "text": "faculty /'fæklti/ n. 官能，天赋；才能，能力\n○ any of the physical or mental abilities that a person is born\nwith\n○ e.g. the faculty of sight 视觉\n○ e.g. She retained her mental faculties (= the ability to think\nand understand) until the day she died. 她直到去世那天一直\n保持着思维和理解能力。\n○ (formal) a particular ability for doing sth\n○ e.g. the faculty of understanding complex issues 理解复杂\n问题的能力",
+      "meaning": "官能，天赋；才能，能力"
+    },
+    {
+      "term": "knee-jerk",
+      "text": "knee-jerk /ˈniː dʒɜːk/ adj. 本能地做出的；未经思考做出的\n○ [only before noun] (disapproving) produced automatically,\nwithout any serious thought\n○ e.g. It was a knee-jerk reaction on her part. 这是她未加思\n索做出的反应。",
+      "meaning": "本能地做出的；未经思考做出的"
+    },
+    {
+      "term": "plausible",
+      "text": "plausible /ˈplɔːzəbl/ adj. 貌似有理的；似乎是真的\n○ reasonable and likely to be true or successful\n○ e.g. His story certainly sounds plausible. 他的叙述听上去\n当然很合理。",
+      "meaning": "貌似有理的；似乎是真的"
+    },
+    {
+      "term": "naive",
+      "text": "naive /naɪˈiːv/ adj. 缺乏经验的，幼稚的，无知的，轻信的\n○ (disapproving) lacking experience of life, knowledge or\ngood judgement and willing to believe that people always tell\nyou the truth\n○ e.g. to be politically naive 对政治一无所知",
+      "meaning": "缺乏经验的，幼稚的，无知的，轻信的"
+    },
+    {
+      "term": "jargon",
+      "text": "jargon /ˈdʒɑːɡən/ n.（难懂的）行话，术语〔常含贬义〕\n○ words and expressions used in a particular profession or\nby a particular group of people, which are difficult for other\npeople to understand – often used to show disapproval\n○ e.g. documents full of legal jargon 通篇都是法律术语的\n文件",
+      "meaning": "难懂的）行话，术语〔常含贬义〕"
+    },
+    {
+      "term": "externality",
+      "text": "externality /ˌekstɜːˈnæləti/ n. 外部性，界外效应（工商业\n活动所产生的影响，但不通过市场价格反映）\n○ (economics) a consequence of an industrial or commer-\ncial activity which affects other people or things without this\nbeing reflected in market prices\n○ e.g. Pollution is a negative externality that imposes a\ncost—reduced happiness—on the victims. 污染是一种负面\n外部效应，使部分人的幸福被牺牲而成为受害者。\n○ external /ɪkˈstɜːnl/ adj. 外部的；外面的\n○ connected with or located on the outside of sth./sb.\n○ e.g. the external walls of the building 建筑物的外墙",
+      "meaning": "外部性，界外效应（工商业 活动所产生的影响，但不通过市场价格反映）"
+    },
+    {
+      "term": "perspective",
+      "text": "perspective /pəˈspektɪv/ adj.（对事物的）合理判断，正确\n认识\n○ a sensible way of judging and comparing situations so that\nyou do not imagine that something is more serious than it\nreally is\n○ e.g. The figures have to be put into perspective. 必须正确\n认识这些数字。\n○ get/keep something in perspective 正确判断某事物的重\n要性\n○ to judge the importance of something correctly",
+      "meaning": "对事物的）合理判断，正确 认识"
+    },
+    {
+      "term": "totalitarian",
+      "text": "totalitarian /təʊˌtæləˈteəriən/ adj. 极权主义的\n○ (disapproving) (of a country or system of government)\nin which there is only one political party that has complete\npower and control over the people\n○ e.g. a totalitarian state/regime 极权主义国家 / 政权",
+      "meaning": "极权主义的"
+    },
+    {
+      "term": "truism",
+      "text": "truism /ˈtruːɪzəm/ n. 不言而喻的道理，自明之理，老生常\n谈\n○ a statement that is clearly true and does not therefore add\nanything interesting or important to a discussion\n○ e.g. His speech was just a collection of clichés and truisms.\n他的演说就是一堆陈词滥调和自明之理。",
+      "meaning": "不言而喻的道理，自明之理，老生常 谈"
+    },
+    {
+      "term": "Communism",
+      "text": "Communism /ˈkɒmjənɪzəm/ n. 共产主义（制度）\n○ a political system in which the government controls the\nproduction of all food and goods, and there is no privately\nowned property",
+      "meaning": "共产主义（制度）"
+    },
+    {
+      "term": "aphorism",
+      "text": "aphorism /ˈæfərɪzəm/ n. 格言，警句\n○ (formal) a short phrase that contains a wise idea",
+      "meaning": "格言，警句"
+    },
+    {
+      "term": "lament",
+      "text": "lament /ləˈment/ v. 对 … 感到悲痛；痛惜；对 … 表示失\n望\n○ (formal) to feel or express great sadness or disappointment\nabout sb./sth.\n○ e.g. In the poem he laments the destruction of the country-\nside. 在那首诗里他对乡村遭到的破坏流露出悲哀。",
+      "meaning": "对 … 感到悲痛；痛惜；对 … 表示失 望"
+    },
+    {
+      "term": "usurp",
+      "text": "usurp /juːˈzɜːp/ v. 篡夺，夺取（权力、地位、工作等）\n○ (formal) to take someone else's power, position, job etc.\nwhen you do not have the right to\n○ e.g. There were a couple of attempts to usurp the young\nking. 屡次有人企图篡夺那位年轻国王的王位。",
+      "meaning": "篡夺，夺取（权力、地位、工作等）"
+    },
+    {
+      "term": "apathy",
+      "text": "apathy /ˈæpəθi/ n. 冷漠；淡漠\n○ the feeling of not being interested in or enthusiastic about\nsomething, or things in general\n○ e.g. There is widespread apathy among the electorate. 选民\n普遍态度冷淡。",
+      "meaning": "冷漠；淡漠"
+    },
+    {
+      "term": "undeserved",
+      "text": "undeserved /ˌʌndɪˈzɜːvd/ adj. 不应得的，冤枉的，不公正\n的\n○ that sb. does not deserve and therefore unfair\n○ e.g. The criticism was totally undeserved. 这批评纯属冤\n枉人。",
+      "meaning": "不应得的，冤枉的，不公正 的"
+    },
+    {
+      "term": "dissect",
+      "text": "dissect /dɪˈsekt/ v. 剖析，仔细分析〔某事物〕\n○ to examine something carefully in order to understand it\n○ e.g. books in which the lives of famous people are dissect-\ned 剖析名人生平的书籍",
+      "meaning": "剖析，仔细分析〔某事物〕"
+    },
+    {
+      "term": "innumerable",
+      "text": "innumerable /ɪˈnjuːmərəbəl/ adj. 很多的，不可胜数的\n○ very many, or too many to be counted\n○ e.g. She's served on innumerable committees. 她在多个委\n员会担任委员。",
+      "meaning": "很多的，不可胜数的"
+    },
+    {
+      "term": "virtue",
+      "text": "virtue /ˈvɜːtʃuː/ n. 优点，长处，用处\n○ an attractive or useful quality\n○ e.g. The plan has the virtue of simplicity. 这项计划的优点\n是简单。",
+      "meaning": "优点，长处，用处"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______:  very unpleasant and shocking\n______:  something that makes someone less likely to do something, by making them realize it will be\ndifficult or have bad results\n______:  (formal) a statement or an idea that forms the basis for a reasonable line of argument\n\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"Elections might\nbe a weaker deterrent to misconduct than they seem on the surface, making it more important to please\nspecial interests than the general public.\"? ____\nA. Please don't leave me here alone.\nB. You can't please everybody.\nC. She always does exactly as she pleases.\nD. He just walked in and sat down, as bold as you please.\n\n3. 翻译：根据给定中文回译英文\n理论上，民主是一道防御社会有害政策的堡垒，但在实践中，民主却为它提供了一个安全的避风港。\n_____________________________________________________________________________________\n_________________________________________________________________",
+  "answers": "1.appalling; deterrent;premise\n2.B\n3.In theory, democracy is a bulwark against socially harmful policies, but in practice it gives them\na safe harbor.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "please",
+    "options": [
+      "Please",
+      "please",
+      "pleases",
+      "please"
+    ]
+  },
+  "optionMeanings": [
+    "请；句子：请别把我单独留在这里。",
+    "请；句子：无法让所有人满意。",
+    "满足；句子：她总是按自己的意愿行事。",
+    "请；句子：他刚走进来就坐了下来，无论你多大胆。"
+  ]
+}

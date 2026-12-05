@@ -1,0 +1,132 @@
+{
+  "title": "Our early-adopters index examines how corporate America is deploying AI",
+  "byline": "The Economist, Published Jun 25, 2023",
+  "body": [
+    "Companies of all stripes are using the technology",
+    "A second group is industries that are already being disrupted by technology, including carmaking, telecoms, media and retail. Thirteen firms from these industries make the high-scoring 100, including Ford, General Motors and Tesla. The rise of electric vehicles and the prospect of self-driving cars has encouraged vehicle manufacturers to invest in technology. In March Ford established Latitude AI, a self-driving car subsidiary that might one day rival GM's Cruise. In April Elon Musk told analysts that Tesla was buying specialised AI chips and was \"very focused\" on improving their AI capabilities in an effort to improve his firm's self-driving efforts.",
+    "Retailers are using AI to bolster their core business. Nike, a sportswear giant, filed an application for a patent in 2021 for a system that can generate three-dimensional computer models of trainers. Christian Kleinerman of Snowflake, a database provider, notes that retailers are also taking advantage of the growth of e-commerce by collecting more data on customers. That allows more accurate targeting of marketing campaigns. Some may take personalisation a step further. In 2021 Procter & Gamble, a consumer-goods giant, applied for a patent for an AI-based system which analyses users' skin and hair conditions based on photos, and recommends products to treat them.",
+    "One source of variation in AI use across industries may be a result of the type of work undertaken. A working paper led by Andrea Eisfeldt of the University of California looked at how exposed firms are to AI. The researchers assessed which tasks took place in a firm and how well ChatGPT could perform them. The most exposed were tech firms, largely because AI chatbots are good at coding. Those industries least exposed, such as agriculture and construction, tended to rely on manual labour.",
+    "Clear leaders and laggards are emerging within industries, too. About 70 firms in the S&P 500 show no sign on any of our metrics of focusing on AI. That includes firms in AI-heavy industries, such as insurers. The mass of smaller firms not included in the S&P 500 may be even less keen. One distinguishing factor within industries may be investment. For the top 100 firms in our ranking, the median R&D expenditure as a share of revenue was 11%. For those in the lowest 100 it was zero.",
+    "Vlad Lukic of BCG, a consultancy, notes that there is even a lot of variation within companies. He recalls visiting two divisions of the same medium-sized multinational. One had no experience working with AI. The other was advanced; it had been using a pilot version of the technology from OpenAI, the startup behind ChatGPT, for two years.",
+    "Among early adopters, many non-tech companies' AI use is growing more sophisticated. Mr Seru's data reveal that about 80 non-tech firms have had AI-related patents issued which were cited by another patent, suggesting that they have some technological value. Some 45 non-tech companies in the S&P 500 have recently placed ads which mention model training, including Boeing, United Health and State Street. That suggests they may be building their own models rather than using off-the-shelf technology from the likes of OpenAI. The advantage of this approach is that it can produce more-accurate AI, giving a greater edge over rivals.",
+    "However, a shift to in-house training hints at one of the risks: security. In May Samsung discovered that staff had uploaded sensitive code to ChatGPT. The concern is that this information may be stored on external servers of the firms which run the models, such as Microsoft and Alphabet. Now Samsung is said to be training its own models. The firm also joined the growing list of companies that have banned or limited the use of ChatGPT, which includes Apple and JPMorgan Chase.",
+    "Other risks abound. Model-makers, including OpenAI, are being sued for violating copyright laws over their use of internet data to train their models. Some large corporations think that they could be left liable if they use OpenAI's technology. Moreover, models are prone to make up information. In one incident a New York lawyer used ChatGPT to write a motion. The chatbot included fictional case-law and the lawyer was fined by the court.",
+    "But all this must be weighed against the potential benefits, which could be vast. Waves of technology frequently turn industries on their head. As generative AI diffuses into the economy, it is not hard to imagine it doing the same thing. Mr Lukic says that the biggest risk for companies may be falling behind. Judged by the scramble in America Inc for all things AI, many bosses and investors would agree."
+  ],
+  "paragraphTranslations": [
+    "各种公司都在使用这项技术",
+    "另一组是那些正受到技术冲击的行业，包括汽车制造、电信、媒体和零售行业。这些行业中的13家企业获得了满分100分，其中包括福特、通用汽车和特斯拉。电动汽车的兴起以及自动驾驶汽车的发展，促使汽车制造商投入技术研发。3月，福特成立了Latitude AI，这是一家自动驾驶汽车子公司，有潜力与通用汽车的Cruise相匹敌。4月，埃隆·马斯克告诉分析师们，特斯拉正在购买专业的AI芯片，并“非常专注”于提升其AI能力，以改进公司的自动驾驶技术。",
+    "零售商正在利用人工智能来强化其核心业务。运动服装巨头耐克在2021年申请了一项专利，该专利涉及一种能够生成运动鞋三维计算机模型的系统。数据库提供商Snowflake的克里斯蒂安·克莱纳曼指出，零售商还利用电子商务的发展，收集更多关于客户的数据，从而能够更精准地制定营销活动。有些人可能会将个性化技术进一步发展。2021年，消费品巨头宝洁申请了一项基于人工智能的专利，该系统能够根据照片分析用户的皮肤和头发状况，并推荐相应的产品来改善这些状况。",
+    "不同行业中人工智能应用的差异可能源于所开展的工作类型。加州大学安德烈亚·艾斯费尔特特领导的一项研究论文探讨了企业面临人工智能的程度。研究人员评估了企业中进行的任务，以及ChatGPT在这些任务上的表现如何。受影响最严重的是科技企业，主要是因为人工智能聊天机器人在编程方面表现良好。那些受影响的程度较小的行业，如农业和建筑行业，往往依赖人工劳动。",
+    "各行业中也出现了表现突出与落后的企业。标普 500 指数中的约 70 家公司在我们所关注的 AI 相关指标上均未表现出任何迹象，这些公司来自依赖 AI 的行业，如保险行业。未纳入标普 500 指数的小型公司可能更不感兴趣。行业内的一个区别特征可能是投资情况。在我们排名的前 100 家公司中，研发支出占收入的比例中位数为 11%；而在后 100 家公司中则为零。",
+    "咨询公司 BCG 的弗拉德·卢基奇指出，不同公司之间也存在很大差异。他回忆说曾访问过同一家中等规模跨国公司的两个部门。其中一个部门没有使用人工智能的经验；另一个部门则很先进，已经使用 OpenAI 的试点版本技术两年了，OpenAI 正是 ChatGPT 背后的初创公司。",
+    "在早期采用者中，许多非科技公司的人工智能应用正变得更为复杂。Seru先生的数据表明，约有80家非科技公司获得了与人工智能相关的专利，这些专利被其他专利引用，说明它们具有一定的技术价值。标普500指数中的约45家非科技公司最近发布了提及模型训练的广告，包括波音、联合健康集团和道富公司。这表明它们可能正在构建自己的模型，而非使用OpenAI等公司的现成技术。这种方法的优势在于能够生成更精确的人工智能，从而在竞争中占据更大优势。",
+    "然而，转向内部培训也暗示了其中一个风险：安全性问题。5月时，三星发现员工将敏感代码上传到了ChatGPT上。令人担忧的是，这些信息可能存储在运行这些模型的外部服务器上，比如微软和谷歌。目前有消息称，三星正在训练自己的模型。该公司也加入了那些已禁止或限制使用ChatGPT的公司行列，其中包括苹果和摩根大通。",
+    "其他风险也很多。包括 OpenAI 在内的模型制造商因使用互联网数据训练模型而违反版权法，从而被起诉。一些大型企业认为，如果他们使用 OpenAI 的技术，可能会面临责任。此外，模型容易编造信息。在一起事件中，一位纽约律师使用 ChatGPT 撰写诉状，该聊天机器人包含了虚构的判例法，导致该律师被法院罚款。",
+    "但这一切都必须与潜在的收益相权衡，这些收益可能非常巨大。技术浪潮常常能彻底改变行业格局。随着生成式人工智能在经济中的普及，不难想象它也能产生同样的效果。卢基奇先生说，企业面临的最大风险可能是落后。从美国企业对人工智能的激烈追求来看，许多老板和投资者都会认同这一点。"
+  ],
+  "vocabulary": [
+    {
+      "term": "disrupt (disrupted)",
+      "text": "disrupt (disrupted) /dɪsˈrʌpt/ v. 扰乱，使中断，打乱；改\n变某个行业传统的运营方式\n○ to make it difficult for sth. to continue in the normal way\n○ e.g. Demonstrators succeeded in disrupting the meeting. 示\n威者成功地扰乱了会议。\n○ to change the traditional way that an industry operates,\nespecially in a new and effective way\n○ e.g. Dell disrupted the traditional way of selling computers\nby switching to the internet. 戴尔改变了传统的电脑销售方\n式，转而在互联网上进行。",
+      "meaning": "扰乱，使中断，打乱；改 变某个行业传统的运营方式"
+    },
+    {
+      "term": "bolster",
+      "text": "bolster /ˈbəʊlstə/ v. 改善，加强\n○ to support or improve sth. or make it stronger\n○ e.g. More money is needed to bolster the industry. 行业的\n发展壮大需要更多的资金支持。",
+      "meaning": "改善，加强"
+    },
+    {
+      "term": "undertake (undertaken)",
+      "text": "undertake (undertaken) /ˌʌndəˈteɪk/ v. 承担，从事，负责\n○ to do or begin to do sth. esp. sth. that will take a long time\nor be difficult\n○ e.g. Students are required to undertake simple experiments.\n学生被要求开展一些简单的实验。\n○ e.g. This is one of the largest aid projects ever undertaken.\n这是迄今为止最大的援助项目之一。",
+      "meaning": "承担，从事，负责"
+    },
+    {
+      "term": "exposed",
+      "text": "exposed /ɪkˈspəʊzd/ adj. 易受攻击（或批评）的，无保护\n的\n○ able to be easily harmed, influenced or attacked\n○ e.g. Small companies are more exposed to an economic\ndownturn. 小公司在经济下行中更容易受到影响",
+      "meaning": "易受攻击（或批评）的，无保护 的"
+    },
+    {
+      "term": "manual",
+      "text": "manual /ˈmænjuəl/ adj. 用手的，手工的，体力的\n○ (of work, etc.) involving using the hands or physical\nstrength\n○ e.g. Computer-controlled robots are taking over manual\njobs in many industries. 电脑控制的机器人在很多行业正在\n取代人工工作。",
+      "meaning": "用手的，手工的，体力的"
+    },
+    {
+      "term": "distinguishing",
+      "text": "distinguishing /dɪˈstɪŋɡwɪʃɪŋ/ adj. 独特的\n○ makes someone or something different from similar people\nor things\n○ e.g. The main distinguishing feature of the new car is its\nfast acceleration. 新车型最突出的特点就是它加速很快。\n○ distinguish /dɪˈstɪŋɡwɪʃ/ v. 区分，辨别，分清\n○ to notice or understand the difference between two things\n○ e.g. He can't distinguish the difference between red and\ngreen easily. 他无法轻易区分红色与绿色的区别。",
+      "meaning": "独特的"
+    },
+    {
+      "term": "recall (recalls)",
+      "text": "recall (recalls) /rɪˈkɔːl/ v. 记起，回忆起，回想起\n○ to bring the memory of a past event into your mind, and\noften to give a description of what you remember\n○ e.g. The old man recalled the city as it had been before the\nwar. 老人回忆起在战争以前这座城市的样子。",
+      "meaning": "记起，回忆起，回想起"
+    },
+    {
+      "term": "pilot",
+      "text": "pilot /ˈpaɪlət/ adj. 试验性的，试点的\n○ done on a small scale in order to see if sth. is successful\nenough to do on a large scale\n○ e.g. a pilot project/study/survey 试验性项目／研究／调\n查",
+      "meaning": "试验性的，试点的"
+    },
+    {
+      "term": "sophisticated",
+      "text": "sophisticated /səˈfɪstɪkeɪtɪd/ adj. 富有经验的，老练的，精\n通的\n○ having a lot of knowledge and experience of difficult or\ncomplicated subjects and therefore able to understand them\nwell\n○ e.g. British voters have become much more sophisticated.\n英国的选民已经变得老练多了。",
+      "meaning": "富有经验的，老练的，精 通的"
+    },
+    {
+      "term": "edge",
+      "text": "edge /edʒ/ n. 优势\n○ an advantage over other people\n○ e.g. In terms of experience, she definitely had the edge\nover the other people that we interviewed. 在经验方面，她\n肯定比其他面试者更有优势。",
+      "meaning": "优势"
+    },
+    {
+      "term": "in-house",
+      "text": "in-house /ˌɪn ˈhaʊs/ adj./adv. 公司（组织）内部的；在机\n构内部\n○ working within a company or organization\n○ e.g. We have an in-house training unit. 我们有一个内部培\n训部。",
+      "meaning": "公司（组织）内部的；在机 构内部"
+    },
+    {
+      "term": "abound",
+      "text": "abound /əˈbaʊnd/ v. 大量存在\n○ to exist in large numbers\n○ e.g. Theories abound about how the universe began. 关于\n宇宙起源的理论有很多。",
+      "meaning": "大量存在"
+    },
+    {
+      "term": "liable",
+      "text": "liable /ˈlaɪəbəl/ adj.（法律上）负有偿付责任的\n○ having legal responsibility for sth. or someone\n○ e.g. The law holds parents liable if a child does not attend\nschool. 孩子不上学父母要承担法律责任。",
+      "meaning": "法律上）负有偿付责任的"
+    },
+    {
+      "term": "prone",
+      "text": "prone /prəʊn/ adj. 易于发生某事（尤指不好或有害的事）\n的，很可能 … 的，有 … 倾向的\n○ likely to do something or suffer from something, especially\nsomething bad or harmful\n○ e.g. I have always been prone to headache. 我容易头疼。",
+      "meaning": "易于发生某事（尤指不好或有害的事） 的，很可能 … 的，有 … 倾向的"
+    },
+    {
+      "term": "make up",
+      "text": "make up /ˈmeɪkʌp/ v. 编造（故事、谎言等）\n○ to invent sth. such as an excuse or a story often in order to\ndeceive\n○ e.g. I made up an excuse about having to look after the\nkids. 我编造了一个我必须要照看孩子的借口。",
+      "meaning": "编造（故事、谎言等）"
+    },
+    {
+      "term": "motion",
+      "text": "motion /ˈməʊʃən/ n. 动议，提议\n○ a formal proposal that is discussed and voted on at a\nmeeting\n○ e.g. to table/put forward a motion 提出一项动议",
+      "meaning": "动议，提议"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词或词组\n______:  to support or improve sth. or make it stronger\n______:  makes someone or something different from similar people or things\n\n2. 一词多义\nWhich of the following underlined word is closest in meaning to the one in the sentence \"The advantage\nof this approach is that it can produce more-accurate AI, giving a greater edge over rivals.\"? ____\nA. They had brought the country to the edge of disaster\nB. The school's campaign has been given an extra edge by being filmed for television.\nC. The company needs to improve its competitive edge.\nD. Her show now has a hard political edge to it.\n\n3. 翻译：根据给定中文回译英文\n各行业使用 AI 的程度差异的原因之一可能是其所从事工作种类的不同。\n_____________________________________________________________________________________\n_________________________________________________________________________________",
+  "answers": "1. bolster;distinguishing\n2. C\n3.One source of variation in Al use across industries may be a result of the type of work undertak-\nen.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "edge",
+    "options": [
+      "edge",
+      "edge",
+      "edge",
+      "edge"
+    ]
+  },
+  "optionMeanings": [
+    "边缘",
+    "优势",
+    "优势",
+    "尖锐的立场"
+  ]
+}

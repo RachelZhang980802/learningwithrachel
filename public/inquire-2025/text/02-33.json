@@ -1,0 +1,179 @@
+{
+  "title": "How AI will divide the best from the rest",
+  "byline": "By The Economist, Published Feb. 13, 2025",
+  "body": [
+    "Optimists hope the technology will be a great equalizer. Instead, it looks likely to widen social divides",
+    "At a summit in Paris on February 10th and 11th, tech bosses vied to issue the most grandiose claim about artificial intelligence. \"AI will be the most profound shift of our lifetimes,\" is how Sundar Pichai, Alphabet's boss, put it. Dario Amodei, chief executive of Anthropic, said that it would lead to the \"largest change to the global labor market in human history\". In a blog post, Sam Altman of OpenAI wrote that \"In a decade perhaps everyone on earth will be capable of accomplishing more than the most impactful person can today.\" Mr Altman's prediction taps into an established school of thought. As large language models first gained popularity in the early 2020s, economists and bosses were hopeful that they, and other AI tools, would level the playing field, with lower-skilled workers benefiting most. Software capable of handling tasks such as protein-folding and poetry-writing would surely democratize opportunity. Jensen Huang, chief executive of Nvidia, a chip designer, envisioned a future in which workers \"are all going to be CEOs of AI agents\".",
+    "More recent findings have cast doubt on this vision, however. They instead suggest a future in which high-flyers fly still higher— and the rest are left behind. In complex tasks such as research and management, new evidence indicates that high performers are best positioned to work with AI. Evaluating the output of models requires expertise and good judgment. Rather than narrowing disparities, AI is likely to widen workforce divides, much like past technological revolutions. The case for AI as an equalizer was supported by research showing that the tech enhances output most for less experienced workers. A study in 2023 found that generative- AI tools boosted productivity by 34% for novice customer-support workers, helping them resolve queries faster and more effectively. Experienced workers, by contrast, saw little benefit, as the AI reinforced approaches they were already using. This suggested the tech could narrow gaps by transferring best practices from talented to less talented employees.",
+    "The problem is that this is swamped by another effect. A job can be considered as a bundle of tasks, which tech may either commoditize or assist with. For air-traffic controllers, tech is an augmentation: it processes flight data while leaving decisions to humans, keeping wages high. By contrast, self-check-out systems simplify cashiers' roles, automating tasks such as calculating change. This lowers the skill requirement, causing wages to stagnate. Thus despite the early optimism, customer-service agents and other low-skilled workers may face a future akin to cashiers. Their repetitive tasks are susceptible to automation. Unlike earlier automation, which replaced routine jobs such as assembly-line work and book-keeping, AI may extend its reach to non-routine and creative work. It can learn tacitly, recognize patterns and make predictions without explicit instruction; perhaps, in time, it will be able to write entertaining scripts and design useful products. For the moment it seems as though, in highwage industries, it is junior staff who are the most vulnerable to automation.",
+    "Labour markets have always been defined by the destruction of old roles and the creation of new ones. David Autor of MIT has estimated that 60% or so of work in America in 2018 did not exist in 1940. The job of \"airplane designer\" was added to the census in the 1950s; \"conference planner\" arrived in the 1990s. But who will take AI's new jobs when they emerge? History suggests that technological upheavals favor the skilled. In the Industrial Revolution, engineers who mastered new machinery saw their wages soar as routine laborer lost out. The computer age rewarded software engineers and rendered typists obsolete. AI appears poised to follow a similar path, benefiting those with the judgment, agility and expertise to navigate complex, information-rich environments. Moreover, today's AI tools are just the beginning. As the technology grows more sophisticated, semi-autonomous agents capable of acting independently may transform workplaces. That might make every worker a CEO of sorts, just as the Nvidia chief executive has predicted. But there will be no levelling-out: the most talented will still make the best CEOs."
+  ],
+  "translation": [
+    "人工智如何将精英和其他人区分开",
+    "乐观主义者期望这项技术能够成为伟大的平衡器。然而，它似乎更有可能拉大社会差距。",
+    "2 月 10 日和 11 日，在巴黎举办的一场峰会上，科技大佬们争相发布关于人工智能的宏大言论。“人工智能将会是我们一生中最为深刻的变革。”Alphabet 公司的掌门人桑达尔・皮查伊如是说。Anthropic 公司的首席执行官达里奥·阿莫迪则表示，人工智能将引发“人类历史上对全球劳动力市场最巨大的改变”。而 OpenAI 的萨姆·奥尔特曼在一篇博客文章中写道：“或许十年之后，地球上的每个人都能完成比当今最具影响力的人还要多的成就。”奥尔特曼的这一预测，触及了一种已确立的思想流派。回溯到2020 年初，当大语言模型刚刚崭露头角时，经济学家和企业高管们满心期许，认为这些模型以及其他人工智能工具能够拉平竞争的起跑线，尤其是让低技能工人获益最多。那些能够胜任诸如蛋白质折叠、诗歌创作这类任务的软件，无疑会机遇变得人皆可及。作为芯片设计公司英伟达的首席执行官，黄仁勋则勾勒出一幅未来图景：届时，“工人们都将摇身一变，成为人工智能代理的首席执行官”。",
+    "然而，最近的研究结果对这一愿景提出了质疑。它们表明，未来可能是高飞者继续高飞，而其余人则被甩在后面。在诸如研究和管理等复杂任务领域，新证据显示，高绩效者最有可能与人工智能携手合作。评估模型输出结果需要专业知识和良好的判断力。与以往的技术变革一样，人工智能可能会扩大劳动力市场的差距，而非缩小差距。关于人工智能作为平衡器的观点，曾有研究给予支持，这些研究显示，该技术对经验较少的工人的产出提升最为显著。例如，2023 年的一项研究发现，生成式人工智能工具使新手客服人员的生产力提高了 34%，帮助他们更快、更有效地解决客户问题。相比之下，经验丰富的员工几乎未从中受益，因为人工智能只是强化了他们已采用的工作方法。这表明，该技术可以通过将优秀员工的最佳实践传递给能力较弱的员工，从而缩小差距。",
+    "问题在于，这一影响却被另一种作用所抵消。工作实际上可以看作是一系列任务的组合，而技术可能会使这些任务商品化或提供帮助。对于空中交通管制员而言，技术起到了增强作用：它负责处理飞行数据，而将决策权留给了人类，从而确保了高工资水平。相比之下，自助结账系统则简化了收银员的工作，自动完成了诸如找零这样的任务。这降低了对技能的要求，导致工资停滞不前。因此，尽管最初充满乐观，但客服人员和其他低技能工人可能会面临与收银员类似的未来。他们的重复性任务容易受到自动化的影响。与以往的自动化不同，以往的自动化取代了诸如流水线工作和记账这样的常规工作，而人工智能可能会扩展到非常规和创造性工作。它可以通过潜移默化的学习，识别模式，并在没有明确指导的情况下进行预测；或许，随着时间的推移，它将能够编写有趣的脚本和设计有用的产品。目前看来，在高薪行业中，初级员工是最容易受到自动化影响的。",
+    "劳动力市场一直是由旧职业的消亡和新职业的诞生所定义的。麻省理工学院的戴维·奥特估算，2018 年美国约有 60% 的工作岗位在 1940 年尚未出现。“飞机设计师”这一职业在 20 世纪 50 年代被纳入普查；“会议策划师”则在 20 世纪 90 年代应运而生。然而，当人工智能催生的新岗位涌现时，谁将填补这些职位呢？历史经验表明，技术变革往往青睐技能娴熟者。工业革命时期，熟练掌握新机器的工程师工资飙升，而从事常规劳动的工人则逐渐失去竞争力。计算机时代，软件工程师脱颖而出，而打字员这一职业则逐渐被淘汰。人工智能似乎准备走类似的道路，使那些具备判断力、敏捷性和专业知识，能够驾驭复杂且信息密集的环境的人受益。此外，当下的人工智能工具仅是开端。随着技术日益精进，具备独立行动能力的半自主智能体或许会彻底改变工作场所的面貌。这或许会让每个工作者都成为某种意义上的 CEO，正如英伟达首席执行官所预见的那样。但绝不会出现均衡局面：最有才华的人仍将是最出色的 CEO。"
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n\n\n_________: to compete strongly with somebody in order to obtain or achieve something\n_________: a person who has the desire and the ability to be very successful in their job or their\nstudies\n\n\n2. 一词多义\n\n\nWhich of the following underlined words is closest in meaning to the one in the sentence \"More\nrecent findings have cast doubt on this vision, however.\"? ____\n\n\nA. He refused to cast a vote for either candidate.\nB. The priceless treasures had been cast into the Nile.\nC. The press were quick to cast her in the role of the 'other woman'.\nD. 'You know that I'm not one to cast aspersions,' he said.\n\n\n3. 根据给定中文回译英文\n\n\n人工智能似乎准备走类似的道路，使那些具备判断力、敏捷性和专业知识，能够驾驭复杂且信息\n密集的环境的人受益。\n_____________________________________________________________________________________\n_________________________________________________________________",
+  "answers": "1. vie; high-flyer\n2. D\n3. AI appears poised to follow a similar path, benefiting those with the judgment, agility and exper-\ntise to navigate complex, information-rich environments.",
+  "vocabulary": [
+    {
+      "term": "equalizer",
+      "text": "equalizer /ˈiːkwəlaɪzə(r)/ n. 使（事物或人）平等的因素，\n平衡器\n○ something that makes things or people equal\n○ e.g. They see education as a great equalizer. 他们认为教\n育是促成平等的重要因素。",
+      "file": "02-33/card-4-0-0.webp"
+    },
+    {
+      "term": "divide (divides)",
+      "text": "divide (divides) /dɪˈvaɪd/ n. 不同；差异；分歧\n○ a difference between two groups of people or two things\nthat separates them from each other\n○ e.g. He offered advice on bridging cultural divides. 他提出\n了弥合文化分歧的建议。",
+      "file": "02-33/card-4-0-1.webp"
+    },
+    {
+      "term": "summit",
+      "text": "summit /ˈsʌmɪt/ n.（政府间的）首脑会议；峰会\n○ an official meeting or series of meetings between the\nleaders of two or more governments at which they discuss\nimportant matters\n○ e.g. a summit in Moscow 在莫斯科举行的首脑会议",
+      "file": "02-33/card-4-0-2.webp"
+    },
+    {
+      "term": "vie (vied)",
+      "text": "vie (vied) /vaɪ/ v. 激烈竞争；争夺\n○ to compete strongly with somebody in order to obtain or\nachieve something\n○ e.g. Screaming fans vied to get closer to their idol. 尖声喊\n叫的崇拜者争先恐后地涌向他们的偶像。",
+      "file": "02-33/card-4-0-3.webp"
+    },
+    {
+      "term": "grandiose",
+      "text": "grandiose /ˈɡrændiəʊs/ adj. 华而不实的；浮夸的；不切实\n际的\n○ seeming very impressive but too large, complicated,\nexpensive, etc. to be practical or possible\n○ e.g. The grandiose scheme for a journey across the desert\ncame to nothing. 不切实际的穿越沙漠计划已成泡影。",
+      "file": "02-33/card-4-0-4.webp"
+    },
+    {
+      "term": "profound",
+      "text": "profound /prəˈfaʊnd/ adj. 巨大的；深切的；深远的\n○ very great; felt or experienced very strongly\n○ e.g. profound changes in the earth's climate 地球气候的巨\n大变化",
+      "file": "02-33/card-4-0-5.webp"
+    },
+    {
+      "term": "established",
+      "text": "established /ɪˈstæblɪʃt/ adj. 已确立的；已获确认的；确定\n的\n○ respected or given official status because it has existed or\nbeen used for a long time\n○ e.g. They are an established company with a good\nreputation. 他们是一家地位稳固、信誉良好的公司。\nschool of thought 学派\n○ a way of thinking that a number of people share\n○ e.g. There are two schools of thought about how this illness\nshould be treated. 关于如何治疗这种疾病，有两派不同的\n意见。\nlevel the playing field 创造人人机会均等的局面\n○ to create a situation where everyone has the same\nopportunities\n○ e.g. Retail trade groups praised the ruling, saying it levels\nthe playing field for local and online businesses. 零售贸易团\n体赞扬了这项裁定，称其为地方商家和线上商家创造了\n公平的竞争环境。",
+      "file": "02-33/card-4-0-6.webp"
+    },
+    {
+      "term": "democratize",
+      "text": "democratize /dɪˈmɒkrətaɪz/ v. 使民主化；使大众化\n○ to make (a country or organization) more democratic",
+      "file": "02-33/card-4-0-7.webp"
+    },
+    {
+      "term": "envision (envisioned)",
+      "text": "envision (envisioned) /ɪnˈvɪʒn/ v. 想象，展望（尤指美好的\n事）\n○ to imagine something that you think might happen in the\nfuture, especially something that you think will be good\n○ e.g. I envisioned a future of educational excellence. 我展\n望了一个有着优质教育的未来。",
+      "file": "02-33/card-4-1-0.webp"
+    },
+    {
+      "term": "high-flyer (high-flyers)",
+      "text": "high-flyer (high-flyers) /ˌhaɪ ˈflaɪə(r)/ n. 有抱负有能力的\n人；有能耐的人\n○ a person who has the desire and the ability to be very\nsuccessful in their job or their studies\n○ e.g. academic high-flyers 有学术抱负的人",
+      "file": "02-33/card-4-1-1.webp"
+    },
+    {
+      "term": "disparity (disparities)",
+      "text": "disparity (disparities) /dɪˈspærəti/ n.（尤指因不公正对待\n引起的）不同，不等，差异，悬殊\n○ a difference, especially one connected with unfair treatment\n○ e.g. The wide disparity between rich and poor was\nhighlighted. 特别强调了贫富差距悬殊的问题。",
+      "file": "02-33/card-4-1-2.webp"
+    },
+    {
+      "term": "novice",
+      "text": "novice /ˈnɒvɪs/ n. 新手；初学者\n○ a person who is new and has little experience in a skill, job\nor situation\n○ e.g. I'm a complete novice at skiing. 滑雪我完全是个新\n手。",
+      "file": "02-33/card-4-1-3.webp"
+    },
+    {
+      "term": "query (queries)",
+      "text": "query (queries) /ˈkwɪəri/ n. 疑问；询问\n○ a question, especially one asking for information or\nexpressing a doubt about something\n○ e.g. Our assistants will be happy to answer your queries.\n我们的助理很乐意回答诸位的问题。",
+      "file": "02-33/card-4-1-4.webp"
+    },
+    {
+      "term": "swamp (swamped)",
+      "text": "swamp (swamped) /swɒmp/ v. 使疲于应付；使应接不暇\n○ to cause (someone or something) to have to deal with\na very large amount of things or people at the same time -\nusually used as (be) swamped\n○ e.g. The agency has been swamped by requests for\nassistance. 大量援助申请使这个机构忙得不可开交。",
+      "file": "02-33/card-4-1-5.webp"
+    },
+    {
+      "term": "commoditize",
+      "text": "commoditize /kəˈmɒdətaɪz/ v. 商品化：将某物变成或将某\n物视为可以买卖的产品\n○ to turn something into or treat something as a product that\ncan be bought and sold\n○ e.g. Christmas has been grossly commoditized over the\nyears. 这些年来，圣诞节已经被大大商品化了。",
+      "file": "02-33/card-4-1-6.webp"
+    },
+    {
+      "term": "augmentation",
+      "text": "augmentation /ˌɔːɡmenˈteɪʃn/ n. 增加；提高；扩大\n○ the act or process of increasing the amount, value, size, etc.\nof something\n○ e.g. the augmentation of the money supply 货币供应量的\n增加",
+      "file": "02-33/card-4-1-7.webp"
+    },
+    {
+      "term": "stagnate",
+      "text": "stagnate /stæɡˈneɪt/ v. 停滞；不发展；不进步\n○ to stop developing or making progress\n○ e.g. Profits have stagnated. 利润原地踏步。\nakin to 相似的；类似的\n○ similar to something\n○ e.g. What he felt was more akin to pity than love. 他感受\n到的更像怜悯，而不是爱。",
+      "file": "02-33/card-5-0-0.webp"
+    },
+    {
+      "term": "susceptible",
+      "text": "susceptible /səˈseptəbl/ adj. 易受影响（或伤害等）；敏感；\n过敏\n○ very likely to be influenced, harmed or affected by\nsomething\n○ e.g. He's highly susceptible to flattery. 他爱听恭维话。",
+      "file": "02-33/card-5-0-1.webp"
+    },
+    {
+      "term": "assembly-line",
+      "text": "assembly-line /əˈsembli laɪn/ n. 生产线；装配线；流水线\n○ a line of workers and machines in a factory, along which a\nproduct passes, having parts made, put together or checked at\neach stage until the product is finished\n○ e.g. workers on the assembly-line 装配线上的工人",
+      "file": "02-33/card-5-0-2.webp"
+    },
+    {
+      "term": "book-keeping",
+      "text": "book-keeping /ˈbʊkˌkiːpɪŋ/ n. 记账，管账\n○ the job or activity of recording the financial accounts of an\norganization",
+      "file": "02-33/card-5-0-3.webp"
+    },
+    {
+      "term": "tacitly",
+      "text": "tacitly /ˈtæsɪtli/ adv. 心照不宣地；不言而喻地；默示地\n○ in a way that is suggested indirectly or understood, rather\nthan said in words\n○ e.g. The government has tacitly acknowledged its previous\nerrors. 政府已经默认了它以前的错误。",
+      "file": "02-33/card-5-0-4.webp"
+    },
+    {
+      "term": "explicit",
+      "text": "explicit /ɪkˈsplɪsɪt/ adj. 清楚明白的；易于理解的\n○ clear and easy to understand, so that you have no doubt\nwhat is meant\n○ e.g. He gave me very explicit directions on how to get\nthere. 他清楚地向我说明了去那儿的路线。",
+      "file": "02-33/card-5-0-5.webp"
+    },
+    {
+      "term": "upheaval (upheavals)",
+      "text": "upheaval (upheavals) /ʌpˈhiːvl/ n. 剧变；激变；动乱；动\n荡",
+      "file": "02-33/card-5-0-6.webp"
+    },
+    {
+      "term": "soar",
+      "text": "soar /sɔː(r)/ v. 急升；猛增\n○ If the value, amount or level of something soars, it rises\nvery quickly.\n○ e.g. soaring costs / prices / temperatures 猛增的成本；飞\n涨的物价；骤升的温度",
+      "file": "02-33/card-5-1-0.webp"
+    },
+    {
+      "term": "render (rendered)",
+      "text": "render (rendered) /ˈrendə(r)/ v. 使成为；使变得；使处于\n某状态\n○ to cause somebody / something to be in a particular state\nor condition\n○ e.g. to render something harmless / useless / ineffective 使\n某事物无害／无用／无效",
+      "file": "02-33/card-5-1-1.webp"
+    },
+    {
+      "term": "obsolete",
+      "text": "obsolete /ˈɒbsəliːt/ adj. 淘汰的；废弃的；过时的\n○ no longer used because something new has been invented\n○ e.g. obsolete technology 过时技术",
+      "file": "02-33/card-5-1-2.webp"
+    },
+    {
+      "term": "agility",
+      "text": "agility /əˈdʒɪləti/ n.（思维）机敏，机灵\n○ the ability to think quickly and in an intelligent way\n○ e.g. mental / intellectual / verbal agility 思维 / 智力 / 言语\n敏捷",
+      "file": "02-33/card-5-1-3.webp"
+    },
+    {
+      "term": "semi-autonomous",
+      "text": "semi-autonomous /ˌsemɪɔːˈtɒnəməs/ adj. 半独立的；半自\n主的\n○ acting independently to some degree\n○ e.g. semi-autonomous working groups 半独立工作组\nof sorts（表示某事物不够好）勉强算的，凑合的\n○ used when you are saying that something is not a good\nexample of a particular type of thing\n○ e.g. He offered us an apology of sorts. 他给我们勉强道了\n个歉。",
+      "file": "02-33/card-5-1-4.webp"
+    }
+  ],
+  "paragraphTranslations": [
+    "乐观主义者期望这项技术能够成为伟大的平衡器。然而，它似乎更有可能拉大社会差距。",
+    "2 月 10 日和 11 日，在巴黎举办的一场峰会上，科技大佬们争相发布关于人工智能的宏大言论。“人工智能将会是我们一生中最为深刻的变革。”Alphabet 公司的掌门人桑达尔・皮查伊如是说。Anthropic 公司的首席执行官达里奥·阿莫迪则表示，人工智能将引发“人类历史上对全球劳动力市场最巨大的改变”。而 OpenAI 的萨姆·奥尔特曼在一篇博客文章中写道：“或许十年之后，地球上的每个人都能完成比当今最具影响力的人还要多的成就。”奥尔特曼的这一预测，触及了一种已确立的思想流派。回溯到2020 年初，当大语言模型刚刚崭露头角时，经济学家和企业高管们满心期许，认为这些模型以及其他人工智能工具能够拉平竞争的起跑线，尤其是让低技能工人获益最多。那些能够胜任诸如蛋白质折叠、诗歌创作这类任务的软件，无疑会机遇变得人皆可及。作为芯片设计公司英伟达的首席执行官，黄仁勋则勾勒出一幅未来图景：届时，“工人们都将摇身一变，成为人工智能代理的首席执行官”。",
+    "然而，最近的研究结果对这一愿景提出了质疑。它们表明，未来可能是高飞者继续高飞，而其余人则被甩在后面。在诸如研究和管理等复杂任务领域，新证据显示，高绩效者最有可能与人工智能携手合作。评估模型输出结果需要专业知识和良好的判断力。与以往的技术变革一样，人工智能可能会扩大劳动力市场的差距，而非缩小差距。关于人工智能作为平衡器的观点，曾有研究给予支持，这些研究显示，该技术对经验较少的工人的产出提升最为显著。例如，2023 年的一项研究发现，生成式人工智能工具使新手客服人员的生产力提高了 34%，帮助他们更快、更有效地解决客户问题。相比之下，经验丰富的员工几乎未从中受益，因为人工智能只是强化了他们已采用的工作方法。这表明，该技术可以通过将优秀员工的最佳实践传递给能力较弱的员工，从而缩小差距。",
+    "问题在于，这一影响却被另一种作用所抵消。工作实际上可以看作是一系列任务的组合，而技术可能会使这些任务商品化或提供帮助。对于空中交通管制员而言，技术起到了增强作用：它负责处理飞行数据，而将决策权留给了人类，从而确保了高工资水平。相比之下，自助结账系统则简化了收银员的工作，自动完成了诸如找零这样的任务。这降低了对技能的要求，导致工资停滞不前。因此，尽管最初充满乐观，但客服人员和其他低技能工人可能会面临与收银员类似的未来。他们的重复性任务容易受到自动化的影响。与以往的自动化不同，以往的自动化取代了诸如流水线工作和记账这样的常规工作，而人工智能可能会扩展到非常规和创造性工作。它可以通过潜移默化的学习，识别模式，并在没有明确指导的情况下进行预测；或许，随着时间的推移，它将能够编写有趣的脚本和设计有用的产品。目前看来，在高薪行业中，初级员工是最容易受到自动化影响的。",
+    "劳动力市场一直是由旧职业的消亡和新职业的诞生所定义的。麻省理工学院的戴维·奥特估算，2018 年美国约有 60% 的工作岗位在 1940 年尚未出现。“飞机设计师”这一职业在 20 世纪 50 年代被纳入普查；“会议策划师”则在 20 世纪 90 年代应运而生。然而，当人工智能催生的新岗位涌现时，谁将填补这些职位呢？历史经验表明，技术变革往往青睐技能娴熟者。工业革命时期，熟练掌握新机器的工程师工资飙升，而从事常规劳动的工人则逐渐失去竞争力。计算机时代，软件工程师脱颖而出，而打字员这一职业则逐渐被淘汰。人工智能似乎准备走类似的道路，使那些具备判断力、敏捷性和专业知识，能够驾驭复杂且信息密集的环境的人受益。此外，当下的人工智能工具仅是开端。随着技术日益精进，具备独立行动能力的半自主智能体或许会彻底改变工作场所的面貌。这或许会让每个工作者都成为某种意义上的 CEO，正如英伟达首席执行官所预见的那样。但绝不会出现均衡局面：最有才华的人仍将是最出色的 CEO。"
+  ],
+  "exerciseFocus": {
+    "stem": "cast",
+    "options": [
+      "cast",
+      "cast",
+      "cast",
+      "cast"
+    ]
+  }
+}

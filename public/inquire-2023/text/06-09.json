@@ -1,0 +1,154 @@
+{
+  "title": "I wore the Apple Vision Pro. It's the best headset demo ever.",
+  "byline": "By Nilay Patel, The Verge, Published June 6, 2023",
+  "body": [
+    "Apple's new don't-call-it-a-VR-headset is the best riff on some very familiar ideas, but still searching for a purpose.",
+    "I just walked out of a long demo session with Apple's new $3,499 Vision Pro headset, which the company announced at WWDC 2023 as \"the world's most advanced consumer electronics device\". It's...a really really nice VR headset with impressive displays and video passthrough. And I mean incredibly impressive displays and video passthrough: I was happily using my phone to take notes while wearing the Vision Pro, something no other headset can realistically allow.",
+    "That said, while Apple would obviously prefer that people think of the Vision Pro as a \"powerful spatial computer\" or an augmented reality device, there's really no getting around the essential VR headset nature of the thing, down to the adjustable headstraps which definitely messed up my hair. It looks, feels, and behaves like a VR headset. If you've used a Meta Quest, just imagine the best possible Meta Quest running something very much like iPadOS, and you'll get it.",
+    "Apple held Vision Pro demos in a large white cube-shaped building it built for WWDC called the Fieldhouse. Upon entry, I was handed an iPhone for a quick setup process: a turn-your-face-in-a-circle scan (very much like the Face ID setup that determined what size face mask to use), and then another side-to-side face scan that looked at my ears to calibrate spatial audio. After that, Apple had me visit a \"vision specialist\" who asked if I wore glasses—I was wearing my contacts, but glasses-wearers had a quick prescription check so Apple could fit the Vision Pros with the appropriate lenses. (The lenses are made by Zeiss; Apple needed a partner that can legally sell prescription lenses. They snap in magnetically and will be sold separately at launch.)",
+    "The headset itself weighs a little less than a pound—it's connected by a braided white power cable to a silver battery pack that offers about two hours of use. The cable detaches from the headset with a mechanical latch, but it's permanently connected to the battery pack. If you want to plug into the wall you plug a USB-C adapter into the battery pack.",
+    "The design language is all brushed aluminum, shiny glass, and soft fabrics; the vibe is closer to iPhone 6 than iPhone 14. That glass on the front is an obviously complex piece of optical engineering: it is perfectly curved but still serves as an appropriate lens for the cameras and the OLED screen that shows your eyes when you're looking at people. (This feature is called EyeSight; I didn't get to try it in any way.)",
+    "Around the headset itself you'll count 12 cameras, a LIDAR sensor, and a TrueDepth camera, as well as IR flood illuminators to make sure the cameras can see your hands in dark environments for control purposes. The whole thing runs on a combination of Apple's M2 and new R1 processors, which unsurprisingly generate a fair amount of heat. The Vision Pro vents that heat by pulling air up through the bottom of the device, and venting it out the top.",
+    "When you put on the headset, there's a quick automatic eye adjustment that's much quicker and more seamless than on something like the Quest Pro—there are no manual dials or sliders for eye settings at all. Apple wouldn't say anything specific about its field of view this long before launch, but I definitely saw black in my peripheral vision. The Vision Pro is not as totally immersive as the marketing videos would have you believe.",
+    "The display itself is absolutely bonkers: a 4K display for each eye, with pixels just 23 microns in size. In the short time I tried it, it was totally workable for reading text in Safari (I loaded The Verge, of course), looking at photos, and watching movies. It is easily the highest-resolution VR display I have ever seen. There was some green and purple fringing around the edges of the lenses, but I can't say for certain if that was down to the quick fitment or early demo nature of the device or something else entirely. We'll have to see when it actually ships.",
+    "The video passthrough was similarly impressive. It appeared with zero latency and was sharp, crisp, and clear. I happily talked to others, walked around the room, and even took notes on my phone while wearing the headset—something I would never be able to do with something like the Meta Quest Pro. That said, it's still video passthrough. I could see pretty intense compression at times, and loss of detail when people's faces moved into shadows. I could see the IR light on the front of my iPhone futilely blink as it attempted to unlock with FaceID to no avail. And the display was dimmer than the room itself, so when I took the headset off my eyes had to adjust to how much brighter the room was in reality.",
+    "Apple has clearly solved a bunch of big hardware interaction problems with VR headsets, mostly by out-engineering and out-spending everyone else that's tried. But it has emphatically not really answered the question of what these things are really for yet: the main interface is very much a grid of icons, and most of the demos were basically projections of giant screens with very familiar apps on them. Safari. Photos. Movies. The Freeform collaboration app. FaceTime video calls. There was one demo with 3D dinosaurs where a butterfly landed on my outstretched hand, but that was as much \"augmented reality\" as I really experienced. (Yes, mapping the room and projecting the displays is very complex AR work, but there wasn't so much as a measuring-things app after years of ARKit demos at WWDC. It was odd.)"
+  ],
+  "paragraphTranslations": [
+    "苹果公司新推出的“不要称之为VR头戴设备”产品，对一些非常熟悉的创意进行了创新演绎，但依然在寻找其存在的意义。",
+    "我刚刚结束了一段关于苹果新款售价3,499美元的Vision Pro头显的长时间演示。在2023年WWDC上，该公司将其称为“世界上最先进的消费电子产品”。它……是一台非常出色的VR头显，拥有令人印象深刻的显示屏和视频传输功能。我是说，这些显示屏和视频传输功能非常出色：在佩戴Vision Pro时，我开心地用手机记笔记，这是其他头显无法真正实现的。",
+    "不过，虽然苹果显然希望人们将 Vision Pro 视为“强大的空间计算机”或增强现实设备，但其本质仍属于虚拟现实头显，可调节的头带也确实让我的头发变得凌乱。它看起来、感觉起来以及操作方式都像一个虚拟现实头显。如果你使用过 Meta Quest，只需想象一个运行着类似 iPadOS 系统的、最棒的 Meta Quest，你就能理解这种感觉。",
+    "苹果在为WWDC建造的大型白色立方体建筑“Fieldhouse”中举办了Vision Pro的演示活动。进入后，我收到了一部iPhone，以便快速完成设置流程：首先需要进行一个“将脸转成圆形”的扫描操作（与Face ID的设置类似，用于确定应使用多大尺寸的面具），然后还需要进行一个横向面部扫描，该扫描会检查我的耳朵以校准空间音频。之后，苹果让我去见一位“视觉专家”，他询问我是否戴眼镜——其实我戴着隐形眼镜，但戴眼镜的人可以快速进行处方检查，这样苹果就能为Vision Pro用户配合适眼镜。这些眼镜由Zeiss生产；苹果需要一个能够合法销售处方眼镜的合作伙伴。这些眼镜可以通过磁铁固定，将在产品发布时单独销售。",
+    "这款耳机本身的重量不到一磅——它通过一根白色的编织电源线与银色电池包连接，续航时间约为两小时。该线材通过机械锁扣与耳机分离，但会永久连接到电池包上。如果您想连接电源，只需将 USB-C 转接头插入电池包即可。",
+    "设计语言完全采用拉丝铝、闪亮玻璃和柔软面料；整体风格更贴近iPhone 6，而非iPhone 14。前端的玻璃是一项明显复杂的光学工程成果：它形状完美弯曲，同时又能作为相机和OLED屏幕的合适镜头，在您注视他人时为眼睛提供视觉体验。（这一功能被称为EyeSight；我并未有机会亲自尝试。）",
+    "在头戴设备本身上，你可以数到12个摄像头、一个激光雷达传感器以及一个TrueDepth摄像头，还有红外光照明器，以确保这些摄像头能在黑暗环境中看到你的手，从而用于控制操作。整个设备由苹果的M2和新版的R1处理器组合驱动，这自然会产生大量热量。Vision Pro的通风口通过从设备底部吸入空气，再从顶部排出，来散热。",
+    "当你戴上头显时，会有一个快速自动的眼动调整功能，这比 Quest Pro 等产品上的功能要快且更流畅——根本没有用于眼动设置的手动旋钮或滑块。苹果在产品发布前很久就未透露过其视野范围的具体信息，但我的周边视觉中确实看到了黑色。Vision Pro 的沉浸感并没有营销视频所展示的那么强。",
+    "这个显示设备本身简直太疯狂了：每只眼睛都有一个4K显示器，像素大小仅为23微米。在我试用的短暂时间里，它非常适合在Safari中阅读文本、查看照片以及观看电影。这绝对是我见过的最高分辨率的VR显示设备。镜片边缘有一些绿色和紫色的边缘效应，但我无法确定这是由于安装不当、演示阶段的性质还是其他原因造成的。我们得等正式上市后才能知道。",
+    "视频传输效果同样令人印象深刻。它毫无延迟，画面清晰、锐利且流畅。我可以愉快地与他人交谈，在房间里走动，甚至戴着耳机在手机上记笔记——这是使用 Meta Quest Pro 时永远无法实现的。不过，它仍然是视频传输。有时可以看到非常强的压缩效果，当人们的面部进入阴影时，细节也会丢失。我能看到 iPhone 前端的红外光在试图通过 FaceID 解锁时徒劳地闪烁着。而且屏幕亮度比房间本身要暗，所以当我摘下耳机后，必须调整眼睛对房间实际亮度的感知。",
+    "苹果显然解决了VR头显在硬件交互方面的一系列难题，主要是通过技术上的超越和更高的投入，超越了所有尝试过的对手。但显然，它尚未真正回答这些设备究竟用于什么的问题：主要界面仍是一个图标网格，大多数演示内容本质上都是大型屏幕的投影，上面显示着一些非常熟悉的应用：Safari、Photos、Movies、Freeform协作应用、FaceTime视频通话。有一个演示中出现了3D恐龙，一只蝴蝶落在了我伸出的手上，但那其实更像是“增强现实”的效果。（没错，对房间进行映射和显示内容的投影属于非常复杂的增强现实工作，但在多年来的WWDC上ARKit演示之后，并没有出现像测量物品这样的应用。这很奇怪。）"
+  ],
+  "vocabulary": [
+    {
+      "term": "demo",
+      "text": "demo /ˈdeməʊ/ n.（产品的）样品\n○ (informal) a version of an app or computer program that\nyou can try out before you buy the full program\n○ e.g. The full version costs £22.99, but there is a demo to\ntry before you buy. 完整版售价 22.99 英镑，但在购买前可\n以先试用一下。",
+      "meaning": "产品的）样品"
+    },
+    {
+      "term": "riff",
+      "text": "riff /rɪf/ n.（爵士乐和摇滚乐中的）重复乐段；一段讲话\n○ a short repeated pattern of notes in popular music or jazz\n○ (riff on sth.) a monologue on a particular subject, especially\na funny one that you make up as you are speaking\n○ e.g. He launched into an extended riff on the pitfalls of\ncontemporary romance. 他长篇大论地讲起了当代浪漫主义\n的种种陷阱。",
+      "meaning": "爵士乐和摇滚乐中的）重复乐段；一段讲话"
+    },
+    {
+      "term": "spatial",
+      "text": "spatial /ˈspeɪʃl/ adj. 空间的，与空间有关的\n○ (formal or specialist) ​relating to space and the position,\nsize, shape, etc. of things in it\n○ e.g. the development of a child's spatial awareness 儿童空\n间意识的发展",
+      "meaning": "空间的，与空间有关的"
+    },
+    {
+      "term": "calibrate",
+      "text": "calibrate /ˈkælɪbreɪt/ v. 标准，标定（测量仪器等）\n○ (specialist) to mark units of measurement on an instrument\nsuch as a thermometer so that it can be used for measuring\nsth. accurately",
+      "meaning": "标准，标定（测量仪器等）"
+    },
+    {
+      "term": "contact (contacts)",
+      "text": "contact (contacts) /ˈkɒntækt/ n. 隐形眼镜（复数形式）\n○ (informal) contact lens",
+      "meaning": "隐形眼镜（复数形式）"
+    },
+    {
+      "term": "snap",
+      "text": "snap /snæp/ v.（啪的一声）扣上，打开\n○ to move, or to move sth., into a particular position quickly,\nespecially with a sudden sharp noise\n○ e.g. The plastic pieces snap together to make a replica of a\ndinosaur. 塑料拼块吧嗒一声合在一起，成了一个恐龙模\n型。",
+      "meaning": "啪的一声）扣上，打开"
+    },
+    {
+      "term": "braid (braided)",
+      "text": "braid (braided) /breɪd/ v. 把 …… 编成绳子\n（或穗带）\n，\n把\n（头\n发）编成辫子\n○ to twist three or more long pieces of hair, rope, etc.\ntogether to make one long piece\n○ e.g. She'd braided her hair. 她把头发编成了辫子。",
+      "meaning": "把 …… 编成绳子 （或穗带） ， 把 （头 发）编成辫子"
+    },
+    {
+      "term": "detach (detaches)",
+      "text": "detach (detaches) /dɪˈtætʃ/ v. 拆卸，分离，脱离\n○ to remove sth. from sth. larger; to become separated from\nsth.\n○ e.g. The skis should detach from the boot if you fall. 要是\n你跌倒了，滑雪板就该脱离靴子。",
+      "meaning": "拆卸，分离，脱离"
+    },
+    {
+      "term": "latch",
+      "text": "latch /lætʃ/ n. 门闩，窗闩；碰锁，碰簧锁\n○ a small metal bar that is used to fasten a door or a gate.\nYou raise it to open the door and drop it to fasten it.\n○ e.g. He lifted the latch and opened the door. 他拉起门闩开\n了门。\n○ a type of lock on a door that needs a key to open it from\nthe outside\n○ e.g. She listened for his key in the latch. 她留神听着他把\n钥匙插入门锁。",
+      "meaning": "门闩，窗闩；碰锁，碰簧锁"
+    },
+    {
+      "term": "illuminator (illuminators)",
+      "text": "illuminator (illuminators) /ɪˈljuːmɪneɪtə(r)/ n. 照明器，照\n明装置\n○ a device for illuminating, as a light source with a lens or\nmirror for concentrating light",
+      "meaning": "照明器，照 明装置"
+    },
+    {
+      "term": "vent (vents)",
+      "text": "vent (vents) /vent/ v. 表达，发泄（强烈感情）；排放（烟、\n煤气等）\n○ (formal) to express feelings, especially anger, strongly\n○ e.g. He vented his anger on the referee. 他把气撒在裁判\n身上。\n○ to serve as a vent for\n○ e.g. chimneys vent smoke 烟囱排烟",
+      "meaning": "表达，发泄（强烈感情）；排放（烟、 煤气等）"
+    },
+    {
+      "term": "seamless",
+      "text": "seamless /ˈsiːmləs/ adj. 无缝的，不停顿的\n○ with no spaces or breaks between one part and the next\n○ e.g. a seamless flow of talk 连贯流畅的谈话",
+      "meaning": "无缝的，不停顿的"
+    },
+    {
+      "term": "manual",
+      "text": "manual /ˈmænjuəl/ adj. 手工的，体力的\n○ (of work, etc.) involving using the hands or physical\nstrength\n○ e.g. manual labour/skills 体力劳动 / 手工技巧",
+      "meaning": "手工的，体力的"
+    },
+    {
+      "term": "peripheral",
+      "text": "peripheral /pəˈrɪfərəl/ adj. 外围的，周边的\n○ (specialist) connected with the outer edge of a particular\narea\n○ e.g. peripheral vision 周边视野，外围视野",
+      "meaning": "外围的，周边的"
+    },
+    {
+      "term": "bonkers",
+      "text": "bonkers /ˈbɒŋkəz/ adj.（非正式）疯狂的，精神不正常的\n○ (informal) ​completely crazy and silly\n○ e.g. I'll go bonkers if I have to wait any longer. 如果再等\n下去，我非发疯不可。",
+      "meaning": "非正式）疯狂的，精神不正常的"
+    },
+    {
+      "term": "pixel (pixels)",
+      "text": "pixel (pixels) /ˈpɪksl/ n. 像素\n○ (computing) ​any of the small individual areas on a\ncomputer screen, which together form the whole image",
+      "meaning": "像素"
+    },
+    {
+      "term": "resolution (highest-resolution)",
+      "text": "resolution (highest-resolution) /ˌrezəˈluːʃn/ n.（电视、照\n相机、显微镜等的）清晰度，分辨率\n○ the power of a computer screen, printer, etc. to give a clear\nimage, depending on the size of the dots that make up the\nimage\n○ e.g. The graphics look fine, even at low resolution. 图像看\n起来很好，即使在低分辨率下也是如此。",
+      "meaning": "电视、照 相机、显微镜等的）清晰度，分辨率"
+    },
+    {
+      "term": "latency",
+      "text": "latency /ˈleɪtənsi/ n. 延迟\n○ (computing) the delay before data begins to move after it\nhas been sent an instruction to do so\n○ e.g. You might lose a customer if there is latency when\nthey open an email. 如果客户打开电子邮件时有延迟，你\n可能会失去他们。",
+      "meaning": "延迟"
+    },
+    {
+      "term": "futilely",
+      "text": "futilely /ˈfjuːtaɪli/ adv. 徒然地\n○ in a way that has no purpose because there is no chance of\nsuccess\n○【SYN】pointlessly",
+      "meaning": "徒然地"
+    },
+    {
+      "term": "dim (dimmer)",
+      "text": "dim (dimmer) /dɪm/ adj. 暗淡的，昏暗的\n○ not bright\n○ e.g. This light is too dim to read by. 这灯光太暗，看不清\n楚。\n○ in a very clear way that involves speaking with force\n○ e.g. She is emphatically opposed to the proposals. 她坚决\n反对这些建议。\n○ definitely and by a large amount\n○ e.g. The proposal was emphatically defeated. 这个建议已\n被断然否决。",
+      "meaning": "暗淡的，昏暗的"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词（或词组）\n______:  a version of an app or computer program that you can try out before you buy the full program\n______:  with no spaces or breaks between one part and the next\n\n2. 一词多义\nWhich of the following underlined word is closest in meaning to the one in the sentence \"After that, Apple\nhad me visit a \"vision specialist\" who asked if I wore glasses—I was wearing my contacts, but glasses-\nwearers had a quick prescription check so Apple could fit the Vision Pros with the appropriate lenses.\"?\n____\nA. The switches close the contacts and complete the circuit.\nB. We've been unable to establish radio contact with the pilot.\nC. I have seen many Chinese girls wear colored contact lenses.\nD. He'd prefer a job where he doesn't have to be in direct contact with the public.\n\n3. 翻译：根据给定中文回译英文\n我刚刚带着苹果售价 3,499 美元的新款 Vision Pro 结束了一场漫长的演示会，该公司在 2023 年全\n球开发者大会（WWDC）上宣布这款电子产品为 “ 世界上最先进的消费类电子设备 ”。\n_____________________________________________________________________________________\n_________________________________________________________________________________",
+  "answers": "1.demo; seamless\n2.C\n3. I just walked out of a long demo session with Apple's new $3,499 Vision Pro headset, which the\ncompany announced at WWDC 2023 as \"the world's most advanced consumer electronics device\".\n。",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "contacts",
+    "options": [
+      "contacts",
+      "contact",
+      "contact",
+      "contact"
+    ]
+  },
+  "optionMeanings": [
+    "接触点",
+    "接触",
+    "隐形眼镜",
+    "接触"
+  ]
+}

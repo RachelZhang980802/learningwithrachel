@@ -1,0 +1,145 @@
+{
+  "title": "The Brilliance and Weirdness of ChatGPT",
+  "byline": "By Kevin Roose, The New York Times, Published December 5, 2022",
+  "body": [
+    "A new chatbot from OpenAI is inspiring awe, fear, stunts and attempts to circumvent its guardrails.",
+    "Like most nerds who read science fiction, I've spent a lot of time wondering how society will greet true artificial intelligence, if and when it arrives. Will we panic? Start sucking up to our new robot overlords? Ignore it and go about our daily lives? So it's been fascinating to watch the Twittersphere try to make sense of ChatGPT, a new cutting-edge A.I. chatbot that was opened for testing last week. ChatGPT is, quite simply, the best artificial intelligence chatbot ever released to the general public. It was built by OpenAI, a San Francisco A.I. company.",
+    "ChatGPT — which stands for \"generative pre-trained transformer\" — landed with a splash. In five days, more than a million people signed up to test it. Hundreds of screenshots of ChatGPT conversations went viral on Twitter, and many of its early fans speak of it in astonished, grandiose terms, as if it were some mix of software and sorcery.",
+    "For most of the past decade, A.I. chatbots have been terrible — impressive only if you cherry-pick the bot's best responses and throw out the rest. In recent years, a few A.I. tools have gotten good at doing narrow and well-defined tasks, like writing marketing copy, but they still tend to flail when taken outside their comfort zones. But ChatGPT feels different. Smarter. Weirder. More flexible. It can write jokes (some of which are actually funny), working computer code and college-level essays. It can also guess at medical diagnoses, create text-based Harry Potter games and explain scientific concepts at multiple levels of difficulty.",
+    "The technology that powers ChatGPT isn't, strictly speaking, new. It's based on what the company calls \"GPT-3.5,\" an upgraded version of GPT-3, the A.I. text generator that sparked a flurry of excitement when it came out in 2020. But while the existence of a highly capable linguistic superbrain might be old news to A.I. researchers, it's the first time such a powerful tool has been made available to the general public through a free, easy-to-use web interface. Many of the ChatGPT exchanges that have gone viral so far have been zany, edge-case stunts. One Twitter user prompted it to \"write a biblical verse in the style of the King James Bible explaining how to remove a peanut butter sandwich from a VCR.\"",
+    "But users have also been finding more serious applications. For example, ChatGPT appears to be good at helping programmers spot and fix errors in their code. It also appears to be ominously good at answering the types of open-ended analytical questions that frequently appear on school assignments. (Many educators have predicted that ChatGPT, and tools like it, will spell the end of homework and take-home exams.) Most A.I. chatbots are \"stateless\" — meaning that they treat every new request as a blank slate, and aren't programmed to remember or learn from previous conversations. But ChatGPT can remember what a user has told it before, in ways that could make it possible to create personalized therapy bots, for example.",
+    "Unlike Google, ChatGPT doesn't crawl the web for information on current events, and its knowledge is restricted to things it learned before 2021, making some of its answers feel stale. Since its training data includes billions of examples of human opinion, representing every conceivable view, it's also, in some sense, a moderate by design. Without specific prompting, for example, it's hard to coax a strong opinion out of ChatGPT about charged political debates; usually, you'll get an evenhanded summary of what each side believes.",
+    "There are also plenty of things ChatGPT won't do, as a matter of principle. OpenAI has programmed the bot to refuse \"inappropriate requests\" — a nebulous category that appears to include no-nos like generating instructions for illegal activities. But users have found ways around many of these guardrails, including rephrasing a request for illicit instructions as a hypothetical thought experiment, asking it to write a scene from a play or instructing the bot to disable its own safety features.",
+    "The potential societal implications of ChatGPT are too big to fit into one column. Maybe this is, as some commenters have posited, the beginning of the end of all white-collar knowledge work, and a precursor to mass unemployment. Maybe it's just a nifty tool that will be mostly used by students, Twitter jokesters and customer service departments until it's usurped by something bigger and better."
+  ],
+  "paragraphTranslations": [
+    "OpenAI推出的新聊天机器人，激起了惊叹、恐惧、各种花式尝试，以及规避其防护限制的努力。",
+    "像大多数读科幻小说的书呆子一样，我花了很多时间思考，如果真正的人工智能到来，社会将如何迎接它。我们会恐慌吗？会开始讨好我们的新机器人霸主吗？还是会无视它，并继续我们的日常生活呢？因此，特别有意思的一件事情，就是在推特空间上看网友们试图去了解 ChatGPT 这个新型的尖端 AI 聊天机器人。这款聊天机器人是上周开放测试的。简单地说，ChatGPT 是迄今为止向公众发布的最好的人工智能聊天机器人。它由旧金山人工智能公司 OpenAI 所打造。",
+    "ChatGPT（代表“生成型预训练变换模型”）轰动一时。在五天内，超过一百万人注册测试。千百张与 ChatGPT 对话的屏幕截图在 Twitter 上疯传，它的许多早期粉丝用令人惊讶、夸张的术语谈论它，就好像它是软件和魔法的结合体。",
+    "在过去十年的大部分时间里，AI 聊天机器人一直都表现不佳——只有当你刻意挑选那些最佳回答，并把其余的都排除掉，AI 才会有上佳表现。近年来，一些 AI 工具已经擅长于完成那些特定的且定义明确的任务，比如撰写营销文案。可一旦离开它们的舒适区，它们仍然容易失控。但是 ChatGPT 感觉不一样。它更聪明。更新奇。也更加灵活。它可以写笑话（其中一些真的很有趣），编写计算机代码和大学水平的论文。它还可以做出猜测性的医疗诊断，创建基于文本的哈利·波特游戏，并解释不同难度的科学概念。",
+    "严格来说，支持 ChatGPT 的技术并不新鲜。它基于 OpenAI 公司推出的“GPT-3.5”，即 GPT-3 的升级版。GPT-3 作为 AI 文本生成器，在 2020 年问世时就引起了一阵轰动。然而，尽管对于人工智能研究人员来说，这种拥有超强语言能力的超级大脑可能已经不再新奇，但这是第一次通过免费的、易于使用的网络界面，向公众开放如此强大的工具。到目前为止，许多在网络暴红的互动对话，都很滑稽搞笑，不乏极端的噱头。一位 Twitter 用户还让它“以钦定版圣经（英王詹姆士王译本）的风格，写一节圣经经文，解释如何从录像机中取出花生酱三明治。”",
+    "但用户也一直在寻找更严肃的应用。例如，ChatGPT 似乎擅长帮助程序员发现并修复代码中的错误。它似乎也非常擅长回答学校作业中经常出现的开放式分析问题。 （许多教育工作者预测，ChatGPT 和类似的工具将宣告家庭作业和开卷考试的末日。）大多数 AI 聊天机器人是“无状态的”——这意味着它们将每个新请求都视为一张白纸，并且不会被编程为记住或从以前的对话中学习。但是 ChatGPT 可以记住用户之前告诉它的内容，这使得创建个性化的治疗机器人成为可能。",
+    "与 Google 不同，ChatGPT 不会在网络上抓取有关时事的信息，而且它的知识仅限于它在 2021 年之前学到的东西，这使得它的一些答案显得十分陈旧。由于它的训练数据包括数十亿条人类观点，代表了所有可以想象到的观点，所以从某种意义上说，它也是一个刻意设计的温和派。例如，如果没有具体的提示，就很难从 ChatGPT 中诱导出关于激烈政治辩论的强烈意见；通常，你只会得到一个不偏不倚的总结，涵盖了两方都相信的观点。",
+    "从原则上讲，ChatGPT 也有很多事情是不会去做的。OpenAI 已将机器人编程为拒绝“不适当的请求”——这是一个模糊的类别，譬如禁止为非法活动提供指导。但用户已经找到了绕过障碍的方法，包括将非法指令请求重新表述为一个假设性的思想实验，要求它编写戏剧中的一个场景，或者指示机器人禁用自己的安全功能。",
+    "ChatGPT 的潜在社会影响太大，无法用一期专栏来概括。也许，正如一些评论者所指出的那样，这是白领知识工作终结的开始，也是大规模失业的前兆。也许它只是一个绝妙新奇的工具，主要供学生、Twitter 上喜欢逗乐的人和客服部门使用，直到它被更大更好的东西所取代。"
+  ],
+  "vocabulary": [
+    {
+      "term": "circumvent",
+      "text": "circumvent /ˌsɜːkəmˈvent/ v. 设法回避，规避\n○ to find a way of avoiding a difficulty or a rule\n○ e.g. They found a way of circumventing the law. 他们找到\n了规避法律的途径。",
+      "meaning": "设法回避，规避"
+    },
+    {
+      "term": "guardrail (guardrails)",
+      "text": "guardrail (guardrails) /ˈɡɑːdreɪl/ n. 护栏\n○ A guardrail is a railing that is placed along the edge of\nsomething such as a staircase, path, or boat, so that people\ncan hold onto it or so that they do not fall over the edge.",
+      "meaning": "护栏"
+    },
+    {
+      "term": "suck up to (sucking up to)",
+      "text": "suck up to (sucking up to) 奉承，巴结\n○ to try to please sb. in authority by praising them too much,\nhelping them, etc., in order to gain some advantage for\nyourself\n○ e.g. He's always sucking up to the boss. 他老是拍老板的\n马屁。",
+      "meaning": "奉承，巴结"
+    },
+    {
+      "term": "overlord (overlords)",
+      "text": "overlord (overlords) /ˈəʊvəlɔːd/ n.（尤指旧时的）领主，\n庄主，大王\n○ (especially in the past) a person who has power over many\nother people\n○ e.g. feudal overlords 封建领主",
+      "meaning": "（尤指旧时的）领主，庄主，大王"
+    },
+    {
+      "term": "cutting-edge",
+      "text": "cutting-edge /ˌkʌtɪŋ ˈedʒ/ adj. 尖端的\n○ Cutting-edge techniques or equipment are the most\nadvanced that there are in a particular field.\n○ e.g. What we are planning is cutting-edge technology never\nseen in Australia before. 我们正在筹划的是澳大利亚前所\n未见的尖端技术。",
+      "meaning": "尖端的"
+    },
+    {
+      "term": "grandiose",
+      "text": "grandiose /ˈɡrændiəʊs/ adj. 华而不实的，浮夸的，不切实\n际的\n○ seeming very impressive but too large, complicated,\nexpensive, etc. to be practical or possible\n○ e.g. The grandiose scheme for a journey across the desert\ncame to nothing. 不切实际的穿越沙漠计划已成泡影。",
+      "meaning": "华而不实的，浮夸的，不切实际的"
+    },
+    {
+      "term": "sorcery",
+      "text": "sorcery /ˈsɔːsəri/ n. 法道，巫术\n○ magic that uses evil spirits",
+      "meaning": "法道，巫术"
+    },
+    {
+      "term": "cherry-pick",
+      "text": "cherry-pick /ˈtʃeripɪk/ v. 筛选，精选\n○ to choose the best people or things from a group and leave\nthose which are not so good\n○ e.g. The club is in debt while others are queuing to cherry-\npick their best players. 这家俱乐部债台高筑，其他俱乐部\n则排着队等候挑选它最优秀的球员。",
+      "meaning": "筛选，精选"
+    },
+    {
+      "term": "flail",
+      "text": "flail /fleɪl/ v.（四肢）拼命乱动，使劲乱摆\n○ If your arms or legs flail or if you flail them about, they\nwave about in an energetic but uncontrolled way.\n○ e.g. His arms were flailing in all directions. 他的手臂胡乱\n挥舞着。",
+      "meaning": "（四肢）拼命乱动，使劲乱摆"
+    },
+    {
+      "term": "flurry",
+      "text": "flurry /ˈflʌri/ n. 小阵雪（或雨等）；（活动或兴奋心情的）\n一阵；\n○ a small amount of snow, rain, etc. that falls for a short time\nand then stops\n○ A flurry of something such as activity or excitement is a\nshort intense period of it.\n○ e.g. Her arrival caused a flurry of excitement. 她的到来\n引起了一阵哄动。",
+      "meaning": "小阵雪（或雨等）；（活动或兴奋心情的）一阵；"
+    },
+    {
+      "term": "interface",
+      "text": "interface /ˈɪntəfeɪs/ n. 界面\n○ The user interface of a particular piece of computer\nsoftware is its presentation on the screen and how easy it is\nto operate.\n○ e.g. the development of better user interfaces 更好用户界\n面的开发",
+      "meaning": "界面"
+    },
+    {
+      "term": "zany",
+      "text": "zany /ˈzeɪni/ adj. 古怪的，滑稽可笑的\n○ strange or unusual in an amusing way\n○ e.g. the zany humour of the Marx Brothers 马克思兄弟\n别具一格的幽默",
+      "meaning": "古怪的，滑稽可笑的"
+    },
+    {
+      "term": "ominous (ominously)",
+      "text": "ominous (ominously) /ˈɒmɪnəs/ adj. 预兆的，恶兆的，不\n吉利的\n○ suggesting that sth. bad is going to happen in the future\n○ e.g. There were ominous dark clouds gathering overhead.\n不祥的阴霾在头顶上汇聚。\n○ ominously adv. 恶兆地，不吉利地\n○ e.g. The sky looked ominously dark. 天空看上去黑沉沉\n的，好像要变天。",
+      "meaning": "预兆的，恶兆的，不吉利的"
+    },
+    {
+      "term": "spell",
+      "text": "spell /spel/ v. 招致，意味着（通常指坏事）\n○ to have sth., usually sth. bad, as a result; to mean sth.,\nusually sth. bad\n○ e.g. The crop failure spelt disaster for many farmers. 对许\n多农民来说，庄稼歉收就意味着灾难。",
+      "meaning": "招致，意味着（通常指坏事）"
+    },
+    {
+      "term": "crawl the web",
+      "text": "crawl the web 在因特网上快速搜索\n○ if a computer program crawls the web, it quickly searches\nthe Internet to find the particular information you need\n○ e.g. robots that crawl the net searching out e-mail\naddresses for junk mailing 快速搜索因特网找出电子邮件\n地址以发送垃圾邮件的机器人",
+      "meaning": "在因特网上快速搜索"
+    },
+    {
+      "term": "stale",
+      "text": "stale /steɪl/ adj. 陈腐的，没有新意的，老掉牙的\n○ something that is stale has been said or done too many\ntimes before and is no longer interesting or exciting\n○ e.g. stale jokes 老掉牙的笑话",
+      "meaning": "陈腐的，没有新意的，老掉牙的"
+    },
+    {
+      "term": "moderate",
+      "text": "moderate /ˈmɒdərət/ adj. 温和的，不激烈的，不偏激的\n○ having or showing opinions, especially about politics, that\nare not extreme\n○ e.g. moderate views / policies 温和的见解 / 政策",
+      "meaning": "温和的，不激烈的，不偏激的"
+    },
+    {
+      "term": "coax sth. out of sb. (coax a strong opinion out of)",
+      "text": "coax sth. out of sb. (coax a strong opinion out of) 哄劝，\n哄诱得到\n○ to gently persuade sb. to do sth. or give you sth.\n○ e.g. The director coaxed a brilliant performance out of the\ncast. 经过导演悉心劝说，全体演员完成了一场精彩的表\n演。",
+      "meaning": "哄劝，哄诱得到"
+    },
+    {
+      "term": "charged",
+      "text": "charged /tʃɑːdʒd/ adj. 充满（某种情绪或想法）的，紧张\n的\n○ full of or causing strong feelings or opinions",
+      "meaning": "充满（某种情绪或想法）的，紧张的"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词或词组\n_________: fair and impartial in treatment or judgement\n_________: a person or thing that comes before sb. / sth. similar and that leads to or influences its\ndevelopment\n2. 一词多义\nWhich of the following underlined word is closest in meaning to the one in the sentence \"Unlike Google,\nChatGPT doesn't crawl the web for information on current events, and its knowledge is restricted to things\nit learned before 2021, making some of its answers feel stale.\"? ____\nA. A layer of smoke hung low in the stale air.\nB. Their marriage had gone stale.\nC. French bread goes stale very quickly.\nD. After ten years in the job, she felt stale and needed a change.\n3. 翻译：根据给定中文回译英文\n\n例如，如果没有具体的提示，就很难从 ChatGPT 中诱导出关于激烈政治辩论的强烈意见；通常，\n你只会得到一个公正的总结，涵盖了两方都相信的观点。\n_____________________________________________________________________________________\n_______________________________________________________________",
+  "answers": "1. evenhanded; precursor\n2. B\n3. Without specific prompting, for example, it's hard to coax a strong opinion out of ChatGPT about\ncharged political debates; usually, you'll get an evenhanded summary of what each side believes.",
+  "provenance": {
+    "source": "221212讲义丨但汉松 -ChatGPT 远不止是史上最会聊天的人工智能应用.pdf",
+    "archiveDate": "2022-12-12",
+    "translation": "译文依据原稿整理；补译及段落对应仍待逐篇复核"
+  },
+  "optionMeanings": [
+    "空气不新鲜、污浊的",
+    "关系失去新鲜感、变得乏味",
+    "食物变得不新鲜",
+    "人感到倦怠、缺乏新意"
+  ],
+  "exerciseFocus": {
+    "stem": "stale",
+    "options": [
+      "stale",
+      "stale",
+      "stale",
+      "stale"
+    ]
+  }
+}

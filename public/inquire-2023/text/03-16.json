@@ -1,0 +1,106 @@
+{
+  "title": "GPT-4",
+  "byline": "Open AI, Published Mar. 14, 2023",
+  "body": [
+    "We've created GPT-4, the latest milestone in OpenAI's effort in scaling up deep learning. GPT-4 is a large multimodal model (accepting image and text inputs, emitting text outputs) that, while less capable than humans in many real-world scenarios, exhibits human-level performance on various professional and academic benchmarks. For example, it passes a simulated bar exam with a score around the top 10% of test takers; in contrast, GPT-3.5's score was around the bottom 10%. We've spent 6 months iteratively aligning GPT-4 using lessons from our adversarial testing program as well as ChatGPT, resulting in our best-ever results (though far from perfect) on factuality, steerability, and refusing to go outside of guardrails.",
+    "Over the past two years, we rebuilt our entire deep learning stack and, together with Azure, co-designed a supercomputer from the ground up for our workload. A year ago, we trained GPT-3.5 as a first \"test run\" of the system. We found and fixed some bugs and improved our theoretical foundations. As a result, our GPT-4 training run was (for us at least!) unprecedentedly stable, becoming our first large model whose training performance we were able to accurately predict ahead of time. As we continue to focus on reliable scaling, we aim to hone our methodology to help us predict and prepare for future capabilities increasingly far in advance—something we view as critical for safety.",
+    "We are releasing GPT-4's text input capability via ChatGPT and the API (with a waitlist). To prepare the image input capability for wider availability, we're collaborating closely with a single partner to start. We're also open-sourcing OpenAI Evals, our framework for automated evaluation of AI model performance, to allow anyone to report shortcomings in our models to help guide further improvements.",
+    "Capabilities",
+    "In a casual conversation, the distinction between GPT-3.5 and GPT-4 can be subtle. The difference comes out when the complexity of the task reaches a sufficient threshold—GPT-4 is more reliable, creative, and able to handle much more nuanced instructions than GPT-3.5.",
+    "To understand the difference between the two models, we tested on a variety of benchmarks, including simulating exams that were originally designed for humans. We proceeded by using the most recent publicly-available tests (in the case of the Olympiads and AP free response questions) or by purchasing 2022–2023 editions of practice exams. We did no specific training for these exams. A minority of the problems in the exams were seen by the model during training, but we believe the results to be representative—see our technical report for details.",
+    "We also evaluated GPT-4 on traditional benchmarks designed for machine learning models. GPT-4 considerably outperforms existing large language models, alongside most state-of-the-art (SOTA) models which may include benchmark-specific crafting or additional training protocols:",
+    "Many existing ML benchmarks are written in English. To get an initial sense of capability in other languages, we translated the MMLU benchmark—a suite of 14,000 multiple-choice problems spanning 57 subjects—into a variety of languages using Azure Translate (see Appendix). In the 24 of 26 languages tested, GPT-4 outperforms the English-language performance of GPT-3.5 and other LLMs (Chinchilla, PaLM), including for low-resource languages such as Latvian, Welsh, and Swahili:"
+  ],
+  "paragraphTranslations": [
+    "我们开发了 GPT-4，这是 OpenAI 在推进深度学习发展方面取得的最新里程碑。GPT-4 是一个大型多模态模型（接受图像和文本输入，输出文本结果），虽然在许多现实场景中不如人类表现出色，但在各种专业和学术基准测试中却达到了人类水平。例如，它在模拟的律师考试中获得了约前10%的得分；相比之下，GPT-3.5的得分则处于最后10%左右。我们花了6个月时间，通过从对抗性测试项目以及 ChatGPT 中获得的经验来逐步调整 GPT-4，从而取得了有史以来最好的结果（尽管远未完美），在事实性、可操控性以及不违反约束规则方面都表现良好。",
+    "过去两年里，我们重新构建了整个深度学习框架，并与 Azure 合作，从零开始设计了一台适合我们工作负载的超级计算机。一年前，我们训练了 GPT-3.5，作为该系统的首次“测试运行”。我们发现了并修复了一些错误，也完善了理论基础。因此，我们的 GPT-4 训练过程（至少对我们而言）极其稳定，成为第一个我们能够提前准确预测其训练效果的大型模型。随着我们继续专注于可靠的扩展，我们的目标是完善我们的方法，以帮助我们提前预测和准备未来的能力——我们认为这对安全性至关重要。",
+    "我们通过 ChatGPT 和 API 推出 GPT-4 的文本输入功能（已开启等待列表）。为了准备图像输入功能以便更广泛使用，我们正在与单一合作伙伴密切合作。此外，我们还将开源 OpenAI Evals 这一用于自动评估 AI 模型性能的框架，以便任何人能够报告我们模型中的不足，从而帮助进一步改进。",
+    "",
+    "在随意的对话中，GPT-3.5与GPT-4之间的区别可能并不明显。当任务难度达到一定水平时，差异才会显现出来——GPT-4更可靠、更具创造力，也能处理更细腻的指令，相比GPT-3.5而言。",
+    "为了理解两种模型之间的差异，我们在多种评估标准上进行了测试，包括模拟原本为人类设计的考试。我们采用最新可公开使用的测试（如奥林匹克竞赛和AP自由回答题）或购买2022–2023年的模拟考试卷。我们没有针对这些考试进行专门训练。在训练过程中，模型遇到了部分题目，但我们认为结果具有代表性——详情请参阅我们的技术报告。",
+    "我们还对 GPT-4进行了评估，使用的是为机器学习模型设计的传统基准测试。GPT-4在性能上显著优于现有的大语言模型，也优于大多数最先进的模型，这些模型可能包含特定基准的测试设计或额外的训练方案：",
+    "许多现有机器学习基准测试都以英语编写。为了初步了解模型在其他语言中的能力，我们借助 Azure Translate 将包含 14,000 道、覆盖 57 个学科的 MMLU 选择题翻译成多种语言（见附录）。在测试的 26 种语言中，有 24 种语言的 GPT-4 表现超过了 GPT-3.5 的英语测试成绩及其他大语言模型（包括 Chinchilla 和 PaLM），其中也包括拉脱维亚语、威尔士语和斯瓦希里语等资源较少的语言。"
+  ],
+  "vocabulary": [
+    {
+      "term": "benchmark (benchmarks)",
+      "text": "benchmark (benchmarks) /ˈbentʃmɑːk/ n. 基准\n○ sth. that can be measured and used as a standard that other\nthings can be compared with\n○ e.g. Tests at the age of seven provide a benchmark against\nwhich the child's progress at school can be measured. 七岁时\n进行的测试为孩子在学校中的学习发展提供了一个测量\n基准。",
+      "meaning": "基准"
+    },
+    {
+      "term": "simulate (simulated)",
+      "text": "simulate (simulated) /ˈsɪmjuleɪt/ v. 模拟，模仿\n○ to create particular conditions that exist in real life using\ncomputers, models, etc., usually for study or training purposes\n○ e.g. The device simulates conditions in space quite closely.\n这个装置非常接近地模拟了太空中的环境。",
+      "meaning": "模拟，模仿"
+    },
+    {
+      "term": "iterative (iteratively)",
+      "text": "iterative (iteratively) /ˈɪtərətɪv/ adj. 迭代的\n○ (of a process) that involves repeating a process or set of\ninstructions again and again, each time applying it to the\nresult of the previous stage\n○ e.g. an iterative procedure/method/approach 迭代的过程\n方法 / 途径",
+      "meaning": "迭代的"
+    },
+    {
+      "term": "align (aligning)",
+      "text": "align (aligning) /əˈlaɪn/ v. 调整，使一致\n○ to change sth. slightly so that it is in the correct relationship\nto sth. else\n○ e.g. Domestic prices have been aligned with those in world\nmarkets. 国内价格已调整到与世界市场一致。",
+      "meaning": "调整，使一致"
+    },
+    {
+      "term": "from the ground up",
+      "text": "from the ground up 从头开始\n○ ​( informal) completely, or including everything, starting\nwith the most basic things\n○ e.g. He learned about the business from the ground up. 他\n从头开始学习做生意。",
+      "meaning": "从头开始"
+    },
+    {
+      "term": "hone",
+      "text": "hone /həʊn/ v. 磨炼；改进（本文指完善研究方法）\n○ to develop and improve sth., especially a skill, over a\nperiod of time\n○ e.g. She honed her debating skills at college. 她在大学时\n便炼就了辩论技巧。",
+      "meaning": "改进；磨炼（本文指完善方法）"
+    },
+    {
+      "term": "subtle",
+      "text": "subtle /ˈsʌtl/ adj. 不易察觉的，微妙的\n○ (often approving) not very obvious or easy to notice\n○ e.g. There are subtle differences between the two versions.\n两个版本之间有一些细微的差异。",
+      "meaning": "不易察觉的，微妙的"
+    },
+    {
+      "term": "nuanced",
+      "text": "nuanced /ˈnjuːɑːnst/ adj. 微妙的，具有细微差别的\n○ with very slight differences in meaning or expression\n○ e.g. As her career progressed, her work became more\ncomplex and nuanced. 我们做的大多数重要决定都是非常\n微妙的，很少有非黑即白的。",
+      "meaning": "微妙的，具有细微差别的"
+    },
+    {
+      "term": "proceed (proceeded)",
+      "text": "proceed (proceeded) /prəˈsiːd/ v. 继续进行；着手开展（本文指采用测试方法）\n○ begin a course of action\n○ e.g. Negotiations must proceed without delay. 谈判必须紧\n/\n锣密鼓地进行。",
+      "meaning": "继续进行；着手开展"
+    },
+    {
+      "term": "state-of-the-art",
+      "text": "state-of-the-art /ˌsteɪt əv ði ˈɑːt/ adj. 最先进的\n○ using the most modern or advanced techniques or methods;\nas good as it can be at the present time\n○ e.g. The system was state-of-the-art. 这个系统是最先进\n的。",
+      "meaning": "最先进的"
+    },
+    {
+      "term": "protocol (protocols)",
+      "text": "protocol (protocols) /ˈprəʊtəkɒl/ n. 礼仪，礼节；（计算机\n间交换信息的）协议\n○ a system of fixed rules and formal behaviour used at\nofficial meetings, usually between governments\n○ e.g. a breach of protocol 违反外交礼节\n○ (computing) a set of rules that control the way data is sent\nbetween computers",
+      "meaning": "规范；程序；方案（本文指训练方案）"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词（或词组）\n______:  ​sth. that can be measured and used as a standard that other things can be compared with\n______:  to change sth. slightly so that it is in the correct relationship to sth. else\n\n2. 一词多义\nWhich of the following underlined word is closest in meaning to the one in the sentence \"We proceeded\nby using the most recent publicly-available tests or by purchasing 2022–2023 editions of practice exams.\"\n____\nA. He may still be able to proceed against the contractor under the common law negligence rules.\nB. He did not proceed to university in his seventeenth year.\nC. His claim that all power proceeded from God.\nD. The consortium could proceed with the plan.\n\n3. 翻译：根据给定中文回译英文\n我们将继续专注于可靠的扩展，旨在完善我们的方法，以帮助我们提升预测和迎接未来的能力，\n我们认为这对安全至关重要。\n_____________________________________________________________________________________\n_________________________________________________________________________________",
+  "answers": "1.benchmark;align\n2.D\n3.As we continue to focus on reliable scaling, we aim to hone our methodology to help us predict\nand prepare for future capabilities increasingly far in advance—something we view as critical for\nsafety.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "proceeded",
+    "options": [
+      "proceed",
+      "proceed",
+      "proceeded",
+      "proceed"
+    ]
+  },
+  "optionMeanings": [
+    "对承包商提起法律诉讼",
+    "升入大学；继续接受高等教育",
+    "源自；来自",
+    "继续执行；着手推进"
+  ],
+  "sectionHeadings": [
+    "Capabilities"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "title": "How Apple's plan to combat child abuse backfired on it",
+  "byline": "CNN; Hacker News · Author/publication date not stated in handout.",
+  "body": [
+    "In early August, Apple (AAPL) announced a major new program designed to help combat child exploitation and promote safety, issues the tech community has increasingly embraced. It was a presentation big on intent but light on the details.",
+    "What followed — outraged tweets, critical headlines and an outcry for more information — put the tech giant on defense just weeks ahead of the next iPhone launch, its biggest event of the year. It was a rare PR miscalculation for a company known for its meticulous PR efforts.",
+    "The technology at the center of the criticism is a tool that will start checking iOS devices and iCloud photos for child abuse imagery, along with a new opt-in feature that will warn minors and their parents if incoming or sent image attachments in iMessage are sexually explicit and, if so, blur them.",
+    "AI winter is well on the way",
+    "Deep learning has been at the forefront of the so-called AI revolution for quite a few years now, and many people had believed that it is the silver bullet that will take us to the world of wonders of technological singularity (general AI). Many bets were made in 2014, 2015 and 2016 when still new boundaries were pushed, such as the Alpha Go etc. Companies such as Tesla were announcing through the mouths of their CEO's that fully self-driving car was very close, to the point that Tesla even started selling that option to customers [to be enabled by future software update].",
+    "We have now mid-2018 and things have changed. Not on the surface yet, NIPS conference is still oversold, the corporate PR still has AI all over its press releases, Elon Musk still keeps promising self-driving cars and Google CEO keeps repeating Andrew Ng's slogan that AI is bigger than electricity. But this narrative begins to crack. And as I predicted in my older post, the place where the cracks are most visible is autonomous driving - an actual application of the technology in the real world.",
+    "The dust settled on deep learning",
+    "When the ImageNet was effectively solved (note this does not mean that vision is solved), many prominent researchers in the field (including even typically quiet Geoff Hinton) were actively giving press interviews, publicizing stuff on social media (e.g. Yann Lecun, Andrew Ng, Fei-Fei Li to name a few). The general tone was that we are in front of a gigantic revolution and from now on things can only accelerate. Well years have passed and the twitter feeds of those people became less active, as exemplified by Andrew Ng below:",
+    "2013 - 0.413 tweets per day 2014 - 0.605 tweets per day 2015 - 0.320 tweets per day 2016 - 0.802 tweets per day 2017 - 0.668 tweets per day 2018 - 0.263 tweets per day (until 24 May) Perhaps this is because Andrew's outrageous claims are now put to more scrutiny by the community as indicated in a tweet below:",
+    "Visibly the sentiment has quite considerably declined, there are much fewer tweets praising deep learning as the ultimate algorithm, the papers are becoming less \"revolutionary\" and much more \"evolutionary\". Deepmind hasn't shown anything breathtaking since their Alpha Go zero [and even that wasn't that exciting, given the obscene amount of compute necessary and applicability to games only - see Moravec's paradox]. OpenAI was rather quiet, with their last media outburst being the Dota 2 playing agent [which I suppose was meant to create as much buzz as Alpha Go, but fizzled out rather quickly]."
+  ],
+  "paragraphTranslations": [
+    "8月初，苹果公司（AAPL）宣布了一项新的重大计划，旨在帮助打击儿童剥削行为并提升安全性，这是科技界越来越重视的问题。该计划的重点在于意图，但细节较少。",
+    "随之而来的愤怒推文、批评性标题以及对更多信息的诉求，使得这家科技巨头在年度最重要的iPhone发布活动前几周就采取了防御措施。对于以严谨的公关策略著称的公司来说，这是一次罕见的公关失误。",
+    "引发批评的核心技术是一种工具，它将开始检查iOS设备与iCloud照片中是否存在儿童虐待内容。此外，还有一项新的选择式功能，可在iMessage中传入或发送的包含图像附件内容涉及性内容时，提醒未成年人及其父母，并对其进行模糊处理。",
+    "人工智能寒冬已经来临",
+    "深度学习在所谓的AI革命中已经处于前沿位置多年，许多人认为它是通往技术奇点（通用AI）世界的灵药。2014年、2015年和2016年，当新的边界被进一步突破时，人们进行了许多预测，比如Alpha Go等。特斯拉等公司通过其CEO的口述宣布，完全自动驾驶汽车已经非常接近实现，甚至特斯拉开始向客户销售该选项[需通过未来的软件更新才能实现]。",
+    "现在已经是2018年中期了，情况已经发生了变化。不过目前还只是表面现象：NIPS会议仍然座无虚席，企业公关稿中依然充斥着人工智能相关内容，埃隆·马斯克仍不断承诺推出自动驾驶汽车，而谷歌CEO则不断重复吴恩达的口号——即人工智能的重要性超过了电力。但这一叙事开始出现裂痕。正如我在之前的文章中所预测的那样，最明显的裂痕出现在自动驾驶领域——这是这项技术在现实世界中的实际应用。",
+    "尘埃沉淀在深度学习中",
+    "当ImageNet问题得到有效解决时（请注意，这并不意味着视觉识别问题也解决了），该领域的许多知名研究人员（甚至包括一向沉默的杰夫·辛顿）都在积极接受媒体采访，在社交媒体上宣传相关内容（例如杨恩·勒昆、吴恩达、李飞飞等）。整体氛围是，我们正面临一场巨大的变革，从今以后，一切只会加速发展。然而几年过去了，这些人的推特动态变得不那么活跃了，吴恩达的推特便是例证：",
+    "2013年 - 每天0.413条推文  2014年 - 每天0.605条推文  2015年 - 每天0.320条推文  2016年 - 每天0.802条推文  2017年 - 每天0.668条推文  2018年 - 每天0.263条推文（截至5月24日）  或许这是因为Andrew的荒谬言论现在受到了社区更多的审查，如下一个推文所示：",
+    "显然，这种态度已经显著下降，赞美深度学习为终极算法的推文也少了很多。相关论文也变得不那么“革命性”，而更偏向“进化性”。Deepmind自Alpha Go零版以来就未展现出任何令人惊叹的成就[实际上，那也并不令人兴奋，因为需要大量的计算资源，且仅适用于游戏——参见莫拉韦克的悖论]。OpenAI则相对沉默，他们最近的媒体事件就是Dota 2游戏代理[我认为本意是像Alpha Go那样引起大量关注，但很快就消失了]。"
+  ],
+  "vocabulary": [
+    {
+      "term": "abuse",
+      "text": "abuse /əˈbjuːs/ n. 虐待\n○ cruel or violent treatment of someone\n○ e.g. several cases of child abuse 数宗虐待儿童案",
+      "meaning": "虐待"
+    },
+    {
+      "term": "exploitation",
+      "text": "exploitation /ˌeksplɔɪˈteɪʃn/ n. 剥削，榨取\n○ (disapproving) a situation in which sb. treats sb. else in\nan unfair way, especially in order to make money from their\nwork\n○ e.g. the exploitation of children 对儿童的剥削",
+      "meaning": "剥削，榨取"
+    },
+    {
+      "term": "meticulous",
+      "text": "meticulous /məˈtɪkjələs/ adj. 对细节十分注意的，一丝不苟\n的\n○ very careful about small details, and always making sure\nthat everything is done correctly\n○ e.g. Their planning and preparation were meticulous. 他们\n的计划和准备工作都很周密。",
+      "meaning": "对细节十分注意的，一丝不苟 的"
+    },
+    {
+      "term": "minor",
+      "text": "minor /ˈmaɪnə(r)/ n. 未成年人\n○ a person who is under the age at which you legally become\nan adult and are responsible for your actions\n○ e.g. This film contains material unsuitable for minors. 这\n部电影有些内容不适合未成年人观看。",
+      "meaning": "未成年人"
+    },
+    {
+      "term": "attachment",
+      "text": "attachment /əˈtætʃmənt/ n.（电子邮件的）附件\n○ a document or file that is sent with an email message\n○ e.g. I'll send the spreadsheet as an attachment. 我将把电子\n表格作为附件发送。",
+      "meaning": "电子邮件的）附件"
+    },
+    {
+      "term": "explicit",
+      "text": "explicit /ɪkˈsplɪsɪt/ adj.（描绘性或暴力的语言或画面）清\n晰露骨的\n○ language or pictures that are explicit describe or show sex\nor violence very clearly\n○ e.g. sexually explicit language 露骨的色情言语",
+      "meaning": "描绘性或暴力的语言或画面）清 晰露骨的"
+    },
+    {
+      "term": "at/in/to the forefront (of sth.)",
+      "text": "at/in/to the forefront (of sth.) 处于最前列，进入重要地位\n（或主要地位）\n○ in or into an important or leading position in a particular\ngroup or activity\n○ e.g. Women have always been at the forefront of the Green\nmovement. 妇女总是在环境保护运动的最前列。",
+      "meaning": "处于最前列，进入重要地位 （或主要地位）"
+    },
+    {
+      "term": "silver bullet",
+      "text": "silver bullet（解决难题的）简捷办法，高招\n○ something that solves a difficult problem very quickly and\neasily\n○ e.g. There is no silver bullet for this problem. 解决这个问\n题没有特效药。",
+      "meaning": "解决难题的）简捷办法，高招"
+    },
+    {
+      "term": "singularity",
+      "text": "singularity /ˌsɪŋɡjəˈlærəti/ n. 奇特，奇怪，异常； 奇点（宇\n宙中含有大量物质的极小的点，不遵循自然规律）\n○ (formal) the quality of sth. that makes it unusual or strange\n○ e.g. He had an attractive singularity of viewpoint. 他的观\n点新奇有趣。\n○ an extremely small point in space that contains an\nextremely large amount of material and which does not obey\nthe usual laws of nature, for example a black hole or the point\nat the beginning of the universe",
+      "meaning": "奇特，奇怪，异常； 奇点（宇 宙中含有大量物质的极小的点，不遵循自然规律）"
+    },
+    {
+      "term": "predict",
+      "text": "predict /prɪˈdɪkt/ v. 预言，预料，预测\n○ to say that something will happen, before it happens\n○ e.g. Newspapers predicted that Davis would be re-elected.\n报纸预测戴维斯将再次当选。",
+      "meaning": "预言，预料，预测"
+    },
+    {
+      "term": "autonomous",
+      "text": "autonomous /ɔːˈtɒnəməs/ adj. 有自主能力的，自主的，自\n动的\n○ (formal) having the ability to work and make decisions by\nyourself without any help from anyone else\n○ e.g. Jack Weast is the chief architect of autonomous driving\nsolutions at Intel. 杰克 · 韦斯特是英特尔自动驾驶解决方\n案的首席设计师。",
+      "meaning": "有自主能力的，自主的，自 动的"
+    },
+    {
+      "term": "prominent",
+      "text": "prominent /ˈprɒmɪnənt/ adj. 重要的，著名的，杰出的\n○ important or well known\n○ e.g. He played a prominent part in the campaign. 他在这\n次运动中发挥了重要作用。",
+      "meaning": "重要的，著名的，杰出的"
+    },
+    {
+      "term": "gigantic",
+      "text": "gigantic /dʒaɪˈɡæntɪk/ adj. 巨大的，庞大的\n○ extremely big\n○ e.g. a gigantic skyscraper 摩天大楼",
+      "meaning": "巨大的，庞大的"
+    },
+    {
+      "term": "outrageous",
+      "text": "outrageous /aʊtˈreɪdʒəs/ adj. 骇人的，极不公正的，蛮横\n的\n○ very shocking and extremely unfair or offensive\n○ e.g. an outrageous attack on his policies 对他政策的蛮横\n攻击",
+      "meaning": "骇人的，极不公正的，蛮横 的"
+    },
+    {
+      "term": "scrutiny",
+      "text": "scrutiny /ˈskruːtɪni/ n. 仔细的审视，彻底的检查\n○ careful and thorough examination of someone or\nsomething\n○ e.g. Careful scrutiny of the company's accounts revealed a\n错误被发现。",
+      "meaning": "仔细的审视，彻底的检查"
+    },
+    {
+      "term": "sentiment",
+      "text": "sentiment /ˈsentɪmənt/ n.（基于情感的）观点，看法；情\n绪\n○ (formal) a feeling or an opinion, especially one based on\nemotions\n○ e.g. This is a sentiment I wholeheartedly agree with. 这种\n观点我完全赞同。",
+      "meaning": "基于情感的）观点，看法；情 绪"
+    },
+    {
+      "term": "algorithm",
+      "text": "algorithm /ˈælɡərɪðəm/ n. 算法，计算程序\n○ a set of rules that must be followed when solving a\nparticular problem\n○ e.g. An algorithm is successful if it can identify a particular\ncondition from such images as effectively as can pathologists\nand radiologists. 如果一种算法能像病理学家和放射科医\n生那样有效地从此类图像中识别出特定的疾病，那么它\n就是成功的。",
+      "meaning": "算法，计算程序"
+    },
+    {
+      "term": "evolutionary",
+      "text": "evolutionary /ˌiːvəˈluːʃənəri/ adj. 进化的，演变的，逐渐发\n展的\n○ connected with evolution; connected with gradual\ndevelopment and change\n○ e.g. He is in favour of gradual, evolutionary social change.\n他支持渐进的社会变革。",
+      "meaning": "进化的，演变的，逐渐发 展的"
+    },
+    {
+      "term": "paradox",
+      "text": "paradox /ˈpærədɒks/ n. 悖论，似非而是的说法\n○ a statement that seems impossible because it contains two\nopposing ideas that are both true\n○ e.g. The paradox is that fishermen would catch more fish\nthey fished less. 悖论就是：如果渔夫减少捕鱼，反而会打\n到更多的鱼。",
+      "meaning": "悖论，似非而是的说法"
+    },
+    {
+      "term": "outburst",
+      "text": "outburst /ˈaʊtbɜːst/ n.（活动的）突发，激增\n○ a sudden short increase in an activity\n○ e.g. an outburst of creative energy 创作力的勃发",
+      "meaning": "活动的）突发，激增"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词或词组\n______:  very shocking and extremely unfair or offensive\n______:  a feeling or an opinion, especially one based on emotions\n______:  to gradually become less successful and end in a disappointing way\n\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"When the\nImageNet was effectively solved (note this does not mean that vision is solved), many prominent\nresearchers in the field (including even typically quiet Geoff Hinton) were actively giving press interviews,\npublicizing stuff on social media (e.g. Yann Lecun, Andrew Ng, Fei-Fei Li to name a few).\"? ____\nA. He is a man with big, prominent eyes like a lobster's.\nB. The statue was in a prominent position outside the railway station.\nC. She was prominent in the fashion industry.\nD. The story was given a prominent position on the front page.\n\n3. 翻译：根据给定中文回译英文\n多年来，深度学习一直处于所谓的人工智能革命的前沿，许多人都认为它将是带我们进入到技术\n奇点这个奇妙世界的灵丹妙药。\n_____________________________________________________________________________________\n________________________________________________________________________________",
+  "answers": "1.outrageous; sentiment; fizzle out\n2.C\n3. Deep learning has been at the forefront of the so-called Al revolution for quite a few years now，\nand many people had believed that it is the silver bullet that will take us to the world of wonders of\ntechnological singularity.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "prominent",
+    "options": [
+      "prominent",
+      "prominent",
+      "prominent",
+      "prominent"
+    ]
+  },
+  "optionMeanings": [
+    "突出的",
+    "显眼的",
+    "突出的",
+    "重要的"
+  ]
+}

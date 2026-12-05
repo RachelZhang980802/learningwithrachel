@@ -1,0 +1,169 @@
+{
+  "title": "Hello GPT-4o",
+  "byline": "OpenAI, Published May 13, 2024",
+  "body": [
+    "We're announcing GPT-4o, our new flagship model that can reason across audio, vision, and text in real time. All videos on this page are at 1x real time.",
+    "Video Transcript",
+    "Hey, how's it going? Hey there. It's going great.",
+    "How about you? I see you're rocking an open Al hoodie. Nice choice.",
+    "What's up with that ceiling about, are you in a cool industrial style office or something?",
+    "Well, can you take a guess at what I might be doing based on what I am showing you here?",
+    "Hmm. From what I can see, it looks like you're in some kind of recording or production setup with those lights, tripods, and possibly a mic. It seems like you might be gearing up to shoot a video or maybe even a live stream.",
+    "Yeah. In fact, we've got a new announcement to make.",
+    "That's exciting. Announcements are always a big deal. Judging by the setup, it looks like it's gonna be quite the professional production. Is this announcement related to OpenAl?",
+    "Perhaps It is. I treat, and in fact, what if I were to say that you are related to the announcement, or that you are the announcement?",
+    "Ooh me. The announcement is about me. Well, color me intrigued. Are you about to reveal something about Al or more specifically about me as a part of OpenAI? You've got me on the edge of my— well, I don't really have a seat—but you get the idea. What's the big news?",
+    "Yeah. We've got a new model that can interact with the world through audio, vision, and text.",
+    "GPT-4o (\"o\" for \"omni\") is a step towards much more natural human-computer interaction—it accepts as input any combination of text, audio, image, and video and generates any combination of text, audio, and image outputs. It can respond to audio inputs in as little as 232 milliseconds, with an average of 320 milliseconds, which is similar to human response time (opens in a new window) in a conversation. It matches GPT-4 Turbo performance on text in English and code, with significant improvement on text in non-English languages, while also being much faster and 50% cheaper in the API. GPT-4o is especially better at vision and audio understanding compared to existing models.",
+    "Model capabilities",
+    "Prior to GPT-4o, you could use Voice Mode to talk to ChatGPT with latencies of 2.8 seconds (GPT-3.5) and 5.4 seconds (GPT-4) on average. To achieve this, Voice Mode is a pipeline of three separate models: one simple model transcribes audio to text, GPT-3.5 or GPT- 4 takes in text and outputs text, and a third simple model converts that text back to audio. This process means that the main source of intelligence, GPT-4, loses a lot of information—it can't directly observe tone, multiple speakers, or background noises, and it can't output laughter, singing, or express emotion.",
+    "With GPT-4o, we trained a single new model end-to-end across text, vision, and audio, meaning that all inputs and outputs are processed by the same neural network. Because GPT-4o is our first model combining all of these modalities, we are still just scratching the surface of exploring what the model can do and its limitations.",
+    "Explorations of capabilities",
+    "Model evaluations",
+    "As measured on traditional benchmarks, GPT-4o achieves GPT-4 Turbo-level performance on text, reasoning, and codingt intelligence, while setting new high watermarks on multilingual, audio, and vision capabilities.",
+    "techniques such as filtering training data and refining the model's behavior through post-training. We have also created new safety systems to provide guardrails on voice outputs.",
+    "We've evaluated GPT-4o according to our Preparedness Framework and in line with our voluntary commitments. Our evaluations of cybersecurity, CBRN, persuasion, and model autonomy show that GPT-4o does not score above Medium risk in any of these categories. This assessment involved running a suite of automated and human evaluations throughout the model training process. We tested both pre-safety-mitigation and post-safety-mitigation versions of the model, using custom fine-tuning and prompts, to better elicit model capabilities.",
+    "GPT-4o has also undergone extensive external red teaming with 70+ external experts in domains such as social psychology, bias and fairness, and misinformation to identify risks that are introduced or amplified by the newly added modalities. We used these learnings to build out our safety interventions in order to improve the safety of interacting with GPT-4o. We will continue to mitigate new risks as they're discovered.",
+    "We recognize that GPT-4o's audio modalities present a variety of novel risks. Today we are publicly releasing text and image inputs and text outputs. Over the upcoming weeks and months, we'll be working on the technical infrastructure, usability via post-training, and safety necessary to release the other modalities. For example, at launch, audio outputs will be limited to a selection of preset voices and will abide by our existing safety policies. We will share further details addressing the full range of GPT-4o's modalities in the forthcoming system card.",
+    "Through our testing and iteration with the model, we have observed several limitations that exist across all of the model's modalities, a few of which are illustrated below.",
+    "We would love feedback to help identify tasks where GPT-4 Turbo still outperforms GPT-4o, so we can continue to improve the model.",
+    "Model availability",
+    "GPT-4o is our latest step in pushing the boundaries of deep learning, this time in the direction of practical usability. We spent a lot of effort over the last two years working on efficiency improvements at every layer of the stack. As a first fruit of this research, we're able to make a GPT-4 level model available much more broadly. GPT-4o's capabilities will be rolled out iteratively (with extended red team access starting today).",
+    "GPT-4o's text and image capabilities are starting to roll out today in ChatGPT. We are making GPT-4o available in the free tier, and to Plus users with up to 5x higher message limits. We'll roll out a new version of Voice Mode with GPT-4o in alpha within ChatGPT Plus in the coming weeks.",
+    "Developers can also now access GPT-4o in the API as a text and vision model. GPT-4o is 2x faster, half the price, and has 5x higher rate limits compared to GPT-4 Turbo. We plan to launch support for GPT-4o's new audio and video capabilities to a small group of trusted partners in the API in the coming weeks."
+  ],
+  "paragraphTranslations": [
+    "我们宣布推出 GPT-4o，这是我们的新旗舰模型，可以跨音频、视觉和文本进行实时推理。本页面上的所有视频都是以一倍速实时录制的。",
+    "视频文字稿",
+    "嘿，怎么样？嗨，一切都好。",
+    "你呢？我看到你穿着 OpenAI 的连帽衫，品味不错。",
+    "你背后的天花板是怎么回事，你是在一个冷酷的工业风的办公室吗？",
+    "这样吧，我给你展示下这里的环境，你能猜出我是在做什么吗？",
+    "嗯，根据我看到的情况，你似乎是在录音或做片子的场景，有灯光、三脚架，可能还有一个麦克风。看起来你可能马上要拍一个视频，甚至或许是开直播。",
+    "是的，为你准备的。事实上，我们有一个新的官宣要发布。",
+    "这真令人兴奋。官宣一般都是大事。从装备看起来这会是一个非常专业的录制。这个官宣与 OpenAI 有关吗？",
+    "也许是吧。我，如果我说你和这个官宣有关联，或者说我们要官宣的就是你，会怎样？",
+    "哦，我吗？这个官宣是关于我呀。这可真让我感到好奇。你是要发布有关 AI，或更具体地说，是关于我作为 OpenAI 的一部分的事吗？你让我坐不住了——虽然我没有座位——但你明白我的意思吧。有什么大消息吗？",
+    "是的。我们有了一个新的模型，可以通过音频、视觉和文本来与世界互动。",
+    "GPT-4o（“o”代表“全方位”）是迈向更加自然的人机交互的一步——它既可以接受文本、音频、图像和视频任意组合作为输入内容，又可以接受文本、音频和图像任意组合作为输出内容。它可以在音频输入时以最短 232 毫秒的速度作出响应，平均响应时间为 320 毫秒，这与人类在对话中的响应时间相当。它在英文文本和代码的处理上与 GPT-4 Turbo 的性能相当，并且在非英文文本的处理方面有显著改进，同时，在 API 中的执行速度更快，成本还降低了 50%。GPT-4o 在视觉和音频理解方面尤为出色，相比现有模型有了显著提高。",
+    "模型的功能",
+    "在 GPT-4o 之前，您可以使用语音模式与 ChatGPT 进行对话，平均延迟时间分别为 GPT-3.5 的 2.8 秒和 GPT-4 的 5.4 秒。为了实现这一点，语音模式是一个由三个独立模型构成的流水线：一个独立模型将音频转录为文本，GPT-3.5 或 GPT-4 完成文本的输入和生成，第三个独立模型将文本转换回音频。这个过程意味着主要智能来源 GPT-4 丢失了很多信息——它不能直接观察到语调、多个说话者或背景噪音，也不能生生成笑声、歌唱或表达情感。",
+    "借助 GPT-4o，我们端到端训练了一个全新的模型，使其能够处理文本、视觉和音频；这意味着所有输入和输出都由同一个神经网络处理。由于 GPT-4o 是我们首个融合所有这些模态的模型，我们仍在探索它的能力和局限性。",
+    "模型功能探索",
+    "模型的评估",
+    "按传统标准测量，GPT-4o 在文本、推理和编码智能方面达到了和 GPT-4 Turbo 同级别的性能，同时在多语言、音频和视觉能力方面创造了新的高峰。",
+    "语言标记化\n\n这 20 种语言被选为代表，展示了新分词器在不同语族中压缩的效果。\n\n模型安全性和局限性",
+    "GPT-4o 通过过滤训练数据和后期训练改进模型行为等技术，在跨模式设计中内置了安全性。我们还创建了新的安全系统，为语音输出提供防护。\n\n我们根据我们的准备框架和自愿承诺对 GPT-4o 进行了评估。根据我们对网络安全、CBRN、说服力和模型自主性的评估，GPT-4o 在这些类别中的任何一个都不超过中等风险。这项评估包括在模型训练过程中运行一整套自动化和人工评估。我们使用自定义微调和提示测试了模型的安全缓解前和安全缓解后版本，以更好地激发模型功能。",
+    "GPT-4o 还与社会心理学、偏见和公平以及虚假信息等领域的 70 多名外部专家进行了广泛的外部红队合作，以识别由新增加的模态引入或放大的风险新添加的模式引入或放大的风险。我们利用这些经验来构建我们的安全干预措施，以提高与 GPT-4o 交互的安全性。我们将继续减轻在新发现的风险。",
+    "我们意识到 GPT-4o 的音频形式带来了各种新的风险。今天，我们公开发布了文本和图像输入以及文本生成。在未来的几周和几个月里，我们将致力于技术基础设施、后期训练的可用性以及保障 GPT-4o 其他模态所必需的安全性。例如，在发布时，音频输出将仅限于一些预设的语音，并遵守我们现有的安全政策。我们将在即将发布的系统卡中分享更多关于 GPT-4o 各种形态的详细信息。",
+    "通过我们对该模型的测试和迭代，我们观察到了所有模态下存在的一些限制，其中一些限制如下所示。",
+    "我们很乐意听取反馈，以帮助我们发现 GPT-4 Turbo 仍然比 GPT-4o 处理的更好的任务，以便我们可以继续改进模型。",
+    "模型的使用途径",
+    "GPT-4o 是我们在深度学习领域迈出的最新一步，这一次朝着实用性的方向发展。在过去的两年里，我们花费了大量的精力在各个层面提高效率。作为这项研究的首个成果，我们能够更广泛地提供 GPT-4 级别的模型。GPT-4o 的功能将以迭代方式推出（从今天开始扩展红队的访问权限）。",
+    "GPT-4o 的文本和图像功能今天开始在 ChatGPT 中推出。我们将会把 GPT-4o 提供给免费用户，并向 Plus 用户提供多 5 倍的消息限制。我们将在未来几周内在 ChatGPT Plus 中推出新版本的语音模式 GPT-4o alpha。",
+    "开发人员现在也可以在 API 中访问 GPT-4o 作为文本和视觉模型。与 GPT-4 Turbo 相比，GPT-4o 的速度提高了 2 倍，价格降低了一半，且限制速率也提高了 5 倍。我们计划在未来几周内向 API 中的一小部分可信的合作伙伴推出支持 GPT-4o 的新音频和视频功能。"
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词（或词组）\n\n\n______: used to say that you are in a certain mood\n______: to deal with, understand, or find out about only a small part of a subject or problem\n\n\n\n\n2. 一词多义\n\n\nWhich of the following underlined word is closest in meaning to the one in the sentence \"Judging by\nthe setup, it looks like it's gonna be quite the professional production.\"? ____\n\n\nA. She suspected the whole situation was a setup designed to make her look bad.\nB. After unpacking the new television, he followed the setup instructions to connect it to the cable\nbox.\nC. It turned out to be a setup by the undercover police to catch the criminals in the act.\nD. The setup of the conference room was impressive, with rows of chairs facing a large projector\nscreen.\n\n\n\n\n3. 翻译：根据给定中文回译英文\n\n\nGPT-4o 是迈向更加自然的人机交互的一步 —— 它既可以接受文本、音频、图像和视频任意组合\n作为输入内容，又可以接受文本、音频和图像任意组合作为输出内容。\n\n\n_____________________________________________________________________________________\n___________________________________________________________________________________",
+  "answers": "1. color me; scratch the surface\n2. D\n3. GPT-4o is a step towards much more natural human-computer interaction—it accepts as input\nany combination of text, audio, image, and video and generates any combination of text, audio, and\nimage outputs.",
+  "vocabulary": [
+    {
+      "term": "rock (rocking)",
+      "text": "rock (rocking) /rɒk/ v. 晃来晃去地穿着炫耀\n○ to wear (sth.) with a swagger or a display of style\n○ e.g. She was rocking her new leather jacket at the party.\n她在派对上炫耀着她的新皮夹克。"
+    },
+    {
+      "term": "hoodie",
+      "text": "hoodie /ˈhʊdi/ n. 连帽衫\n○ a sweatshirt or jacket with a hood attached\n○ e.g. He wore his favorite hoodie to stay warm. 他穿着他\n最喜欢的连帽衫来保暖。"
+    },
+    {
+      "term": "setup",
+      "text": "setup /ˈsɛtʌp/ n. 布置，设置；陷阱\n○ the way in which things are organized or arranged\n○ e.g. The setup of the new office was modern and\nefficient. 新办公室的布置现代而高效。\n○ an action that deceives sb. in order to profit or get an\nadvantage\n○ e.g. His family claims the trial was a setup from\nbeginning to end. 他的家人声称审判从头到尾都是一个陷\n阱。"
+    },
+    {
+      "term": "tripod (tripods)",
+      "text": "tripod (tripods) /ˈtraɪpɒd/ n. 三脚架\n○ a stand with three legs, used to support a camera or\nother apparatus\n○ e.g. He set up his camera on a tripod to take steady\npictures. 他把相机架在三脚架上，以拍摄稳定的照片。"
+    },
+    {
+      "term": "gear up (gearing up)",
+      "text": "gear up (gearing up) 打算做某事，准备做某事\n○ to prepare or get ready to do sth.\n○ e.g. The team is gearing up for the upcoming\ncompetition. 队伍正在为即将到来的比赛做准备。\ncolor me （俚语）正处于某种情绪中\n○ used to say that you are in a certain mood\n○ e.g. Color me surprised! I wasn't expecting you here. 我\n太惊讶了！我没想到你会在这。\non the edge of one's seat (on the edge of my…seat) （俚语）\n让某人坐不住了，兴奋起来了\n○ to be very interested or excited\n○ e.g. The excitement of the finale had you on the edge of\nyour seat. 决赛的刺激让你坐不住了。"
+    },
+    {
+      "term": "match (matches)",
+      "text": "match (matches) /mætʃ/ v. 匹配，相配\n○ to correspond or be equal to sth. else\n○ e.g. The curtains match the sofa perfectly. 窗帘与沙发\n完美地相配。"
+    },
+    {
+      "term": "latency (latencies)",
+      "text": "latency (latencies) /ˈleɪtənsi/ n. 延迟时间\n○ the delay before a set of data begins to be transferred\n○ e.g. The latency of the internet connection was causing\nfrustration for the gamers. 网络连接的延迟给玩家们带来\n了挫败感。"
+    },
+    {
+      "term": "pipeline",
+      "text": "pipeline /ˈpaɪplaɪn/ n. 管道，流水线\n○ a system of channels through which information or\nsupplies are passed\n○ e.g. The company has a pipeline for delivering products\nto retailers. 公司有一个向零售商提供产品的流水线。\nscratch the surface (scratching the surface) （俚语）解决\n表面问题\n○ to deal with, understand, or find out about only a small\npart of a subject or problem\n○ The investigation barely scratched the surface of the\ncity's drug problem. 该调查仅仅触及了该市毒品问题的表\n面。"
+    },
+    {
+      "term": "benchmark (benchmarks)",
+      "text": "benchmark (benchmarks) /'ben(t)ʃmɑːk/ n. 基准，标杆\n○ a standard or point of reference against which things may\nbe compared or assessed\n○ e.g. This new product sets a benchmark for quality in the\nindustry. 这个新产品为该行业的质量设立了一个基准。\nhigh watermark (high watermarks) n. 高水位线，高水平，\n高峰\n○ a mark that shows the highest level that the sea or river\nreaches at a particular place\n○ e.g. This was almost certainly the high-water mark of her\ncareer. 这几乎可以肯定是她的职业高峰。"
+    },
+    {
+      "term": "multilingual",
+      "text": "multilingual /ˌmʌltiˈlɪŋɡwəl/ adj. 多语言的\n○ relating to or using several languages\n○ e.g. She is fluent in several multilingual environments. 她\n能流利地运用多种语言环境。"
+    },
+    {
+      "term": "tokenization",
+      "text": "tokenization /ˌtəʊkənaɪˈzeɪʃən/ n. 标记化\n○ the process of dividing a stream of text into words, phrases,\nsymbols, or other meaningful elements\n○ e.g. Tokenization is an essential step in natural language\nprocessing. 标记化是自然语言处理中的一个重要步骤。"
+    },
+    {
+      "term": "built-in",
+      "text": "built-in /ˌbɪltˈɪn/ adj. 内置的\n○ existing as an essential or intrinsic part of sth.\n○ e.g. The laptop comes with built-in speakers. 这台笔记本\n电脑配有内置扬声器。"
+    },
+    {
+      "term": "guardrail (guardrails)",
+      "text": "guardrail (guardrails) /ˈɡɑːdreɪl/ n. 护栏\n○ a strong fence made of metal bars along the side of a road\nor path\n○ e.g. The guardrails along the highway prevent vehicles\nfrom veering off the road. 公路两旁的护栏防止车辆偏离道\n路。"
+    },
+    {
+      "term": "cybersecurity",
+      "text": "cybersecurity /ˈsaɪbərˌsɪːˌkjʊərɪti/ n. 网络安全\n○ measures taken to protect a computer or computer system\nagainst unauthorized access or attack\n○ e.g. The company invests heavily in cybersecurity to protect\nsensitive data. 公司大力投入网络安全以保护敏感数据。"
+    },
+    {
+      "term": "fine-tuning",
+      "text": "fine-tuning /ˈfaɪntjuːnɪŋ/ n. 微调\n○ an approach to transfer learning in which the parameters of\na pre-trained model are trained on new data\n○ e.g. Fine-tuning is common in natural language\nprocessing. 微调在自然语言处理中很常见。"
+    },
+    {
+      "term": "elicit",
+      "text": "elicit /ɪˈlɪsɪt/ v. 引出，激起\n○ to draw out or evoke a reaction, answer, or fact from sb.\n○ e.g. The detective tried to elicit information from the\nwitness. 侦探试图从证人口中引出信息。"
+    },
+    {
+      "term": "undergone",
+      "text": "undergone /ˌʌndəˈɡəʊn/ v. 经历，经受\n○ to experience or endure sth., especially a difficult process or\nchange\n○ e.g. The building has undergone extensive renovations. 这\n座大楼经历了大规模的翻新。"
+    },
+    {
+      "term": "amplify (amplified)",
+      "text": "amplify (amplified) /ˈæmplɪfaɪ/ v. 放大，增强\n○ to increase the volume, intensity, or effect of sth.\n○ e.g. The microphone amplified his voice so that everyone\ncould hear. 麦克风放大了他的声音，使得每个人都能听到。"
+    },
+    {
+      "term": "forthcoming",
+      "text": "forthcoming /ˈfɔːθˌkʌmɪŋ/ adj. 即将到来的，即将发生的\n○ about to happen or appear\n○ e.g. The company promised some exciting news in the\nforthcoming weeks. 公司承诺在即将到来的几周内发布一\n些令人兴奋的消息。"
+    },
+    {
+      "term": "boundary (boundaries)",
+      "text": "boundary (boundaries) /ˈbaʊndəri/ n. 边界，界限\n○ a line that marks the limits of an area; a dividing line\n○ e.g. It's important to establish boundaries in any\nrelationship. 在任何关系中建立界限都很重要。"
+    },
+    {
+      "term": "iteratively",
+      "text": "iteratively /ˈɪtərətɪvli/ adv. 迭代地\n○ in a way that involves repeating a process or procedure\n○ e.g. The software is updated iteratively to fix bugs and add\nfeatures. 软件通过迭代更新来修复错误并添加功能。"
+    }
+  ],
+  "exerciseFocus": {
+    "stem": "setup",
+    "options": [
+      "setup",
+      "setup",
+      "setup",
+      "setup"
+    ]
+  },
+  "optionMeanings": [
+    "圈套、陷阱",
+    "安装设置",
+    "警方设下的诱捕圈套",
+    "布置、布局"
+  ]
+}

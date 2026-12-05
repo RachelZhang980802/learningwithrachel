@@ -1,0 +1,204 @@
+{
+  "title": "The inside story of ChatGPT: How OpenAI founder Sam Altman built the world's hottest technology with billions from Microsoft",
+  "byline": "Fortune · Continuation of the Jan. 25, 2023 article by Jeremy Kahn",
+  "body": [
+    "ChatGPT is part of a wave of related A.I. technologies collectively known as \"generative A.I.\"—one that also includes buzzy art generators like Midjourney and Lensa. And OpenAI's position at the forefront of the tech industry's next big thing has the hallmarks of a startup epic, including an all-star cast of characters and an investor frenzy that has crowned it with a reported valuation of $29 billion.",
+    "But even as its recent surge provokes envy, wonder, and fear— Google, whose lucrative search empire could be vulnerable, reportedly declared an internal \"code red\" in response to ChatGPT— OpenAI is an unlikely member of the club of tech superpowers. Until a few years ago, it wasn't a company at all but a small nonprofit lab dedicated to academic research. Lofty founding principles such as protecting humanity from the dangers of unrestrained A.I. remain. At the same time, OpenAI has gone through an internal transformation that divided its original staff and brought an increased focus on commercial projects over pure science. (Some critics argue that releasing ChatGPT into the wild was itself dangerous—and a sign of how profoundly OpenAI's approach has shifted.)",
+    "An expanded partnership with Microsoft, announced this week, that includes as much as $10 billion in new capital could result in the software giant capturing the lion's share of OpenAI's profits for years to come. That deal is likely to deepen the perception that the once idealistic endeavor is now primarily concerned with making money. That said, documents seen by Fortune reveal just how unprofitable OpenAI's business is currently.",
+    "Altman, the 37-year-old cofounder and CEO, embodies OpenAI's puzzling nature. A serial tech entrepreneur known more for business savvy than for feats of engineering, Altman is both the architect of OpenAI's soaring valuation and its buzzkiller-in-chief—speaking out publicly about how far ChatGPT is from being truly reliable. At the same time, he sees the technology as a step forward in his broader, quixotic corporate mission to develop a computer superintelligence known as artificial general intelligence, or AGI. \"AGI is probably necessary for humanity to survive,\" Altman tweeted in July. \"our problems seem too big ［for］ us to solve without better tools.\"",
+    "It's an unusual guiding philosophy for a moneymaking enterprise, especially considering that some computer scientists dismiss Altman's obsession as the stuff of fantasy. \"AGI is just silly,\" says Ben Recht, a computer scientist at the University of California at Berkeley. \"I mean, it's not a thing.\"",
+    "And yet, with ChatGPT, Altman has turned OpenAI—and the broader A.I. mission—into the thing captivating the tech world. The question is whether the partnership he has forged with Microsoft can fix ChatGPT's flaws and capitalize on its early lead to transform the tech industry. Google and other titans are hard at work on their own A.I. platforms; and future, more polished software could make ChatGPT look like child's play. OpenAI may someday find that, much like Netscape's short-lived browser reign, its breakthrough has opened a door to a future it isn't part of.",
+    "On a Thursday evening in mid-January in San Francisco, Altman makes a rare public appearance. Dressed in a gray sweater, blue jeans, and a pair of groovy, brightly colored tie-dyed sneakers, the CEO walks into a roomful of investors, techies, and journalists, all gathered to glean any dish about ChatGPT or the imminent funding round. When his interviewer, Connie Loizos, the founder of StrictlyVC, a media company focused on venture capital, asks him about the media furor, Altman replies, \"I don't read the news, and I don't really do stuff like this much.\"",
+    "The event, on the 46th floor of the Salesforce Tower, is standing room only. One of the speakers during a fintech panel that takes place before the interview even tells the crowd that she knows they're \"all waiting for Sam Altman.\"",
+    "But despite the buzz, and the circulating rumors of the Microsoft investment, Altman seems to go out of his way to dampen the excitement. \"One of the strange things about these technologies is that they are impressive but not robust,\" he tells the crowd. \"So you use them in the first demo; you kind of have this very impressive, 'Wow, this is incredible and ready to go' ［reaction］. But you see it a hundred times, and you see the weaknesses.\"",
+    "That kind of caution seems to be the official mode at OpenAI's headquarters, situated in an old luggage factory in San Francisco's Mission District. And indeed, if ChatGPT is A.I.'s Netscape Navigator moment, it is one that very nearly never happened—because OpenAI almost killed the project months ago."
+  ],
+  "paragraphTranslations": [
+    "ChatGPT属于一波统称为“生成式人工智能”的相关技术，其中还包括Midjourney、Lensa等备受热议的艺术图像生成工具。OpenAI站在科技业下一个重大潮流的前沿，具备了一场创业史诗的种种特征：全明星阵容，以及让其据称获得290亿美元估值的投资者狂热。",
+    "但尽管近期的急速崛起引发羡慕、惊叹和恐惧——据报道，谷歌利润丰厚的搜索帝国可能受到冲击，为应对ChatGPT已在内部拉响“红色警报”——OpenAI跻身科技超级巨头之列，仍显得出人意料。几年前，它还根本不是公司，只是一家致力学术研究的小型非营利实验室。保护人类免受不受约束的人工智能危害等崇高创立原则仍然保留。与此同时，OpenAI经历了令原班员工产生分歧的内部转型，重心日益偏向商业项目，而非纯科学研究。（一些批评者认为，向公众释放ChatGPT本身就很危险，也说明OpenAI的路线已发生深刻变化。）",
+    "本周宣布扩大的微软合作，包含最高100亿美元的新资本，可能使这家软件巨头在未来多年拿走OpenAI利润的大头。这笔交易或将进一步强化一种印象：曾经理想主义的事业，如今最在意的是赚钱。不过，《财富》看到的文件显示，OpenAI目前的业务其实远未盈利。",
+    "37岁的联合创始人兼首席执行官奥尔特曼，体现了OpenAI令人费解的特质。他是连续创业的科技企业家，以商业头脑而非工程壮举著称；他既缔造了OpenAI飙升的估值，也是首席“泼冷水者”，公开指出ChatGPT离真正可靠还差多远。同时，他把这项技术看作其更宏大、带着堂吉诃德式理想色彩的企业使命的一步：开发被称为通用人工智能（AGI）的计算机超级智能。“AGI可能是人类生存所必需的，”他在7月发推，“我们的问题似乎太大，没有更好的工具，我们就无力解决。”",
+    "对以盈利为目标的企业而言，这种指导理念非同寻常，尤其是一些计算机科学家认为，奥尔特曼执着追求的不过是幻想。加州大学伯克利分校计算机科学家本·雷希特说：“AGI简直荒唐。我的意思是，根本没有这么回事。”",
+    "然而，借助ChatGPT，阿尔特曼让OpenAI及其更广泛的人工智能使命成为吸引整个科技界关注的焦点。问题在于，他与微软建立的合作能否弥补 ChatGPT的缺陷，并利用其早期优势来推动科技行业的变革。谷歌和其他巨头正在努力开发自己的 AI 平台；而未来更完善的软件可能让 ChatGPT显得微不足道。OpenAI 或许有一天会发现，就像 Netscape 那短暂流行的浏览器时代一样，其突破为未来打开了一扇它无法参与的门。",
+    "1月中旬的一个周四晚上，旧金山，奥尔特曼罕见地公开露面。他穿灰毛衣、蓝色牛仔裤，配一双时髦、色彩鲜艳的扎染运动鞋，走进挤满投资者、技术人士和记者的房间。众人聚集于此，希望打听ChatGPT或即将进行的新一轮融资的内幕。采访他的是专注风险投资的媒体StrictlyVC创始人康妮·洛伊佐斯。她问起媒体热潮，奥尔特曼答道：“我不看新闻，也确实不常参加这种活动。”",
+    "活动在Salesforce大厦46层举行，座位已满，只剩站席。访谈前一场金融科技专题讨论的发言者甚至告诉观众，她知道大家“都在等山姆·奥尔特曼”。",
+    "但尽管议论纷纷，微软投资的传闻不断，奥尔特曼似乎刻意要给热情降温。“这些技术奇怪的一点是，它们令人惊叹，却不够稳健，”他对观众说，“第一次演示时，你会有很强烈的反应：‘哇，太不可思议了，已经可以用了。’但看过一百次，你就会发现弱点。”",
+    "这种谨慎似乎也是OpenAI总部的正式基调。总部设在旧金山米申区的一座旧行李箱工厂里。确实，如果ChatGPT是人工智能的“网景导航者时刻”，那这一时刻差一点就不会到来，因为OpenAI几个月前几乎叫停了这个项目。"
+  ],
+  "vocabulary": [
+    {
+      "term": "buzzy",
+      "forms": [
+        "buzzy"
+      ],
+      "text": "buzzy /ˈbʌzi/ · 热闹的，引人注目的\no (informal) generating excitement or interest because people talk about it\no e.g. Start-ups often raise their profile through buzzy social media campaigns. 初创企业经常通过热闹的社交媒体活动来提高自己的知名度。",
+      "meaning": "热闹的，引人注目的"
+    },
+    {
+      "term": "at the forefront",
+      "forms": [
+        "at the forefront"
+      ],
+      "text": "at/in/to the forefront of sth. (at the forefront of) · 处于……的最前列；处于……的前沿\no in or into an important or leading position in a particular group or activity\no e.g. Women have always been at the forefront of the Green movement. 妇女总是在环境保护运动的最前列。",
+      "meaning": "处于……的最前沿"
+    },
+    {
+      "term": "lucrative",
+      "forms": [
+        "lucrative"
+      ],
+      "text": "lucrative /ˈluːkrətɪv/ · 获利多的，赚大钱的\no producing a large amount of money; making a large profit\no e.g. a lucrative business/contract/market 有利可图的生意／合同／市场\no e.g. Had the plan worked it would have proved highly lucrative. 如果这个计划成功了，它将被证明是非常有利可图的。",
+      "meaning": "获利多的，赚大钱的"
+    },
+    {
+      "term": "go through",
+      "forms": [
+        "gone through"
+      ],
+      "text": "go through (gone through) · 经过，经历（某一过程）\no to experience a particular process\no e.g. Candidates must go through a process of selection. 候选人必须经过筛选。",
+      "meaning": "经过，经历（某一过程）"
+    },
+    {
+      "term": "the lion's share",
+      "forms": [
+        "the lion's share"
+      ],
+      "text": "the lion’s share of sth. (the lion’s share of) · 最大（或最好）的一份\no the largest or best part of sth. when it is divided\no e.g. She didn't do much, but she got the lion's share of the attention from the teachers. 她做的不多，但她得到了老师们最多的关注。",
+      "meaning": "最大（或最好）的一份"
+    },
+    {
+      "term": "savvy",
+      "forms": [
+        "savvy"
+      ],
+      "text": "savvy /ˈsævi/ · 实际知识，悟性\no (informal) practical knowledge or understanding of sth.\no e.g. political savvy 政治见识\no e.g. Skill isn't enough—you need savvy too. 光有技巧是不够的，你还需要悟性。",
+      "meaning": "实际知识，悟性"
+    },
+    {
+      "term": "buzzkiller",
+      "forms": [
+        "buzzkiller-in-chief"
+      ],
+      "text": "buzzkiller (buzzkiller-in-chief) /ˈbʌzˌkɪlə/ · 扫兴的人（或事物）；泼冷水者\no sb. or sth. that stops people from enjoying themselves",
+      "meaning": "扫兴的人（或事物）；泼冷水者"
+    },
+    {
+      "term": "quixotic",
+      "forms": [
+        "quixotic"
+      ],
+      "text": "quixotic /kwɪkˈsɒtɪk/ · 堂吉诃德式的，不切实际的\no (formal) having or involving ideas or plans that show imagination but are usually not practical\no e.g. This is a vast, exciting and some say quixotic project. 这是一个宏大而激动人心的、甚至有人认为是不切实际的项目。",
+      "meaning": "堂吉诃德式的，不切实际的"
+    },
+    {
+      "term": "captivate",
+      "forms": [
+        "captivating"
+      ],
+      "text": "captivate (captivating) /ˈkæptɪveɪt/ · 迷住，使……着迷\no to keep sb.'s attention by being interesting, attractive, etc.\no e.g. Men were captivated by her charm. 男人们被她的魅力迷住了。\no e.g. The children were captivated by her stories. 孩子们被她的故事迷住了。\no【SYN】enchant",
+      "meaning": "迷住，使……着迷"
+    },
+    {
+      "term": "capitalize on",
+      "forms": [
+        "capitalize on"
+      ],
+      "text": "capitalize on/upon sth. (capitalize on) · 充分利用，从……中获得更多好处\no to gain a further advantage for oneself from a situation\no e.g. The team failed to capitalize on their early lead. 该队未能充分利用开场时领先的优势。\no【SYN】 take advantage of",
+      "meaning": "充分利用，从……中获益"
+    },
+    {
+      "term": "reign",
+      "forms": [
+        "reign"
+      ],
+      "text": "reign /reɪn/ · 统治期；称霸时期\no the period during which sb. is in charge of an organization, a team, etc.\no e.g. The story only came out during the final days of his reign as Chief Executive. 这个故事是在他担任行政长官的最后几天才公诸于世的。",
+      "meaning": "统治期；称霸时期"
+    },
+    {
+      "term": "groovy",
+      "forms": [
+        "groovy"
+      ],
+      "text": "groovy /ˈɡruːvi/ · 时髦的，吸引人的\no (informal, old-fashioned or humorous) fashionable, attractive and interesting\no e.g. That's a groovy hat you're wearing, did you knit it yourself? 你戴的帽子真漂亮，是你自己织的吗？",
+      "meaning": "时髦的，吸引人的"
+    },
+    {
+      "term": "tie-dye",
+      "forms": [
+        "tie-dyed"
+      ],
+      "text": "tie-dye (tie-dyed) /ˈtaɪ daɪ/ · 扎染（织物）\no to make patterns on cloth by tying knots in it or tying string around it before you put it in a dye, so that some parts receive more colour than others\no e.g. There are pictures of my grandparents in the 60s wearing flares and tie-dyed T-shirts. 有我祖父母在60年代穿着喇叭裤和扎染T恤的照片。",
+      "meaning": "扎染（织物）"
+    },
+    {
+      "term": "techie",
+      "forms": [
+        "techies"
+      ],
+      "text": "techie (techies) /ˈteki/ · 技术人员（尤指计算机专业人员）\no (informal) a person who is expert in or enthusiastic about technology, especially computers\no e.g. The latest innovation came from a bunch of young techies in the research lab. 最新的创新来自研究实验室的一群年轻技术人员。",
+      "meaning": "技术人员，技术爱好者"
+    },
+    {
+      "term": "glean",
+      "forms": [
+        "glean"
+      ],
+      "text": "glean /ɡliːn/ · 收集（资料）\no to obtain information, knowledge, etc., sometimes with difficulty and often from various different places\no e.g. These figures have been gleaned from a number of studies. 这些数据是通过多项研究收集得来的。",
+      "meaning": "收集（资料）"
+    },
+    {
+      "term": "furor",
+      "forms": [
+        "furor"
+      ],
+      "text": "furor /ˈfjʊərɔː(r)/ · 狂暴；狂怒；轰动，热潮\no great anger or excitement shown by a number of people, usually caused by a public event\no e.g. Her choice of words created quite a furor. 她的措辞引起了相当大的轰动。",
+      "meaning": "轰动，热潮"
+    },
+    {
+      "term": "standing room",
+      "forms": [
+        "standing room"
+      ],
+      "text": "standing room · （尤指剧场、体育场等）站立的空间\no space for people to stand in, especially in a theatre, sports ground, etc.",
+      "meaning": "站席，供站立的空间"
+    },
+    {
+      "term": "panel",
+      "forms": [
+        "panel"
+      ],
+      "text": "panel /ˈpænl/ · 专家咨询组；专题讨论小组\no a group of specialists who give their advice or opinion about sth.; a group of people who discuss topics of interest on television or radio\no e.g. The last question foxed even our panel of experts. 最后这个问题甚至把我们的专家小组都难倒了。",
+      "meaning": "专家咨询组，专题讨论小组"
+    },
+    {
+      "term": "dampen",
+      "forms": [
+        "dampen"
+      ],
+      "text": "dampen /ˈdæmpən/ · 减弱，抑制\no to make sth. such as a feeling or a reaction less strong\no e.g. None of the setbacks could dampen his enthusiasm for the project. 任何挫折都不能挫伤他对这个项目的热情。",
+      "meaning": "减弱，抑制"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词（或词组）\n______: producing a large amount of money; making a large profit\n______: practical knowledge or understanding of sth.\n\n2. 一词多义 Which of the following underlined word is closest in meaning to the one in the sentence \"At the same time, OpenAI has gone through an internal transformation that divided its original staff and brought an increased focus on commercial projects over pure science.\"\nA. The boys went through two whole loaves of bread.\nB. She went through the company's accounts, looking for evidence of fraud.\nC. Caterpillars go through several stages of growth.\nD. A city council member said that the proposals for the new shopping centre were unlikely to go through.\n\n3. 翻译：根据给定中文回译英文 OpenAI 位于科技行业“下一个大事件”的前沿，它具备了一家传奇初创公司的特征，包括全明星级别的团队和投资者的热捧，该公司的估值据称已经达到290亿美元。",
+  "answers": "1. lucrative; savvy\n2. C\n3. OpenAI's position at the forefront of the tech industry's next big thing has the hallmarks of a startup epic, including an all-star cast of characters and an investor frenzy that has crowned it with a reported valuation of $29 billion.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "gone through",
+    "options": [
+      "went through",
+      "went through",
+      "go through",
+      "go through"
+    ]
+  },
+  "optionMeanings": [
+    "吃完，用尽",
+    "仔细检查，查阅",
+    "经历，经过",
+    "获得通过，获准"
+  ]
+}

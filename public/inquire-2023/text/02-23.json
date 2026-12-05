@@ -1,0 +1,241 @@
+{
+  "title": "The inside story of ChatGPT: How OpenAI founder Sam Altman built the world's hottest technology with billions from Microsoft",
+  "byline": "By Jeremy Kahn · Fortune · Published Jan. 25, 2023",
+  "body": [
+    "A cynic might suggest that the fact OpenAI was in the middle of raising a large venture capital round might have something to do with the timing of ChatGPT's release. (OpenAI says the timing is coincidental.) What's certain is that ChatGPT chummed shark-filled waters. It set off a feeding frenzy among VC firms hoping to snap up shares in the private sale of equity currently being held by OpenAI's executives, employees, and founders.",
+    "That tender offer is happening alongside the just-announced new investment from Microsoft, which will infuse up to $10 billion in new capital into the company. Microsoft, which started working with OpenAI in 2016, formed a strategic partnership with the startup and announced a $1 billion investment in the company three years ago. According to sources familiar with the new tender offer, it is heavily oversubscribed—despite an unusual structure that gives Microsoft a big financial advantage.",
+    "According to documents seen by Fortune, on completion of its new investment and after OpenAI's first investors earn back their initial capital, Microsoft will be entitled to 75% of OpenAI's profits until it earns back the $13 billion it has invested—a figure that includes an earlier $2 billion investment in OpenAI that had not been previously disclosed until Fortune reported it in January. Microsoft's share will then step down to 49%, until the software giant earns a profit of $92 billion. Meanwhile, the other venture investors and OpenAI's employees also will be entitled to 49% of OpenAI's profits until they earn some $150 billion. If these caps are hit, Microsoft's and investors' shares will revert to OpenAI's nonprofit foundation. In essence, OpenAI is lending the company to Microsoft—for how long depends on how quickly OpenAI can make money.",
+    "But earning back its investment, let alone hitting those caps, might take quite a while. The documents seen by Fortune reveal that OpenAI has had relatively modest revenues to date and is heavily loss-making. Last year, the company was projected to bring in just under $30 million in revenue, according to the documents. But it was projecting expenses of $416.45 million on computing and data, $89.31 million on staff, and $38.75 million in unspecified other operating expenses. In total, its net loss in 2022 excluding employee stock options was projected at $544.5 million. And with ChatGPT, those losses may be soaring: Altman said on Twitter, in response to a question from Elon Musk, that it was costing OpenAI \"single-digit cents\" in computing costs per interaction users have with ChatGPT—a tab that likely reached many millions of dollars per month as the bot became popular.",
+    "OpenAI is projecting that, with ChatGPT serving as a siren song to lure customers, its revenue will ramp up rapidly. It is forecasting $200 million in revenue for 2023 and expects revenues to top $1 billion in 2024, according to the documents. They do not project how OpenAI's expenses might grow and when it could turn a profit. The companies declined to comment on these figures, but they point to an obvious reality: Both OpenAI and Microsoft think that the former nonprofit lab now has something it can sell.",
+    "Microsoft is already reaping the rewards of the partnership. It has launched an OpenAI-branded suite of tools and services in its Azure Cloud that will allow Azure customers access to OpenAI's tech, including GPT and DALL-E tools. Auto marketplace CarMax, for example, has already launched new services that run on these Azure tools.",
+    "The bigger prize for Microsoft might be in search. Tech publication The Information recently reported that Microsoft plans to integrate ChatGPT into Bing, possibly allowing it to return simple, succinct answers to queries—and letting people delve deeper through dialogue with that chatbot—rather than a list of links. Google currently dominates the market for search, with a greater than 90% market share worldwide. Bing ranks a second so distant it might as well be in a different galaxy, with about a 3% share. In the first nine months of 2022, search was worth $120 billion in revenue for Google; overall, it accounts for about 60% of the money Google generates. ChatGPT may offer Microsoft the only real chance it's ever had to knock Google off that pedestal. (Microsoft declined to comment on The Information report.)",
+    "And by Microsoft's standards, these upsides come cheap. Its total investment of $13 billion is a hefty sum, but it's only 15% of the $85 billion in pretax profits it booked over the past 12 months—a relative bargain for near-term control of a paradigm-shifting technology. For their part, OpenAI and Altman risk paying a different price: the possibility that Microsoft's priorities crowd out their own, putting their broader mission at risk and alienating the scientists who fueled its successes."
+  ],
+  "paragraphTranslations": [
+    "愤世嫉俗的人可能会说，OpenAI当时正在进行一轮大额风险融资，这或许与ChatGPT选择何时发布有关。（OpenAI说，时机只是巧合。）可以确定的是，ChatGPT如同向满是鲨鱼的水中撒下鱼饵，引发风投公司疯狂争抢；它们希望在非公开股权交易中，抢购OpenAI高管、员工和创始人目前持有的股份。",
+    "这项要约收购与微软刚刚宣布的新投资同时进行，该投资将向该公司注入高达100亿美元的新资金。微软自2016年开始与OpenAI合作，与这家初创公司建立了战略合作伙伴关系，并在三年前宣布对该公司进行10亿美元的投资。据熟悉此次新要约收购情况的消息人士称，该收购案获得了大量超额认购——尽管其结构特殊，使微软获得了巨大的财务优势。",
+    "《财富》看到的文件显示，新投资完成、且OpenAI最早的投资者收回本金后，微软有权拿走OpenAI利润的75%，直到收回已投入的130亿美元。其中包括一笔此前未披露的20亿美元投资，直到今年1月《财富》报道才公开。之后，微软的利润份额降至49%，直到这家软件巨头累计获利920亿美元。与此同时，其他风险投资者和OpenAI员工也有权获得49%的利润，直至他们赚到约1500亿美元。若达到这些上限，微软和投资者的权益将归还OpenAI的非营利基金会。实质上，OpenAI是在把公司借给微软，借多久取决于OpenAI赚钱有多快。",
+    "但收回投资，更不用说达到那些上限，可能需要相当长的时间。《财富》看到的文件显示，OpenAI迄今收入相对有限，亏损严重。文件预计，公司去年营收略低于3000万美元，却预计要在计算和数据方面支出4.1645亿美元，员工方面支出8931万美元，其他未具体说明的运营费用3875万美元。2022年不计员工股票期权的净亏损，预计总计5.445亿美元。ChatGPT还可能让亏损飙升：奥尔特曼在推特回答埃隆·马斯克时说，用户每与ChatGPT交互一次，OpenAI的计算成本就是“个位数美分”；随着它走红，每月这笔账单很可能已达数百万美元。",
+    "OpenAI预计，ChatGPT像海妖歌声般吸引客户，将带动收入迅速增长。文件预测，2023年营收为2亿美元，2024年超过10亿美元，却未预测费用会如何增长、何时能够盈利。两家公司拒绝评论这些数字，但数字指向一个明显事实：OpenAI和微软都认为，这家曾经的非营利实验室，如今有了能出售的东西。",
+    "微软已经从这项合作中获得了收益。它在 Azure 云中推出了由 OpenAI 品牌命名的工具与服务组合，使 Azure 用户能够使用 OpenAI 的技术，包括 GPT 和 DALL-E 工具。例如，汽车交易平台CarMax 已经利用这些 Azure 工具推出了新的服务。",
+    "微软更大的收获可能在搜索领域。科技媒体The Information最近报道，微软计划把ChatGPT整合进必应，使其可能直接对查询给出简明回答，并让用户通过与聊天机器人对话深入追问，而非仅返回链接列表。谷歌目前主导搜索市场，全球份额超过90%。必应以约3%的份额排名第二，但差距大得像在另一个星系。2022年前九个月，搜索为谷歌带来1200亿美元收入；总体而言，搜索占谷歌营收约60%。ChatGPT或许为微软带来前所未有的真正机会，将谷歌拉下神坛。（微软拒绝评论该报道。）",
+    "以微软的标准看，这些好处的代价并不高。总投资130亿美元虽是巨款，却只相当于它过去12个月850亿美元税前利润的15%。以此换取近期对一项能改变技术范式的技术的控制，相对划算。对OpenAI和奥尔特曼而言，风险是付出另一种代价：微软的优先事项可能挤掉他们自己的优先事项，危及更广泛的使命，也疏远推动其成功的科学家。"
+  ],
+  "vocabulary": [
+    {
+      "term": "cynic",
+      "forms": [
+        "cynic"
+      ],
+      "text": "cynic /ˈsɪnɪk/ n. 愤世嫉俗者\n○ a person who believes that people only do things to help themselves, rather than for good or sincere reasons\ne.g. Don’t be such a cynic! 不要愤世嫉俗！",
+      "meaning": "愤世嫉俗者"
+    },
+    {
+      "term": "coincidental",
+      "forms": [
+        "coincidental"
+      ],
+      "text": "coincidental /koʊˌɪnsɪˈdentl/ adj. 巧合的\n○ happening by chance, not planned\ne.g. I suppose your presence here today is not entirely coincidental. 我想你今天在这里也不完全是巧合。",
+      "meaning": "巧合的"
+    },
+    {
+      "term": "chum",
+      "forms": [
+        "chummed"
+      ],
+      "text": "chum (chummed) /tʃʌm/ v. 用鱼饵钓鱼\n○ to throw chum from a boat to attract larger fish, for example sharks\ne.g. The owner of a tourist boat was caught chumming for sharks in waters used by surfers. 一艘游船的船主在冲浪者使用的水域用饵捕鲨鱼时被抓。",
+      "meaning": "用鱼饵钓鱼"
+    },
+    {
+      "term": "feeding frenzy",
+      "forms": [
+        "feeding frenzy"
+      ],
+      "text": "feeding frenzy ·（水生掠食者，尤指鲨鱼）疯狂抢食\n○ an occasion when a group of sharks or other fish attack something\ne.g. The smell of blood sent the sharks into a feeding frenzy. 血腥味让鲨鱼疯狂抢食。",
+      "meaning": "疯狂抢食；（比喻）争相抢购"
+    },
+    {
+      "term": "snap sth. up",
+      "forms": [
+        "snap up",
+        "snapped up"
+      ],
+      "text": "snap sth. up (snap up) · 抢购，匆匆吃下，抢先弄到手\n○ (informal) to buy or obtain something quickly because it is cheap or you want it very much\ne.g. All the best bargains were snapped up within hours. 所有最划得来的便宜货几小时之内就被抢购一空了。",
+      "meaning": "抢购；抢先弄到手"
+    },
+    {
+      "term": "tender",
+      "forms": [
+        "tender"
+      ],
+      "text": "tender /ˈtendər/ n. 投标，投标书\n○ a formal offer to supply goods or do work at a stated price\ne.g. a competitive tender 具有竞争力的投标；A local firm submitted the lowest tender. 当地一家公司的投标报价最低。",
+      "meaning": "投标；投标书"
+    },
+    {
+      "term": "oversubscribed",
+      "forms": [
+        "oversubscribed"
+      ],
+      "text": "oversubscribed /ˌoʊvərsəbˈskraɪbd/ adj.（商品或服务）供不应求的，被超额订购的\n○ if an activity, service, etc. is oversubscribed, there are fewer places, tickets, etc. than the number of people who are asking for them\ne.g. The $400 million oil company share issue was three times oversubscribed. 4亿美元的石油公司新发股被超额认购了3倍。",
+      "meaning": "供不应求的；被超额认购的"
+    },
+    {
+      "term": "disclose",
+      "forms": [
+        "disclosed"
+      ],
+      "text": "disclose (disclosed) /dɪsˈkloʊz/ v. 透露，公开\n○ (formal) to give somebody information about something, especially something that was previously secret\ne.g. The report discloses that human error was to blame for the accident. 报告披露这次事故是人为原因造成的；The spokesman refused to disclose details of the takeover to the press. 发言人拒绝向新闻界透露公司收购的详细情况。",
+      "meaning": "透露；公开"
+    },
+    {
+      "term": "cap",
+      "forms": [
+        "cap",
+        "caps"
+      ],
+      "text": "cap (caps) /kæp/ n. 限额收取（或支出）\n○ an upper limit on an amount of money that can be spent or borrowed by a particular institution or in a particular situation\ne.g. The government has placed a cap on local council spending. 政府给地方议会的经费支出规定了最高限额。",
+      "meaning": "限额；上限"
+    },
+    {
+      "term": "revert to sb./sth.",
+      "forms": [
+        "revert to"
+      ],
+      "text": "revert to sb./sth. (revert to) · 归属，归还\n○ (of property, rights, etc.) to return to the original owner again\ne.g. When I die, the house will revert to my sister. 我死后，这座房子归我妹妹所有。",
+      "meaning": "归属；归还"
+    },
+    {
+      "term": "let alone",
+      "forms": [
+        "let alone"
+      ],
+      "text": "let alone · 更不必说\n○ used after a statement to emphasize that because the first thing is not true or possible, the next thing cannot be true or possible either\ne.g. I didn’t have any clothes, let alone a passport. 我连衣服都没有，更别说护照了。",
+      "meaning": "更不用说"
+    },
+    {
+      "term": "to date",
+      "forms": [
+        "to date"
+      ],
+      "text": "to date · 迄今，到现在为止\n○ until now\ne.g. To date, we have received over 200 replies. 到目前为止，我们已收到200多封回信。",
+      "meaning": "迄今；到目前为止"
+    },
+    {
+      "term": "siren voices/song/call (siren song)",
+      "forms": [
+        "siren song"
+      ],
+      "text": "siren voices/song/call (siren song) · 诱人而虚幻的言语\n○ (literary) a temptation to do something that seems very attractive but that will have bad results\ne.g. The government must resist the siren voices calling for tax cuts. 政府万万不可听信那些鼓吹减税的动听言辞。",
+      "meaning": "诱人的言语；诱人之物（常含负面后果）"
+    },
+    {
+      "term": "ramp sth. up",
+      "forms": [
+        "ramp up",
+        "ramped up"
+      ],
+      "text": "ramp sth. up (ramp up) · 增加，使增加\n○ to make something increase in amount\ne.g. The company quickly ramped up production to meet the demand. 该公司迅速增加产量以满足需求。",
+      "meaning": "增加；扩大"
+    },
+    {
+      "term": "succinct",
+      "forms": [
+        "succinct"
+      ],
+      "text": "succinct /səkˈsɪŋkt/ adj. 言简意赅的，简练的\n○ (approving) expressed clearly and in a few words\ne.g. Keep your answers as succinct as possible. 让你的答案尽可能简洁。",
+      "meaning": "言简意赅的；简练的"
+    },
+    {
+      "term": "query",
+      "forms": [
+        "queries"
+      ],
+      "text": "query (queries) /ˈkwɪəri/ n. 疑问，询问\n○ a question, especially one asking for information or expressing a doubt about something\ne.g. Our assistants will be happy to answer your queries. 我们的助理将很乐意回答您的问题。",
+      "meaning": "疑问；询问"
+    },
+    {
+      "term": "delve",
+      "forms": [
+        "delve deeper"
+      ],
+      "text": "delve /delv/ v. 翻找\n○ to reach inside a bag, container, etc. to search for something\ne.g. She delved in her handbag for a pen. 她在手提包里翻找钢笔。",
+      "meaning": "翻找；深入探究"
+    },
+    {
+      "term": "knock sb. off their pedestal",
+      "forms": [
+        "knock Google off that pedestal"
+      ],
+      "text": "knock sb. off their pedestal (knock Google off that pedestal) · 使某人丧失名位\n○ to make somebody lose their position as somebody or something successful or admired\ne.g. A lot of teams are looking to knock us off our pedestal. 很多球队都想把我们踢下神坛。",
+      "meaning": "使某人丧失名位；使某人跌落神坛"
+    },
+    {
+      "term": "upside",
+      "forms": [
+        "upsides"
+      ],
+      "text": "upside (upsides) /ˈʌpsaɪd/ n. 好的一面，优势\n○ the more positive aspect of a situation that is generally bad\ne.g. Residents said the only upside would be a boost to the island’s economy. 居民们说唯一好的方面会是对该岛经济的促进。",
+      "meaning": "好的一面；优势"
+    },
+    {
+      "term": "hefty",
+      "forms": [
+        "hefty"
+      ],
+      "text": "hefty /ˈhefti/ adj. 高大健壮的，笨重的；（数目、数量）相当大的\n○ (of a person or an object) big and heavy\ne.g. Her brothers were both hefty men in their forties. 她的两个兄弟都是四十多岁，身高体壮。\n○ (of an amount of money) large; larger than usual or expected\ne.g. They sold it easily and made a hefty profit. 他们毫不费力地卖掉了它，得到了一笔可观的利润。",
+      "meaning": "相当大的；高大健壮的；笨重的"
+    },
+    {
+      "term": "paradigm shift",
+      "forms": [
+        "paradigm-shifting"
+      ],
+      "text": "paradigm shift (paradigm-shifting) · 思考模式的转移，范式转变\n○ a great and important change in the way something is done or thought about\ne.g. Wegener’s theory led to a paradigm shift in the earth sciences. 魏格纳的理论导致了地球科学的范式转变。",
+      "meaning": "思考模式的转移；范式转变"
+    },
+    {
+      "term": "crowd sb./sth. out",
+      "forms": [
+        "crowd out"
+      ],
+      "text": "crowd sb./sth. out (crowd out) · 挤出，推开\n○ to fill a place so that other people or things are kept out",
+      "meaning": "挤出；排挤"
+    },
+    {
+      "term": "alienate",
+      "forms": [
+        "alienating"
+      ],
+      "text": "alienate (alienating) /ˈeɪliəneɪt/ v. 使格格不入\n○ to make somebody feel that they do not belong in a particular group\ne.g. Very talented children may feel alienated from the others in their class. 天才出众的孩子可能觉得与班上的同学格格不入。",
+      "meaning": "疏远；使格格不入"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词（或词组）\n______:  to throw chum from a boat to attract larger fish, for example sharks\n______: to give sb. information about sth.， especially sth. that was previously secret\n\n2. 一词多义 Which of the following underlined word is closest in meaning to the one in the sentence \"That tender offer is happening alongside the just-announced new investment from Microsoft, which will infuse up to $10 billion in new capital into the company.\"\nA. What he needs now is a lot of tender loving care.\nB. He has tendered his resignation to the prime minister.\nC. The bus company is inviting tenders for a number of new buses.\nD. My leg is still very tender where I banged it.\n\n3. 翻译：根据给定中文回译英文 它在风投界掀起了一场狂热的追逐，风投公司希望利用 OpenAI 高管、员工和创始人非公开出售 股权的机会，获得该公司的股份。",
+  "answers": "1. chum; disclose\n2. C\n3. It set off a feeding frenzy among VC firms hoping to snap up shares in the private sale of equity currently being held by OpenAI's executives, employees, and founders.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "tender",
+    "options": [
+      "tender",
+      "tendered",
+      "tenders",
+      "tender"
+    ]
+  },
+  "optionMeanings": [
+    "温柔体贴的",
+    "正式提交",
+    "投标，报价",
+    "触痛的，一碰就疼的"
+  ],
+  "provenance": {
+    "source": "/Users/mac/Downloads/2023虎哥外刊（完结）/23全年（完结）/02月/0223 站在 ChatGPT 背后的人 4/0223 站在 ChatGPT 背后的人 4.pdf",
+    "sourcePages": "pp. 1–3 article text; pp. 4–5 vocabulary; p. 6 exercises and inverted answer key; p. 7 Chinese translation; pp. 7–9 supplementary background and extension excluded from article body.",
+    "publication": "Fortune, Jeremy Kahn, Jan. 25, 2023; https://fortune.com/longform/chatgpt-openai-sam-altman-microsoft/",
+    "review": "All nine scanned pages visually inspected and article text cross-checked against Fortune. PDF pages 4–5 contain 23 separate vocabulary entries; six merged entries in prior JSON were split. Exercises and inverted answers checked against page 6; eight paragraph translations compared to page 7."
+  }
+}

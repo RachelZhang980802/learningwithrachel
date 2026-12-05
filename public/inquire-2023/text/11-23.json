@@ -1,0 +1,119 @@
+{
+  "title": "Rogue superintelligence and merging with machines: Inside the mind of OpenAI's chief scientist",
+  "byline": "Author/publication date not stated in handout.",
+  "body": [
+    "Better and better and better",
+    "In a world without OpenAI, Sutskever would still get an entry in the annals of AI history. An Israeli-Canadian, he was born in Soviet Russia but brought up in Jerusalem from the age of five (he still speaks Russian and Hebrew as well as English). He then moved to Canada to study at the University of Toronto with Geoffrey Hinton, the AI pioneer who went public with his fears about the technology he helped invent earlier this year. (Sutskever didn't want to comment on Hinton's pronouncements, but his new focus on rogue superintelligence suggests they're on the same page.)",
+    "Hinton would later share the Turing Award with Yann LeCun and Yoshua Bengio for their work on neural networks. But when Sutskever joined him in the early 2000s, most AI researchers believed neural networks were a dead end. Hinton was an exception. He was already training tiny models that could produce short strings of text one character at a time, says Sutskever: \"It was the beginning of generative AI right there. It was really cool—it just wasn't very good.\"",
+    "Sutskever was fascinated with brains: how they learned and how that process might be re-created, or at least mimicked, in machines. Like Hinton, he saw the potential of neural networks and the trial-and-error technique Hinton used to train them, called deep learning. \"It kept getting better and better and better,\" says Sutskever.",
+    "In 2012 Sutskever, Hinton, and another of Hinton's graduate students, Alex Krizhevsky, built a neural network called AlexNet that they trained to identify objects in photos far better than any other software around at the time. It was deep learning's Big Bang moment.",
+    "After many years of false starts, they had showed that neural networks were amazingly effective at pattern recognition after all. You just needed more data than most researchers had seen before (in this case, a million images from the ImageNet data set that Princeton University researcher Fei-Fei Li had been building since 2006) and an eye-watering amount of computer power.",
+    "The step change in compute came from a new kind of chip called a graphics processing unit (GPU), made by Nvidia. GPUs were designed to be lightning quick at throwing fast-moving video-game visuals onto screens. But the calculations that GPUs are good at— multiplying massive grids of numbers—happened to look a lot like the calculations needed to train neural networks.",
+    "Nvidia is now a trillion-dollar company. At the time it was desperate to find applications for its niche new hardware. \"When you invent a new technology, you have to be receptive to crazy ideas,\" says Nvidia CEO Jensen Huang. \"My state of mind was always to be looking for something quirky, and the idea that neural networks would transform computer science—that was an outrageously quirky idea.\"",
+    "Huang says that Nvidia sent the Toronto team a couple of GPUs to try when they were working on AlexNet. But they wanted the newest version, a chip called the GTX 580 that was fast selling out in stores. According to Huang, Sutskever drove across the border from Toronto to New York to buy some. \"People were lined up around the corner,\" says Huang. \"I don't know how he did it—I'm pretty sure you were only allowed to buy one each; we had a very strict policy of one GPU per gamer—but he apparently filled a trunk with them. That trunk full of GTX 580s changed the world.\"",
+    "It's a great story—it just might not be true. Sutskever insists he bought those first GPUs online. But such myth-making is commonplace in this buzzy business. Sutskever himself is more humble: \"I thought, like, if I could make even an ounce of real progress, I would consider that a success,\" he says. \"The real-world impact felt so far away because computers were so puny back then.\"",
+    "After the success of AlexNet, Google came knocking. It acquired Hinton's spin-off company DNNresearch and hired Sutskever. At Google Sutskever showed that deep learning's powers of pattern recognition could be applied to sequences of data, such as words and sentences, as well as images. \"Ilya has always been interested in language,\" says Sutskever's former colleague Jeff Dean, who is now Google's chief scientist: \"We've had great discussions over the years. Ilya has a strong intuitive sense about where things might go.\""
+  ],
+  "paragraphTranslations": [
+    "越来越好，越来越好",
+    "在没有 OpenAI 的世界里，苏特斯维尔依然会载入人工智能历史的篇章。他是一位以色列裔加拿大人，出生于苏联俄罗斯，但从五岁起在耶路撒冷成长（他仍然能说俄语、希伯来语和英语）。之后他前往加拿大，在多伦多大学与人工智能先驱杰弗里·辛顿一起学习。辛顿今年早些时候公开表达了他对自己所创造的技术的担忧。（苏特斯维尔不想对辛顿的声明发表评论，但他现在关注于“失控超级智能”这一话题，表明他们观点一致。）",
+    "霍林顿后来与Yann LeCun和Yoshua Bengio共同获得了图灵奖，因为他们在神经网络领域做出了贡献。但当苏特斯维尔在2000年代初加入他时，大多数人工智能研究人员认为神经网络已经无路可走。但霍林顿是个例外。据苏特斯维尔说，他当时正在训练小型模型，这些模型能够一次处理一个字符，生成短文本串：“这就是生成式人工智能的开端。真的很酷——只是效果并不理想。”",
+    "苏特斯克弗对大脑很着迷：他们如何学习，以及这一过程如何能在机器中被重现或至少模仿。与辛顿一样，他也看到了神经网络的潜力，以及辛顿用于训练它们的试错方法，即深度学习。“它越来越好，越来越好，”苏特斯克弗说。",
+    "2012年，Sutskever、Hinton以及Hinton的另一位研究生Alex Krizhevsky共同构建了一个名为AlexNet的神经网络。他们训练该网络后，在识别照片中的物体方面表现得远优于当时其他任何软件。这标志着深度学习的起步阶段。",
+    "经过多年的尝试失败，他们最终证明了神经网络在模式识别方面确实非常有效。你只需要比大多数研究人员拥有的更多数据（在这个例子中，是普林斯顿大学研究员费费·李自2006年起一直在构建的ImageNet数据集中的一百万张图像），以及大量的计算机算力。",
+    "计算设备的变革源于一种名为图形处理单元（GPU）的新类型芯片，由英伟达公司生产。GPU被设计成能够以极快的速度将快速移动的电子游戏画面呈现在屏幕上。但GPU擅长的计算——即大量数字网格的乘法——与训练神经网络所需的计算方式非常相似。",
+    "Nvidia现在已是一家价值万亿美元的公司。当时，它迫切希望找到其新型硬件的应用场景。“当你发明一项新技术时，必须接受各种疯狂的想法，”Nvidia首席执行官詹森·黄说。“我的心态一直是寻找一些特别的东西，而神经网络能改变计算机科学这一想法，则是一个极其特别的想法。”",
+    "黄说，Nvidia在托尔多团队开发AlexNet时，送了他们几块GPU让他们使用。但他们想要的是最新版本——即名为GTX 580的芯片，这种产品在商店里非常畅销。据黄说，Sutskever从托尔多开车到纽约购买了一些GPU。“人们都在街角排队等候，”黄说。“我不知道他是怎么做到的——我很确定每人只能购买一块；我们有一项非常严格的规定：每个玩家只能获得一块GPU——但他显然把一箱GPU装进了车里。那箱GTX 580改变了世界。”",
+    "这是一个很棒的故事——但可能并非真实。苏特斯维尔坚称他是在网上购买了那些最初的GPU。不过，这种制造神话的行为在这个竞争激烈的行业中很常见。苏特斯维尔本人则更加谦逊：“我想，如果我能取得哪怕一点真正的进展，我就认为那是成功，”他说。“因为当时计算机性能太差，实际影响似乎遥不可及。”",
+    "在AlexNet取得成功后，谷歌开始行动。它收购了Hinton的衍生公司DNNresearch，并聘请了Sutskever。在谷歌，Sutskever证明了深度学习在模式识别方面的能力可以应用于数据序列，如单词、句子以及图像。Sutskever的前同事、现担任谷歌首席科学家的杰夫·迪恩说：“伊利亚一直对语言很感兴趣。这些年来我们进行了许多精彩的讨论。伊利亚对事物的发展方向有着强烈的直觉感知。”"
+  ],
+  "vocabulary": [
+    {
+      "term": "annals",
+      "text": "annals /ˈænlz/ n. 编年史，历史记载\n○ an official record of events or activities year by year;\nhistorical records\n○ e.g. His deeds went down in the annals of British\nhistory. 他的事迹已载入英国史册。",
+      "meaning": "编年史，历史记载"
+    },
+    {
+      "term": "bring up (brought up)",
+      "text": "bring up (brought up) 抚养，培养\n○ to care for a child, teaching him or her how to behave,\netc.\n○ e.g. a well/badly brought up child 一个教养良好 / 不好\n的孩子\n○ e.g. He was brought up by his aunt. 他是由姑姑抚养大\n的。\n○ 【 SYN 】 raise",
+      "meaning": "抚养，培养"
+    },
+    {
+      "term": "on the same page",
+      "text": "on the same page 达成共识\n○ If two or more people or groups are on the same page,\nthey agree about what they are trying to achieve.\n○ e.g. It was an effort to get us all on the same page. 这是\n为了让我们达成共识。",
+      "meaning": "达成共识"
+    },
+    {
+      "term": "dead end",
+      "text": "dead end 困境，僵局\n○ a point at which you can make no further progress in\nwhat you are doing\n○ e.g. We had come to a dead end in our research. 我们的\n研究工作已陷入绝境。\n○ e.g. This line of investigation could prove to be a\ncomplete dead end. 这种调查到头来可能是完全没有结果\n的。",
+      "meaning": "困境，僵局"
+    },
+    {
+      "term": "mimic (mimicked)",
+      "text": "mimic (mimicked) /ˈmɪmɪk/ v. 模仿（人的言行举止）\n○ to copy the way sb. speaks, moves, behaves, etc.,\nespecially in order to make other people laugh\n○ e.g. He mimicked her southern accent. 他模仿她的南方\n口音。\n○ e.g. She's always mimicking the teachers. 她总喜欢模仿\n老师的言谈举止。",
+      "meaning": "模仿（人的言行举止）"
+    },
+    {
+      "term": "trial and error (trial-and-error)",
+      "text": "trial and error (trial-and-error) 试错\n○ the process of solving a problem by trying various\nmethods until you find a method that is successful\n○ e.g. Children learn to use computer programs by trial\nand error. 孩子们通过反复摸索才学会运用计算机程序。",
+      "meaning": "试错"
+    },
+    {
+      "term": "eye-watering",
+      "text": "eye-watering /ˈaɪ wɔːtərɪŋ/ adj. 难以想象的\n○ (informal) so high or extreme that it is difficult or painful\nto think about it\n○ e.g. eye-watering fare increases 票价上涨，令人咋舌\n○ e.g. The losses announced so far are eye-watering. 迄今\n为止公布的损失令人瞠目。\n更多优质资源加微信：ｃｏｃ２３５４",
+      "meaning": "难以想象的"
+    },
+    {
+      "term": "grid (grids)",
+      "text": "grid (grids) / ɡ rɪd/ n. 网格，方格\n○ a pattern of straight lines, usually crossing each other to\nform squares\n○ e.g. New York's grid of streets 纽约网格状的街道",
+      "meaning": "网格，方格"
+    },
+    {
+      "term": "niche",
+      "text": "niche /niːʃ/ ， /nɪtʃ/ adj. （产品）针对特定小群体的\n○ (of products, services or interests) appealing to only a\nsmall section of the population\n○ e.g. a niche market 利基市场\n○ e.g. We see niche products as one of our strengths. 我们\n将小众产品视为我们的优势之一。",
+      "meaning": "产品）针对特定小群体的"
+    },
+    {
+      "term": "receptive",
+      "text": "receptive /rɪˈseptɪv/ adj. （对观点、建议等）愿意倾听的，\n乐于接受的\n○ (receptive to sth.) willing to listen to or to accept new\nideas or suggestions\n○ e.g. She was always receptive to new ideas. 她总是愿意\n接受新观点。\n○ e.g. He gave an impressive speech to a receptive\naudience. 他做了一次感人的讲演，听众深受感动。\n○ 【 SYN 】 responsive",
+      "meaning": "对观点、建议等）愿意倾听的， 乐于接受的"
+    },
+    {
+      "term": "puny",
+      "text": "puny /ˈpjuːni/ adj. 弱小的；微不足道的\n○ small and weak\n○ e.g. The lamb was a puny little thing. 羊羔瘦小孱弱。\n○ 【 SYN 】 feeble\n○ not very impressive\n○ e.g. They laughed at my puny efforts. 他们嘲笑我微不\n足道的努力。",
+      "meaning": "弱小的；微不足道的"
+    },
+    {
+      "term": "spin-off",
+      "text": "spin-off /ˈspɪn ɒf/ n. 附带结果；衍生品，衍生剧\n○ an unexpected but useful result of an activity that is\ndesigned to produce sth. else\n○ e.g. the spin-off effects of recycling waste 垃圾回收的附\n带影响\n○ e.g. commercial spin-offs from medical research 医学\n研究的商业衍生品\n○ a book, a film, a television programme, or an object that\nis based on a book, film or television series that has been\nvery successful\n○ e.g. The TV comedy series is a spin-off of the original\nmovie. 这部电视喜剧是原电影的衍生剧。",
+      "meaning": "附带结果；衍生品，衍生剧"
+    },
+    {
+      "term": "intuitive",
+      "text": "intuitive /ɪnˈtjuːɪtɪv/ adj. 直觉的\n○ (of ideas) obtained by using your feelings rather than by\nconsidering the facts\n○ e.g. He had an intuitive sense of what the reader wanted.\n他能直觉地感到读者需要什么。",
+      "meaning": "直觉的"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词（或词组）\n______:  a point at which you can make no further progress in what you are doing\n______:  to copy the way sb. speaks, moves, behaves, etc., especially in order to make other people\nlaugh\n\n2. 一词多义\nWhich of the following underlined word is closest in meaning to the one in the sentence \"An Israeli-\nCanadian, he was born in Soviet Russia but brought up in Jerusalem from the age of five (he still\nspeaks Russian and Hebrew as well as English).\"? ____\nA. He was brought up by his grandparents.\nB. He was brought up on a charge of drunken driving.\nC. Click with the right mouse button to bring up a new menu.\nD. I had a sandwich for lunch and promptly brought it up again.\n\n3. 翻译：根据给定中文回译英文\n就算在一个没有 OpenAI 的世界里，苏茨克弗（Sutskever）仍然会在人工智能的历史上占有一席\n之地。\n_____________________________________________________________________________________\n_________________________________________________________________",
+  "answers": "1.dead end;mimic\n2.4\n3.In a world without OpenAI, Sutskever would still get an entry in the annals of Al history.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "brought up",
+    "options": [
+      "brought up",
+      "brought up",
+      "bring up",
+      "brought it up"
+    ]
+  },
+  "optionMeanings": [
+    "抚养长大",
+    "培养",
+    "弹出",
+    "提出"
+  ]
+}

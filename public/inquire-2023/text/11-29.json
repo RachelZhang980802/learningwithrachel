@@ -1,0 +1,179 @@
+{
+  "title": "Rogue superintelligence and merging with machines: Inside the mind of OpenAI's chief scientist",
+  "byline": "Author/publication date not stated in handout.",
+  "body": [
+    "But Sutskever didn't remain at Google for long. In 2014, he was recruited to become a cofounder of OpenAI. Backed by $1 billion (from Altman, Elon Musk, Peter Thiel, Microsoft, Y Combinator, and others) plus a massive dose of Silicon Valley swagger, the new company set its sights from the start on developing AGI, a prospect that few took seriously at the time.",
+    "With Sutskever on board, the brains behind the bucks, the swagger was understandable. Up until then, he had been on a roll, getting more and more out of neural networks. His reputation preceded him, making him a major catch, says Dalton Caldwell, managing director of investments at Y Combinator.",
+    "\"I remember Sam [Altman] referring to Ilya as one of the most respected researchers in the world,\" says Caldwell. \"He thought that Ilya would be able to attract a lot of top AI talent. He even mentioned that Yoshua Bengio, one of the world's top AI experts, believed that it would be unlikely to find a better candidate than Ilya to be OpenAI's lead scientist.\"",
+    "And yet at first OpenAI floundered. \"There was a period of time when we were starting OpenAI when I wasn't exactly sure how the progress would continue,\" says Sutskever. \"But I had one very explicit belief, which is: one doesn't bet against deep learning.",
+    "Somehow, every time you run into an obstacle, within six months or a year researchers find a way around it.\"",
+    "His faith paid off. The first of OpenAI's GPT large language models (the name stands for \"generative pretrained transformer\") appeared in 2016. Then came GPT-2 and GPT-3. Then DALL-E, the striking text-to-image model. Nobody was building anything as good. With each release, OpenAI raised the bar for what was thought possible.",
+    "Managing expectations",
+    "Last November, OpenAI released a free-to-use chatbot that repackaged some of its existing tech. It reset the agenda of the entire industry.",
+    "At the time, OpenAI had no idea what it was putting out. Expectations inside the company couldn't have been lower, says Sutskever: \"I will admit, to my slight embarrassment—I don't know if I should, but what the hell, it is true—when we made ChatGPT, I didn't know if it was any good. When you asked it a factual question, it gave you a wrong answer. I thought it was going to be so unimpressive that people would say, 'Why are you doing this? This is so boring!'\"",
+    "The draw was the convenience, says Sutskever. The large language model under ChatGPT's hood had been around for months. But wrapping that in an accessible interface and giving it away for free made billions of people aware for the first time of what OpenAI and others were building.",
+    "\"That first-time experience is what hooked people,\" says Sutskever. \"The first time you use it, I think it's almost a spiritual experience. You go, 'Oh my God, this computer seems to understand.'\"",
+    "OpenAI amassed 100 million users in less than two months, many of them dazzled by this stunning new toy. Aaron Levie, CEO of the storage firm Box, summed up the vibe in the week after launch when he tweeted: \"ChatGPT is one of those rare moments in technology where you see a glimmer of how everything is going to be different going forward.\"",
+    "That wonder collapses as soon as ChatGPT says something stupid. But by then it doesn't matter. That glimpse of what was possible is enough, says Sutskever. ChatGPT changed people's horizons.",
+    "\"AGI stopped being a dirty word in the field of machine learning,\" he says. \"That was a big change. The attitude that people have taken historically has been: AI doesn't work, every step is very difficult, you have to fight for every ounce of progress. And when people came with big proclamations about AGI, researchers would say, 'What are you talking about? This doesn't work, that doesn't work. There are so many problems.' But with ChatGPT it started to feel different.\"",
+    "And that shift only started to happen a year ago? \"It happened because of ChatGPT,\" he says. \"ChatGPT has allowed machine-learning researchers to dream.\"",
+    "Evangelists from the start, OpenAI's scientists have been stoking those dreams with blog posts and speaking tours. And it is working: \"We have people now talking about how far AI will go—people who talk about AGI, or superintelligence.\" And it's not just researchers. \"Governments are talking about it,\" says Sutskever. \"It's crazy.\""
+  ],
+  "paragraphTranslations": [
+    "但苏特斯维尔在谷歌的任期并不长。2014年，他被招募加入OpenAI作为联合创始人。该公司获得了10亿美元的资金支持（来自阿尔特曼、埃隆·马斯克、彼得·蒂尔、微软、Y Combinator等机构），再加上硅谷的强大支持，从一开始就致力于发展通用人工智能，这在当时几乎无人认真对待这一前景。",
+    "有苏特斯维尔在，这位网络技术的核心人物，他的自信和气场是可以理解的。直到那时，他的表现一直很出色，从神经网络中获得的成果也越来越多。Y Combinator的投资总监达顿·考德威尔表示，他的声誉已经为他铺平了道路，使他成为一个重要的目标。",
+    "“我记得萨姆·阿尔特曼称伊利亚是世界上最受尊敬的学者之一，”卡尔德威尔说，“他认为伊利亚能够吸引许多顶尖的人工智能人才。他甚至提到，世界顶级人工智能专家约舒亚·本吉奥认为，很难找到比伊利亚更合适的候选人来担任OpenAI的首席科学家。”",
+    "然而，最初 OpenAI 进展缓慢。“有一段时间，当我们创建 OpenAI 时，我并不确定发展会如何继续，”苏特斯维尔说，“但我有一个非常明确的信念：不能对深度学习持怀疑态度。”",
+    "不知为何，每次遇到障碍时，在六个月或一年之内，研究人员总能找到绕过它的方法。",
+    "他的信念得到了回报。OpenAI的首个GPT大语言模型（其名称代表“生成式预训练变换器”）于2016年问世。随后出现了GPT-2和GPT-3。再之后是DALL-E，那款出色的文本转图像模型。当时没有人能开发出如此优秀的产品。随着一个又一个模型的发布，OpenAI不断提高了人们认为可能达到的标准。",
+    "管理预期",
+    "去年11月，OpenAI发布了一款免费使用的聊天机器人，该机器人重新整合了其部分现有技术。这改变了整个行业的格局。",
+    "当时，OpenAI根本不知道自己要推出什么产品。苏特斯维尔说，公司内的预期可能更低了：“我得承认，有点尴尬——我不知道是否应该承认，但不管怎样，这是事实——当我们推出ChatGPT时，我不知道它是否好用。当你问它一个事实性问题时，它给出的答案却是错误的。我以为它会如此无趣，以至于人们会说：‘为什么你要做这个？太无聊了！’”",
+    "苏特斯维尔说，这种便利性是关键。ChatGPT背后的那个大型语言模型已经存在了好几个月。但将其封装在易于使用的界面中并免费提供，让数十亿人第一次意识到OpenAI等机构正在开发什么。",
+    "“这种初次体验正是吸引人们的关键，”苏特斯维尔说。“第一次使用它时，我觉得几乎是一种精神层面的体验。你会想：‘天啊，这台电脑似乎真的能理解。’”",
+    "OpenAI在不到两个月的时间里吸引了1亿用户，其中许多人被这个令人惊叹的新工具所吸引。存储公司Box的CEO亚伦·莱维在发布后的第一周通过推文描述了这种氛围：“ChatGPT是科技领域中那些罕见的时刻之一，你能在其中看到未来一切将会有所不同的曙光。”",
+    "当 ChatGPT 说出一些愚蠢的话时，这种奇迹就立刻破灭了。但到那时已无关紧要。苏特斯克弗说，能看到可能的可能性就足够了。ChatGPT 改变了人们的视野。",
+    "“AGI不再成为机器学习领域的贬义词了，”他说。“这是一个巨大的变化。从历史上看，人们的态度一直是：AI行不通，每一步都很困难，必须努力争取每一分进展。当人们提出关于AGI的宏大主张时，研究人员会说：‘你们在说什么？这行不通，那也不行。存在太多问题。’但有了ChatGPT之后，情况开始有所不同了。”",
+    "而这种变化直到一年前才开始出现？“这是因为ChatGPT的缘故，”他说。“ChatGPT让机器学习研究人员能够畅想未来。”",
+    "从一开始，OpenAI的科学家们就通过博客文章和演讲活动来激发这些梦想。而且这确实有效：“现在有人在谈论人工智能将发展到什么程度——那些谈论通用人工智能或超智能的人。”而且不只是研究人员在讨论。Sutskever说：“政府也在谈论这件事。这太疯狂了。”"
+  ],
+  "vocabulary": [
+    {
+      "term": "swagger",
+      "text": "swagger /ˈswæ ɡə (r)/ n. 神气十足，大摇大摆\n○ (disapproving) a way of walking or behaving that seems\n​\ntoo confident\n○ e.g. She walked to the front of the class with a swagger.\n她昂首阔步地走到全班同学面前。",
+      "meaning": "神气十足，大摇大摆"
+    },
+    {
+      "term": "set one's sights on sth./on doing sth. (set its sights)",
+      "text": "set one's sights on sth./on doing sth. (set its sights) 把目标\n定在，设定目标\n○ to decide that you want sth. and to try very hard to get it\n○ e.g. She's set her sights on getting into Harvard. 她立志\n要进哈佛大学。\n○ e.g. I had set my sights on a career in journalism. 我打\n算从事新闻工作。",
+      "meaning": "把目标 定在，设定目标"
+    },
+    {
+      "term": "on board",
+      "text": "on board 已经加入某个团队、组织或计划\n○ as part of a group or team, especially for a special\npurpose\n○ e.g. Let's bring Rob on board for the Saudi deal—he's\nthe expert. 让罗伯加入沙特的交易吧，他懂行。",
+      "meaning": "已经加入某个团队、组织或计划"
+    },
+    {
+      "term": "be on a roll (had been on a roll)",
+      "text": "be on a roll (had been on a roll) 在一段时间内连续取得好\n运或取得成功\n○ (informal) to be experiencing a period of success at\nwhat you are doing\n○ e.g. Don't stop me now—I'm on a roll! 别拦我，我正走\n运呢！",
+      "meaning": "在一段时间内连续取得好 运或取得成功"
+    },
+    {
+      "term": "precede (preceded)",
+      "text": "precede (preceded) /prɪˈsiːd/ v. 处在 …… 之前，先于\n○ (formal) to happen before sth. or come before sth./sb. in\norder\n○ e.g. the years preceding the war 战前的岁月\n○ e.g. His resignation was preceded by weeks of\nspeculation. 在他辞职之前，有关的猜测已持续了几个星\n期。",
+      "meaning": "处在 …… 之前，先于"
+    },
+    {
+      "term": "catch",
+      "text": "catch /kætʃ/ n. 接住，截住（某物，尤指球）\n；理想的丈夫（或\n妻子），合适的合作伙伴\n○ an act of catching sth., for example a ball\n○ e.g. Roger made some brilliant catches at today's game.\n罗杰在今天的比赛中接了几次漂亮的球。\n○ (old-fashioned) a person that other people see as a good\nperson to marry, employ, etc.\n○ e.g. He's a good catch. 他很 “ 抢手 ” 。",
+      "meaning": "接住，截住（某物，尤指球） ；理想的丈夫（或 妻子），合适的合作伙伴"
+    },
+    {
+      "term": "flounder (floundered)",
+      "text": "flounder (floundered) /ˈflaʊndə(r)/ v. 困难重重\n○ to have a lot of problems and to be in danger of failing\ncompletely\n○ e.g. At that time the industry was floundering. 那时这个\n行业举步维艰。",
+      "meaning": "困难重重"
+    },
+    {
+      "term": "raise the bar (raised the bar)",
+      "text": "raise the bar (raised the bar) 提高标准，提高期望\n○ to set a new, higher standard of quality or performance\n○ e.g. This latest computer game raises the bar for\ninterface design. 这款最新的电脑游戏提高了界面设计的\n标准。\n○ e.g. The factory has raised the bar on productivity, food\nsafety and quality. 工厂提高了在生产力、食品安全和质\n量方面的标准。\n更多优质资源加微信：ｃｏｃ２３５４",
+      "meaning": "提高标准，提高期望"
+    },
+    {
+      "term": "factual",
+      "text": "factual /ˈfæktʃuəl/ adj. 真实的，事实的\n○ based on or containing facts\n○ e.g. He fails to distinguish factual information from\nopinion. 他无法区分事实信息和观点。\n○ e.g. The story is a factual account of events in early\naviation. 这个故事是对早期航空事件的真实叙述。",
+      "meaning": "真实的，事实的"
+    },
+    {
+      "term": "unimpressive",
+      "text": "unimpressive /ˌʌnɪmˈpresɪv/ adj. 不惹人注意的\n○ ordinary; not special in any way\n○ e.g. His academic record was unimpressive. 他的学业成\n绩平平。\n○ e.g. The house itself was unimpressive but the location\nwas spectacular. 房子本身不起眼，但位置却很不错。",
+      "meaning": "不惹人注意的"
+    },
+    {
+      "term": "draw",
+      "text": "draw /drɔː/ n. 有吸引力的人（或事物）\n○ a person, a thing or an event that attracts a lot of people\n○ e.g. She is currently one of the biggest draws on the\nIrish music scene. 她是目前爱尔兰音乐界最受欢迎的人\n物之一。\n○ 【 SYN 】 attraction",
+      "meaning": "有吸引力的人（或事物）"
+    },
+    {
+      "term": "under the hood (under ChatGPT's hood)",
+      "text": "under the hood (under ChatGPT's hood) 在表面之下，在\n某物的内部工作过程中\n○ at the fundamental level of how sth. works rather than\nat the obvious surface level\n○ e.g. They are urging potential job seekers to take a look\nunder the hood of industry. 他们敦促潜在的求职者深入了\n解这个行业。",
+      "meaning": "在表面之下，在 某物的内部工作过程中"
+    },
+    {
+      "term": "accessible",
+      "text": "accessible /əkˈsesəbl/ adj. 易得到的，可使用的\n○ that can be reached, entered, used, seen, etc.\n○ e.g. These documents are not accessible to the public.\n公众无法看到这些文件。\n○ e.g. The remote desert area is accessible only by\nhelicopter. 只有乘直升机才能进入那遥远的荒漠地区。",
+      "meaning": "易得到的，可使用的"
+    },
+    {
+      "term": "hook (hooked)",
+      "text": "hook (hooked) /hʊk/ v. 吸引\n○ to attract sb.'s attention or encourage them to buy a\nproduct or service\n○ e.g. Once people have tried this product, they will be\nhooked for life. 人们一旦试用过这种产品，就会终身着迷。",
+      "meaning": "吸引"
+    },
+    {
+      "term": "amass (amassed)",
+      "text": "amass (amassed) /əˈmæs/ v. 积累，积聚\n○ to collect sth., especially in large quantities over a\nperiod of time\n○ e.g. He amassed a fortune from silver mining. 他靠开采\n银矿积累了一笔财富。\n○ e.g. They amassed enough evidence to convict her. 他们\n收集到了足够多的证据定她的罪。\n○ 【 SYN 】 accumulate",
+      "meaning": "积累，积聚"
+    },
+    {
+      "term": "dazzle (dazzled)",
+      "text": "dazzle (dazzled) /ˈdæzl/ v. 使惊叹，使眼花缭乱\n○ to impress sb. a lot with your beauty, skill, etc.\n○ e.g. He was dazzled by the warmth of her smile. 她那温\n柔的微笑使他神魂颠倒。",
+      "meaning": "使惊叹，使眼花缭乱"
+    },
+    {
+      "term": "stunning",
+      "text": "stunning /ˈstʌnɪŋ/ adj. 极好的，极吸引人的\n○ (rather informal) extremely attractive or impressive\n○ e.g. a stunning view of the lake 无比美丽的湖光水色\n人惊叹。\n○ 【 SYN 】 beautiful",
+      "meaning": "极好的，极吸引人的"
+    },
+    {
+      "term": "vibes (vibe)",
+      "text": "vibes (vibe) /vaɪbz/ n. 气氛\n○ (informal) a mood or an atmosphere produced by a\nparticular person, thing or place\n○ e.g. good/bad vibes 氛围好 / 不好\n○ e.g. The vibes weren't right. 这气氛不对头。",
+      "meaning": "气氛"
+    },
+    {
+      "term": "glimmer",
+      "text": "glimmer /ˈ ɡ lɪmə(r)/ n. 微光；少许\n○ a small unsteady light\n○ e.g. We could see a glimmer of light on the far shore. 我\n们可以看到对岸微微闪烁的灯光。\n○ a small sign of sth.\n○ e.g. a glimmer of hope 一线希望\n○ e.g. I caught the glimmer of a smile in his eyes. 我看到\n他眼里闪现出一丝笑意。",
+      "meaning": "微光；少许"
+    },
+    {
+      "term": "be a dirty word (being a dirty word)",
+      "text": "be a dirty word (being a dirty word) 犯忌的话题，犯忌的\n字眼\n○ to be a subject or an idea that people think is bad or\nmorally wrong\n○ e.g. Profit is not a dirty word around here. 在这里，赢\n利不是一个犯忌的字眼。",
+      "meaning": "犯忌的话题，犯忌的 字眼"
+    },
+    {
+      "term": "proclamation (proclamations)",
+      "text": "proclamation (proclamations) /ˌprɒkləˈmeɪʃn/ n. 正式的公\n更多优质资源加微信：ｃｏｃ２３５４\n○ an official statement about something important that is\nmade to the public; the act of making an official statement\n○ e.g. The government restricted the use of water by\nproclamation. 政府公布限制用水。",
+      "meaning": "正式的公 更多优质资源加微信：ｃｏｃ２３５４"
+    },
+    {
+      "term": "evangelist (Evangelists)",
+      "text": "evangelist (Evangelists) /ɪˈvændʒəlɪst/ n. （事业等的）热心\n拥护者\n○ a person who enthusiastically tries to persuade people\nto believe in sth., appreciate sth., etc.\n○ e.g. I've always been an evangelist for new technology.\n我一直是新技术的拥护者。",
+      "meaning": "事业等的）热心 拥护者"
+    },
+    {
+      "term": "stoke (stoking)",
+      "text": "stoke (stoking) /stəʊk/ v. 给 …… 添煤，给 …… 添柴火；\n激起（某种感觉）；煽动，加剧\n○ to add fuel to a fire, etc.\n○ e.g. to stoke up a fire with more coal 往火里再添一些煤\n○ to make people feel sth. more strongly\n○ e.g. to stoke up envy 激起妒忌\n○ e.g. The publicity was intended to stoke up interest in\nher music. 宣传活动旨在增进人们对她音乐的兴趣。\n○ to make sth. increase or develop more quickly\n○ e.g. They were accused of stoking the crisis. 他们被指\n控煽动这场危机。\n○ e.g. The measures would stoke up inflation. 这些措施将\n加剧通货膨胀。",
+      "meaning": "给 …… 添煤，给 …… 添柴火； 激起（某种感觉）；煽动，加剧"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词（或词组）\n______:  a way of walking or behaving that seems too confident\n______:  as part of a group or team, especially for a special purpose\n\n2. 一词多义\nWhich of the following underlined word is closest in meaning to the one in the sentence \"The draw\nwas the convenience, says Sutskever.\"? ____\nA. The match ended in a two-all draw.\nB. She took one last draw from the cigarette.\nC. I'm now going to call on the President to make the draw.\nD. We need someone at the event who'll be a big draw and attract the paying public.\n\n3. 翻译：根据给定中文回译英文\n在那之前，他一直在积累自己的声誉，越来越多地从神经网络中得到好处。\n_____________________________________________________________________________________\n_____________________________________________________________________________________",
+  "answers": "1.swagger; on board\n2.D\n3. Up until then, he had been on a roll, getting more and more out of neural networks.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "draw",
+    "options": [
+      "draw",
+      "draw",
+      "draw",
+      "draw"
+    ]
+  },
+  "optionMeanings": [
+    "平局",
+    "拉出",
+    "抽签",
+    "吸引观众"
+  ]
+}

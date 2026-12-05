@@ -1,0 +1,94 @@
+{
+  "title": "The laureates explained the central role of banks in financial crises",
+  "byline": "署名与来源：原稿未载，待核实",
+  "body": [
+    "Diamond and Dybvig's model",
+    "Douglas Diamond and Philip Dybvig showed that the problems we have described can best be solved by institutions that are constructed exactly like banks. In an article from 1983, Diamond and Dybvig develop a theoretical model that explains how banks create liquidity for savers, while borrowers can access long-term financing. Despite this model being relatively simple, it captures the central mechanisms of banking – why it works, but also how the system is inherently vulnerable and thus needs regulation.",
+    "The model in the article is based upon households saving some of their income, as well as needing to be able to withdraw their money when they wish. No one knows in advance whether and when the need for money will arise, but this does not happen at the same time for every household. Meanwhile, there are investment projects that need financing. These projects are profitable in the longterm, but if they are terminated early, the returns will be very low.",
+    "In an economy without banks, the households must make direct investments in these projects. Households that need money at short notice will be forced to terminate the projects early, and will consequently experience very poor returns, with only a small amount of money available for consumption. On the other hand, households that do not need to terminate projects early will enjoy good returns and higher consumption. In such a situation, households will demand a solution that allows them to instantly access their money without this leading to very low returns. Because this solution will be valuable, they will be prepared to accept somewhat lower long-term returns.",
+    "In their article, Diamond and Dybvig explain how banks naturally arise as intermediaries and provide this solution. The bank offers accounts where households can deposit their money. It then lends the money to long-term projects. Depositors can withdraw their money when they want, without losing as much as if they had made a direct investment but terminated the project early. These higher returns are financed by households that save for longer thus giving up some long-term returns, compared to if they had made a direct investment in the project.",
+    "Banks create money",
+    "Diamond and Dybvig show that this process is how banks create liquidity. The money in the depositors' accounts is a liability for the bank, while the bank's assets consist of loans to long-term projects. The bank's assets have a long maturity, because it promises borrowers that they will not need to pay back their loans early. On the other hand, the bank's liabilities have a short maturity; depositors can access their money whenever they want. The bank is an intermediary that transforms assets with long maturity into bank accounts with short maturity. This is usually called maturity transformation.",
+    "Savers can use their deposit accounts for direct payments. The bank has thus created money, not from thin air but from the long-term investment projects to which it has lent money. Banks are sometimes criticised for creating money, but here we see that this is precisely why they exist.",
+    "Vulnerable to rumours",
+    "It is easy to see that maturity transformation is valuable to society, but the laureates also demonstrate that the banks' business model is vulnerable. A rumour may start, saying that more savers than the bank can cope with are about to withdraw their money. Regardless of whether this rumour is true, it can send depositors rushing to the bank to withdraw their money in case the bank goes bankrupt. A bank run ensues. In an attempt to pay all its depositors, the bank is forced to recover its loans early, leading to long-term investment projects being terminated prematurely and assets being sold in fire sales. The resulting losses may cause the bank to collapse. The mechanism that Bernanke showed was the trigger for the depression in the 1930s is thus a direct consequence of banks' inherent vulnerability.",
+    "Diamond and Dybvig also present a solution to the problem of bank vulnerability, in the form of deposit insurance from the government. When depositors know that the state has guaranteed their money, they no longer need to rush to the bank as soon as rumours start about a bank run. This stops a bank run before it starts. The existence of a deposit insurance therefore entails, in theory, that it never needs to be used. This explains why most countries have now implemented these schemes.",
+    "Banks monitor borrowers…",
+    "In an article from 1984, Diamond analyses the conditions necessary for banks to take on another important task, namely monitoring borrowers to ensure they honour their commitments.",
+    "In reality, most investments are risky. Returns depend on factors such as general uncertainty and on how well the borrower has done their job. A borrower could try to avoid paying their debts by claiming that an investment failed due to bad luck. To prevent this, going bankrupt needs to be costly for borrowers. However, even borrowers who have done their jobs well and not wasted any money can sometimes go bankrupt, which creates unnecessary costs to society.",
+    "In his article, Diamond assumes that the bank can monitor borrowers at a certain cost. The bank makes an initial credit evaluation and then follows how the investment is progressing. Thanks to this, many bankruptcies can be avoided and societal costs are reduced. Without the bank as an intermediary, this type of monitoring would be too difficult or overly costly. All the individuals who have directly or indirectly invested in a project can hardly be expected to monitor that their money has been well managed. Instead, this monitoring is delegated to the bank.",
+    "…but who monitors the banks?",
+    "However, one difficulty remains. If the bank is monitoring the borrowers – who is monitoring the banks? In practice, we cannot rely on each depositor knowing whether the bank is doing its job properly. One of the conclusions in Diamond's article is that the way in which banks are organised means they do not need to be monitored by the depositors.",
+    "If the bank cuts corners on monitoring borrowers, it risks large losses on its loans. The bank would thus be unable to repay what it promised its depositors and collapse. Therefore, it is in the bank's own interest to monitor its borrowers without the depositors needing to monitor the bank.",
+    "Even if the bank performs its monitoring duties well, it will incur losses on some of its loans. However, the risk that a major bank will collapse due to this is small, as long as the bank manages its lending activities in a responsible manner. This is because a bank grants loans to a large number of borrowers. Even if a few borrowers default on their loans, the losses across all loans will be small and predictable.",
+    "Not putting all their eggs in the same basket reduces the average risk in the bank's loans portfolio. Thanks to the bank acting as an intermediary, the costs are reduced for bankruptcy and monitoring borrowers. This benefits society as a whole.",
+    "Diamond's model explains how the existence of banks leads to a reduction in the cost of transferring savings to productive investments, known as the cost of credit intermediation. This cost reduction allows a larger number of societally valuable investment projects to be financed. If many banks fail at the same time, such as during the depression of the 1930s, the cost of credit intermediation increases so dramatically that much of the economy stops functioning. Monitoring requires knowledge that dissipates when a bank fails, and this knowledge takes time to recreate; the consequences of bank failures are therefore not only extremely negative, but also long term."
+  ],
+  "paragraphTranslations": [
+    "戴蒙德与迪布维格的模型",
+    "道格拉斯 · 戴蒙德（Douglas Diamond）和菲利普 · 迪布维格（Philip Dybvig）表明，我们所描述的问题可以被像银行这样构建的机构所解决。在 1983 年的一篇文章中，戴蒙德和迪布维格推演了一个理论模型，解释了银行如何为储户提供流动性，并让借款人能够获得长期的融资。尽管这个模型相对简单，但它抓住了银行业的核心机制 —— 它为何运作，并且展示了系统为什么从本质上是脆弱的因而需要监管法规。",
+    "文章中的模型是搭建在一个家庭将其收入的一部分存了起来，并且当需要的时候能够取出钱的基础上。没人能够提前知道是否需要钱以及什么时候需要钱，但不是每一家庭的需求都会在同一个时间发生。同时，有投资项目需要融资支持。从长远来看，这些项目是有利可图的，但如果过早终止，回报将非常低。",
+    "在一个没有银行存在的经济体中，每家每户需要直接投资到这些项目中。急需用钱的家庭将被迫提前终止项目，结果将是收益非",
+    "常低，只有少量的钱可以消费。而对于那些不用提早结束投资项目的家庭就能够获得好的收益与更多的可支配财富。在这种情况下，家庭将需要一种解决方案，允许他们立即提取他们的钱，而不会导致非常低的回报。因为这个解决方案将是有价值的，他们将准备接受较低的长期回报。",
+    "在他们的文章中，戴蒙德与迪布维格解释了银行如何自然地成为中介并提供这种解决方案。银行提供账户，让各家各户能够存钱进银行。然后把钱借给长期项目。储户可以随时提取他们的钱，而不需要因直接投资又提前结束项目而损失那么多收益。与直接投资于该项目相比，那些储蓄时间较长的家庭放弃了一些长期回报，从而为这些较高的回报提供了资金。",
+    "银行创造金钱",
+    "戴蒙德和迪布维格展示了这样的流程就是银行如何创造流动性的过程。在储户银行账户中的钱是银行的负债，与此同时银行的资产是由想长期项目的借款组成的。这家银行的资产期限很长，因为它向借款人承诺他们不需要提前偿还贷款。另一方面，银行的负债具有短期限，储户可以随时用他们存在银行的钱。银行就是一个将长期限资产转换为短期限存款的中介机构。这通常被称为期限转换。",
+    "储户可以使用他们的存款账户直接付款。因此，中国央行不是凭空创造货币，而是从其借出的长期限项目中获得的。银行有时因创造货币而受到批评，但在这里我们看到，这正是它们存在的原因。",
+    "在应对谣言方面是脆弱的",
+    "显而易见的是，期限转换对于社会是有价值的，但诺贝尔奖的主们同样展示了银行的商业模式是脆弱的。一个谣言可能会开始散布，说银行已经应对不了那么多的储户的提款了。不管这个谣言是否为真的 , 这会让储户冲向银行撤回他们的资金 , 以防银行破产。银行挤兑随之而来。为了偿还所有储户，银行被迫提前收回贷款，导致长期资产在尚未成熟的情况被终结，资产被贱卖。由此造成的损失可能导致银行倒闭。因此， 伯南克展示的触发 1930 年代大萧条的机制，就是银行内在弱点的直接结果。",
+    "戴蒙德与迪布维格还提出了解决银行脆弱性问题的方案，即政府提供存款保险的形式。当存款人知道国家已经为他们的钱提供了担保时，他们不再需要在银行挤兑的谣言一开始就冲向银行。 这可以将挤兑扼杀在摇篮中。因此，存款保险的存在在理论上意味着它永远不需要被使用。这解释了为什么大多数国家现在已经实施了这些计划。",
+    "银行监控着借款人的行为 ……",
+    "在 1984 年的一篇文章中，戴蒙德分析了银行承担另一项重要任务的必要条件，即监控借款人以确保他们履行承诺。",
+    "事实上，大多数投资都是有风险的。 投资回报与一般不确定性以及借款人的表现等情况有关。借款人可以尝试不还钱，并声称因为运气不好投资失败了。为了避免这样的事情发生，客户破产需要变得非常的代价高昂。然而，即使借款人很好地完成了他们的工作，没有浪费任何钱，有时也会破产，这给社会带来了不必要的成本。",
+    "戴蒙德在他的文章中假设，银行可以以一定的成本监控借款人。银行进行初步的信用评估，然后跟踪投资的进展情况。由于这一点，许多破产可以避免，社会成本降低。如果没有银行作为中介，这种类型的监控将会过于困难或成本过高。那些直接或间接投资投资与一个项目的个人，无法期待他们能够监控他们的钱是否被妥善的使用了。相反，监督的职能授权给了银行。",
+    "…… 但谁来监管银行呢 ?",
+    "然而，还有一个困难。如果银行在监控借款人，那么谁在监控银行呢？在实践中，我们不能指望每个储户都知道银行是否正确地履行了自己的职责。戴蒙德文章的结论之一是，银行的组织方式意味着它们不需要受到储户的监督。",
+    "如果银行在监控借款人方面偷工减料，它的贷款将面临巨大损失的风险。因此，银行将无法偿还其对储户的承诺，从而倒闭。因此，监控借款人而不需要储户监控银行符合银行自身的利益。",
+    "即使该银行很好地履行了监管职责，它也会在部分贷款上蒙受损失。然而，只要银行以负责任的方式管理其贷款活动，大银行因此倒闭的风险是很小的。这是因为银行向大量借款人发放贷款。即使少数借款人拖欠贷款，所有贷款的损失也将是小的和可预测的。不把所有的鸡蛋放在同一个篮子里降低了银行贷款组合的平均风险。由于银行作为中介，破产和监督借款人的成本降低了。这有利于整个社会。",
+    "戴蒙德的模型解释了银行的存在如何导致将储蓄转移到生产性投资的成本降低，这被称为信贷中介成本。这种成本的降低使更多有社会价值的投资项目得以融资。如果许多银行同时倒闭，比如 20 世纪 30 年代的大萧条时期，信贷中介的成本就会急剧上升，导致经济的大部分部门停止运转。监控需要的知识在银行倒闭时就会消散，而重建这些知识需要时间 ; 因此，银行倒闭的后果不仅极其负面，而且是长期的。"
+  ],
+  "vocabulary": [
+    {
+      "term": "liquidity",
+      "text": "liquidity /lɪˈkwɪdəti/ n. 资产变现能力\n○ when a business or a person has money or goods that can\nbe sold to pay debts",
+      "meaning": "资产变现能力"
+    },
+    {
+      "term": "inherent (inherently)",
+      "text": "inherent (inherently) /ɪn'hɪər(ə)nt/ adj. 固有的，内在的，\n与生俱来的\n○ existing as a natural or basic part of sth.\n○ e.g. There are risks inherent in almost every sport. 每一项\n运动都本来就有风险。\n○ e.g. I have an inherent distrust of lawyers. 我对律师带有\n固有的不信任。",
+      "meaning": "固有的，内在的，与生俱来的"
+    },
+    {
+      "term": "terminate (terminated)",
+      "text": "terminate (terminated) /ˈtɜːməneɪt/ v.（使）结束，（使）\n终止\n○ If something terminates, or if you terminate it, it ends.\n○ e.g. The court ruled that the contract must be terminated.\n法庭裁决该合同必须终止。",
+      "meaning": "（使）结束，（使）终止"
+    },
+    {
+      "term": "at short notice",
+      "text": "at short notice 一通知到就，在短时间内，立刻\n○ only a short time before sth. happens\n○ e.g. I can't cancel my plans at such short notice. 这么晚通\n知我，我改变不了我之前的安排了。",
+      "meaning": "一通知到就，在短时间内，立刻"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词或词组\n______: existing as a natural or basic part of sth.\n______: only a short time before sth. happens\n2. 一词多义\nWhich of the following underlined word is closest in meaning to the one in the sentence \"In an attempt to\npay all its depositors, the bank is forced to recover its loans early, leading to long-term investment projects\nbeing terminated prematurely and assets being sold in fire sales.\"? ____\nA. He's still recovering from his operation.\nB. The tourist industry is recovering to pre-war levels.\nC. Six bodies were recovered from the wreckage.\nD. It took her a few minutes to recover consciousness.\n3. 翻译：根据给定中文回译英文\n在储户银行账户中的钱是银行的负债，与此同时，银行的资产是由长期项目的贷款组成。\n_____________________________________________________________________________________\n_________________________________________________________________________________",
+  "answers": "1. inherent; at short notice\n2. C\n3. The money in the depositors' accounts is a liability for the bank, while the bank's assets consist of\nloans to long-term projects.",
+  "provenance": {
+    "source": "JY221031讲义丨查克 - 诺奖得主如何解释银行在金融危机中的角色 2.pdf",
+    "archiveDate": "2022-10-31",
+    "translation": "译文依据原稿整理；补译及段落对应仍待逐篇复核"
+  },
+  "optionMeanings": [
+    "从手术后康复",
+    "恢复到先前水平",
+    "找回；打捞出（遗体）",
+    "恢复（知觉）；苏醒"
+  ],
+  "exerciseFocus": {
+    "stem": "recover",
+    "options": [
+      "recovering",
+      "recovering",
+      "recovered",
+      "recover"
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "title": "What went wrong with Snap, Netflix and Uber?",
+  "byline": "The Economist, Published Oct. 31, 2022",
+  "body": [
+    "Despite superficial differences, digital darlings' business models rest on the same shaky pillars",
+    "When Evan Spiegel, boss of Snap, wrote in a leaked memo that the social-media firm had been \"punched in the face hard by 2022's new economic reality\", he might as well have been describing America's digital darlings as a whole. After a multi-year bull run, the sector is suffering a sharp correction. The NASDAQ index, home to many consumer-internet companies, has fallen by over 30% in the past 12 months; the Dow Jones Industrial Average, made up of less techie firms, is down by around 10%. Crunchbase, a data provider, estimates that American tech has already shed more than 45,000 jobs this year.",
+    "Macroeconomics is partly to blame. Soaring inflation and rising mortgage repayments are leading consumers to cut back on discretionary spending—and most digital offerings are discretionary. Even the industry's trillion-dollar giants have not been spared, despite continuing to rake in handsome profits. Alphabet, Amazon, Apple and Microsoft have collectively lost $2trn in market value in the past year.",
+    "If you think big tech has it bad, spare a thought for the not-so-big tech. In particular, three business models embraced by firms born after the dotcom crash of 2001—and subsequently by investors— are losing steam: the movers (which shuttle people or things around cities), the streamers (which offer music and TV online) and the creepers (which make money by watching their users and selling eerily well-targeted ads). Over the past year the firms that epitomise these business models—Uber and DoorDash; Netflix and Spotify; and Snap and Meta (which has tumbled spectacularly out of the trillion-dollar club)—have shed two-thirds of their market capitalisation on average (see chart).",
+    "Things could get worse. On November 1st Uber reported strong growth but, despite being the global leader in ride-hailing, another quarter of net losses. In its 13-year life it has so far torched $25bn of cash, equivalent to roughly half its current market value. DoorDash, the leader in food delivery, remains lossmaking. So do Spotify (despite rising revenue) and Snap (on top of sharply slowing sales). Netflix—a child of the 1990s but a streamer only since 2007—turns a profit but its revenue grew by just 6% year on year in the third quarter, compared with a historical average of more than 20%. Meta's revenues have now shrunk for two consecutive quarters.",
+    "On the surface, the movers, streamers and creepers—and their problems—look distinct. On closer inspection, however, their businesses all turn out to face the same main pitfalls: a misplaced faith in network effects, low barriers to entry and a dependence on someone else's platform.",
+    "Start with network effects, or \"flywheels\" in Silicon Valley speak— the idea that a product's value to a user rises with the number of users. Once the user base passes a certain threshold, the argument goes, the flywheel powers a self-perpetuating cycle of growth. This explains why so many startups seek growth at all cost, spending millions acquiring ever more customers to get the flywheel spinning.",
+    "Network effects are real. But they also have their limits. Uber believed that its headstart in ride-hailing gave it a ticket to riches, as more riders and drivers would mean less idle time for both, drawing ever more users into an unstoppable vortex. Instead, it encountered high unit costs and diminishing returns to scale: reducing average wait times from two minutes to one would require twice as many drivers, even though most riders would barely notice the difference. DoorDash's hungry consumers likewise only require so many alternative Indian restaurants to choose from. And what network effects the movers enjoy are local; a user in New York cares little about the popularity of the app in Los Angeles.",
+    "The second problem—low barriers to entry—is another supposed boon turned bane. Advances in technology, from smartphones to cloud computing, allowed all manner of startups, including the movers, streamers and creepers, to build consumer software cheaply and quickly. But that also meant that copycats soon emerged, and easy money allowed them to offer generous discounts to quickly build the minimum necessary scale.",
+    "Although at home Uber faces only one real ride-hailing rival, Lyft, its global expansion soon ran up against local rivals such as Didi in China or Grab and Gojek in South-East Asia. Meanwhile, the combination of relatively simple products and free-of-charge user experience means a new twist on social media can be enough for a new challenger to gain momentum: just try prying a teenager from TikTok.",
+    "The barriers to entry for the streamers are higher—Netflix and Spotify spend a lot of money making or licensing content. But they are not insurmountable for deep-pocketed rivals. To fend off the challenge from Disney, which is spending a total of $30bn a year on content, Netflix must keep splurging, too, to the tune of around $17bn a year. Like customer-acquisition costs for the movers, content costs eat into streamers' profits. Disney's streaming services lost $1.1bn in the second quarter of this year and the company has said that its Disney+ platform expects to lose money until 2024. Heavy investment explains why Netflix's free cashflow (the money companies generate after subtracting capital investments) is equal to only 6% of revenue.",
+    "The third flaw common to the three wobbly business models is their reliance on distribution platforms that are not their own. Uber and DoorDash pay a handsome fee to advertise on Apple's iPhone and Alphabet's Android app stores. Spotify forks over a 15% commission on subscriptions purchased on iPhones—a tax so annoying that it has filed a complaint against Apple over it. Netflix avoids the commission by forcing users to subscribe through their web browser, shifting the irritation to the customer—and quite possibly missing out on subscriptions.",
+    "Worst affected by the lack of their own rails are the creepers. Their dependence on the iPhone-Android duopoly is an existential threat. Apple's newish requirement that users give iPhone apps permission to track their activity across other apps and websites, a move replicated by Alphabet, may this year cost Meta $10bn in forgone revenue. Parler, a creeper favoured by the far right, was temporarily suspended by both Apple and Android. If American national-security hawks worried about TikTok's Chinese ownership get their way and force Apple and Alphabet to expel it from their app stores, the rising star of social media could find itself similarly thwacked."
+  ],
+  "paragraphTranslations": [
+    "表现欠佳的科技公司Snap, Netflix 与 Uber 出现了什么问题？\n\n除了表面的区别外 , 数字化宠儿们的商业模式基于相同的不稳定支柱",
+    "当 Snap 的老板埃文 · 斯皮格尔在一份被泄露的备忘录中写道，这家社交平台公司被 2022 年的新经济现实狠狠的教训了一番，他可能描述的是美国数字化宠儿们的整体情况。在经历了几年的牛市上涨后，科技板块迎来了急速的下跌修正。包含很多消费端互联网公司的纳斯达克指数在过去 12 个月中下跌超过 30%。道琼斯工业指数有更少的科技公司构成，下跌幅度在 10% 左右。Crunchbase 这家数据分析机构预测，美国的科技公司今年减少了 45,000 个工作岗位。",
+    "部分原因可归咎于宏观经济，通胀的高企与还贷压力的增加，让消费者减少对可选消费的支出，而数字化公司所提供的大部分都是可有可无的消费。即便是行业中的万亿美元巨头们也不能幸免，尽管他们依旧继续获得不菲的利润。字母表（谷歌的母公司）、亚马逊、苹果与微软在去年合计失去了 2 万亿的市值。",
+    "如果你觉得大型科技企业表现欠佳，那就看看那些没那么大的科技公司吧。在 2001 年的互联网泡沫崩溃后，初创公司大多采用三种商业模式，并随后获得了投资者的支持，但都正在失去发展动力：即搬运工模式（将人或物品在城市中来回移动），流媒体模式（提供在线音乐与电视服务），以及信息爬取模式 （通过观察其用户并通过精准得吓人的广告推送挣钱）。\n\n在过去的一年中，这些商业模式的代表，Uber 与 DoorDash, Netflix 与 Spotify, Snap 与 Meta （尤其是 Meta 已经跌出了万亿美元俱乐部了），平均损失掉了市值的三分之二。",
+    "事情可能还会更糟。在 11 月 1 日，Uber 财报揭示了该公司强劲的增长，但即便是全球领先的叫车软件，又是一个季度的净亏损。在其 13 年的历史中，它消耗掉了 250 亿美元的现金，差不多是它现在市场价值的一半。送餐行业领导者 DoorDash，依然亏损。Spotify 也一样亏，虽然收入在上涨，Snap 也亏，而且是在其销售额增速已经大幅下跌的基础上了。Netflix 成立于 1990 年代，但在 2007 年才转做流媒体，如今实现了盈利。但其 3 季度销售收入增长较去年同期增长 6%，相比之下其历史平均增速是超过20%。Meta 的销售收入已经连续两个季度缩水了。",
+    "表面来看，搬运工模式、流媒体模式与数据爬取模式所面临的问题是各异的。但更近距离的观察后会发现，这些商业模式都会面临同样的困局：对互联网效应的估计不准确，行业准入门槛低，对其他人的平台的依赖。",
+    "从网络效应开始谈起，或者在硅谷的话语中叫飞轮效应。这是关于产品对用户的价值会随着用户数量的增加而增加的理念。当用户基数超越一个阈值，其观点就是，飞轮将推动一个持续加强的增长循环。这就解释了为什么很多初创公司希望不惜一切代价地寻求增长，花掉数百万以获得更多的用户，好让飞轮转起来。",
+    "网络效应是存在的，但是它们有其局限性。Uber 相信其在叫车领域的先发优势给了富裕用户尝试的机会，随着更多的乘客与司机的加入，对于双方的等待时间会缩短，这会将更多的用户吸引进入这个无法阻止的循环中。但是，Uber 遇到了单位成本高企、规模带来的好处是逐步递减的情况。将平均等待时间从 2 分钟减到 1 分钟需要司机数量翻倍。即便如此，大部分乘客都几乎感受不到区别。DoorDash 的饥饿用户们也只能从有限的几个印度餐馆中选择食物。对于搬运工模式来说，互联网效应是本地化的；纽约的用户不会关心这个 APP 在洛杉矶有多么流行。",
+    "第二个问题是低门槛，这是另一因福得祸的因素。从智能手机到云计算的科技进步，让各类初创企业，包括搬运工模式、流媒体模式与数据爬取模式的公司能够低廉迅速地打造客户端软件。但这同样意味着模仿者会迅速出现，充足的资金支持会允许他们能够提供慷慨的折扣，这样能够迅速获得最低需要的用户规模。",
+    "虽然 Uber 在（美国）本土只需要面对一个真正的竞争对手 Lyft，但其全球扩张中意外地需要面对本地竞争，比如中国的滴滴，东南亚的 Grab 和 Gojek。与此同时，将一个相对简单的产品与一个免费的用户体验相结合，再加上一个新的对社交平台的小变化，就足够让一个新应用（挑战现有产品）并获得发展动力，只需要看看 TikTok 上的十几岁年轻人在做什么就知道了。",
+    "流媒体的进入门槛要高一些，Netflix 与 Spotify 花了很多钱来制作内容或是给内容发放许可。但这些门槛对于不差钱的竞争对手来说不是不能攻克的。为了应对迪士尼的挑战，其每年在内容上的花费达到 300 亿美元，Netflix 必须继续撒钱，达到每年 170 亿美元的水平。就像搬运工模式企业获客需要带来成本那样，流媒体的内容创造成本对其利润是一种侵蚀。迪士尼的流媒体服务今年二季度亏损 11 亿美元，公司表示 Disney+ 平台预计将继续亏损至 2024 年。重金投资解释了为什么 Netflix 的自由现金流，也就是公司产生的现金减去资本投资，等于收入的 6%。",
+    "第三个共通的缺陷，就这三个不牢靠的商业模式都依赖于不是他们自己的分销平台。Uber 与 DoorDash 需要给苹果的 iPhone 与谷歌字母表的安卓应用商店支付可观的费用来做广告。Spotify 将在 iPhone 上的订阅购买费用的 15% 交给苹果，这是一个非常让人讨厌的税，它已经正式投诉苹果公司了。Neflix 避免此类手续费的方式就是强迫用户在它自己的网站上订阅，将麻烦转嫁给用户 ——但很可能用户就不订阅了。",
+    "因为缺少其自身的渠道而最受影响的是数据爬取模式 APP。他们对苹果与安卓双寡头的依赖是一个关乎生死存亡的威胁。苹果最新的要求是要用户允许 iPhone 跟踪其他应用与网页的活动，此举也被谷歌字母表所效仿，这在今年可能会给 Meta 带来 100 亿美元的收入减少。Parler 是一个极右主义者喜欢的数据爬取模式应用，暂时被苹果与安卓禁用了。如果美国国家安全的鹰派人员担心抖音背后的中国老板获得了他们想要的，并要求苹果与谷歌将其从应用商店通驱除，社交媒体新星可能会遭到类似的暴击。"
+  ],
+  "vocabulary": [
+    {
+      "term": "superficial",
+      "text": "superficial /ˌsuːpəˈfɪʃəl/ adj. 肤浅的，浅薄的，不深入的\n○ never thinking about things that are serious or important,\ninvolving only the most obvious things\n○ e.g. The article was written at a very superficial level. 文章\n写的比较肤浅。",
+      "meaning": "肤浅的，浅薄的，不深入的"
+    },
+    {
+      "term": "rest on sth. (rest on)",
+      "text": "rest on sth. (rest on) 基于，以 … 为基础\n○ to be based on sth., depend on sth.\n○ e.g. Our success rests on an increase in sales. 我们的成功\n依赖于销量的上涨。",
+      "meaning": "基于，以 … 为基础"
+    },
+    {
+      "term": "shaky",
+      "text": "shaky /ˈʃeɪki/ adj. （因年迈、疾病或惊吓而）摇晃的，颤抖的，\n衰弱的\n○ weak and unsteady because of old age, illness, or shock\n○ e.g. a shaky voice 颤抖的声音",
+      "meaning": "（因年迈、疾病或惊吓而）摇晃的，颤抖的，衰弱的"
+    },
+    {
+      "term": "techie",
+      "text": "techie /ˈteki/ n.（精通计算机和电子设备的）技术人员\n○ someone who knows a lot about computers and electronic\nequipment",
+      "meaning": "（精通计算机和电子设备的）技术人员"
+    },
+    {
+      "term": "mortgage",
+      "text": "mortgage /ˈmɔːɡɪdʒ/ n. 抵押贷款，按揭\n○ a legal arrangement by which you borrow money from a\nbank or similar organization in order to buy a house, and pay\nback the money over a period of years\n○ e.g. Your building society or bank will help arrange a\nmortgage. 你加入的购房互助协会或银行将会给你安排抵\n押贷款。",
+      "meaning": "抵押贷款，按揭"
+    },
+    {
+      "term": "discretionary",
+      "text": "discretionary /dɪˈskreʃənəri/ adj. 自由决定的，酌情决定的\n○ not controlled by strict rules, but decided on by someone in\na position of authority\n○ e.g. the court's discretionary powers 法庭的酌情决定权",
+      "meaning": "自由决定的，酌情决定的"
+    },
+    {
+      "term": "spare (spared)",
+      "text": "spare (spared) /speə/ v. 使免受（损坏或伤亡），幸免\n○ to not damage or harm someone or something, even though\nother people or things are being damaged, killed, or destroyed\n○ e.g. I could not understand why I had been spared and they\nhad not. 我不明白为什么我得以幸免，而他们却没有。",
+      "meaning": "使免受（损坏或伤亡），幸免"
+    },
+    {
+      "term": "rake in sth. (rake in)",
+      "text": "rake in sth. (rake in) 赚大钱（尤指轻易地）\n○ to earn a lot of money, especially when it is done easily\n○ e.g. The movie raked in more than $300 million. 这部电影\n轻易赚了 3 亿多美元。",
+      "meaning": "赚大钱（尤指轻易地）"
+    },
+    {
+      "term": "spare",
+      "text": "spare /speə/ v. 拨出，抽出，腾出（时间、金钱或人手等）\n○ to give time, money or space to someone, especially when\nit is difficult for you\n○ e.g. I'd love to come, but I can't spare the time. 我想来，\n但我抽不出时间来。\n○ spare a thought for sb. 想一想某人，为某人想想（某\n人的处境比你要糟）\n○ to think about another person who is in a worse situation\nthan you are\n○ e.g. Spare a thought for Nick, who's doing his exams right\nnow. 想想尼克吧，他现在正在考试呢。",
+      "meaning": "拨出，抽出，腾出（时间、金钱或人手等）"
+    },
+    {
+      "term": "shuttle",
+      "text": "shuttle /ˈʃʌtl/ v. 穿梭往返（两地）\n○ to travel frequently between two places\n○ e.g. Susan shuttles between Rotterdam and London for her\njob. 苏珊因为工作经常穿梭于鹿特丹和伦敦之间。",
+      "meaning": "穿梭往返（两地）"
+    },
+    {
+      "term": "eerily",
+      "text": "eerily /ˈɪərəli/ adv. 怪诞地，奇异地，可怕地\n○ in a strange and eerie manner\n○ e.g. The museum had closed for the night and it was eerily\nstill. 博物馆晚上关门了，寂静得可怕。\n○ eerie /ˈɪəri/ adj. 怪异可怕的\n○ strange and frightening\n○ e.g. the eerie sound of an owl hooting at night 夜间猫头鹰\n那怪异恐怖的叫声",
+      "meaning": "怪诞地，奇异地，可怕地"
+    },
+    {
+      "term": "epitomise",
+      "text": "epitomise /ɪ'pɪtəmaɪz/ v. 成为 … 的典范（或典型）\n○ to be a perfect example of sth.\n○ e.g. The fighting qualities of the team are epitomised by\nthe captain. 这个队的战斗精神从队长身上体现出来。",
+      "meaning": "成为 … 的典范（或典型）"
+    },
+    {
+      "term": "tumble (tumbled)",
+      "text": "tumble (tumbled) /ˈtʌmbəl/ v.（价格或数字）猛跌，暴跌\n○ If prices or figures tumble, they go down suddenly and by\na large amount.\n○ e.g. Oil prices have tumbled. 石油价格猛跌。",
+      "meaning": "（价格或数字）猛跌，暴跌"
+    },
+    {
+      "term": "spectacular (spectacularly)",
+      "text": "spectacular (spectacularly) /spekˈtækjələ/ adj. 壮观的，精\n彩的，令人印象深刻的\n○ very impressive, exciting to look at\n○ e.g. a mountainous area with spectacular scenery 景色壮\n丽的山区",
+      "meaning": "壮观的，精彩的，令人印象深刻的"
+    },
+    {
+      "term": "torch (torched)",
+      "text": "torch (torched) /tɔːtʃ/ v. 放火烧，纵火烧（建筑物或汽车）\n○ to set fire to a building or vehicle deliberately in order to\ndestroy it\n○ e.g. They smashed a door to get in and then torched the\nwarehouse. 他们破门而入并将仓库付之一炬。",
+      "meaning": "放火烧，纵火烧（建筑物或汽车）"
+    },
+    {
+      "term": "consecutive",
+      "text": "consecutive /kənˈsekjətɪv/ adj. 连续的，不间断的\n○ consecutive numbers or periods of time follow one after\nthe other without any interruptions\n○ e.g. It had rained for four consecutive days. 雨接连下了四\n天。",
+      "meaning": "连续的，不间断的"
+    },
+    {
+      "term": "pitfall (pitfalls)",
+      "text": "pitfall (pitfalls) /ˈpɪtfɔːl/ n. （可能出现的）问题，困难，隐患，\n陷阱\n○ a problem or difficulty that is likely to happen in a\nparticular job, course of action, or activity\n○ e.g. He gave me advice on how to avoid the pitfalls of the\nlegal process. 他给了我一些建议，教我如何避免诉讼过程\n中的隐患。",
+      "meaning": "（可能出现的）问题，困难，隐患，陷阱"
+    },
+    {
+      "term": "threshold",
+      "text": "threshold /ˈθreʃhəʊld/ n. 门口，门槛\n○ the entrance to a room or building, or the area of floor or\nground at the entrance\n○ e.g. She opened the door and stepped across the threshold.\n她打开门，跨过门槛。",
+      "meaning": "门口，门槛"
+    },
+    {
+      "term": "perpetuate (perpetuating)",
+      "text": "perpetuate (perpetuating) /pəˈpetʃueɪt/ v. 使持续，使长久\n（尤指不好的事物）\n○ to make a situation, attitude etc., especially a bad one,\ncontinue to exist for a long time\n○ e.g. an education system that perpetuates the divisions in\nour society 使我们的社会持续分化的一种教育制度\n○ perpetual /pəˈpetʃuəl/ adj. 连续不断的，无休止的\n○ continuing for ever in the same way\n○ e.g. They lived in perpetual fear of being discovered. 他们\n一直都生活在被发现的恐惧中。",
+      "meaning": "使持续，使长久（尤指不好的事物）"
+    },
+    {
+      "term": "vortex",
+      "text": "vortex /ˈvɔːteks/ n. 旋风，漩涡；（感情或局势的）旋涡\n○ a mass of wind or water that spins quickly and pulls things\ninto its centre\n○ a situation that has a powerful effect on people's lives and\nthat influences their behaviour, even if they do not want it to\n○ e.g. the vortex of emotions surrounding the case 围绕这宗\n案件的感情旋涡",
+      "meaning": "旋风，漩涡；（感情或局势的）旋涡"
+    },
+    {
+      "term": "boon",
+      "text": "boon /buːn/ n. 裨益，为生活带来方便的东西，有用之物\n○ sth. that is very helpful and improves the quality of life\n○ e.g. Guide dog are a great boon to the partially sighted. 导\n盲犬对于视力不健全的人来说有很大帮助。",
+      "meaning": "裨益，为生活带来方便的东西，有用之物"
+    },
+    {
+      "term": "bane",
+      "text": "bane /beɪn/ n. 祸根，灾星\n○ something that causes trouble or makes people unhappy\n○ e.g. Drugs are the bane of the inner cities. 毒品是贫民区\n的祸害。",
+      "meaning": "祸根，灾星"
+    },
+    {
+      "term": "copycat (copycats)",
+      "text": "copycat (copycats) /ˈkɒpikæt/ n. 模仿他人行为（衣着等）\n的人（儿童用语，含贬义）\n○ someone who copies other people's clothes, behaviour,\nwork etc. – used by children to show disapproval",
+      "meaning": "模仿他人行为（衣着等）的人（儿童用语，含贬义）"
+    },
+    {
+      "term": "run up against sth. (ran up against)",
+      "text": "run up against sth. (ran up against) 遭遇（困难）\n○ to experience a difficulty\n○ e.g. The government is running up against considerable\nopposition to its tax reforms. 政府的税务改革遇到了相当大\n的阻力。",
+      "meaning": "遭遇（困难）"
+    },
+    {
+      "term": "insurmountable",
+      "text": "insurmountable /ˌɪnsəˈmaʊntəbəl/ adj. （困难）难以克服的，\n不可逾越的；（问题）难以处理的\n○ an insurmountable difficulty or problem is too large or\ndifficult to deal with\n○ e.g. The language difference proved an insurmountable\nbarrier. 语言差异是难以克服的障碍。",
+      "meaning": "（困难）难以克服的，不可逾越的；（问题）难以处理的"
+    },
+    {
+      "term": "fend sth./sb. off (fend off)",
+      "text": "fend sth./sb. off (fend off) 避开，回避（难题、批评等）\n○ to protect yourself from difficult questions, criticisms, etc.,\nespecially by avoiding them\n○ e.g. She managed to fend off questions about new tax\nincreases. 她设法避开了关于新增赋税的问题。",
+      "meaning": "避开，回避（难题、批评等）"
+    },
+    {
+      "term": "splurge (splurging)",
+      "text": "splurge (splurging) /splɜːdʒ/ v. 乱花钱，挥霍\n○ to spend more money than you can usually afford\n○ e.g. Within a couple of months, I'd splurged about £2,500\non clothes. 就在几个月时间里，我买衣服花掉了 2,500 英\n镑。",
+      "meaning": "乱花钱，挥霍"
+    },
+    {
+      "term": "subtract (subtracting)",
+      "text": "subtract (subtracting) /səbˈtrækt/ v. 减去，减掉\n○ to take a number or an amount from a larger number or\namount\n○ e.g. If you subtract 30 from 45, you get 15. 45 减 30 等于\n15。",
+      "meaning": "减去，减掉"
+    },
+    {
+      "term": "wobbly",
+      "text": "wobbly /ˈwɒbli/ adj. 摇摆的，摇晃的\n○ moving unsteadily from side to side\n○ e.g. a wobbly table 摇摇晃晃的桌子",
+      "meaning": "摇摆的，摇晃的"
+    },
+    {
+      "term": "fork over (forks over)",
+      "text": "fork over (forks over) 给予（钱），花费（钱）\n○ to give money to someone or something, or spend money\non something\n○ e.g. The arena won't be finished until private donors fork\nover more money. 体育场要等有了更多的私人捐助才能建\n成。",
+      "meaning": "给予（钱），花费（钱）"
+    },
+    {
+      "term": "duopoly",
+      "text": "duopoly /djuːˈɒpəli/ n.（商品或服务的）两强垄断\n○ a right to trade in a particular product or service, held by\nonly two companies or organizations",
+      "meaning": "（商品或服务的）两强垄断"
+    },
+    {
+      "term": "thwack (thwacked)",
+      "text": "thwack (thwacked) /θwæk/ 重击，拍打，使劲打\n○ to hit sb./sth. hard, making a short loud sound",
+      "meaning": "重击，拍打，使劲打"
+    }
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词或词组\n______: not controlled by strict rules, but decided on by someone in a position of authority\n______: very impressive, exciting to look at\n2. 一词多义\nWhich of the following underlined word is closest in meaning to the one in the sentence \"Even the\nindustry's trillion-dollar giants have not been spared, despite continuing to rake in handsome profits.\nAlphabet, Amazon, Apple and Microsoft have collectively lost $2trn in market value in the past year.\"?\n____\nA. He spared us the details, saying only that he had been injured in the war.\nB. I'd like you to come over when you can spare a couple of hours.\nC. I'll have some of that cake if it's going spare.\nD. No one knows why the gunman shot some people and spared others.\n3. 翻译：根据给定中文回译英文\n然而，更近距离的观察后会发现，这些商业模式都会面临同样的困局：对互联网效应的估计不准确、\n进入门槛低以及对其他人的平台依赖。\n_____________________________________________________________________________________\n_________________________________________________________________________________",
+  "answers": "1. discretionary; spectacular\n2. D\n3. On closer inspection, however, their businesses all turn out to face the same main pitfalls: a misplaced faith in network effects, low barriers to entry and a dependence on someone else's platform.",
+  "provenance": {
+    "source": "221125讲义丨查克 - 数字化宠儿们的商业模式基于相同的不稳定支柱  .pdf",
+    "archiveDate": "2022-11-25",
+    "translation": "译文依据原稿整理；补译及段落对应仍待逐篇复核"
+  },
+  "optionMeanings": [
+    "免去某人听细节的负担",
+    "腾出时间",
+    "多余、剩下可供享用的",
+    "饶某人一命"
+  ],
+  "exerciseFocus": {
+    "stem": "spared",
+    "options": [
+      "spared",
+      "spare",
+      "spare",
+      "spared"
+    ]
+  }
+}

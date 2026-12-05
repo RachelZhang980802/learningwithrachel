@@ -1,0 +1,105 @@
+{
+  "title": "Inside the 78 minutes that took down millions of Windows machines",
+  "byline": "By Tom Warren, The Verge, Published July 23, 2024",
+  "body": [
+    "CrowdStrike's faulty update has kicked off questions about how to avoid a similar tech disaster.",
+    "On Friday morning, shortly after midnight in New York, disaster started to unfold around the world. In Australia, shoppers were met with Blue Screen of Death (BSOD) messages at self-checkout aisles. In the UK, Sky News had to suspend its broadcast after servers and PCs started crashing. In Hong Kong and India, airport check-in desks began to fail. By the time morning rolled around in New York, millions of Windows computers had crashed, and a global tech disaster was underway.",
+    "In the early hours of the outage, there was confusion over what was going on. How were so many Windows machines suddenly showing a blue crash screen? \"Something super weird happening right now,\" Australian cybersecurity expert Troy Hunt wrote in a post on X. On Reddit, IT admins raised the alarm in a thread titled \"BSOD error in latest CrowdStrike update\" that has since racked up more than 20,000 replies.",
+    "The problems led to major airlines in the US grounding their fleets and workers in Europe across banks, hospitals, and other major institutions unable to log in to their systems. And it quickly became apparent that it was all due to one small file.",
+    "At 12:09AM ET on July 19th, cybersecurity company CrowdStrike released a faulty update to the Falcon security software it sells to help companies prevent malware, ransomware, and any other cyber threats from taking down their machines. It's widely used by businesses for important Windows systems, which is why the impact of the bad update was so immediate and felt so broadly.",
+    "CrowdStrike's update was supposed to be like any other silent update, automatically providing the very latest protections for its customers in a tiny file (just 40KB) that's distributed over the web. CrowdStrike issues these regularly without incident, and they're fairly common for security software. But this one was different. It exposed a massive flaw in the company's cybersecurity product, a catastrophe that was only ever one bad update away — and one that could have been easily avoided.",
+    "CrowdStrike's Falcon protection software operates in Windows at the kernel level, the core part of an operating system that has unrestricted access to system memory and hardware. Most other apps run at user mode level and don't need or get special access to the kernel. CrowdStrike's Falcon software uses a special driver that allows it to run at a lower level than most apps so it can detect threats across a Windows system.",
+    "Running at the kernel makes CrowdStrike's software far more capable as a line of defense — but also far more capable of causing problems. Kernel access makes it possible for the driver to create a memory corruption problem, which is what happened on Friday morning. Where the crash was occurring was at an instruction where it was trying to access some memory that wasn't valid.",
+    "CrowdStrike spotted the issues quickly, but the damage was already done. The company issued a fix 78 minutes after the original update went out. IT admins tried rebooting machines over and over and managed to get some back online if the network grabbed the update before CrowdStrike's driver killed the server or PC, but for many support workers, the fix has involved manually visiting the affected machines and deleting CrowdStrike's faulty content update.",
+    "But the bigger change would be to lock down Windows kernel access to prevent third-party drivers from crashing an entire PC. Ironically, Microsoft tried to do exactly this with Windows Vista but was met with resistance from cybersecurity vendors and EU regulators.",
+    "Microsoft tried to implement a feature known at the time as PatchGuard in Windows Vista in 2006, restricting third parties from accessing the kernel. McAfee and Symantec, the big two antivirus companies at the time, opposed Microsoft's changes, and Symantec even complained to the European Commission. Microsoft eventually backed down, allowing security vendors access to the kernel once again for security monitoring purposes."
+  ],
+  "paragraphTranslations": [
+    "CrowdStrike 发布的错误更新让人们开始反思和探讨如何防止类似技术灾难的再次发生。",
+    "周五清晨，纽约时间零点刚过，全球灾难开始上演。在澳大利亚，顾客在自助结账通道遇到了蓝屏提示。在英国，因为服务器和个人电脑的崩溃，天空新闻不得不暂停播出。在香港和印度，机场的值机柜台开始失灵。到了纽约时间早上，数百万台 Windows电脑已经崩溃，一场全球技术灾难正在上演。",
+    "在大规模宕机刚刚发生的几小时内，人们对发生了什么感到困惑。为什么突然有这么多 Windows 电脑显示蓝屏？ “ 有一些超级古怪的事情正在发生，” 澳大利亚网络安全专家特洛伊 · 亨特在 X 上的一篇帖子中写道。在 Reddit 上，IT 管理员在题为 “CrowdStrike最新更新中 BSOD 错误 ” 的帖子中发出警报，该帖子现已收到超过 2 万条回复。",
+    "这导致了美国主要航空公司飞机停飞，欧洲的银行、医院和其他主要机构的员工无法登录系统。很快人们就发现这一切都是由一个微小的文件所引起。",
+    "7 月 19 日午夜 12 点 09 分，网络安全公司 CrowdStrike 为旗下的 Falcon 安全软件发布了一个错误更新。该软件旨在帮助企业预防恶意软件、勒索软件以及其他网络威胁，确保其设备不受攻击。它被各个商业公司广泛使用，用来保护重要的 Windows 系统，因此这次错误更新的影响迅速而广泛。",
+    "CrowdStrike 的更新本应和其他静默更新一样，通过在网络上分发一个只有 40KB 的小文件，自动为客户提供最新的保护措施。CrowdStrike 定期发布这些更新，且从未出现过问题，这对于安全软件来说很常见。但这次有所不同。它暴露了该公司网络安全产品的一个重大缺陷。一场灾难仅仅因为一次错误的更新就可能发生，而这本可以轻易避免。",
+    "CrowdStrike 的 Falcon 保护软件在 Windows 内核层级运行，这是操作系统的核心部分，可以不受限制地访问系统内存和硬件。大多数其他应用程序都在用户态层级运行，不需要也不会获得访问内核的特殊权限。CrowdStrike 的 Falcon 软件使用了一个特殊的驱动程序，使其能够以低于大多数应用程序的级别运行，从而可以在整个 Windows 系统中检测到威胁。",
+    "CrowdStrike 的软件在内核模式下运行，使得它作为防御手段的能力大大增强，但同时，这也使得它更有可能导致问题。内核权限使驱动程序能够制造内存污染问题，这就是周五清晨发生的情况。出问题的地方是一行命令，它试图读取一些无效内存地址。",
+    "CrowdStrike 迅速发现了问题，但损害已经造成。该公司在最初更新发布 78 分钟后提供了修复方案。IT 管理员尝试反复重启机器，设法让一些机器重新联网，前提是网络在 CrowdStrike 的驱动程序使服务器或电脑崩溃之前获取了更新。但对于许多支持人员来说，修复问题需要手动访问受影响的机器，并删除 CrowdStrike 的错误更新内容。",
+    "但更大的改变将是锁定 Windows 内核权限，以防止第三方驱动程序导致整个 PC 崩溃。讽刺的是，微软曾试图在 Windows Vista中实现这一功能，但遭到了网络安全供应商和欧盟监管机构的抵制。",
+    "2006 年，微软在 Windows Vista 中尝试引入一项名为 “PatchGuard” 的功能，限制第三方访问内核。当时最大的两家杀毒软件公司McAfee 和 Symantec 反对微软的更改，Symantec 甚至向欧盟委员会提出投诉。最终，微软做出了让步，允许安全供应商再次访问内核，以便进行安全监控。"
+  ],
+  "exercise": "1. 根据英文释义写出文中出现的对应单词或词组\n\n\n_________: to collect something, such as profits or losses in a business, or points in a competition\n_________: the most basic level or core of an operating system of a computer, responsible for\nresource allocation, file management, and security\n\n\n\n\n2. 一词多义\n\n\nWhich of the following underlined words is closest in meaning to the one in the sentence \"Kernel\naccess makes it possible for the driver to create a memory corruption problem, which is what\nhappened on Friday morning.\"? ____\n\n\nA. I downloaded and installed the drivers.\nB. Woosnam sliced his drive into the bushes.\nC. The driver of the other car walked away from the crash with minor cuts and bruises.\nD. Housing is a key driver of the economy.\n\n\n\n\n3. 翻译：根据给定中文回译英文\n\n\n它暴露了该公司网络安全产品的一个重大缺陷。一场灾难仅仅因为一次错误的更新就可能发生，\n而这本可以轻易避免。\n\n\n_____________________________________________________________________________________\n_________________________________________________________________",
+  "answers": "1. rack up; kernel\n2. A\n3. It exposed a massive flaw in the company's cybersecurity product, a catastrophe that was only\never one bad update away — and one that could have been easily avoided.",
+  "vocabulary": [
+    {
+      "term": "unfold",
+      "text": "unfold /ʌnˈfəʊld/ v. （使）逐渐展现；展示；透露\n○ to be gradually made known; to gradually make sth.\nknown to other people\n○ e.g. The audience watched as the story unfolded before\ntheir eyes. 观众注视着剧情逐渐地展开。"
+    },
+    {
+      "term": "aisle (aisles)",
+      "text": "aisle (aisles) /aɪl/ n. （教堂、戏院、火车等座位间或超级\n市场货架间的）走道，过道\n○ a passage between rows of seats in a church, theatre,\ntrain, etc., or between rows of shelves in a supermarket\n○ e.g. an aisle seat (= in a plane) （飞机上）紧靠过道的座\n位"
+    },
+    {
+      "term": "underway",
+      "text": "underway /ˌʌndəˈweɪ/ adj. 进行中的\n○ If an activity is underway, it has already started. If an\nactivity gets underway, it starts.\n○ e.g. An investigation is underway to find out how the\ndisaster happened. 一项调查正在进行，以查明这场灾难\n是如何发生的。"
+    },
+    {
+      "term": "outage",
+      "text": "outage /ˈaʊtɪdʒ/ n. （电力或其他服务的）停止供应期；设\n备停开期\n○ a period when a power supply or other service is not\navailable or when equipment is closed down\n○ e.g. a power outage 停电期间"
+    },
+    {
+      "term": "rack up (racked up)",
+      "text": "rack up (racked up) 累积；聚集（某物）；累计（得分）\n○ to collect something, such as profits or losses in a\nbusiness, or points in a competition\n○ e.g. The company racked up $200 million in losses in\ntwo years. 公司两年内损失累计达 2 亿美元。"
+    },
+    {
+      "term": "ground (grounding)",
+      "text": "ground (grounding) /ɡraʊnd/ v. 使停飞；阻止 … 起飞\n○ to prevent an aircraft from taking off\n○ e.g. The balloon was grounded by strong winds. 热气球\n因强风停飞。"
+    },
+    {
+      "term": "fleet (fleets)",
+      "text": "fleet (fleets) /fliːt/ n. （同一机构或统一调度的）机群，车\n队\n○ a group of planes, buses, taxis, etc. travelling together\nor owned by the same organization\n○ e.g. the company's new fleet of vans 公司的新客货车队"
+    },
+    {
+      "term": "malware",
+      "text": "malware /ˈmælweə(r)/ n. 恶意软件\n○ a computer program designed specifically to damage or\ndisrupt a system, such as a virus\n○ e.g. the threat posed by malware 恶意软件带来的威胁"
+    },
+    {
+      "term": "ransomware",
+      "text": "ransomware /ˈrænsəmweə(r)/ n. 勒索软件，敲诈软件（封\n锁用户的计算机系统，付钱后方解封）\n○ a type of software that is designed to block access to a\ncomputer system until a sum of money is paid\n○ e.g. The criminals behind this particular ransomware\nattack demanded $192 from users to unlock their\ncomputer systems. 这次特殊的勒索软件攻击背后的罪犯\n要求用户支付 192 美元来解锁他们的计算机系统。"
+    },
+    {
+      "term": "kernel",
+      "text": "kernel /ˈkɜːnl/ n. （计算机操作系统的）核心程序\n○ the most basic level or core of an operating system\nof a computer, responsible for resource allocation, file\nmanagement, and security"
+    },
+    {
+      "term": "driver",
+      "text": "driver /ˈdraɪvə(r)/ n. 驱动程序\n○ software that controls the sending of data between a\ncomputer and a piece of equipment that is attached to it,\nsuch as a printer\n○ e.g. Printer driver software includes standard features\nsuch as print layout and fit-to-page printing. 打印机驱动程\n序软件包含标准功能，比如打印版面设定和符合纸张大\n小的打印。"
+    },
+    {
+      "term": "memory",
+      "text": "memory /ˈmeməri/ n. 存储器；内存\n○ the part of a computer where information is stored; the\namount of space in a computer for storing information\n○ e.g. Have you got enough memory available to run the\nprogram? 你有足够的内存运行这一程序吗？"
+    },
+    {
+      "term": "reboot (rebooting)",
+      "text": "reboot (rebooting) /ˌriːˈbuːt/ v. 重新启动\n○ if you reboot a computer or it reboots, you switch it off\nand then start it again immediately\n○ e.g. Once you've installed it and rebooted your PC,\nyou'll find two new icons in the Control Panel. 在你把它安\n装并重新启动计算机后，你会在控制面板上发现两个新\n图标。"
+    },
+    {
+      "term": "back down (backed down)",
+      "text": "back down (backed down) 放弃（别人强烈反对的要求、\n主张等）；认输\n○ to take back a demand, an opinion, etc. that other people\nare strongly opposed to; to admit defeat\n○ e.g. She refused to back down on a point of principle. 她\n在一个原则问题上拒绝让步。"
+    }
+  ],
+  "exerciseFocus": {
+    "stem": "driver",
+    "options": [
+      "drivers",
+      "drive",
+      "driver",
+      "driver"
+    ]
+  },
+  "optionMeanings": [
+    "设备驱动程序",
+    "（高尔夫）开球/击球",
+    "司机",
+    "推动因素"
+  ]
+}
