@@ -1,0 +1,250 @@
+"use client";
+
+import { Fragment, useEffect, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
+import grammarData from "./examinationGrammar.json";
+import wordData from "./examinationWords.json";
+
+const articleTitles = [
+  "I Become a Student", "Should the Robots Be Taxed?", "Roommates",
+  "Never Trust Appearances", "Courage",
+  "Reading", "What We Gain or Lose in Cities",
+  "The Guide to Being a Foodie Without Being Culturally Appropriative",
+  "Stop Telling Me to Travel like a Local, Okay?", "Two Ways of Seeing a River",
+];
+type Mode = "word" | "grammar";
+type Selection = { mode: Mode; article: string };
+type Question = (typeof grammarData)[number];
+type WordCard = (typeof wordData)["01"][number];
+const words: Record<string, WordCard[]> = wordData;
+const articles = Array.from({ length: 10 }, (_, i) => String(i + 1).padStart(2, "0"));
+const labels = ["A", "B", "C", "D"];
+const storageKey = "examination-grammar-v1";
+// Keep this signature tied to question content so a future revision cannot
+// display a saved answer against different options.
+const signatures = Object.fromEntries(grammarData.map(q => [q.id, JSON.stringify([q.prompt, q.options, q.answer])]));
+type SavedAnswers = Record<string, { selected: number; signature: string }>;
+
+function readSelection(): Selection {
+  const params = new URLSearchParams(window.location.search);
+  const requested = params.get("article") ?? "01";
+  return { mode: params.get("mode") === "grammar" ? "grammar" : "word", article: articles.includes(requested) ? requested : "01" };
+}
+
+function ArticleMenu({ mode, selection, onChoose }: { mode: Mode; selection: Selection; onChoose: (selection: Selection) => void }) {
+  const [open, setOpen] = useState(false);
+  const root = useRef<HTMLDivElement>(null);
+  const trigger = useRef<HTMLButtonElement>(null);
+  const links = useRef<Array<HTMLAnchorElement | null>>([]);
+  const label = mode === "word" ? "Word" : "Grammar";
+
+  useEffect(() => {
+    if (!open) return;
+    const outside = (event: PointerEvent) => {
+      if (!root.current?.contains(event.target as Node)) setOpen(false);
+    };
+    document.addEventListener("pointerdown", outside);
+    return () => document.removeEventListener("pointerdown", outside);
+  }, [open]);
+
+  function moveFocus(event: KeyboardEvent<HTMLAnchorElement>, index: number) {
+    const offset = event.key === "ArrowDown" ? 1 : event.key === "ArrowUp" ? -1 : 0;
+    if (offset || event.key === "Home" || event.key === "End") {
+      event.preventDefault();
+      const next = event.key === "Home" ? 0 : event.key === "End" ? 9 : (index + offset + 10) % 10;
+      links.current[next]?.focus();
+    }
+  }
+
+  return <div ref={root} className="exam-menu"
+    onPointerEnter={event => { if (event.pointerType === "mouse") setOpen(true); }}
+    onPointerLeave={event => {
+      if (event.pointerType === "mouse" && !root.current?.contains(document.activeElement)) setOpen(false);
+    }}
+    onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setOpen(false); }}
+    onKeyDown={event => {
+      if (event.key === "Escape") { event.preventDefault(); setOpen(false); trigger.current?.focus(); }
+    }}>
+    <button ref={trigger} type="button" className={selection.mode === mode ? "is-active" : ""}
+      aria-expanded={open} aria-controls={"exam-menu-" + mode}
+      onClick={() => setOpen(true)}
+      onKeyDown={event => {
+        if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+          event.preventDefault(); setOpen(true);
+          requestAnimationFrame(() => links.current[event.key === "ArrowUp" ? 9 : 0]?.focus());
+        }
+      }}>{label}<span className="exam-caret" aria-hidden="true">⌄</span></button>
+    <div id={"exam-menu-" + mode} className="exam-dropdown" hidden={!open} aria-label={label + " articles"}>
+      {articles.map((article, index) => <a key={article}
+        ref={node => { links.current[index] = node; }}
+        href={"/examination?mode=" + mode + "&article=" + article}
+        aria-current={selection.mode === mode && selection.article === article ? "page" : undefined}
+        onKeyDown={event => moveFocus(event, index)}
+        onClick={event => {
+          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+          event.preventDefault(); onChoose({ mode, article }); setOpen(false); trigger.current?.focus();
+        }}>
+        <span>Article {article}</span><small className="exam-menu-title">{articleTitles[index]}</small>
+      </a>)}
+    </div>
+  </div>;
+}
+
+function Pager({ index, total, onChange, noun }: { index: number; total: number; onChange: (index: number) => void; noun: string }) {
+  return <div className="exam-pager" aria-label={noun + " navigation"}>
+    <button type="button" onClick={() => onChange(index - 1)} disabled={index === 0} aria-label={"Previous " + noun}>← <span>Previous</span></button>
+    <output aria-live="polite" aria-label={noun + " progress"}>{index + 1} / {total}</output>
+    <button type="button" onClick={() => onChange(index + 1)} disabled={index === total - 1} aria-label={"Next " + noun}><span>Next</span> →</button>
+  </div>;
+}
+
+function WordQuiz({ card, index, total, article, onChange }: { card: WordCard; index: number; total: number; article: string; onChange: (index: number) => void }) {
+  const [flipped, setFlipped] = useState(false);
+  const [revealed, setRevealed] = useState<number[]>([]);
+  const wordParts = [...card.word.matchAll(/\S+/g)];
+  const blanks = card.missing;
+
+  return <section className="exam-word-workspace" aria-label={"Word Quiz Article " + article}>
+    <article className="exam-word-card" data-side={flipped ? "back" : "front"}>
+      <header><h1>Word Quiz</h1><span>Article {article}</span></header>
+      {flipped ? <div className="exam-word-back">
+        <h2>{card.word}</h2>
+        <p className="exam-word-meaning" lang="zh-CN"><i lang="en">{card.displayPartOfSpeech}</i> {card.meaning}</p>
+        <blockquote>{card.targetRanges.map(([start, end], index) => <Fragment key={start}>{card.sentence.slice(index === 0 ? 0 : card.targetRanges[index - 1][1], start)}<strong>{card.sentence.slice(start, end)}</strong></Fragment>)}{card.sentence.slice(card.targetEnd)}</blockquote>
+        <p className="exam-source">Article {article} · {card.sentenceId === 0 ? "Title" : "Sentence " + card.sentenceId}</p>
+      </div> : <div className="exam-word-front">
+        <div className="exam-letters" style={{ "--word-length": card.word.length } as CSSProperties} aria-label={"Complete this word " + [...card.word].map((letter, position) => blanks.includes(position) ? "blank" : letter).join(" ")}>
+          {wordParts.map(part => <span className="exam-letter-word" key={part.index}>{[...part[0]].map((letter, letterIndex) => { const position = part.index! + letterIndex; return blanks.includes(position)
+            ? <button key={position} type="button"
+              className={"exam-letter-blank" + (revealed.includes(position) ? " is-revealed" : "")}
+              onClick={() => setRevealed(old => old.includes(position) ? old : [...old, position])}
+              aria-label={revealed.includes(position)
+                ? "Missing letter " + (blanks.indexOf(position) + 1) + ": " + letter
+                : "Reveal missing letter " + (blanks.indexOf(position) + 1)}>
+              {revealed.includes(position) ? letter : ""}
+            </button>
+            : <span key={position} aria-hidden="true">{letter}</span>; })}</span>)}
+        </div>
+      </div>}
+      <button className="exam-flip" type="button" onClick={() => setFlipped(value => !value)}
+        aria-label={flipped ? "Show word front" : "Flip card to reveal word"} aria-pressed={flipped}>
+        <span aria-hidden="true">⟳</span> {flipped ? "Show front" : "Flip card"}
+      </button>
+    </article>
+    <Pager index={index} total={total} onChange={onChange} noun="card" />
+  </section>;
+}
+
+function GrammarQuiz({ question, index, total, article, selected, onAnswer, onChange }: {
+  question: Question; index: number; total: number; article: string; selected: number | undefined;
+  onAnswer: (value: number) => void; onChange: (index: number) => void;
+}) {
+  const [collapsedQuestion, setCollapsedQuestion] = useState<string | null>(null);
+  const feedbackHidden = collapsedQuestion === question.id;
+  const answered = selected !== undefined;
+  const correct = selected === question.answer;
+  return <section className="exam-grammar-workspace" aria-label={"Grammar Quiz Article " + article}>
+    <header className="exam-grammar-header">
+      <p>Grammar Quiz <span aria-hidden="true">·</span> Article {article}</p>
+      {answered && <div className="exam-focus"><h2>{question.focus}</h2></div>}
+    </header>
+    <h1 className="exam-prompt">{question.prompt}</h1>
+    <div className="exam-options" role="group" aria-label="Answer options">
+      {question.options.map((option, optionIndex) => {
+        const isCorrect = answered && optionIndex === question.answer;
+        const isWrong = answered && optionIndex === selected && !correct;
+        return <button type="button" key={labels[optionIndex]}
+          className={"exam-option" + (isCorrect ? " is-correct" : "") + (isWrong ? " is-wrong" : "")}
+          aria-pressed={selected === optionIndex} aria-disabled={answered}
+          onClick={() => { if (!answered) onAnswer(optionIndex); }}>
+          <span className="exam-option-label">{labels[optionIndex]}</span><span>{option}</span>
+          {isCorrect && <small aria-label="Correct answer">✓</small>}{isWrong && <small aria-label="Your incorrect selection">×</small>}
+        </button>;
+      })}
+    </div>
+    {answered && <>
+      {feedbackHidden && <button type="button" className="exam-show-feedback" aria-expanded={false} aria-controls={question.id + "-feedback"} onClick={() => setCollapsedQuestion(null)}>展开解析 ▾</button>}
+      <section id={question.id + "-feedback"} hidden={feedbackHidden} className={"exam-feedback" + (correct ? " is-correct" : " is-wrong")} aria-label="Answer feedback">
+      <header className="exam-feedback-result" lang="zh-CN"><span role="status">{correct ? "✓ 回答正确" : "× 回答错误"} · 正确答案 {labels[question.answer]}</span><button type="button" className="exam-hide-feedback" aria-expanded={true} aria-controls={question.id + "-feedback"} onClick={() => setCollapsedQuestion(question.id)}>收起解析 ▴</button></header>
+      <p lang="zh-CN">{question.explanation}</p>
+      <ol className="exam-option-reasons" aria-label="Option explanations">
+        {question.optionExplanations.map((reason, i) => <li key={labels[i]} lang="zh-CN"><b>{labels[i]} {i === question.answer ? "✓" : "×"}</b><span>{reason}</span></li>)}
+      </ol>
+      <details className="exam-connection"><summary>查看对应文章考点</summary>
+        <p>Article {question.connection.article} · {question.connection.location}</p>
+        {question.connection.quote && <blockquote>{question.connection.quote}</blockquote>}
+        {"topic" in question.connection && <p lang="zh-CN">{question.connection.topic}</p>}
+        {question.references.map(reference => <p key={reference.url}><a href={reference.url} target="_blank" rel="noreferrer">{reference.title} ↗</a></p>)}
+      </details>
+    </section></>}
+    <Pager index={index} total={total} onChange={onChange} noun="question" />
+  </section>;
+}
+
+export function ExaminationPage() {
+  const [selection, setSelection] = useState<Selection>({ mode: "word", article: "01" });
+  const [positions, setPositions] = useState<Record<string, number>>({});
+  const [answers, setAnswers] = useState<SavedAnswers>({});
+  const [restored, setRestored] = useState(false);
+  const workspace = useRef<HTMLDivElement>(null);
+  const key = selection.mode + "-" + selection.article;
+  const index = positions[key] ?? 0;
+  const cards = words[selection.article] ?? [];
+  const questions = grammarData.filter(q => q.article === selection.article);
+  const available = selection.mode === "word" ? cards.length > 0 : questions.length > 0;
+  const article = available ? selection.article : "01";
+
+  useEffect(() => {
+    const restoreUrl = () => setSelection(readSelection());
+    restoreUrl();
+    window.addEventListener("popstate", restoreUrl);
+    try {
+      const saved: unknown = JSON.parse(sessionStorage.getItem(storageKey) ?? "{}");
+      if (saved && typeof saved === "object" && !Array.isArray(saved)) {
+        const valid = Object.entries(saved).filter(([id, value]) =>
+          value && typeof value === "object" && Number.isInteger(value.selected) && value.selected >= 0 && value.selected < 4 && value.signature === signatures[id]);
+        setAnswers(Object.fromEntries(valid));
+      }
+    } catch { /* A fresh quiz remains usable when session storage is unavailable. */ }
+    setRestored(true);
+    return () => window.removeEventListener("popstate", restoreUrl);
+  }, []);
+
+  useEffect(() => {
+    if (!restored) return;
+    try { sessionStorage.setItem(storageKey, JSON.stringify(answers)); } catch { /* In-memory navigation still retains answers. */ }
+  }, [answers, restored]);
+
+  function choose(next: Selection) {
+    if (next.mode !== selection.mode || next.article !== selection.article) {
+      const url = new URL(window.location.href);
+      url.searchParams.set("mode", next.mode); url.searchParams.set("article", next.article);
+      window.history.pushState(null, "", url);
+      setSelection(next);
+      window.scrollTo({ top: 0 });
+    }
+  }
+
+  function changePosition(next: number) {
+    setPositions(old => ({ ...old, [key]: next }));
+    if (workspace.current && window.scrollY > workspace.current.offsetTop) workspace.current.scrollIntoView({ block: "start" });
+  }
+
+  const question = questions[index];
+  const answer = question && answers[question.id];
+  return <main className={"examination-page exam-article-" + article}>
+    <div className="exam-backdrop" aria-hidden="true"><img src={"/examination/article-" + article + (article === "07" ? "-cutout-complete.png" : Number(article) >= 6 ? "-cutout.png" : ".webp")} alt="" /></div>
+    <nav className="exam-nav" aria-label="Examination navigation">
+      <a className="exam-back" href="/?open=library#text">← <span>Back</span></a>
+      <ArticleMenu mode="word" selection={selection} onChoose={choose} />
+      <ArticleMenu mode="grammar" selection={selection} onChoose={choose} />
+    </nav>
+    <div ref={workspace} className="exam-workspace">
+      {available ? selection.mode === "word"
+        ? <WordQuiz key={key + "-" + index} card={cards[index]} index={index} total={cards.length} article={selection.article} onChange={changePosition} />
+        : <GrammarQuiz question={question} index={index} total={questions.length} article={selection.article}
+          selected={answer?.selected} onAnswer={selected => setAnswers(old => ({ ...old, [question.id]: { selected, signature: signatures[question.id] } }))}
+          onChange={changePosition} />
+        : <section className="exam-coming-soon"><p>{selection.mode === "word" ? "Word Quiz" : "Grammar Quiz"} · Article {selection.article}</p><h1>Coming soon</h1></section>}
+    </div>
+  </main>;
+}

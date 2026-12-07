@@ -1,0 +1,36 @@
+{
+  "mode": "built-in image_gen",
+  "purpose": "Extract original foreground illustration and text; use genuine transparent PNG over original paper tile.",
+  "assets": [
+    {
+      "article": "06",
+      "prompt": "Use case: background-extraction. Edit target: the supplied Article 06 illustration. Make an exact transparent-background cutout for a website overlay. Remove ONLY the white/off-white paper background and its paper texture, including the background in holes between subjects and between letters. Preserve ALL existing foreground illustration, people, furniture, objects, colored marks, logos, small signatures and every handwritten text exactly as shown, with their original placement, shape, colours and wording. Preserve pale/white clothing and pale foreground objects as opaque foreground; do not remove the bride's white dress, white shirts, duck, shoes, papers, skin or highlights. Do not redraw, restyle, add, omit, rearrange, or rewrite anything. Retain the entire original composition and original aspect ratio with transparent empty space where the paper was. Output a genuine RGBA PNG with clean antialiased edges, no white rectangular matte and no checkerboard baked into the image.",
+      "generatedPath": "/Users/rachel/.codex/generated_images/01a24c04-d0be-7003-b626-fd47e523ba7a/exec-62e2a5eb-a16e-4cd4-a3cc-aec1a0503490.png",
+      "savedPath": "public/examination/article-06-cutout.png"
+    },
+    {
+      "article": "07",
+      "prompt": "Use case: background-extraction. Edit target: the supplied Article 07 illustration. Make an exact transparent-background cutout for a website overlay. Remove ONLY the white/off-white paper background and its paper texture, including the background in holes between subjects and between letters. Preserve ALL existing foreground illustration, people, furniture, objects, colored marks, logos, small signatures and every handwritten text exactly as shown, with their original placement, shape, colours and wording. Preserve pale/white clothing and pale foreground objects as opaque foreground; do not remove the bride's white dress, white shirts, duck, shoes, papers, skin or highlights. Do not redraw, restyle, add, omit, rearrange, or rewrite anything. Retain the entire original composition and original aspect ratio with transparent empty space where the paper was. Output a genuine RGBA PNG with clean antialiased edges, no white rectangular matte and no checkerboard baked into the image.",
+      "generatedPath": "/Users/rachel/.codex/generated_images/01a24c04-d0be-7003-b626-fd47e523ba7a/exec-c90b01f9-e8f9-4bac-a91c-b9c2f94a1f25.png",
+      "savedPath": "public/examination/article-07-cutout.png"
+    },
+    {
+      "article": "08",
+      "prompt": "Use case: background-extraction. Edit target: the supplied Article 08 illustration. Make an exact transparent-background cutout for a website overlay. Remove ONLY the white/off-white paper background and its paper texture, including the background in holes between subjects and between letters. Preserve ALL existing foreground illustration, people, furniture, objects, colored marks, logos, small signatures and every handwritten text exactly as shown, with their original placement, shape, colours and wording. Preserve pale/white clothing and pale foreground objects as opaque foreground; do not remove the bride's white dress, white shirts, duck, shoes, papers, skin or highlights. Do not redraw, restyle, add, omit, rearrange, or rewrite anything. Retain the entire original composition and original aspect ratio with transparent empty space where the paper was. Output a genuine RGBA PNG with clean antialiased edges, no white rectangular matte and no checkerboard baked into the image.",
+      "generatedPath": "/Users/rachel/.codex/generated_images/01a24c04-d0be-7003-b626-fd47e523ba7a/exec-c79b6686-3d76-4eac-a8fe-ff1cda34abd6.png",
+      "savedPath": "public/examination/article-08-cutout.png"
+    },
+    {
+      "article": "09",
+      "prompt": "Use case: background-extraction. Edit target: the supplied Article 09 illustration. Make an exact transparent-background cutout for a website overlay. Remove ONLY the white/off-white paper background and its paper texture, including the background in holes between subjects and between letters. Preserve ALL existing foreground illustration, people, furniture, objects, colored marks, logos, small signatures and every handwritten text exactly as shown, with their original placement, shape, colours and wording. Preserve pale/white clothing and pale foreground objects as opaque foreground; do not remove the bride's white dress, white shirts, duck, shoes, papers, skin or highlights. Do not redraw, restyle, add, omit, rearrange, or rewrite anything. Retain the entire original composition and original aspect ratio with transparent empty space where the paper was. Output a genuine RGBA PNG with clean antialiased edges, no white rectangular matte and no checkerboard baked into the image.",
+      "generatedPath": "/Users/rachel/.codex/generated_images/01a24c04-d0be-7003-b626-fd47e523ba7a/exec-6ec8eb13-1ec6-451f-a3b1-290838db730c.png",
+      "savedPath": "public/examination/article-09-cutout.png"
+    },
+    {
+      "article": "10",
+      "prompt": "Use case: background-extraction. Edit target: the supplied Article 10 illustration. Make an exact transparent-background cutout for a website overlay. Remove ONLY the white/off-white paper background and its paper texture, including the background in holes between subjects and between letters. Preserve ALL existing foreground illustration, people, furniture, objects, colored marks, logos, small signatures and every handwritten text exactly as shown, with their original placement, shape, colours and wording. Preserve pale/white clothing and pale foreground objects as opaque foreground; do not remove the bride's white dress, white shirts, duck, shoes, papers, skin or highlights. Do not redraw, restyle, add, omit, rearrange, or rewrite anything. Retain the entire original composition and original aspect ratio with transparent empty space where the paper was. Output a genuine RGBA PNG with clean antialiased edges, no white rectangular matte and no checkerboard baked into the image.",
+      "generatedPath": "/Users/rachel/.codex/generated_images/01a24c04-d0be-7003-b626-fd47e523ba7a/exec-92f095fe-696a-4175-b347-86d3a49ec91f.png",
+      "savedPath": "public/examination/article-10-cutout.png"
+    }
+  ]
+}

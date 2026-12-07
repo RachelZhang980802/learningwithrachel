@@ -21,10 +21,8 @@ function Icon({ name }: { name: string }) {
 }
 
 export type SentenceClassification = { type: string; badge: string; label: string; priorityLabel: string; reason: string; note: string; studyLevel?: "simple" | "long" };
-export function SentenceBadge({ sentence, compact, entry }: { sentence: number; compact?: boolean; entry?: SentenceClassification; hideClassificationLabel?: boolean }) {
-  const simple = (entry?.studyLevel ?? (entry?.type === "simple" ? "simple" : "long")) === "simple";
-  const label = simple ? "Simple sentence" : "Long or difficult sentence";
-  return <span className={`notebook-badge sentence-kind-badge${compact ? " is-compact" : ""}`} data-sentence-id={sentence} role="img" aria-label={label} title={label}><img src={`https://assets.negentropylearning.com.cn/sentence-badges/${simple ? "simple" : "complex"}-cat.png`} alt=""/></span>;
+export function SentenceBadge(_props: { sentence: number; compact?: boolean; entry?: SentenceClassification; hideClassificationLabel?: boolean }) {
+  return null;
 }
 
 function SentencePlayer({ sentence, hidden, audioSrc }: { sentence: number; hidden: boolean; audioSrc?: string }) {

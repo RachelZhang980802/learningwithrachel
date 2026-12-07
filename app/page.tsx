@@ -297,8 +297,8 @@ function Header({ view, onNavigate, onHome }: { view: View; onNavigate: (view: V
       <nav aria-label="Global navigation">
         <button onClick={onHome ?? (() => onNavigate("library"))}>Home</button>
         {(["library", "guide", "index", "about"] as View[]).map((item) => (
-          <button key={item} className={view === item ? "is-current" : ""} onClick={() => onNavigate(item)}>
-            {item === "guide" ? "Inquire Lab" : item === "index" ? "Writing" : item[0].toUpperCase() + item.slice(1)}
+          <button key={item} className={view === item ? "is-current" : ""} onClick={() => item === "about" ? window.location.assign("/examination") : onNavigate(item)}>
+            {item === "about" ? "Examination" : item === "guide" ? "Inquire Lab" : item === "index" ? "Writing" : item[0].toUpperCase() + item.slice(1)}
           </button>
         ))}
       </nav>
@@ -456,6 +456,10 @@ export default function Home() {
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
+    if (params.get("open") === "library") {
+      setSection("reading");
+      setView("library");
+    }
     const requested = params.get("article");
     const requestedIndex = articles.findIndex((article) => article.number === requested);
     if (params.get("open") === "inquire") {
