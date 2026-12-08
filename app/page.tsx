@@ -2,7 +2,7 @@
 import { InquireArchive } from "./Inquire2025";
 import { article01ReadingLesson } from "./article01Structure";
 
-import { CSSProperties, Fragment, useEffect, useMemo, useRef, useState, type PointerEvent, type ReactNode } from "react";
+import { CSSProperties, Fragment, useContext, useEffect, useMemo, useRef, useState, type PointerEvent, type ReactNode } from "react";
 import { taylorCommencementArticle } from "./taylor-commencement";
 import { TaylorVocabularyArticleBody } from "./TaylorVocabularyNotes";
 import { BrooksVocabularyArticleBody, VocabularyArticleBody, type VocabularyNoteTerm } from "./BrooksVocabularyNotes";
@@ -81,6 +81,8 @@ import { isNarrativeCourseHash, NarrativeWritingCourse } from "./NarrativeWritin
 import { XiumiArticleShelf } from "./XiumiArticleShelf";
 import { toMediaUrl } from "./mediaUrl";
 import { ArticleMindmap } from "./ArticleMindmap";
+import { WritingEntry, writingTaskUrl } from "./writing-tasks/entry";
+import { WritingGallery } from "./WritingGallery";
 import { writingTaskCards } from "./writingTaskCards";
 import { ArticleOneCloze } from "./ArticleOneCloze";
 import { ArticleClozeExercise } from "./ArticleClozeExercise";
@@ -99,76 +101,112 @@ type Article = {
   image: string;
 };
 
-function TranslatedWritingSentence({ english, chinese }: { english: string; chinese: string }) {
-  const [showChinese, setShowChinese] = useState(false);
-  return (
-    <span className="writing-sentence-translation">
-      <span
-        className="writing-sentence-trigger"
-        role="button"
-        tabIndex={0}
-        title="Click to show or hide the Chinese meaning"
-        aria-expanded={showChinese}
-        onClick={() => setShowChinese((open) => !open)}
-        onKeyDown={(event) => {
-          if (event.key === "Enter" || event.key === " ") {
-            event.preventDefault();
-            setShowChinese((open) => !open);
-          }
-        }}
-      >{english}</span>
-      {showChinese ? <span lang="zh-CN">{chinese}</span> : null}
-    </span>
-  );
-}
+const writingSteps = ["point", "explanation", "example", "evaluation", "link"] as const;
+const writingStepLabels = { point: "Point", explanation: "Explanation", example: "Example", evaluation: "Evaluation", link: "Link" };
 
-function TranslatedWritingParagraph({ english, chinese }: { english: string; chinese: string | readonly string[] }) {
-  const sentences = english.match(/[^.!?]+[.!?]+|[^.!?]+$/g) ?? [english];
-  const translations = typeof chinese === "string" ? [chinese] : chinese;
+const writingThesisHighlights: Partial<Record<string, readonly [string, string]>> = {
+  "01": ["deepen understanding of a major", "applies beyond the classroom"],
+  "02": ["dangerous", "more time for tasks that need care and judgement"],
+};
+
+type WritingReadingPart = {
+  english: string;
+  chinese: string | readonly string[];
+  step?: typeof writingSteps[number];
+  practice?: string;
+  citations?: readonly { label: string; href: string }[];
+};
+
+function WritingReadingParagraph({ parts, highlights, argument, className }: {
+  parts: readonly WritingReadingPart[];
+  highlights?: readonly string[];
+  argument?: number;
+  className: string;
+}) {
+  const [active, setActive] = useState<number | null>(null);
+  const sentences = parts.flatMap(({ english, chinese, step, practice, citations }) => {
+    const sentences = practice ? [""] : english.match(/[^.!?]+[.!?]+|[^.!?]+$/g) ?? [english];
+    const translations = typeof chinese === "string" ? [chinese] : chinese;
+    return sentences.map((sentence, index) => ({
+      english: sentence.trim(),
+      chinese: translations[index],
+      step: index === 0 ? step : undefined,
+      practice,
+      citations: index === sentences.length - 1 ? citations : undefined,
+    }));
+  });
+  const escaped = highlights?.map(text => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  const highlightPattern = escaped?.length ? new RegExp(`(${escaped.join("|")})`, "ig") : null;
+  const select = (index: number) => setActive(current => current === index ? null : index);
+
   return (
     <>
-      {sentences.map((sentence, index) => (
-        <Fragment key={`${index}-${sentence}`}>
-          <TranslatedWritingSentence english={sentence.trim()} chinese={translations[index] ?? ""} />
-          {index < sentences.length - 1 ? " " : null}
-        </Fragment>
-      ))}
+      <p className={className} lang="en">
+        {sentences.map(({ english, chinese, step, practice, citations }, index) => {
+          const punctuation = citations?.length ? english.match(/[.!?]+$/)?.[0] ?? "" : "";
+          const copy = punctuation ? english.slice(0, -punctuation.length) : english;
+
+          return <Fragment key={index}>
+            {index > 0 && " "}
+            {step && <><span className="writing-reading-step" data-step={step}>{writingStepLabels[step]}</span>{"\u00a0"}</>}
+            {practice && step ? (
+              <input
+                type="text"
+                className="writing-practice-draft"
+                aria-label={practice}
+              />
+            ) : <>
+              <span
+                className="writing-sentence-trigger"
+                role="button"
+                tabIndex={0}
+                aria-pressed={active === index}
+                title="Click to show or hide the Chinese translation"
+                onClick={() => select(index)}
+                onKeyDown={event => {
+                  if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    select(index);
+                  }
+                }}
+              >
+                {step === "point" && argument ? (
+                  <mark className={`writing-thesis-anchor argument-${argument}`}>{copy}</mark>
+                ) : highlightPattern && index === sentences.length - 1
+                  ? copy.split(highlightPattern).map((part, partIndex) => {
+                      const anchor = (highlights ?? []).findIndex(text => text.toLowerCase() === part.toLowerCase());
+                      return anchor < 0 ? part : <mark className={`writing-thesis-anchor argument-${anchor + 1}`} key={partIndex}>{part}</mark>;
+                    })
+                  : copy}
+              </span>
+              {citations?.length ? (
+                <span className="writing-inline-citation">
+                  {" ("}
+                  {citations.map(({ label, href }, citationIndex) => (
+                    <Fragment key={label}>
+                      {citationIndex > 0 && " · "}
+                      <a href={href} target="_blank" rel="noopener noreferrer" aria-label={`Read source: ${label}`}>{label}</a>
+                    </Fragment>
+                  ))}
+                  {")"}
+                </span>
+              ) : null}
+              {punctuation}
+              <span className="writing-reading-translation" lang="zh-CN" aria-live="polite">{active === index ? chinese : null}</span>
+            </>}
+          </Fragment>;
+        })}
+      </p>
     </>
   );
 }
 
-function WritingPeelPractice({
-  label,
-  isPoint,
-  english,
-  chinese,
-}: {
-  label: string;
-  isPoint: boolean;
-  english: string;
-  chinese: string | readonly string[];
-}) {
-  const [revealed, setRevealed] = useState(false);
+function WritingArgumentCards({ anchors }: { anchors: readonly string[] }) {
   return (
-    <span className={`writing-peel-step writing-peel-practice${isPoint ? " writing-peel-point" : ""}`}>
-      <span
-        className="writing-peel-practice-trigger"
-        role="button"
-        tabIndex={0}
-        aria-expanded={revealed}
-        aria-label={`${label} · click to reveal or hide the model sentence`}
-        onClick={() => setRevealed((open) => !open)}
-        onKeyDown={(event) => {
-          if (event.key === "Enter" || event.key === " ") {
-            event.preventDefault();
-            setRevealed((open) => !open);
-          }
-        }}
-      >
-        <b>{label}</b>{revealed ? null : <span className="writing-peel-blank" aria-hidden="true" />}
-      </span>
-      {revealed ? <span className="writing-peel-answer"><TranslatedWritingParagraph english={english} chinese={chinese} /></span> : null}
-    </span>
+    <div className="writing-sample-anchors" role="group" aria-label="Argument keywords">
+      <p>ARGUMENT KEYWORDS · THE RESPONSE</p>
+      {anchors.map((anchor, index) => <span className={`argument-${index + 1}`} key={anchor}><b>0{index + 1}</b>{anchor}</span>)}
+    </div>
   );
 }
 
@@ -286,21 +324,30 @@ function Arrow({ direction }: { direction: "left" | "right" }) {
 }
 
 function Header({ view, onNavigate, onHome }: { view: View; onNavigate: (view: View) => void; onHome?: () => void }) {
+  const Brand = view === "index" ? "a" : "button";
+  const writingNav = [
+    ["Home", "/"], ["Library", "/?open=library"], ["Inquire Lab", "/?open=inquire"],
+    ["Writing", "/writing-tasks"], ["Examination", "/examination"],
+  ];
   return (
     <header className="site-header">
-      <button className="wordmark" onClick={onHome ?? (() => onNavigate("library"))} aria-label="Learning with Rachel home">
+      <Brand className="wordmark" href={view === "index" ? "/" : undefined} onClick={view === "index" ? undefined : onHome ?? (() => onNavigate("library"))} aria-label="Learning with Rachel home">
         <span className="ink-mark" aria-hidden="true">
           <img src="https://assets.negentropylearning.com.cn/media/brand/fat-cat-wordmark.png" alt="" />
         </span>
         <span className="brand-name">NegentropyLearning</span>
-      </button>
+      </Brand>
       <nav aria-label="Global navigation">
+        {view === "index" ? writingNav.map(([label, href]) => (
+          <a key={href} href={href} className={label === "Writing" ? "is-current" : undefined}>{label}</a>
+        )) : <>
         <button onClick={onHome ?? (() => onNavigate("library"))}>Home</button>
         {(["library", "guide", "index", "about"] as View[]).map((item) => (
           <button key={item} className={view === item ? "is-current" : ""} onClick={() => item === "about" ? window.location.assign("/examination") : onNavigate(item)}>
             {item === "about" ? "Examination" : item === "guide" ? "Inquire Lab" : item === "index" ? "Writing" : item[0].toUpperCase() + item.slice(1)}
           </button>
         ))}
+        </>}
       </nav>
     </header>
   );
@@ -366,24 +413,14 @@ const homeCourses = [
   },
 ] as const;
 
-function HomeLanding({
-  onNavigate,
-  onOpenWriting,
-  onOpenCulture,
-}: {
-  onNavigate: (section: Section) => void;
-  onOpenWriting: (track: WritingTrack) => void;
-  onOpenCulture: () => void;
-}) {
-  const openCourse = (course: (typeof homeCourses)[number]) => {
-    if (course.id === "narrative" || course.id === "expository") {
-      onOpenWriting(course.id);
-      return;
-    }
-    if (course.id === "integrated") onNavigate("reading");
-    if (course.id === "culture") onOpenCulture();
-  };
+const courseUrls = {
+  narrative: "/#cover",
+  expository: "/?open=expository",
+  integrated: "/?open=library",
+  culture: "/western-culture/index.html",
+} as const;
 
+function HomeLanding({ onNavigate }: { onNavigate: (section: Section) => void }) {
   return (
     <main className="learning-home">
       <PrimaryNavigation current="home" onNavigate={onNavigate} />
@@ -391,12 +428,11 @@ function HomeLanding({
         <h1 id="learning-home-title" className="learning-brand-title">Learning with Rachel</h1>
         <div className="learning-course-grid" aria-label="Learning paths">
           {homeCourses.map((course, index) => (
-            <button
+            <a
               key={course.id}
-              type="button"
+              href={courseUrls[course.id]}
               className="learning-course-card"
               style={{ "--card-paper": course.paper, "--card-ink": course.ink, "--card-index": index } as CSSProperties}
-              onClick={() => openCourse(course)}
               aria-label={`Open ${course.title.join(" ")}`}
             >
               <span className="learning-course-image">
@@ -410,7 +446,7 @@ function HomeLanding({
                 </strong>
                 <span className="learning-barcode" aria-hidden="true" />
               </span>
-            </button>
+            </a>
           ))}
         </div>
       </section>
@@ -440,6 +476,7 @@ function LearningSectionPage({
         <p>{isWriting ? "WRITING STUDIO" : "CULTURE ARCHIVE"}</p>
         <h1 id="learning-section-title">{title}</h1>
         <span>Learning with Rachel</span>
+        {isWriting && <a href="/narrative-course/books/landing.html">Browse writing books →</a>}
         <button type="button" className="learning-secondary-back" onClick={() => onNavigate("home")}>← Back home</button>
       </section>
     </main>
@@ -447,18 +484,27 @@ function LearningSectionPage({
 }
 
 export default function Home() {
+  const writingEntry = useContext(WritingEntry);
   const [active, setActive] = useState(0);
-  const [view, setView] = useState<View>("library");
-  const [section, setSection] = useState<Section>("home");
+  const [view, setView] = useState<View>(writingEntry ? "index" : "library");
+  const [section, setSection] = useState<Section>(writingEntry ? "reading" : "home");
   const [writingTrack, setWritingTrack] = useState<WritingTrack>("narrative");
   const [firstIntroOpen, setFirstIntroOpen] = useState(false);
   const touchStart = useRef<number | null>(null);
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
+    if (params.get("open") === "expository") {
+      setWritingTrack("expository");
+      setSection("writing");
+    }
     if (params.get("open") === "library") {
       setSection("reading");
       setView("library");
+    }
+    if (params.get("open") === "writing-tasks") {
+      setSection("reading");
+      setView("index");
     }
     const requested = params.get("article");
     const requestedIndex = articles.findIndex((article) => article.number === requested);
@@ -503,7 +549,11 @@ export default function Home() {
 
     restoreSectionFromHistory();
     window.addEventListener("popstate", restoreSectionFromHistory);
-    return () => window.removeEventListener("popstate", restoreSectionFromHistory);
+    window.addEventListener("hashchange", restoreSectionFromHistory);
+    return () => {
+      window.removeEventListener("popstate", restoreSectionFromHistory);
+      window.removeEventListener("hashchange", restoreSectionFromHistory);
+    };
   }, [section, writingTrack]);
 
   const navigate = (destination: View) => {
@@ -532,23 +582,6 @@ export default function Home() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
-  const openWriting = (track: WritingTrack) => {
-    setWritingTrack(track);
-    if (track === "narrative") {
-      if (!isNarrativeCourseHash(window.location.hash)) {
-        const base = `${window.location.pathname}${window.location.search}`;
-        window.history.pushState({ learningSection: "writing", writingTrack: "narrative" }, "", `${base}#cover`);
-      }
-      setSection("writing");
-      window.scrollTo({ top: 0, behavior: "smooth" });
-      return;
-    }
-    const base = `${window.location.pathname}${window.location.search}`;
-    window.history.pushState({ learningSection: "writing", writingTrack: "expository" }, "", base);
-    setSection("writing");
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  };
-
   const openReading = (index: number) => {
     setActive(index);
     setFirstIntroOpen(false);
@@ -562,7 +595,7 @@ export default function Home() {
   };
 
   if (section === "home") {
-    return <HomeLanding onNavigate={openSection} onOpenWriting={openWriting} onOpenCulture={openCulture} />;
+    return <HomeLanding onNavigate={openSection} />;
   }
 
   if (section === "writing" && writingTrack === "narrative") {
@@ -629,9 +662,9 @@ export default function Home() {
                   key={article.number}
                   className={`cover-card ${position === 0 ? "is-active" : ""}`}
                   style={{ "--offset": position, "--depth": Math.abs(position) } as CSSProperties}
-                  onClick={() => position === 0 ? openReading(index) : setActive(index)}
+                  onClick={() => openReading(index)}
                   tabIndex={visible ? 0 : -1}
-                  aria-label={position === 0 ? `Enter ${article.title}` : `Bring ${article.title} to the center`}
+                  aria-label={`Enter ${article.title}`}
                   aria-hidden={!visible}
                 >
                   <img src={article.image} alt="" draggable="false" />
@@ -1424,8 +1457,9 @@ function JanuaryExternalArticleBody({ article }: { article: JanuaryMoreArticle }
 }
 
 function SimplePage({ view, onNavigate, onHome }: { view: Exclude<View, "library" | "reading">; onNavigate: (view: View) => void; onHome: () => void }) {
-  const [selectedCard, setSelectedCard] = useState<number | null>(null);
-  const [showSample, setShowSample] = useState(false);
+  const writingEntry = useContext(WritingEntry);
+  const [selectedCard, setSelectedCard] = useState<number | null>(writingEntry?.index ?? null);
+  const [showSample, setShowSample] = useState(writingEntry?.sample ?? false);
   const navigateFromPage = (destination: View) => {
     setSelectedCard(null);
     setShowSample(false);
@@ -1442,74 +1476,94 @@ function SimplePage({ view, onNavigate, onHome }: { view: Exclude<View, "library
     const card = writingTaskCards[selectedCard];
     const answer = writingSampleAnswers[selectedCard];
     const answerTranslation = writingSampleTranslations[selectedCard];
-    const wordCount = [answer.introduction, ...answer.body.flatMap((paragraph) => [paragraph.point, paragraph.explanation, paragraph.example, paragraph.evaluation, paragraph.link]), answer.conclusion].join(" ").trim().split(/\s+/).length;
+    const wordCount = [answer.introduction, ...answer.body.flatMap(paragraph => writingSteps.map(step => paragraph[step])), answer.conclusion].join(" ").trim().split(/\s+/).length;
     return (
-      <main className="simple-page writing-task-page">
+      <main className="simple-page writing-task-page" data-sample={showSample}>
         <Header view={view} onNavigate={navigateFromPage} onHome={onHome} />
-        <section className="writing-task-view" aria-labelledby="writing-task-title">
-          <button type="button" className="writing-task-back" onClick={() => { setSelectedCard(null); setShowSample(false); window.scrollTo(0, 0); }}>← All writing tasks</button>
-          <p className="eyebrow">WRITING TASK 2 · {article.number} / 10</p>
-          <h1 id="writing-task-title">{article.title}</h1>
+        <section className="writing-task-view" aria-label={article.title}>
+          <a className="writing-task-back" href="/writing-tasks">← All writing tasks</a>
+          {!showSample && <a className="writing-task-open-sample" href={writingTaskUrl(article.number, true)}>Read sample answer →</a>}
           {showSample ? (
-            <article className="writing-sample" aria-labelledby="writing-sample-title">
+            <article className="writing-sample" data-reading-layout aria-labelledby="writing-sample-title">
               <div className="writing-sample-topline">
                 <div>
-                  <p className="writing-sample-kicker">BAND 8–9 TARGET · ORIGINAL MODEL ANSWER · {wordCount} WORDS</p>
-                  <h2 id="writing-sample-title">A clear line of argument</h2>
+                  <p className="writing-sample-kicker">MODEL ANSWER · {wordCount} WORDS</p>
+                  <h2 id="writing-sample-title">{article.title}</h2>
                 </div>
-                <button type="button" className="writing-sample-switch" onClick={() => { setShowSample(false); window.scrollTo(0, 0); }}>← View question</button>
+                <a className="writing-sample-switch" href={writingTaskUrl(article.number)}>← View question</a>
               </div>
-              <p className="writing-sample-intro-guide">INTRODUCTION · PARAPHRASE THE TASK + STATE YOUR VIEW</p>
-              <p className="writing-sample-intro"><TranslatedWritingParagraph english={answer.introduction} chinese={answerTranslation.introduction} /></p>
-              <div className="writing-sample-anchors" aria-label="Two argument keywords; each color matches the point sentence in its body paragraph">
-                <p>ARGUMENT KEYWORDS · THE RESPONSE</p>
-                {answer.anchors.map((anchor, index) => <span className={`argument-${index + 1}`} key={anchor}><b>0{index + 1}</b>{anchor}</span>)}
-              </div>
+              <p className="writing-sample-intro-guide">Click an English sentence to see its Chinese translation.</p>
+              <h3 className="writing-reading-section-label">Introduction</h3>
+              <WritingReadingParagraph className="writing-sample-intro" parts={[{ english: answer.introduction, chinese: answerTranslation.introduction }]} highlights={writingThesisHighlights[article.number] ?? answer.anchors} />
+              <WritingArgumentCards anchors={answer.anchors} />
               {answer.body.map((paragraph, index) => {
-                const argumentIndex = answer.body.slice(0, index + 1).filter((item) => item.role !== "concession").length - 1;
+                const isConcession = paragraph.role === "concession";
+                const argument = isConcession ? undefined
+                  : answer.body.slice(0, index + 1).filter(item => item.role !== "concession").length;
+                const translations = answerTranslation.body[index];
+                const exercise = paragraph.practiceElement;
+                const label = writingStepLabels[exercise];
+                const parts = writingSteps.map(step => ({
+                  step,
+                  english: paragraph[step],
+                  chinese: translations[step],
+                  citations: paragraph.citations?.[step]?.flatMap(({ source, label, passage }) => {
+                    const base = source === "inquire" ? answer.inquireSource?.url : `/?open=reading&article=${article.number}`;
+                    if (!base) return [];
+                    return [{ label, href: passage ? `${base}#:~:text=${encodeURIComponent(passage)}` : base }];
+                  }),
+                }));
+                const model = parts[writingSteps.indexOf(exercise)];
+
                 return (
-                <section className={`writing-sample-paragraph${paragraph.role === "concession" ? " writing-sample-concession" : ` argument-${argumentIndex + 1}`}`} key={`${paragraph.role ?? "argument"}-${index}`} aria-labelledby={`writing-sample-paragraph-${index}`}>
-                  <h3 id={`writing-sample-paragraph-${index}`}><span>{paragraph.role === "concession" ? "COUNTERPOINT" : `BODY 0${argumentIndex + 1}`}</span>{paragraph.heading ?? (argumentIndex >= 0 ? answer.anchors[argumentIndex] : "A further consideration")}</h3>
-                  <p className="writing-sample-paragraph-copy">
-                    {(["point", "explanation", "example", "evaluation", "link"] as const).map((step, stepIndex) => {
-                      const labels = { point: "Point", explanation: "Explanation", example: "Example", evaluation: "Evaluation", link: "Link" };
-                      const label = labels[step];
-                      const copy = paragraph[step];
-                      const isPractice = paragraph.practiceElement === step;
-                      return (
-                        <Fragment key={step}>
-                          {stepIndex > 0 ? " " : null}
-                          {isPractice ? (
-                            <WritingPeelPractice label={label} isPoint={step === "point"} english={copy} chinese={answerTranslation.body[index]?.[step] ?? ""} />
-                          ) : (
-                            <span className={`writing-peel-step${step === "point" ? " writing-peel-point" : ""}`}><b>{label}</b><TranslatedWritingParagraph english={copy} chinese={answerTranslation.body[index]?.[step] ?? ""} /></span>
-                          )}
-                        </Fragment>
-                      );
-                    })}
-                  </p>
-                </section>
+                  <div className={`writing-reading-body ${isConcession ? "writing-reading-counterpoint" : `argument-${argument}`}`} key={index}>
+                    {isConcession && <h3 className="writing-reading-section-label">Counterpoint{paragraph.heading && ` · ${paragraph.heading}`}</h3>}
+                    <WritingReadingParagraph
+                      className="writing-sample-paragraph-copy"
+                      parts={parts.map(part => ({ ...part, practice: part.step === exercise ? `Write your own ${label.toLowerCase()} sentence for body paragraph ${index + 1}` : undefined }))}
+                      argument={argument}
+                    />
+                    <details className="writing-reading-practice">
+                      <summary>Model sentence · {label}</summary>
+                      <WritingReadingParagraph className="writing-sample-paragraph-copy" parts={[model]} argument={argument} />
+                    </details>
+                  </div>
                 );
               })}
-              <section className="writing-sample-conclusion">
-                <h3>CONCLUSION</h3>
-                <p><TranslatedWritingParagraph english={answer.conclusion} chinese={answerTranslation.conclusion} /></p>
+              <section className="writing-reading-conclusion">
+                <h3 className="writing-reading-section-label">Conclusion</h3>
+                <WritingReadingParagraph className="writing-sample-paragraph-copy" parts={[{ english: answer.conclusion, chinese: answerTranslation.conclusion }]} />
               </section>
-              <aside className="writing-sample-reading-link"><b>From this unit’s reading</b><p><TranslatedWritingParagraph english={answer.readingConnection} chinese={answerTranslation.readingConnection} /></p></aside>
+              <aside className="writing-sample-reading-link">
+                <h3>Reading references</h3>
+                <WritingReadingParagraph className="writing-reading-source-note" parts={[{ english: answer.readingConnection, chinese: answerTranslation.readingConnection }]} />
+                <ul>
+                  <li><a href={`/?open=reading&article=${article.number}`}>{article.author === "Author forthcoming" ? article.title : `${article.author} · ${article.title}`} ↗</a></li>
+                  {answer.inquireSource && <li><a href={answer.inquireSource.url} target="_blank" rel="noopener noreferrer">{answer.inquireSource.label} ↗</a></li>}
+                </ul>
+              </aside>
               <p className="writing-sample-sources">Written for this study card. <a href={answer.sampleSource.url} target="_blank" rel="noopener noreferrer">Compare a published sample ↗</a> <a href={card.url} target="_blank" rel="noopener noreferrer">Question source ↗</a></p>
-              <button type="button" className="writing-sample-switch writing-sample-bottom-switch" onClick={() => { setShowSample(false); window.scrollTo(0, 0); }}>← View question</button>
+              <a className="writing-sample-switch writing-sample-bottom-switch" href={writingTaskUrl(article.number)}>← View question</a>
             </article>
           ) : (
             <>
-              <button type="button" className="writing-task-question-button" onClick={() => { setShowSample(true); window.scrollTo(0, 0); }} aria-label={`Read sample answer for ${article.title}`}>
+              <a className="writing-task-question-button" href={writingTaskUrl(article.number, true)} aria-label={`Read sample answer for ${article.title}`}>
                 <img className="writing-task-image" src={card.image} alt={`Writing Task 2 study card ${article.number} for ${article.title}`} />
-                <span>Click the question to read the sample answer →</span>
-              </button>
+              </a>
               <p className="writing-task-source">Question paraphrased for study · <a href={card.url} target="_blank" rel="noopener noreferrer">View source: {card.source} ↗</a></p>
             </>
           )}
         </section>
 
+      </main>
+    );
+  }
+
+  if (view === "index") {
+    return (
+      <main className="simple-page writing-gallery-page">
+        <Header view={view} onNavigate={navigateFromPage} onHome={onHome} />
+        <WritingGallery articles={articles} />
       </main>
     );
   }
@@ -1521,17 +1575,7 @@ function SimplePage({ view, onNavigate, onHome }: { view: Exclude<View, "library
         <p className="eyebrow">{content.kicker}</p>
         <h1>{content.title.split("\n").map((line) => <span key={line}>{line}<br /></span>)}</h1>
       </section>
-      {view === "index" ? (
-        <ol className="article-index">
-          {articles.map((article, index) => (
-            <li key={article.number}>
-              <button type="button" onClick={() => { setSelectedCard(index); setShowSample(false); window.scrollTo(0, 0); }} aria-label={`Open Writing Task 2 card ${article.number}: ${article.title}`}>
-                <span>{article.number}</span><strong>{article.title}</strong><em>{article.author}</em><b aria-hidden="true">⛄︎</b>
-              </button>
-            </li>
-          ))}
-        </ol>
-      ) : view === "guide" ? (
+      {view === "guide" ? (
         <ol className="guide-list">
           {content.body.map((item, index) => <li key={item}><span>0{index + 1}</span><strong>{item}</strong><p>{["Explore the curved library and bring one text to the center.", "Let the language arrive before the explanation.", "Handwritten prompts mark places worth noticing.", "Open vocabulary, syntax, rhetoric, or context one at a time.", "Technical analysis waits until you explicitly request it."][index]}</p></li>)}
         </ol>

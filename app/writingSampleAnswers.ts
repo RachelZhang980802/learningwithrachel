@@ -1,10 +1,19 @@
+type WritingStep = "point" | "explanation" | "example" | "evaluation" | "link";
+
+export type WritingCitation = {
+  source: "unit" | "inquire";
+  label: string;
+  passage?: string;
+};
+
 export type WritingSampleAnswer = {
   introduction: string;
   anchors: readonly [string, string];
   body: readonly {
     role?: "argument" | "concession";
     heading?: string;
-    practiceElement: "point" | "explanation" | "example" | "evaluation" | "link";
+    practiceElement: WritingStep;
+    citations?: Partial<Record<WritingStep, readonly WritingCitation[]>>;
     point: string;
     explanation: string;
     example: string;
@@ -13,12 +22,13 @@ export type WritingSampleAnswer = {
   }[];
   conclusion: string;
   readingConnection: string;
+  inquireSource?: { label: string; url: string };
   sampleSource: { label: string; url: string };
 };
 
 // Original classroom model answers. Paragraph count and the use of counterarguments
 // vary with each prompt; PEEEL is a planning guide rather than a sentence-by-sentence template.
-// The linked sources are for comparison only; their wording is not reproduced.
+// Citations identify source material paraphrased in the original model answers.
 export const writingSampleAnswers: readonly WritingSampleAnswer[] = [
   {
     introduction: "Some university courses demand so much practice that students have little room for unrelated subjects. Even so, I think most students benefit from a few well-chosen electives: they can deepen understanding of a major and help graduates see how it applies beyond the classroom.",
@@ -91,243 +101,250 @@ export const writingSampleAnswers: readonly WritingSampleAnswer[] = [
     sampleSource: { label: "How to do IELTS · robots sample", url: "https://howtodoielts.com/ielts-writing-task-2-sample-answer-essay-robots-home/" }
   },
   {
-    introduction: "When an older person needs nursing care in a residential home, the bill can continue for years and vary with the level of support required. I believe the government should pay for essential care, so access depends on medical need rather than family income; relatives can still offer practical help or pay for extras if they wish.",
-    anchors: ["Equal access", "Family finances"],
+    introduction: "In Britain, the government sometimes pays for residential nursing for older people, leaving open the question of whether the cost should fall to the state or to families. I believe the government should pay for essential nursing to guarantee affordable care and make regular visits possible for relatives.",
+    anchors: ["Affordable care", "Regular visits"],
     body: [
       {
         practiceElement: "explanation",
-        point: "Essential care should depend on a resident’s medical needs, not on how much their relatives earn.",
-        explanation: "Nursing support is required because of a person’s health; it should not depend on whether their children can afford a private bill.",
-        example: "Two residents who both need daily help with medication and bathing should receive the same standard of care, even if one has no close relatives nearby.",
-        evaluation: "Relatives may choose to pay for a larger room or other extras, but those choices should not decide whether someone receives basic nursing.",
-        link: "Public funding is the fairest way to keep the standard of essential care consistent."
+        point: "Public funding should guarantee affordable care for older people who need more nursing than their families can provide at home.",
+        explanation: "Even a bill that two households can share at first may become difficult to pay if one person’s income falls.",
+        example: "Suppose two siblings help pay for their father’s nursing home after he has a stroke. If one of them loses their job, the other may have to use money set aside for rent to cover the next bill.",
+        evaluation: "Their father still needs a nurse on hand at night. Bringing him home to save money would leave the family trying to provide care they are untrained to give.",
+        link: "The government should cover the cost of a place that meets his nursing needs. His family can choose to pay the difference if they prefer a more expensive home.",
       },
       {
-        practiceElement: "point",
-        point: "Asking families to cover the full bill can also put an unreasonable strain on them.",
-        explanation: "Care needs can change quickly, and a family may have no realistic way to budget for several years of professional support.",
-        example: "A daughter may visit her father each week and speak up for his wishes while being unable to pay a nurse’s salary without risking her own household’s finances.",
-        evaluation: "Relatives still have an important role as companions and advocates; paying the professional bill should not be confused with caring less.",
-        link: "The state should cover necessary nursing so that families can support older relatives without taking on unmanageable debt."
-      }
+        practiceElement: "link",
+        citations: {
+          example: [{ source: "unit", label: "Apple, Roommates, opening and closing scenes" }],
+        },
+        point: "Covering essential care also makes regular visits easier for relatives who might otherwise take on extra shifts to pay the bill.",
+        explanation: "With time to visit, relatives can notice what an older person misses doing and help staff find ways for them to keep some of those routines.",
+        example: "Max Apple remembers a grandfather who insisted on mowing his own lawn and later helped look after the children when Apple was grieving.",
+        evaluation: "Knowing a person as Apple knew his grandfather might prompt a visitor to ask, for instance, whether the home could let a resident who loves gardening tend a few pots.",
+        link: "With the nursing paid for, relatives have more time for the kind of care that comes from knowing someone well.",
+      },
     ],
-    conclusion: "The government should cover the nursing a resident needs. Families can still provide companionship and help with decisions, but a person’s access to care should not depend on whether their children can afford an unpredictable bill.",
-    readingConnection: "Roommates presents an older family member as a person with agency within a caring relationship. This essay keeps that emphasis on dignity while considering how professional nursing should be funded.",
+    conclusion: "The government should pay for essential nursing because an open-ended bill can strain the household that is already helping. With the bill covered, families can stay involved in ordinary decisions that let an older person still feel at home.",
+    readingConnection: "Max Apple’s Roommates supplies the details about mowing and childcare.",
     sampleSource: { label: "Paramount IELTS · elderly care sample", url: "https://www.paramountielts.com/ielts-writing-task-2-who-should-pay-for-elderly-care/" }
   },
   {
-    introduction: "A first meeting can leave a strong impression, but it gives us very little time to understand another person. I think quick judgements are usually harmful: they can turn unfamiliar mannerisms into unfair assumptions, and they are easily overturned by how someone behaves over time.",
-    anchors: ["Fairness", "Reliable evidence"],
+    introduction: "At a first meeting, people often decide within minutes whether they like someone and what sort of person they think they are. I think relying on these snap judgements usually does more harm than good, because it can lead to unequal treatment and discourage us from looking for better evidence.",
+    anchors: ["Unequal treatment", "Better evidence"],
     body: [
       {
-        practiceElement: "evaluation",
-        point: "The trouble with a snap judgement is that it often treats manner as evidence of character.",
-        explanation: "An accent, a quiet manner or a style of dress does not show whether someone is kind or dependable, yet observers may treat unfamiliar behaviour as a warning sign.",
-        example: "At work, for instance, a colleague who says little in a meeting may be concentrating on expressing herself in a second language, rather than showing disinterest.",
-        evaluation: "Caution is sensible when someone behaves threateningly, but that is a response to specific behaviour, not proof that first impressions reveal a person’s whole character.",
-        link: "Keeping an early opinion open gives people a fair chance to show who they are."
+        practiceElement: "link",
+        citations: {
+          example: [{ source: "inquire", label: "Hwang, 2018, first day of middle school" }],
+          evaluation: [{ source: "inquire", label: "Hwang, 2018, first day of middle school" }],
+        },
+        point: "Snap judgements can lead to unequal treatment when the person forming the impression controls an opportunity someone else needs.",
+        explanation: "Someone’s appearance may suggest a place they come from, which tells us very little about what they can do or how they will behave.",
+        example: "Rebeca Hwang recalls her first day at middle school in Argentina, when her teacher assumed on sight that she needed help with Spanish literature.",
+        evaluation: "A short conversation in Spanish would have shown the teacher that her new pupil already spoke the language fluently.",
+        link: "That sort of guess can decide who gets extra scrutiny before a single assignment has been handed in.",
       },
       {
-        practiceElement: "example",
-        point: "Repeated behaviour provides more reliable evidence of character than a first meeting does.",
-        explanation: "People’s choices over time show whether they keep promises, share credit and respond responsibly when something goes wrong.",
-        example: "A nervous job applicant may later prove dependable by meeting every deadline and helping colleagues, while a confident interviewee may repeatedly take credit for the team’s work.",
-        evaluation: "No single action tells the whole story, but a consistent pattern is a sounder basis for trust than appearance or a polished introduction.",
-        link: "Allowing time for that pattern to emerge leads to fairer decisions about work and friendship."
-      }
+        practiceElement: "evaluation",
+        citations: {
+          example: [{ source: "unit", label: "Never Trust Appearances, final scene" }],
+        },
+        point: "Spending time with someone gives us better evidence of their character because we can see how they behave in more than one situation.",
+        explanation: "Working alongside someone gives us a chance to compare what we expected with what they actually say and do.",
+        example: "In Never Trust Appearances, Matti’s picture of his English host scarcely prepares him for a man bubbling over with plans for gardening, painting a shed and watching cricket.",
+        evaluation: "There are occasions when it makes sense to step away from a stranger who behaves aggressively, but immediate caution requires no lasting verdict on their character.",
+        link: "In everyday encounters we can afford to leave that verdict open until we have seen more.",
+      },
     ],
-    conclusion: "A first impression can alert us to an immediate risk, but it should not settle our view of someone’s character. In ordinary relationships, fairness and accuracy depend on watching what people do over time.",
-    readingConnection: "Never Trust Appearances shows how a visitor builds a stereotype from someone’s clothes and manner. The essay applies the same warning to everyday encounters while recognising the need to respond to genuine safety concerns.",
+    conclusion: "I would take a first impression seriously enough to stay alert where necessary, but I would leave decisions about trust or ability until I have heard the person speak or seen what they do. Doing so gives them a fair chance and gives me a better chance of being right.",
+    readingConnection: "Hwang tells the classroom story in her TED talk. Matti’s encounter with his host comes from the closing scene of Never Trust Appearances.",
+    inquireSource: { label: "Rebeca Hwang · The Power of Diversity Within Yourself · TED", url: "https://www.ted.com/talks/rebeca_hwang_the_power_of_diversity_within_yourself" },
     sampleSource: { label: "Simply IELTS · first impressions sample", url: "https://simplyielts.com/first-impressions-of-character-cambridge-ielts-18-writing-task-2/" }
   },
   {
-    introduction: "Some people feel most comfortable with friends who see things as they do; others value friends who will disagree. I prefer the second kind of friendship, as long as the disagreement is kind: it can help us make better decisions and be more honest with one another.",
-    anchors: ["Better judgement", "Honest trust"],
+    introduction: "Some people prefer friends who nearly always share their opinions, while others welcome friends who are willing to challenge them from time to time. I appreciate the comfort of agreement when I need support, but value the freedom to disagree more when a decision matters.",
+    anchors: ["Comfort of agreement", "Freedom to disagree"],
     body: [
       {
-        practiceElement: "point",
-        point: "A good friend may notice a risk we are too close to see.",
-        explanation: "They know our circumstances and can ask what we may regret later.",
-        example: "If I wanted to resign after one bad week, a friend asking about my savings might help more than one urging me to quit.",
-        evaluation: "That advice helps only if it is offered with care, not as an attempt to control me.",
-        link: "A friend can challenge me while leaving the decision mine."
-      },
-      {
-        role: "concession",
-        heading: "The comfort of agreement",
         practiceElement: "evaluation",
-        point: "Friends who share our outlook can make us feel understood.",
-        explanation: "At a difficult moment, we may need company before advice.",
-        example: "After a disappointing result, a friend may simply listen rather than tell us what to do.",
-        evaluation: "Agreement is comforting, but constant agreement can keep useful questions unasked.",
-        link: "The best friendships can offer comfort and candour."
+        point: "The comfort of agreement matters when a friend under pressure needs practical help and someone who understands their priorities.",
+        explanation: "Much of the comfort comes from knowing that the other person understands what is at stake before you have finished explaining it.",
+        example: "A student who gives up a weekend trip to visit her grandfather might welcome a friend who simply offers to take her shift at the campus café.",
+        evaluation: "If every such choice prompted a debate about her priorities, she might eventually stop mentioning the things that worried her most.",
+        link: "Shared values can therefore make a friendship a place where it is safe to ask for help.",
       },
       {
         practiceElement: "link",
-        point: "Being able to disagree can make a friendship more honest.",
-        explanation: "Neither person has to pretend to approve of every choice.",
-        example: "A friend who praises my presentation but questions one claim gives me feedback I can use.",
-        evaluation: "Disagreement need not become an argument if both people listen.",
-        link: "That honesty makes praise more meaningful too."
-      }
+        citations: {
+          explanation: [{ source: "inquire", label: "Kirkpatrick, 2020, Beauvoir on freedom", passage: "with projects for her life that must be of her choosing" }],
+          evaluation: [{ source: "unit", label: "Minatoya, Courage, Chie and Naomi’s final exchange" }],
+        },
+        point: "The freedom to disagree matters more when a friend is about to make a decision based on an assumption they have never tested.",
+        explanation: "In her essay on Simone de Beauvoir, Kate Kirkpatrick explains that caring for someone involves giving them room to choose what to do with their own life.",
+        example: "Suppose I am about to turn down a scholarship because I assume my family wants me nearby, and a friend asks whether I have actually asked them.",
+        evaluation: "In Courage, Chie expects Naomi to laugh at Akira’s proposal, but Naomi’s answer reveals a choice her mother had barely thought possible.",
+        link: "A friend who asks what I actually want gives me the same chance to speak for myself.",
+      },
     ],
-    conclusion: "Friends do not need to challenge every opinion, and agreement can be a comfort. Still, I value the friend who can tell me gently when I am wrong; that kind of honesty is more useful than automatic approval.",
-    readingConnection: "Courage explores the difficulty and value of speaking honestly when social convention encourages silence. This essay applies that idea to disagreement between friends.",
+    conclusion: "Agreement can carry a friend through a hard day, but honest disagreement can change a decision that will shape years of that friend’s life. I would choose the friend with whom either conversation is possible.",
+    readingConnection: "Courage supplies Chie’s mistaken expectation. The scholarship example applies Kirkpatrick’s account of respecting the other person’s choices to a friendship.",
+    inquireSource: { label: "Kate Kirkpatrick · Love Is a Joint Project · Aeon", url: "https://aeon.co/essays/simone-de-beauvoirs-authentic-love-is-a-project-of-equals" },
     sampleSource: { label: "Simply IELTS · friendship sample", url: "https://simplyielts.com/friends-with-the-same-opinions-cambridge-ielts-14-writing-task-2/" }
   },
   {
-    introduction: "Free online reading is likely to replace many routine purchases, especially newspapers. However, the prediction that nobody will buy printed books or papers is too sweeping: some readers still want a physical copy, and valuable writing will need funding in either format.",
-    anchors: ["Funding good writing", "A distinct use"],
+    introduction: "Some predict that once everything people want to read is freely available online, nobody will buy printed books or newspapers. I expect print sales to fall, but I doubt they will disappear altogether because some readers will still pay for good reporting or buy a copy to keep.",
+    anchors: ["Good reporting", "A copy to keep"],
     body: [
       {
-        role: "concession",
-        heading: "What digital reading will replace",
-        practiceElement: "evaluation",
-        point: "For daily news, free online reading will probably replace many printed purchases.",
-        explanation: "It is faster to search and cheaper to distribute.",
-        example: "Few people will wait for tomorrow’s paper to check today’s weather.",
-        evaluation: "This is a real change, but it concerns routine news rather than every kind of reading.",
-        link: "That shift in daily news does not settle what will happen to books."
+        practiceElement: "link",
+        point: "Readers who want good reporting may still pay for a newspaper, even when routine updates are free.",
+        explanation: "Someone checking whether a match was cancelled can read an update on the way to the station without buying an entire newspaper.",
+        example: "Consider, however, a local reporter who spends a month tracing why the school playing fields flood whenever it rains heavily.",
+        evaluation: "Posting the investigation online costs little, but interviewing engineers and checking council records still takes paid working time.",
+        link: "A reader who values coverage of the schools their children attend may still buy the weekend paper even if they get most of their news online.",
       },
       {
         practiceElement: "evaluation",
-        point: "Free online access does not remove the need to pay for carefully produced books.",
-        explanation: "Writers and editors still need to be paid, especially for specialist work.",
-        example: "A student may read headlines for free but buy a textbook to annotate and keep.",
-        evaluation: "An online subscription can fund the same writing, but a marked-up printed copy may remain useful long after a course ends.",
-        link: "That gives printed books a market even as routine news moves online."
+        citations: {
+          explanation: [{ source: "inquire", label: "Kirsch, 2026, reading for pleasure", passage: "as a private pleasure" }],
+          example: [{ source: "unit", label: "Franklin, Reading, opening paragraph" }],
+        },
+        point: "People also buy printed books when they want a copy to keep and return to at their own pace.",
+        explanation: "Adam Kirsch argues that readers come to literature out of personal enjoyment, which helps explain why a free substitute may have little appeal when they want a particular book.",
+        example: "Benjamin Franklin spent what little money he had on books and later sold his Bunyan volumes to buy a collection of histories.",
+        evaluation: "Today a reader might try a novel online, then buy the paperback so they can mark a favourite passage or lend it to a friend.",
+        link: "In that case a free edition gives the reader a reason to buy the book in print.",
       },
-      {
-        practiceElement: "example",
-        point: "Some books are still more enjoyable or useful on paper.",
-        explanation: "Readers can share and mark a book without a battery or a screen.",
-        example: "A parent may choose a picture book to read with a child, but check train times on a phone.",
-        evaluation: "Digital is better for quick updates; paper suits slower, shared reading.",
-        link: "Different uses leave room for both formats."
-      }
     ],
-    conclusion: "Digital reading will become the default for much daily news, and print sales may continue to fall. Yet books people want to keep, share or read away from a screen are unlikely to disappear altogether, so I disagree with the prediction in its absolute form.",
-    readingConnection: "Franklin’s account describes his search for books and the learning he gained through sustained reading. It also helps distinguish simply accessing text from valuing a particular reading experience.",
+    conclusion: "Online reading will inevitably take sales from print, particularly where information loses its value overnight. As long as people want to sustain careful reporting or keep the traces of their own reading, there will still be reasons to buy a printed copy.",
+    readingConnection: "Franklin recalls spending his spare money on books. Kirsch’s essay helps explain why the pleasure of reading can sustain demand for particular books.",
+    inquireSource: { label: "Adam Kirsch · Reading Is a Vice · The Atlantic", url: "https://www.theatlantic.com/ideas/2026/01/reading-crisis-solution-literature-personal-passion/685461/" },
     sampleSource: { label: "How to do IELTS · print and online sample", url: "https://howtodoielts.com/ielts-writing-task-2-sample-answer-essay-ielts-cambridge-15-printed-newspapers-reading-online/" }
   },
   {
-    introduction: "The movement from villages to cities can bring better jobs and services, but it may also leave rural communities short of workers and support. Overall, I see it as positive for individuals when they have a genuine choice, though governments need to manage the effects on both places.",
-    anchors: ["Employment", "Specialist services"],
+    introduction: "In many countries, people are moving from the countryside to cities, leaving villages and small towns with fewer residents. Although migrants gain wider choices, I consider the trend negative overall because it can weaken rural services for the people who remain.",
+    anchors: ["Wider choices", "Rural services"],
     body: [
       {
+        practiceElement: "example",
+        citations: {
+          evaluation: [
+            { source: "unit", label: "Diamond, What We Gain or Lose in Cities, urban anonymity" },
+            { source: "inquire", label: "Long, 2025, cost of living", passage: "the cost of rent, food and entertainment" },
+          ],
+        },
+        point: "City life often gives people from rural areas wider choices about where to work and how to build a career.",
+        explanation: "In a small community, knowing everyone may help someone find a first job, but it can also make leaving that job feel like a public decision.",
+        example: "A young mechanic might move to a city where she can try several workshops before choosing one that will train her to repair electric buses.",
+        evaluation: "Diamond sees value in being able to make such decisions away from the scrutiny of a village, while Long notes that higher rent can absorb part of the financial gain from a city job.",
+        link: "It would be unfair to expect that worker to forgo those choices simply to preserve the village population.",
+      },
+      {
         practiceElement: "explanation",
-        point: "A city can offer jobs that do not exist in a small village.",
-        explanation: "A larger labour market gives people more ways to train and earn a living.",
-        example: "Someone from a farming village might train as an electrician and find steady work in a nearby city.",
-        evaluation: "High rents can swallow the benefit, so housing and transport matter too.",
-        link: "For that person, migration can be a genuine opportunity."
+        point: "Rural services can become unviable when too many people leave, which makes a move that benefits one household costly for those left behind.",
+        explanation: "A rural service with fixed costs needs a minimum number of regular users even when the remaining users desperately need it.",
+        example: "If the morning bus loses its student and commuter fares, the operator may cancel the route that an older neighbour uses for her weekly shopping.",
+        evaluation: "The mechanic has a new job to go to, while her older neighbour now has to ask someone with a car for a lift every week.",
+        link: "A change that leaves many residents unable to make an ordinary trip for groceries is hard to call progress overall.",
       },
-      {
-        practiceElement: "evaluation",
-        point: "Cities can also bring specialist education and healthcare closer.",
-        explanation: "Large institutions are easier to sustain where enough staff and patients live nearby.",
-        example: "A student may move to train as a nurse, then work at a regional clinic.",
-        evaluation: "Rural residents still need basic clinics and reliable transport.",
-        link: "The gains in city services must be weighed against what rural residents lose."
-      },
-      {
-        role: "concession",
-        heading: "What rural communities can lose",
-        practiceElement: "evaluation",
-        point: "Those who stay may lose services as their communities shrink.",
-        explanation: "Fewer residents can mean fewer staff and less demand for local shops and clinics.",
-        example: "If a village loses its bus route, older residents who do not drive may be cut off.",
-        evaluation: "This is serious, though reliable transport and essential local services can limit the damage.",
-        link: "Opportunity should not depend on abandoning the countryside."
-      }
     ],
-    conclusion: "Moving to a city can widen a person’s choices, so I consider the trend positive when it is voluntary and cities can provide housing and transport. That judgement must also take account of the villages people leave: essential local services cannot simply disappear with their residents.",
-    readingConnection: "Jared Diamond’s reading presents city life through trade-offs involving opportunity, services and social ties. This response weighs those gains against the pressures on both urban and rural communities.",
+    conclusion: "People should be free to pursue urban opportunities, but a village that loses the means to meet ordinary needs has paid too high a price. The fairest measure of development is whether staying remains a workable choice as well as leaving.",
+    readingConnection: "Diamond’s unit essay discusses the benefits of city anonymity. Long’s article compares urban employment prospects and living costs. The village bus route is hypothetical.",
+    inquireSource: { label: "Evelyn Long · Living in a Big City · Renovated", url: "https://renovated.com/living-in-a-big-city/" },
     sampleSource: { label: "How to do IELTS · rural migration sample", url: "https://howtodoielts.com/ielts-cambridge-18-rural-people-moving-to-cities/" }
   },
   {
-    introduction: "A supermarket may now stock food from several continents, giving shoppers options that were once hard to find locally. I see this as broadly positive, as long as the convenience does not depend on unfair deals for growers or avoidable environmental damage.",
-    anchors: ["Useful choice", "Producer income"],
+    introduction: "Supermarkets in many countries now carry food grown or made in other parts of the world. I see this as a positive development because families can keep familiar meals on the table and other shoppers can get an introduction to new cuisines.",
+    anchors: ["Familiar meals", "Introduction to new cuisines"],
     body: [
       {
-        practiceElement: "point",
-        point: "For shoppers, the most immediate gain is having more choice in one place.",
-        explanation: "People can find familiar ingredients after moving abroad and try foods that are not grown locally, without travelling across a city to specialist shops.",
-        example: "Someone who has moved abroad, for example, may find the lentils and spices for a familiar meal at the supermarket around the corner.",
-        evaluation: "That convenience has a cost if every item is flown in or heavily wrapped, so retailers need to consider distance and packaging rather than treating variety as an unqualified good.",
-        link: "When supply chains are responsible, international shelves can make everyday shopping more flexible and inclusive."
-      },
-      {
-        practiceElement: "example",
-        point: "Selling beyond the local market can also give some growers a steadier source of income.",
-        explanation: "Farmers and cooperatives may find buyers beyond their local area, which can reduce their dependence on a small or unstable market.",
-        example: "A coffee cooperative with a long-term supermarket contract may be able to plan its income and invest in better processing equipment.",
-        evaluation: "This benefit depends on fair prices and clear contracts; otherwise retailers may gain most of the value while growers carry the risk.",
-        link: "Transparent sourcing can make global food trade useful to producers as well as shoppers."
-      }
-    ],
-    conclusion: "The wider choice is worthwhile when growers receive a fair return and retailers avoid needless transport and packaging. Without those safeguards, the extra variety can cost more than shoppers or producers realise.",
-    readingConnection: "Rachel Kuo asks readers to distinguish cultural appreciation from exoticising or exploiting the people behind a cuisine. This essay carries that concern into supermarket sourcing and the treatment of producers.",
-    sampleSource: { label: "IELTS Charlie · global food model essays", url: "https://ieltscharlie.com/ielts-model-essay-food-all-over-world/" }
-  },
-  {
-    introduction: "Tourism can bring money and jobs to a destination, but visitors can also make housing scarce and put pressure on local landscapes. I believe the benefits can outweigh these costs when residents have a say in tourism growth, local people share its income, and visitor fees help protect the places being visited.",
-    anchors: ["Local livelihoods", "Conservation"],
-    body: [
-      {
-        practiceElement: "evaluation",
-        point: "Tourist spending can support businesses beyond hotels.",
-        explanation: "They also pay for meals, local transport and guides.",
-        example: "Near a national park, a guesthouse may buy food from nearby farms and hire local guides.",
-        evaluation: "The gain is smaller when work is seasonal or outside firms take most of the profit.",
-        link: "Local hiring helps keep more of that money in the community."
-      },
-      {
-        role: "concession",
-        heading: "When tourism goes too far",
-        practiceElement: "example",
-        point: "Yet tourism causes real harm when visitor numbers exceed what a place can absorb.",
-        explanation: "Crowds and holiday rentals can disrupt daily life and push up rents.",
-        example: "In a coastal town, local workers may struggle to find long-term homes near their jobs.",
-        evaluation: "Visitor limits and housing rules can reduce this pressure, though enforcement matters.",
-        link: "Tourism is only worthwhile if residents can shape its scale."
+        practiceElement: "explanation",
+        point: "Imported ingredients in ordinary supermarkets help families keep familiar meals in their weekly routine after they move abroad.",
+        explanation: "When people move abroad, something as simple as cooking Sunday lunch together can become difficult if the nearest specialist shop is two bus rides away.",
+        example: "A father who finds the fermented bean paste his mother uses at the local supermarket can finally teach his daughter to make her grandmother’s tofu dish.",
+        evaluation: "Showing her how much heat her grandmother uses and when she adds the bean paste is part of passing on a recipe the girl might otherwise know only from a takeaway menu.",
+        link: "A reliable place to buy one ingredient can therefore help a family pass on a whole practice.",
       },
       {
         practiceElement: "link",
-        point: "Where residents set the limits, visitor fees can help protect the places people come to see.",
-        explanation: "Trails, wildlife and historic sites all need money for upkeep.",
-        example: "A coastal reserve could cap daily visits and use ticket income to protect nesting areas.",
-        evaluation: "The money must be accounted for, and visitor limits must be enforced.",
-        link: "Well-managed visits can help preserve a destination."
-      }
+        citations: {
+          example: [{ source: "inquire", label: "Schwartz, 2023, opening tofu scene", passage: "a young woman harvests soybeans alone in a field" }],
+          evaluation: [{ source: "unit", label: "Kuo, The Guide to Being a Foodie, opening discussion" }],
+        },
+        point: "With clear labels, imported ingredients can give shoppers an introduction to new cuisines by showing them where a food comes from and how it is used.",
+        explanation: "That opportunity depends partly on how the retailer describes an unfamiliar product to a first-time buyer.",
+        example: "In his profile of Li Ziqi, Oscar Schwartz describes a mapo tofu video that begins with her harvesting the soybeans she will use to make the tofu.",
+        evaluation: "A supermarket label has far less space, but it can still tell shoppers who made the bean paste and how much to use, instead of selling it as the kind of exotic novelty Rachel Kuo criticises.",
+        link: "That small amount of information can make the difference between buying an unusual jar once and learning to cook with it.",
+      },
     ],
-    conclusion: "On balance, I think tourism is worthwhile where residents share its income and can limit its effects. If visitors are allowed to overwhelm housing or a fragile site, the costs quickly outweigh the money they bring.",
-    readingConnection: "Mari Uyehara questions the demand to travel ‘like a local’ and reminds readers that residents have ordinary lives. This response keeps residents’ needs central when weighing tourism’s effects.",
-    sampleSource: { label: "IELTS Mentor · international tourism sample", url: "https://www.ielts-mentor.com/index.php/writing-sample/writing-task-2/2065-ielts-writing-task-2-sample-925-international-tourism-has-brought-enormous-benefit-to-many-places" }
+    conclusion: "On balance, stocking foods from around the world enriches what people can do in their own kitchens. The most worthwhile exchanges let one family recognise its own food on the shelf and another learn enough to cook it with care.",
+    readingConnection: "Schwartz describes Li Ziqi making tofu from soybeans she harvests herself. Kuo’s unit essay guides the discussion of supermarket labels. The family is imagined.",
+    inquireSource: { label: "Oscar Schwartz · Li Ziqi’s Online Pastoral Poetics · The New Yorker", url: "https://www.newyorker.com/culture/rabbit-holes/li-ziqis-online-pastoral-poetics" },
+    sampleSource: { label: "IELTS Charlie · global food model essays", url: "https://ieltscharlie.com/ielts-model-essay-food-all-over-world/" }
   },
   {
-    introduction: "Science can explain how a disease spreads or how a river changes, yet people still turn to novels, music and painting. The arts answer a different question: what those changes feel like to the people living through them, and what their choices may mean.",
-    anchors: ["Lived experience", "Moral insight"],
+    introduction: "International tourism brings income to many destinations, but large numbers of visitors can also put pressure on residents and the environment. On balance, I think the advantages outweigh the disadvantages where local earnings support residents and visitor limits protect fragile places.",
+    anchors: ["Local earnings", "Visitor limits"],
     body: [
       {
         practiceElement: "example",
-        point: "A story or painting can make an unfamiliar experience feel personal.",
-        explanation: "Research can describe physical or social effects, while a poem, painting or story can show how those effects feel to a person living through them.",
-        example: "In Life on the Mississippi, Mark Twain shows that a river pilot’s growing knowledge reveals dangers in the water but changes the beauty he once saw in it.",
-        evaluation: "Charts are still the right tool for measuring depth and avoiding hazards; Twain’s point is not that art replaces such knowledge, but that a measurement cannot capture the pilot’s changed way of seeing the river.",
-        link: "Art makes private experience available to others without replacing scientific or technical facts."
+        citations: {
+          evaluation: [{ source: "unit", label: "Uyehara, Stop Telling Me to Travel like a Local, closing reflections" }],
+        },
+        point: "Local earnings from international tourism do the most good when they keep services running for residents after the holiday season.",
+        explanation: "A small harbour may lack enough passengers in winter to support its ferry on local fares alone.",
+        example: "If summer visitors pay for crossings with a local operator, the receipts could help keep an early sailing for islanders travelling to work in January.",
+        evaluation: "Mari Uyehara draws a distinction between what a visitor finds exciting and what a resident considers ordinary, and the ferry matters precisely because it serves both.",
+        link: "The important question is how much of each visitor’s fare continues to work for the community after the visitor has left.",
       },
       {
         practiceElement: "evaluation",
-        point: "Art can also make us pause over choices that have no simple right answer.",
-        explanation: "By placing an audience close to people with competing needs, art encourages us to weigh the consequences of a choice and consider what matters to those involved.",
-        example: "A play about a family leaving home can lead its audience to consider safety alongside attachment to a place, rather than seeing migration only as a statistic.",
-        evaluation: "Research can examine how people make these choices, but evidence alone cannot tell us which value should matter most in a particular life.",
-        link: "The arts add a human perspective to questions that facts alone cannot settle."
-      }
+        citations: {
+          explanation: [{ source: "inquire", label: "Callard, 2023, Abu Dhabi falcon hospital", passage: "I went on a guided tour of a falcon hospital" }],
+        },
+        point: "Visitor limits make it possible for a community to benefit from tourism without exposing fragile habitats to more people than they can bear.",
+        explanation: "Agnes Callard recalls taking a photograph with a falcon during a visit to a hospital in Abu Dhabi and wonders how visits like hers might shape an institution set up to treat birds.",
+        example: "A coastal village may face a similar choice when visitors want to walk along a beach where birds are nesting.",
+        evaluation: "Closing that stretch in spring and charging for guided walks elsewhere would let the village pay a warden while giving the birds a quiet nesting season.",
+        link: "Where residents can set those limits, the income from tourism can help protect the places on which it depends.",
+      },
     ],
-    conclusion: "Science helps us test explanations and solve practical problems; art gives us ways to imagine how those problems are lived and judged. Neither does the other’s work, which is why scientific progress has not made artists unnecessary.",
-    readingConnection: "Twain’s account of piloting the Mississippi contrasts technical knowledge of the river with the loss of its former beauty. This response draws on that contrast while recognising the value of both ways of seeing.",
+    conclusion: "I would therefore support international tourism where earnings reach residents and residents decide what their home can sustain. A good destination ought still to be a good place to live when the last ferry leaves.",
+    readingConnection: "Callard’s falcon-hospital visit is reported in The New Yorker. The essay applies her question about whose needs shape a place and Uyehara’s distinction between tourists and residents to a hypothetical village.",
+    inquireSource: { label: "Agnes Callard · The Case Against Travel · The New Yorker", url: "https://www.newyorker.com/culture/the-weekend-essay/the-case-against-travel" },
+    sampleSource: { label: "IELTS Mentor · international tourism sample", url: "https://www.ielts-mentor.com/index.php/writing-sample/writing-task-2/2065-ielts-writing-task-2-sample-925-international-tourism-has-brought-enormous-benefit-to-many-places" }
+  },
+  {
+    introduction: "Despite major advances in science and technology, people continue to value the work of musicians, painters and writers. The arts reveal the lived experience behind facts and let us examine conflicting values when those facts alone cannot tell us what to do.",
+    anchors: ["Lived experience", "Conflicting values"],
+    body: [
+      {
+        practiceElement: "evaluation",
+        citations: {
+          example: [{ source: "unit", label: "Twain, Two Ways of Seeing a River, the changing sunset" }],
+        },
+        point: "The arts can convey the lived experience of gaining expertise, including pleasures that people sometimes give up along the way.",
+        explanation: "A diagram can show where the current will carry a boat, but it cannot show why the pilot might miss the days when he watched the river for pleasure.",
+        example: "In Two Ways of Seeing a River, Mark Twain recalls how features of the Mississippi that once held him spellbound became warnings he had to interpret to steer safely.",
+        evaluation: "The reader can share both the pleasure of recognising a sign and the regret of no longer seeing the water quite as a passenger would.",
+        link: "A reader who has never steered a boat can still recognise that mixed feeling.",
+      },
+      {
+        practiceElement: "link",
+        citations: {
+          example: [{ source: "inquire", label: "Carson, 1962, opening fable", passage: "It was a spring without voices" }],
+        },
+        point: "Literature lets readers weigh conflicting values by making a practical choice and its cost equally imaginable.",
+        explanation: "A pesticide may kill insects that damage crops, and scientists can measure what it does to other species in the area.",
+        example: "Rachel Carson opens Silent Spring with an imagined town where spring arrives without birdsong, an absence a reader can picture on their own street.",
+        evaluation: "The scene gives readers a way to weigh the convenience of using a chemical against something they may never have noticed until it was gone.",
+        link: "The measurements help us understand what happened, and the story gives us reason to ask whether it was worth it.",
+      },
+    ],
+    conclusion: "The arts let us share how people experience change and see why they may value different things in the same situation. That understanding matters whenever a technical advance changes a place or a way of life that people care about.",
+    readingConnection: "Twain supplies the river pilot’s change in perception. Carson’s imagined town opens the first instalment of Silent Spring, published in The New Yorker.",
+    inquireSource: { label: "Rachel Carson · Silent Spring, Part I · The New Yorker", url: "https://www.newyorker.com/magazine/1962/06/16/silent-spring-part-1" },
     sampleSource: { label: "IELTS Mentor · art and science sample", url: "https://www.ielts-mentor.com/writing-sample/writing-task-2/1490-ielts-writing-task-2-sample-465-what-can-arts-tell-us-about-life-that-science-cannot" }
-  }
+  },
 ];

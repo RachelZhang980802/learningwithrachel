@@ -1,0 +1,40 @@
+.simple-page.writing-gallery-page {
+  background: linear-gradient(#faf9f66e, #faf9f66e), url("/writing-gallery/flowers.webp") center / cover no-repeat, #faf9f6;
+}
+.writing-gallery {
+  position: relative;
+  flex: 1;
+  min-height: max(46vw, calc(100svh - 90px));
+  font-family: Futura, "Century Gothic", "Avenir Next", sans-serif;
+  color: #151719;
+}
+.wg-orbit { position: absolute; left: 6.51%; width: 52.08%; top: 3%; height: 72%; }
+.wg-orbit a {
+  position: absolute; width: 11.073%; aspect-ratio: .88; border: 0; padding: 0;
+  background: transparent; border-radius: .69vw; cursor: pointer;
+}
+.wg-orbit img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: inherit; box-shadow: 0 .32vw .85vw #32303925; }
+.wg-titles {
+  --row: clamp(44px, 3.95vw, 78px);
+  position: absolute; left: 64.5%; width: 32.8%; top: 43%; transform: translateY(-50%);
+  height: calc(5 * var(--row)); overflow-y: auto; scrollbar-width: none; overscroll-behavior: contain;
+  mask-image: linear-gradient(transparent, #0005 9%, #000d 26%, black 40%, black 60%, #000d 74%, #0005 91%, transparent);
+}
+.wg-titles::-webkit-scrollbar { display: none; }
+.wg-titles::before, .wg-titles::after { content: ""; display: block; height: calc(2 * var(--row)); }
+.wg-titles a {
+  width: 100%; min-height: var(--row); display: grid; grid-template-columns: 2.3ch 1fr; gap: 1.12vw;
+  text-decoration: none; align-content: center; text-align: left; padding: .2em .17em; border: 0; background: transparent;
+  font: inherit; font-size: clamp(16px, 1.6vw, 30px); line-height: 1.2; letter-spacing: -.025em; color: #686b6c; cursor: pointer;
+}
+.wg-titles a.is-active, .wg-titles a:hover, .wg-titles a:focus-visible { color: #101213; }
+.wg-titles a:focus-visible { outline-offset: -3px; }
+.wg-quote { position: absolute; left: 14.6%; bottom: 4%; margin: 0; font: inherit; font-size: 2.65vw; line-height: 1.09; letter-spacing: -.047em; }
+.wg-quote span { color: #656a6b; }
+@media (max-width: 650px) {
+  .writing-gallery { display: flex; flex-direction: column; gap: 4vw; padding: 4vw 3.5vw 6vw; }
+  .wg-orbit { position: relative; inset: auto; width: 100%; height: auto; aspect-ratio: 1; }
+  .wg-orbit a { width: max(44px, 13%); border-radius: 6px; }
+  .wg-titles { --row: 48px; position: relative; inset: auto; transform: none; width: min(90%, 400px); align-self: center; }
+  .wg-quote { position: static; font-size: 6.5vw; padding: 0 3vw; }
+}
