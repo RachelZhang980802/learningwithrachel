@@ -10,12 +10,12 @@
   <main id="viewport" tabindex="0" aria-label="Interactive mind map" aria-describedby="instructions" aria-busy="true">
     <div id="sheet"></div>
   </main>
-  <p class="sr-only" id="instructions">Drag to move. Use the zoom controls, scroll, or pinch to zoom. Click any line to reveal or hide its text. Press Tab to move between lines and Enter to toggle them. Press Escape to return to the text.</p>
+  <p class="sr-only" id="instructions">Drag to move. Use the zoom controls, scroll, or pinch to zoom. Click an answer box to reveal everything inside it. Click again to hide it. Use Tab to move between boxes and Enter or Space to toggle the focused box. Press Escape to return to the text.</p>
   <button id="close" type="button" class="floating" aria-label="Back to the text" title="Back to the text (Esc)">×</button>
   <div id="feedback" class="floating" aria-live="polite" hidden></div>
   <div class="map-tools floating" role="group" aria-label="Map controls">
-    <output id="progress" aria-label="Lines revealed"></output>
-    <button id="all-lines" type="button">Show all</button>
+    <output id="progress" aria-label="Answer boxes revealed"></output>
+    <button id="all-answers" type="button">Show all</button>
     <a id="xmind-download" hidden download aria-label="Download the editable XMind map" title="Download the editable XMind map">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg>
     </a>

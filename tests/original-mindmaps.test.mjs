@@ -48,3 +48,25 @@ for (const { id, title } of catalog) {
     }
   });
 }
+
+test("each multiline source topic has one answer box from its first line through its last", () => {
+  // Sample points on opposite lines of the same topic in each static original.
+  const samples = {
+    "01": [[655, 126], [814, 178]],
+    "02": [[654, 682], [728, 694]],
+    "03": [[640, 359], [705, 373]],
+    "05": [[507, 490], [720, 548]],
+    "06": [[700, 19], [776, 32]],
+    "07": [[866, 2993], [1192, 3164]],
+    "08": [[1410, 562], [2140, 930]],
+    "09": [[1230, 136], [1180, 149]],
+    "10": [[302, 105], [390, 129]],
+  };
+  for (const [id, points] of Object.entries(samples)) {
+    const boxes = [...maps[id].gaps, ...maps[id].details];
+    const matches = points.map(([px, py]) => boxes.filter(({ box: [x, y, w, h] }) =>
+      x <= px && px <= x + w && y <= py && py <= y + h));
+    assert.equal(matches[0].length, 1, id);
+    assert.deepEqual(matches[0], matches[1], id);
+  }
+});

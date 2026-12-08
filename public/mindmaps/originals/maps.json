@@ -19,106 +19,106 @@
     "gaps": [
       {
         "box": [
-          710.66,
-          160.92,
-          90.83,
-          11.48
+          650.0,
+          119.15,
+          213.9,
+          67.04
         ],
-        "answer": "independent study",
+        "answer": "A real university education is possible—though rare—when students cultivate the capacity and drive to pursue methodical, independent study while resisting institutional mind-fixing.",
         "cue": "What kind of learning does Steffens place at the heart of a university education?"
       },
       {
         "box": [
-          655.44,
-          266.93,
-          66.63,
-          11.48
+          573,
+          263,
+          207,
+          28
         ],
-        "answer": "specialization",
+        "answer": "Interest-driven specialization with deep independent study [兴趣驱动的聚焦式专攻]",
         "cue": "What does Steffens call his decision to concentrate on a single subject?"
       },
       {
         "box": [
-          834.97,
-          201.58,
-          150.92,
-          11.48
+          834.9,
+          198.3,
+          205,
+          16
         ],
-        "answer": "Extensive independent reading",
+        "answer": "Extensive independent reading [广泛阅读]",
         "cue": "Which habit takes him beyond the books assigned in class?"
       },
       {
         "box": [
-          834.97,
-          227.0,
-          114.84,
-          11.48
+          834.9,
+          224.3,
+          181,
+          29
         ],
-        "answer": "Selective memorization",
+        "answer": "Selective memorization grounded in understanding [选择记忆]",
         "cue": "Which practice lets him retain what matters without learning everything by heart?"
       },
       {
         "box": [
-          834.97,
-          265.48,
-          163.32,
-          11.48
+          834.9,
+          262.4,
+          223,
+          16
         ],
-        "answer": "Interdisciplinary critical thinking",
+        "answer": "Interdisciplinary critical thinking [学科迁移]",
         "cue": "What skill lets him apply a way of reasoning learned in one subject to another?"
       },
       {
         "box": [
-          1107.11,
-          290.9,
-          85.8,
-          11.48
+          1057.8,
+          287.5,
+          198,
+          30
         ],
-        "answer": "conflicting claims",
+        "answer": "Revealing conflicting claims from given references [基线对比]",
         "cue": "What does he discover when he compares the accounts his professor recommends?"
       },
       {
         "box": [
-          1395.59,
-          380.94,
-          79.72,
-          11.48
+          1309.7,
+          377.3,
+          221,
+          16
         ],
-        "answer": "primary sources",
+        "answer": "Returning to the primary sources [文件溯源]",
         "cue": "What kind of evidence lets him test the historians’ accounts for himself?"
       },
       {
         "box": [
-          1375.1,
-          406.36,
-          93.78,
-          11.48
+          1309.7,
+          402.7,
+          192,
+          29
         ],
-        "answer": "working hypothesis",
+        "answer": "Developing a working hypothesis from gaps in the evidence [研究空白]",
         "cue": "What provisional explanation guides his search for evidence?"
       },
       {
         "box": [
-          693.89,
-          484.96,
-          135.8,
-          11.48
+          672.46,
+          471.46,
+          167.0,
+          24.98
         ],
-        "answer": "the desire to keep learning",
+        "answer": "What matters most is the ability and the desire to keep learning.",
         "cue": "Alongside the ability to learn, what motivation does Steffens value more than earning a degree?"
       },
       {
         "box": [
-          682.0,
+          681.9,
           511.06,
-          90.47,
-          11.48
+          156.67,
+          24.18
         ],
-        "answer": "Rethinking history",
+        "answer": "Rethinking history is a task for a new generation.",
         "cue": "What unfinished work does the ending pass on to younger scholars?"
       }
     ],
-    "lines": [
+    "details": [
       {
         "box": [
           568.67,
@@ -139,39 +139,12 @@
       },
       {
         "box": [
-          650.0,
-          119.15,
-          150.92,
-          14.76
-        ],
-        "answer": "A real university education is"
-      },
-      {
-        "box": [
-          650.0,
-          132.22,
-          189.78,
-          14.76
-        ],
-        "answer": "possible—though rare—when students"
-      },
-      {
-        "box": [
-          356.63,
-          142.67,
-          141.98,
-          14.9
+          340,
+          134,
+          176,
+          32
         ],
         "answer": "Part One: Introduction"
-      },
-      {
-        "box": [
-          650.0,
-          145.29,
-          213.9,
-          14.76
-        ],
-        "answer": "cultivate the capacity and drive to pursue"
       },
       {
         "box": [
@@ -184,147 +157,48 @@
       },
       {
         "box": [
-          650.0,
-          171.43,
-          169.65,
-          14.76
-        ],
-        "answer": "resisting institutional mind-fixing."
-      },
-      {
-        "box": [
-          835.17,
-          237.51,
-          121.47,
-          14.76
-        ],
-        "answer": "understanding [选择记忆]"
-      },
-      {
-        "box": [
-          573.75,
-          277.45,
-          204.1,
-          14.76
-        ],
-        "answer": "independent study [兴趣驱动的聚焦式专攻]"
-      },
-      {
-        "box": [
-          356.63,
-          285.14,
-          146.68,
-          18.81
+          340,
+          279,
+          182,
+          32
         ],
         "answer": "Part Two: The Method"
       },
       {
         "box": [
-          1058.1,
-          301.41,
-          107.25,
-          14.76
+          26,
+          297,
+          296,
+          77
         ],
-        "answer": "references [基线对⽐]"
-      },
-      {
-        "box": [
-          71.32,
-          310.21,
-          201.17,
-          23.18
-        ],
-        "answer": "I Become a Student"
+        "answer": "I Become a Student Lincoln Steffens"
       },
       {
         "box": [
           1058.05,
           328.66,
           142.33,
-          11.58
+          39.07
         ],
-        "answer": "Checking competing accounts"
+        "answer": "Checking competing accounts against other scholars’ work [横向扩展]"
       },
       {
         "box": [
           835.12,
           331.56,
-          117.17,
-          11.58
-        ],
-        "answer": "Finding reliable sources"
-      },
-      {
-        "box": [
-          63.99,
-          333.05,
-          171.52,
-          28.93
-        ],
-        "answer": "Lincoln Steffens"
-      },
-      {
-        "box": [
-          1058.05,
-          341.76,
-          140.83,
-          11.58
-        ],
-        "answer": "against other scholars’ work"
-      },
-      {
-        "box": [
-          835.12,
-          344.66,
           123.33,
-          11.58
+          39.07
         ],
-        "answer": "by asking professors for"
-      },
-      {
-        "box": [
-          1058.1,
-          352.97,
-          49.7,
-          14.76
-        ],
-        "answer": "[横向扩展]"
-      },
-      {
-        "box": [
-          835.17,
-          355.87,
-          107.25,
-          14.76
-        ],
-        "answer": "references [索引起步]"
+        "answer": "Finding reliable sources by asking professors for references [索引起步]"
       },
       {
         "box": [
           1058.1,
           397.27,
-          203.04,
-          14.76
-        ],
-        "answer": "Formulating research problems through"
-      },
-      {
-        "box": [
-          1058.1,
-          410.34,
           212.49,
-          14.76
+          27.83
         ],
-        "answer": "independent judgement [独⽴判断/解决问题]"
-      },
-      {
-        "box": [
-          1310.02,
-          418.56,
-          115.99,
-          11.58
-        ],
-        "answer": "gaps in the evidence [研究空白]"
+        "answer": "Formulating research problems through independent judgement [独⽴判断/解决问题]"
       },
       {
         "box": [
@@ -337,15 +211,6 @@
       },
       {
         "box": [
-          672.46,
-          471.46,
-          167.0,
-          11.58
-        ],
-        "answer": "What matters most is the ability"
-      },
-      {
-        "box": [
           572.25,
           484.56,
           60.55,
@@ -355,10 +220,10 @@
       },
       {
         "box": [
-          356.63,
-          510.25,
-          145.21,
-          18.81
+          340,
+          504,
+          181,
+          32
         ],
         "answer": "Part Three: Conclusion"
       },
@@ -370,15 +235,6 @@
           11.58
         ],
         "answer": "A call to young scholars"
-      },
-      {
-        "box": [
-          681.9,
-          523.66,
-          156.67,
-          11.58
-        ],
-        "answer": "is a task for a new generation."
       }
     ]
   },
@@ -412,12 +268,12 @@
       },
       {
         "box": [
-          691.18,
-          285.16,
-          25.8,
-          12.82
+          632,
+          284,
+          87,
+          15
         ],
-        "answer": "tools",
+        "answer": "Robots are tools",
         "cue": "How does the author define robots before turning to historical examples?"
       },
       {
@@ -442,12 +298,12 @@
       },
       {
         "box": [
-          649.6,
-          687.76,
-          92.3,
-          12.82
+          649.5,
+          675.31,
+          139.33,
+          25.27
         ],
-        "answer": "factory production",
+        "answer": "From handloom weaving to factory production",
         "cue": "What system replaces handloom weaving at home in the historical example?"
       },
       {
@@ -501,7 +357,7 @@
         "cue": "What duty to people caught in the transition closes the argument?"
       }
     ],
-    "lines": [
+    "details": [
       {
         "box": [
           765.8,
@@ -534,27 +390,18 @@
           358.5,
           85.92,
           160.67,
-          16.62
+          32.42
         ],
-        "answer": "What public debate does"
-      },
-      {
-        "box": [
-          358.5,
-          101.72,
-          138.17,
-          16.62
-        ],
-        "answer": "the author introduce?"
+        "answer": "What public debate does the author introduce?"
       },
       {
         "box": [
           1405.5,
           103.21,
           114.0,
-          12.93
+          24.93
         ],
-        "answer": "Fear of job losses and"
+        "answer": "Fear of job losses and social instability"
       },
       {
         "box": [
@@ -564,15 +411,6 @@
           12.93
         ],
         "answer": "Universal basic income"
-      },
-      {
-        "box": [
-          1405.5,
-          115.21,
-          80.83,
-          12.93
-        ],
-        "answer": "social instability"
       },
       {
         "box": [
@@ -594,28 +432,28 @@
       },
       {
         "box": [
-          337.9,
-          135.35,
-          30.67,
-          10.35
+          333.39,
+          132.28,
+          39.75,
+          15.0
         ],
         "answer": "a hook"
       },
       {
         "box": [
-          379.67,
-          135.35,
-          72.41,
-          10.35
+          375.39,
+          132.28,
+          81.0,
+          15.0
         ],
         "answer": "a prevailing idea"
       },
       {
         "box": [
-          462.95,
-          135.35,
-          94.09,
-          10.35
+          458.63,
+          132.28,
+          102.75,
+          15.0
         ],
         "answer": "a social phenomenon"
       },
@@ -630,10 +468,10 @@
       },
       {
         "box": [
-          337.82,
-          152.6,
-          65.36,
-          10.35
+          333.39,
+          149.53,
+          74.25,
+          15.0
         ],
         "answer": "a starting point"
       },
@@ -648,10 +486,10 @@
       },
       {
         "box": [
-          639.93,
-          227.71,
-          198.17,
-          12.93
+          632.86,
+          223.3,
+          222.71,
+          20.18
         ],
         "answer": "The author sees robots as useful tools."
       },
@@ -666,12 +504,12 @@
       },
       {
         "box": [
-          358.5,
-          282.39,
-          192.52,
-          21.66
+          333,
+          277,
+          269,
+          51.21
         ],
-        "answer": "★ How does the author view"
+        "answer": "★ How does the author view robots?"
       },
       {
         "box": [
@@ -711,10 +549,10 @@
       },
       {
         "box": [
-          337.68,
-          335.79,
-          23.62,
-          10.35
+          333.39,
+          332.71,
+          32.25,
+          15.0
         ],
         "answer": "Point"
       },
@@ -741,36 +579,18 @@
           847.55,
           404.47,
           217.56,
-          13.2
+          25.2
         ],
-        "answer": "Changes in tools reorganize and transform"
+        "answer": "Changes in tools reorganize and transform work."
       },
       {
         "box": [
           618.0,
           404.71,
           132.32,
-          12.93
+          24.93
         ],
-        "answer": "A pattern from stone tools"
-      },
-      {
-        "box": [
-          847.55,
-          416.47,
-          29.31,
-          13.2
-        ],
-        "answer": "work."
-      },
-      {
-        "box": [
-          618.0,
-          416.71,
-          62.0,
-          12.93
-        ],
-        "answer": "to electricity"
+        "answer": "A pattern from stone tools to electricity"
       },
       {
         "box": [
@@ -792,28 +612,28 @@
       },
       {
         "box": [
-          711.19,
-          442.99,
-          51.25,
-          10.01
+          706.88,
+          439.96,
+          60.0,
+          15.0
         ],
         "answer": "historical context"
       },
       {
         "box": [
-          619.08,
-          443.04,
-          81.07,
-          10.35
+          614.63,
+          439.96,
+          90.0,
+          15.0
         ],
         "answer": "a recurring pattern"
       },
       {
         "box": [
-          337.56,
-          460.29,
-          52.35,
-          10.35
+          333.39,
+          457.21,
+          60.75,
+          15.0
         ],
         "answer": "Explanation"
       },
@@ -894,9 +714,9 @@
           1176.75,
           657.51,
           86.17,
-          12.93
+          24.93
         ],
-        "answer": "Factories set the"
+        "answer": "Factories set the working hours."
       },
       {
         "box": [
@@ -906,24 +726,6 @@
           13.2
         ],
         "answer": "Weavers lost their jobs"
-      },
-      {
-        "box": [
-          1176.75,
-          669.51,
-          76.0,
-          12.93
-        ],
-        "answer": "working hours."
-      },
-      {
-        "box": [
-          649.5,
-          675.31,
-          139.33,
-          12.93
-        ],
-        "answer": "From handloom weaving to"
       },
       {
         "box": [
@@ -939,9 +741,9 @@
           1590.05,
           688.35,
           206.37,
-          13.2
+          25.2
         ],
-        "answer": "Their children and families found work in"
+        "answer": "Their children and families found work in factories and other firms"
       },
       {
         "box": [
@@ -963,19 +765,10 @@
       },
       {
         "box": [
-          1590.05,
-          700.35,
-          129.65,
-          13.2
-        ],
-        "answer": "factories and other firms"
-      },
-      {
-        "box": [
-          927.4,
-          713.6,
-          59.93,
-          10.35
+          922.88,
+          710.52,
+          69.0,
+          15.0
         ],
         "answer": "a comparison"
       },
@@ -1017,39 +810,21 @@
       },
       {
         "box": [
-          1192.63,
-          786.97,
-          169.57,
-          13.2
-        ],
-        "answer": "Tasks became narrower and more"
-      },
-      {
-        "box": [
           1189.55,
-          798.97,
-          57.7,
-          13.2
+          786.97,
+          172.65,
+          25.2
         ],
-        "answer": "specialized"
+        "answer": "Tasks became narrower and more specialized"
       },
       {
         "box": [
           358.55,
           799.0,
           218.48,
-          16.8
+          32.55
         ],
-        "answer": "What historical case shows this"
-      },
-      {
-        "box": [
-          358.55,
-          814.75,
-          62.39,
-          16.8
-        ],
-        "answer": "pattern?"
+        "answer": "What historical case shows this pattern?"
       },
       {
         "box": [
@@ -1062,10 +837,10 @@
       },
       {
         "box": [
-          337.87,
-          848.69,
-          38.25,
-          10.35
+          333.39,
+          845.61,
+          47.25,
+          15.0
         ],
         "answer": "example"
       },
@@ -1080,21 +855,12 @@
       },
       {
         "box": [
-          1158.13,
-          858.22,
-          191.07,
-          13.2
-        ],
-        "answer": "Women and children joined a common"
-      },
-      {
-        "box": [
           1155.05,
-          870.22,
-          99.74,
-          13.2
+          858.22,
+          194.15,
+          25.2
         ],
-        "answer": "production process"
+        "answer": "Women and children joined a common production process"
       },
       {
         "box": [
@@ -1119,63 +885,27 @@
           1020.05,
           960.22,
           218.88,
-          13.2
+          25.2
         ],
-        "answer": "Factories are closing and workers are being"
-      },
-      {
-        "box": [
-          1020.05,
-          972.22,
-          100.19,
-          13.2
-        ],
-        "answer": "replaced by robots."
-      },
-      {
-        "box": [
-          87.19,
-          974.06,
-          140.46,
-          25.8
-        ],
-        "answer": "Unit 4 Text A"
+        "answer": "Factories are closing and workers are being replaced by robots."
       },
       {
         "box": [
           58.87,
-          999.56,
+          974.06,
           197.11,
-          25.8
+          76.8
         ],
-        "answer": "Should the Robots"
+        "answer": "Unit 4 Text A Should the Robots be Taxed?"
       },
       {
         "box": [
-          1020.05,
-          1002.22,
-          203.72,
-          13.2
+          1016.25,
+          998.32,
+          214.49,
+          34.5
         ],
-        "answer": "Factory workers’ children might become"
-      },
-      {
-        "box": [
-          1020.05,
-          1014.22,
-          100.48,
-          13.2
-        ],
-        "answer": "knowledge workers."
-      },
-      {
-        "box": [
-          107.69,
-          1025.06,
-          105.61,
-          25.8
-        ],
-        "answer": "be Taxed?"
+        "answer": "Factory workers’ children might become knowledge workers."
       },
       {
         "box": [
@@ -1263,16 +993,16 @@
           1377.75,
           1239.11,
           91.83,
-          12.93
+          24.93
         ],
-        "answer": "Gains are uneven"
+        "answer": "Gains are uneven across countries."
       },
       {
         "box": [
-          1000.55,
-          1244.47,
-          194.88,
-          13.2
+          996.75,
+          1240.57,
+          202.5,
+          21.75
         ],
         "answer": "Spare human capacity can be used for"
       },
@@ -1287,15 +1017,6 @@
       },
       {
         "box": [
-          1377.75,
-          1251.11,
-          88.0,
-          12.93
-        ],
-        "answer": "across countries."
-      },
-      {
-        "box": [
           1242.05,
           1273.72,
           58.24,
@@ -1305,12 +1026,12 @@
       },
       {
         "box": [
-          375.05,
+          334.14,
           1301.57,
-          184.55,
-          34.88
+          302.24,
+          87.19
         ],
-        "answer": "★ What are the impacts of"
+        "answer": "★ What are the impacts of automation, and how does the author respond to the concerns it raises?"
       },
       {
         "box": [
@@ -1332,24 +1053,6 @@
       },
       {
         "box": [
-          375.05,
-          1345.17,
-          216.35,
-          16.8
-        ],
-        "answer": "author respond to the concerns"
-      },
-      {
-        "box": [
-          375.05,
-          1360.92,
-          64.52,
-          16.8
-        ],
-        "answer": "it raises?"
-      },
-      {
-        "box": [
           982.63,
           1368.22,
           70.06,
@@ -1368,10 +1071,10 @@
       },
       {
         "box": [
-          337.69,
-          1396.29,
-          41.51,
-          10.01
+          333.39,
+          1393.26,
+          50.25,
+          15.0
         ],
         "answer": "Evaluation"
       },
@@ -1398,36 +1101,18 @@
           1072.55,
           1455.97,
           221.89,
-          13.2
+          25.2
         ],
-        "answer": "Higher profits may lead to higher corporate"
-      },
-      {
-        "box": [
-          1072.55,
-          1467.97,
-          32.68,
-          13.2
-        ],
-        "answer": "taxes."
+        "answer": "Higher profits may lead to higher corporate taxes."
       },
       {
         "box": [
           1072.55,
           1497.97,
           231.02,
-          13.2
+          25.2
         ],
-        "answer": "Robot production and investment create new"
-      },
-      {
-        "box": [
-          1072.55,
-          1509.97,
-          26.53,
-          13.2
-        ],
-        "answer": "jobs."
+        "answer": "Robot production and investment create new jobs."
       },
       {
         "box": [
@@ -1452,9 +1137,9 @@
           1072.55,
           1569.22,
           193.48,
-          13.2
+          25.2
         ],
-        "answer": "The new jobs and taxes may appear in"
+        "answer": "The new jobs and taxes may appear in other regions or countries"
       },
       {
         "box": [
@@ -1464,15 +1149,6 @@
           12.93
         ],
         "answer": "Responses to objections"
-      },
-      {
-        "box": [
-          1072.55,
-          1581.22,
-          134.35,
-          13.2
-        ],
-        "answer": "other regions or countries"
       },
       {
         "box": [
@@ -1488,18 +1164,9 @@
           1165.55,
           1640.47,
           210.92,
-          13.2
+          25.2
         ],
-        "answer": "Society may not provide new jobs quickly"
-      },
-      {
-        "box": [
-          1165.55,
-          1652.47,
-          41.13,
-          13.2
-        ],
-        "answer": "enough."
+        "answer": "Society may not provide new jobs quickly enough."
       },
       {
         "box": [
@@ -1524,36 +1191,18 @@
           1392.05,
           1711.72,
           202.38,
-          13.2
+          25.2
         ],
-        "answer": "Horses were replaced by railroads, cars,"
-      },
-      {
-        "box": [
-          1392.05,
-          1723.72,
-          59.39,
-          13.2
-        ],
-        "answer": "and trucks."
+        "answer": "Horses were replaced by railroads, cars, and trucks."
       },
       {
         "box": [
           1141.55,
           1726.35,
           200.08,
-          13.2
+          25.2
         ],
-        "answer": "Earlier technological changes were also"
-      },
-      {
-        "box": [
-          1141.55,
-          1738.35,
-          50.14,
-          13.2
-        ],
-        "answer": "dramatic."
+        "answer": "Earlier technological changes were also dramatic."
       },
       {
         "box": [
@@ -1578,18 +1227,9 @@
           1141.5,
           1783.21,
           141.66,
-          12.93
+          24.93
         ],
-        "answer": "News travels faster, making"
-      },
-      {
-        "box": [
-          1141.5,
-          1795.21,
-          118.33,
-          12.93
-        ],
-        "answer": "disruption more visible."
+        "answer": "News travels faster, making disruption more visible."
       },
       {
         "box": [
@@ -1650,18 +1290,9 @@
           358.55,
           1905.35,
           196.47,
-          16.8
+          32.55
         ],
-        "answer": "How does the author end the"
-      },
-      {
-        "box": [
-          358.55,
-          1921.1,
-          73.8,
-          16.8
-        ],
-        "answer": "argument?"
+        "answer": "How does the author end the argument?"
       },
       {
         "box": [
@@ -1704,22 +1335,22 @@
       },
       {
         "box": [
-          632.4,
-          353.17,
-          56.97,
-          11.74
+          627,
+          347,
+          227.15,
+          37
         ],
-        "answer": "Childhood",
+        "answer": "Childhood (paragraphs 2–4)",
         "cue": "Which stage begins with the boy trying to teach his grandfather?"
       },
       {
         "box": [
-          1212.77,
-          450.37,
-          99.97,
-          11.74
+          1199.81,
+          436.9,
+          225.5,
+          52.66
         ],
-        "answer": "The boy as teacher",
+        "answer": "The boy as teacher Explaining electricity",
         "cue": "How does the child reverse the usual roles when he explains electricity?"
       },
       {
@@ -1734,12 +1365,12 @@
       },
       {
         "box": [
-          632.4,
-          834.17,
-          88.63,
-          11.74
+          627,
+          828,
+          222,
+          37
         ],
-        "answer": "Graduate school",
+        "answer": "Graduate school (paragraphs 5–7)",
         "cue": "At what stage do the two become roommates again in Michigan?"
       },
       {
@@ -1754,12 +1385,12 @@
       },
       {
         "box": [
-          632.4,
-          1277.57,
-          57.97,
-          11.74
+          627,
+          1271.57,
+          192,
+          37.43
         ],
-        "answer": "Adulthood",
+        "answer": "Adulthood (paragraphs 8–10)",
         "cue": "Which stage brings the grandfather into the narrator’s own family in Texas?"
       },
       {
@@ -1793,13 +1424,13 @@
         "cue": "What links the narrator’s present-day routine to his grandfather’s example?"
       }
     ],
-    "lines": [
+    "details": [
       {
         "box": [
-          355.47,
-          34.11,
-          104.83,
-          15.23
+          341.59,
+          25.22,
+          195.09,
+          33.38
         ],
         "answer": "Opening frame"
       },
@@ -1852,19 +1483,10 @@
         "box": [
           1055.33,
           104.95,
-          123.67,
-          11.84
-        ],
-        "answer": "Even in old age, he still"
-      },
-      {
-        "box": [
-          1055.33,
-          118.35,
           157.33,
-          11.84
+          25.24
         ],
-        "answer": "insisted on mowing the lawn."
+        "answer": "Even in old age, he still insisted on mowing the lawn."
       },
       {
         "box": [
@@ -1976,46 +1598,19 @@
       },
       {
         "box": [
-          632.25,
-          366.05,
-          95.67,
-          11.84
+          1210.94,
+          403.52,
+          179.93,
+          34.12
         ],
-        "answer": "(paragraphs 2–4)"
+        "answer": "He soon lost interest in my lessons."
       },
       {
         "box": [
-          1217.86,
-          408.35,
-          95.5,
-          11.84
-        ],
-        "answer": "He soon lost interest"
-      },
-      {
-        "box": [
-          1217.86,
-          421.75,
-          67.17,
-          11.84
-        ],
-        "answer": "in my lessons."
-      },
-      {
-        "box": [
-          1212.67,
-          463.25,
-          115.33,
-          11.84
-        ],
-        "answer": "Explaining electricity"
-      },
-      {
-        "box": [
-          1217.91,
-          501.0,
-          155.22,
-          13.26
+          1210.94,
+          496.98,
+          168.61,
+          20.77
         ],
         "answer": "I did not want to listen to him."
       },
@@ -2042,54 +1637,27 @@
           1212.67,
           538.95,
           122.17,
-          11.84
+          25.14
         ],
-        "answer": "Listening to him snore"
+        "answer": "Listening to him snore and talk in his sleep"
       },
       {
         "box": [
           905.41,
           550.75,
-          90.67,
-          11.84
+          113.0,
+          25.24
         ],
-        "answer": "Our relationship"
-      },
-      {
-        "box": [
-          1212.67,
-          552.25,
-          107.33,
-          11.84
-        ],
-        "answer": "and talk in his sleep"
+        "answer": "Our relationship during my childhood"
       },
       {
         "box": [
           1452.44,
           560.9,
           184.14,
-          12.4
+          25.76
         ],
-        "answer": "Violent, grotesque imagery: boils,"
-      },
-      {
-        "box": [
-          905.41,
-          564.15,
-          113.0,
-          11.84
-        ],
-        "answer": "during my childhood"
-      },
-      {
-        "box": [
-          1452.44,
-          574.26,
-          109.54,
-          12.4
-        ],
-        "answer": "cholera, destruction"
+        "answer": "Violent, grotesque imagery: boils, cholera, destruction"
       },
       {
         "box": [
@@ -2105,18 +1673,9 @@
           1008.62,
           649.96,
           195.88,
-          12.4
+          25.76
         ],
-        "answer": "Graduate school at the University of"
-      },
-      {
-        "box": [
-          1008.62,
-          663.32,
-          51.3,
-          12.4
-        ],
-        "answer": "Michigan"
+        "answer": "Graduate school at the University of Michigan"
       },
       {
         "box": [
@@ -2131,19 +1690,10 @@
         "box": [
           1008.57,
           694.65,
-          119.0,
-          11.84
-        ],
-        "answer": "Sharing an apartment"
-      },
-      {
-        "box": [
-          1008.57,
-          708.05,
           143.33,
-          11.84
+          25.24
         ],
-        "answer": "with my grandfather again"
+        "answer": "Sharing an apartment with my grandfather again"
       },
       {
         "box": [
@@ -2183,10 +1733,10 @@
       },
       {
         "box": [
-          355.47,
-          821.21,
-          192.17,
-          15.23
+          341.59,
+          812.33,
+          247.01,
+          33.38
         ],
         "answer": "Three stages of life together"
       },
@@ -2219,30 +1769,12 @@
       },
       {
         "box": [
-          72.75,
-          841.61,
-          130.5,
-          23.69
+          9,
+          828,
+          258.41,
+          78
         ],
-        "answer": "Roommates"
-      },
-      {
-        "box": [
-          632.25,
-          847.15,
-          94.33,
-          11.84
-        ],
-        "answer": "(paragraphs 5–7)"
-      },
-      {
-        "box": [
-          80.33,
-          869.01,
-          115.33,
-          23.69
-        ],
-        "answer": "Max Apple"
+        "answer": "Roommates Max Apple"
       },
       {
         "box": [
@@ -2285,27 +1817,18 @@
           1449.42,
           979.55,
           222.3,
-          11.84
+          25.14
         ],
-        "answer": "Studying for doctoral exams on the couch:"
-      },
-      {
-        "box": [
-          1449.42,
-          992.85,
-          173.5,
-          11.84
-        ],
-        "answer": "reading, dozing and underlining"
+        "answer": "Studying for doctoral exams on the couch: reading, dozing and underlining"
       },
       {
         "box": [
           900.22,
           995.15,
-          90.67,
-          11.84
+          111.83,
+          25.14
         ],
-        "answer": "Our relationship"
+        "answer": "Our relationship as adult companions"
       },
       {
         "box": [
@@ -2315,15 +1838,6 @@
           12.4
         ],
         "answer": "Event"
-      },
-      {
-        "box": [
-          900.22,
-          1008.45,
-          111.83,
-          11.84
-        ],
-        "answer": "as adult companions"
       },
       {
         "box": [
@@ -2354,10 +1868,10 @@
       },
       {
         "box": [
-          874.24,
-          1092.25,
-          278.99,
-          11.84
+          867.5,
+          1087.43,
+          359.89,
+          20.77
         ],
         "answer": "A way of life: staying active and doing what needs to be done"
       },
@@ -2384,18 +1898,9 @@
           1301.73,
           1151.65,
           122.67,
-          11.84
+          25.14
         ],
-        "answer": "Caring for my children"
-      },
-      {
-        "box": [
-          1301.73,
-          1164.95,
-          120.67,
-          11.84
-        ],
-        "answer": "and playing with them"
+        "answer": "Caring for my children and playing with them"
       },
       {
         "box": [
@@ -2462,15 +1967,6 @@
       },
       {
         "box": [
-          632.3,
-          1290.55,
-          101.67,
-          11.84
-        ],
-        "answer": "(paragraphs 8–10)"
-      },
-      {
-        "box": [
           1301.78,
           1320.88,
           96.49,
@@ -2480,57 +1976,30 @@
       },
       {
         "box": [
-          1090.21,
-          1359.35,
-          240.83,
-          11.84
+          1083.36,
+          1354.47,
+          447.02,
+          34.12
         ],
-        "answer": "I turned my anger inward and spent nearly two years"
-      },
-      {
-        "box": [
-          1090.21,
-          1372.65,
-          112.49,
-          11.84
-        ],
-        "answer": "in a state of melancholy."
+        "answer": "I turned my anger inward and spent nearly two years in a state of melancholy."
       },
       {
         "box": [
           1332.16,
           1400.85,
           107.5,
-          11.84
+          25.24
         ],
-        "answer": "He was the one who"
-      },
-      {
-        "box": [
-          1332.16,
-          1414.25,
-          88.17,
-          11.84
-        ],
-        "answer": "looked after me."
+        "answer": "He was the one who looked after me."
       },
       {
         "box": [
           1332.16,
           1445.35,
           150.5,
-          11.84
+          25.24
         ],
-        "answer": "My wife developed a serious"
-      },
-      {
-        "box": [
-          1332.16,
-          1458.75,
-          109.0,
-          11.84
-        ],
-        "answer": "neurological illness."
+        "answer": "My wife developed a serious neurological illness."
       },
       {
         "box": [
@@ -2546,18 +2015,9 @@
           869.05,
           1506.55,
           90.67,
-          11.84
+          25.24
         ],
-        "answer": "Our relationship"
-      },
-      {
-        "box": [
-          869.05,
-          1519.95,
-          89.5,
-          11.84
-        ],
-        "answer": "in a family crisis"
+        "answer": "Our relationship in a family crisis"
       },
       {
         "box": [
@@ -2572,26 +2032,17 @@
         "box": [
           1332.16,
           1521.05,
-          151.33,
-          11.84
-        ],
-        "answer": "I lost touch with my friends,"
-      },
-      {
-        "box": [
-          1332.16,
-          1534.35,
           168.33,
-          11.84
+          25.14
         ],
-        "answer": "my work and even my children."
+        "answer": "I lost touch with my friends, my work and even my children."
       },
       {
         "box": [
-          355.47,
-          1650.41,
-          210.83,
-          15.23
+          341.59,
+          1641.53,
+          239.59,
+          33.38
         ],
         "answer": "Looking back from the present"
       },
@@ -2599,19 +2050,10 @@
         "box": [
           624.87,
           1665.65,
-          123.17,
-          11.84
-        ],
-        "answer": "Closing with gratitude,"
-      },
-      {
-        "box": [
-          624.87,
-          1679.05,
           127.67,
-          11.84
+          25.24
         ],
-        "answer": "admiration and longing"
+        "answer": "Closing with gratitude, admiration and longing"
       }
     ]
   },
@@ -2641,33 +2083,111 @@
     "gaps": [
       {
         "box": [
-          504.08,
-          472.5,
-          253.19,
-          40.0
+          484,
+          456,
+          308,
+          119
         ],
-        "answer": "Akira’s arrival",
-        "cue": "Which event opens the story and interrupts the household’s quiet evening?"
+        "answer": "Akira’s arrival (paras. 1–2)",
+        "cue": "Which event opens the story and interrupts the household’s quiet evening?",
+        "labels": [
+          {
+            "box": [
+              504.08,
+              472.5,
+              253.19,
+              40.0
+            ],
+            "paper": "#8ede99",
+            "ink": "#101b13",
+            "font": "bold 36.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Akira’s arrival"
+          },
+          {
+            "box": [
+              534.85,
+              517.41,
+              207.29,
+              54.5
+            ],
+            "paper": "#8ede99",
+            "ink": "#101b13",
+            "font": "bold 33.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "(paras. 1–2)"
+          }
+        ]
       },
       {
         "box": [
           2456,
           192,
           287,
-          42
+          80.52
         ],
-        "answer": "A break with tradition",
-        "cue": "What does Akira’s decision to come in person represent?"
+        "answer": "A break with tradition He comes in person.",
+        "cue": "What does Akira’s decision to come in person represent?",
+        "labels": [
+          {
+            "box": [
+              2456,
+              192,
+              287,
+              42
+            ],
+            "paper": "#f2f7d0",
+            "ink": "#101b13",
+            "font": "bold 25.8px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "A break with tradition"
+          },
+          {
+            "box": [
+              2484.72,
+              238.25,
+              232.34,
+              34.27
+            ],
+            "paper": "#f2f7d0",
+            "ink": "#101b13",
+            "font": "bold 23.1px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "He comes in person."
+          }
+        ]
       },
       {
         "box": [
-          498.87,
-          1744.5,
-          383.49,
-          50.0
+          484,
+          1730,
+          430,
+          120
         ],
-        "answer": "The proposal",
-        "cue": "What is the central event of paragraphs 3–23?"
+        "answer": "The proposal (paras. 3–23)",
+        "cue": "What is the central event of paragraphs 3–23?",
+        "labels": [
+          {
+            "box": [
+              498.87,
+              1744.5,
+              383.49,
+              50.0
+            ],
+            "paper": "#2cd551",
+            "ink": "#101b13",
+            "font": "bold 36.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "The proposal"
+          },
+          {
+            "box": [
+              571.84,
+              1791.43,
+              268.82,
+              50.07
+            ],
+            "paper": "#2cd551",
+            "ink": "#101b13",
+            "font": "bold 34.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "(paras. 3–23)"
+          }
+        ]
       },
       {
         "box": [
@@ -2677,7 +2197,21 @@
           44.69
         ],
         "answer": "Chie’s reluctance",
-        "cue": "What attitude does Naomi challenge when she urges her mother to see the visitor?"
+        "cue": "What attitude does Naomi challenge when she urges her mother to see the visitor?",
+        "labels": [
+          {
+            "box": [
+              2239.33,
+              1142.07,
+              368.83,
+              44.69
+            ],
+            "paper": "#e4f4cf",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Chie’s reluctance"
+          }
+        ]
       },
       {
         "box": [
@@ -2697,7 +2231,21 @@
           46.34
         ],
         "answer": "Parental approval",
-        "cue": "What does Akira still seek from Chie despite his unconventional approach?"
+        "cue": "What does Akira still seek from Chie despite his unconventional approach?",
+        "labels": [
+          {
+            "box": [
+              2677.07,
+              1688.98,
+              363.78,
+              46.34
+            ],
+            "paper": "#e4f4cf",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Parental approval"
+          }
+        ]
       },
       {
         "box": [
@@ -2707,17 +2255,69 @@
           107.34
         ],
         "answer": "Maternal amusement",
-        "cue": "How does Chie initially interpret his earnest speech before she understands what he wants?"
+        "cue": "How does Chie initially interpret his earnest speech before she understands what he wants?",
+        "labels": [
+          {
+            "box": [
+              2307.51,
+              2104.16,
+              581.56,
+              107.34
+            ],
+            "paper": "#e4f4cf",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Maternal amusement"
+          }
+        ]
       },
       {
         "box": [
-          592.69,
-          2771.29,
-          247.97,
-          39.48
+          484,
+          2711,
+          462,
+          167
         ],
-        "answer": "Confrontation",
-        "cue": "What follows the proposal when mother and daughter finally face each other?"
+        "answer": "After the visit Confrontation (paras. 24–32)",
+        "cue": "What follows the proposal when mother and daughter finally face each other?",
+        "labels": [
+          {
+            "box": [
+              498.87,
+              2719.17,
+              419.98,
+              50.33
+            ],
+            "paper": "#00a99d",
+            "ink": "#101b13",
+            "font": "bold 37.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "After the visit"
+          },
+          {
+            "box": [
+              592.69,
+              2771.29,
+              247.97,
+              39.48
+            ],
+            "paper": "#00a99d",
+            "ink": "#101b13",
+            "font": "bold 32.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Confrontation"
+          },
+          {
+            "box": [
+              577.06,
+              2818.2,
+              279.25,
+              50.3
+            ],
+            "paper": "#00a99d",
+            "ink": "#101b13",
+            "font": "bold 32.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "(paras. 24–32)"
+          }
+        ]
       },
       {
         "box": [
@@ -2727,7 +2327,21 @@
           75.81
         ],
         "answer": "Chie’s disbelief",
-        "cue": "What makes Chie expect her daughter to laugh at the idea of the marriage?"
+        "cue": "What makes Chie expect her daughter to laugh at the idea of the marriage?",
+        "labels": [
+          {
+            "box": [
+              1629.56,
+              2599.46,
+              472.78,
+              75.81
+            ],
+            "paper": "#f2eef1",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Chie’s disbelief"
+          }
+        ]
       },
       {
         "box": [
@@ -2737,480 +2351,24 @@
           40.0
         ],
         "answer": "Naomi’s resolve",
-        "cue": "What does Naomi reveal when she tells her mother that she intends to marry him?"
+        "cue": "What does Naomi reveal when she tells her mother that she intends to marry him?",
+        "labels": [
+          {
+            "box": [
+              1869.68,
+              2906.5,
+              440.83,
+              40.0
+            ],
+            "paper": "#f2eef1",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Naomi’s resolve"
+          }
+        ]
       }
     ],
-    "labels": [
-      {
-        "box": [
-          504.08,
-          472.5,
-          253.19,
-          40.0
-        ],
-        "paper": "#8ede99",
-        "ink": "#101b13",
-        "font": "bold 36.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Akira’s arrival"
-      },
-      {
-        "box": [
-          534.85,
-          517.41,
-          207.29,
-          54.5
-        ],
-        "paper": "#8ede99",
-        "ink": "#101b13",
-        "font": "bold 33.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "(paras. 1–2)"
-      },
-      {
-        "box": [
-          1150.4,
-          478.01,
-          623.25,
-          77.49
-        ],
-        "paper": "#f2f7d0",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Akira visits the Fuji household\non a winter evening."
-      },
-      {
-        "box": [
-          2456,
-          192,
-          287,
-          42
-        ],
-        "paper": "#f2f7d0",
-        "ink": "#101b13",
-        "font": "bold 25.8px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "A break with tradition"
-      },
-      {
-        "box": [
-          2484.72,
-          238.25,
-          232.34,
-          34.27
-        ],
-        "paper": "#f2f7d0",
-        "ink": "#101b13",
-        "font": "bold 23.1px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "He comes in person."
-      },
-      {
-        "box": [
-          2234.54,
-          363.34,
-          341.79,
-          34.27
-        ],
-        "paper": "#f2f7d0",
-        "ink": "#101b13",
-        "font": "bold 25.2px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "She reads the calling card."
-      },
-      {
-        "box": [
-          2291.34,
-          395.02,
-          228.3,
-          39.61
-        ],
-        "paper": "#f2f7d0",
-        "ink": "#101b13",
-        "font": "bold 26.6px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Wary but curious"
-      },
-      {
-        "box": [
-          2239.75,
-          457.16,
-          560.71,
-          75.97
-        ],
-        "paper": "#f2f7d0",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "She brings the card and observes\nthe formalities."
-      },
-      {
-        "box": [
-          2244.96,
-          634.37,
-          571.13,
-          71.13
-        ],
-        "paper": "#f2f7d0",
-        "ink": "#101b13",
-        "font": "bold 27.5px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Cold rain outside, warmth inside:\nthe meeting takes place at the threshold."
-      },
-      {
-        "box": [
-          2239.75,
-          973.15,
-          519.01,
-          39.48
-        ],
-        "paper": "#e4f4cf",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Reading together by the brazier"
-      },
-      {
-        "box": [
-          1603.86,
-          1093.02,
-          300.1,
-          29.48
-        ],
-        "paper": "#ffffff",
-        "ink": "#101b13",
-        "font": "bold 27.1px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Before the meeting"
-      },
-      {
-        "box": [
-          498.87,
-          1744.5,
-          383.49,
-          50.0
-        ],
-        "paper": "#2cd551",
-        "ink": "#101b13",
-        "font": "bold 36.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "The proposal"
-      },
-      {
-        "box": [
-          571.84,
-          1791.43,
-          268.82,
-          50.07
-        ],
-        "paper": "#2cd551",
-        "ink": "#101b13",
-        "font": "bold 34.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "(paras. 3–23)"
-      },
-      {
-        "box": [
-          941.91,
-          1754.5,
-          591.98,
-          71.21
-        ],
-        "paper": "#effff8",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Akira explains why he has come\nand asks for Naomi’s hand."
-      },
-      {
-        "box": [
-          1603.86,
-          1770.5,
-          289.67,
-          34.36
-        ],
-        "paper": "#effff8",
-        "ink": "#101b13",
-        "font": "bold 24.3px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Chie invites Akira inside"
-      },
-      {
-        "box": [
-          2239.33,
-          1142.07,
-          368.83,
-          44.69
-        ],
-        "paper": "#e4f4cf",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Chie’s reluctance"
-      },
-      {
-        "box": [
-          2541.55,
-          1344.22,
-          238.66,
-          38.97
-        ],
-        "paper": "#e4f4cf",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Student uniform"
-      },
-      {
-        "box": [
-          2495.15,
-          1447.44,
-          404.34,
-          34.27
-        ],
-        "paper": "#e4f4cf",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Soft-spoken and deferential"
-      },
-      {
-        "box": [
-          2500.36,
-          1504.5,
-          404.34,
-          40.0
-        ],
-        "paper": "#e4f4cf",
-        "ink": "#101b13",
-        "font": "bold 25.8px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "He apologizes for the intrusion."
-      },
-      {
-        "box": [
-          2656.45,
-          1562.18,
-          514.47,
-          46.1
-        ],
-        "paper": "#e4f4cf",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "A job offer in Seattle"
-      },
-      {
-        "box": [
-          2661.94,
-          1629.5,
-          341.79,
-          35.0
-        ],
-        "paper": "#e4f4cf",
-        "ink": "#101b13",
-        "font": "bold 27.3px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "He asks to marry Naomi."
-      },
-      {
-        "box": [
-          2677.07,
-          1688.98,
-          363.78,
-          46.34
-        ],
-        "paper": "#e4f4cf",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Parental approval"
-      },
-      {
-        "box": [
-          1994.78,
-          1781.01,
-          477.31,
-          34.49
-        ],
-        "paper": "#b7c82b",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Chie sees him as a child"
-      },
-      {
-        "box": [
-          2312.72,
-          1848.5,
-          331.37,
-          40.0
-        ],
-        "paper": "#e4f4cf",
-        "ink": "#101b13",
-        "font": "bold 25.2px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "She notices his reflection."
-      },
-      {
-        "box": [
-          2307.51,
-          1911.31,
-          576.34,
-          80.35
-        ],
-        "paper": "#e4f4cf",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "His sincerity begins\nto win her over."
-      },
-      {
-        "box": [
-          2307.51,
-          2010.34,
-          550.28,
-          71.16
-        ],
-        "paper": "#e4f4cf",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "She congratulates him but wonders\nwhat the job has to do with her."
-      },
-      {
-        "box": [
-          2307.51,
-          2104.16,
-          581.56,
-          107.34
-        ],
-        "paper": "#e4f4cf",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Maternal amusement"
-      },
-      {
-        "box": [
-          2306.5,
-          2239.5,
-          590.0,
-          113.47
-        ],
-        "paper": "#e4f4cf",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "She suddenly feels the cold\nwhen he asks to marry Naomi."
-      },
-      {
-        "box": [
-          2938.5,
-          2265.5,
-          503.0,
-          81.0
-        ],
-        "paper": "#e4f4cf",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "She doubts that the\nmarriage is possible."
-      },
-      {
-        "box": [
-          2156.35,
-          2411.43,
-          602.4,
-          107.47
-        ],
-        "paper": "#e4f4cf",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Akira leaves as gracefully as a cat,\ntaking Chie’s peace of mind with him."
-      },
-      {
-        "box": [
-          498.87,
-          2719.17,
-          419.98,
-          50.33
-        ],
-        "paper": "#00a99d",
-        "ink": "#101b13",
-        "font": "bold 37.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "After the visit"
-      },
-      {
-        "box": [
-          592.69,
-          2771.29,
-          247.97,
-          39.48
-        ],
-        "paper": "#00a99d",
-        "ink": "#101b13",
-        "font": "bold 32.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Confrontation"
-      },
-      {
-        "box": [
-          577.06,
-          2818.2,
-          279.25,
-          50.3
-        ],
-        "paper": "#00a99d",
-        "ink": "#101b13",
-        "font": "bold 32.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "(paras. 24–32)"
-      },
-      {
-        "box": [
-          983.61,
-          2776.5,
-          461.67,
-          34.28
-        ],
-        "paper": "#ffffff",
-        "ink": "#101b13",
-        "font": "bold 24.6px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Mother and daughter face each other"
-      },
-      {
-        "box": [
-          1608.5,
-          2448.74,
-          243.0,
-          39.94
-        ],
-        "paper": "#ffffff",
-        "ink": "#101b13",
-        "font": "bold 26.1px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "After Akira leaves"
-      },
-      {
-        "box": [
-          1629.56,
-          2599.46,
-          472.78,
-          75.81
-        ],
-        "paper": "#f2eef1",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Chie’s disbelief"
-      },
-      {
-        "box": [
-          1629.92,
-          2703.5,
-          534.65,
-          72.5
-        ],
-        "paper": "#f2eef1",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "She dismisses the match\nas preposterous."
-      },
-      {
-        "box": [
-          1879.76,
-          2847.78,
-          149.63,
-          37.66
-        ],
-        "paper": "#f2eef1",
-        "ink": "#101b13",
-        "font": "bold 21.3px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Calm and firm"
-      },
-      {
-        "box": [
-          1869.68,
-          2906.5,
-          440.83,
-          40.0
-        ],
-        "paper": "#f2eef1",
-        "ink": "#101b13",
-        "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-        "text": "Naomi’s resolve"
-      }
-    ],
-    "lines": [
+    "details": [
       {
         "box": [
           2047.7,
@@ -3219,15 +2377,6 @@
           26.7
         ],
         "answer": "Akira Shinoda"
-      },
-      {
-        "box": [
-          2484.72,
-          238.25,
-          232.34,
-          34.27
-        ],
-        "answer": "He comes in person."
       },
       {
         "box": [
@@ -3243,9 +2392,35 @@
           2234.54,
           363.34,
           341.79,
-          34.27
+          71.29
         ],
-        "answer": "She reads the calling card."
+        "answer": "She reads the calling card. Wary but curious",
+        "labels": [
+          {
+            "box": [
+              2234.54,
+              363.34,
+              341.79,
+              34.27
+            ],
+            "paper": "#f2f7d0",
+            "ink": "#101b13",
+            "font": "bold 25.2px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "She reads the calling card."
+          },
+          {
+            "box": [
+              2291.34,
+              395.02,
+              228.3,
+              39.61
+            ],
+            "paper": "#f2f7d0",
+            "ink": "#101b13",
+            "font": "bold 26.6px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Wary but curious"
+          }
+        ]
       },
       {
         "box": [
@@ -3258,21 +2433,26 @@
       },
       {
         "box": [
-          2291.34,
-          395.02,
-          228.3,
-          39.61
-        ],
-        "answer": "Wary but curious"
-      },
-      {
-        "box": [
           2239.75,
           457.16,
           560.71,
           75.97
         ],
-        "answer": "She brings the card and observes the formalities."
+        "answer": "She brings the card and observes the formalities.",
+        "labels": [
+          {
+            "box": [
+              2239.75,
+              457.16,
+              560.71,
+              75.97
+            ],
+            "paper": "#f2f7d0",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "She brings the card and observes\nthe formalities."
+          }
+        ]
       },
       {
         "box": [
@@ -3281,7 +2461,21 @@
           623.25,
           77.49
         ],
-        "answer": "Akira visits the Fuji household on a winter evening."
+        "answer": "Akira visits the Fuji household on a winter evening.",
+        "labels": [
+          {
+            "box": [
+              1150.4,
+              478.01,
+              623.25,
+              77.49
+            ],
+            "paper": "#f2f7d0",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Akira visits the Fuji household\non a winter evening."
+          }
+        ]
       },
       {
         "box": [
@@ -3303,21 +2497,26 @@
       },
       {
         "box": [
-          534.85,
-          517.41,
-          207.29,
-          54.5
-        ],
-        "answer": "(paras. 1–2)"
-      },
-      {
-        "box": [
           2244.96,
           634.37,
           571.13,
           71.13
         ],
-        "answer": "Cold rain outside, warmth inside: the meeting takes place at the threshold."
+        "answer": "Cold rain outside, warmth inside: the meeting takes place at the threshold.",
+        "labels": [
+          {
+            "box": [
+              2244.96,
+              634.37,
+              571.13,
+              71.13
+            ],
+            "paper": "#f2f7d0",
+            "ink": "#101b13",
+            "font": "bold 27.5px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Cold rain outside, warmth inside:\nthe meeting takes place at the threshold."
+          }
+        ]
       },
       {
         "box": [
@@ -3335,7 +2534,21 @@
           519.01,
           39.48
         ],
-        "answer": "Reading together by the brazier"
+        "answer": "Reading together by the brazier",
+        "labels": [
+          {
+            "box": [
+              2239.75,
+              973.15,
+              519.01,
+              39.48
+            ],
+            "paper": "#e4f4cf",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Reading together by the brazier"
+          }
+        ]
       },
       {
         "box": [
@@ -3353,7 +2566,21 @@
           300.1,
           29.48
         ],
-        "answer": "Before the meeting"
+        "answer": "Before the meeting",
+        "labels": [
+          {
+            "box": [
+              1603.86,
+              1093.02,
+              300.1,
+              29.48
+            ],
+            "paper": "#ffffff",
+            "ink": "#101b13",
+            "font": "bold 27.1px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Before the meeting"
+          }
+        ]
       },
       {
         "box": [
@@ -3384,21 +2611,26 @@
       },
       {
         "box": [
-          2553.28,
-          1312.7,
-          215.1,
-          32.6
-        ],
-        "answer": "neatly dressed"
-      },
-      {
-        "box": [
           2541.55,
-          1344.22,
+          1312.7,
           238.66,
-          38.97
+          100.06
         ],
-        "answer": "Student uniform"
+        "answer": "neatly dressed Student uniform serious",
+        "labels": [
+          {
+            "box": [
+              2541.55,
+              1344.22,
+              238.66,
+              38.97
+            ],
+            "paper": "#e4f4cf",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Student uniform"
+          }
+        ]
       },
       {
         "box": [
@@ -3420,21 +2652,26 @@
       },
       {
         "box": [
-          2610.62,
-          1386.1,
-          105.64,
-          26.66
-        ],
-        "answer": "serious"
-      },
-      {
-        "box": [
           2495.15,
           1447.44,
           404.34,
           34.27
         ],
-        "answer": "Soft-spoken and deferential"
+        "answer": "Soft-spoken and deferential",
+        "labels": [
+          {
+            "box": [
+              2495.15,
+              1447.44,
+              404.34,
+              34.27
+            ],
+            "paper": "#e4f4cf",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Soft-spoken and deferential"
+          }
+        ]
       },
       {
         "box": [
@@ -3452,7 +2689,21 @@
           404.34,
           40.0
         ],
-        "answer": "He apologizes for the intrusion."
+        "answer": "He apologizes for the intrusion.",
+        "labels": [
+          {
+            "box": [
+              2500.36,
+              1504.5,
+              404.34,
+              40.0
+            ],
+            "paper": "#e4f4cf",
+            "ink": "#101b13",
+            "font": "bold 25.8px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "He apologizes for the intrusion."
+          }
+        ]
       },
       {
         "box": [
@@ -3461,7 +2712,21 @@
           514.47,
           46.1
         ],
-        "answer": "A job offer in Seattle"
+        "answer": "A job offer in Seattle",
+        "labels": [
+          {
+            "box": [
+              2656.45,
+              1562.18,
+              514.47,
+              46.1
+            ],
+            "paper": "#e4f4cf",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "A job offer in Seattle"
+          }
+        ]
       },
       {
         "box": [
@@ -3474,10 +2739,10 @@
       },
       {
         "box": [
-          141.29,
-          1616.96,
-          249.31,
-          88.27
+          101,
+          1587,
+          327,
+          139
         ],
         "answer": "Courage"
       },
@@ -3488,7 +2753,21 @@
           341.79,
           35.0
         ],
-        "answer": "He asks to marry Naomi."
+        "answer": "He asks to marry Naomi.",
+        "labels": [
+          {
+            "box": [
+              2661.94,
+              1629.5,
+              341.79,
+              35.0
+            ],
+            "paper": "#e4f4cf",
+            "ink": "#101b13",
+            "font": "bold 27.3px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "He asks to marry Naomi."
+          }
+        ]
       },
       {
         "box": [
@@ -3506,7 +2785,21 @@
           591.98,
           71.21
         ],
-        "answer": "Akira explains why he has come and asks for Naomi’s hand."
+        "answer": "Akira explains why he has come and asks for Naomi’s hand.",
+        "labels": [
+          {
+            "box": [
+              941.91,
+              1754.5,
+              591.98,
+              71.21
+            ],
+            "paper": "#effff8",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Akira explains why he has come\nand asks for Naomi’s hand."
+          }
+        ]
       },
       {
         "box": [
@@ -3515,7 +2808,21 @@
           289.67,
           34.36
         ],
-        "answer": "Chie invites Akira inside"
+        "answer": "Chie invites Akira inside",
+        "labels": [
+          {
+            "box": [
+              1603.86,
+              1770.5,
+              289.67,
+              34.36
+            ],
+            "paper": "#effff8",
+            "ink": "#101b13",
+            "font": "bold 24.3px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Chie invites Akira inside"
+          }
+        ]
       },
       {
         "box": [
@@ -3524,16 +2831,21 @@
           477.31,
           34.49
         ],
-        "answer": "Chie sees him as a child"
-      },
-      {
-        "box": [
-          571.84,
-          1791.43,
-          268.82,
-          50.07
-        ],
-        "answer": "(paras. 3–23)"
+        "answer": "Chie sees him as a child",
+        "labels": [
+          {
+            "box": [
+              1994.78,
+              1781.01,
+              477.31,
+              34.49
+            ],
+            "paper": "#b7c82b",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Chie sees him as a child"
+          }
+        ]
       },
       {
         "box": [
@@ -3542,7 +2854,21 @@
           331.37,
           40.0
         ],
-        "answer": "She notices his reflection."
+        "answer": "She notices his reflection.",
+        "labels": [
+          {
+            "box": [
+              2312.72,
+              1848.5,
+              331.37,
+              40.0
+            ],
+            "paper": "#e4f4cf",
+            "ink": "#101b13",
+            "font": "bold 25.2px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "She notices his reflection."
+          }
+        ]
       },
       {
         "box": [
@@ -3551,7 +2877,21 @@
           576.34,
           80.35
         ],
-        "answer": "His sincerity begins to win her over."
+        "answer": "His sincerity begins to win her over.",
+        "labels": [
+          {
+            "box": [
+              2307.51,
+              1911.31,
+              576.34,
+              80.35
+            ],
+            "paper": "#e4f4cf",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "His sincerity begins\nto win her over."
+          }
+        ]
       },
       {
         "box": [
@@ -3569,7 +2909,21 @@
           550.28,
           71.16
         ],
-        "answer": "She congratulates him but wonders what the job has to do with her."
+        "answer": "She congratulates him but wonders what the job has to do with her.",
+        "labels": [
+          {
+            "box": [
+              2307.51,
+              2010.34,
+              550.28,
+              71.16
+            ],
+            "paper": "#e4f4cf",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "She congratulates him but wonders\nwhat the job has to do with her."
+          }
+        ]
       },
       {
         "box": [
@@ -3578,7 +2932,21 @@
           590.0,
           113.47
         ],
-        "answer": "She suddenly feels the cold when he asks to marry Naomi."
+        "answer": "She suddenly feels the cold when he asks to marry Naomi.",
+        "labels": [
+          {
+            "box": [
+              2306.5,
+              2239.5,
+              590.0,
+              113.47
+            ],
+            "paper": "#e4f4cf",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "She suddenly feels the cold\nwhen he asks to marry Naomi."
+          }
+        ]
       },
       {
         "box": [
@@ -3587,7 +2955,21 @@
           503.0,
           81.0
         ],
-        "answer": "She doubts that the marriage is possible."
+        "answer": "She doubts that the marriage is possible.",
+        "labels": [
+          {
+            "box": [
+              2938.5,
+              2265.5,
+              503.0,
+              81.0
+            ],
+            "paper": "#e4f4cf",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "She doubts that the\nmarriage is possible."
+          }
+        ]
       },
       {
         "box": [
@@ -3596,7 +2978,21 @@
           602.4,
           107.47
         ],
-        "answer": "Akira leaves as gracefully as a cat, taking Chie’s peace of mind with him."
+        "answer": "Akira leaves as gracefully as a cat, taking Chie’s peace of mind with him.",
+        "labels": [
+          {
+            "box": [
+              2156.35,
+              2411.43,
+              602.4,
+              107.47
+            ],
+            "paper": "#e4f4cf",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Akira leaves as gracefully as a cat,\ntaking Chie’s peace of mind with him."
+          }
+        ]
       },
       {
         "box": [
@@ -3605,7 +3001,21 @@
           243.0,
           39.94
         ],
-        "answer": "After Akira leaves"
+        "answer": "After Akira leaves",
+        "labels": [
+          {
+            "box": [
+              1608.5,
+              2448.74,
+              243.0,
+              39.94
+            ],
+            "paper": "#ffffff",
+            "ink": "#101b13",
+            "font": "bold 26.1px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "After Akira leaves"
+          }
+        ]
       },
       {
         "box": [
@@ -3632,16 +3042,21 @@
           534.65,
           72.5
         ],
-        "answer": "She dismisses the match as preposterous."
-      },
-      {
-        "box": [
-          498.87,
-          2719.17,
-          419.98,
-          50.33
-        ],
-        "answer": "After the visit"
+        "answer": "She dismisses the match as preposterous.",
+        "labels": [
+          {
+            "box": [
+              1629.92,
+              2703.5,
+              534.65,
+              72.5
+            ],
+            "paper": "#f2eef1",
+            "ink": "#101b13",
+            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "She dismisses the match\nas preposterous."
+          }
+        ]
       },
       {
         "box": [
@@ -3650,16 +3065,21 @@
           461.67,
           34.28
         ],
-        "answer": "Mother and daughter face each other"
-      },
-      {
-        "box": [
-          577.06,
-          2818.2,
-          279.25,
-          50.3
-        ],
-        "answer": "(paras. 24–32)"
+        "answer": "Mother and daughter face each other",
+        "labels": [
+          {
+            "box": [
+              983.61,
+              2776.5,
+              461.67,
+              34.28
+            ],
+            "paper": "#ffffff",
+            "ink": "#101b13",
+            "font": "bold 24.6px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Mother and daughter face each other"
+          }
+        ]
       },
       {
         "box": [
@@ -3668,7 +3088,21 @@
           149.63,
           37.66
         ],
-        "answer": "Calm and firm"
+        "answer": "Calm and firm",
+        "labels": [
+          {
+            "box": [
+              1879.76,
+              2847.78,
+              149.63,
+              37.66
+            ],
+            "paper": "#f2eef1",
+            "ink": "#101b13",
+            "font": "bold 21.3px/1.05 \"Comic Sans MS\", sans-serif",
+            "text": "Calm and firm"
+          }
+        ]
       },
       {
         "box": [
@@ -3704,9 +3138,9 @@
           696.85,
           13.4,
           90.8,
-          11.69
+          24.69
         ],
-        "answer": "A love of reading",
+        "answer": "A love of reading from childhood",
         "cue": "What lasting interest explains why Franklin spends his little money on books?"
       },
       {
@@ -3791,16 +3225,16 @@
       },
       {
         "box": [
-          839.83,
-          1202.0,
-          116.47,
-          11.69
+          765,
+          1200,
+          193,
+          28
         ],
-        "answer": "organize his thoughts",
+        "answer": "taught him to organize his thoughts more systematically.",
         "cue": "What did shuffling and rearranging his notes teach him to do?"
       }
     ],
-    "lines": [
+    "details": [
       {
         "box": [
           565.29,
@@ -3809,15 +3243,6 @@
           12.36
         ],
         "answer": "Background"
-      },
-      {
-        "box": [
-          700.08,
-          26.29,
-          84.33,
-          11.8
-        ],
-        "answer": "from childhood"
       },
       {
         "box": [
@@ -3911,12 +3336,12 @@
       },
       {
         "box": [
-          317.04,
-          220.72,
-          211.02,
-          15.72
+          304,
+          212,
+          237,
+          70
         ],
-        "answer": "How did Franklin get books to"
+        "answer": "How did Franklin get books to read, and how did reading influence his life?"
       },
       {
         "box": [
@@ -3929,39 +3354,12 @@
       },
       {
         "box": [
-          330.52,
-          238.46,
-          184.07,
-          15.72
-        ],
-        "answer": "read, and how did reading"
-      },
-      {
-        "box": [
-          361.38,
-          256.21,
-          122.33,
-          15.72
-        ],
-        "answer": "influence his life?"
-      },
-      {
-        "box": [
           626.66,
           260.77,
           196.44,
-          12.36
+          25.66
         ],
-        "answer": "Borrowing books from Mr. Matthew"
-      },
-      {
-        "box": [
-          705.83,
-          274.07,
-          38.09,
-          12.36
-        ],
-        "answer": "Adams"
+        "answer": "Borrowing books from Mr. Matthew Adams"
       },
       {
         "box": [
@@ -4013,18 +3411,9 @@
           1112.32,
           433.74,
           205.32,
-          12.36
+          25.67
         ],
-        "answer": "A sailor’s song on the taking of Teach ("
-      },
-      {
-        "box": [
-          1181.67,
-          447.05,
-          66.63,
-          12.36
-        ],
-        "answer": "Blackbeard)"
+        "answer": "A sailor’s song on the taking of Teach ( Blackbeard)"
       },
       {
         "box": [
@@ -4073,48 +3462,21 @@
       },
       {
         "box": [
-          34.0,
-          586.18,
-          204.17,
-          23.6
+          9,
+          574,
+          256,
+          81
         ],
-        "answer": "Benjamin Franklin"
-      },
-      {
-        "box": [
-          989.03,
-          598.59,
-          199.09,
-          12.36
-        ],
-        "answer": "Unable to settle the argument face to"
+        "answer": "Benjamin Franklin Reading"
       },
       {
         "box": [
           982.18,
-          611.89,
+          598.59,
           212.79,
-          12.36
+          38.97
         ],
-        "answer": "face, Franklin chose to refute Collins in"
-      },
-      {
-        "box": [
-          91.43,
-          613.12,
-          89.32,
-          24.12
-        ],
-        "answer": "Reading"
-      },
-      {
-        "box": [
-          1066.75,
-          625.2,
-          43.64,
-          12.36
-        ],
-        "answer": "writing."
+        "answer": "Unable to settle the argument face to face, Franklin chose to refute Collins in writing."
       },
       {
         "box": [
@@ -4157,18 +3519,9 @@
           982.42,
           743.48,
           192.35,
-          12.36
+          25.66
         ],
-        "answer": "Franklin accepted the criticism and"
-      },
-      {
-        "box": [
-          1023.17,
-          756.78,
-          110.85,
-          12.36
-        ],
-        "answer": "resolved to improve."
+        "answer": "Franklin accepted the criticism and resolved to improve."
       },
       {
         "box": [
@@ -4184,18 +3537,9 @@
           884.15,
           814.49,
           113.17,
-          11.8
+          25.1
         ],
-        "answer": "Noting the main idea"
-      },
-      {
-        "box": [
-          896.15,
-          827.79,
-          89.17,
-          11.8
-        ],
-        "answer": "of each sentence"
+        "answer": "Noting the main idea of each sentence"
       },
       {
         "box": [
@@ -4211,36 +3555,18 @@
           865.44,
           959.29,
           161.67,
-          11.8
+          25.1
         ],
-        "answer": "He needed a wider vocabulary"
+        "answer": "He needed a wider vocabulary and more practice using it."
       },
       {
         "box": [
-          317.19,
-          964.38,
-          218.11,
-          15.72
+          304,
+          956,
+          245,
+          52
         ],
-        "answer": "How did Franklin train himself"
-      },
-      {
-        "box": [
-          874.11,
-          972.59,
-          144.33,
-          11.8
-        ],
-        "answer": "and more practice using it."
-      },
-      {
-        "box": [
-          335.76,
-          982.12,
-          180.97,
-          15.72
-        ],
-        "answer": "to become a better writer?"
+        "answer": "How did Franklin train himself to become a better writer?"
       },
       {
         "box": [
@@ -4274,18 +3600,9 @@
           865.43,
           1031.77,
           220.83,
-          12.36
+          25.67
         ],
-        "answer": "After he had forgotten the prose, turning"
-      },
-      {
-        "box": [
-          919.23,
-          1045.08,
-          113.22,
-          12.36
-        ],
-        "answer": "them back into prose"
+        "answer": "After he had forgotten the prose, turning them back into prose"
       },
       {
         "box": [
@@ -4301,45 +3618,27 @@
           865.42,
           1074.65,
           203.11,
-          12.36
+          25.66
         ],
-        "answer": "Comparing his work with the original"
-      },
-      {
-        "box": [
-          895.85,
-          1087.95,
-          142.23,
-          12.36
-        ],
-        "answer": "and revising it accordingly"
-      },
-      {
-        "box": [
-          866.58,
-          1117.52,
-          199.31,
-          12.36
-        ],
-        "answer": "Jumbling his collections of hints and"
+        "answer": "Comparing his work with the original and revising it accordingly"
       },
       {
         "box": [
           865.64,
-          1130.83,
+          1117.52,
           201.18,
-          12.36
+          25.67
         ],
-        "answer": "reorganizing them into the best order"
+        "answer": "Jumbling his collections of hints and reorganizing them into the best order"
       },
       {
         "box": [
           795.5,
           1160.4,
           212.83,
-          12.36
+          25.66
         ],
-        "answer": "especially at night, before work, and on"
+        "answer": "especially at night, before work, and on Sundays."
       },
       {
         "box": [
@@ -4349,24 +3648,6 @@
           11.8
         ],
         "answer": "Regular writing practice"
-      },
-      {
-        "box": [
-          877.02,
-          1173.7,
-          49.8,
-          12.36
-        ],
-        "answer": "Sundays."
-      },
-      {
-        "box": [
-          805.06,
-          1214.89,
-          111.67,
-          11.8
-        ],
-        "answer": "more systematically."
       },
       {
         "box": [
@@ -4391,18 +3672,9 @@
           752.62,
           1244.67,
           217.28,
-          12.36
+          25.66
         ],
-        "answer": "encouraged him to believe that he might"
-      },
-      {
-        "box": [
-          769.28,
-          1257.97,
-          183.95,
-          12.36
-        ],
-        "answer": "become a tolerable English writer."
+        "answer": "encouraged him to believe that he might become a tolerable English writer."
       }
     ]
   },
@@ -4441,17 +3713,71 @@
           40.0
         ],
         "answer": "Urban trade-offs",
-        "cue": "What central idea explains why a city can offer gains and losses at the same time?"
+        "cue": "What central idea explains why a city can offer gains and losses at the same time?",
+        "labels": [
+          {
+            "box": [
+              1913.5,
+              636.5,
+              482.0,
+              40.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 34.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Urban trade-offs"
+          }
+        ]
       },
       {
         "box": [
           850.5,
-          3015.5,
+          2975.5,
           559.0,
-          83.0
+          211.0
         ],
-        "answer": "Freedom and the common good",
-        "cue": "What two interests do the Singapore, Germany and Los Angeles cases weigh against each other?"
+        "answer": "First trade-off (paragraphs 3–7) Freedom and the common good Comparing three places",
+        "cue": "What two interests do the Singapore, Germany and Los Angeles cases weigh against each other?",
+        "labels": [
+          {
+            "box": [
+              856.5,
+              2975.5,
+              476.0,
+              43.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "First trade-off (paragraphs 3–7)",
+            "align": "left"
+          },
+          {
+            "box": [
+              850.5,
+              3015.5,
+              559.0,
+              83.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Freedom and the common good",
+            "align": "left"
+          },
+          {
+            "box": [
+              874.5,
+              3140.5,
+              400.0,
+              46.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Comparing three places"
+          }
+        ]
       },
       {
         "box": [
@@ -4461,7 +3787,21 @@
           37.0
         ],
         "answer": "Collective security",
-        "cue": "What shared aim helps explain Singapore’s close oversight of individual behaviour?"
+        "cue": "What shared aim helps explain Singapore’s close oversight of individual behaviour?",
+        "labels": [
+          {
+            "box": [
+              2655.5,
+              822.5,
+              403.0,
+              37.0
+            ],
+            "paper": "#ffad36",
+            "ink": "#222017",
+            "font": "bold 25.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Collective security"
+          }
+        ]
       },
       {
         "box": [
@@ -4471,7 +3811,22 @@
           43.0
         ],
         "answer": "Long-term public benefits",
-        "cue": "What justifies Germany’s rules on buildings, trees and fishing in the author’s comparison?"
+        "cue": "What justifies Germany’s rules on buildings, trees and fishing in the author’s comparison?",
+        "labels": [
+          {
+            "box": [
+              2875.5,
+              2227.5,
+              464.0,
+              43.0
+            ],
+            "paper": "#ffecca",
+            "ink": "#222017",
+            "font": "bold 31.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Long-term public benefits",
+            "align": "left"
+          }
+        ]
       },
       {
         "box": [
@@ -4481,7 +3836,22 @@
           80.0
         ],
         "answer": "Private property rights",
-        "cue": "Which rights take priority in the Los Angeles example?"
+        "cue": "Which rights take priority in the Los Angeles example?",
+        "labels": [
+          {
+            "box": [
+              2954.5,
+              3192.5,
+              501.0,
+              80.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 34.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Private property rights",
+            "align": "left"
+          }
+        ]
       },
       {
         "box": [
@@ -4491,17 +3861,59 @@
           79.0
         ],
         "answer": "Historical and cultural legacies",
-        "cue": "What explains why similar urban choices produce different outcomes across places?"
+        "cue": "What explains why similar urban choices produce different outcomes across places?",
+        "labels": [
+          {
+            "box": [
+              2527.5,
+              4356.5,
+              574.0,
+              79.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Historical and cultural legacies",
+            "align": "left"
+          }
+        ]
       },
       {
         "box": [
           856.5,
           5192.5,
-          583.0,
-          83.0
+          598.0,
+          169.0
         ],
-        "answer": "Social ties and anonymity",
-        "cue": "What second trade-off does the author explore through New Guinea village and city life?"
+        "answer": "Social ties and anonymity A shift in perspective (paragraphs 8–11)",
+        "cue": "What second trade-off does the author explore through New Guinea village and city life?",
+        "labels": [
+          {
+            "box": [
+              856.5,
+              5192.5,
+              583.0,
+              83.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 34.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Social ties and anonymity",
+            "align": "left"
+          },
+          {
+            "box": [
+              877.5,
+              5318.5,
+              577.0,
+              43.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "A shift in perspective (paragraphs 8–11)"
+          }
+        ]
       },
       {
         "box": [
@@ -4511,7 +3923,21 @@
           34.0
         ],
         "answer": "Village ties as support",
-        "cue": "Which side of village life do lifelong friends and a sense of belonging illustrate?"
+        "cue": "Which side of village life do lifelong friends and a sense of belonging illustrate?",
+        "labels": [
+          {
+            "box": [
+              2887.5,
+              4664.5,
+              479.0,
+              34.0
+            ],
+            "paper": "#e1c9ce",
+            "ink": "#222017",
+            "font": "bold 25.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Village ties as support"
+          }
+        ]
       },
       {
         "box": [
@@ -4521,7 +3947,21 @@
           34.0
         ],
         "answer": "Village ties as social pressure",
-        "cue": "Which other side of village life emerges in the examples of gossip and constant scrutiny?"
+        "cue": "Which other side of village life emerges in the examples of gossip and constant scrutiny?",
+        "labels": [
+          {
+            "box": [
+              2823.5,
+              5458.5,
+              507.0,
+              34.0
+            ],
+            "paper": "#e1c9ce",
+            "ink": "#222017",
+            "font": "bold 25.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Village ties as social pressure"
+          }
+        ]
       },
       {
         "box": [
@@ -4531,432 +3971,41 @@
           31.0
         ],
         "answer": "The freedom of anonymity",
-        "cue": "What benefit of city life does the author’s New Guinea friend find in privacy and solitude?"
+        "cue": "What benefit of city life does the author’s New Guinea friend find in privacy and solitude?",
+        "labels": [
+          {
+            "box": [
+              2828.5,
+              5877.5,
+              365.0,
+              31.0
+            ],
+            "paper": "#e1c9ce",
+            "ink": "#222017",
+            "font": "bold 25.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "The freedom of anonymity"
+          }
+        ]
       }
     ],
-    "labels": [
+    "details": [
       {
         "box": [
-          1393.5,
-          319.5,
-          562.0,
-          79.0
+          1397,
+          98,
+          924,
+          84
         ],
-        "paper": "#ffecca",
-        "ink": "#222017",
-        "font": "bold 31.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Step 1: Three periods\nof human settlement",
-        "align": "left"
-      },
-      {
-        "box": [
-          1390.5,
-          636.5,
-          418.0,
-          46.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Step 2: The central claim",
-        "align": "left"
-      },
-      {
-        "box": [
-          1913.5,
-          636.5,
-          482.0,
-          40.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 34.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Urban trade-offs"
-      },
-      {
-        "box": [
-          2944.5,
-          559.5,
-          554.0,
-          83.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 33.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "How much should a city\nregulate private choices?",
-        "align": "left"
-      },
-      {
-        "box": [
-          2945.5,
-          688.5,
-          418.0,
-          43.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "How close do we want to be?",
-        "align": "left"
-      },
-      {
-        "box": [
-          1542.5,
-          1885.5,
-          467.0,
-          83.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 31.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "When community interests\ncome first",
-        "align": "left"
-      },
-      {
-        "box": [
-          1542.5,
-          2004.5,
-          467.0,
-          89.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 31.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Why a city might accept\ntighter controls",
-        "align": "left"
-      },
-      {
-        "box": [
-          850.5,
-          3015.5,
-          559.0,
-          83.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Freedom and the common good",
-        "align": "left"
-      },
-      {
-        "box": [
-          856.5,
-          2975.5,
-          476.0,
-          43.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "First trade-off (paragraphs 3–7)",
-        "align": "left"
-      },
-      {
-        "box": [
-          874.5,
-          3140.5,
-          400.0,
-          46.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Comparing three places"
-      },
-      {
-        "box": [
-          2655.5,
-          822.5,
-          403.0,
-          37.0
-        ],
-        "paper": "#ffad36",
-        "ink": "#222017",
-        "font": "bold 25.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Collective security"
-      },
-      {
-        "box": [
-          2118.5,
-          2493.5,
-          385.0,
-          46.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Step 5: Germany",
-        "align": "left"
-      },
-      {
-        "box": [
-          2652.5,
-          2071.5,
-          629.0,
-          37.0
-        ],
-        "paper": "#ffad36",
-        "ink": "#222017",
-        "font": "bold 25.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Rules with lasting public benefits"
-      },
-      {
-        "box": [
-          2875.5,
-          2227.5,
-          464.0,
-          43.0
-        ],
-        "paper": "#ffecca",
-        "ink": "#222017",
-        "font": "bold 31.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Long-term public benefits",
-        "align": "left"
-      },
-      {
-        "box": [
-          1539.5,
-          3333.5,
-          558.0,
-          80.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Step 6: When individual\nfreedom comes first",
-        "align": "left"
-      },
-      {
-        "box": [
-          2228.5,
-          3351.5,
-          430.0,
-          46.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 33.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Step 7: Los Angeles",
-        "align": "left"
-      },
-      {
-        "box": [
-          2954,
-          3021,
-          401,
-          53
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 31.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Lower population density",
-        "align": "left"
-      },
-      {
-        "box": [
-          2954,
-          3106,
-          302,
-          52
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "More land",
-        "align": "left"
-      },
-      {
-        "box": [
-          2954.5,
-          3192.5,
-          501.0,
-          80.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 34.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Private property rights",
-        "align": "left"
-      },
-      {
-        "box": [
-          2551.5,
-          4273.5,
-          497.0,
-          40.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 31.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Each choice has a history",
-        "align": "left"
-      },
-      {
-        "box": [
-          2527.5,
-          4356.5,
-          574.0,
-          79.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Historical and cultural legacies",
-        "align": "left"
-      },
-      {
-        "box": [
-          856.5,
-          5192.5,
-          583.0,
-          83.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 34.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Social ties and anonymity",
-        "align": "left"
-      },
-      {
-        "box": [
-          877.5,
-          5318.5,
-          577.0,
-          43.0
-        ],
-        "paper": "#fffcef",
-        "ink": "#222017",
-        "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "A shift in perspective (paragraphs 8–11)"
-      },
-      {
-        "box": [
-          2887.5,
-          4664.5,
-          479.0,
-          34.0
-        ],
-        "paper": "#e1c9ce",
-        "ink": "#222017",
-        "font": "bold 25.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Village ties as support"
-      },
-      {
-        "box": [
-          2890.5,
-          5043.5,
-          314.0,
-          30.0
-        ],
-        "paper": "#e1c9ce",
-        "ink": "#222017",
-        "font": "bold 25.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "The loneliness of city life"
-      },
-      {
-        "box": [
-          2823.5,
-          5458.5,
-          507.0,
-          34.0
-        ],
-        "paper": "#e1c9ce",
-        "ink": "#222017",
-        "font": "bold 25.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "Village ties as social pressure"
-      },
-      {
-        "box": [
-          2828.5,
-          5877.5,
-          365.0,
-          31.0
-        ],
-        "paper": "#e1c9ce",
-        "ink": "#222017",
-        "font": "bold 25.0px/1.05 \"Marker Felt\", sans-serif",
-        "text": "The freedom of anonymity"
-      },
-      {
-        "box": [
-          855,
-          6140,
-          570,
-          62
-        ],
-        "text": "Conclusion (paragraph 12)",
-        "font": "bold 42px/1.05 Georgia, serif",
-        "align": "left",
-        "paper": "#fffcef",
-        "ink": "#231a11"
-      },
-      {
-        "box": [
-          1530,
-          6143,
-          880,
-          55
-        ],
-        "text": "Which compromises would we accept?",
-        "font": "bold 39px/1.05 Georgia, serif",
-        "align": "left",
-        "paper": "#fffcef",
-        "ink": "#231a11"
-      },
-      {
-        "box": [
-          2520,
-          6075,
-          2070,
-          55
-        ],
-        "text": "Will growing urbanization push cities toward Singapore’s approach?",
-        "font": "38px/1.05 Georgia, serif",
-        "align": "left",
-        "paper": "#fffcef",
-        "ink": "#231a11"
-      },
-      {
-        "box": [
-          2520,
-          6260,
-          2080,
-          55
-        ],
-        "text": "How much privacy would we trade for safety, health and prosperity?",
-        "font": "38px/1.05 Georgia, serif",
-        "align": "left",
-        "paper": "#fffcef",
-        "ink": "#231a11"
-      }
-    ],
-    "lines": [
-      {
-        "box": [
-          1418.3,
-          106.7,
-          679.4,
-          40.6
-        ],
-        "answer": "This historical progression prepares the reader for the"
-      },
-      {
-        "box": [
-          1644.3,
-          146.7,
-          422.4,
-          31.6
-        ],
-        "answer": "What do we gain or lose in cities?"
+        "answer": "This historical progression prepares the reader for the central question: What do we gain or lose in cities?"
       },
       {
         "box": [
           2067.3,
           216.7,
           584.4,
-          37.6
+          77.6
         ],
-        "answer": "For Most Of The Six Million Years Of"
+        "answer": "For Most Of The Six Million Years Of Human Evolution"
       },
       {
         "box": [
@@ -4969,21 +4018,27 @@
       },
       {
         "box": [
-          2070.3,
-          259.7,
-          270.4,
-          34.6
-        ],
-        "answer": "Human Evolution"
-      },
-      {
-        "box": [
           1393.5,
           319.5,
           562.0,
           79.0
         ],
-        "answer": "Step 1: Three periods of human settlement"
+        "answer": "Step 1: Three periods of human settlement",
+        "labels": [
+          {
+            "box": [
+              1393.5,
+              319.5,
+              562.0,
+              79.0
+            ],
+            "paper": "#ffecca",
+            "ink": "#222017",
+            "font": "bold 31.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Step 1: Three periods\nof human settlement",
+            "align": "left"
+          }
+        ]
       },
       {
         "box": [
@@ -5005,12 +4060,12 @@
       },
       {
         "box": [
-          2290.3,
+          2281.3,
           420.7,
-          520.4,
-          43.6
+          529.4,
+          80.6
         ],
-        "answer": "A Majority Of People Residing In"
+        "answer": "A Majority Of People Residing In Cities"
       },
       {
         "box": [
@@ -5020,15 +4075,6 @@
           43.6
         ],
         "answer": "Today"
-      },
-      {
-        "box": [
-          2281.3,
-          460.7,
-          96.4,
-          40.6
-        ],
-        "answer": "Cities"
       },
       {
         "box": [
@@ -5046,7 +4092,22 @@
           554.0,
           83.0
         ],
-        "answer": "How much should a city regulate private choices?"
+        "answer": "How much should a city regulate private choices?",
+        "labels": [
+          {
+            "box": [
+              2944.5,
+              559.5,
+              554.0,
+              83.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 33.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "How much should a city\nregulate private choices?",
+            "align": "left"
+          }
+        ]
       },
       {
         "box": [
@@ -5055,7 +4116,22 @@
           418.0,
           46.0
         ],
-        "answer": "Step 2: The central claim"
+        "answer": "Step 2: The central claim",
+        "labels": [
+          {
+            "box": [
+              1390.5,
+              636.5,
+              418.0,
+              46.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Step 2: The central claim",
+            "align": "left"
+          }
+        ]
       },
       {
         "box": [
@@ -5073,7 +4149,22 @@
           418.0,
           43.0
         ],
-        "answer": "How close do we want to be?"
+        "answer": "How close do we want to be?",
+        "labels": [
+          {
+            "box": [
+              2945.5,
+              688.5,
+              418.0,
+              43.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "How close do we want to be?",
+            "align": "left"
+          }
+        ]
       },
       {
         "box": [
@@ -5095,12 +4186,12 @@
       },
       {
         "box": [
-          2888.3,
+          2815.3,
           1062.7,
-          462.4,
-          40.6
+          535.4,
+          76.6
         ],
-        "answer": "Dependence On Neighbors For"
+        "answer": "Dependence On Neighbors For Food And Water"
       },
       {
         "box": [
@@ -5110,15 +4201,6 @@
           28.6
         ],
         "answer": "Why?"
-      },
-      {
-        "box": [
-          2815.3,
-          1101.7,
-          260.4,
-          37.6
-        ],
-        "answer": "Food And Water"
       },
       {
         "box": [
@@ -5134,27 +4216,18 @@
           2812.3,
           1266.7,
           508.4,
-          43.6
+          77.6
         ],
-        "answer": "• History Of Separation And"
+        "answer": "• History Of Separation And Tension"
       },
       {
         "box": [
-          2818.3,
-          1308.7,
-          121.4,
-          35.6
+          3738,
+          1407,
+          410,
+          47
         ],
-        "answer": "Tension"
-      },
-      {
-        "box": [
-          3740.3,
-          1410.7,
-          257.4,
-          43.6
-        ],
-        "answer": "Checking Standi"
+        "answer": "Checking Standing Water"
       },
       {
         "box": [
@@ -5176,12 +4249,12 @@
       },
       {
         "box": [
-          2964.3,
+          2821.3,
           1443.7,
-          386.4,
-          43.6
+          529.4,
+          77.6
         ],
-        "answer": "The Government Closely"
+        "answer": "The Government Closely Monitors Citizens"
       },
       {
         "box": [
@@ -5194,21 +4267,12 @@
       },
       {
         "box": [
-          2821.3,
-          1486.7,
-          285.4,
-          34.6
+          3690,
+          1492,
+          504,
+          89
         ],
-        "answer": "Monitors Citizens"
-      },
-      {
-        "box": [
-          3691.3,
-          1492.7,
-          306.4,
-          46.6
-        ],
-        "answer": "Tracking Traffic, Ut"
+        "answer": "Tracking Traffic, Utilities, Toilet Flushing, Etc."
       },
       {
         "box": [
@@ -5218,15 +4282,6 @@
           40.6
         ],
         "answer": "Sensors"
-      },
-      {
-        "box": [
-          3691.3,
-          1531.7,
-          215.4,
-          47.6
-        ],
-        "answer": "Flushing, Etc."
       },
       {
         "box": [
@@ -5275,21 +4330,40 @@
       },
       {
         "box": [
-          1543.3,
-          1846.7,
-          114.4,
-          43.6
-        ],
-        "answer": "Step 3:"
-      },
-      {
-        "box": [
           1542.5,
-          1885.5,
+          1846.7,
           467.0,
-          83.0
+          246.8
         ],
-        "answer": "When community interests come first"
+        "answer": "Step 3: When community interests come first Why a city might accept tighter controls",
+        "labels": [
+          {
+            "box": [
+              1542.5,
+              1885.5,
+              467.0,
+              83.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 31.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "When community interests\ncome first",
+            "align": "left"
+          },
+          {
+            "box": [
+              1542.5,
+              2004.5,
+              467.0,
+              89.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 31.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Why a city might accept\ntighter controls",
+            "align": "left"
+          }
+        ]
       },
       {
         "box": [
@@ -5311,21 +4385,26 @@
       },
       {
         "box": [
-          1542.5,
-          2004.5,
-          467.0,
-          89.0
-        ],
-        "answer": "Why a city might accept tighter controls"
-      },
-      {
-        "box": [
           2652.5,
           2071.5,
           629.0,
           37.0
         ],
-        "answer": "Rules with lasting public benefits"
+        "answer": "Rules with lasting public benefits",
+        "labels": [
+          {
+            "box": [
+              2652.5,
+              2071.5,
+              629.0,
+              37.0
+            ],
+            "paper": "#ffad36",
+            "ink": "#222017",
+            "font": "bold 25.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Rules with lasting public benefits"
+          }
+        ]
       },
       {
         "box": [
@@ -5347,21 +4426,12 @@
       },
       {
         "box": [
-          2882.3,
-          2332.7,
-          483.4,
-          40.6
-        ],
-        "answer": "Rules On Roof-tile Shapes And"
-      },
-      {
-        "box": [
           2809.3,
-          2372.7,
-          105.4,
-          37.6
+          2332.7,
+          556.4,
+          77.6
         ],
-        "answer": "Colors"
+        "answer": "Rules On Roof-tile Shapes And Colors"
       },
       {
         "box": [
@@ -5388,25 +4458,31 @@
           385.0,
           46.0
         ],
-        "answer": "Step 5: Germany"
+        "answer": "Step 5: Germany",
+        "labels": [
+          {
+            "box": [
+              2118.5,
+              2493.5,
+              385.0,
+              46.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Step 5: Germany",
+            "align": "left"
+          }
+        ]
       },
       {
         "box": [
           2806.3,
           2537.7,
           416.4,
-          40.6
+          79.6
         ],
-        "answer": "• Strict Fishing-license"
-      },
-      {
-        "box": [
-          2809.3,
-          2579.7,
-          224.4,
-          37.6
-        ],
-        "answer": "Requirements"
+        "answer": "• Strict Fishing-license Requirements"
       },
       {
         "box": [
@@ -5464,21 +4540,27 @@
       },
       {
         "box": [
-          856.5,
-          2975.5,
-          476.0,
-          43.0
-        ],
-        "answer": "First trade-off (paragraphs 3–7)"
-      },
-      {
-        "box": [
           2954,
           3021,
           401,
           53
         ],
-        "answer": "Lower population density"
+        "answer": "Lower population density",
+        "labels": [
+          {
+            "box": [
+              2954,
+              3021,
+              401,
+              53
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 31.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Lower population density",
+            "align": "left"
+          }
+        ]
       },
       {
         "box": [
@@ -5487,7 +4569,22 @@
           302,
           52
         ],
-        "answer": "More land"
+        "answer": "More land",
+        "labels": [
+          {
+            "box": [
+              2954,
+              3106,
+              302,
+              52
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "More land",
+            "align": "left"
+          }
+        ]
       },
       {
         "box": [
@@ -5500,21 +4597,12 @@
       },
       {
         "box": [
-          874.5,
-          3140.5,
-          400.0,
-          46.0
+          2940,
+          3303,
+          546,
+          71
         ],
-        "answer": "Comparing three places"
-      },
-      {
-        "box": [
-          2940.3,
-          3302.7,
-          1051.4,
-          70.6
-        ],
-        "answer": "Urban Life Becomes A Free-for-all {Fewer Shared Restriction"
+        "answer": "Urban Life Becomes A Free-for-all"
       },
       {
         "box": [
@@ -5532,7 +4620,22 @@
           558.0,
           80.0
         ],
-        "answer": "Step 6: When individual freedom comes first"
+        "answer": "Step 6: When individual freedom comes first",
+        "labels": [
+          {
+            "box": [
+              1539.5,
+              3333.5,
+              558.0,
+              80.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 32.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Step 6: When individual\nfreedom comes first",
+            "align": "left"
+          }
+        ]
       },
       {
         "box": [
@@ -5541,7 +4644,22 @@
           430.0,
           46.0
         ],
-        "answer": "Step 7: Los Angeles"
+        "answer": "Step 7: Los Angeles",
+        "labels": [
+          {
+            "box": [
+              2228.5,
+              3351.5,
+              430.0,
+              46.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 33.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Step 7: Los Angeles",
+            "align": "left"
+          }
+        ]
       },
       {
         "box": [
@@ -5581,21 +4699,12 @@
       },
       {
         "box": [
-          3184.3,
-          3648.7,
-          468.4,
-          40.6
-        ],
-        "answer": "Environmental Spillover Onto"
-      },
-      {
-        "box": [
           3117.3,
-          3685.7,
-          166.4,
-          43.6
+          3648.7,
+          535.4,
+          80.6
         ],
-        "answer": "Neighbors"
+        "answer": "Environmental Spillover Onto Neighbors"
       },
       {
         "box": [
@@ -5626,12 +4735,12 @@
       },
       {
         "box": [
-          3132.3,
+          3074.3,
           3999.7,
-          471.4,
-          43.6
+          529.4,
+          80.6
         ],
-        "answer": "Therefore, Different Cultural"
+        "answer": "Therefore, Different Cultural Legacies"
       },
       {
         "box": [
@@ -5653,15 +4762,6 @@
       },
       {
         "box": [
-          3074.3,
-          4039.7,
-          138.4,
-          40.6
-        ],
-        "answer": "Legacies"
-      },
-      {
-        "box": [
           2403.3,
           4103.7,
           499.4,
@@ -5673,10 +4773,10 @@
         "box": [
           1543.3,
           4149.7,
-          474.4,
-          46.6
+          526.4,
+          80.6
         ],
-        "answer": "Step 8: Explain Why Different"
+        "answer": "Step 8: Explain Why Different Societies Make Different Choices"
       },
       {
         "box": [
@@ -5689,21 +4789,27 @@
       },
       {
         "box": [
-          1543.3,
-          4189.7,
-          526.4,
-          40.6
-        ],
-        "answer": "Societies Make Different Choices"
-      },
-      {
-        "box": [
           2551.5,
           4273.5,
           497.0,
           40.0
         ],
-        "answer": "Each choice has a history"
+        "answer": "Each choice has a history",
+        "labels": [
+          {
+            "box": [
+              2551.5,
+              4273.5,
+              497.0,
+              40.0
+            ],
+            "paper": "#fffcef",
+            "ink": "#222017",
+            "font": "bold 31.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "Each choice has a history",
+            "align": "left"
+          }
+        ]
       },
       {
         "box": [
@@ -5752,12 +4858,12 @@
       },
       {
         "box": [
-          1601.3,
-          4830.7,
-          495.4,
-          43.6
+          1601,
+          4829,
+          601,
+          90
         ],
-        "answer": "Step 9: Social Ties Seem Prefer"
+        "answer": "Step 9: Social Ties Seem Preferable To Anonymity"
       },
       {
         "box": [
@@ -5767,15 +4873,6 @@
           46.6
         ],
         "answer": "Step 10: Case 4 - New Guinea"
-      },
-      {
-        "box": [
-          1601.3,
-          4869.7,
-          191.4,
-          44.6
-        ],
-        "answer": "Anonymity"
       },
       {
         "box": [
@@ -5811,7 +4908,21 @@
           314.0,
           30.0
         ],
-        "answer": "The loneliness of city life"
+        "answer": "The loneliness of city life",
+        "labels": [
+          {
+            "box": [
+              2890.5,
+              5043.5,
+              314.0,
+              30.0
+            ],
+            "paper": "#e1c9ce",
+            "ink": "#222017",
+            "font": "bold 25.0px/1.05 \"Marker Felt\", sans-serif",
+            "text": "The loneliness of city life"
+          }
+        ]
       },
       {
         "box": [
@@ -5839,15 +4950,6 @@
           34.6
         ],
         "answer": "socially suffocating environment"
-      },
-      {
-        "box": [
-          877.5,
-          5318.5,
-          577.0,
-          43.0
-        ],
-        "answer": "A shift in perspective (paragraphs 8–11)"
       },
       {
         "box": [
@@ -5887,30 +4989,21 @@
       },
       {
         "box": [
-          1598.3,
-          5639.7,
-          499.4,
-          46.6
+          1598,
+          5639,
+          531,
+          90
         ],
-        "answer": "Step 11: Anonymity Also Has I"
+        "answer": "Step 11: Anonymity Also Has Its Advantages"
       },
       {
         "box": [
-          2237.3,
-          5679.7,
-          467.4,
-          26.6
+          2237,
+          5659,
+          492,
+          62
         ],
-        "answer": "slep la. bast q' New qullta"
-      },
-      {
-        "box": [
-          1601.3,
-          5681.7,
-          197.4,
-          44.6
-        ],
-        "answer": "Advantages"
+        "answer": "Step 12: Case 4 - New Guinea"
       },
       {
         "box": [
@@ -5964,7 +5057,22 @@
           570,
           62
         ],
-        "answer": "Conclusion (paragraph 12)"
+        "answer": "Conclusion (paragraph 12)",
+        "labels": [
+          {
+            "box": [
+              855,
+              6140,
+              570,
+              62
+            ],
+            "text": "Conclusion (paragraph 12)",
+            "font": "bold 42px/1.05 Georgia, serif",
+            "align": "left",
+            "paper": "#fffcef",
+            "ink": "#231a11"
+          }
+        ]
       },
       {
         "box": [
@@ -5973,7 +5081,22 @@
           880,
           55
         ],
-        "answer": "Which compromises would we accept?"
+        "answer": "Which compromises would we accept?",
+        "labels": [
+          {
+            "box": [
+              1530,
+              6143,
+              880,
+              55
+            ],
+            "text": "Which compromises would we accept?",
+            "font": "bold 39px/1.05 Georgia, serif",
+            "align": "left",
+            "paper": "#fffcef",
+            "ink": "#231a11"
+          }
+        ]
       },
       {
         "box": [
@@ -5982,7 +5105,22 @@
           2070,
           55
         ],
-        "answer": "Will growing urbanization push cities toward Singapore’s approach?"
+        "answer": "Will growing urbanization push cities toward Singapore’s approach?",
+        "labels": [
+          {
+            "box": [
+              2520,
+              6075,
+              2070,
+              55
+            ],
+            "text": "Will growing urbanization push cities toward Singapore’s approach?",
+            "font": "38px/1.05 Georgia, serif",
+            "align": "left",
+            "paper": "#fffcef",
+            "ink": "#231a11"
+          }
+        ]
       },
       {
         "box": [
@@ -5991,7 +5129,31 @@
           2080,
           55
         ],
-        "answer": "How much privacy would we trade for safety, health and prosperity?"
+        "answer": "How much privacy would we trade for safety, health and prosperity?",
+        "labels": [
+          {
+            "box": [
+              2520,
+              6260,
+              2080,
+              55
+            ],
+            "text": "How much privacy would we trade for safety, health and prosperity?",
+            "font": "38px/1.05 Georgia, serif",
+            "align": "left",
+            "paper": "#fffcef",
+            "ink": "#231a11"
+          }
+        ]
+      },
+      {
+        "box": [
+          3590,
+          3303,
+          444,
+          71
+        ],
+        "answer": "Fewer Shared Restrictions"
       }
     ]
   },
@@ -6015,425 +5177,342 @@
     "gaps": [
       {
         "box": [
-          31.41,
-          1159.22,
-          349.24,
-          55.94
+          0,
+          1138,
+          560,
+          87
         ],
         "answer": "Mechanisms",
         "cue": "Which branch explains how food appropriation happens?"
       },
       {
         "box": [
-          732.27,
-          1147.76,
-          408.38,
-          67.88
+          687,
+          1139,
+          574,
+          89
         ],
         "answer": "Consequences",
         "cue": "Which branch traces what happens to foods and the communities they come from?"
       },
       {
         "box": [
-          1954.71,
-          1166.44,
-          263.11,
-          52.62
+          1782,
+          1141,
+          575,
+          88
         ],
         "answer": "Responses",
-        "cue": "Which branch turns the diagnosis into choices that readers can make?"
+        "cue": "Which branch turns the diagnosis into choices that readers can make?",
+        "labels": [
+          {
+            "box": [
+              1954.71,
+              1166.44,
+              263.11,
+              52.62
+            ],
+            "paper": "#f2caca",
+            "ink": "#231816",
+            "font": "bold 49.1px/1.05 \"Times New Roman\", serif",
+            "text": "Responses"
+          }
+        ]
       },
       {
         "box": [
-          31.41,
-          1374.39,
-          330.67,
-          52.23
+          0,
+          1343,
+          562,
+          105
         ],
         "answer": "Fetishization",
         "cue": "Which process makes a cuisine into an exotic object of fascination?"
       },
       {
         "box": [
-          27.7,
-          1515.37,
-          475.45,
-          48.52
+          0,
+          1480,
+          560,
+          95
         ],
         "answer": "Commercialization",
         "cue": "Which process turns another community’s food traditions into products for profit?"
       },
       {
         "box": [
-          27.34,
-          1633.68,
-          431.78,
-          67.69
+          0,
+          1620,
+          560,
+          93
         ],
         "answer": "Control of access",
-        "cue": "Which mechanism lets outsiders decide who can obtain the ingredients?"
+        "cue": "Which mechanism lets outsiders decide who can obtain the ingredients?",
+        "labels": [
+          {
+            "box": [
+              27.34,
+              1633.68,
+              431.78,
+              67.69
+            ],
+            "paper": "#f2caca",
+            "ink": "#231816",
+            "font": "bold 50.0px/1.05 \"Times New Roman\", serif",
+            "text": "Control of access"
+          }
+        ]
       },
       {
         "box": [
-          721.63,
-          1371.0,
-          514.8,
-          68.2
+          687,
+          1339,
+          574,
+          96
         ],
         "answer": "Cultural Flattening",
         "cue": "Which consequence erases differences among distinct culinary traditions?"
       },
       {
         "box": [
-          724,
-          1632,
-          526,
-          76
+          687,
+          1620,
+          574,
+          93
         ],
         "answer": "Food gentrification",
-        "cue": "What process prices people out of foods that their own communities have long relied on?"
+        "cue": "What process prices people out of foods that their own communities have long relied on?",
+        "labels": [
+          {
+            "box": [
+              724,
+              1632,
+              526,
+              76
+            ],
+            "paper": "#f2caca",
+            "ink": "#231816",
+            "font": "bold 48.0px/1.05 \"Times New Roman\", serif",
+            "text": "Food gentrification"
+          }
+        ]
       },
       {
         "box": [
-          1801,
-          1358,
-          525,
-          72
+          1782,
+          1347,
+          575,
+          95
         ],
         "answer": "Ask who profits",
-        "cue": "What question should diners and chefs ask about the power behind a meal?"
+        "cue": "What question should diners and chefs ask about the power behind a meal?",
+        "labels": [
+          {
+            "box": [
+              1801,
+              1358,
+              525,
+              72
+            ],
+            "paper": "#f2caca",
+            "ink": "#8e2228",
+            "font": "bold 44.0px/1.05 \"Times New Roman\", serif",
+            "text": "Ask who profits"
+          }
+        ]
       },
       {
         "box": [
-          1795,
-          1500,
-          539,
-          76
+          1782,
+          1496,
+          575,
+          90
         ],
         "answer": "Learn the food’s history",
-        "cue": "What can a reader do to reconnect a dish with the people and places it comes from?"
+        "cue": "What can a reader do to reconnect a dish with the people and places it comes from?",
+        "labels": [
+          {
+            "box": [
+              1795,
+              1500,
+              539,
+              76
+            ],
+            "paper": "#f2caca",
+            "ink": "#8e2228",
+            "font": "bold 42.0px/1.05 \"Times New Roman\", serif",
+            "text": "Learn the food’s history"
+          }
+        ]
       }
     ],
-    "labels": [
+    "details": [
       {
         "box": [
-          210,
-          88,
-          890,
-          103
+          209,
+          87,
+          1159,
+          105
         ],
-        "paper": "#ffffff",
-        "ink": "#171414",
-        "font": "bold 77.9px/1.05 \"Times New Roman\", serif",
-        "text": "How the Argument Works"
+        "answer": "How the Argument Works 行文逻辑",
+        "labels": [
+          {
+            "box": [
+              210,
+              88,
+              890,
+              103
+            ],
+            "paper": "#ffffff",
+            "ink": "#171414",
+            "font": "bold 77.9px/1.05 \"Times New Roman\", serif",
+            "text": "How the Argument Works"
+          }
+        ]
       },
       {
         "box": [
-          83,
-          268,
-          553,
-          75
+          686,
+          242,
+          598,
+          164
         ],
-        "paper": "#ffffff",
-        "ink": "#6c1e1a",
-        "font": "bold 55.0px/1.05 \"Times New Roman\", serif",
-        "text": "Once mocked, now",
-        "align": "left"
+        "answer": "Personal Observation"
       },
       {
         "box": [
-          83,
-          345,
-          149,
-          68
+          39,
+          238,
+          637,
+          192
         ],
-        "paper": "#ffffff",
-        "ink": "#932623",
-        "font": "bold 51.1px/1.05 \"Times New Roman\", serif",
-        "text": "trendy",
-        "align": "left"
+        "answer": "Once mocked, now trendy",
+        "labels": [
+          {
+            "box": [
+              83,
+              268,
+              553,
+              75
+            ],
+            "paper": "#ffffff",
+            "ink": "#6c1e1a",
+            "font": "bold 55.0px/1.05 \"Times New Roman\", serif",
+            "text": "Once mocked, now",
+            "align": "left"
+          },
+          {
+            "box": [
+              83,
+              345,
+              149,
+              68
+            ],
+            "paper": "#ffffff",
+            "ink": "#932623",
+            "font": "bold 51.1px/1.05 \"Times New Roman\", serif",
+            "text": "trendy",
+            "align": "left"
+          }
+        ]
       },
       {
         "box": [
-          754.06,
-          850.18,
-          492.52,
-          139.09
-        ],
-        "paper": "#f2caca",
-        "ink": "#231816",
-        "font": "bold 56.0px/1.05 \"Times New Roman\", serif",
-        "text": "Central\nclaim"
-      },
-      {
-        "box": [
-          1954.71,
-          1166.44,
-          263.11,
-          52.62
-        ],
-        "paper": "#f2caca",
-        "ink": "#231816",
-        "font": "bold 49.1px/1.05 \"Times New Roman\", serif",
-        "text": "Responses"
-      },
-      {
-        "box": [
-          27.34,
-          1633.68,
-          431.78,
-          67.69
-        ],
-        "paper": "#f2caca",
-        "ink": "#231816",
-        "font": "bold 50.0px/1.05 \"Times New Roman\", serif",
-        "text": "Control of access"
-      },
-      {
-        "box": [
-          731.36,
-          1499.96,
-          378.58,
-          78.9
-        ],
-        "paper": "#f2caca",
-        "ink": "#231816",
-        "font": "bold 49.0px/1.05 \"Times New Roman\", serif",
-        "text": "Loss of context"
-      },
-      {
-        "box": [
-          724,
-          1632,
-          526,
-          76
-        ],
-        "paper": "#f2caca",
-        "ink": "#231816",
-        "font": "bold 48.0px/1.05 \"Times New Roman\", serif",
-        "text": "Food gentrification"
-      },
-      {
-        "box": [
-          1801,
-          1358,
-          525,
-          72
-        ],
-        "paper": "#f2caca",
-        "ink": "#8e2228",
-        "font": "bold 44.0px/1.05 \"Times New Roman\", serif",
-        "text": "Ask who profits"
-      },
-      {
-        "box": [
-          1795,
-          1500,
-          539,
-          76
-        ],
-        "paper": "#f2caca",
-        "ink": "#8e2228",
-        "font": "bold 42.0px/1.05 \"Times New Roman\", serif",
-        "text": "Learn the food’s history"
-      }
-    ],
-    "lines": [
-      {
-        "box": [
-          210,
-          88,
-          890,
-          103
-        ],
-        "answer": "How the Argument Works"
-      },
-      {
-        "box": [
-          864.24,
-          259.4,
-          246.41,
-          48.83
-        ],
-        "answer": "Personal"
-      },
-      {
-        "box": [
-          83,
-          268,
-          553,
-          75
-        ],
-        "answer": "Once mocked, now"
-      },
-      {
-        "box": [
-          1959.35,
-          292.7,
-          465.43,
-          60.05
+          1906,
+          249,
+          573,
+          142
         ],
         "answer": "People with power"
       },
       {
         "box": [
-          815.99,
-          337.31,
-          342.92,
-          52.54
+          39,
+          486,
+          632,
+          229
         ],
-        "answer": "Observation"
+        "answer": "What is cultural appropriation in food? 食物文化挪用"
       },
       {
         "box": [
-          83,
-          345,
-          149,
-          68
+          1333,
+          477,
+          1160,
+          516
         ],
-        "answer": "trendy"
+        "answer": "Thesis Statement Food is appropriated when people from the dominant culture start to fetishize or commercialize it, and when they hoard access to that particular food. (para.4) 迷恋化｜商业化｜囤占原材料"
       },
       {
         "box": [
-          88.39,
-          515.38,
-          406.03,
-          45.12
-        ],
-        "answer": "What is cultural"
-      },
-      {
-        "box": [
-          1369.11,
-          541.35,
-          435.73,
-          48.95
-        ],
-        "answer": "Thesis Statement"
-      },
-      {
-        "box": [
-          83.57,
-          571.69,
-          575.26,
-          75.55
-        ],
-        "answer": "appropriation in food?"
-      },
-      {
-        "box": [
-          852.78,
-          588.2,
-          250.77,
-          62.73
+          687,
+          539,
+          598,
+          154
         ],
         "answer": "Question"
       },
       {
         "box": [
-          1372.07,
-          616.7,
-          1033.64,
-          64.94
+          687,
+          822,
+          598,
+          167.27
         ],
-        "answer": "Food is appropriated when people from the"
+        "answer": "Central claim",
+        "labels": [
+          {
+            "box": [
+              754.06,
+              850.18,
+              492.52,
+              139.09
+            ],
+            "paper": "#f2caca",
+            "ink": "#231816",
+            "font": "bold 56.0px/1.05 \"Times New Roman\", serif",
+            "text": "Central\nclaim"
+          }
+        ]
       },
       {
         "box": [
-          84.3,
-          655.7,
-          396.4,
-          63.6
+          1284,
+          1311,
+          471,
+          277
         ],
-        "answer": "食物文化挪用"
+        "answer": "Food can be used as a tool of oppression."
       },
       {
         "box": [
-          1380.24,
-          693.46,
-          862.63,
-          48.84
+          687,
+          1483,
+          574,
+          95.86
         ],
-        "answer": "dominant culture start to fetishize or"
+        "answer": "Loss of context",
+        "labels": [
+          {
+            "box": [
+              731.36,
+              1499.96,
+              378.58,
+              78.9
+            ],
+            "paper": "#f2caca",
+            "ink": "#231816",
+            "font": "bold 49.0px/1.05 \"Times New Roman\", serif",
+            "text": "Loss of context"
+          }
+        ]
       },
       {
         "box": [
-          1379.93,
-          757.57,
-          937.44,
-          69.99
-        ],
-        "answer": "commercialize it, and when they hoard"
-      },
-      {
-        "box": [
-          1379.93,
-          820.5,
-          896.68,
-          72.6
-        ],
-        "answer": "access to that particular food. (para.4)"
-      },
-      {
-        "box": [
-          754.06,
-          850.18,
-          492.52,
-          139.09
-        ],
-        "answer": "Central claim"
-      },
-      {
-        "box": [
-          1374.3,
-          896.7,
-          866.4,
-          65.6
-        ],
-        "answer": "迷恋化｜商业化｜囤占原材料"
-      },
-      {
-        "box": [
-          1346.83,
-          1379.7,
-          342.92,
-          37.8
-        ],
-        "answer": "Food can be used"
-      },
-      {
-        "box": [
-          1409.94,
-          1431.7,
-          220.42,
-          37.74
-        ],
-        "answer": "as a tool of"
-      },
-      {
-        "box": [
-          1402.16,
-          1487.08,
-          232.17,
-          45.56
-        ],
-        "answer": "oppression."
-      },
-      {
-        "box": [
-          731.36,
-          1499.96,
-          378.58,
-          78.9
-        ],
-        "answer": "Loss of context"
-      },
-      {
-        "box": [
-          1339.3,
-          1639.7,
-          343.4,
-          60.6
+          1294,
+          1614,
+          386,
+          100
         ],
         "answer": "中产阶级化"
       }
@@ -6459,1120 +5538,1003 @@
     "gaps": [
       {
         "box": [
-          314.75,
-          59.86,
-          170.3,
-          15.08
+          292.54,
+          34.92,
+          214.87,
+          46.68
         ],
-        "answer": "Owning my tourist identity",
+        "answer": "Part 1 (paragraph 1) Owning my tourist identity",
         "cue": "What stance does Uyehara take when she admits planning for the “only-here” highlights?"
       },
       {
         "box": [
-          1215.62,
-          130.58,
-          74.95,
-          11.73
+          1137.21,
+          125.31,
+          231.17,
+          34.82
         ],
-        "answer": "Tourist shaming",
+        "answer": "Tourist shaming Pressuring visitors to pass as locals",
         "cue": "What social pressure lies behind advice about how to look or act on a trip?"
       },
       {
         "box": [
-          890.04,
-          226.18,
-          72.3,
-          11.73
+          866.77,
+          220.89,
+          118.55,
+          21.49
         ],
         "answer": "Insider access",
         "cue": "What promise makes the advice to travel like a local sound attractive?"
       },
       {
         "box": [
-          1112.89,
-          449.58,
-          85.13,
-          11.73
+          1066.08,
+          444.29,
+          177.82,
+          21.48
         ],
         "answer": "Everyday routine",
         "cue": "What do chores, errands and takeout illustrate about residents’ lives?"
       },
       {
         "box": [
-          1109.19,
-          689.28,
-          105.63,
-          11.73
+          1072.01,
+          683.98,
+          179.3,
+          21.49
         ],
         "answer": "An idealized local life",
         "cue": "What picture do visitors construct when they imagine residents constantly dining out and sightseeing?"
       },
       {
         "box": [
-          1042.38,
-          839.78,
-          157.3,
-          11.73
+          986.06,
+          834.57,
+          274.63,
+          21.49
         ],
         "answer": "The pleasures of being a tourist",
         "cue": "What does the contrast between doing the laundry and wandering with fresh eyes help Uyehara defend?"
       },
       {
         "box": [
-          810.78,
-          932.68,
-          114.47,
-          11.73
+          759.33,
+          927.38,
+          217.84,
+          21.48
         ],
         "answer": "Humility and openness",
         "cue": "Which attitude makes it possible to admit ignorance and learn from a guide?"
       },
       {
         "box": [
-          861.43,
-          1124.58,
-          170.13,
-          11.73
+          783.04,
+          1119.28,
+          343.58,
+          21.49
         ],
         "answer": "Hospitality and human connection",
         "cue": "What do the gifts of time and local knowledge in Thailand, Kyoto and Paris illustrate?"
       },
       {
         "box": [
-          826.89,
-          1220.48,
-          223.63,
-          11.73
+          783.04,
+          1215.23,
+          334.61,
+          21.49
         ],
         "answer": "Anonymity and freedom from social pressure",
         "cue": "Why can a visitor wear muddy shoes or ask directions without embarrassment?"
       },
       {
         "box": [
-          828.42,
-          1446.98,
-          116.3,
-          11.73
+          796.03,
+          1441.68,
+          181.53,
+          21.49
         ],
         "answer": "Being a tourist at home",
         "cue": "How does the last paragraph extend the argument beyond vacations?"
       }
     ],
-    "lines": [
+    "details": [
       {
         "box": [
-          886.09,
-          12.35,
-          168.61,
-          12.67
+          882.33,
+          8.43,
+          175.6,
+          21.48
         ],
         "answer": "Relying on condensed local wisdom"
       },
       {
         "box": [
-          670.75,
-          37.74,
-          32.54,
-          12.67
+          666.71,
+          33.8,
+          40.01,
+          21.49
         ],
         "answer": "Vienna"
       },
       {
         "box": [
-          886.15,
-          39.78,
-          187.82,
-          12.67
+          882.33,
+          35.84,
+          194.87,
+          21.48
         ],
         "answer": "Accepting herself as a cultural interloper"
       },
       {
         "box": [
-          410.52,
-          41.53,
-          87.42,
-          15.21
-        ],
-        "answer": "Part 1 (paragraph 1)"
-      },
-      {
-        "box": [
-          539.75,
-          51.21,
-          94.6,
-          12.96
+          536.31,
+          47.51,
+          101.51,
+          21.49
         ],
         "answer": "Travel Experiences"
       },
       {
         "box": [
-          769.59,
-          54.36,
-          80.17,
-          11.83
+          753.41,
+          49.55,
+          111.88,
+          21.49
         ],
         "answer": "How she travels"
       },
       {
         "box": [
-          670.14,
-          65.17,
-          49.46,
-          12.67
+          666.71,
+          61.22,
+          56.31,
+          21.49
         ],
         "answer": "Cambodia"
       },
       {
         "box": [
-          886.45,
-          67.21,
-          176.41,
-          12.67
+          882.33,
+          63.26,
+          183.75,
+          21.49
         ],
         "answer": "Targeting the “only-here” greatest hits"
       },
       {
         "box": [
-          539.53,
-          75.34,
-          40.46,
-          9.5
+          535.57,
+          71.96,
+          47.93,
+          14.82
         ],
         "answer": "Examples"
       },
       {
         "box": [
-          758.72,
-          76.58,
-          39.5,
-          10.15
+          752.66,
+          74.0,
+          50.9,
+          14.82
         ],
         "answer": "Approach"
       },
       {
         "box": [
-          295.63,
-          87.94,
-          118.1,
-          9.5
+          291.8,
+          84.56,
+          125.53,
+          14.82
         ],
         "answer": "Introducing her tourist identity"
       },
       {
         "box": [
-          424.19,
-          87.94,
-          72.6,
-          9.5
+          420.29,
+          84.56,
+          80.05,
+          14.82
         ],
         "answer": "showing contrasts"
       },
       {
         "box": [
-          885.75,
-          94.64,
-          227.27,
-          12.67
+          882.33,
+          90.67,
+          244.21,
+          21.49
         ],
         "answer": "Traveling openly “like the tourist I very much am”"
       },
       {
         "box": [
-          295.63,
-          104.25,
-          108.72,
-          9.5
+          291.8,
+          100.86,
+          116.16,
+          14.82
         ],
         "answer": "foreshadowing her defense"
       },
       {
         "box": [
-          895.17,
-          129.3,
-          209.94,
-          12.67
+          891.22,
+          125.31,
+          217.09,
+          34.82
         ],
-        "answer": "A recurring and aggressive cultural directive:"
+        "answer": "A recurring and aggressive cultural directive: “Travel like a local.”"
       },
       {
         "box": [
-          792.05,
-          135.72,
-          66.93,
-          12.96
+          788.23,
+          131.98,
+          74.09,
+          21.48
         ],
         "answer": "Phenomenon"
       },
       {
         "box": [
-          1013.39,
-          142.64,
-          91.73,
-          12.67
-        ],
-        "answer": "“Travel like a local.”"
-      },
-      {
-        "box": [
-          1170.68,
-          143.46,
-          164.83,
-          11.83
-        ],
-        "answer": "Pressuring visitors to pass as locals"
-      },
-      {
-        "box": [
-          1220.83,
-          170.07,
-          110.4,
-          12.67
+          1216.49,
+          166.06,
+          117.81,
+          21.49
         ],
         "answer": "the best places to eat"
       },
       {
         "box": [
-          1109.8,
-          197.51,
-          74.63,
-          12.67
+          1106.09,
+          193.48,
+          81.5,
+          21.49
         ],
         "answer": "an inside scoop"
       },
       {
         "box": [
-          1220.33,
-          197.51,
-          119.05,
-          12.67
+          1216.49,
+          193.48,
+          125.96,
+          21.49
         ],
         "answer": "the best places to shop"
       },
       {
         "box": [
-          1018.36,
-          224.94,
-          55.61,
-          12.67
+          1014.21,
+          220.89,
+          62.98,
+          21.49
         ],
         "answer": "It promises:"
       },
       {
         "box": [
-          1220.29,
-          224.94,
-          141.33,
-          12.67
+          1216.49,
+          220.89,
+          148.19,
+          21.49
         ],
         "answer": "places only insiders can ﬁnd"
       },
       {
         "box": [
-          1109.69,
-          252.37,
-          134.8,
-          12.67
+          1106.09,
+          248.3,
+          141.52,
+          21.49
         ],
         "answer": "an escape from tourist traps"
       },
       {
         "box": [
-          403.84,
-          266.23,
-          114.85,
-          15.21
+          292.54,
+          259.58,
+          235.62,
+          64.46
         ],
-        "answer": "Part 2 (paragraphs 2–6)"
+        "answer": "Part 2 (paragraphs 2–6) Deconstructing the \"Travel Like a Local\" Myth"
       },
       {
         "box": [
-          1154.34,
-          280.56,
-          93.85,
-          11.83
+          1150.55,
+          275.72,
+          100.77,
+          21.48
         ],
         "answer": "A contradiction in terms"
       },
       {
         "box": [
-          302.04,
-          282.75,
-          216.66,
-          16.49
-        ],
-        "answer": "Deconstructing the \"Travel Like a"
-      },
-      {
-        "box": [
-          561.03,
-          284.9,
-          194.9,
-          12.96
+          557.05,
+          281.07,
+          202.28,
+          21.48
         ],
         "answer": "A Critique of Anti-Tourist Travel Culture"
       },
       {
         "box": [
-          870.44,
-          293.26,
-          108.64,
-          12.96
+          866.77,
+          289.43,
+          115.59,
+          21.48
         ],
         "answer": "The Author’s Rebuttal"
       },
       {
         "box": [
-          1014.8,
-          294.26,
-          103.66,
-          11.83
+          1011.25,
+          289.43,
+          110.4,
+          21.48
         ],
         "answer": "The promise rings false."
       },
       {
         "box": [
-          440.94,
-          300.54,
-          77.76,
-          16.49
-        ],
-        "answer": "Local\" Myth"
-      },
-      {
-        "box": [
-          1154.14,
-          307.23,
-          110.36,
-          12.67
+          1150.55,
+          303.14,
+          117.07,
+          21.48
         ],
         "answer": "Terrible vacation advice"
       },
       {
         "box": [
-          1014.75,
-          317.39,
-          66.18,
-          9.5
+          1010.51,
+          313.88,
+          73.63,
+          14.82
         ],
         "answer": "thesis statement"
       },
       {
         "box": [
-          1463.85,
-          338.74,
-          78.67,
-          12.67
+          1459.52,
+          334.63,
+          85.95,
+          21.49
         ],
         "answer": "folding laundry"
       },
       {
         "box": [
-          1463.75,
-          366.17,
-          101.75,
-          12.67
+          1459.52,
+          362.04,
+          108.92,
+          21.49
         ],
         "answer": "cleaning bathrooms"
       },
       {
         "box": [
-          1463.59,
-          393.6,
-          85.6,
-          12.67
+          1459.52,
+          389.45,
+          92.62,
+          21.49
         ],
         "answer": "packing lunches"
       },
       {
         "box": [
-          1463.51,
-          421.03,
-          98.29,
-          12.67
+          1459.52,
+          416.87,
+          105.21,
+          21.48
         ],
         "answer": "doing inane chores"
       },
       {
         "box": [
-          792.01,
-          434.08,
-          42.51,
-          12.96
+          788.23,
+          430.16,
+          49.64,
+          21.49
         ],
         "answer": "Analysis"
       },
       {
         "box": [
-          990.28,
-          448.21,
-          43.66,
-          12.96
+          986.06,
+          444.29,
+          51.12,
+          21.48
         ],
         "answer": "In reality"
       },
       {
         "box": [
-          1463.31,
-          448.46,
-          93.29,
-          12.67
+          1459.52,
+          444.29,
+          100.03,
+          21.48
         ],
         "answer": "making to-do lists"
       },
       {
         "box": [
-          1280.63,
-          449.16,
-          143.0,
-          11.83
+          1272.8,
+          444.29,
+          157.82,
+          21.48
         ],
         "answer": "How residents spend their time"
       },
       {
         "box": [
-          1276.45,
-          472.34,
-          78.05,
-          9.5
+          1272.06,
+          468.73,
+          85.5,
+          14.82
         ],
         "answer": "chores and errands"
       },
       {
         "box": [
-          1463.64,
-          475.89,
-          193.79,
-          12.67
+          1459.52,
+          471.7,
+          200.79,
+          21.49
         ],
         "answer": "scurrying between places to do errands"
       },
       {
         "box": [
-          1463.91,
-          503.32,
-          159.42,
-          12.67
+          1459.52,
+          499.11,
+          166.71,
+          21.49
         ],
         "answer": "trying to complete enough tasks"
       },
       {
         "box": [
-          1463.58,
-          530.75,
-          95.99,
-          12.67
+          1459.52,
+          526.53,
+          102.99,
+          21.49
         ],
         "answer": "picking up takeout"
       },
       {
         "box": [
-          1464.03,
-          558.18,
-          135.57,
-          12.67
+          1459.52,
+          553.94,
+          143.0,
+          21.49
         ],
         "answer": "watching a junky TV drama"
       },
       {
         "box": [
-          1442.52,
-          585.61,
-          161.73,
-          12.67
+          1438.77,
+          581.36,
+          168.93,
+          21.49
         ],
         "answer": "strolling on stunning promenades"
       },
       {
         "box": [
-          1442.52,
-          613.04,
-          254.71,
-          12.67
+          1438.77,
+          608.77,
+          279.48,
+          21.48
         ],
         "answer": "gawking at tall Art Deco buildings or turquoise waters"
       },
       {
         "box": [
-          1442.52,
-          640.47,
-          161.71,
-          12.67
+          1438.77,
+          636.19,
+          291.54,
+          21.48
         ],
         "answer": "staying at a neighborhood Airbnb"
       },
       {
         "box": [
-          870.42,
-          643.46,
-          83.46,
-          12.96
+          866.77,
+          639.43,
+          90.39,
+          21.48
         ],
         "answer": "Why It Is a Farce"
       },
       {
         "box": [
-          1442.52,
-          667.9,
-          252.8,
-          12.67
+          1438.77,
+          663.6,
+          274.78,
+          34.82
         ],
-        "answer": "nibbling on buttery pastries while overlooking scenic"
+        "answer": "nibbling on buttery pastries while overlooking scenic waters"
       },
       {
         "box": [
-          1442.52,
-          681.25,
-          32.33,
-          12.67
-        ],
-        "answer": "waters"
-      },
-      {
-        "box": [
-          990.24,
-          688.04,
-          49.64,
-          12.96
+          986.06,
+          683.98,
+          57.05,
+          21.49
         ],
         "answer": "In fantasy"
       },
       {
         "box": [
-          1298.08,
-          688.86,
-          94.67,
-          11.83
+          1280.21,
+          683.98,
+          129.66,
+          21.49
         ],
         "answer": "What visitors picture"
       },
       {
         "box": [
-          1442.52,
-          708.68,
-          184.23,
-          12.67
+          1438.77,
+          704.35,
+          191.16,
+          21.49
         ],
         "answer": "tucking into a three-hour tasting menu"
       },
       {
         "box": [
-          1283.86,
-          712.17,
-          84.97,
-          9.5
+          1279.47,
+          708.43,
+          92.41,
+          14.82
         ],
         "answer": "leisure and discovery"
       },
       {
         "box": [
-          28.27,
-          719.96,
-          213.89,
-          21.79
+          11.73,
+          709.77,
+          247.47,
+          91.14
         ],
-        "answer": "Stop Telling Me to Travel"
+        "answer": "Stop Telling Me to Travel like a Local, Okay? — Mari Uyehara"
       },
       {
         "box": [
-          1442.52,
-          736.11,
-          322.22,
-          12.67
+          1438.77,
+          731.77,
+          346.96,
+          21.49
         ],
         "answer": "eating 17 meals in a week at the best or most expensive restaurants"
       },
       {
         "box": [
-          53.64,
-          743.69,
-          188.52,
-          21.79
-        ],
-        "answer": "like a Local, Okay? —"
-      },
-      {
-        "box": [
-          1442.52,
-          763.54,
-          228.98,
-          12.67
+          1438.77,
+          759.18,
+          276.98,
+          21.48
         ],
         "answer": "draining their bank accounts on regional textiles"
       },
       {
         "box": [
-          127.43,
-          767.41,
-          114.74,
-          21.79
-        ],
-        "answer": "Mari Uyehara"
-      },
-      {
-        "box": [
-          1442.52,
-          790.97,
-          224.8,
-          12.67
+          1438.77,
+          786.6,
+          231.91,
+          21.48
         ],
         "answer": "going to three museums and taking a boat tour"
       },
       {
         "box": [
-          1293.25,
-          818.4,
-          222.45,
-          12.67
+          1289.59,
+          814.01,
+          229.69,
+          21.48
         ],
         "answer": "getting away from the humdrum of everyday life"
       },
       {
         "box": [
-          1539.38,
-          845.58,
-          279.88,
-          12.96
+          1535.58,
+          841.43,
+          316.86,
+          21.49
         ],
         "answer": "fresh eyes — openness, curiosity, renewed perception"
       },
       {
         "box": [
-          1293.25,
-          852.87,
-          210.32,
-          12.67
+          1289.59,
+          848.46,
+          217.09,
+          34.82
         ],
-        "answer": "wandering around a city with fresh eyes until"
+        "answer": "wandering around a city with fresh eyes until one’s feet are sore"
       },
       {
         "box": [
-          1293.25,
-          866.22,
-          86.55,
-          12.67
-        ],
-        "answer": "one’s feet are sore"
-      },
-      {
-        "box": [
-          1539.38,
-          873.01,
-          351.29,
-          12.96
+          1535.58,
+          868.84,
+          364.52,
+          21.49
         ],
         "answer": "sore feet — active engagement, bodily involvement, full participation"
       },
       {
         "box": [
-          1009.56,
-          904.4,
-          225.7,
-          12.67
+          1006.06,
+          899.96,
+          246.05,
+          21.48
         ],
         "answer": "Acknowledge One's Ignorance and Vulnerability"
       },
       {
         "box": [
-          547.07,
-          931.58,
-          179.95,
-          12.96
+          543.72,
+          927.38,
+          186.71,
+          21.48
         ],
         "answer": "What attitude should a tourist have?"
       },
       {
         "box": [
-          1009.56,
-          931.83,
-          232.82,
-          12.67
+          1006.06,
+          927.38,
+          256.19,
+          21.48
         ],
         "answer": "Be open to learning instead of hiding unfamiliarity."
       },
       {
         "box": [
-          1009.56,
-          959.26,
-          279.35,
-          12.67
+          1006.06,
+          954.79,
+          287.47,
+          21.49
         ],
         "answer": "Accept remedial cultural lessons as both fun and necessary."
       },
       {
         "box": [
-          1062.35,
-          986.69,
-          222.04,
-          12.67
+          1058.82,
+          982.2,
+          228.95,
+          21.49
         ],
         "answer": "Taking cooking classes with other naive tourists"
       },
       {
         "box": [
-          1062.35,
-          1014.12,
-          99.25,
-          12.67
+          1058.82,
+          1009.62,
+          106.7,
+          21.49
         ],
         "answer": "Joining market tours"
       },
       {
         "box": [
-          547.05,
-          1027.58,
-          197.02,
-          12.96
+          543.72,
+          1023.32,
+          203.76,
+          21.49
         ],
         "answer": "How does this attitude turn into action?"
       },
       {
         "box": [
-          779.74,
-          1027.58,
-          242.18,
-          12.96
+          776.38,
+          1023.32,
+          253.55,
+          21.49
         ],
         "answer": "The Practice: Learning Through Tourist Activities"
       },
       {
         "box": [
-          390.5,
-          1032.43,
-          114.85,
-          15.21
+          292.54,
+          1025.82,
+          222.28,
+          64.46
         ],
-        "answer": "Part 3 (paragraphs 7–9)"
+        "answer": "Part 3 (paragraphs 7–9) Travel like a tourist: Reclaiming the Tourist Identity"
       },
       {
         "box": [
-          1062.35,
-          1041.55,
-          306.22,
-          12.67
+          1058.82,
+          1037.03,
+          326.11,
+          21.49
         ],
         "answer": "Learning from experts who explain local ingredients and practices"
       },
       {
         "box": [
-          301.65,
-          1049.43,
-          203.7,
-          16.49
-        ],
-        "answer": "Travel like a tourist: Reclaiming"
-      },
-      {
-        "box": [
-          385.6,
-          1067.23,
-          119.75,
-          16.49
-        ],
-        "answer": "the Tourist Identity"
-      },
-      {
-        "box": [
-          1062.35,
-          1068.98,
-          300.32,
-          12.67
+          1058.82,
+          1064.45,
+          336.7,
+          21.48
         ],
         "answer": "Admitting that some cultural knowledge cannot be intuited alone"
       },
       {
         "box": [
-          1242.77,
-          1096.41,
-          87.5,
-          12.67
+          1238.5,
+          1091.86,
+          94.84,
+          21.48
         ],
         "answer": "Northern Thailand"
       },
       {
         "box": [
-          1365.94,
-          1096.41,
-          362.21,
-          12.67
+          1362.24,
+          1091.86,
+          367.91,
+          21.48
         ],
         "answer": "a woman closed her coﬀee shop and drove the author to a rice noodle factory"
       },
       {
         "box": [
-          1159.1,
-          1123.84,
-          46.76,
-          12.67
+          1155.52,
+          1119.28,
+          54.09,
+          21.49
         ],
         "answer": "Examples"
       },
       {
         "box": [
-          1348.89,
-          1123.84,
-          282.43,
-          12.67
+          1345.2,
+          1119.28,
+          384.41,
+          21.49
         ],
         "answer": "the author was invited into a couple’s home to learn kintsugi."
       },
       {
         "box": [
-          1246.8,
-          1124.16,
-          61.67,
-          11.83
+          1238.5,
+          1119.28,
+          77.8,
+          21.49
         ],
         "answer": "Kyoto, Japan"
       },
       {
         "box": [
-          1348.89,
-          1151.27,
-          359.14,
-          12.67
+          1345.2,
+          1146.69,
+          372.89,
+          21.49
         ],
         "answer": "friends whisked the author from an artisan bread bakery to a macaroon shop."
       },
       {
         "box": [
-          1245.75,
-          1151.56,
-          63.17,
-          11.83
+          1238.5,
+          1146.69,
+          77.8,
+          21.49
         ],
         "answer": "Paris, France"
       },
       {
         "box": [
-          553.47,
-          1172.06,
-          191.0,
-          11.83
+          543.72,
+          1167.25,
+          210.43,
+          21.48
         ],
         "answer": "What can vulnerability make possible?"
       },
       {
         "box": [
-          1150.13,
-          1178.7,
-          303.51,
-          12.67
+          1146.55,
+          1174.11,
+          314.68,
+          21.49
         ],
         "answer": "Traveling allows people to escape everyday social expectations."
       },
       {
         "box": [
-          1150.13,
-          1206.13,
-          262.05,
-          12.67
+          1146.55,
+          1201.52,
+          287.8,
+          21.49
         ],
         "answer": "Tourists do not need to worry too much about ﬁtting in."
       },
       {
         "box": [
-          1238.35,
-          1233.56,
-          151.71,
-          12.67
+          1234.72,
+          1228.93,
+          158.56,
+          21.49
         ],
         "answer": "be dusty and sweaty after hiking"
       },
       {
         "box": [
-          1150.13,
-          1260.99,
-          52.34,
-          12.67
+          1146.55,
+          1256.35,
+          59.27,
+          21.48
         ],
         "answer": "They can:"
       },
       {
         "box": [
-          1238.35,
-          1260.99,
-          164.02,
-          12.67
+          1234.72,
+          1256.35,
+          171.16,
+          21.48
         ],
         "answer": "wear a fanny pack or muddy shoes"
       },
       {
         "box": [
-          1238.35,
-          1288.42,
-          127.48,
-          12.67
+          1234.72,
+          1283.77,
+          134.85,
+          21.48
         ],
         "answer": "ask strangers for directions"
       },
       {
         "box": [
-          1170.09,
-          1319.56,
-          141.16,
-          12.67
+          1166.5,
+          1314.88,
+          148.19,
+          21.49
         ],
         "answer": "take a bus tour through town"
       },
       {
         "box": [
-          1170.09,
-          1346.99,
-          115.21,
-          12.67
+          1166.5,
+          1342.3,
+          122.25,
+          21.49
         ],
         "answer": "actually visit a museum"
       },
       {
         "box": [
-          1009.95,
-          1367.31,
-          123.83,
-          12.96
+          1006.46,
+          1362.86,
+          131.15,
+          21.49
         ],
         "answer": "Practice: Do, don’t defer."
       },
       {
         "box": [
-          1307.24,
-          1374.42,
-          95.59,
-          12.67
+          1303.57,
+          1369.71,
+          102.99,
+          21.48
         ],
         "answer": "the Statue of Liberty"
       },
       {
         "box": [
-          1307.24,
-          1401.85,
-          123.47,
-          12.67
+          1303.57,
+          1397.13,
+          130.4,
+          21.48
         ],
         "answer": "the Emily Dickinson house"
       },
       {
         "box": [
-          1170.09,
-          1415.57,
-          101.16,
-          12.67
+          1166.5,
+          1410.84,
+          108.18,
+          21.48
         ],
         "answer": "visit local landmarks"
       },
       {
         "box": [
-          356.39,
-          1426.83,
-          102.26,
-          15.21
+          292.54,
+          1420.19,
+          175.6,
+          64.46
         ],
-        "answer": "Part 4 (paragraph 10)"
+        "answer": "Part 4 (paragraph 10) Live like a tourist: A Life Philosophy"
       },
       {
         "box": [
-          1307.24,
-          1429.28,
-          59.63,
-          12.67
+          1303.57,
+          1424.54,
+          66.68,
+          21.49
         ],
         "answer": "the Cloisters"
       },
       {
         "box": [
-          301.6,
-          1444.03,
-          157.05,
-          16.49
-        ],
-        "answer": "Live like a tourist: A Life"
-      },
-      {
-        "box": [
-          544.74,
-          1446.56,
-          171.16,
-          11.83
+          497.04,
+          1441.68,
+          270.1,
+          21.49
         ],
         "answer": "The argument’s wider implications"
       },
       {
         "box": [
-          1307.24,
-          1456.71,
-          104.04,
-          12.67
+          1303.57,
+          1451.96,
+          111.14,
+          21.49
         ],
         "answer": "the Mt. Holyoke range"
       },
       {
         "box": [
-          383.37,
-          1461.82,
-          75.27,
-          16.49
-        ],
-        "answer": "Philosophy"
-      },
-      {
-        "box": [
-          1379.15,
-          1484.14,
-          421.74,
-          12.67
+          1375.45,
+          1479.37,
+          452.82,
+          21.49
         ],
         "answer": "People often ignore nearby places because they assume those places will always be there."
       },
       {
         "box": [
-          1211.61,
-          1497.96,
-          131.66,
-          11.83
+          1207.99,
+          1493.08,
+          138.55,
+          21.49
         ],
         "answer": "Familiarity breeds indifference."
       },
       {
         "box": [
-          1379.15,
-          1511.57,
-          238.64,
-          12.67
+          1375.45,
+          1506.79,
+          359.17,
+          21.49
         ],
         "answer": "Familiarity leads to postponement and indiﬀerence."
       },
       {
         "box": [
-          1057.05,
-          1525.36,
-          71.33,
-          11.83
+          1006.46,
+          1520.49,
+          172.64,
+          21.49
         ],
         "answer": "Why act now?"
       },
       {
         "box": [
-          1445.88,
-          1539.0,
-          238.12,
-          12.67
+          1442.13,
+          1534.2,
+          281.49,
+          21.49
         ],
         "answer": "Tourist energy pushes people to see and do things."
       },
       {
         "box": [
-          1239.09,
-          1552.76,
-          143.33,
-          11.83
+          1207.99,
+          1547.91,
+          205.24,
+          21.49
         ],
         "answer": "Seeing familiar places afresh"
       },
       {
         "box": [
-          1445.88,
-          1566.43,
-          316.52,
-          12.67
+          1442.13,
+          1561.62,
+          383.21,
+          21.48
         ],
         "answer": "It brings curiosity, urgency, and renewed perception to everyday life."
       }
@@ -7598,12 +6560,12 @@
     "gaps": [
       {
         "box": [
-          293.58,
-          95.47,
-          154.83,
-          20.4
+          266,
+          88,
+          210,
+          58
         ],
-        "answer": "Reading the river",
+        "answer": "Reading the river Paragraph 1",
         "cue": "What skill lets the pilot interpret marks on the surface that a passenger would pass over?"
       },
       {
@@ -7628,12 +6590,12 @@
       },
       {
         "box": [
-          270.83,
-          468.06,
-          200.33,
-          19.2
+          266,
+          460,
+          210,
+          58
         ],
-        "answer": "Two views of one sunset",
+        "answer": "Two views of one sunset Paragraphs 2–3",
         "cue": "What organizing contrast connects the two middle paragraphs?"
       },
       {
@@ -7668,12 +6630,12 @@
       },
       {
         "box": [
-          275.25,
-          833.47,
-          191.5,
-          20.4
+          266,
+          826,
+          210,
+          58
         ],
-        "answer": "The price of expertise",
+        "answer": "The price of expertise Paragraph 4",
         "cue": "What broader issue connects the pilot’s loss of wonder to the discussion of doctors?"
       },
       {
@@ -7697,7 +6659,7 @@
         "cue": "What balance does Twain leave the reader to weigh in his final question?"
       }
     ],
-    "lines": [
+    "details": [
       {
         "box": [
           764.0,
@@ -7715,15 +6677,6 @@
           18.24
         ],
         "answer": "A new story every day"
-      },
-      {
-        "box": [
-          317.33,
-          118.81,
-          107.33,
-          19.38
-        ],
-        "answer": "Paragraph 1"
       },
       {
         "box": [
@@ -7835,21 +6788,12 @@
       },
       {
         "box": [
-          56.75,
-          445.17,
-          125.5,
-          21.66
+          22,
+          438.5,
+          195,
+          81
         ],
-        "answer": "Two Ways of"
-      },
-      {
-        "box": [
-          48.92,
-          468.17,
-          141.17,
-          21.66
-        ],
-        "answer": "Seeing a River"
+        "answer": "Two Ways of Seeing a River Mark Twain"
       },
       {
         "box": [
@@ -7868,24 +6812,6 @@
           18.24
         ],
         "answer": "A dissolving bar and a changing channel"
-      },
-      {
-        "box": [
-          59.5,
-          491.17,
-          120.0,
-          21.66
-        ],
-        "answer": "Mark Twain"
-      },
-      {
-        "box": [
-          304.83,
-          491.38,
-          132.33,
-          18.24
-        ],
-        "answer": "Paragraphs 2–3"
       },
       {
         "box": [
@@ -7976,15 +6902,6 @@
           18.24
         ],
         "answer": "A possible sign of disease"
-      },
-      {
-        "box": [
-          316.0,
-          856.81,
-          110.0,
-          19.38
-        ],
-        "answer": "Paragraph 4"
       },
       {
         "box": [

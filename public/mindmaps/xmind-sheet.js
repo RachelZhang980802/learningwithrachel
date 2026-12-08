@@ -86,7 +86,7 @@ export function drawXmind({ root: rootTopic, pictures }) {
       depth === 0 ? child.style?.properties?.["line-color"] || color : color));
     const childrenHeight = children.reduce((sum, child) => sum + child.extent, 0)
       + Math.max(0, children.length - 1) * gapBetweenTopics(depth);
-    return { topic, depth, size, strong, lines, widths, width, height, pictureHeight, children, color, childrenHeight,
+    return { topic, depth, size, strong, lines, width, height, pictureHeight, children, color, childrenHeight,
       extent: Math.max(height, childrenHeight) };
   }
 
@@ -99,7 +99,7 @@ export function drawXmind({ root: rootTopic, pictures }) {
   const branches = svgElement("g", { fill: "none", "stroke-width": 1.7, "stroke-linecap": "round" }, svg);
   const topics = svgElement("g", {}, svg);
   function draw(node, top, parent) {
-    const { topic, depth, lines, widths, strong, size } = node;
+    const { topic, depth, lines, strong, size } = node;
     const x = origins[depth], cy = top + node.extent / 2, y = cy - node.height / 2;
     const props = topic.style?.properties || {};
     const group = svgElement("g", { "data-topic-id": topic.id }, topics);
@@ -121,8 +121,6 @@ export function drawXmind({ root: rootTopic, pictures }) {
         href: URL.createObjectURL(pictures.get(src)), role: "img", "aria-label": alt || topic.title }, group);
       svgElement("title", {}, embedded).textContent = alt || topic.title;
     }
-    const titleBoxes = [], answerNodes = [];
-    const cue = topic.notes?.plain?.content?.trim();
     lines.forEach((line, i) => {
       const isRange = /^Paragraphs? \d/.test(line);
       const cx = depth < 2 ? x + node.width / 2 : x + 9;
@@ -131,20 +129,11 @@ export function drawXmind({ root: rootTopic, pictures }) {
         "font-size": isRange ? size * .73 : size, "font-weight": strong && !isRange ? "bold" : "normal",
         fill: props["fo:color"] || "#332032" }, group);
       text.textContent = line;
-      const textSize = isRange ? size * .73 : size;
-      const textWidth = isRange ? widths[i] * .73 : widths[i];
-      const box = [depth < 2 ? cx - textWidth / 2 : cx, baseline - textSize * .87, textWidth, textSize * 1.14];
-      if (cue && !isRange) {
-        titleBoxes.push(box);
-        answerNodes.push(text);
-      } else details.push({ box, answer: line, answerNodes: [text] });
     });
-    if (cue) {
-      const left = Math.min(...titleBoxes.map(b=>b[0])) - 2, top = titleBoxes[0][1] - 1;
-      const right = Math.max(...titleBoxes.map(b=>b[0]+b[2])) + 2;
-      const bottom = titleBoxes.at(-1)[1] + titleBoxes.at(-1)[3] + 1;
-      gaps.push({ box: [left,top,right-left,bottom-top], cue, answer: topic.title.split("\n")[0], answerNodes });
-    }
+    const cue = topic.notes?.plain?.content?.trim();
+    const entry = { box: [x, y, node.width, node.height], answer: topic.title, answerNodes: [group] };
+    if (cue) gaps.push({ ...entry, cue });
+    else details.push(entry);
     let next = cy - node.childrenHeight / 2;
     for (const child of node.children) {
       draw(child, next, [x + node.width, cy]);
@@ -152,5 +141,5 @@ export function drawXmind({ root: rootTopic, pictures }) {
     }
   }
   draw(root, pad, null);
-  return { width, height, artwork: svg, gaps, lines: details, pages: [] };
+  return { width, height, artwork: svg, gaps, details, pages: [] };
 }

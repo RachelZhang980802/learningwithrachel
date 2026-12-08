@@ -19,5 +19,5 @@ export function ArticleMindmap({ articleId, title, onClose }: { articleId: strin
   }, [onClose]);
 
   return <iframe ref={frame} className="article-mindmap-frame" title={`Mindmap — ${title}`}
-    src={`/mindmaps/index.html?article=${encodeURIComponent(articleId)}&rev=original-canvas-2`} />;
+    src={`/mindmaps/index.html?article=${encodeURIComponent(articleId)}&rev=answer-boxes-1`} />;
 }

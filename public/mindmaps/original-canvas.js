@@ -59,28 +59,27 @@ function display(map) {
     });
     sheet.append(img);
   }
-  const correctedLabels = new Map();
-  for (const label of map.labels ?? []) {
+  function addLabel(label) {
     const correction = document.createElement("span");
     correction.className = "corrected-label";
     place(correction, label.box);
     Object.assign(correction.style, { background: label.paper, color: label.ink, font: label.font });
     if (label.align === "left") Object.assign(correction.style, { justifyItems: "start", textAlign: "left" });
     correction.textContent = label.text;
-    correctedLabels.set(label.box.join(","), correction);
     sheet.append(correction);
+    return correction;
   }
   const shown = new Set();
-  const entries = [...gaps, ...(map.lines ?? [])];
+  const entries = [...gaps, ...map.details];
   const progress = document.getElementById("progress");
-  const all = document.getElementById("all-lines");
+  const all = document.getElementById("all-answers");
   const updateProgress = () => {
     progress.textContent = `${shown.size} / ${entries.length}`;
     all.textContent = shown.size === entries.length ? "Hide all" : "Show all";
   };
   const controls = [];
   function describe(gap, number) {
-        const message = shown.has(number) ? gap.answer : gap.cue;
+    const message = shown.has(number) ? gap.answer : gap.cue;
     feedback.textContent = message ? (gap.cue ? `${number}. ${message}` : message) : "";
     feedback.hidden = !message;
   }
@@ -94,9 +93,8 @@ function display(map) {
     marker.textContent = gap.cue ? String(number) : "";
     button.append(marker);
     button.style.fontSize = Math.min(gap.box[3] * .75, gap.box[2] * .44, map.markerSize) + "px";
-    const revealLabel = gap.cue ? `Reveal blank ${number}. ${gap.cue}` : `Reveal line ${number - gaps.length}`;
-    const label = correctedLabels.get(gap.box.join(","));
-    const answerNodes = gap.answerNodes ?? (label ? [label] : []);
+    const revealLabel = gap.cue ? `Reveal blank ${number}. ${gap.cue}` : `Reveal answer box ${number - gaps.length}`;
+    const answerNodes = gap.answerNodes ?? (gap.labels ?? []).map(addLabel);
     function setRevealed(revealed) {
       button.setAttribute("aria-pressed", String(revealed));
       button.setAttribute("aria-label", revealed ? `Hide ${gap.answer}` : revealLabel);
