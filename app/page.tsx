@@ -420,7 +420,12 @@ const courseUrls = {
   culture: "/western-culture/index.html",
 } as const;
 
-function HomeLanding({ onNavigate }: { onNavigate: (section: Section) => void }) {
+type HomeCourse = keyof typeof courseUrls;
+
+function HomeLanding({ onNavigate, onOpenCourse }: {
+  onNavigate: (section: Section) => void;
+  onOpenCourse: (course: HomeCourse) => void;
+}) {
   return (
     <main className="learning-home">
       <PrimaryNavigation current="home" onNavigate={onNavigate} />
@@ -431,6 +436,13 @@ function HomeLanding({ onNavigate }: { onNavigate: (section: Section) => void })
             <a
               key={course.id}
               href={courseUrls[course.id]}
+              onClick={(event) => {
+                // Keep native new-tab/window behavior, but do not reload all
+                // course data for an ordinary click within the learning app.
+                if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                onOpenCourse(course.id);
+              }}
               className="learning-course-card"
               style={{ "--card-paper": course.paper, "--card-ink": course.ink, "--card-index": index } as CSSProperties}
               aria-label={`Open ${course.title.join(" ")}`}
@@ -493,38 +505,42 @@ export default function Home() {
   const touchStart = useRef<number | null>(null);
 
   useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    if (params.get("open") === "expository") {
-      setWritingTrack("expository");
-      setSection("writing");
-    }
-    if (params.get("open") === "library") {
-      setSection("reading");
-      setView("library");
-    }
-    if (params.get("open") === "writing-tasks") {
-      setSection("reading");
-      setView("index");
-    }
-    const requested = params.get("article");
-    const requestedIndex = articles.findIndex((article) => article.number === requested);
-    if (params.get("open") === "inquire") {
-      setSection("reading");
-      setView("guide");
-      return;
-    }
-    if (requestedIndex >= 0 && params.get("open") === "reading") {
-      setActive(requestedIndex);
-      setSection("reading");
-      setView("reading");
-      return;
-    }
-    const saved = Number(sessionStorage.getItem("close-reading-active"));
-    if (Number.isInteger(saved) && saved >= 0 && saved < articles.length) setActive(saved);
-  }, []);
+    const restoreLocation = () => {
+      const params = new URLSearchParams(window.location.search);
+      const open = params.get("open");
+      const requestedIndex = articles.findIndex((article) => article.number === params.get("article"));
+      setFirstIntroOpen(false);
+      if (open === "expository") {
+        setWritingTrack("expository");
+        setSection("writing");
+      } else if (["library", "writing-tasks", "inquire", "reading"].includes(open ?? "")) {
+        setSection("reading");
+        setView(open === "writing-tasks" ? "index" : open === "inquire" ? "guide" : open === "reading" && requestedIndex >= 0 ? "reading" : "library");
+        if (requestedIndex >= 0) setActive(requestedIndex);
+      } else if (isNarrativeCourseHash(window.location.hash)) {
+        setWritingTrack("narrative");
+        setSection("writing");
+      } else {
+        setSection(writingEntry ? "reading" : "home");
+        setView(writingEntry ? "index" : "library");
+      }
+    };
+    try {
+      const saved = Number(sessionStorage.getItem("close-reading-active"));
+      if (Number.isInteger(saved) && saved >= 0 && saved < articles.length) setActive(saved);
+    } catch { /* Course navigation also works when browser storage is unavailable. */ }
+    restoreLocation();
+    window.addEventListener("popstate", restoreLocation);
+    window.addEventListener("hashchange", restoreLocation);
+    return () => {
+      window.removeEventListener("popstate", restoreLocation);
+      window.removeEventListener("hashchange", restoreLocation);
+    };
+  }, [writingEntry]);
 
   useEffect(() => {
-    sessionStorage.setItem("close-reading-active", String(active));
+    try { sessionStorage.setItem("close-reading-active", String(active)); }
+    catch { /* Remembering a text is optional. */ }
   }, [active]);
 
   useEffect(() => {
@@ -537,49 +553,43 @@ export default function Home() {
     return () => window.removeEventListener("keydown", handleKey);
   }, [section, view]);
 
-  useEffect(() => {
-    const restoreSectionFromHistory = () => {
-      if (isNarrativeCourseHash(window.location.hash)) {
-        setWritingTrack("narrative");
-        setSection("writing");
-        return;
-      }
-      if (section === "writing" && writingTrack === "narrative") setSection("home");
-    };
-
-    restoreSectionFromHistory();
-    window.addEventListener("popstate", restoreSectionFromHistory);
-    window.addEventListener("hashchange", restoreSectionFromHistory);
-    return () => {
-      window.removeEventListener("popstate", restoreSectionFromHistory);
-      window.removeEventListener("hashchange", restoreSectionFromHistory);
-    };
-  }, [section, writingTrack]);
-
   const navigate = (destination: View) => {
     setView(destination);
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
-  const openCulture = () => {
-    window.location.assign("/western-culture/index.html");
+  const openCourse = (course: HomeCourse) => {
+    const url = courseUrls[course];
+    if (course === "culture" || window.location.pathname !== "/") {
+      window.location.assign(url);
+      return;
+    }
+    if (`${window.location.pathname}${window.location.search}${window.location.hash}` !== url) {
+      window.history.pushState(null, "", url);
+    }
+    setFirstIntroOpen(false);
+    if (course === "integrated") {
+      setSection("reading");
+      setView("library");
+    } else {
+      setWritingTrack(course);
+      setSection("writing");
+    }
+    window.scrollTo({ top: 0, behavior: "auto" });
   };
 
   const openSection = (destination: Section) => {
-    if (destination === "culture") {
-      openCulture();
+    if (destination !== "home") {
+      openCourse(destination === "reading" ? "integrated" : destination === "culture" ? "culture" : writingTrack);
       return;
     }
-    if (destination === "writing" && writingTrack === "narrative" && !isNarrativeCourseHash(window.location.hash)) {
-      const base = `${window.location.pathname}${window.location.search}`;
-      window.history.pushState({ learningSection: "writing", writingTrack: "narrative" }, "", `${base}#cover`);
+    if (window.location.pathname !== "/") {
+      window.location.assign("/");
+      return;
     }
-    if (destination === "reading") {
-      setView("library");
-      setFirstIntroOpen(false);
-    }
-    setSection(destination);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (window.location.search || window.location.hash) window.history.pushState(null, "", "/");
+    setSection("home");
+    window.scrollTo({ top: 0, behavior: "auto" });
   };
 
   const openReading = (index: number) => {
@@ -595,7 +605,7 @@ export default function Home() {
   };
 
   if (section === "home") {
-    return <HomeLanding onNavigate={openSection} />;
+    return <HomeLanding onNavigate={openSection} onOpenCourse={openCourse} />;
   }
 
   if (section === "writing" && writingTrack === "narrative") {
