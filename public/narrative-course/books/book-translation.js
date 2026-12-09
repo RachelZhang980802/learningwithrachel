@@ -114,6 +114,11 @@ export function createBookTranslation(scope) {
     get currentId() { return selected?.id ?? null; },
     close,
     toggle,
+    update(sentenceId, translation) {
+      if (selected?.id !== sentenceId) return;
+      chinese.textContent = translation;
+      position();
+    },
     destroy() {
       close();
       doc.removeEventListener('pointerdown', outside, true);

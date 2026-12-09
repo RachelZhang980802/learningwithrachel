@@ -6,8 +6,10 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const base = path.join(root, 'public/narrative-course/books');
 const id = process.argv[2];
 const local = process.argv.includes('--local-source');
-const allowed = new Map([['good-writing', null], ['college-writing', 817], ['descriptosaurus', 526]]);
-if (!allowed.has(id)) throw new Error('Select one of the three supplied books.');
+const allowed = new Map([['good-writing', null], ['college-writing', 817], ['descriptosaurus', 526],
+  ['descriptosaurus-grammar', 447], ['plot-twists', 56], ['great-american-short-stories', 193],
+  ['dialogue-thesaurus', 175], ['strong-verb-thesaurus', 76], ['writing-great-fiction', 186], ['just-enough-grammar', 146]]);
+if (!allowed.has(id)) throw new Error('Select an imported library book.');
 const directory = path.join(base, 'library', id);
 const filePath = local ? path.join(root, '.local-preview/writing-library', id + '-source.json') : path.join(directory, 'book.json');
 const book = JSON.parse(fs.readFileSync(filePath, 'utf8'));
@@ -15,7 +17,7 @@ for (const [key, sentence] of Object.entries(book.sentences)) {
   if (!sentence.en?.trim() || (!local && !sentence.zh?.trim())) throw new Error('Incomplete sentence: ' + key);
 }
 if (allowed.get(id) && book.pages.length !== allowed.get(id)) throw new Error('Incomplete page set.');
-if (!allowed.get(id) && book.chapters.length !== 50) throw new Error('Incomplete EPUB spine.');
+if (book.format === 'epub' && book.chapters.length !== 50) throw new Error('Incomplete EPUB spine.');
 const cover = path.join(directory, book.cover);
 if (!fs.statSync(cover).size) throw new Error('Missing cover.');
 const escape = text => String(text).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
@@ -35,8 +37,8 @@ if (!source.includes('href="' + link + '"')) {
   source = source.replace(pattern, (_, start, end) => start + '\n' + card + end);
 }
 const count = [...source.matchAll(/class="book-card"/g)].length;
-const word = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five'][count];
-source = source.replace(/(?:Two|Three|Four|Five) books for finding ideas/, word + ' books for finding ideas');
-source = source.replace(/Explore (?:two|three|four|five) books/, 'Explore ' + word.toLowerCase() + ' books');
+const word = ['Zero', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven', 'Twelve'][count] || String(count);
+source = source.replace(/\w+ books for finding ideas/, word + ' books for finding ideas');
+source = source.replace(/Explore \w+ books/, 'Explore ' + word.toLowerCase() + ' books');
 fs.writeFileSync(file, source);
 console.log(JSON.stringify({registered: id, booksOnShelf: count, sentenceUnits: Object.keys(book.sentences).length}));

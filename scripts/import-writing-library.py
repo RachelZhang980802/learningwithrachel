@@ -22,6 +22,13 @@ from PIL import Image
 
 SEGMENTER = pysbd.Segmenter(language="en", clean=False, char_span=True)
 META = {
+    'descriptosaurus-grammar': {'title': 'Descriptosaurus Grammar Companion Ages 9 to 12', 'author': 'Alison Wilcox', 'subtitle': 'A Language Toolkit and Support for Creative Writing', 'format': 'pdf'},
+    'plot-twists': {'title': '100 Plot Twists', 'author': 'Margot Winter', 'subtitle': 'Narrative Shocks for Page-Turning Novels', 'format': 'pdf'},
+    'great-american-short-stories': {'title': 'Great American Short Stories', 'author': 'Jennifer Cognard-Black', 'subtitle': 'A Guide for Writers and Readers', 'format': 'pdf'},
+    'dialogue-thesaurus': {'title': 'The Dialogue Thesaurus', 'author': 'Dahlia Evans', 'subtitle': 'A Fiction Writer’s Sourcebook of Dialogue Tags and Phrases', 'format': 'pdf'},
+    'strong-verb-thesaurus': {'title': 'The Strong Verb Thesaurus', 'author': 'Zoe Blessing', 'subtitle': 'Banish Weak Verbs to Boost Your Writing Skills', 'format': 'pdf'},
+    'writing-great-fiction': {'title': 'Writing Great Fiction', 'author': 'James Hynes', 'subtitle': 'Storytelling Tips and Techniques', 'format': 'pdf'},
+    'just-enough-grammar': {'title': 'Just Enough English Grammar Illustrated', 'author': 'Gabriele Stobbe', 'subtitle': '', 'format': 'pdf'},
     "good-writing": {"title": "Good Writing", "subtitle": "36 Ways to Improve Your Sentences", "author": "Neal Allen & Anne Lamott", "format": "epub"},
     "college-writing": {"title": "College Writing Skills with Readings", "subtitle": "Eleventh Edition", "author": "Zoé L. Albright & John Langan", "format": "pdf"},
     "descriptosaurus": {"title": "Descriptosaurus", "subtitle": "Supporting Creative Writing for Ages 8–14 · Third Edition", "author": "Alison Wilcox", "format": "pdf"},
@@ -85,6 +92,8 @@ class Importer:
         return key
 
     def spans(self, text):
+        if self.id == "dialogue-thesaurus" and text.count(";") >= 3:
+            return [(m.start(), m.end(), m.group().strip()) for m in re.finditer(r"[^;]+", text) if m.group().strip()]
         spans = SEGMENTER.segment(text)
         return [(s.start, s.end, s.sent) for s in spans] or [(0, len(text), text)]
 
@@ -142,11 +151,32 @@ class Importer:
         units = []
         for block in blocks.values():
             groups = self.reference_groups(block) if row_mode else [(block, "prose")]
+            if self.id == "strong-verb-thesaurus":
+                rows = collections.OrderedDict()
+                for word in block:
+                    rows.setdefault(word[6], []).append(word)
+                if all(len(row) <= 5 and not re.search(r"[.!?]", " ".join(w[4] for w in row)) for row in rows.values()):
+                    groups = [(row, "words") for row in rows.values()]
+            if self.id == "dialogue-thesaurus":
+                rows = collections.OrderedDict()
+                for word in block:
+                    rows.setdefault(word[6], []).append(word)
+                separated, current, last = [], [], None
+                for row in rows.values():
+                    top, bottom = min(w[1] for w in row), max(w[3] for w in row)
+                    if last and top - last[1] > .5 * (last[1] - last[0]):
+                        separated.append((current, "phrase"))
+                        current = []
+                    current.extend(row)
+                    last = (top, bottom)
+                if current:
+                    separated.append((current, "prose"))
+                groups = separated
             for group, kind in groups:
                 chars = []
                 positions = []
                 for i, w in enumerate(group):
-                    token = normalize(w[4])
+                    token = normalize(w[4].replace("\u00ad", "-"))
                     if chars:
                         previous = group[i - 1]
                         wrapped = previous[6] != w[6]
@@ -389,6 +419,54 @@ class Importer:
                 print(f"{self.id}: chapter {number+1}/{len(spine)} · {len(self.data['sentences'])} units", flush=True)
         self.report["chapters"] = len(self.data["chapters"])
 
+    def join_drop_caps(self, units):
+        result = []
+        for unit in units:
+            if result:
+                previous = result[-1]
+                a = self.data["sentences"][previous["id"]]["en"]
+                b = self.data["sentences"][unit["id"]]["en"]
+                if re.fullmatch(r"[A-Z]", a) and re.match(r"[a-z]", b) and abs(previous["boxes"][0][1] - unit["boxes"][0][1]) < .06:
+                    self.data["sentences"][unit["id"]]["en"] = a + b
+                    unit["boxes"] = previous["boxes"] + unit["boxes"]
+                    del self.data["sentences"][previous["id"]]
+                    result.pop()
+            result.append(unit)
+        return result
+
+    def recover_encoded_words(self, page):
+        # This supplied guide uses glyph IDs in place of Unicode for its CID
+        # Times font. Text traces distinguish those glyphs from normal text.
+        symbols = {111: "ç", 115: "é", 122: "•", 178: "—", 179: "“", 180: "”", 182: "’", 191: "fi", 192: "fl", 374: "■"}
+        restored = {}
+        for span in page.get_texttrace():
+            for code, glyph, origin, _ in span["chars"]:
+                if code == 65533:
+                    text = chr(glyph + 29) if 3 <= glyph <= 97 else symbols.get(glyph)
+                    if text is None:
+                        raise ValueError(f"Unknown source glyph {glyph} on page {page.number + 1}")
+                    restored[tuple(round(v, 3) for v in origin)] = text
+        words = []
+        for bi, block in enumerate(page.get_text("rawdict")["blocks"]):
+            for li, line in enumerate(block.get("lines", [])):
+                if abs(line["dir"][0]) < .9:
+                    continue  # Rotated running headers are not book sentences.
+                token, bounds, wi = "", None, 0
+                for span in line["spans"]:
+                    for char in span["chars"]:
+                        text = restored.get(tuple(round(v, 3) for v in char["origin"]), char["c"])
+                        if text.isspace():
+                            if token:
+                                words.append((*bounds, token, bi, li, wi)); wi += 1
+                                token, bounds = "", None
+                        else:
+                            rect = pdf.Rect(char["bbox"])
+                            bounds = rect if bounds is None else bounds | rect
+                            token += text
+                if token:
+                    words.append((*bounds, token, bi, li, wi))
+        return words
+
     def import_pdf(self):
         doc = pdf.open(self.source)
         self.data["pages"] = []
@@ -400,9 +478,19 @@ class Importer:
             number = index + 1
             width, height = page.rect.width, page.rect.height
             words = page.get_text("words")
+            recovered_encoding = self.id == "writing-great-fiction" and "\x03" in page.get_text()
+            if recovered_encoding:
+                words = self.recover_encoded_words(page)
+                self.report.setdefault("recoveredFontPages", []).append(number)
             native_blocks = {w[5] for w in words}
             is_reference_cover = self.id == "descriptosaurus" and number <= 2
-            if not is_reference_cover and page.get_images() and (index > 0 or sum(len(w[4]) for w in words) < 16):
+            corrupt_encoding = ("\x03" in page.get_text() and not recovered_encoding) or (not words and bool(page.get_images()))
+            if corrupt_encoding:
+                text_page = page.get_textpage_ocr(language="eng", dpi=180, full=True, tessdata=str(self.tessdata))
+                words = page.get_text("words", textpage=text_page)
+                native_blocks = set()
+                self.report["ocrPages"].append(number)
+            if not corrupt_encoding and not is_reference_cover and page.get_images() and (index > 0 or sum(len(w[4]) for w in words) < 16):
                 native_words = list(words)
                 text_page = page.get_textpage_ocr(language="eng", dpi=150, full=False, tessdata=str(self.tessdata))
                 combined = page.get_text("words", textpage=text_page)
@@ -418,7 +506,7 @@ class Importer:
                         overlap = rect & pdf.Rect(original[:4])
                         if overlap.is_empty:
                             continue
-                        fraction = overlap.get_area() / max(.01, rect.get_area())
+                        fraction = (overlap.width * overlap.height) / max(.01, rect.width * rect.height)
                         covered += fraction
                         if fraction > .3 and normalize(candidate[4]).casefold() == normalize(original[4]).casefold():
                             duplicate = True
@@ -436,13 +524,15 @@ class Importer:
             units = self.descriptosaurus_cover(page, number) if is_reference_cover else self.lines_to_units(
                 words, width, height, number, self.id == "descriptosaurus", native_blocks
             )
+            if self.id == "writing-great-fiction":
+                units = self.join_drop_caps(units)
             if self.id == "descriptosaurus" and not is_reference_cover:
                 units = self.join_reference_continuations(units)
             # Join a sentence that genuinely continues across a page boundary.
             candidates = [u for u in units if not is_reference_cover and not u.get("reference") and u["boxes"][0][1] > .065 and u["boxes"][0][1] < .92 and len(self.data["sentences"][u["id"]]["en"]) > 35]
             candidates = [u for u in candidates if not u.get("ocr")] or candidates
             candidates.sort(key=lambda u: (min(box[1] for box in u["boxes"]), min(box[0] for box in u["boxes"])))
-            if previous_candidates and candidates:
+            if previous_candidates and candidates and self.id not in ("dialogue-thesaurus", "strong-verb-thesaurus"):
                 before = max(previous_candidates, key=lambda u: max(box[1] + box[3] for box in u["boxes"]))
                 after = candidates[0]
                 a = self.data["sentences"][before["id"]]["en"]

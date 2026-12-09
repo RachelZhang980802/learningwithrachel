@@ -4,6 +4,7 @@ import { createReadStream } from 'node:fs';
 import { stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { startBookTranslations } from './preview-book-translations.mjs';
 
 const projectDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const host = '127.0.0.1';
@@ -12,6 +13,7 @@ let backendPort = Number(process.env.RACHEL_BACKEND_PORT ?? 0);
 const roots = [path.join(projectDir, 'public'), path.join(projectDir, '.output/public')];
 const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.gif': 'image/gif', '.ico': 'image/x-icon', '.mp3': 'audio/mpeg', '.mp4': 'video/mp4', '.wav': 'audio/wav', '.ogg': 'audio/ogg', '.pdf': 'application/pdf', '.woff': 'font/woff', '.woff2': 'font/woff2', '.ttf': 'font/ttf', '.otf': 'font/otf', '.txt': 'text/plain; charset=utf-8' };
 let backend;
+let translationWorker;
 
 async function backendReady() {
   try {
@@ -50,6 +52,7 @@ async function start() {
     }
   }
 
+  translationWorker = await startBookTranslations(projectDir, port);
   const server = createServer(async (req, res) => {
     try {
       const url = new URL(req.url ?? '/', `http://${host}:${port}`);
@@ -94,8 +97,8 @@ async function start() {
       res.end(error instanceof Error ? error.message : 'Preview error');
     }
   });
-  server.on('error', error => { console.error(error.message); backend?.kill(); process.exitCode = 1; });
+  server.on('error', error => { console.error(error.message); backend?.kill(); translationWorker?.kill(); process.exitCode = 1; });
   server.listen(port, host, () => console.log(`最新本地网页：http://${host}:${port}/#text`));
-  for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => { backend?.kill(); server.close(() => process.exit()); });
+  for (const signal of ['SIGINT', 'SIGTERM']) process.on(signal, () => { backend?.kill(); translationWorker?.kill(); server.close(() => process.exit()); });
 }
-start().catch(error => { console.error(error.message); backend?.kill(); process.exitCode = 1; });
+start().catch(error => { console.error(error.message); backend?.kill(); translationWorker?.kill(); process.exitCode = 1; });

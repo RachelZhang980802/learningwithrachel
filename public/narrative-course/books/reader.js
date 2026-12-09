@@ -1,6 +1,6 @@
-import { createBookTranslation } from './book-translation.js?v=20261111-bookmark';
+import { createBookTranslation } from './book-translation.js?v=20261209-library';
 
-const allowedBooks = new Set(['good-writing', 'college-writing', 'descriptosaurus']);
+const allowedBooks = new Set(['good-writing', 'college-writing', 'descriptosaurus', 'descriptosaurus-grammar', 'plot-twists', 'great-american-short-stories', 'dialogue-thesaurus', 'strong-verb-thesaurus', 'writing-great-fiction', 'just-enough-grammar']);
 const id = new URLSearchParams(location.search).get('book') || 'good-writing';
 const $ = selector => document.querySelector(selector);
 const reader = $('#reader');
@@ -15,6 +15,9 @@ const contents = $('#book-contents');
 const scrim = $('#contents-backdrop');
 const zooms = [.85, 1, 1.15, 1.35, 1.6, 2];
 controls.querySelectorAll('button').forEach(button => { button.disabled = true; });
+const localPreview = ['127.0.0.1', 'localhost'].includes(location.hostname) && ['5173', '5175'].includes(location.port);
+const translationService = 'http://127.0.0.1:5174/';
+const pendingTranslations = new Map();
 let book;
 let currentPage = 1;
 let totalPages = 1;
@@ -69,20 +72,60 @@ function showControls() {
 
 async function readBook() {
   const response = await fetch('library/' + id + '/book.json', {credentials: 'same-origin'});
-  if (!response.ok || !response.headers.get('content-type')?.includes('application/json')) {
+  let data;
+  let local = false;
+  if (response.ok && response.headers.get('content-type')?.includes('application/json')) {
+    data = await response.json();
+  } else if (localPreview) {
+    const preview = await fetch(translationService + id + '/book.json');
+    if (!preview.ok) throw new Error('这本书暂时无法打开，请刷新后再试。');
+    data = await preview.json();
+    local = true;
+  } else {
     throw new Error('这本书暂时无法打开，请刷新后再试。');
   }
-  const data = await response.json();
   const units = Object.values(data.sentences || {});
-  if (data.id !== id || !units.length || units.some(unit => !unit.en?.trim() || !unit.zh?.trim())) {
+  if (data.id !== id || !units.length || units.some(unit => !unit.en?.trim() || (!local && !unit.zh?.trim()))) {
     throw new Error('这本书的中文释义还未准备完整。');
   }
   return data;
 }
 
-function showTranslation(sentenceId, button, event) {
+async function requestTranslation(sentenceId) {
+  try {
+    const response = await fetch(translationService + id + '/sentence/' + encodeURIComponent(sentenceId), {signal: AbortSignal.timeout(80000)});
+    if (!response.ok) throw new Error('Translation unavailable');
+    const result = await response.json();
+    if (!result.zh?.trim()) throw new Error('Empty translation');
+    return result.zh;
+  } catch (error) {
+    // The local worker exits once all books have complete static translations.
+    const response = await fetch('library/' + id + '/book.json', {cache: 'no-store'});
+    if (response.ok && response.headers.get('content-type')?.includes('application/json')) {
+      const ready = await response.json();
+      if (ready.sentences?.[sentenceId]?.zh) {
+        Object.assign(book.sentences, ready.sentences);
+        return ready.sentences[sentenceId].zh;
+      }
+    }
+    throw error;
+  }
+}
+
+async function showTranslation(sentenceId, button, event) {
   const sentence = book?.sentences[sentenceId];
-  if (sentence) bookmark.toggle({...sentence, id: sentenceId}, button, event);
+  if (!sentence) return;
+  bookmark.toggle({...sentence, zh: sentence.zh || '正在翻译这句话，请稍候…', id: sentenceId}, button, event);
+  if (sentence.zh || !localPreview || bookmark.currentId !== sentenceId) return;
+  if (!pendingTranslations.has(sentenceId)) {
+    pendingTranslations.set(sentenceId, requestTranslation(sentenceId).finally(() => pendingTranslations.delete(sentenceId)));
+  }
+  try {
+    sentence.zh = await pendingTranslations.get(sentenceId);
+    bookmark.update(sentenceId, sentence.zh);
+  } catch {
+    bookmark.update(sentenceId, '翻译暂时未完成。请关闭后重新点击这句话重试。');
+  }
 }
 
 function createZones(units) {

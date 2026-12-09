@@ -18,8 +18,8 @@ from threading import Lock, Thread
 import time
 from urllib.parse import urlsplit
 
-BOOKS = ("good-writing", "college-writing", "descriptosaurus")
-ORIGINS = ("http://127.0.0.1:5173", "http://localhost:5173")
+BOOKS = ('good-writing', 'college-writing', 'descriptosaurus', 'descriptosaurus-grammar', 'plot-twists', 'great-american-short-stories', 'dialogue-thesaurus', 'strong-verb-thesaurus', 'writing-great-fiction', 'just-enough-grammar')
+ORIGINS = tuple(f"http://{host}:{port}" for host in ("127.0.0.1", "localhost") for port in (5173, 5175))
 
 
 def cache_key(sentence):
@@ -192,12 +192,12 @@ class Model:
         prompts = []
         limits = []
         for _, text, attempt in jobs:
-            prefix = "将以下文本翻译为简体中文，注意只需要输出翻译后的结果，不要额外解释："
+            prefix = "将下面的英文准确、自然地翻译成简体中文。用符合中文习惯的表达，保留原意与语气，只输出译文："
             if attempt:
                 prefix = "把以下英文完整翻译成简体中文。保留数字、编号、专有名词及原有符号。仅输出译文："
             context, _, english = text.rpartition("\t")
             if context:
-                prefix = "这是描写词汇书里的一个词条。语境和词性：" + context + "。只翻译后面的英文词条，不要翻译语境，不加解释："
+                prefix = "这是英语写作参考书中的一个词条。请译成自然、准确的简体中文，按给定语境选择词义。语境和词性：" + context + "。只翻译后面的英文词条，不要翻译语境，不加解释："
             prompt = self.tokenizer.apply_chat_template([{"role": "user", "content": prefix + "\n\n" + english}],
                                                         tokenize=True, add_generation_prompt=True)
             prompts.append(prompt)
@@ -225,6 +225,7 @@ def translate(library, args):
             time.sleep(.5)
             source = library.load(book)
         library.refresh_overrides()
+        library.cache.update(dict(library.db.execute(f"SELECT source, chinese FROM {library.table}")))
         unique = list(dict.fromkeys(cache_key(s) for s in source["sentences"].values()))
         remaining = {text for text in unique if not library.known(book, text)}
         pending = deque(text for text in unique if text in remaining)
