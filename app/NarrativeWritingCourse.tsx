@@ -1041,7 +1041,16 @@ export function NarrativeWritingCourse({ onHome }: { onHome: () => void }) {
       data-editable-skip
     >
       <NarrativeMarkup />
-      {activeUnit && <UnitDeckViewer key={activeUnit} unit={activeUnit} onNavigate={navigateFromDeck} />}
+      {route.view === "unit-five" ? (
+        <section className="unit-five-theme" aria-label="Unit 5 interactive lesson">
+          <a href="#units" onClick={event => { event.preventDefault(); navigateFromDeck("#units"); }}>← Units</a>
+          <iframe
+            src="/narrative-course/unit-five-theme/index.html"
+            title="Themes in Narrative"
+            allowFullScreen
+          />
+        </section>
+      ) : activeUnit && <UnitDeckViewer key={activeUnit} unit={activeUnit} onNavigate={navigateFromDeck} />}
       {characterSlot ? createPortal(<CharacterReference />, characterSlot) : null}
       {settingSlot ? createPortal(<SettingReference />, settingSlot) : null}
       {storybookSlot ? createPortal(<StoryBook />, storybookSlot) : null}
