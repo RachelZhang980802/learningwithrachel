@@ -45,6 +45,8 @@ await cp(publicRoot,resolve(bundle,'public'),{recursive:true,filter:async p=>{
   if(rel.startsWith('mindmaps/'))return true;
   // The new More page background ships with its CSS, outside the legacy R2 snapshot.
   if(rel==='inquire-assets/more-floral-background.png')return true;
+  // The Narrative Writing bookshelf uses this texture across the entire page.
+  if(rel==='quiz-paper-fiber.png')return true;
   // Keep assets already served by the active release. A legacy redirect must
   // not remove files that a previous incremental release restored locally.
   if(baseline?.files[`public/${rel}`])return true;
