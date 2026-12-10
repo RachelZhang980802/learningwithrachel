@@ -324,6 +324,7 @@ function Arrow({ direction }: { direction: "left" | "right" }) {
 }
 
 function Header({ view, onNavigate, onHome }: { view: View; onNavigate: (view: View) => void; onHome?: () => void }) {
+  const intro = useRef<HTMLDialogElement>(null);
   const Brand = view === "index" ? "a" : "button";
   const writingNav = [
     ["Home", "/"], ["Library", "/?open=library"], ["Inquire Lab", "/?open=inquire"],
@@ -342,6 +343,7 @@ function Header({ view, onNavigate, onHome }: { view: View; onNavigate: (view: V
           <a key={href} href={href} className={label === "Writing" ? "is-current" : undefined}>{label}</a>
         )) : <>
         <button onClick={onHome ?? (() => onNavigate("library"))}>Home</button>
+        <button type="button" onClick={() => intro.current?.showModal()}>Course Introduction</button>
         {(["library", "guide", "index", "about"] as View[]).map((item) => (
           <button key={item} className={view === item ? "is-current" : ""} onClick={() => item === "about" ? window.location.assign("/examination") : onNavigate(item)}>
             {item === "about" ? "Examination" : item === "guide" ? "Inquire Lab" : item === "index" ? "Writing" : item[0].toUpperCase() + item.slice(1)}
@@ -349,6 +351,13 @@ function Header({ view, onNavigate, onHome }: { view: View; onNavigate: (view: V
         ))}
         </>}
       </nav>
+      {view !== "index" && (
+        <dialog ref={intro} className="course-introduction" aria-labelledby="integrated-course-introduction">
+          <h2 id="integrated-course-introduction">Course Introduction</h2>
+          <p>Integrated English develops close reading, critical inquiry, and writing. Begin with ten readings in the Library, build on them in Inquire Lab, then apply what you learn in Writing and review it in Examination.</p>
+          <form method="dialog"><button type="submit">Close</button></form>
+        </dialog>
+      )}
     </header>
   );
 }

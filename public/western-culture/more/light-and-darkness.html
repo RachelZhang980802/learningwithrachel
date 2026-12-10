@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>光明与黑暗 · 双页阅读</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="light-and-darkness.css">
+  <script src="light-and-darkness.js" type="module"></script>
+</head>
+<body>
+  <div class="reader-tools" aria-label="阅读工具">
+    <a class="tool" href="landing.html#books">Back</a>
+    <div class="palette">
+      <button class="tool" id="highlight" type="button" aria-expanded="false" aria-controls="highlight-colors">Highlight</button>
+      <div id="highlight-colors" class="palette-panel" aria-label="莫兰迪高亮颜色">
+        <button type="button" data-color="rose" aria-label="雾玫瑰" title="雾玫瑰 · 自动标记人名"></button>
+        <button type="button" data-color="sage" aria-label="鼠尾草绿" title="鼠尾草绿"></button>
+        <button type="button" data-color="blue" aria-label="灰蓝" title="灰蓝 · 自动标记地名"></button>
+        <button type="button" data-color="sand" aria-label="沙米色" title="沙米色 · 自动标记时间"></button>
+        <button type="button" data-color="lilac" aria-label="雾紫" title="雾紫"></button>
+        <button id="undo-highlight" type="button" disabled>Undo</button>
+        <div class="entity-key" aria-label="正文自动标记颜色">
+          <span data-color="rose">人名</span>
+          <span data-color="blue">地名</span>
+          <span data-color="sand">时间</span>
+        </div>
+      </div>
+    </div>
+    <button class="tool" id="search" type="button" popovertarget="search-panel" aria-haspopup="dialog">Search</button>
+    <button class="tool" id="pages" type="button" popovertarget="pages-panel" aria-expanded="false" aria-controls="pages-panel">Page</button>
+    <a class="tool" href="#/page/13">Content</a>
+  </div>
+  <div id="pages-panel" popover="auto" aria-label="跳转到原书页码">
+    <form id="page-jump">
+      <label for="printed-page" class="sr-only">原书页码</label>
+      <input id="printed-page" type="number" min="1" max="341" inputmode="numeric" placeholder="1–341" required autofocus>
+      <button aria-label="跳转">↵</button>
+    </form>
+  </div>
+  <div id="search-panel" popover="auto" role="dialog" aria-labelledby="search-title">
+    <div class="search-header"><h2 id="search-title">全书检索</h2><button type="button" popovertarget="search-panel" popovertargetaction="hide" aria-label="关闭检索">×</button></div>
+    <form id="search-form" role="search">
+      <label for="search-query" class="sr-only">输入书中关键词</label>
+      <input id="search-query" type="search" placeholder="输入关键词" autocomplete="off" required autofocus>
+      <button>检索</button>
+    </form>
+    <p id="search-status" role="status"></p>
+    <ol id="search-results"></ol>
+  </div>
+  <p id="reader-status" class="sr-only" role="status"></p>
+  <aside id="sentence-translation" aria-label="句子翻译" hidden>
+    <button type="button" id="close-translation" aria-label="关闭翻译">×</button>
+    <p id="translation-source" lang="en"></p>
+    <p id="translation-result" lang="zh-CN" aria-live="polite"></p>
+  </aside>
+  <main id="reader" aria-label="原书双页">
+    <p id="page-range" class="sr-only" aria-live="polite"></p>
+    <button class="turn-page" type="button" id="previous-page" aria-label="上一页">‹</button>
+    <div id="spread"></div>
+    <button class="turn-page" type="button" id="next-page" aria-label="下一页">›</button>
+  </main>
+  <template id="leaf-template">
+    <section class="leaf">
+      <div class="scan">
+        <img alt="">
+        <div class="entity-highlights" aria-hidden="true"></div>
+        <div class="highlights" aria-hidden="true"></div>
+        <div class="page-text" aria-label="可复制的原页文字" aria-busy="true"></div>
+      </div>
+    </section>
+  </template>
+<script src="/western-culture/shared-footer.js?v=campus-2" defer></script>
+</body>
+</html>

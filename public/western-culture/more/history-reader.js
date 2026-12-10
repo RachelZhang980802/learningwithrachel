@@ -1,13 +1,22 @@
-import { getCachedChineseTranslation, requestChineseTranslation } from './translation-helper.js';
+import {requestChineseTranslation} from './translation-helper.js';
 
-const bookId = new URLSearchParams(location.search).get('book') === 'mcdougal' ? 'mcdougal' : 'holt';
-const app = document.querySelector('#app');
-const sourceDialog = document.querySelector('#source-dialog');
-const sourceImage = document.querySelector('#source-image');
+const narrative = document.documentElement.dataset.readerCollection === 'narrative'
+  ? await import('/narrative-course/books/narrative-reader-adapter.js?v=3')
+  : null;
+const query = new URLSearchParams(location.search);
+const available = narrative?.books || ['holt', 'mcdougal', 'mythology'];
+const book = available.includes(query.get('book')) ? query.get('book') : (narrative?.fallbackBook || 'holt');
+const dataDirectory = narrative?.dataDirectory || 'data';
+const get = id => document.getElementById(id);
+const spread = get('spread');
+const reader = get('reader');
+const palette = document.querySelector('.palette');
+const colors = new Set(['rose', 'sage', 'blue', 'sand', 'lilac']);
+const storageKey = (narrative ? 'narrative-original-reader:' : 'western-original-reader:') + book;
 const chunks = new Map();
-const hitboxChunks = new Map();
-const visibleHitboxes = new Map();
-const verifiedSourceSentences = bookId === 'holt' ? {
+const hitboxes = new Map();
+const visible = new Map();
+const verifiedSourceSentences = book === 'holt' ? {
   58: [
     {text:'History is the study of the past, and people who study history are called historians.',rects:[[54.5,9.9,37,3.7]]},
     {text:'Historians try to learn what life was like for people long ago in places around the world.',rects:[[54.5,13.7,37,3.8]]},
@@ -20,258 +29,538 @@ const verifiedSourceSentences = bookId === 'holt' ? {
     {text:'What do these paintings say about the life of early people?',rects:[[54.5,43.5,37,2.9]]}
   ]
 } : {};
+const segmenter = new Intl.Segmenter('en', {granularity: 'sentence'});
 let manifest;
-let renderId = 0;
-let menuOpen = false;
-let activeTranslationRequest = 0;
+let order;
+let pagePosition;
+let marks = [];
+let current = 0;
+let renderVersion = 0;
+let searchVersion = 0;
+let translationVersion = 0;
+let savedSelection;
+let activeMatch;
+let editingNote;
+let noteDraft;
+let pointerStart;
+let statusTimer;
 
-const modalStage = document.createElement('div');
-modalStage.className = 'source-modal-stage';
-sourceImage.replaceWith(modalStage);
-modalStage.append(sourceImage);
-const modalOverlay = document.createElement('div');
-modalOverlay.className = 'source-text-overlay';
-modalStage.append(modalOverlay);
-
-const sourceTranslation = document.createElement('aside');
-sourceTranslation.className = 'source-translation';
-sourceTranslation.hidden = true;
-sourceTranslation.setAttribute('aria-label', 'Sentence translation');
-sourceTranslation.innerHTML = '<button class="source-translation-close" type="button" aria-label="Close translation">×</button><p class="source-translation-label">ENGLISH → 中文</p><p class="source-translation-english"></p><p class="source-translation-chinese" lang="zh-CN" aria-live="polite"></p>';
-document.body.append(sourceTranslation);
-
-const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
-const formatPage = page => String(page).padStart(3, '0');
-const firstOfSpread = page => page <= 1 ? 1 : (page % 2 === 0 ? page : page - 1);
-const pageUrl = page => `#/page/${firstOfSpread(Math.max(1, Math.min(manifest.totalPages, page)))}`;
-const imageUrl = page => `assets/history/${bookId}/page-${formatPage(page)}.jpg`;
-
-function currentRoute() {
-  const pageMatch = location.hash.match(/^#\/page\/(\d+)/);
-  if (pageMatch) return {type:'page', page:firstOfSpread(Math.max(1, Math.min(manifest.totalPages, Number(pageMatch[1]))))};
-  if (location.hash.startsWith('#/search')) return {type:'search'};
-  return {type:'home'};
+try {
+  const stored = JSON.parse(localStorage.getItem(storageKey) || '[]');
+  if (Array.isArray(stored)) marks = stored;
+} catch {
+  // Reading and new annotations still work when storage is disabled.
 }
 
-function chapterForPage(page) {
-  if (page >= manifest.backStart) return null;
-  return [...manifest.chapters].reverse().find(chapter => chapter.page <= page) || null;
+async function json(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error('Could not load ' + url);
+  return response.json();
 }
 
-async function loadChunk(page) {
+function getChunk(page, cache = chunks, directory = dataDirectory, prefix = 'spread-') {
   const first = Math.floor((page - 1) / manifest.chunkSize) * manifest.chunkSize + 1;
-  if (!chunks.has(first)) {
-    chunks.set(first, fetch(`data/${bookId}/pages-${String(first).padStart(4,'0')}.json`).then(response => {
-      if (!response.ok) throw new Error(`Page data could not be loaded (${response.status}).`);
-      return response.json();
+  if (!cache.has(first)) {
+    const url = directory + '/' + book + '/' + prefix + String(first).padStart(4, '0') + '.json';
+    cache.set(first, json(url).catch(error => {
+      cache.delete(first);
+      throw error;
     }));
   }
-  return chunks.get(first);
+  return cache.get(first);
 }
 
-async function pageData(page) {
-  const data = await loadChunk(page);
-  return data.find(item => item.page === page);
+function pageLabel(page) {
+  const label = manifest.printed?.[String(page)];
+  const source = manifest.sourceFormat === 'epub' ? 'EPUB ' : 'PDF ';
+  return label ? 'Printed ' + label + ' · ' + source + page : source + page;
 }
 
-async function pageHitboxes(page) {
-  if (verifiedSourceSentences[page]) return verifiedSourceSentences[page];
-  const first = Math.floor((page - 1) / manifest.chunkSize) * manifest.chunkSize + 1;
-  if (!hitboxChunks.has(first)) {
-    hitboxChunks.set(first, fetch(`hitboxes/${bookId}/pages-${String(first).padStart(4,'0')}.json`).then(response => {
-      if (!response.ok) throw new Error(`Sentence positions could not be loaded (${response.status}).`);
-      return response.json();
-    }));
-  }
-  const group = await hitboxChunks.get(first);
-  return group.find(item => item.page === page)?.sentences || [];
+function spreadStart(page) {
+  const position = pagePosition.get(page) ?? 0;
+  return position - position % 2;
 }
 
-function shell(content, activePage) {
-  const side = manifest.chapters.map(chapter => `<a class="side-link ${activePage && chapter.page <= activePage && (manifest.chapters[chapter.number]?.page || manifest.backStart) > activePage ? 'active' : ''}" href="${pageUrl(chapter.page)}"><span>${String(chapter.number).padStart(2,'0')}</span>${escapeHtml(chapter.title)}</a>`).join('');
-  app.innerHTML = `<header class="topbar"><button class="menu-toggle" type="button" data-action="menu" aria-controls="book-contents" aria-expanded="${menuOpen}" aria-label="打开目录">☰</button><a class="brand" href="#/"><span class="brand-mark">W</span><span class="brand-copy">WORLD HISTORY<small>THE READING ROOM</small></span></a><nav aria-label="Main navigation"><a href="landing.html">Books</a><a href="#/">Contents</a><a href="#/search">Search</a><a href="../index.html">Western Culture</a></nav></header><div class="shell"><button class="sidebar-edge" type="button" data-action="menu" aria-controls="book-contents" aria-expanded="${menuOpen}" aria-label="展开目录"><span aria-hidden="true">☰</span></button><aside class="sidebar ${menuOpen?'open':''}" id="book-contents" aria-label="Book contents"><p class="side-label">READING CONTENTS</p><a class="side-link" href="landing.html"><span>←</span> Bookshelf</a><a class="side-link" href="#/"><span>⌂</span> Book home</a><a class="side-link" href="${pageUrl(1)}"><span>00</span> Front matter</a>${side}<a class="side-link" href="${pageUrl(manifest.backStart)}"><span>↳</span> Reference &amp; index</a><p class="sidebar-hint">${escapeHtml(manifest.subtitle)}<br>${manifest.totalPages} original pages</p></aside><main class="main" id="main">${content}</main></div>`;
-  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    app.querySelector('.sidebar-edge')?.addEventListener('mouseenter', () => setMenuOpen(true));
+function go(page) {
+  const hash = '#/page/' + order[spreadStart(page)];
+  if (location.hash === hash) {
+    drawMarks();
+  } else {
+    location.hash = hash;
   }
 }
 
-function setMenuOpen(open) {
-  menuOpen = open;
-  app.querySelector('.sidebar')?.classList.toggle('open', open);
-  app.querySelectorAll('[data-action="menu"]').forEach(button => button.setAttribute('aria-expanded', String(open)));
+function notify(message) {
+  clearTimeout(statusTimer);
+  const status = get('reader-status');
+  status.textContent = message;
+  status.hidden = false;
+  statusTimer = setTimeout(() => { status.hidden = true; }, 3800);
 }
 
-function home() {
-  return `<div class="content-wrap"><section class="home-hero"><div><span class="eyebrow">WORLD HISTORY · ORIGINAL PAGE EDITION</span><h1>${escapeHtml(manifest.title)}</h1><p class="subtitle">${escapeHtml(manifest.subtitle)}</p><p>Explore the book in its original page layout, with its illustrations, maps and diagrams intact. Click an English sentence on the page to see its Chinese translation.</p><a class="btn" href="${pageUrl(manifest.chapters[0].page)}">Start reading ↗</a> <a class="btn" href="${pageUrl(1)}">Front matter</a></div><img src="${manifest.cover}" alt="Cover of ${escapeHtml(manifest.title)}"></section><section class="book-index"><span class="eyebrow">CONTENTS</span><h2>Explore the chapters</h2><div class="chapter-grid">${manifest.chapters.map(ch => `<a class="chapter-card" href="${pageUrl(ch.page)}"><b>${String(ch.number).padStart(2,'0')}</b><strong>${escapeHtml(ch.title)}</strong><small>Printed page ${ch.printedPage} · Book image ${ch.page} →</small></a>`).join('')}</div></section><p class="book-credit">${escapeHtml(manifest.author)} · Original pages follow the book's printed order.</p></div>`;
-}
-
-function sourceZones(page, sentences) {
-  return sentences.flatMap((sentence, index) => sentence.rects.map((rect, segment) => {
-    const [left, top, width, height] = rect.map(Number);
-    if (![left, top, width, height].every(Number.isFinite)) return '';
-    return `<button class="source-sentence-zone" type="button" data-zone-page="${page}" data-zone-index="${index}" style="left:${left}%;top:${top}%;width:${width}%;height:${height}%" aria-label="Translate sentence: ${escapeHtml(sentence.text)}" ${segment ? 'tabindex="-1"' : ''}></button>`;
-  })).join('');
-}
-
-function sourcePageImage(page, sentences) {
-  return `<div class="source-page-stage"><button class="page-image-button" type="button" data-source="${page}" aria-label="Enlarge original page ${page}"><img class="page-art" src="${imageUrl(page)}" alt="Original book page ${page}" loading="eager"></button><div class="source-text-overlay">${sourceZones(page, sentences)}</div></div><p class="source-hint">${sentences.length ? '点击原书中的英文句子查看中文；点击图片其他位置可放大。' : '这一页暂无可识别句子；点击图片可放大。'}</p>`;
-}
-
-function leaf(data, hitboxes = []) {
-  if (!data) return '<section class="book-leaf" aria-label="Blank page"></section>';
-  const chapter = chapterForPage(data.page);
-  const title = data.page === 1 ? 'Front matter' : data.page >= manifest.backStart ? 'Reference & index' : bookId === 'holt' && data.page === 176 ? 'Ancient India' : chapter?.title || 'Front matter';
-  return `<section class="book-leaf source-leaf" aria-label="Book page ${data.page}"><div class="leaf-head"><span>${escapeHtml(manifest.title)} · ${escapeHtml(title)}</span><span>PAGE ${data.page}</span></div>${sourcePageImage(data.page, hitboxes)}</section>`;
-}
-
-async function reader(page, id) {
-  const next = page === 1 ? 1 : Math.min(page + 1, manifest.totalPages);
-  const [left,right,leftBoxes,rightBoxes] = await Promise.all([
-    pageData(page),
-    next === page ? Promise.resolve(null) : pageData(next),
-    pageHitboxes(page).catch(() => []),
-    next === page ? Promise.resolve([]) : pageHitboxes(next).catch(() => [])
-  ]);
-  if (id !== renderId) return;
-  visibleHitboxes.clear();
-  visibleHitboxes.set(page, leftBoxes);
-  if (next !== page) visibleHitboxes.set(next, rightBoxes);
-  const chapter = chapterForPage(next) || chapterForPage(page);
-  const title = chapter?.title || (page >= manifest.backStart ? 'Reference & index' : 'Front matter');
-  const content = `<div class="content-wrap reader"><div class="reader-head"><div><span class="eyebrow">${escapeHtml(manifest.subtitle)}</span><h1>${escapeHtml(title)}</h1><p>Original pages ${page}${next !== page ? `–${next}` : ''} of ${manifest.totalPages}</p></div></div><div class="reader-toolbar"><a class="toolbar-button" href="#/">↖ Contents</a><a class="toolbar-button" href="#/search">⌕ Search</a><a class="toolbar-button" href="${pageUrl(Math.max(1,page-2))}" aria-label="Previous spread">← Previous</a><a class="toolbar-button" href="${pageUrl(Math.min(manifest.totalPages,page+2))}" aria-label="Next spread">Next →</a><form class="page-jump" id="page-jump"><label for="jump-number">Page</label><input id="jump-number" type="number" min="1" max="${manifest.totalPages}" value="${page}"><button type="submit">Go</button></form></div><p class="translation-note">点击原书中的英文句子查看中文；点击其他位置放大页面。将鼠标移到左侧边缘可展开目录。</p><div class="book-spread">${leaf(left,leftBoxes)}${leaf(right,rightBoxes)}</div><nav class="reader-pager" aria-label="Page navigation">${page > 1 ? `<a href="${pageUrl(Math.max(1,page-2))}">← Previous spread</a>` : '<span></span>'}${page+2 <= manifest.totalPages ? `<a href="${pageUrl(page+2)}">Next spread →</a>` : '<span></span>'}</nav><p class="book-credit">${escapeHtml(manifest.author)}</p></div>`;
-  shell(content,next);
-  try { localStorage.setItem(`world-history-last-${bookId}`,String(page)); } catch {}
-}
-
-function searchPage() {
-  return `<div class="content-wrap search-panel"><span class="eyebrow">FIND A PASSAGE</span><h1>Search this book</h1><form id="search-form"><input id="search-input" type="search" placeholder="Search names, places or ideas" required autocomplete="off" aria-label="Search book text"><button class="btn" type="submit">Search</button></form><p class="translation-note">Search checks the extracted English text from all ${manifest.totalPages} pages.</p><div id="search-results" role="status"></div></div>`;
-}
-
-async function search(query) {
-  const target = document.querySelector('#search-results');
-  target.textContent = 'Searching the book…';
-  const firsts = Array.from({length:Math.ceil(manifest.totalPages / manifest.chunkSize)},(_,i)=>i*manifest.chunkSize+1);
+function saveMarks() {
+  get('undo-highlight').disabled = !marks.some(mark => mark.type === 'highlight');
+  drawMarks();
   try {
-    const groups = await Promise.all(firsts.map(loadChunk));
-    const needle = query.toLocaleLowerCase();
-    const results = [];
-    for (const page of groups.flat()) {
-      const paragraph = page.paragraphs.find(p => p.toLocaleLowerCase().includes(needle));
-      if (paragraph) results.push({page:page.page,text:paragraph});
-      if (results.length >= 80) break;
+    localStorage.setItem(storageKey, JSON.stringify(marks));
+  } catch {
+    notify('The browser could not save this change.');
+  }
+}
+
+function makeLeaf(page, fallbackSize) {
+  const leaf = get('leaf-template').content.firstElementChild.cloneNode(true);
+  const scan = leaf.querySelector('.scan');
+  if (!page) {
+    leaf.classList.add('blank');
+    leaf.replaceChildren();
+    leaf.setAttribute('aria-hidden', 'true');
+    return {leaf, size: fallbackSize};
+  }
+
+  const label = pageLabel(page.page);
+  const image = scan.querySelector('img');
+  image.src = page.image || 'assets/history/' + book + '/page-' + String(page.page).padStart(3, '0') + '.jpg';
+  image.alt = 'Original page · ' + label;
+  image.draggable = false;
+  leaf.setAttribute('aria-label', label);
+  const layer = leaf.querySelector('.page-text');
+  const lines = page.lines.map((line, index) => {
+    const element = document.createElement('span');
+    const [x, y, width, height] = line.box;
+    element.className = 'page-line';
+    element.dataset.line = index;
+    const angle = line.angle || 0;
+    element.style.left = (x + (angle > 45 ? width : 0)) * 100 + '%';
+    element.style.top = (y + (angle < -45 || angle > 135 ? height : 0)) * 100 + '%';
+    element.textContent = line.text;
+    if (line.review) element.title = 'OCR review · ' + label + ' · ' + Math.round(x * 100) + '% from left, ' + Math.round(y * 100) + '% from top';
+    if (page.links?.some(([box]) => inBox(box, x + width / 2, y + height / 2))) element.classList.add('is-link');
+    layer.append(element);
+    return {...line, element};
+  });
+  narrative?.decoratePage(book, page.page, scan);
+  const view = {leaf, scan, size: page.size, page, lines, overlay: scan.querySelector('.highlights')};
+  visible.set(page.page, view);
+  return view;
+}
+
+function layout() {
+  const views = [...spread.children].map(leaf => [...visible.values()].find(view => view.leaf === leaf));
+  const defaultSize = [...visible.values()][0]?.size;
+  if (!defaultSize) return;
+  const ratios = views.map(view => {
+    const [width, height] = view?.size || defaultSize;
+    return width / height;
+  });
+  const height = Math.max(1, Math.min(spread.clientHeight, (spread.clientWidth - 2) / (ratios[0] + ratios[1])));
+  [...spread.children].forEach((leaf, index) => {
+    leaf.style.width = height * ratios[index] + 'px';
+    leaf.style.height = height + 'px';
+    if (views[index]) views[index].scan.style.height = height + 'px';
+  });
+  for (const view of visible.values()) {
+    for (const {element, box, angle} of view.lines) {
+      const vertical = Math.abs(angle || 0) > 45 && Math.abs(angle || 0) < 135;
+      element.style.transform = '';
+      element.style.fontSize = (vertical ? view.scan.clientWidth * box[2] : height * box[3]) + 'px';
     }
-    target.innerHTML = `<p>${results.length} ${results.length === 1 ? 'page' : 'pages'} found${results.length === 80 ? ' (showing the first 80)' : ''}.</p>${results.map(r=>`<a class="search-result" href="${pageUrl(r.page)}"><b>Page ${r.page} · ${escapeHtml(chapterForPage(r.page)?.title || (r.page >= manifest.backStart ? 'Reference & index' : 'Front matter'))}</b><span>${escapeHtml(r.text.slice(0,240))}${r.text.length>240?'…':''}</span></a>`).join('')}`;
-  } catch (error) { target.textContent = error.message || 'Search is unavailable.'; }
+  }
+  for (const view of visible.values()) {
+    const scanWidth = view.scan.clientWidth;
+    const widths = view.lines.map(({element}) => element.getBoundingClientRect().width);
+    view.lines.forEach(({element, box, angle = 0}, index) => {
+      const vertical = Math.abs(angle) > 45 && Math.abs(angle) < 135;
+      const length = vertical ? height * box[3] : scanWidth * box[2];
+      element.style.transform = 'rotate(' + angle + 'deg) scaleX(' + length / Math.max(1, widths[index]) + ')';
+    });
+  }
+  drawMarks();
+  narrative?.layoutAnswers();
+}
+
+function renderPart(view, part, type, color) {
+  const node = view.lines[part.line]?.element.firstChild;
+  if (!node || part.start < 0 || part.end > node.length || part.end <= part.start) return;
+  const range = document.createRange();
+  range.setStart(node, part.start);
+  range.setEnd(node, part.end);
+  const frame = view.scan.getBoundingClientRect();
+  for (const rect of range.getClientRects()) {
+    const paint = document.createElement('span');
+    paint.className = 'highlight' + (type === 'highlight' ? '' : ' ' + type);
+    if (colors.has(color)) paint.dataset.color = color;
+    paint.style.left = rect.left - frame.left + 'px';
+    paint.style.top = rect.top - frame.top + 'px';
+    paint.style.width = rect.width + 'px';
+    paint.style.height = rect.height + 'px';
+    view.overlay.append(paint);
+  }
+}
+
+function drawMarks() {
+  for (const view of visible.values()) view.overlay.replaceChildren();
+  const overlays = activeMatch ? [...marks, activeMatch] : marks;
+  for (const mark of overlays) {
+    for (const part of mark.parts) {
+      const view = visible.get(part.page);
+      if (view) renderPart(view, part, mark.type, mark.color);
+    }
+  }
+}
+
+function selectedParts() {
+  const selection = window.getSelection();
+  if (!selection?.rangeCount || selection.isCollapsed) return null;
+  const range = selection.getRangeAt(0);
+  const parts = [];
+  const text = [];
+  for (const {page, lines} of visible.values()) {
+    for (const [line, {element}] of lines.entries()) {
+      const node = element.firstChild;
+      if (!node || !range.intersectsNode(node)) continue;
+      const start = range.startContainer === node ? range.startOffset : 0;
+      const end = range.endContainer === node ? range.endOffset : node.length;
+      if (end <= start) continue;
+      parts.push({page: page.page, line, start, end});
+      text.push(node.data.slice(start, end));
+    }
+  }
+  return parts.length ? {parts, text: text.join('\n')} : null;
+}
+
+function clearSelection() {
+  savedSelection = null;
+  window.getSelection()?.removeAllRanges();
+}
+
+function openPalette(open) {
+  palette.classList.toggle('is-open', open);
+  get('highlight').setAttribute('aria-expanded', String(open));
+}
+
+function currentSelection() {
+  const selection = selectedParts() || savedSelection;
+  if (!selection) notify('Select some text on the page first.');
+  return selection;
+}
+
+function editNote(mark, selection) {
+  editingNote = mark;
+  noteDraft = selection || mark;
+  get('note-excerpt').textContent = noteDraft.text.length > 420 ? noteDraft.text.slice(0, 420) + '…' : noteDraft.text;
+  get('note-text').value = mark?.note || '';
+  get('delete-note').hidden = !mark;
+  get('note-editor').showModal();
+  get('note-text').focus();
+}
+
+function showNotes() {
+  const list = get('notes-list');
+  list.replaceChildren();
+  const notes = marks.filter(mark => mark.type === 'note');
+  for (const mark of notes) {
+    const item = document.createElement('li');
+    const button = document.createElement('button');
+    const label = document.createElement('strong');
+    const text = document.createElement('span');
+    button.type = 'button';
+    label.textContent = pageLabel(mark.parts[0].page);
+    text.textContent = mark.note;
+    button.append(label, text);
+    button.addEventListener('click', () => {
+      get('notes-panel').hidePopover();
+      go(mark.parts[0].page);
+      editNote(mark);
+    });
+    item.append(button);
+    list.append(item);
+  }
+  if (!notes.length) {
+    const item = document.createElement('li');
+    item.textContent = 'No saved notes.';
+    list.append(item);
+  }
+}
+
+function closeTranslation() {
+  translationVersion++;
+  get('sentence-translation').hidden = true;
+}
+
+function inBox([left, top, width, height], x, y) {
+  return x >= left && x <= left + width && y >= top && y <= top + height;
+}
+
+function searchable(page) {
+  const parts = [];
+  let text = '';
+  page.lines.forEach((line, index) => {
+    if (index) text += ' ';
+    const from = text.length;
+    text += line.text;
+    parts.push({page: page.page, line: index, from, to: text.length});
+  });
+  return {text, parts};
+}
+
+async function translateAt(view, lineIndex, event, x, y) {
+  const request = ++translationVersion;
+  let sentence;
+  let storedTranslation;
+  if (narrative) {
+    const translation = await narrative.translationAt(book, view.page.page, x, y).catch(() => null);
+    sentence = translation?.en;
+    storedTranslation = translation?.zh;
+  } else if (book !== 'mythology') {
+    const page = view.page.page;
+    let sentences = verifiedSourceSentences[page];
+    if (!sentences) {
+      const group = await getChunk(page, hitboxes, 'hitboxes', 'pages-').catch(() => []);
+      sentences = group.find(item => item.page === page)?.sentences;
+    }
+    sentence = sentences?.find(entry => entry.rects.some(box => inBox(box.map(value => value / 100), x, y)))?.text;
+  }
+  if (request !== translationVersion) return;
+  if (!sentence && lineIndex !== null) {
+    const caret = document.caretPositionFromPoint?.(event.clientX, event.clientY) || document.caretRangeFromPoint?.(event.clientX, event.clientY);
+    const line = view.lines[lineIndex];
+    const offset = caret?.offsetNode === line.element.firstChild ? caret.offset : caret?.startContainer === line.element.firstChild ? caret.startOffset : 0;
+    const {text, parts} = searchable(view.page);
+    sentence = segmenter.segment(text).containing(parts[lineIndex].from + Math.min(offset, line.text.length - 1))?.segment.trim();
+  }
+  if (!sentence || sentence.length > 1600 || !/[A-Za-z]{2,}/.test(sentence)) return;
+  if (narrative && !storedTranslation) {
+    storedTranslation = await narrative.translationForText(book, sentence).catch(() => null);
+    if (request !== translationVersion) return;
+  }
+  const popup = get('sentence-translation');
+  get('translation-source').textContent = sentence;
+  get('translation-result').textContent = storedTranslation || '正在翻译…';
+  popup.hidden = false;
+  const place = () => {
+    popup.style.left = Math.max(10, Math.min(event.clientX - popup.offsetWidth / 2, innerWidth - popup.offsetWidth - 10)) + 'px';
+    popup.style.top = Math.max(10, Math.min(event.clientY + 14, innerHeight - popup.offsetHeight - 10)) + 'px';
+  };
+  place();
+  if (storedTranslation) return;
+  try {
+    const result = await requestChineseTranslation(sentence);
+    if (request === translationVersion) get('translation-result').textContent = result;
+  } catch {
+    if (request === translationVersion) get('translation-result').textContent = '翻译暂不可用，请稍后重试。';
+  }
+  if (request === translationVersion) place();
 }
 
 async function render() {
-  const id = ++renderId;
-  hideSourceTranslation();
-  menuOpen = false;
-  const route = currentRoute();
-  if (route.type === 'home') shell(home(),null);
-  else if (route.type === 'search') shell(searchPage(),null);
-  else {
-    shell('<p class="loading">Opening book pages…</p>',route.page);
-    await reader(route.page,id);
-  }
-  window.scrollTo({top:0,behavior:'instant'});
-}
-
-function hideSourceTranslation() {
-  activeTranslationRequest++;
-  sourceTranslation.hidden = true;
-  document.querySelectorAll('.source-sentence-zone.is-selected').forEach(zone => zone.classList.remove('is-selected'));
-}
-
-async function revealSourceTranslation(zone) {
-  const page = Number(zone.dataset.zonePage);
-  const index = Number(zone.dataset.zoneIndex);
-  const sentence = visibleHitboxes.get(page)?.[index]?.text;
-  if (!sentence) return;
-  hideSourceTranslation();
-  const request = activeTranslationRequest;
-  document.querySelectorAll('.source-sentence-zone').forEach(item => {
-    if (Number(item.dataset.zonePage) === page && Number(item.dataset.zoneIndex) === index) item.classList.add('is-selected');
-  });
-  (sourceDialog.open ? sourceDialog : document.body).append(sourceTranslation);
-  sourceTranslation.querySelector('.source-translation-english').textContent = sentence;
-  const chinese = sourceTranslation.querySelector('.source-translation-chinese');
-  const cached = getCachedChineseTranslation(sentence);
-  chinese.textContent = cached || '正在翻译…';
-  sourceTranslation.hidden = false;
-  if (cached) return;
+  const version = ++renderVersion;
+  const page = Number(location.hash.match(/^#\/page\/(\d+)/)?.[1]) || 1;
+  current = spreadStart(Math.max(1, Math.min(page, manifest.totalPages)));
+  const pageNumbers = order.slice(current, current + 2);
+  const empty = document.createElement('p');
+  empty.className = 'opening';
+  empty.textContent = 'Opening book pages…';
+  spread.replaceChildren(empty);
+  spread.setAttribute('aria-busy', 'true');
+  narrative?.closeAnswers();
+  visible.clear();
+  clearSelection();
+  closeTranslation();
+  get('previous-page').disabled = current === 0;
+  get('next-page').disabled = current + 2 >= order.length;
+  get('page-range').textContent = pageNumbers.map(pageLabel).join(' / ') + ' of ' + manifest.totalPages;
+  get('printed-page').value = '';
   try {
-    const result = await requestChineseTranslation(sentence);
-    if (request === activeTranslationRequest) chinese.textContent = result;
-  } catch (error) {
-    if (request === activeTranslationRequest) chinese.textContent = error.message || '翻译暂时不可用，请重试。';
+    const pages = await Promise.all(pageNumbers.map(async number => {
+      const group = await getChunk(number);
+      const data = group.find(item => item.page === number);
+      if (!data) throw new Error('Missing page ' + number);
+      return data;
+    }));
+    if (version !== renderVersion) return;
+    const views = [makeLeaf(pages[0]), makeLeaf(pages[1], pages[0].size)];
+    spread.replaceChildren(...views.map(view => view.leaf));
+    layout();
+  } catch {
+    if (version === renderVersion) empty.textContent = 'These pages could not be loaded. Try refreshing or opening another page.';
+  } finally {
+    if (version === renderVersion) spread.setAttribute('aria-busy', 'false');
+  }
+  if (location.hash === '#/search') get('search-panel').showPopover();
+}
+
+async function search(event) {
+  event.preventDefault();
+  const needle = get('search-query').value.trim().replace(/\s+/g, ' ').toLowerCase();
+  if (!needle) return;
+  const request = ++searchVersion;
+  const output = get('search-results');
+  const status = get('search-status');
+  output.replaceChildren();
+  status.textContent = 'Searching…';
+  let count = 0;
+  try {
+    for (let first = 1; first <= manifest.totalPages; first += manifest.chunkSize) {
+      const group = await getChunk(first);
+      if (request !== searchVersion) return;
+      for (const page of group) {
+        const {text, parts} = searchable(page);
+        const start = text.toLowerCase().indexOf(needle);
+        if (start === -1) continue;
+        count++;
+        if (count > 80) continue;
+        const end = start + needle.length;
+        const found = parts.filter(part => part.from < end && part.to > start).map(part => ({
+          page: part.page, line: part.line, start: Math.max(0, start - part.from), end: Math.min(part.to, end) - part.from,
+        }));
+        const item = document.createElement('li');
+        const button = document.createElement('button');
+        const label = document.createElement('strong');
+        const excerpt = document.createElement('span');
+        button.type = 'button';
+        label.textContent = pageLabel(page.page);
+        excerpt.textContent = (start > 55 ? '…' : '') + text.slice(Math.max(0, start - 55), end + 100);
+        button.append(label, excerpt);
+        button.addEventListener('click', () => {
+          activeMatch = {type: 'search-match', parts: found};
+          get('search-panel').hidePopover();
+          go(page.page);
+        });
+        item.append(button);
+        output.append(item);
+      }
+    }
+    status.textContent = count ? count + ' matching pages' + (count > 80 ? ' · first 80 shown' : '') : 'No matches found.';
+  } catch {
+    if (request === searchVersion) status.textContent = 'Search could not finish. Try again.';
   }
 }
 
-function openSourcePage(page) {
-  hideSourceTranslation();
-  sourceImage.src = imageUrl(page);
-  sourceImage.alt = `Original page ${page} of ${manifest.title}`;
-  modalOverlay.innerHTML = sourceZones(page, visibleHitboxes.get(page) || []);
-  sourceDialog.showModal();
-}
-
-app.addEventListener('click',event => {
-  const menu = event.target.closest('[data-action="menu"]');
-  if (menu) { setMenuOpen(!menuOpen); return; }
-  const zone = event.target.closest('[data-zone-page]');
-  if (zone) { revealSourceTranslation(zone); return; }
-  const source = event.target.closest('[data-source]');
-  if (source) { openSourcePage(Number(source.dataset.source)); return; }
-  if (event.target.closest('.side-link')) setMenuOpen(false);
-});
-
-app.addEventListener('mouseover',event => {
-  const zone = event.target.closest('[data-zone-page]');
-  if (zone) {
-    const text = visibleHitboxes.get(Number(zone.dataset.zonePage))?.[Number(zone.dataset.zoneIndex)]?.text;
-    if (text && !getCachedChineseTranslation(text)) requestChineseTranslation(text).catch(() => {});
+get('previous-page').addEventListener('click', () => go(order[current - 2]));
+get('next-page').addEventListener('click', () => go(order[current + 2]));
+get('close-translation').addEventListener('click', closeTranslation);
+get('page-jump').addEventListener('submit', event => {
+  event.preventDefault();
+  const value = get('printed-page').value.trim();
+  const pdf = value.match(/^(?:pdf|epub)\s*(\d+)$/i);
+  const printed = Object.entries(manifest.printed || {}).find(([, label]) => label.toLowerCase() === value.toLowerCase());
+  const page = pdf ? Number(pdf[1]) : Number(printed?.[0] || (!Object.keys(manifest.printed || {}).length && /^\d+$/.test(value) ? value : 0));
+  const error = get('jump-error');
+  if (!page || page > manifest.totalPages) {
+    error.textContent = manifest.sourceFormat === 'epub' ? 'Enter an EPUB page number.' :
+      'Enter a printed page, or PDF followed by its page number.';
+    return;
   }
+  error.textContent = '';
+  activeMatch = null;
+  get('pages-panel').hidePopover();
+  go(page);
 });
-
-document.addEventListener('pointermove', event => {
-  if (event.pointerType !== 'mouse' || !menuOpen) return;
-  if (event.target.closest('.sidebar, .sidebar-edge, .menu-toggle')) return;
-  setMenuOpen(false);
+get('search-form').addEventListener('submit', search);
+get('highlight').addEventListener('click', () => openPalette(!palette.classList.contains('is-open')));
+palette.querySelectorAll('[data-color]').forEach(button => button.addEventListener('click', () => {
+  const selection = currentSelection();
+  if (!selection) return;
+  marks.push({...selection, type: 'highlight', color: button.dataset.color});
+  clearSelection();
+  openPalette(false);
+  saveMarks();
+}));
+get('undo-highlight').addEventListener('click', () => {
+  const index = marks.findLastIndex(mark => mark.type === 'highlight');
+  if (index < 0) return;
+  marks.splice(index, 1);
+  saveMarks();
 });
-
+get('new-note').addEventListener('click', () => {
+  const selection = currentSelection();
+  if (!selection) return;
+  openPalette(false);
+  clearSelection();
+  editNote(null, selection);
+});
+get('list-notes').addEventListener('click', () => {
+  showNotes();
+  openPalette(false);
+});
+get('cancel-note').addEventListener('click', () => get('note-editor').close());
+get('delete-note').addEventListener('click', () => {
+  marks = marks.filter(mark => mark !== editingNote);
+  saveMarks();
+  get('note-editor').close();
+});
+get('note-form').addEventListener('submit', event => {
+  event.preventDefault();
+  const note = get('note-text').value.trim();
+  if (!note) return;
+  if (editingNote) editingNote.note = note;
+  else marks.push({...noteDraft, type: 'note', note});
+  saveMarks();
+  get('note-editor').close();
+});
+document.addEventListener('selectionchange', () => {
+  const selection = selectedParts();
+  if (selection) savedSelection = selection;
+});
+document.addEventListener('copy', event => {
+  if (!spread.contains(window.getSelection()?.anchorNode)) return;
+  const selection = selectedParts();
+  if (!selection || !event.clipboardData) return;
+  event.clipboardData.setData('text/plain', selection.text);
+  event.preventDefault();
+});
+spread.addEventListener('pointerdown', event => {
+  pointerStart = {x: event.clientX, y: event.clientY};
+  savedSelection = null;
+});
+spread.addEventListener('click', event => {
+  if (!window.getSelection()?.isCollapsed || (pointerStart && Math.hypot(event.clientX - pointerStart.x, event.clientY - pointerStart.y) > 4)) return;
+  const scan = event.target.closest('.scan');
+  const view = [...visible.values()].find(item => item.scan === scan);
+  if (!view) return;
+  const rect = scan.getBoundingClientRect();
+  const x = (event.clientX - rect.left) / rect.width;
+  const y = (event.clientY - rect.top) / rect.height;
+  const link = view.page.links?.find(([box]) => inBox(box, x, y));
+  if (link) {
+    go(link[1]);
+    return;
+  }
+  const line = event.target.closest('[data-line]');
+  translateAt(view, line ? Number(line.dataset.line) : null, event, x, y);
+});
 document.addEventListener('pointerdown', event => {
-  if (menuOpen && !event.target.closest('.sidebar, .sidebar-edge, .menu-toggle')) setMenuOpen(false);
+  if (!palette.contains(event.target)) openPalette(false);
 });
-
-app.addEventListener('submit',event => {
-  if (event.target.id === 'page-jump') { event.preventDefault(); location.hash=pageUrl(Number(document.querySelector('#jump-number').value)); }
-  if (event.target.id === 'search-form') { event.preventDefault(); search(document.querySelector('#search-input').value.trim()); }
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') {
+    openPalette(false);
+    closeTranslation();
+  }
+  if (event.target.closest('input, textarea, dialog, [popover]') || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || !window.getSelection()?.isCollapsed) return;
+  if (event.key === 'ArrowLeft' && !get('previous-page').disabled) get('previous-page').click();
+  if (event.key === 'ArrowRight' && !get('next-page').disabled) get('next-page').click();
 });
-
-sourceTranslation.querySelector('.source-translation-close').addEventListener('click',hideSourceTranslation);
-document.querySelector('#close-source').addEventListener('click',()=>sourceDialog.close());
-sourceDialog.addEventListener('click',event => {
-  const zone = event.target.closest('[data-zone-page]');
-  if (zone) revealSourceTranslation(zone);
-});
-sourceDialog.addEventListener('close',() => { hideSourceTranslation(); document.body.append(sourceTranslation); });
-sourceDialog.addEventListener('click',event=>{if(event.target===sourceDialog)sourceDialog.close();});
-window.addEventListener('hashchange',render);
-window.addEventListener('keydown',event=>{
-  if (event.key === 'Escape' && menuOpen) { setMenuOpen(false); app.querySelector('.menu-toggle')?.focus(); return; }
-  if (['INPUT','TEXTAREA'].includes(document.activeElement?.tagName) || sourceDialog.open) return;
-  const route=currentRoute();
-  if (route.type!=='page') return;
-  if (event.key==='ArrowRight') location.hash=pageUrl(route.page+2);
-  if (event.key==='ArrowLeft') location.hash=pageUrl(route.page-2);
-});
+new ResizeObserver(layout).observe(reader);
+window.addEventListener('hashchange', () => { if (manifest) render(); });
 
 try {
-  const response=await fetch(`data/${bookId}/manifest.json`);
-  if (!response.ok) throw new Error('Book contents could not be loaded.');
-  manifest=await response.json();
-  document.title=`${manifest.title} · ${manifest.subtitle} · The Reading Room`;
-  render();
-} catch(error) { app.innerHTML=`<p class="loading">${escapeHtml(error.message || 'Book unavailable.')}</p>`; }
+  const [bookData] = await Promise.all([
+    json(dataDirectory + '/' + book + '/reader.json'),
+    narrative?.prepare(book).catch(() => notify('第 7、8 单元参考答案暂未载入，请刷新重试。')),
+  ]);
+  manifest = bookData;
+  order = manifest.order || Array.from({length: manifest.totalPages}, (_, index) => index + 1);
+  pagePosition = new Map(order.map((page, index) => [page, index]));
+  document.title = [manifest.title, manifest.subtitle, '原书双页'].filter(Boolean).join(' · ');
+  get('contents').href = '#/page/' + order[spreadStart(manifest.contents)];
+  get('page-help').textContent = Object.keys(manifest.printed || {}).length
+    ? 'Use a printed page number, or enter PDF 1–' + manifest.totalPages + '.'
+    : 'This edition uses ' + (manifest.sourceFormat === 'epub' ? 'EPUB' : 'PDF') + ' pages 1–' + manifest.totalPages + '.';
+  get('undo-highlight').disabled = !marks.some(mark => mark.type === 'highlight');
+  await render();
+} catch {
+  spread.textContent = 'This book could not be opened. Please refresh to try again.';
+  spread.setAttribute('aria-busy', 'false');
+}

@@ -11,12 +11,11 @@
   --quiz-art-height: clamp(145px, 27dvh, 250px);
   --quiz-index-top: calc(var(--quiz-nav-height) + .75rem);
 }
-html:has(.quiz-page) { height: 100%; overflow: hidden; background: var(--quiz-paper); }
+html:has(.quiz-page) { background: var(--quiz-paper); }
 body.quiz-page {
   min-width: 320px;
-  height: 100dvh;
+  min-height: 100dvh;
   margin: 0;
-  overflow: hidden;
   background: var(--quiz-paper);
   color: var(--quiz-ink);
   font-family: 'Shore Handwritten', 'Apple Chancery', cursive;

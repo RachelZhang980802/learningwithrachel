@@ -1,5 +1,5 @@
 :root {
-  --ivory: #fdfbf7;
+  --ivory: #f8f6f1;
   --paper: #f5f0e8;
   --ink: #211c1c;
   --muted: #746b67;
@@ -50,7 +50,7 @@ button:focus-visible, a:focus-visible { outline: 3px solid #d7a15d; outline-offs
 .hero-scroll { position: absolute; z-index: 3; bottom: 99px; left: 50%; display: flex; flex-direction: column; align-items: center; gap: 6px; transform: translateX(-50%); white-space: nowrap; font: 700 9px/1.4 var(--sans); letter-spacing: .24em; text-shadow: 0 1px 8px #000a; }
 .hero-scroll span { font-size: 21px; }
 
-.library { position: relative; padding: 98px clamp(22px, 5vw, 82px) 125px; background: var(--ivory); scroll-margin-top: 18px; }
+.library { min-height: 100svh; position: relative; padding: 98px clamp(22px, 5vw, 82px) 125px; background: var(--ivory); scroll-margin-top: 18px; }
 .library-heading { position: relative; z-index: 1; max-width: 780px; margin: 0 auto 56px; text-align: center; }
 .library-script { margin: 0 0 -5px; color: #bd5d64; font: italic 37px/1.2 "Brush Script MT", "Snell Roundhand", var(--serif); transform: rotate(-7deg); }
 .library-eyebrow { margin: 0; color: var(--red); font: 700 10px/1.4 var(--sans); letter-spacing: .26em; }
@@ -86,16 +86,6 @@ button:focus-visible, a:focus-visible { outline: 3px solid #d7a15d; outline-offs
 .site-footer a { text-decoration: none; color: var(--red); }
 .site-footer a:hover { text-decoration: underline; }
 
-.book-preview { width: min(850px, calc(100% - 32px)); max-height: min(90vh, 900px); padding: 0; border: 1px solid #e6dbcc; background: var(--ivory); color: var(--ink); box-shadow: 0 28px 70px #0007; }
-.book-preview::backdrop { background: #17121acc; backdrop-filter: blur(5px); }
-.book-preview__frame { position: relative; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: center; gap: clamp(20px, 4vw, 54px); padding: clamp(24px, 5vw, 58px); }
-.book-preview__close { position: absolute; z-index: 1; top: 12px; right: 14px; width: 40px; height: 40px; border: 0; border-radius: 50%; background: #efe6da; color: #423734; font-size: 27px; line-height: 1; }
-.book-preview__close:hover { background: var(--red); color: #fff; }
-.book-preview__cover { display: block; width: 100%; max-height: 70vh; object-fit: contain; background: #efe9df; box-shadow: 0 12px 30px #271d1b3d; }
-.book-preview__copy h2 { margin: 14px 0 12px; font: 400 clamp(28px, 3vw, 46px)/1.15 var(--serif); letter-spacing: -.035em; }
-.book-preview__copy p { color: var(--muted); font: 14px/1.7 var(--serif); }
-.book-preview__copy .library-eyebrow { color: var(--red); font: 700 10px/1.4 var(--sans); }
-.book-preview__note { padding-top: 16px; border-top: 1px solid var(--line); }
 
 @media (max-width: 1100px) {
   .book-grid { column-count: 3; }
@@ -147,12 +137,13 @@ button:focus-visible, a:focus-visible { outline: 3px solid #d7a15d; outline-offs
   #site-footer.library-footer { min-height: 0; padding: 25px 18px 21px; gap: 19px; }
   #site-footer.library-footer .library-footer-registrations { grid-template-columns: 1fr; justify-items: center; gap: 5px; }
   #site-footer.library-footer .library-footer-registrations > * { font-size: 11px; text-align: center; }
-  .book-preview__frame { grid-template-columns: 1fr; padding: 46px 20px 25px; }
-  .book-preview__cover { max-height: 48vh; }
-  .book-preview__copy h2 { font-size: 29px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+.site-brand > img.site-brand__mark { display: block; flex: none; border: 0; object-fit: contain; }
+
+.library-heading { padding-inline: 16px; margin-bottom: 0; }

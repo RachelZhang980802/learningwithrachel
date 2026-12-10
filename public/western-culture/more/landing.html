@@ -11,13 +11,14 @@
   <link rel="preload" as="image" href="assets/library/reading-original.png">
   <link rel="stylesheet" href="/western-culture/shared-footer.css">
   <link rel="stylesheet" href="landing.css">
-  <script src="landing.js" defer></script>
+  <link rel="stylesheet" href="/folded-shelf.css">
+  <script src="/folded-shelf.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#books">Skip to books</a>
   <header class="site-header">
     <a class="site-brand" href="../index.html" aria-label="NegentropyLearning · Western Culture home">
-      <span class="site-brand__mark" aria-hidden="true">N</span>
+      <img class="site-brand__mark" src="/site-cat-mark.png" width="30" height="30" alt="">
       <span>NegentropyLearning</span>
     </a>
     <nav class="site-nav" aria-label="Main navigation">
@@ -47,67 +48,73 @@
         <p class="library-script" aria-hidden="true">Explore</p>
         <p class="library-eyebrow">THE COLLECTION</p>
         <h2 id="library-title">The Bookshelf</h2>
-        <p class="library-intro">A gallery of books to return to. Read <cite>Mythology</cite> as an illustrated HTML book, and explore two world history books in their original page layouts. Click a sentence to see its Chinese translation.</p>
-        <div class="library-filters" role="group" aria-label="Filter books by subject">
+        <p class="library-intro" id="shelf-help">Drag to browse. Select a cover, then select it again to open the book or cover preview.</p>
+        <div class="library-filters" role="group" aria-label="Book collection">
           <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All books</button>
-          <button class="filter" type="button" data-filter="mythology" aria-pressed="false">Mythology</button>
-          <button class="filter" type="button" data-filter="history" aria-pressed="false">World history</button>
-          <button class="filter" type="button" data-filter="civilizations" aria-pressed="false">Civilizations</button>
         </div>
-        <p class="visually-hidden" id="filter-status" role="status" aria-live="polite">Showing all 8 books.</p>
+        <p class="visually-hidden" id="filter-status" role="status" aria-live="polite">Showing all 9 books.</p>
       </div>
 
-      <div class="gallery-field">
+      <div class="folded-shelf" hidden>
+        <div class="shelf-scene">
+          <div class="shelf-stage" role="region" tabindex="0" aria-label="Western Culture bookshelf" aria-describedby="shelf-help">
+            <svg class="shelf-ground" width="1237" height="1280" aria-hidden="true">
+              <defs><filter id="shelf-blur" x="-20%" y="-60%" width="140%" height="230%"><feGaussianBlur stdDeviation="17"/></filter></defs>
+              <g filter="url(#shelf-blur)">
+                <path id="cast-shadow" fill="#3c362e" opacity=".28"/>
+                <path id="base-shadow" fill="none" stroke="#332b24" stroke-width="13" opacity=".48"/>
+              </g>
+            </svg>
+          </div>
+          <ol class="shelf-titles" aria-label="Selected book and neighboring titles"></ol>
+        </div>
+      </div>
+      <div class="gallery-field" data-shelf-catalog>
         <span class="gallery-dot gallery-dot--one" aria-hidden="true"></span>
         <span class="gallery-dot gallery-dot--two" aria-hidden="true"></span>
         <span class="gallery-dot gallery-dot--three" aria-hidden="true"></span>
         <div class="book-grid" id="book-grid">
-          <a class="book-card book-card--featured" data-category="mythology" href="index.html#/" aria-label="Read Mythology by Edith Hamilton">
+          <a class="book-card book-card--featured" data-category="mythology" href="history-reader.html?book=mythology&amp;reader=2#/" aria-label="Read Mythology by Edith Hamilton">
             <span class="book-card__image"><img src="assets/illustrations/p001-01.jpg" alt="Cover of Mythology: Timeless Tales of Gods and Heroes by Edith Hamilton" loading="lazy"></span>
             <span class="book-card__caption"><strong>Mythology</strong><small>Edith Hamilton · Read the book <span aria-hidden="true">↗</span></small></span>
           </a>
-          <a class="book-card" data-category="history" href="history-reader.html?book=holt#/" aria-label="Read World History by Holt Social Studies">
+          <a class="book-card" data-title="World History · Holt Social Studies" data-category="history" href="history-reader.html?book=holt&amp;reader=2#/" aria-label="Read World History by Holt Social Studies">
             <span class="book-card__image"><img src="assets/library/world-history-holt.png" alt="Cover of World History by Holt Social Studies" loading="lazy"></span>
             <span class="book-card__caption"><strong>World History</strong><small>Holt Social Studies · Read the book ↗</small></span>
           </a>
-          <a class="book-card" data-category="history" href="history-reader.html?book=mcdougal#/" aria-label="Read World History: Ancient Through Early Modern Times">
+          <a class="book-card" data-title="World History: Ancient Through Early Modern Times" data-category="history" href="history-reader.html?book=mcdougal&amp;reader=2#/" aria-label="Read World History: Ancient Through Early Modern Times">
             <span class="book-card__image"><img src="assets/library/world-history-mcdougal.png" alt="Cover of World History: Ancient Through Early Modern Times by McDougal Littell" loading="lazy"></span>
             <span class="book-card__caption"><strong>World History</strong><small>McDougal Littell · Read the book ↗</small></span>
           </a>
-          <button class="book-card" type="button" data-category="history" data-preview aria-label="Preview the cover of World History: People and Nations">
+          <a class="book-card" href="assets/library/world-history-people-nations.png" data-title="World History: People and Nations" data-category="history" data-preview aria-label="Preview the cover of World History: People and Nations">
             <span class="book-card__image"><img src="assets/library/world-history-people-nations.png" alt="Cover of World History: People and Nations" loading="lazy"></span>
             <span class="book-card__caption"><strong>People &amp; Nations</strong><small>World History · Cover preview</small></span>
-          </button>
-          <button class="book-card" type="button" data-category="civilizations" data-preview aria-label="Preview the cover of The Golden Thread">
+          </a>
+          <a class="book-card" href="assets/library/golden-thread.png" data-category="civilizations" data-preview aria-label="Preview the cover of The Golden Thread">
             <span class="book-card__image"><img src="assets/library/golden-thread.png" alt="Cover of The Golden Thread" loading="lazy"></span>
             <span class="book-card__caption"><strong>The Golden Thread</strong><small>Cover preview</small></span>
-          </button>
-          <button class="book-card" type="button" data-category="civilizations" data-preview aria-label="Preview the cover of The Clash of Civilizations">
+          </a>
+          <a class="book-card" href="assets/library/clash-civilizations.png" data-category="civilizations" data-preview aria-label="Preview the cover of The Clash of Civilizations">
             <span class="book-card__image"><img src="assets/library/clash-civilizations.png" alt="Cover of The Clash of Civilizations" loading="lazy"></span>
             <span class="book-card__caption"><strong>The Clash of Civilizations</strong><small>Cover preview</small></span>
-          </button>
-          <button class="book-card" type="button" data-category="civilizations" data-preview aria-label="Preview the cover of The Fall of Civilizations">
+          </a>
+          <a class="book-card" href="assets/library/fall-civilizations.png" data-category="civilizations" data-preview aria-label="Preview the cover of The Fall of Civilizations">
             <span class="book-card__image"><img src="assets/library/fall-civilizations.png" alt="Cover of The Fall of Civilizations" loading="lazy"></span>
             <span class="book-card__caption"><strong>The Fall of Civilizations</strong><small>Cover preview</small></span>
-          </button>
-          <button class="book-card" type="button" data-category="civilizations" data-preview aria-label="Preview the cover of The Decline and Fall of the Roman Empire">
+          </a>
+          <a class="book-card" href="assets/library/decline-fall-roman-empire.png" data-category="civilizations" data-preview aria-label="Preview the cover of The Decline and Fall of the Roman Empire">
             <span class="book-card__image"><img src="assets/library/decline-fall-roman-empire.png" alt="Cover of The History of the Decline and Fall of the Roman Empire" loading="lazy"></span>
             <span class="book-card__caption"><strong>The Decline and Fall of the Roman Empire</strong><small>Cover preview</small></span>
-          </button>
+          </a>
+          <a class="book-card" href="light-and-darkness.html" data-category="civilizations" aria-label="阅读《光明与黑暗：简明西方文明史（英文版）》">
+            <span class="book-card__image"><img src="assets/library/light-and-darkness.png" width="1028" height="1530" alt="《光明与黑暗：简明西方文明史（英文版）》封面" loading="lazy"></span>
+            <span class="book-card__caption"><strong lang="zh-CN">光明与黑暗：简明西方文明史（英文版）</strong><small>Read the book ↗</small></span>
+          </a>
         </div>
       </div>
     </section>
   </main>
 
-  <nav class="site-footer" aria-label="More page footer navigation">
-    <span>NegentropyLearning · Western Culture</span>
-    <span class="site-footer__links">
-      <a href="#books">Browse books</a>
-      <a href="index.html#/">Read Mythology</a>
-      <a href="../index.html">Western Culture</a>
-      <a href="#top">Back to top ↑</a>
-    </span>
-  </nav>
   <footer id="site-footer" class="library-footer" aria-label="China West Normal University">
     <div class="library-footer-identity">
       <span><strong>CHINA WEST NORMAL</strong><em>UNIVERSITY</em></span>
@@ -120,17 +127,5 @@
     </div>
   </footer>
 
-  <dialog class="book-preview" id="book-preview" aria-labelledby="preview-title">
-    <div class="book-preview__frame">
-      <button class="book-preview__close" type="button" aria-label="Close cover preview">×</button>
-      <img class="book-preview__cover" src="" alt="">
-      <div class="book-preview__copy">
-        <p class="library-eyebrow">FROM THE BOOKSHELF</p>
-        <h2 id="preview-title"></h2>
-        <p id="preview-subtitle"></p>
-        <p class="book-preview__note">This cover is on display. The book’s HTML edition is not available here yet.</p>
-      </div>
-    </div>
-  </dialog>
 </body>
 </html>

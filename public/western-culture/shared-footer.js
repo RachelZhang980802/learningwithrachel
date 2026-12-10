@@ -1,8 +1,8 @@
 (() => {
   const install = () => {
     const existing = [...document.querySelectorAll('footer.university-footer, footer.review-site-footer, footer.quiz-footer, footer#site-footer')];
-    // Embedded lessons use the parent app's footer, once, below the frame.
-    if (window.self !== window.top) {
+    // A full-screen frame can opt in when it replaces the parent view.
+    if (window.self !== window.top && !document.documentElement.hasAttribute('data-campus-footer-in-frame')) {
       existing.forEach(footer => footer.remove());
       return;
     }

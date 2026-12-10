@@ -1,0 +1,54 @@
+[data-shelf-catalog][hidden] { display: none; }
+.library:has(.folded-shelf:not([hidden])) {
+  padding-inline: 0;
+  padding-bottom: 0;
+  background: #f8f6f1;
+}
+.folded-shelf {
+  position: relative;
+  width: 100%;
+  container-type: inline-size;
+  color: #252525;
+  font-family: Arial, "PingFang SC", sans-serif;
+}
+.shelf-scene { position: relative; width: 100%; height: calc(103.48 * var(--shelf-unit, 1cqw)); overflow: hidden; user-select: none; }
+.shelf-stage { position: absolute; width: 1237px; height: 1280px; transform-origin: top left; touch-action: pan-y; cursor: grab; }
+.shelf-stage.dragging { cursor: grabbing; }
+.shelf-ground { position: absolute; inset: 0; pointer-events: none; }
+.shelf-face { position: absolute; top: 0; left: 0; height: 850px; overflow: clip; transform-origin: top left; background: #d4c1a4; }
+.shelf-strip { display: flex; width: max-content; height: 100%; }
+.shelf-cover { display: block; width: 350px; height: 100%; padding: 10px 6px 9px 7px; cursor: inherit; }
+.shelf-cover img { display: block; width: 100%; height: 100%; pointer-events: none; }
+.shelf-face::after { content: ""; position: absolute; inset: 0; border-top: 7px solid #e3d4bc; border-left: 4px solid #cbb99d; background: rgb(49 39 27 / var(--shade)); pointer-events: none; }
+.shelf-titles {
+  --title-row: calc(2.85 * var(--shelf-unit));
+  position: absolute; top: calc(80.2 * var(--shelf-unit)); width: calc(33 * var(--shelf-unit)); list-style: none; margin: 0; padding: 0;
+  height: calc(5 * var(--title-row));
+  overflow: hidden;
+  mask-image: linear-gradient(transparent, #000e 5%, black 20%, black 80%, #000e 95%, transparent);
+  transform-origin: top left; transform: matrix(.68,-.68,.38,.74,0,0); touch-action: none;
+}
+.shelf-titles li { height: var(--title-row); transform: translateY(calc(var(--title-offset, 0) * var(--title-row))); }
+.shelf-titles button {
+  display: grid;
+  grid-template-columns: 2.3ch minmax(0, 1fr);
+  align-items: center;
+  gap: .55em;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  white-space: nowrap;
+  font: 500 calc(1.78 * var(--shelf-unit))/1.2 Futura, "Century Gothic", "Avenir Next", "PingFang SC", sans-serif;
+  color: #504e4a;
+}
+.shelf-titles button span:last-child { transform-origin: left center; }
+.shelf-titles button:is([aria-current="true"], :hover, :focus-visible) { color: #252525; }
+.shelf-titles button[aria-current="true"] { font-weight: 700; }
+.shelf-titles button:focus-visible { outline-offset: -2px; }
+.shelf-cover:focus-visible, .shelf-stage:focus-visible { outline: 2px solid #725239; outline-offset: -2px; }
+@media (max-width: 500px) {
+  .shelf-scene { min-height: calc(79cqw + 240px); }
+}

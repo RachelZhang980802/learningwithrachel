@@ -101,10 +101,14 @@ function WordQuiz({ card, index, total, article, onChange }: { card: WordCard; i
   const [flipped, setFlipped] = useState(false);
   const [revealed, setRevealed] = useState<number[]>([]);
   const wordParts = [...card.word.matchAll(/\S+/g)];
+  const phraseSize = {
+    "--exam-letter-count": wordParts.reduce((count, part) => count + [...part[0]].length, 0),
+    "--exam-space-count": wordParts.length - 1,
+  } as CSSProperties;
   const blanks = card.missing;
 
   return <section className="exam-word-workspace" aria-label={"Word Quiz Article " + article}>
-    <article className="exam-word-card" data-side={flipped ? "back" : "front"}>
+    <article className="exam-word-card" style={phraseSize} data-side={flipped ? "back" : "front"}>
       <header><h1>Word Quiz</h1><span>Article {article}</span></header>
       {flipped ? <div className="exam-word-back">
         <h2>{card.word}</h2>
@@ -112,7 +116,7 @@ function WordQuiz({ card, index, total, article, onChange }: { card: WordCard; i
         <blockquote>{card.targetRanges.map(([start, end], index) => <Fragment key={start}>{card.sentence.slice(index === 0 ? 0 : card.targetRanges[index - 1][1], start)}<strong>{card.sentence.slice(start, end)}</strong></Fragment>)}{card.sentence.slice(card.targetEnd)}</blockquote>
         <p className="exam-source">Article {article} · {card.sentenceId === 0 ? "Title" : "Sentence " + card.sentenceId}</p>
       </div> : <div className="exam-word-front">
-        <div className="exam-letters" style={{ "--word-length": card.word.length } as CSSProperties} aria-label={"Complete this word " + [...card.word].map((letter, position) => blanks.includes(position) ? "blank" : letter).join(" ")}>
+        <div className="exam-letters" aria-label={"Complete this word " + [...card.word].map((letter, position) => blanks.includes(position) ? "blank" : letter).join(" ")}>
           {wordParts.map(part => <span className="exam-letter-word" key={part.index}>{[...part[0]].map((letter, letterIndex) => { const position = part.index! + letterIndex; return blanks.includes(position)
             ? <button key={position} type="button"
               className={"exam-letter-blank" + (revealed.includes(position) ? " is-revealed" : "")}
