@@ -6,11 +6,12 @@
   <title>Narrative Writing · Book Reader</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/western-culture/more/light-and-darkness.css">
-  <link rel="stylesheet" href="/western-culture/more/history-reader.css?v=2">
+  <link rel="stylesheet" href="/western-culture/more/history-reader.css?v=4">
   <link rel="stylesheet" href="narrative-reader.css?v=4">
-  <script type="module" src="/western-culture/more/history-reader.js?v=3"></script>
+  <script type="module" src="/western-culture/more/history-reader.js?v=5"></script>
 </head>
 <body>
+  <main id="reader" aria-label="Original book pages">
   <nav class="reader-tools" aria-label="Reading tools">
     <a class="tool" href="landing.html#books">Back</a>
     <div class="palette">
@@ -72,7 +73,6 @@
     <p id="translation-source"></p>
     <p id="translation-result" lang="zh-CN" aria-live="polite"></p>
   </aside>
-  <main id="reader" aria-label="Original book pages">
     <p id="page-range" class="sr-only" aria-live="polite"></p>
     <button class="turn-page" type="button" id="previous-page" aria-label="Previous spread">‹</button>
     <div id="spread" aria-busy="true"><p class="opening">Opening the book…</p></div>

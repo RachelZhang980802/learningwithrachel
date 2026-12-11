@@ -9,7 +9,6 @@ const book = available.includes(query.get('book')) ? query.get('book') : (narrat
 const dataDirectory = narrative?.dataDirectory || 'data';
 const get = id => document.getElementById(id);
 const spread = get('spread');
-const reader = get('reader');
 const palette = document.querySelector('.palette');
 const colors = new Set(['rose', 'sage', 'blue', 'sand', 'lilac']);
 const storageKey = (narrative ? 'narrative-original-reader:' : 'western-original-reader:') + book;
@@ -153,7 +152,7 @@ function layout() {
     const [width, height] = view?.size || defaultSize;
     return width / height;
   });
-  const height = Math.max(1, Math.min(spread.clientHeight, (spread.clientWidth - 2) / (ratios[0] + ratios[1])));
+  const height = Math.max(1, spread.clientWidth / (ratios[0] + ratios[1]));
   [...spread.children].forEach((leaf, index) => {
     leaf.style.width = height * ratios[index] + 'px';
     leaf.style.height = height + 'px';
@@ -542,7 +541,7 @@ document.addEventListener('keydown', event => {
   if (event.key === 'ArrowLeft' && !get('previous-page').disabled) get('previous-page').click();
   if (event.key === 'ArrowRight' && !get('next-page').disabled) get('next-page').click();
 });
-new ResizeObserver(layout).observe(reader);
+new ResizeObserver(layout).observe(spread);
 window.addEventListener('hashchange', () => { if (manifest) render(); });
 
 try {
