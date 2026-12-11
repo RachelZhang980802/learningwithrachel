@@ -4985,7 +4985,6 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
 .inquire-more-note{max-width:920px;margin-top:31px;padding-top:24px;border-top:1px solid rgba(16,32,52,.2)}
 .inquire-more-note>.eyebrow{margin-bottom:10px;color:#8a5a43}
 .inquire-more-note>p:not(.eyebrow){max-width:680px;margin:0;color:#67717b;font:italic 16px/1.45 Georgia,serif}
-.inquire-more-inline>.eyebrow{margin:0 0 9px;color:#8a5a43;font-size:11px}
 .inquire-more-period-links{display:flex;flex-wrap:wrap;gap:7px}
 .inquire-more-period-link{
   display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:6px 12px;
@@ -5089,6 +5088,11 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
   margin:14px 0 24px 14px;
   border-radius:16px;
   background:linear-gradient(135deg,rgba(255,252,247,.85),rgba(248,241,229,.77)),rgba(255,252,244,.24);
+}
+.inquire-page.is-more-page .inquire-publication.is-reading-detail{
+  background:linear-gradient(90deg,rgb(255 249 233 / 80%),rgb(251 228 207 / 68%) 52%,rgb(235 222 247 / 74%));
+  -webkit-backdrop-filter:blur(5px);
+  backdrop-filter:blur(5px);
 }
 @media(max-width:650px){
   .inquire-picker{width:calc(100% - 20px)}
@@ -5990,15 +5994,28 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
   padding:20px 0 14px;
 }
 .inquire-picker>.inquire-more-inline{display:flex;align-items:center;flex-wrap:wrap;gap:7px 13px}
-.inquire-picker>.inquire-more-inline>.eyebrow{margin:0}
+.inquire-picker>.inquire-more-inline>.inquire-more-period-links[hidden]{display:none}
+.inquire-more-toggle{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  min-height:27px;padding:3px 10px;
+  border:1px solid rgb(156 122 68 / 55%);border-radius:999px;
+  background:linear-gradient(135deg,rgb(255 246 222 / 76%),rgb(239 220 179 / 57%) 52%,rgb(216 187 130 / 66%));
+  color:#594225;cursor:pointer;
+  font:700 10px/1.2 Arial,sans-serif;letter-spacing:.12em;
+}
+.inquire-more-toggle::after{
+  content:"";width:5px;height:5px;
+  border:solid currentColor;border-width:0 1.5px 1.5px 0;
+  transform:translateY(1px) rotate(225deg);
+}
+.inquire-more-toggle[aria-expanded="false"]::after{transform:translateY(-1px) rotate(45deg)}
+.inquire-more-toggle:hover{border-color:#987446}
+.inquire-more-toggle:focus-visible{outline:2px solid #76562e;outline-offset:3px}
 .inquire-picker>.inquire-more-inline .inquire-more-period-link{min-height:30px;padding:4px 10px;font-size:13px}
 .inquire-page .inquire-picker .inquire-path{min-width:0;padding:0;border:0}
 .inquire-path-heading{
-  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;
+  display:flex;justify-content:flex-end;
   margin-bottom:12px;
-}
-.inquire-path-heading>#inquire-path-title{
-  margin:0;color:#344231;font:500 clamp(22px,3vw,31px)/1.1 Georgia,serif;
 }
 .inquire-path-jump{
   border:1px solid rgba(91,91,64,.28);border-radius:999px;padding:8px 11px;
@@ -6450,20 +6467,7 @@ a.learning-course-card { text-decoration: none; color: inherit; }
 [data-reading-layout] .writing-sample-reading-link li + li { margin-top: .25em; }
 [data-reading-layout] .writing-sample-reading-link a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 
-.course-introduction {
-  width: min(520px, calc(100% - 32px));
-  max-height: calc(100dvh - 32px);
-  padding: 28px;
-  border: 1px solid #d8cfc0;
-  border-radius: 16px;
-  background: #fbf7ee;
-  color: #252321;
-}
-.course-introduction::backdrop { background: rgb(25 21 17 / 48%); }
-.course-introduction h2 { margin: 0 0 12px; font: 700 28px/1.15 Georgia, serif; }
-.course-introduction p { margin: 0 0 18px; line-height: 1.6; }
-.course-introduction button { padding: 8px 16px; border-radius: 8px; background: #741e1b; color: white; cursor: pointer; }
 @media (max-width: 820px) {
   .library-page .site-header nav { gap: clamp(3px, 1vw, 10px); flex-wrap: wrap; }
-  .library-page .site-header nav button { padding: 5px; font-size: clamp(10px, 1.65vw, 13px); white-space: nowrap; }
+  .library-page .site-header nav :is(button, a) { padding: 5px; font-size: clamp(10px, 1.65vw, 13px); white-space: nowrap; }
 }

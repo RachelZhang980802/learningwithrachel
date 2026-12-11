@@ -39,7 +39,7 @@
     const reviewBrand = reviewHeader?.querySelector('.review-brand');
     if (reviewHeader && reviewBrand && !reviewBrand.querySelector('img')) {
       reviewHeader.classList.add('shared-review-header');
-      reviewBrand.innerHTML = '<img src="https://assets.negentropylearning.com.cn/media/brand/fat-cat-wordmark.png" alt=""><span>NegentropyLearning<br>Western Culture</span>';
+      reviewBrand.innerHTML = '<img src="https://assets.negentropylearning.com.cn/media/brand/fat-cat-wordmark.png" alt=""><div>NegentropyLearning<span>Western Culture</span></div>';
     }
   };
 

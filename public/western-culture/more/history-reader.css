@@ -10,12 +10,12 @@
   align-content: start;
   isolation: isolate;
 }
-#reader > .reader-tools {
+#reader > .reader-toolbar {
   grid-area: 1 / 1;
   position: sticky;
   align-self: start;
   justify-self: center;
-  margin-top: calc(.4rem + env(safe-area-inset-top));
+  margin-top: var(--toolbar-top);
   left: auto;
   transform: none;
 }

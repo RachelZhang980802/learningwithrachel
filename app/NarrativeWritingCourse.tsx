@@ -17,8 +17,6 @@ import { initUnitTheoryArt } from "./unitTheoryArt";
 type NarrativeView =
   | "cover"
   | "intro"
-  | "objectives"
-  | "instructor"
   | "units"
   | "unit-one"
   | "unit-one-knowledge"
@@ -53,8 +51,6 @@ type NarrativeView =
 
 const viewHashes: Partial<Record<NarrativeView, string>> = {
   intro: "#intro",
-  objectives: "#objectives",
-  instructor: "#instructor",
   units: "#units",
   "unit-one": "#unit-one",
   "unit-one-knowledge": "#unit-one-knowledge",
@@ -118,8 +114,7 @@ function routeForHash(hash = ""): NarrativeView | null {
   const value = hash.toLowerCase();
   if (!value || value === "#cover") return "cover";
   if (value === "#intro") return "intro";
-  if (value === "#objectives") return "objectives";
-  if (value === "#instructor") return "instructor";
+  if (value === "#objectives" || value === "#instructor") return "intro";
   if (value === "#units") return "units";
   if (value === "#unit-one") return "unit-one";
   if (value === "#unit-one-knowledge") return "unit-one-knowledge";
@@ -176,14 +171,13 @@ export function NarrativeWritingCourse({ onHome }: { onHome: () => void }) {
     if (!root) return;
 
     const activeSlides = new Set<HTMLElement>();
-    if (route.view === "objectives" || route.view === "assessment") {
+    if (route.view === "assessment") {
       root.querySelectorAll<HTMLElement>(`main > [data-nav="${route.view}"]`).forEach((slide) => activeSlides.add(slide));
     } else {
-      const selectorByView: Record<Exclude<NarrativeView, "objectives" | "assessment">, string> = {
+      const selectorByView: Record<Exclude<NarrativeView, "assessment">, string> = {
         cover: "#cover",
         intro: "#intro",
-        instructor: "#instructor",
-        units: "#units",
+              units: "#units",
         "unit-one": "#unit-one",
         "unit-one-knowledge": "#unit-one-knowledge",
         "unit-two": "#unit-two",

@@ -29,6 +29,7 @@ export default function RootLayout({
     <html lang="en">
       <head>
         <link rel="stylesheet" href="/western-culture/shared-footer.css" />
+        <link rel="stylesheet" href="/site-navigation-type.css" />
         <link rel="preconnect" href="https://assets.negentropylearning.com.cn" crossOrigin="anonymous" />
       </head>
       <body className="antialiased"><EditableTextLayer>{children}</EditableTextLayer><UniversityFooter /></body>

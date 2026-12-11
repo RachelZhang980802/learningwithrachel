@@ -5,31 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>光明与黑暗 · 双页阅读</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="light-and-darkness.css">
+  <link rel="stylesheet" href="light-and-darkness.css?v=2">
   <script src="light-and-darkness.js" type="module"></script>
+  <script type="module" src="reader-toolbar.js"></script>
 </head>
 <body>
-  <div class="reader-tools" aria-label="阅读工具">
-    <a class="tool" href="landing.html#books">Back</a>
-    <div class="palette">
-      <button class="tool" id="highlight" type="button" aria-expanded="false" aria-controls="highlight-colors">Highlight</button>
-      <div id="highlight-colors" class="palette-panel" aria-label="莫兰迪高亮颜色">
-        <button type="button" data-color="rose" aria-label="雾玫瑰" title="雾玫瑰 · 自动标记人名"></button>
-        <button type="button" data-color="sage" aria-label="鼠尾草绿" title="鼠尾草绿"></button>
-        <button type="button" data-color="blue" aria-label="灰蓝" title="灰蓝 · 自动标记地名"></button>
-        <button type="button" data-color="sand" aria-label="沙米色" title="沙米色 · 自动标记时间"></button>
-        <button type="button" data-color="lilac" aria-label="雾紫" title="雾紫"></button>
-        <button id="undo-highlight" type="button" disabled>Undo</button>
-        <div class="entity-key" aria-label="正文自动标记颜色">
-          <span data-color="rose">人名</span>
-          <span data-color="blue">地名</span>
-          <span data-color="sand">时间</span>
+  <div class="reader-toolbar">
+    <button class="reader-toolbar-handle" type="button" aria-controls="reader-tools" aria-expanded="true" hidden></button>
+    <nav id="reader-tools" class="reader-tools" aria-label="阅读工具">
+      <a class="tool" href="landing.html#books">Back</a>
+      <div class="palette">
+        <button class="tool" id="highlight" type="button" aria-expanded="false" aria-controls="highlight-colors">Highlight</button>
+        <div id="highlight-colors" class="palette-panel" aria-label="莫兰迪高亮颜色">
+          <button type="button" data-color="rose" aria-label="雾玫瑰" title="雾玫瑰 · 自动标记人名"></button>
+          <button type="button" data-color="sage" aria-label="鼠尾草绿" title="鼠尾草绿"></button>
+          <button type="button" data-color="blue" aria-label="灰蓝" title="灰蓝 · 自动标记地名"></button>
+          <button type="button" data-color="sand" aria-label="沙米色" title="沙米色 · 自动标记时间"></button>
+          <button type="button" data-color="lilac" aria-label="雾紫" title="雾紫"></button>
+          <button id="undo-highlight" type="button" disabled>Undo</button>
+          <div class="entity-key" aria-label="正文自动标记颜色">
+            <span data-color="rose">人名</span>
+            <span data-color="blue">地名</span>
+            <span data-color="sand">时间</span>
+          </div>
         </div>
       </div>
-    </div>
-    <button class="tool" id="search" type="button" popovertarget="search-panel" aria-haspopup="dialog">Search</button>
-    <button class="tool" id="pages" type="button" popovertarget="pages-panel" aria-expanded="false" aria-controls="pages-panel">Page</button>
-    <a class="tool" href="#/page/13">Content</a>
+      <button class="tool" id="search" type="button" popovertarget="search-panel" aria-haspopup="dialog">Search</button>
+      <button class="tool" id="pages" type="button" popovertarget="pages-panel" aria-expanded="false" aria-controls="pages-panel">Page</button>
+      <a class="tool" href="#/page/13">Content</a>
+    </nav>
   </div>
   <div id="pages-panel" popover="auto" aria-label="跳转到原书页码">
     <form id="page-jump">

@@ -5,6 +5,7 @@ const get = id => document.getElementById(id);
 const viewer = get('viewer');
 const stage = get('stage');
 const canvas = get('picture');
+const slideLinks = document.querySelectorAll('[data-slide-link]');
 const context = canvas.getContext('2d', { alpha: false });
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const width = canvas.width;
@@ -78,6 +79,20 @@ function drawEffect(effect, elapsed) {
       for (let column = 0; column < 6; column++) {
         const offset = row % 2 ? cellWidth * (1 - progress) : 0;
         context.rect(x + column * cellWidth + offset, y + row * cellHeight, cellWidth * progress, cellHeight);
+      }
+    }
+  }
+  if (effect.type === 'random-bars' || effect.type === 'dissolve') {
+    const columns = effect.type === 'random-bars' ? 1 : 32;
+    const rows = 24;
+    const cellWidth = w / columns;
+    const cellHeight = h / rows;
+    for (let row = 0; row < rows; row++) {
+      for (let column = 0; column < columns; column++) {
+        const rank = (Math.imul(row + 1, 2654435761) ^ Math.imul(column + 1, 1597334677)) >>> 0;
+        if (rank / 4294967296 < progress) {
+          context.rect(x + column * cellWidth, y + row * cellHeight, cellWidth, cellHeight);
+        }
       }
     }
   }
@@ -175,6 +190,9 @@ function updateControls() {
   get('step').textContent = slide.steps.length ? 'Animation ' + step + ' / ' + slide.steps.length : '';
   stage.dataset.page = slide.number;
   stage.dataset.step = step;
+  for (const link of slideLinks) {
+    link.hidden = loading || slide.number !== Number(link.dataset.slide) || step < Number(link.dataset.step);
+  }
   stage.setAttribute('aria-label', 'Slide ' + slide.number + ': ' + (loading ? 'Loading' : ready || page < deck.length - 1 ? action : 'End of presentation'));
   get('slide-text').textContent = slide.text || '';
 }
@@ -201,6 +219,9 @@ async function showPage(index, { historyMode = 'push', forward = false } = {}) {
   try {
     await prepare(slide);
     if (ticket !== revision) return;
+    if (document.body.classList.contains('full-slide')) {
+      viewer.style.setProperty('--slide-backdrop', 'url("' + asset(slide.base) + '")');
+    }
     loading = false;
     updateControls();
     if (!reducedMotion.matches && forward && previousFinished && previousPage + 1 === page && slide.transition) {

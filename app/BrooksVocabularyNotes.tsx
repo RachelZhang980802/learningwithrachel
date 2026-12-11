@@ -42,7 +42,7 @@ const brooksTerms: VocabularyNoteTerm[] = [
   { key: "register", pattern: "registers?", label: "register", pos: "n.", ipa: "/ˈredʒɪstər/", definition: "A particular range or level of feeling, thought, or expression.", zh: "（情感或思想的）层次；范围" }
 ];
 
-export function VocabularyArticleBody({ paragraphs, terms, idPrefix, leadParagraph, heading, sectionHeadings = [], paragraphClassNames = [], className, paragraphTranslations = [], afterParagraph, unicodeWordBoundaries = false }: { paragraphs: readonly string[]; terms: readonly VocabularyNoteTerm[]; idPrefix: string; leadParagraph?: string; heading?: { title: string; byline: string; kicker?: string; subtitle?: string; deck?: string; sourceUrl?: string }; sectionHeadings?: readonly string[]; paragraphClassNames?: readonly (string | undefined)[]; className?: string; paragraphTranslations?: readonly string[]; afterParagraph?: (index: number) => ReactNode; unicodeWordBoundaries?: boolean }) {
+export function VocabularyArticleBody({ paragraphs, terms, idPrefix, leadParagraph, heading, sectionHeadings = [], paragraphClassNames = [], className, paragraphTranslations = [], afterParagraph, unicodeWordBoundaries = false }: { paragraphs: readonly string[]; terms: readonly VocabularyNoteTerm[]; idPrefix: string; leadParagraph?: string; heading?: { title: string; byline: string; kicker?: string; subtitle?: string; deck?: string; sourceUrl?: string; highlightTitle?: boolean }; sectionHeadings?: readonly string[]; paragraphClassNames?: readonly (string | undefined)[]; className?: string; paragraphTranslations?: readonly string[]; afterParagraph?: (index: number) => ReactNode; unicodeWordBoundaries?: boolean }) {
   const termsByKey = Object.fromEntries(terms.map((term) => [term.key, term])) as Record<string, VocabularyNoteTerm>;
   const wordStart = unicodeWordBoundaries ? "(?<![\\p{L}\\p{N}_])" : "\\b";
   const wordEnd = unicodeWordBoundaries ? "(?![\\p{L}\\p{N}_])" : "\\b";
@@ -143,7 +143,7 @@ export function VocabularyArticleBody({ paragraphs, terms, idPrefix, leadParagra
   }}>
     {heading && <header className="inquire-vocabulary-heading">
       {heading.kicker && <p className="inquire-publication-kicker">{heading.kicker}</p>}
-      <h1>{heading.title}</h1>
+      <h1>{heading.highlightTitle ? renderParagraph(heading.title, "title") : heading.title}</h1>
       {heading.subtitle && <p className="inquire-publication-dek">{heading.subtitle}</p>}
       {heading.deck && <p className="inquire-publication-dek">{heading.deck}</p>}
       {(heading.byline || heading.sourceUrl) && <p className="inquire-publication-byline">{heading.byline}{heading.sourceUrl && <> · <a href={heading.sourceUrl} target="_blank" rel="noreferrer">Original article ↗</a></>}</p>}

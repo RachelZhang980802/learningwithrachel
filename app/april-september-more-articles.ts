@@ -4159,7 +4159,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     "date": "2026.04.23",
     "period": "2026年04月",
     "folder": "0423 林伯虎 - 伊朗危机下，高市早苗过的如何？2",
-    "titleZh": "林伯虎 - 伊朗危机下，高市早苗过的如何？2",
+    "titleZh": "伊朗危机下，高市早苗过的如何？2",
     "title": "Iran Risks Are Smoke on the Water for Takaichi · Part 2",
     "topicEn": "Politics",
     "topicZh": "政治",

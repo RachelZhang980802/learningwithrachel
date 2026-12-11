@@ -63,13 +63,22 @@ button { cursor: pointer; }
 #close-translation { position: absolute; top: .45rem; right: .5rem; border: 0; border-radius: .3rem; background: transparent; color: inherit; font-size: 1.2rem; }
 #close-translation:hover { background: #ede8e0; }
 
-.reader-tools {
+.reader-toolbar {
+  --toolbar-top: calc(.4rem + env(safe-area-inset-top));
+  --toolbar-offset: 0px;
   position: fixed;
   z-index: 1;
-  top: calc(.4rem + env(safe-area-inset-top));
+  top: var(--toolbar-top);
   left: 50%;
   transform: translateX(-50%);
+  translate: 0 var(--toolbar-drag, var(--toolbar-offset));
   width: max-content;
+  pointer-events: none;
+  transition: translate 180ms ease-out;
+}
+.reader-toolbar[data-collapsed] { --toolbar-offset: calc(-100% - var(--toolbar-top)); }
+.reader-toolbar[data-dragging] { transition: none; }
+.reader-tools {
   display: flex;
   gap: .2rem;
   padding: .25rem;
@@ -77,6 +86,43 @@ button { cursor: pointer; }
   border-radius: 2rem;
   background: #fbf9f6f5;
   box-shadow: 0 3px 16px #30251b20;
+  pointer-events: auto;
+}
+.reader-toolbar[data-collapsed] .reader-tools { box-shadow: none; }
+.reader-toolbar-handle {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2.75rem;
+  height: 1.5rem;
+  padding: 0;
+  border: 1px solid #d7d0c7;
+  border-top: 0;
+  border-radius: 0 0 .7rem .7rem;
+  background: #fbf9f6f5;
+  color: inherit;
+  cursor: grab;
+  pointer-events: auto;
+  touch-action: none;
+  user-select: none;
+}
+.reader-toolbar-handle:hover { background: #ede8e0; }
+.reader-toolbar-handle:active { cursor: grabbing; }
+.reader-toolbar-handle::after {
+  content: '';
+  display: inline-block;
+  width: .43rem;
+  height: .43rem;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(.14rem) rotate(225deg);
+}
+.reader-toolbar-handle[aria-expanded="false"]::after {
+  transform: translateY(-.1rem) rotate(45deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .reader-toolbar { transition: none; }
 }
 .tool {
   display: block;

@@ -53,6 +53,7 @@ import { februaryMarchMoreArticles } from "./february-march-more-articles";
 import { aprilSeptemberMoreArticles } from "./april-september-more-articles";
 import { octoberNovemberMoreArticles } from "./october-november-more-articles";
 import { novemberNewHandouts } from "./november-new-handouts";
+import { late2026Handouts } from "./late-2026-handouts";
 import { articleStudioConfigs } from "./article04StudioConfig";
 import { article05StudioConfig } from "./article05StudioConfig";
 import { articleStudioConfigs0610 } from "./article06to10StudioConfig";
@@ -324,7 +325,6 @@ function Arrow({ direction }: { direction: "left" | "right" }) {
 }
 
 function Header({ view, onNavigate, onHome }: { view: View; onNavigate: (view: View) => void; onHome?: () => void }) {
-  const intro = useRef<HTMLDialogElement>(null);
   const Brand = view === "index" ? "a" : "button";
   const writingNav = [
     ["Home", "/"], ["Library", "/?open=library"], ["Inquire Lab", "/?open=inquire"],
@@ -343,7 +343,7 @@ function Header({ view, onNavigate, onHome }: { view: View; onNavigate: (view: V
           <a key={href} href={href} className={label === "Writing" ? "is-current" : undefined}>{label}</a>
         )) : <>
         <button onClick={onHome ?? (() => onNavigate("library"))}>Home</button>
-        <button type="button" onClick={() => intro.current?.showModal()}>Course Introduction</button>
+        <a href="/course-introductions/integrated/index.html">Course Introduction</a>
         {(["library", "guide", "index", "about"] as View[]).map((item) => (
           <button key={item} className={view === item ? "is-current" : ""} onClick={() => item === "about" ? window.location.assign("/examination") : onNavigate(item)}>
             {item === "about" ? "Examination" : item === "guide" ? "Inquire Lab" : item === "index" ? "Writing" : item[0].toUpperCase() + item.slice(1)}
@@ -351,13 +351,6 @@ function Header({ view, onNavigate, onHome }: { view: View; onNavigate: (view: V
         ))}
         </>}
       </nav>
-      {view !== "index" && (
-        <dialog ref={intro} className="course-introduction" aria-labelledby="integrated-course-introduction">
-          <h2 id="integrated-course-introduction">Course Introduction</h2>
-          <p>Integrated English develops close reading, critical inquiry, and writing. Begin with ten readings in the Library, build on them in Inquire Lab, then apply what you learn in Writing and review it in Examination.</p>
-          <form method="dialog"><button type="submit">Close</button></form>
-        </dialog>
-      )}
     </header>
   );
 }
@@ -849,7 +842,10 @@ const inquirySets: InquiryPrompt[][] = [
   ],
 ];
 
-const allMoreArticles: readonly JanuaryMoreArticle[] = [...januaryMoreArticles, ...februaryMarchMoreArticles, ...aprilSeptemberMoreArticles, ...octoberNovemberMoreArticles, ...novemberNewHandouts];
+const allMoreArticles: readonly JanuaryMoreArticle[] = [
+  ...januaryMoreArticles, ...februaryMarchMoreArticles, ...aprilSeptemberMoreArticles,
+  ...octoberNovemberMoreArticles, ...novemberNewHandouts, ...late2026Handouts,
+];
 const moreReadingTopics: MoreReadingTopic[] = allMoreArticles.map((article) => ({
   key: article.key,
   date: article.date,
@@ -857,6 +853,7 @@ const moreReadingTopics: MoreReadingTopic[] = allMoreArticles.map((article) => (
   zh: article.topicZh,
   articleEn: article.title,
   articleZh: article.titleZh,
+  url: article.url,
 }));
 
 const periodKeyForTopic = (topic: MoreReadingTopic) => topic.date.slice(0, 7).replace(".", "");
@@ -910,6 +907,7 @@ function InquireLab({ onNavigate, onHome }: { onNavigate: (view: View) => void; 
   const [frontQuestion, setFrontQuestion] = useState(0);
   const [selectedQuestion, setSelectedQuestion] = useState<number | null>(null);
   const [selectedResource, setSelectedResource] = useState<number | null>(null);
+  const [archiveYearsOpen, setArchiveYearsOpen] = useState(true);
   const [selectedMoreArchiveKey, setSelectedMoreArchiveKey] = useState<string | null>(null);
   const [selectedMoreArticle, setSelectedMoreArticle] = useState<InquireFeatureArticle | null>(null);
   const [selectedJanuaryArticle, setSelectedJanuaryArticle] = useState<JanuaryMoreArticle | null>(null);
@@ -1177,15 +1175,15 @@ function InquireLab({ onNavigate, onHome }: { onNavigate: (view: View) => void; 
     <main className={`inquire-page${selectedMorePeriod ? " is-more-page" : ""}`} data-archive-year={selectedMoreYear}>
       <Header view="guide" onNavigate={onNavigate} onHome={onHome} />
       {!selectedMorePeriod && <section className="inquire-picker" aria-label="Inquire Lab resources">
-        <nav className="inquire-more-inline" aria-labelledby="inquire-more-title">
-          <p className="eyebrow" id="inquire-more-title">MORE</p>
-          <div className="inquire-more-period-links">
+        <nav className="inquire-more-inline" aria-label="External reading archives">
+          <button type="button" className="inquire-more-toggle" aria-expanded={archiveYearsOpen} aria-controls="inquire-archive-years"
+            onClick={() => setArchiveYearsOpen(open => !open)}>MORE</button>
+          <div id="inquire-archive-years" className="inquire-more-period-links" hidden={!archiveYearsOpen}>
             {moreArchiveYears.map((year) => <button type="button" className="inquire-more-period-link" key={year} onClick={() => openMoreArchive(year)}>{year}</button>)}
           </div>
         </nav>
-        <nav className="inquire-path" aria-labelledby="inquire-path-title">
+        <nav className="inquire-path" aria-label="Reading path">
           <div className="inquire-path-heading">
-            <p className="eyebrow" id="inquire-path-title">The Reading Path</p>
             <button type="button" className="inquire-path-jump" onClick={() => setReadingTarget("inquire-reading")}>
               {opensPublication ? "Continue reading" : isTaskTopic ? "View tasks" : "View questions"} <span aria-hidden="true">↓</span>
             </button>
@@ -1268,7 +1266,7 @@ function InquireLab({ onNavigate, onHome }: { onNavigate: (view: View) => void; 
               </> : selectedFeatureArticle ? <>
                 {selectedMorePeriodKey && <button type="button" className="inquire-more-back" onClick={() => openMoreArchive(selectedMorePeriodKey)}>← {selectedMorePeriodKey}</button>}
                 <p className="eyebrow">{selectedFeatureArticle.eyebrow}</p>
-                {selectedFeatureArticle !== catLadiesArticle && <>
+                {selectedFeatureArticle !== catLadiesArticle && !selectedJanuaryArticle?.highlightTitle && <>
                   <h1>{publicationSource ? <a href={publicationSource} target="_blank" rel="noreferrer">{selectedFeatureArticle.title}</a> : selectedFeatureArticle.title}</h1>
                   <p className="inquire-publication-byline">{selectedFeatureArticle.byline}</p>
                 </>}
@@ -1450,7 +1448,15 @@ function JanuaryExternalArticleBody({ article }: { article: JanuaryMoreArticle }
     zh: term.zh || januaryVocabularyZhByArticle[article.key]?.[term.form] || term.meaning,
   }));
   return <div className="more-external-article">
-    <VocabularyArticleBody paragraphs={article.paragraphs} terms={terms} idPrefix={`${article.key}-note`} paragraphTranslations={article.paragraphTranslations} unicodeWordBoundaries />
+    <VocabularyArticleBody
+      paragraphs={article.paragraphs}
+      paragraphTranslations={article.paragraphTranslations}
+      sectionHeadings={article.sectionHeadings}
+      terms={terms}
+      heading={article.highlightTitle ? { title: article.title, byline: article.byline, sourceUrl: article.url, highlightTitle: true } : undefined}
+      idPrefix={`${article.key}-note`}
+      unicodeWordBoundaries
+    />
     <section className="january-exercises" aria-labelledby={`${article.key}-exercises-title`}>
       <hr />
       <h2 id={`${article.key}-exercises-title`}>Exercises</h2>

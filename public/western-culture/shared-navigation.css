@@ -1,3 +1,5 @@
+@import url("/site-navigation-type.css");
+
 /* Common long frosted-glass header used across the site's navigation bars. */
 .glass-nav.shared-glass-nav{
   position:relative;inset:auto;top:auto;right:auto;left:auto;z-index:30;

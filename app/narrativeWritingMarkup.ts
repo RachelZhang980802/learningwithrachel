@@ -420,11 +420,9 @@ export const narrativeWritingMarkup = addDefinitionsAndExamples(String.raw`
         <span id="narrative-home-slot"></span>
         <span id="narrative-home-action-slot"></span>
         <a href="#intro" data-nav-link="intro">Course Introduction</a>
-        <a href="#objectives" data-nav-link="objectives">Objectives</a>
-        <a href="#instructor" data-nav-link="instructor">Instructor</a>
+        <a href="#assessment" data-nav-link="assessment">Assessment</a>
         <a href="/narrative-course/books/landing.html" data-nav-link="writing-storybook">The Book</a>
         <a href="#units" data-nav-link="units">Units</a>
-        <a href="#assessment" data-nav-link="assessment">Assessment</a>
         <a href="#reading" data-nav-link="reading">Reading</a>
       </nav>
     </header>
@@ -432,14 +430,7 @@ export const narrativeWritingMarkup = addDefinitionsAndExamples(String.raw`
     <main>
       <section class="slide cover-slide" id="cover" aria-labelledby="cover-title">
         <div class="cover-content">
-          <div class="brand-mark" aria-label="Narrative Writing">
-            <span></span><span></span><span></span><span></span>
-          </div>
-          <p class="brand-caption">Narrative Writing</p>
           <h1 id="cover-title" class="cover-title cover-title--interactive" data-interactive-title="Write What Matters" aria-label="Write What Matters">Write What Matters</h1>
-          <p class="cover-meta">2026–2027-1 Narrative Writing</p>
-          <p class="cover-meta">Zhang Rongrong | Rachel | 2026.9.17</p>
-          <a class="black-button" href="#intro">Course introduction</a>
         </div>
         <div class="cover-books-wrap" role="group" aria-label="Six narrative writing unit books">
           <div class="cover-book" style="--book-x: 0.933333%; --book-width: 15.933333%"><img src="https://assets.negentropylearning.com.cn/narrative-writing/assets/cover-book-01.png" width="239" height="426" alt="01 — Life and Value" draggable="false" /></div>
@@ -451,114 +442,8 @@ export const narrativeWritingMarkup = addDefinitionsAndExamples(String.raw`
         </div>
       </section>
 
-      <section class="slide intro-slide" id="intro" data-nav="intro" aria-labelledby="intro-title">
-        <div class="slide-header">
-          <div>
-            <h2>Narrative Writing</h2>
-            <p>COURSE INTRODUCTION</p>
-          </div>
-        </div>
-        <div class="intro-grid">
-          <div class="intro-title-block">
-            <p class="section-kicker">COURSE INTRODUCTION</p>
-            <h1 id="intro-title">Why learn<br />this course?</h1>
-            <div class="narrative-card" aria-label="The narrative arc">
-              <p>01 / THE NARRATIVE ARC</p>
-              <div class="narrative-letter">N<span class="narrative-arc"></span></div>
-              <small>Read life closely.<br />Write with attention.</small>
-            </div>
-            <p class="aside-note">Narrative writing starts<br />with what you notice.</p>
-          </div>
-          <article class="yellow-note">
-            <p>Through this course, students will develop an appreciation for effective narrative writing, mastering key techniques in storytelling. You’ll draw upon your existing experience with Chinese narrative writing while enhancing your command of English vocabulary and grammar. By learning to keenly observe and reflect on life, students will ultimately acquire the skills to tell vivid and engaging stories in English.</p>
-            <div class="note-rule"></div>
-            <div class="three-words"><span><i class="dot coral"></i>OBSERVE</span><span><i class="dot blue"></i>REFLECT</span><span><i class="dot green"></i>TELL</span></div>
-          </article>
-        </div>
-      </section>
-
-      <section class="slide objective-slide objective-1" id="objectives" data-nav="objectives" aria-labelledby="objective-1-title">
-        <div class="slide-header">
-          <div><h2>Narrative Writing</h2><p>COURSE OBJECTIVES</p></div>
-        </div>
-        <div class="objective-content">
-          <div class="objective-label"><span></span><p>OBJECTIVE 01 / 05</p></div>
-          <h1 id="objective-1-title">1) Master 8,000–10,000 words, use<br class="desktop-only" /> 2,000 common expressions and write a<br class="desktop-only" /> 200-word narrative essay within 30 minutes<br class="desktop-only" /> with clear organization and correct grammar.</h1>
-        </div>
-        <div class="objective-art art-clock"><span class="mini-tag">8K–10K</span><span class="art-line"></span><span class="clock-face">◷</span><b>30′</b></div>
-        <div class="slide-footer"><span><i class="dot coral"></i>VOCABULARY · EXPRESSION · GRAMMAR</span><strong>01 / 05</strong></div>
-      </section>
-
-      <section class="slide objective-slide objective-2" data-nav="objectives" aria-labelledby="objective-2-title">
-        <div class="slide-header"><div><h2>Narrative Writing</h2><p>COURSE OBJECTIVES</p></div></div>
-        <div class="objective-content">
-          <div class="objective-label"><span></span><p>OBJECTIVE 02 / 05</p></div>
-          <h1 id="objective-2-title">2) Understand narrative writing basics<br class="desktop-only" /> [five elements], use grammar and<br class="desktop-only" /> sentence connections correctly, and write<br class="desktop-only" /> coherent, well-structured sentences and<br class="desktop-only" /> paragraphs with clear detail and unity.</h1>
-        </div>
-        <div class="objective-art art-steps"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span></div>
-        <div class="slide-footer"><span><i class="dot yellow"></i>FIVE ELEMENTS · GRAMMAR · CONNECTION</span><strong>02 / 05</strong></div>
-      </section>
-
-      <section class="slide objective-slide objective-3" data-nav="objectives" aria-labelledby="objective-3-title">
-        <div class="slide-header"><div><h2>Narrative Writing</h2><p>COURSE OBJECTIVES</p></div></div>
-        <div class="objective-content">
-          <div class="objective-label"><span></span><p>OBJECTIVE 03 / 05</p></div>
-          <h1 id="objective-3-title">3) Use varied sentence structures and<br class="desktop-only" /> rhetorical techniques to write expressively,<br class="desktop-only" /> while developing peer collaboration, reading,<br class="desktop-only" /> and presentation skills.</h1>
-        </div>
-        <div class="objective-art art-dialogue"><span class="speech one">—</span><span class="speech two">—</span><span class="blue-thread"></span><span class="pink-arrow">➜</span></div>
-        <div class="slide-footer"><span><i class="dot blue"></i>RHETORIC · READING · PRESENTATION</span><strong>03 / 05</strong></div>
-      </section>
-
-      <section class="slide objective-slide objective-4" data-nav="objectives" aria-labelledby="objective-4-title">
-        <div class="slide-header"><div><h2>Narrative Writing</h2><p>COURSE OBJECTIVES</p></div></div>
-        <div class="objective-content">
-          <div class="objective-label"><span></span><p>OBJECTIVE 04 / 05</p></div>
-          <h1 id="objective-4-title">4) Cultivate self-directed learning,<br class="desktop-only" /> problem-solving abilities, and reflective habits,<br class="desktop-only" /> with a focus on planning, monitoring, and<br class="desktop-only" /> reflecting on the learning process.</h1>
-        </div>
-        <div class="objective-art art-check"><span>✓</span><b>＋</b><i>◉</i></div>
-        <div class="slide-footer"><span><i class="dot green"></i>PLANNING · MONITORING · REFLECTION</span><strong>04 / 05</strong></div>
-      </section>
-
-      <section class="slide objective-slide objective-5" data-nav="objectives" aria-labelledby="objective-5-title">
-        <div class="slide-header"><div><h2>Narrative Writing</h2><p>COURSE OBJECTIVES</p></div></div>
-        <div class="objective-content">
-          <div class="objective-label"><span></span><p>OBJECTIVE 05 / 05</p></div>
-          <h1 id="objective-5-title">5) Balance language skills with critical<br class="desktop-only" /> thinking and innovation, fostering teamwork,<br class="desktop-only" /> reflection, evaluation, and communication<br class="desktop-only" /> skills through collaborative learning.</h1>
-        </div>
-        <div class="objective-art art-collab"><i></i><i></i><i></i><b>★</b></div>
-        <div class="slide-footer"><span><i class="dot pink"></i>THINKING · INNOVATION · COLLABORATION</span><strong>05 / 05</strong></div>
-      </section>
-
-      <section class="slide instructor-slide" id="instructor" data-nav="instructor" aria-labelledby="instructor-title">
-        <div class="slide-header"><div><h2>Narrative Writing</h2><p>TEACHER INTRODUCTION</p></div></div>
-        <div class="instructor-top">
-          <div>
-            <h1 id="instructor-title">Zhang Rongrong</h1>
-            <p class="chinese-name">张榕榕 <span>·</span> Rachel</p>
-            <p class="role-line">Narrative Writing · Course Instructor</p>
-          </div>
-          <figure class="instructor-photo"><img src="https://assets.negentropylearning.com.cn/narrative-writing/assets/instructor.png" alt="Zhang Rongrong standing beside a lake" /><figcaption>Zhang Rongrong · Rachel</figcaption></figure>
-        </div>
-        <div class="rule"></div>
-        <p class="section-kicker">HIGHLIGHTS</p>
-        <div class="highlight-block">
-          <h3><span class="bar coral"></span>01 / RESEARCH</h3>
-          <p class="highlight-stat"><span>1 book review</span> · <span>3 research articles</span> · <span>1 NSSFC project</span></p>
-          <ul class="highlight-list">
-            <li><b>a.</b> Published 1 book review in <strong>Patterns of Prejudice</strong> indexed in <strong>SSCI and A&amp;HCI.</strong></li>
-            <li><b>b.</b> Published 3 research articles in international and national journals, e.g. <strong>China-US Journal of Humanities.</strong></li>
-            <li><b>c.</b> Participated in 1 project funded by the <strong>National Social Science Fund of China (NSSFC)</strong>, focusing on <strong>Pulitzer-winning poetry.</strong></li>
-          </ul>
-        </div>
-        <div class="rule"></div>
-        <div class="teaching-block">
-          <h3><span class="bar blue"></span>02 / TEACHING</h3>
-          <div class="teaching-grid">
-            <div><h4>Second Prize · 2025</h4><p>FLTRP Star Teacher Contest<br /><span>Special Track: Curriculum Ideology &amp; Politics Case</span></p></div>
-            <div><h4>Third Prize · 2025</h4><p>The Third Teaching Skills Competition for Newly Appointed Faculty,<br /><span>China West Normal University.</span></p></div>
-          </div>
-          <div class="contact-chip"><span>WAYS OF CONTACT</span><b>15620501207</b></div>
-        </div>
+      <section class="slide intro-slide" id="intro" data-nav="intro" aria-label="Narrative Writing Course Introduction">
+        <iframe class="course-introduction-deck" src="/course-introductions/narrative/index.html" title="Narrative Writing Course Introduction" loading="lazy" allowfullscreen></iframe>
       </section>
 
       <section class="slide units-slide" id="units" data-nav="units" aria-labelledby="units-title">

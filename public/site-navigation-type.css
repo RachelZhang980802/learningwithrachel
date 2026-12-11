@@ -1,0 +1,54 @@
+/* Library's type and wordmark scale for the frosted site navigation. */
+:root {
+  --site-nav-font: Futura, "Avenir Next", "Century Gothic", "Trebuchet MS", sans-serif;
+  --site-nav-mark-size: 52px;
+  --site-nav-brand-size: clamp(16px, 1.35vw, 20px);
+  --site-nav-link-size: 14px;
+}
+
+@media (max-width: 850px) {
+  :root {
+    --site-nav-brand-size: clamp(13px, 1.8vw, 15px);
+    --site-nav-link-size: 11px;
+  }
+}
+
+@media (max-width: 820px) {
+  :root { --site-nav-link-size: clamp(10px, 1.65vw, 13px); }
+}
+
+@media (max-width: 600px) {
+  :root {
+    --site-nav-mark-size: 42px;
+    --site-nav-brand-size: 12px;
+  }
+}
+
+body :is(.library-page, .simple-page, .inquire-page, .reading-page) .site-header .brand-name,
+body .learning-primary-nav .learning-primary-brand,
+body .narrative-course[data-narrative-view] .nav-pill .narrative-site-brand,
+body .glass-nav.shared-glass-nav .shared-nav-brand,
+body .review-site-header.shared-review-header .review-brand {
+  font: 500 var(--site-nav-brand-size)/1 var(--site-nav-font);
+  letter-spacing: -.025em;
+}
+
+body :is(.library-page, .simple-page, .inquire-page, .reading-page) .site-header .ink-mark,
+body .learning-primary-nav .learning-primary-brand img,
+body .narrative-course[data-narrative-view] .nav-pill .narrative-site-brand img,
+body .glass-nav.shared-glass-nav .shared-nav-brand img,
+body .review-site-header.shared-review-header .review-brand img {
+  width: var(--site-nav-mark-size);
+  height: var(--site-nav-mark-size);
+  flex: 0 0 auto;
+}
+
+body :is(.library-page, .simple-page, .inquire-page, .reading-page) .site-header nav :is(button, a),
+body .learning-primary-nav :is(button, a),
+body .narrative-course[data-narrative-view] .nav-pill > a[data-nav-link],
+body .narrative-course[data-narrative-view] .nav-pill .narrative-home-button,
+body .glass-nav.shared-glass-nav .nav-item,
+body .review-site-header.shared-review-header .glass-nav.shared-glass-nav .nav-item {
+  font: 400 var(--site-nav-link-size)/normal var(--site-nav-font);
+  letter-spacing: 0;
+}

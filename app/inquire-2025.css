@@ -6,7 +6,6 @@
 }
 .inquire25-page .inquire-more-periods,
 .inquire25-page .inquire-publication.is-reading-detail {
-  background: linear-gradient(125deg, #fffdfaf0, #fae3e9e8);
   border-color: #fff9f8;
 }
 .inquire25-page .inquire-more-periods button span,
@@ -55,9 +54,6 @@
 .inquire25-page .inquire-more-period-link:focus-visible {
   outline: 2px solid #8b3556;
   outline-offset: 3px;
-}
-.inquire25-page .inquire-publication.is-reading-detail {
-  background: linear-gradient(145deg, #fffdf7fa, #fff7f3f7 75%, #faeaf0f5);
 }
 .inquire25-page .inquire-publication.is-reading-detail .eyebrow,
 .inquire25-page .inquire-publication.is-reading-detail .inquire-more-back {

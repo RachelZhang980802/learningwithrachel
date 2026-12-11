@@ -5,32 +5,36 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Narrative Writing · Book Reader</title>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/western-culture/more/light-and-darkness.css">
-  <link rel="stylesheet" href="/western-culture/more/history-reader.css?v=4">
+  <link rel="stylesheet" href="/western-culture/more/light-and-darkness.css?v=2">
+  <link rel="stylesheet" href="/western-culture/more/history-reader.css?v=5">
   <link rel="stylesheet" href="narrative-reader.css?v=4">
   <script type="module" src="/western-culture/more/history-reader.js?v=5"></script>
+  <script type="module" src="/western-culture/more/reader-toolbar.js"></script>
 </head>
 <body>
   <main id="reader" aria-label="Original book pages">
-  <nav class="reader-tools" aria-label="Reading tools">
-    <a class="tool" href="landing.html#books">Back</a>
-    <div class="palette">
-      <button class="tool" id="highlight" type="button" aria-expanded="false" aria-controls="highlight-colors">Highlight</button>
-      <div class="palette-panel" id="highlight-colors" aria-label="Highlight controls">
-        <button type="button" data-color="rose" title="Dusty rose" aria-label="Dusty rose highlight"></button>
-        <button type="button" data-color="sage" title="Sage" aria-label="Sage highlight"></button>
-        <button type="button" data-color="blue" title="Slate blue" aria-label="Slate blue highlight"></button>
-        <button type="button" data-color="sand" title="Sand" aria-label="Sand highlight"></button>
-        <button type="button" data-color="lilac" title="Muted lilac" aria-label="Muted lilac highlight"></button>
-        <button class="palette-action" type="button" id="new-note">Note</button>
-        <button class="palette-action" type="button" id="list-notes" popovertarget="notes-panel">Notes</button>
-        <button type="button" id="undo-highlight" disabled>Undo</button>
-      </div>
+    <div class="reader-toolbar">
+      <button class="reader-toolbar-handle" type="button" aria-controls="reader-tools" aria-expanded="true" hidden></button>
+      <nav id="reader-tools" class="reader-tools" aria-label="Reading tools">
+        <a class="tool" href="landing.html#books">Back</a>
+        <div class="palette">
+          <button class="tool" id="highlight" type="button" aria-expanded="false" aria-controls="highlight-colors">Highlight</button>
+          <div class="palette-panel" id="highlight-colors" aria-label="Highlight controls">
+            <button type="button" data-color="rose" title="Dusty rose" aria-label="Dusty rose highlight"></button>
+            <button type="button" data-color="sage" title="Sage" aria-label="Sage highlight"></button>
+            <button type="button" data-color="blue" title="Slate blue" aria-label="Slate blue highlight"></button>
+            <button type="button" data-color="sand" title="Sand" aria-label="Sand highlight"></button>
+            <button type="button" data-color="lilac" title="Muted lilac" aria-label="Muted lilac highlight"></button>
+            <button class="palette-action" type="button" id="new-note">Note</button>
+            <button class="palette-action" type="button" id="list-notes" popovertarget="notes-panel">Notes</button>
+            <button type="button" id="undo-highlight" disabled>Undo</button>
+          </div>
+        </div>
+        <button class="tool" id="search" type="button" popovertarget="search-panel">Search</button>
+        <button class="tool" type="button" popovertarget="pages-panel">Page</button>
+        <a class="tool" id="contents" href="#/page/1">Content</a>
+      </nav>
     </div>
-    <button class="tool" id="search" type="button" popovertarget="search-panel">Search</button>
-    <button class="tool" type="button" popovertarget="pages-panel">Page</button>
-    <a class="tool" id="contents" href="#/page/1">Content</a>
-  </nav>
   <div id="pages-panel" popover="auto" aria-label="Jump to page">
     <form id="page-jump">
       <label for="printed-page" class="sr-only">Printed page or PDF page</label>

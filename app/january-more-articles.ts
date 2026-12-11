@@ -1,7 +1,7 @@
 // Handout-verified January 2026 external readings. Source PDFs are user-provided.
 export type JanuaryMoreVocabulary = { form: string; headword?: string; pos: string; meaning: string; definition: string; zh: string; ipa?: string };
 export type JanuaryMoreExerciseOption = { label: string; text: string; marked: readonly string[]; zh?: string };
-export type JanuaryMoreArticle = { key: string; date: string; period: string; folder: string; titleZh: string; title: string; topicEn: string; topicZh: string; byline: string; paragraphs: readonly string[]; paragraphTranslations: readonly string[]; vocabulary: readonly JanuaryMoreVocabulary[]; exerciseVocabularyPrompts: readonly string[]; exerciseChoicePrompt: string; exerciseChoiceMarked: readonly string[]; exerciseOptions: readonly JanuaryMoreExerciseOption[]; exerciseTranslationPrompt: string; answerVocabularyList: readonly string[]; answerChoice: string; answerTranslation: string };
+export type JanuaryMoreArticle = { key: string; date: string; period: string; folder: string; titleZh: string; title: string; topicEn: string; topicZh: string; byline: string; url?: string; highlightTitle?: boolean; paragraphs: readonly string[]; paragraphTranslations: readonly string[]; sectionHeadings?: readonly string[]; vocabulary: readonly JanuaryMoreVocabulary[]; exerciseVocabularyPrompts: readonly string[]; exerciseChoicePrompt: string; exerciseChoiceMarked: readonly string[]; exerciseOptions: readonly JanuaryMoreExerciseOption[]; exerciseTranslationPrompt: string; answerVocabularyList: readonly string[]; answerChoice: string; answerTranslation: string };
 export const januaryMoreArticles: readonly JanuaryMoreArticle[] = [
   {
     "key": "jan0104",

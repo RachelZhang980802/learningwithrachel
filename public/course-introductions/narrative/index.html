@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Narrative Writing Course Introduction</title>
+  <link rel="stylesheet" href="/narrative-course/unit-five-theme/style.css">
+  <link rel="stylesheet" href="../layout.css">
+  <script src="slides.js" defer></script>
+  <script src="/narrative-course/unit-five-theme/viewer.js?v=slide-links" defer></script>
+</head>
+<body class="full-slide">
+  <div class="viewer" id="viewer">
+    <a class="deck-back" href="/#cover" target="_parent">← Back</a>
+    <main class="theatre">
+      <button class="stage" id="stage" type="button">
+        <canvas id="picture" width="1600" height="900" aria-hidden="true"></canvas>
+      </button>
+      <div class="slide-links">
+        <a id="assessment-link" data-slide-link data-slide="11" data-step="5" href="/#assessment" target="_parent" aria-label="one task — open Assessment" hidden></a>
+      </div>
+      <p class="sr-only" id="slide-text"></p>
+    </main>
+
+    <footer class="console">
+      <nav class="transport" aria-label="Slide controls">
+        <div class="position">
+          <button class="page-number" id="jump-toggle" type="button" aria-label="Jump to slide" aria-expanded="false" aria-controls="jump"><strong id="current">01</strong><span>/</span><span id="total">11</span></button>
+          <form class="jump" id="jump" hidden>
+            <label for="jump-page">Jump to slide</label>
+            <div><input id="jump-page" type="number" min="1" max="11" required inputmode="numeric"><button type="submit">Go</button></div>
+          </form>
+        </div>
+        <button id="prev" type="button" title="Previous slide (Up arrow)" aria-label="Previous slide"><span class="arrow left" aria-hidden="true"></span></button>
+        <button id="advance" class="advance" type="button" title="Continue (Space or Right arrow)"><span id="advance-label">Play animation</span><span class="arrow right" aria-hidden="true"></span></button>
+        <button id="next" type="button" title="Next slide (Down arrow)" aria-label="Next slide"><span class="arrow right" aria-hidden="true"></span></button>
+        <button id="replay" type="button" title="Replay slide (R)" aria-label="Replay slide"><span class="replay-icon" aria-hidden="true"></span></button>
+        <button id="fullscreen" type="button" title="Full screen (F)" aria-label="Full screen"><span class="fullscreen-icon" aria-hidden="true"></span></button>
+      </nav>
+      <span class="sr-only" id="step" role="status" aria-live="polite"></span>
+    </footer>
+    <button class="exit-presentation" id="exit-presentation" type="button" hidden>Exit full screen</button>
+  </div>
+</body>
+</html>
