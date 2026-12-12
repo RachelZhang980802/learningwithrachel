@@ -79,3 +79,55 @@
   color: #792f1d;
 }
 .reference-answer-source[hidden] { display: none; }
+
+.fixed-answer-blank {
+  transform: none;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: inset 0 -2px #3e918a88;
+}
+.fixed-answer-blank:is(:hover, :focus-visible, [aria-expanded="true"]) {
+  background: #a6e1da5c;
+}
+.fixed-answer-blank::before,
+.fixed-answer-blank::after { display: none; }
+
+.fixed-answer-centered {
+  transform: translateY(-100%);
+  color: #741e1b;
+  text-align: center;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.supplementary-answer-layer .fixed-answer-centered {
+  color: #940b12;
+}
+
+.reference-answer-popup.reference-answer-below {
+  position: static;
+  width: min(60ch, calc(100% - 2rem));
+  max-height: none;
+  margin: .5rem auto 1rem;
+  color: #741e1b;
+}
+.reference-answer-popup[hidden] { display: none; }
+
+.fixed-answer-blank.fixed-answer-check {
+  color: #741e1b;
+  font-size: clamp(7px, 2cqw, 12px);
+  box-shadow: none;
+}
+
+.fixed-answer-blank.fixed-answer-choice {
+  box-shadow: none;
+}
+.fixed-answer-blank.fixed-answer-choice:is(:hover, :focus-visible, [aria-expanded="true"]) {
+  background: transparent;
+}
+.fixed-answer-choice-mark {
+  transform: none;
+  border-bottom: 2px solid #741e1b;
+  pointer-events: none;
+}

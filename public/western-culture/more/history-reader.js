@@ -1,7 +1,7 @@
 import {requestChineseTranslation} from './translation-helper.js';
 
 const narrative = document.documentElement.dataset.readerCollection === 'narrative'
-  ? await import('/narrative-course/books/narrative-reader-adapter.js?v=3')
+  ? await import('/narrative-course/books/narrative-reader-adapter.js?v=12')
   : null;
 const query = new URLSearchParams(location.search);
 const available = narrative?.books || ['holt', 'mcdougal', 'mythology'];
@@ -134,7 +134,17 @@ function makeLeaf(page, fallbackSize) {
     element.style.top = (y + (angle < -45 || angle > 135 ? height : 0)) * 100 + '%';
     element.textContent = line.text;
     if (line.review) element.title = 'OCR review · ' + label + ' · ' + Math.round(x * 100) + '% from left, ' + Math.round(y * 100) + '% from top';
-    if (page.links?.some(([box]) => inBox(box, x + width / 2, y + height / 2))) element.classList.add('is-link');
+    const link = page.links?.find(([box]) => inBox(box, x + width / 2, y + height / 2));
+    if (link) {
+      element.classList.add('is-link');
+      element.setAttribute('role', 'link');
+      element.tabIndex = 0;
+      element.addEventListener('keydown', event => {
+        if (event.key !== 'Enter' && event.key !== ' ') return;
+        event.preventDefault();
+        go(link[1]);
+      });
+    }
     layer.append(element);
     return {...line, element};
   });
@@ -152,7 +162,8 @@ function layout() {
     const [width, height] = view?.size || defaultSize;
     return width / height;
   });
-  const height = Math.max(1, spread.clientWidth / (ratios[0] + ratios[1]));
+  const availableHeight = manifest.fitViewport ? document.documentElement.clientHeight : Infinity;
+  const height = Math.max(1, Math.min(availableHeight, spread.clientWidth / (ratios[0] + ratios[1])));
   [...spread.children].forEach((leaf, index) => {
     leaf.style.width = height * ratios[index] + 'px';
     leaf.style.height = height + 'px';
@@ -304,6 +315,7 @@ function searchable(page) {
 }
 
 async function translateAt(view, lineIndex, event, x, y) {
+  if (manifest.translation === false) return;
   const request = ++translationVersion;
   let sentence;
   let storedTranslation;
@@ -368,10 +380,11 @@ async function render() {
   closeTranslation();
   get('previous-page').disabled = current === 0;
   get('next-page').disabled = current + 2 >= order.length;
-  get('page-range').textContent = pageNumbers.map(pageLabel).join(' / ') + ' of ' + manifest.totalPages;
+  get('page-range').textContent = pageNumbers.filter(number => number !== null).map(pageLabel).join(' / ') + ' of ' + manifest.totalPages;
   get('printed-page').value = '';
   try {
     const pages = await Promise.all(pageNumbers.map(async number => {
+      if (number === null) return null;
       const group = await getChunk(number);
       const data = group.find(item => item.page === number);
       if (!data) throw new Error('Missing page ' + number);
@@ -547,11 +560,14 @@ window.addEventListener('hashchange', () => { if (manifest) render(); });
 try {
   const [bookData] = await Promise.all([
     json(dataDirectory + '/' + book + '/reader.json'),
-    narrative?.prepare(book).catch(() => notify('第 7、8 单元参考答案暂未载入，请刷新重试。')),
+    narrative?.prepare(book).catch(() => notify('参考答案暂未载入，请刷新重试。')),
   ]);
   manifest = bookData;
+  if (manifest.fitViewport) window.addEventListener('resize', layout);
   order = manifest.order || Array.from({length: manifest.totalPages}, (_, index) => index + 1);
-  pagePosition = new Map(order.map((page, index) => [page, index]));
+  const blankAfter = order.indexOf(manifest.blankAfterPage);
+  if (blankAfter >= 0) order.splice(blankAfter + 1, 0, null);
+  pagePosition = new Map(order.flatMap((page, index) => page === null ? [] : [[page, index]]));
   document.title = [manifest.title, manifest.subtitle, '原书双页'].filter(Boolean).join(' · ');
   get('contents').href = '#/page/' + order[spreadStart(manifest.contents)];
   get('page-help').textContent = Object.keys(manifest.printed || {}).length

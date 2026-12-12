@@ -4,9 +4,6 @@ import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from
 import { article01QuizCategories, type QuizCategory } from "./article01QuizData";
 import { QuizPaperBackdrop, QuizFolderTint } from "./QuizPaperMaterial";
 import { toMediaUrl } from "./mediaUrl";
-import { ArticlesDeeperAnalysis } from "./ArticlesDeeperAnalysis";
-import { PrepositionsDeeperAnalysis } from "./PrepositionsDeeperAnalysis";
-import { ConcordDeeperAnalysis } from "./ConcordDeeperAnalysis";
 
 type ArticleOneQuizProps = {
   onBack: () => void;
@@ -324,9 +321,6 @@ export function ArticleOneQuiz({ onBack, articleId = "01", categories = article0
                       </section>
                     );
                   })}
-                  {articleId === "01" && category.id === "articles" && <ArticlesDeeperAnalysis />}
-                  {articleId === "01" && category.id === "prepositions" && <PrepositionsDeeperAnalysis />}
-                  {articleId === "02" && category.id === "u4-subject-verb-concord" && <ConcordDeeperAnalysis />}
                 </div>
               </div>
             </article>
