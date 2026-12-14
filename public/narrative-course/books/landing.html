@@ -10,8 +10,8 @@
   <link rel="preload" as="image" href="search-writing-restored.png">
   <link rel="stylesheet" href="/western-culture/shared-footer.css">
   <link rel="stylesheet" href="landing.css">
-  <link rel="stylesheet" href="/folded-shelf.css">
-  <script src="/folded-shelf.js" defer></script>
+  <link rel="stylesheet" href="/folded-shelf.css?v=20261214">
+  <script src="/folded-shelf.js?v=20261214" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#books">Skip to books</a>
@@ -40,19 +40,19 @@
       <p class="library-script" aria-hidden="true">Explore</p>
       <p class="library-eyebrow">THE COLLECTION</p>
       <h2 id="library-title">The Bookshelf</h2>
-      <p class="library-intro" id="shelf-help">Drag to browse fourteen books. Select a cover, then select it again to read.</p>
-      <div class="folded-shelf" data-start="3" data-selection-slot="1" hidden>
-        <div class="shelf-scene">
-          <div class="shelf-stage" role="region" tabindex="0" aria-label="Narrative Writing bookshelf" aria-describedby="shelf-help">
-            <svg class="shelf-ground" width="1237" height="1280" aria-hidden="true">
-              <defs><filter id="shelf-blur" x="-20%" y="-60%" width="140%" height="230%"><feGaussianBlur stdDeviation="17"/></filter></defs>
-              <g filter="url(#shelf-blur)">
-                <path id="cast-shadow" fill="#3c362e" opacity=".28"/>
-                <path id="base-shadow" fill="none" stroke="#332b24" stroke-width="13" opacity=".48"/>
-              </g>
-            </svg>
+      <div class="folded-shelf" role="region" aria-label="Narrative Writing bookshelf"
+           data-featured="good-writing plot-twists" hidden>
+        <div class="ticker">
+          <button id="left" type="button"></button>
+          <button id="current" type="button" aria-pressed="false"></button>
+          <button id="right" type="button"></button>
+        </div>
+        <div id="stage">
+          <div id="art" aria-hidden="true">
+            <div class="paint" style="background-image: url('/writing-gallery/10.webp')"></div>
+            <div class="paint" style="background-image: url('/writing-gallery/07.webp')"></div>
           </div>
-          <ol class="shelf-titles" aria-label="Selected book and neighboring titles"></ol>
+          <div id="volumes"></div>
         </div>
       </div>
       <div class="book-grid" data-shelf-catalog>

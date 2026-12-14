@@ -169,10 +169,22 @@ for (const [id, pageCount] of Object.entries(expected)) {
   });
 }
 
-test('the bookshelf contains all five working book entrances', () => {
+test('the writing shelf links each of the fourteen books to its reader exactly once', () => {
   const shelf = readFileSync(path.join(base, 'landing.html'), 'utf8');
-  assert.equal([...shelf.matchAll(/class="book-card"/g)].length, 5);
-  for (const id of Object.keys(expected)) assert.ok(shelf.includes(`reader.html?book=${id}`), id);
+  const ids = [
+    'storybook', 'writing-1', 'good-writing', 'english-grammar-in-use',
+    'english-grammar-in-use-supplementary-exercises', 'college-writing',
+    'descriptosaurus', 'descriptosaurus-grammar', 'plot-twists',
+    'great-american-short-stories', 'dialogue-thesaurus', 'strong-verb-thesaurus',
+    'writing-great-fiction', 'just-enough-grammar',
+  ];
+  const cards = [...shelf.matchAll(/<a class="book-card"[^>]*href="([^"]+)"/g)];
+  const books = cards.map(([, href]) => {
+    const url = new URL(href.replaceAll('&amp;', '&'), 'https://localhost/');
+    assert.equal(url.pathname, '/reader.html');
+    return url.searchParams.get('book');
+  });
+  assert.deepEqual(books.sort(), ids.sort());
 });
 
 test('reviewed writing terms and quotations retain their intended meanings', () => {

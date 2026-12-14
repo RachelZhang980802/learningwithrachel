@@ -1,54 +1,796 @@
-[data-shelf-catalog][hidden] { display: none; }
-.library:has(.folded-shelf:not([hidden])) {
-  padding-inline: 0;
-  padding-bottom: 0;
-  background: #f8f6f1;
+[data-shelf-catalog][hidden], .folded-shelf[hidden] { display: none; }
+#books.library {
+  min-height: 0;
+  scroll-margin: 0;
+  padding: clamp(34px, 6svh, 76px) 0 clamp(32px, 5svh, 78px);
+  overflow: clip;
 }
+.library-script { width: fit-content; margin-inline: auto; }
+.library-heading { padding-inline: 0; }
+#books .library-filters { margin-top: 16px; }
+#books .filter { min-height: 35px; }
 .folded-shelf {
+  margin: clamp(20px, 3.2vh, 42px) auto 0;
+  text-align: center;
+  --paper: url('/quiz-paper-fiber.png');
+  color: #25221f;
+  --accent: #8d292e;
+  --edge: clamp(14px,3vw,58px);
+  font: 14px/1.4 "Avenir Next","Helvetica Neue",Arial,sans-serif;
   position: relative;
-  width: 100%;
-  container-type: inline-size;
-  color: #252525;
-  font-family: Arial, "PingFang SC", sans-serif;
-}
-.shelf-scene { position: relative; width: 100%; height: calc(103.48 * var(--shelf-unit, 1cqw)); overflow: hidden; user-select: none; }
-.shelf-stage { position: absolute; width: 1237px; height: 1280px; transform-origin: top left; touch-action: pan-y; cursor: grab; }
-.shelf-stage.dragging { cursor: grabbing; }
-.shelf-ground { position: absolute; inset: 0; pointer-events: none; }
-.shelf-face { position: absolute; top: 0; left: 0; height: 850px; overflow: clip; transform-origin: top left; background: #d4c1a4; }
-.shelf-strip { display: flex; width: max-content; height: 100%; }
-.shelf-cover { display: block; width: 350px; height: 100%; padding: 10px 6px 9px 7px; cursor: inherit; }
-.shelf-cover img { display: block; width: 100%; height: 100%; pointer-events: none; }
-.shelf-face::after { content: ""; position: absolute; inset: 0; border-top: 7px solid #e3d4bc; border-left: 4px solid #cbb99d; background: rgb(49 39 27 / var(--shade)); pointer-events: none; }
-.shelf-titles {
-  --title-row: calc(2.85 * var(--shelf-unit));
-  position: absolute; top: calc(80.2 * var(--shelf-unit)); width: calc(33 * var(--shelf-unit)); list-style: none; margin: 0; padding: 0;
-  height: calc(5 * var(--title-row));
-  overflow: hidden;
-  mask-image: linear-gradient(transparent, #000e 5%, black 20%, black 80%, #000e 95%, transparent);
-  transform-origin: top left; transform: matrix(.68,-.68,.38,.74,0,0); touch-action: none;
-}
-.shelf-titles li { height: var(--title-row); transform: translateY(calc(var(--title-offset, 0) * var(--title-row))); }
-.shelf-titles button {
   display: grid;
-  grid-template-columns: 2.3ch minmax(0, 1fr);
+  isolation: isolate;
+  grid-template-rows: clamp(62px,10svh,120px) clamp(330px,min(58svh,64vw),760px);
+}
+.folded-shelf img { max-width: none; }
+@media (max-width: 850px) {
+  #site-footer.library-footer .library-footer-registrations { grid-template-columns: 1fr; gap: 5px; justify-items: center; }
+  #site-footer.library-footer .library-footer-registrations > * { text-align: center; }
+}
+@media (max-width: 600px) {
+  #books.library { padding-top: 35px; }
+  .site-header { gap: 8px; }
+  .site-header .site-nav a { padding-inline: 8px; }
+}
+
+.folded-shelf * {
+  box-sizing: border-box;
+}
+
+.folded-shelf button {
+  appearance: none;
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+
+.folded-shelf button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.folded-shelf .ticker {
+  position: relative;
+  display: flex;
+  justify-content: center;
   align-items: center;
-  gap: .55em;
+  white-space: nowrap;
+  overflow: hidden;
+  margin-inline: var(--edge);
+  mask-image: linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);
+}
+
+.folded-shelf .ticker button {
+  font: 400 clamp(27px,3.7vw,72px)/1.25 Futura,"Kaiti SC",STKaiti,KaiTi,"楷体",sans-serif;
+  letter-spacing: -.025em;
+  color: #8d8376;
+}
+
+.folded-shelf .ticker button:lang(zh) {
+  font-family: "Kaiti SC",STKaiti,KaiTi,"楷体",Futura,serif;
+  letter-spacing: 0;
+}
+
+.folded-shelf .ticker #current {
+  flex: none;
+  color: #25221f;
+}
+
+.folded-shelf .ticker #left,
+.folded-shelf .ticker #right {
+  position: absolute;
+}
+
+.folded-shelf .ticker #left {
+  transform: translateX(-100%);
+  left: calc(50% - var(--offset));
+}
+
+.folded-shelf .ticker #right {
+  left: calc(50% + var(--offset));
+}
+
+.folded-shelf .ticker button:hover,
+.folded-shelf .ticker #current:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 760px) {
+  .folded-shelf { grid-template-rows: 66px clamp(310px,60vw,420px); }
+}
+
+@media (max-width: 450px) {
+  .folded-shelf { grid-template-rows: 62px min(91vw,49svh); }
+}
+
+.folded-shelf #stage {
+  position: relative;
+  overflow: hidden;
+  touch-action: pan-y;
+  user-select: none;
+  cursor: grab;
+  -webkit-user-select: none;
+}
+
+.folded-shelf #stage:active {
+  cursor: grabbing;
+}
+
+.folded-shelf #art {
+  position: absolute;
+  inset: 4% var(--edge) 7%;
+  overflow: hidden;
+  border-radius: 5px;
+  background: #ded8cd;
+}
+
+.folded-shelf .paint {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  will-change: transform;
+}
+
+.folded-shelf .paint:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg,#f8e8cc2b,transparent 40%,#2011041a);
+}
+
+.folded-shelf #volumes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.folded-shelf .wrapper,
+.folded-shelf .shadow {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform-origin: 0 0;
+  will-change: transform;
+  pointer-events: none;
+}
+
+.folded-shelf .volume {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-style: preserve-3d;
+  transform-origin: 0 0;
+  cursor: pointer;
+  pointer-events: auto;
+  display: block;
+  --type: Georgia,"Songti SC",serif;
+  --weight: 500;
+}
+
+.folded-shelf .face {
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+  backface-visibility: hidden;
+  overflow: hidden;
+}
+
+.folded-shelf .front {
+  inset: 0;
+  background: var(--cloth);
+  border-radius: 1% 1.5% 1.5% 1%;
+  box-shadow: 0 0 0 .5px #29251e75;
+}
+
+.folded-shelf .front img {
+  display: block;
   width: 100%;
   height: 100%;
-  padding: 0;
-  border: 0;
-  background: none;
-  text-align: left;
-  white-space: nowrap;
-  font: 500 calc(1.78 * var(--shelf-unit))/1.2 Futura, "Century Gothic", "Avenir Next", "PingFang SC", sans-serif;
-  color: #504e4a;
+  pointer-events: none;
 }
-.shelf-titles button span:last-child { transform-origin: left center; }
-.shelf-titles button:is([aria-current="true"], :hover, :focus-visible) { color: #252525; }
-.shelf-titles button[aria-current="true"] { font-weight: 700; }
-.shelf-titles button:focus-visible { outline-offset: -2px; }
-.shelf-cover:focus-visible, .shelf-stage:focus-visible { outline: 2px solid #725239; outline-offset: -2px; }
-@media (max-width: 500px) {
-  .shelf-scene { min-height: calc(79cqw + 240px); }
+
+.folded-shelf .front:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg,#0004,transparent 1.3%,#fff3 2.6%,#0003 3.8%,#fff2 5.2%,transparent 7%),linear-gradient(125deg,#fff2,transparent 50%,#0001);
+  box-shadow: inset 0 0 2px #21190766;
+}
+
+.folded-shelf .back {
+  inset: 0;
+  box-shadow: inset 0 0 18px #17100842;
+  background: var(--cloth);
+  color: var(--foil);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-direction: column;
+  font-family: var(--type);
+  border-radius: 1.5%;
+  isolation: isolate;
+}
+
+.folded-shelf .spine {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: space-between;
+  color: var(--foil);
+  background: linear-gradient(90deg,#0005,transparent 9%,#fff2 26%,transparent 70%,#0003 94%,#0005),var(--cloth);
+  border-radius: 2px;
+  padding: 0;
+  isolation: isolate;
+  box-shadow: inset 0 1px 1px #fff4,inset 0 -1px 3px #0008;
+}
+
+.folded-shelf .spine:after {
+  background-size: 235px;
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: var(--paper) center/235px;
+  mix-blend-mode: multiply;
+  z-index: 4;
+  opacity: .48;
+}
+
+.folded-shelf .spine strong {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%,-50%) rotate(90deg);
+  white-space: nowrap;
+  font: 400 1em Georgia,"Songti SC",serif;
+  top: 46%;
+  font-family: var(--type);
+  font-weight: var(--weight);
+  letter-spacing: .006em;
+}
+
+.folded-shelf .spine small {
+  font: 500 .64em Georgia;
+  border-bottom: 1px solid;
+  padding-bottom: .35em;
+  position: absolute;
+  top: 4.5%;
+  line-height: 1.1;
+  letter-spacing: .04em;
+  color: var(--foil);
+  font-family: var(--type);
+  font-weight: var(--weight);
+  border-color: var(--trim);
+}
+
+.folded-shelf .spine i {
+  font: normal 1.18em Georgia;
+  position: absolute;
+  display: grid;
+  place-items: center;
+  bottom: 4%;
+  width: 100%;
+  height: 12%;
+  font-style: normal;
+  color: var(--trim);
+}
+
+.folded-shelf .pages {
+  background: repeating-linear-gradient(#c9bfa9 0,#faf3dc 1px,#e9dfc4 2px);
+  box-shadow: inset 0 0 7px #35251199;
+  border: 2px solid var(--cloth);
+}
+
+.folded-shelf .shadow {
+  background: #35261e;
+  filter: blur(var(--blur));
+  border-radius: 4%;
+  transform-origin: center;
+  opacity: .23;
+}
+
+.folded-shelf .sans {
+  --type: "Arial Narrow","Helvetica Neue",Arial,sans-serif;
+  --weight: 750;
+}
+
+.folded-shelf .spine:before,
+.folded-shelf .back:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;
+  background: linear-gradient(90deg,#0005,transparent 9%,#fff2 19%,transparent 37%,transparent 75%,#0003 96%,#0005);
+}
+
+.folded-shelf .spine .illustrated-tip {
+  bottom: 0;
+  height: 17%;
+  overflow: hidden;
+  border-top: 2px solid var(--trim);
+  background: var(--cloth);
+}
+
+.folded-shelf .detail {
+  position: absolute;
+  display: block;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.folded-shelf .detail img {
+  position: absolute;
+  display: block;
+  pointer-events: none;
+}
+
+.folded-shelf .illustrated-tip .detail {
+  width: 100%;
+  height: 100%;
+}
+
+.folded-shelf .spine .texture {
+  inset: 0;
+  opacity: .25;
+  mask-image: linear-gradient(black,transparent 38%,transparent 65%,black);
+}
+
+.folded-shelf .classic .spine,
+.folded-shelf .twists .spine {
+  outline: 1px solid var(--trim);
+  outline-offset: -.22em;
+}
+
+.folded-shelf .classic .spine .illustrated-tip {
+  left: 12%;
+  width: 76%;
+  bottom: 2.5%;
+  height: 14%;
+  border: 1px solid var(--trim);
+}
+
+.folded-shelf .classic .spine strong,
+.folded-shelf .duet .spine strong,
+.folded-shelf .clash .spine strong,
+.folded-shelf .verbs .spine strong {
+  text-transform: uppercase;
+  letter-spacing: .055em;
+}
+
+.folded-shelf .chinese .spine strong {
+  writing-mode: vertical-rl;
+  transform: translate(-50%,-50%);
+  letter-spacing: .14em;
+  line-height: 1;
+}
+
+.folded-shelf .spine .texture img {
+  filter: blur(1px);
+}
+
+.folded-shelf .think .spine .texture,
+.folded-shelf .duet .spine .texture,
+.folded-shelf .banner .spine .texture {
+  opacity: .65;
+  mask-image: linear-gradient(black,transparent 38%,transparent 54%,black);
+}
+
+.folded-shelf .think .spine,
+.folded-shelf .duet .spine {
+  background: var(--cloth);
+}
+
+.folded-shelf .think .spine .illustrated-tip,
+.folded-shelf .duet .spine .illustrated-tip {
+  display: none;
+}
+
+.folded-shelf .think .spine strong,
+.folded-shelf .duet .spine strong {
+  top: 52%;
+  text-shadow: 0 1px 3px #0006;
+}
+
+.folded-shelf .duet .spine .texture,
+.folded-shelf .think .spine .texture {
+  opacity: .7;
+  mask-image: none;
+}
+
+.folded-shelf .typewriter .spine .illustrated-tip {
+  width: 87%;
+  height: 11%;
+  bottom: 3.5%;
+  border: none;
+}
+
+.folded-shelf .typewriter .spine .texture,
+.folded-shelf .illustrated .spine .texture,
+.folded-shelf .verbs .spine .texture,
+.folded-shelf .playful .spine .texture {
+  display: none;
+}
+
+.folded-shelf .illustrated .spine,
+.folded-shelf .langan .spine,
+.folded-shelf .orange .spine,
+.folded-shelf .purple .spine,
+.folded-shelf .playful .spine {
+  background: linear-gradient(var(--trim) 0 11%,var(--cloth) 11% 100%);
+}
+
+.folded-shelf .illustrated .spine small,
+.folded-shelf .langan .spine small,
+.folded-shelf .orange .spine small,
+.folded-shelf .purple .spine small,
+.folded-shelf .playful .spine small,
+.folded-shelf .cambridge .spine small {
+  color: white;
+  border: none;
+}
+
+.folded-shelf .cambridge .spine {
+  background: linear-gradient(#2b4175 0 11%,var(--cloth) 11% 82%,#ffcc35 82% 83%,var(--cloth) 83% 100%);
+}
+
+.folded-shelf .cambridge .spine strong,
+.folded-shelf .twists .spine strong,
+.folded-shelf .illustrated .spine strong,
+.folded-shelf .purple .spine strong,
+.folded-shelf .orange .spine strong,
+.folded-shelf .empire .spine strong {
+  text-transform: uppercase;
+  letter-spacing: .025em;
+}
+
+.folded-shelf .twists .spine {
+  --trim: white;
+  background: linear-gradient(var(--cloth) 0 91%,#124c5c 91%);
+}
+
+.folded-shelf .clash .spine {
+  background: linear-gradient(#171614 0 12%,#f8f6e9 12% 82%,#171614 82%);
+}
+
+.folded-shelf .clash .spine strong {
+  color: #456174;
+}
+
+.folded-shelf .clash .spine small {
+  color: var(--trim);
+}
+
+.folded-shelf .empire .spine {
+  background: linear-gradient(#9a0712 0 20%,#f6efdf 20% 73%,#9a0712 73%);
+}
+
+.folded-shelf .empire .spine strong {
+  color: #251e1b;
+  top: 46%;
+}
+
+.folded-shelf .empire .spine .texture {
+  mask-image: linear-gradient(black,transparent 20%,transparent 76%,black);
+}
+
+.folded-shelf .empire .spine small {
+  border-color: white;
+}
+
+.folded-shelf .back:before {
+  background: linear-gradient(270deg,#0005,transparent 2%,#fff2 3%,#0003 4.2%,transparent 6%),linear-gradient(120deg,#fff1,transparent 60%,#0001);
+  box-shadow: inset 0 0 2px #15110b66;
+}
+
+.folded-shelf .back:after {
+  position: absolute;
+  inset: 0;
+  content: '';
+  background: var(--paper) center/460px;
+  mix-blend-mode: multiply;
+  opacity: .5;
+  pointer-events: none;
+}
+
+.folded-shelf .back-title,
+.folded-shelf .credit,
+.folded-shelf .rule {
+  z-index: 1;
+  width: 80%;
+  text-wrap: balance;
+}
+
+.folded-shelf .back-title {
+  margin-top: 17%;
+  font-weight: var(--weight);
+  font-size: 1em;
+  letter-spacing: -.035em;
+  line-height: 1.06;
+  overflow-wrap: anywhere;
+}
+
+.folded-shelf .credit {
+  margin-top: 5%;
+  font-size: .53em;
+  line-height: 1.17;
+}
+
+.folded-shelf .rule {
+  width: 22%;
+  margin-top: 7%;
+  border-top: 2px solid var(--trim);
+}
+
+.folded-shelf .back-art {
+  position: absolute;
+  bottom: 0;
+  height: 49%;
+  width: 100%;
+  overflow: hidden;
+}
+
+.folded-shelf .back-art .detail {
+  width: 100%;
+  bottom: 0;
+  aspect-ratio: var(--ratio);
+  max-width: 100%;
+}
+
+.folded-shelf .back-art:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(var(--cloth),transparent 31%);
+}
+
+.folded-shelf .classic .back {
+  outline: 1px solid var(--trim);
+  outline-offset: -.45em;
+}
+
+.folded-shelf .classic .back-title {
+  font-variant: small-caps;
+}
+
+.folded-shelf .classic .back-art {
+  width: 85%;
+  bottom: 6%;
+  height: 43%;
+}
+
+.folded-shelf .medallion .back-art,
+.folded-shelf .typewriter .back-art,
+.folded-shelf .playful .back-art,
+.folded-shelf .illustrated .back-art,
+.folded-shelf .orange .back-art,
+.folded-shelf .purple .back-art {
+  width: 65%;
+  height: 39%;
+  bottom: 9%;
+  display: grid;
+  place-items: center;
+}
+
+.folded-shelf .medallion .back-art .detail,
+.folded-shelf .playful .back-art .detail,
+.folded-shelf .illustrated .back-art .detail,
+.folded-shelf .orange .back-art .detail,
+.folded-shelf .purple .back-art .detail {
+  position: relative;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  min-width: 75%;
+}
+
+.folded-shelf .medallion .back-art:after,
+.folded-shelf .playful .back-art:after,
+.folded-shelf .illustrated .back-art:after,
+.folded-shelf .orange .back-art:after,
+.folded-shelf .purple .back-art:after,
+.folded-shelf .langan .back-art:after,
+.folded-shelf .duet .back-art:after,
+.folded-shelf .verbs .back-art:after {
+  display: none;
+}
+
+.folded-shelf .medallion .back-art .detail {
+  min-width: 0;
+  height: auto;
+  width: 90%;
+}
+
+.folded-shelf .medallion .back-art {
+  bottom: 13%;
+}
+
+.folded-shelf .typewriter .back-art {
+  bottom: 17%;
+}
+
+.folded-shelf .typewriter .credit {
+  color: var(--trim);
+  font-family: Arial;
+  font-weight: bold;
+}
+
+.folded-shelf .typewriter .back-title {
+  font-size: 1.45em;
+}
+
+.folded-shelf .playful .back,
+.folded-shelf .purple .back,
+.folded-shelf .orange .back,
+.folded-shelf .illustrated .back,
+.folded-shelf .langan .back {
+  border-top: .48em solid var(--trim);
+  border-bottom: .48em solid var(--trim);
+}
+
+.folded-shelf .playful .back,
+.folded-shelf .purple .back,
+.folded-shelf .orange .back,
+.folded-shelf .illustrated .back {
+  background: linear-gradient(110deg,#fff2,transparent 65%),var(--cloth);
+}
+
+.folded-shelf .twists .back,
+.folded-shelf .cambridge .back {
+  text-transform: uppercase;
+}
+
+.folded-shelf .twists .back {
+  outline: 2px solid #fff;
+  outline-offset: -.36em;
+  justify-content: center;
+  border-bottom: .63em solid var(--trim);
+}
+
+.folded-shelf .twists .back-title {
+  margin-top: 0;
+  font-size: 1.5em;
+  line-height: 1.15;
+  max-width: 60%;
+  letter-spacing: .1em;
+}
+
+.folded-shelf .twists .credit {
+  letter-spacing: .16em;
+  font-size: .42em;
+}
+
+.folded-shelf .twists .rule {
+  border-color: white;
+}
+
+.folded-shelf .cambridge .back {
+  background: linear-gradient(155deg,transparent 76%,#5597c9 76%),var(--cloth);
+  border-top: .64em solid #2b4175;
+  text-align: left;
+}
+
+.folded-shelf .cambridge .back-title {
+  margin-top: 24%;
+  font-size: 1em;
+}
+
+.folded-shelf .cambridge .credit {
+  order: 3;
+  text-transform: none;
+  color: #f5f6fb;
+}
+
+.folded-shelf .cambridge .rule {
+  width: 80%;
+  border-width: .13em;
+}
+
+.folded-shelf .clash .back,
+.folded-shelf .empire .back {
+  justify-content: center;
+}
+
+.folded-shelf .clash .back-title,
+.folded-shelf .empire .back-title {
+  background: #faf8ed;
+  color: #385064;
+  width: 100%;
+  padding: 8%;
+  text-transform: uppercase;
+  margin: 0;
+  letter-spacing: .025em;
+  font-size: .84em;
+}
+
+.folded-shelf .clash .credit,
+.folded-shelf .empire .credit {
+  order: -1;
+  text-transform: uppercase;
+  color: var(--trim);
+  margin: 0 0 7%;
+  letter-spacing: .09em;
+}
+
+.folded-shelf .empire .back-title {
+  color: #221f21;
+}
+
+.folded-shelf .empire .credit {
+  color: white;
+}
+
+.folded-shelf .empire .back-art {
+  height: 25%;
+}
+
+.folded-shelf .empire .back-art:after {
+  background: linear-gradient(var(--cloth),transparent 40%);
+}
+
+.folded-shelf .duet .back-art {
+  height: 55%;
+}
+
+.folded-shelf .duet .back-title,
+.folded-shelf .verbs .back-title {
+  text-transform: uppercase;
+  font-size: 1.04em;
+}
+
+.folded-shelf .verbs .credit {
+  color: var(--trim);
+}
+
+.folded-shelf .original {
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+.folded-shelf .spine strong.long {
+  white-space: normal;
+  text-wrap: balance;
+  line-height: 1.08;
+  font-size: .86em;
+}
+
+.folded-shelf .spine .illustrated-tip .detail {
+  width: max(100%,calc(1.18 * var(--ratio) * 100%));
+  height: 100%;
+}
+
+.folded-shelf .classic .back .rule {
+  margin-top: 5%;
+}
+
+.folded-shelf .medallion .back-art .detail.tall {
+  height: 100%;
+  width: auto;
+  min-width: 0;
+}
+
+.folded-shelf .cambridge .back .rule {
+  margin-top: 6%;
+}
+
+.folded-shelf .back-title,
+.folded-shelf .credit {
+  line-height: 1.12;
+}
+
+.folded-shelf .back .rule {
+  z-index: 1;
+}
+
+.folded-shelf .clash .back .rule,
+.folded-shelf .empire .back .rule {
+  display: none;
 }
