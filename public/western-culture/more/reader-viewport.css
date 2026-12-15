@@ -1,0 +1,50 @@
+html, body {
+  overscroll-behavior: none;
+}
+
+#reader {
+  --reader-top: calc(4.75rem + env(safe-area-inset-top, 0px));
+  --reader-bottom: env(safe-area-inset-bottom, 0px);
+  --spread-height: calc(100dvh - var(--reader-top) - var(--reader-bottom));
+  box-sizing: border-box;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  height: 100dvh;
+  min-height: 0;
+  align-content: stretch;
+  padding: var(--reader-top) 0 var(--reader-bottom);
+}
+
+#spread {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  height: var(--spread-height);
+  min-height: 0;
+  isolation: isolate;
+}
+
+#spread > .leaf {
+  flex: none;
+}
+
+#reader > .reader-toolbar {
+  position: fixed;
+  top: var(--toolbar-top);
+  left: 50%;
+  margin-top: 0;
+  transform: translateX(-50%);
+}
+
+.turn-page {
+  top: calc(50% + 2.375rem + (env(safe-area-inset-top) - env(safe-area-inset-bottom)) / 2);
+}
+
+.original-scan-reader #spread > .leaf {
+  width: min(50%, calc(var(--page-ratio, .655) * var(--spread-height)));
+}
+
+.original-scan-reader .leaf.blank {
+  aspect-ratio: var(--page-ratio, .655);
+}

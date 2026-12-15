@@ -41,7 +41,6 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--red); outline-o
 .eyebrow { margin: 0; color: var(--moss); font-size: 11px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; }
 .hero h1, .simple-intro h1, .article-header h1 { margin: 20px 0 14px; font-family: Georgia, "Times New Roman", serif; font-weight: 500; letter-spacing: -.055em; }
 .hero h1 { font-size: clamp(66px, 8.2vw, 126px); line-height: .76; }
-.hero-copy { margin: 34px 0 0; color: #3f433d; font-family: Georgia, serif; font-size: 18px; line-height: 1.55; }
 .hero-scribble { position: absolute; right: 3%; bottom: 18px; color: var(--red); font-family: "Comic Sans MS", "Bradley Hand", cursive; font-size: 16px; transform: rotate(-7deg); }
 
 @keyframes library-title-hop {
@@ -4311,7 +4310,6 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--red); outline-o
   .library-page>.site-header,.simple-page>.site-header{height:clamp(64px,8svh,88px);width:min(1380px,calc(100% - 48px));flex:0 0 auto}
   .library-page>.hero{padding:clamp(16px,3svh,34px) 0 clamp(14px,2.4svh,26px);flex:0 0 auto}
   .library-page>.hero h1{margin:clamp(8px,1.4svh,16px) 0 8px;font-size:clamp(58px,10svh,108px);line-height:.78}
-  .library-page>.hero .hero-copy{margin-top:clamp(12px,2svh,22px);font-size:clamp(16px,1.9svh,18px);line-height:1.4}
   .library-page>.carousel-section{min-height:0;padding-bottom:0;display:flex;flex:1 1 auto;flex-direction:column}
   .library-page .carousel-shell{height:auto;min-height:clamp(280px,39svh,430px);max-height:min(52svh,620px);flex:1 1 auto}
   .library-page .carousel-meta{min-height:clamp(60px,8svh,86px);flex:0 0 auto}
@@ -5111,12 +5109,23 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
   overflow-x:hidden;
   color:var(--learning-navy);
   background-color:#cad5dc;
+  background-size:cover;
+  background-attachment:fixed;
+}
+
+.learning-home{
+  background-color:#fcf6ee;
+  background-image:url("/home/ivory-blossom.webp");
+  background-position:center;
+  background-size:100% 100%;
+  background-repeat:no-repeat;
+}
+
+.learning-secondary{
   background-image:
     linear-gradient(180deg,rgba(247,243,222,.07),rgba(216,225,228,.04)),
     url("https://assets.negentropylearning.com.cn/home/learning-bg.webp");
   background-position:center;
-  background-size:cover;
-  background-attachment:fixed;
 }
 
 .learning-home::before,
@@ -5124,11 +5133,18 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
   position:absolute;
   z-index:-1;
   inset:0;
+  pointer-events:none;
+  content:"";
+}
+
+.learning-home::before{
+  background:linear-gradient(90deg,rgba(255,252,247,.12),rgba(255,252,247,.5) 19% 81%,rgba(255,252,247,.12));
+}
+
+.learning-secondary::before{
   background:
     radial-gradient(circle at 50% 8%,rgba(255,248,214,.24),transparent 31%),
     linear-gradient(180deg,rgba(233,240,242,.05),rgba(237,223,166,.08));
-  pointer-events:none;
-  content:"";
 }
 
 .learning-home>.library-footer{
@@ -5205,6 +5221,12 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
   outline-offset:4px;
 }
 
+.learning-brand-title,
+.learning-course-title{
+  font-family:"Snell Roundhand","Apple Chancery","URW Chancery L","Brush Script MT",cursive;
+  font-weight:700;
+}
+
 .learning-brand-title{
   position:relative;
   z-index:2;
@@ -5212,9 +5234,7 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
   margin:0 auto;
   padding:clamp(100px,10.4vw,152px) 20px 0;
   color:var(--learning-navy);
-  font-family:"Snell Roundhand","Apple Chancery","URW Chancery L","Brush Script MT",cursive;
   font-size:clamp(74px,9.25vw,154px);
-  font-weight:400;
   line-height:.92;
   letter-spacing:-.045em;
   text-align:center;
@@ -5234,10 +5254,6 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
   padding:0 0 clamp(46px,7vh,72px);
 }
 
-.learning-home::before{
-  background:rgba(251,248,239,.42);
-}
-
 .learning-course-card{
   --card-paper:#bcc7a7;
   --card-ink:#1f2f30;
@@ -5248,13 +5264,13 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
   min-width:0;
   overflow:hidden;
   padding:clamp(16px,1.3vw,22px) clamp(16px,1.3vw,22px) clamp(15px,1.3vw,23px);
-  border:1px solid rgba(57,59,51,.18);
+  border:1px solid rgba(255,255,255,.83);
   border-radius:clamp(20px,1.55vw,27px);
   color:var(--card-ink);
-  background:
-    linear-gradient(120deg,rgba(255,255,255,.15),transparent 45%),
-    var(--card-paper);
-  box-shadow:0 13px 22px rgba(55,66,66,.24),inset 0 1px rgba(255,255,255,.36);
+  background:linear-gradient(180deg,transparent 56%,rgba(255,255,255,.22) 80%,rgba(255,255,255,.05));
+  -webkit-backdrop-filter:blur(1.5px) saturate(112%);
+  backdrop-filter:blur(1.5px) saturate(112%);
+  box-shadow:0 10px 20px rgba(48,63,69,.16);
   font:inherit;
   text-align:left;
   cursor:pointer;
@@ -5268,11 +5284,27 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
 .learning-course-card:nth-child(3){animation-delay:.24s}
 .learning-course-card:nth-child(4){animation-delay:.3s}
 
+/* Fade the course tint and frost together without fading the artwork or type. */
+.learning-course-card::before{
+  position:absolute;
+  z-index:-1;
+  inset:0;
+  border-radius:inherit;
+  background:color-mix(in srgb,var(--card-paper) 84%,transparent);
+  -webkit-backdrop-filter:blur(9px);
+  backdrop-filter:blur(9px);
+  --glass-fade:linear-gradient(180deg,#000,rgba(0,0,0,.74) 52%,rgba(0,0,0,.52) 69%,rgba(0,0,0,.16) 87%,rgba(0,0,0,.04));
+  -webkit-mask-image:var(--glass-fade);
+  mask-image:var(--glass-fade);
+  pointer-events:none;
+  content:"";
+}
+
 .learning-course-card::after{
   position:absolute;
   inset:0;
   border-radius:inherit;
-  box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);
+  box-shadow:inset 0 1px 2px rgba(255,255,255,.58),inset 0 0 7px rgba(255,255,255,.35);
   pointer-events:none;
   content:"";
 }
@@ -5280,7 +5312,7 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
 .learning-course-card:hover{
   z-index:3;
   filter:saturate(1.035);
-  box-shadow:0 18px 30px rgba(48,63,69,.28),inset 0 1px rgba(255,255,255,.42);
+  box-shadow:0 15px 26px rgba(48,63,69,.22);
   transform:translateY(-6px) scale(1.012);
 }
 
@@ -5311,25 +5343,23 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
 
 .learning-course-meta{
   position:relative;
+  container-type:inline-size;
   display:flex;
   flex:1 1 auto;
   flex-direction:column;
   align-items:center;
   justify-content:center;
   min-height:0;
-  padding:clamp(14px,1.4vw,22px) 7px 0;
+  padding:10px 7px 0;
   text-align:center;
 }
 
 .learning-course-title{
   margin:0;
   color:var(--card-ink);
-  font-family:Georgia,"Times New Roman",serif;
-  font-size:clamp(26px,2.15vw,38px);
-  font-weight:500;
-  line-height:.98;
-  letter-spacing:-.035em;
-  text-wrap:balance;
+  font-size:clamp(24px,15cqi,46px);
+  line-height:1.1;
+  letter-spacing:-.02em;
 }
 
 .learning-course-title span{display:block}
@@ -5344,19 +5374,6 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
   background-image:radial-gradient(circle,rgba(34,47,50,.72) 1.45px,transparent 1.6px);
   background-position:center;
   background-size:19px 8px;
-}
-
-.learning-barcode{
-  display:block;
-  width:clamp(72px,7vw,112px);
-  height:clamp(13px,1.2vw,19px);
-  margin:clamp(10px,1.1vw,17px) auto 0;
-  opacity:.8;
-  background:
-    repeating-linear-gradient(90deg,
-      var(--card-ink) 0 2px,transparent 2px 4px,
-      var(--card-ink) 4px 5px,transparent 5px 8px,
-      var(--card-ink) 8px 11px,transparent 11px 13px);
 }
 
 .learning-secondary{
@@ -5446,9 +5463,9 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
 
 @media(max-width:1199px){
   .learning-home,.learning-secondary{background-attachment:scroll}
+  .learning-home{background-image:url("/home/ivory-blossom-portrait.webp")}
   .learning-brand-title{padding-top:126px;font-size:clamp(70px,10vw,116px)}
   .learning-course-grid{grid-template-columns:repeat(2,minmax(0,1fr));width:min(760px,88vw);margin-top:42px}
-  .learning-course-title{font-size:clamp(28px,4vw,38px)}
 }
 
 @media(max-width:700px){
@@ -5479,7 +5496,6 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
   }
   .learning-course-grid::-webkit-scrollbar{display:none}
   .learning-course-card{flex:0 0 min(302px,78vw);scroll-snap-align:center}
-  .learning-course-title{font-size:30px}
   .learning-secondary{display:block;padding:0 0 44px}
   .learning-secondary-panel{margin:54px auto 0;width:calc(100% - 28px);border-radius:24px}
 }
@@ -5879,7 +5895,7 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
   min-height: 64px;
 }
 
-/* Futura is reserved for the shared navigation, including its wordmark. */
+/* Shared navigation and wordmark typography. */
 .learning-primary-nav .learning-primary-brand,
 .learning-primary-nav :is(button, a),
 .site-header .wordmark,
@@ -6296,12 +6312,12 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
 .inquire-more-navigation{
   grid-area:months;min-width:0;padding:clamp(20px,3vw,36px) var(--inquire-archive-gutter) 0;
 }
-.inquire-more-navigation>.inquire-more-back{
+.inquire-more-navigation .archive-tools>.inquire-more-back{
   min-height:34px;margin-bottom:14px;padding:6px 12px;
   border:1px solid #b98462;border-radius:999px;background:#fff1d6;color:#673827;
 }
-.inquire-more-navigation>.inquire-more-back:hover{background:#ffe6b8;color:#51291b}
-.inquire-more-navigation>.inquire-more-back:focus-visible{outline:2px solid #741e1b;outline-offset:2px}
+.inquire-more-navigation .archive-tools>.inquire-more-back:hover{background:#ffe6b8;color:#51291b}
+.inquire-more-navigation .archive-tools>.inquire-more-back:focus-visible{outline:2px solid #741e1b;outline-offset:2px}
 .inquire-workspace.is-more-publication>.inquire-more-periods{grid-area:timeline}
 .inquire-workspace.is-more-publication>.inquire-prompts{grid-area:publication;min-width:0}
 .inquire-workspace.is-more-publication .inquire-publication{

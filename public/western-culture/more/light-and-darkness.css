@@ -196,3 +196,6 @@ button { cursor: pointer; }
 @media (max-width: 380px) {
   .tool { padding-inline: .45rem; }
 }
+
+.page-line[href] { color: transparent; cursor: pointer; text-decoration: none; }
+.page-line[href]:is(:hover, :focus-visible) { background: #5482d733; }

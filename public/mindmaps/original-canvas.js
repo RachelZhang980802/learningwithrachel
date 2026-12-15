@@ -73,9 +73,11 @@ function display(map) {
   const entries = [...gaps, ...map.details];
   const progress = document.getElementById("progress");
   const all = document.getElementById("all-answers");
+  const hide = document.getElementById("hide-answers");
+  hide.hidden = !map.interactiveSvg;
   const updateProgress = () => {
     progress.textContent = `${shown.size} / ${entries.length}`;
-    all.textContent = shown.size === entries.length ? "Hide all" : "Show all";
+    all.textContent = hide.hidden && shown.size === entries.length ? "Hide all" : "Show all";
   };
   const controls = [];
   function describe(gap, number) {
@@ -129,8 +131,7 @@ function display(map) {
     sheet.append(button);
   }
 
-  all.addEventListener("click", () => {
-    const reveal = shown.size !== entries.length;
+  function setAll(reveal) {
     shown.clear();
     controls.forEach((setRevealed, index) => {
       if (reveal) shown.add(index + 1);
@@ -138,7 +139,9 @@ function display(map) {
     });
     feedback.hidden = true;
     updateProgress();
-  });
+  }
+  all.addEventListener("click", () => setAll(!hide.hidden || shown.size !== entries.length));
+  hide.addEventListener("click", () => setAll(false));
   updateProgress();
 
   const pointers = new Map();
@@ -217,6 +220,27 @@ try {
   const maps = await response.json();
   if (!Object.hasOwn(maps, id)) throw Error();
   const map = maps[id];
+  if (map.interactiveSvg) {
+    const response = await fetch("./originals/" + map.interactiveSvg);
+    if (!response.ok) throw Error();
+    const svg = new DOMParser().parseFromString(await response.text(), "image/svg+xml").documentElement;
+    if (svg.localName !== "svg") throw Error();
+    const entries = [...map.gaps, ...map.details];
+    for (const node of svg.querySelectorAll("[data-item]")) {
+      (entries[Number(node.dataset.item)].answerNodes ??= []).push(node);
+    }
+    map.artwork = svg;
+    document.body.classList.add("interactive-pdf");
+    document.getElementById("instructions").textContent = "Click any node to reveal it or hide it again. Drag to move, scroll or pinch to zoom.";
+  }
+  if (map.pdf) {
+    const download = document.getElementById("xmind-download");
+    download.href = "./originals/" + map.pdf;
+    download.download = map.title + ".pdf";
+    download.title = "Download the original PDF";
+    download.setAttribute("aria-label", download.title);
+    download.hidden = false;
+  }
   if (map.xmind) {
     const sourceUrl = new URL("./originals/" + map.xmind, location.href);
     const download = document.getElementById("xmind-download");

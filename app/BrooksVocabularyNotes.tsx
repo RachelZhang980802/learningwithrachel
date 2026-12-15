@@ -125,8 +125,8 @@ export function VocabularyArticleBody({ paragraphs, terms, idPrefix, leadParagra
     if (paragraphIndex === "title") return content;
     return <Fragment key={paragraphIndex}>
       {sectionHeadings.includes(paragraph)
-        ? <h2 className="inquire-publication-section-title">{content}</h2>
-        : <p className={className}>{content}</p>}
+        ? <h2 data-archive-paragraph={paragraphIndex} className="inquire-publication-section-title">{content}</h2>
+        : <p data-archive-paragraph={typeof paragraphIndex === "number" ? paragraphIndex : undefined} className={className}>{content}</p>}
       {typeof paragraphIndex === "number" && afterParagraph?.(paragraphIndex)}
       {translation && <details className="supplementary-translation">
         <summary aria-label="展开或收起本段中文翻译" title="点击 ☞ 查看本段中文翻译"><span aria-hidden="true">☞</span></summary>

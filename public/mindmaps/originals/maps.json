@@ -2059,9 +2059,2403 @@
   },
   "04": {
     "title": "Never Trust Appearances",
-    "xmind": "04-never-trust-appearances.xmind",
+    "width": 1425.12,
+    "height": 3775.92,
     "paper": "#fff5fa",
-    "markerSize": 17
+    "markerSize": 14,
+    "pdf": "04-never-trust-appearances.pdf",
+    "pages": [],
+    "gaps": [
+      {
+        "box": [
+          788.0,
+          39.61,
+          108.61,
+          17.93
+        ],
+        "answer": "Evening rush hour",
+        "cue": "When are the commuters heading home?"
+      },
+      {
+        "box": [
+          822.5,
+          567.24,
+          193.94,
+          17.93
+        ],
+        "answer": "seemingly indifferent to the crowd",
+        "cue": "How does Saxon appear to react to the crowd?"
+      },
+      {
+        "box": [
+          869.0,
+          643.74,
+          49.5,
+          17.93
+        ],
+        "answer": "Finnish",
+        "cue": "What is Matti’s nationality?"
+      },
+      {
+        "box": [
+          752.75,
+          836.86,
+          128.09,
+          17.93
+        ],
+        "answer": "A typical Englishman?",
+        "cue": "What question does Matti ask himself about Saxon?"
+      },
+      {
+        "box": [
+          984.5,
+          1362.99,
+          146.43,
+          17.93
+        ],
+        "answer": "cigarette instead of a pipe",
+        "cue": "How does Saxon’s smoking differ from Matti’s stereotype?"
+      },
+      {
+        "box": [
+          986.75,
+          1917.24,
+          86.98,
+          17.93
+        ],
+        "answer": "seven children",
+        "cue": "How many children does Matti finally imagine Saxon has?"
+      },
+      {
+        "box": [
+          757.25,
+          2175.99,
+          29.15,
+          17.93
+        ],
+        "answer": "Pity",
+        "cue": "What feeling does “Poor fellow!” express?"
+      },
+      {
+        "box": [
+          847.25,
+          2577.99,
+          72.17,
+          17.93
+        ],
+        "answer": "Rolls-Royce",
+        "cue": "What kind of car is waiting at the station?"
+      },
+      {
+        "box": [
+          823.25,
+          2918.11,
+          56.68,
+          17.93
+        ],
+        "answer": "Bachelor",
+        "cue": "What is Sir James’s actual marital status?"
+      },
+      {
+        "box": [
+          891.5,
+          3287.86,
+          224.68,
+          17.93
+        ],
+        "answer": "“overactive and unreliable imagination”",
+        "cue": "How did Matti’s teachers describe his imagination?"
+      }
+    ],
+    "details": [
+      {
+        "box": [
+          57.36,
+          1647.18,
+          228.82,
+          23.6
+        ],
+        "answer": "Never Trust Appearances"
+      },
+      {
+        "box": [
+          367.22,
+          280.75,
+          114.56,
+          33.49
+        ],
+        "answer": "Setting the scene Paragraphs 1–2"
+      },
+      {
+        "box": [
+          527.5,
+          155.05,
+          73.61,
+          16.78
+        ],
+        "answer": "Paragraph 1"
+      },
+      {
+        "box": [
+          637.75,
+          61.3,
+          44.91,
+          16.78
+        ],
+        "answer": "Setting"
+      },
+      {
+        "box": [
+          719.5,
+          40.3,
+          33.54,
+          16.78
+        ],
+        "answer": "Time"
+      },
+      {
+        "box": [
+          719.5,
+          82.3,
+          34.87,
+          16.78
+        ],
+        "answer": "Place"
+      },
+      {
+        "box": [
+          791.5,
+          68.74,
+          128.54,
+          15.93
+        ],
+        "answer": "End of the working day"
+      },
+      {
+        "box": [
+          791.5,
+          96.86,
+          99.57,
+          15.93
+        ],
+        "answer": "A provincial town"
+      },
+      {
+        "box": [
+          928.0,
+          96.49,
+          124.39,
+          15.93
+        ],
+        "answer": "less busy than London"
+      },
+      {
+        "box": [
+          637.75,
+          165.55,
+          61.68,
+          16.78
+        ],
+        "answer": "Character"
+      },
+      {
+        "box": [
+          736.0,
+          165.55,
+          31.47,
+          16.78
+        ],
+        "answer": "Who"
+      },
+      {
+        "box": [
+          804.25,
+          166.24,
+          170.45,
+          15.93
+        ],
+        "answer": "Commuters on their way home"
+      },
+      {
+        "box": [
+          1011.25,
+          165.55,
+          47.64,
+          16.78
+        ],
+        "answer": "Actions"
+      },
+      {
+        "box": [
+          1096.0,
+          124.61,
+          64.55,
+          15.93
+        ],
+        "answer": "Passengers"
+      },
+      {
+        "box": [
+          1197.25,
+          124.24,
+          147.15,
+          15.93
+        ],
+        "answer": "waiting in long bus queues"
+      },
+      {
+        "box": [
+          1096.0,
+          152.36,
+          44.74,
+          15.93
+        ],
+        "answer": "Drivers"
+      },
+      {
+        "box": [
+          1177.75,
+          151.99,
+          118.01,
+          15.93
+        ],
+        "answer": "stopping at red lights"
+      },
+      {
+        "box": [
+          1096.0,
+          180.11,
+          27.99,
+          15.93
+        ],
+        "answer": "Men"
+      },
+      {
+        "box": [
+          1160.5,
+          179.74,
+          130.2,
+          15.93
+        ],
+        "answer": "reading evening papers"
+      },
+      {
+        "box": [
+          1096.0,
+          207.86,
+          46.42,
+          15.93
+        ],
+        "answer": "Women"
+      },
+      {
+        "box": [
+          1179.25,
+          207.49,
+          113.97,
+          15.93
+        ],
+        "answer": "trying in vain to knit"
+      },
+      {
+        "box": [
+          637.75,
+          248.8,
+          75.12,
+          16.78
+        ],
+        "answer": "Atmosphere"
+      },
+      {
+        "box": [
+          749.5,
+          235.24,
+          56.69,
+          15.93
+        ],
+        "answer": "Crowding"
+      },
+      {
+        "box": [
+          749.5,
+          262.99,
+          61.29,
+          15.93
+        ],
+        "answer": "Weariness"
+      },
+      {
+        "box": [
+          527.5,
+          421.21,
+          75.14,
+          16.78
+        ],
+        "answer": "Paragraph 2"
+      },
+      {
+        "box": [
+          639.25,
+          351.36,
+          44.91,
+          16.78
+        ],
+        "answer": "Setting"
+      },
+      {
+        "box": [
+          721.0,
+          300.55,
+          33.54,
+          16.78
+        ],
+        "answer": "Time"
+      },
+      {
+        "box": [
+          721.0,
+          322.87,
+          23.5,
+          27.25
+        ],
+        "answer": "Clock"
+      },
+      {
+        "box": [
+          791.5,
+          289.61,
+          26.65,
+          15.93
+        ],
+        "answer": "5:10"
+      },
+      {
+        "box": [
+          855.25,
+          289.24,
+          40.72,
+          15.93
+        ],
+        "answer": "arrival"
+      },
+      {
+        "box": [
+          791.5,
+          317.36,
+          26.1,
+          15.93
+        ],
+        "answer": "5:14"
+      },
+      {
+        "box": [
+          854.5,
+          316.99,
+          76.04,
+          15.93
+        ],
+        "answer": "train skipped"
+      },
+      {
+        "box": [
+          791.5,
+          345.11,
+          27.53,
+          15.93
+        ],
+        "answer": "5:24"
+      },
+      {
+        "box": [
+          856.0,
+          344.74,
+          58.34,
+          15.93
+        ],
+        "answer": "departure"
+      },
+      {
+        "box": [
+          721.0,
+          373.3,
+          34.87,
+          16.78
+        ],
+        "answer": "Place"
+      },
+      {
+        "box": [
+          721.0,
+          395.62,
+          29.5,
+          20.5
+        ],
+        "answer": "Train"
+      },
+      {
+        "box": [
+          793.0,
+          386.74,
+          43.05,
+          15.93
+        ],
+        "answer": "Station"
+      },
+      {
+        "box": [
+          873.25,
+          386.74,
+          30.85,
+          15.93
+        ],
+        "answer": "train"
+      },
+      {
+        "box": [
+          940.75,
+          372.49,
+          72.33,
+          15.93
+        ],
+        "answer": "no first class"
+      },
+      {
+        "box": [
+          940.75,
+          400.24,
+          97.7,
+          15.93
+        ],
+        "answer": "no reserved seats"
+      },
+      {
+        "box": [
+          639.25,
+          491.05,
+          61.68,
+          16.78
+        ],
+        "answer": "Character"
+      },
+      {
+        "box": [
+          737.5,
+          428.05,
+          31.47,
+          16.78
+        ],
+        "answer": "Who"
+      },
+      {
+        "box": [
+          805.75,
+          428.36,
+          74.4,
+          15.93
+        ],
+        "answer": "James Saxon"
+      },
+      {
+        "box": [
+          737.5,
+          456.55,
+          179.24,
+          16.78
+        ],
+        "answer": "Routine/Personal Preferences"
+      },
+      {
+        "box": [
+          953.5,
+          457.24,
+          62.61,
+          15.93
+        ],
+        "answer": "Later train"
+      },
+      {
+        "box": [
+          1053.25,
+          456.86,
+          97.05,
+          15.93
+        ],
+        "answer": "usual corner seat"
+      },
+      {
+        "box": [
+          737.5,
+          498.55,
+          47.64,
+          16.78
+        ],
+        "answer": "Actions"
+      },
+      {
+        "box": [
+          822.25,
+          484.99,
+          91.8,
+          15.93
+        ],
+        "answer": "Smoking quietly"
+      },
+      {
+        "box": [
+          822.25,
+          512.74,
+          142.25,
+          15.93
+        ],
+        "answer": "looking at the sports page"
+      },
+      {
+        "box": [
+          737.5,
+          554.05,
+          50.02,
+          16.78
+        ],
+        "answer": "Manner"
+      },
+      {
+        "box": [
+          824.5,
+          540.49,
+          32.05,
+          15.93
+        ],
+        "answer": "Calm"
+      },
+      {
+        "box": [
+          367.3,
+          1483.24,
+          136.17,
+          33.48
+        ],
+        "answer": "Matti’s assumptions Paragraphs 3–7"
+      },
+      {
+        "box": [
+          549.25,
+          678.93,
+          75.13,
+          16.78
+        ],
+        "answer": "Paragraph 3"
+      },
+      {
+        "box": [
+          661.0,
+          678.93,
+          61.68,
+          16.78
+        ],
+        "answer": "Character"
+      },
+      {
+        "box": [
+          759.25,
+          616.3,
+          38.01,
+          16.78
+        ],
+        "answer": "Name"
+      },
+      {
+        "box": [
+          834.25,
+          616.61,
+          72.6,
+          15.93
+        ],
+        "answer": "Matti Arpola"
+      },
+      {
+        "box": [
+          759.25,
+          672.18,
+          74.64,
+          16.78
+        ],
+        "answer": "Background"
+      },
+      {
+        "box": [
+          871.0,
+          672.49,
+          16.24,
+          15.93
+        ],
+        "answer": "18"
+      },
+      {
+        "box": [
+          871.0,
+          700.24,
+          113.6,
+          15.93
+        ],
+        "answer": "first visit to England"
+      },
+      {
+        "box": [
+          759.25,
+          741.55,
+          71.25,
+          16.78
+        ],
+        "answer": "Host family"
+      },
+      {
+        "box": [
+          867.25,
+          727.99,
+          76.41,
+          15.93
+        ],
+        "answer": "The Jacksons"
+      },
+      {
+        "box": [
+          867.25,
+          755.74,
+          130.99,
+          15.93
+        ],
+        "answer": "Geoffrey, the eldest son"
+      },
+      {
+        "box": [
+          549.25,
+          816.55,
+          75.4,
+          16.78
+        ],
+        "answer": "Paragraph 4"
+      },
+      {
+        "box": [
+          661.75,
+          795.55,
+          52.16,
+          16.78
+        ],
+        "answer": "Position"
+      },
+      {
+        "box": [
+          751.0,
+          781.99,
+          89.62,
+          15.93
+        ],
+        "answer": "Opposite James"
+      },
+      {
+        "box": [
+          751.0,
+          809.74,
+          192.58,
+          15.93
+        ],
+        "answer": "other passengers blocking the view"
+      },
+      {
+        "box": [
+          661.75,
+          837.55,
+          56.41,
+          16.78
+        ],
+        "answer": "Question"
+      },
+      {
+        "box": [
+          549.25,
+          1330.86,
+          87.44,
+          16.78
+        ],
+        "answer": "Paragraph 5/6"
+      },
+      {
+        "box": [
+          673.75,
+          972.93,
+          117.68,
+          16.78
+        ],
+        "answer": "National stereotype"
+      },
+      {
+        "box": [
+          673.75,
+          995.24,
+          94.75,
+          55.0
+        ],
+        "answer": "National stereotype illustration"
+      },
+      {
+        "box": [
+          828.25,
+          891.93,
+          73.2,
+          16.78
+        ],
+        "answer": "Appearance"
+      },
+      {
+        "box": [
+          938.5,
+          864.49,
+          24.66,
+          15.93
+        ],
+        "answer": "Tall"
+      },
+      {
+        "box": [
+          938.5,
+          892.24,
+          126.53,
+          15.93
+        ],
+        "answer": "fair, neatly parted hair"
+      },
+      {
+        "box": [
+          938.5,
+          919.99,
+          62.99,
+          15.93
+        ],
+        "answer": "moustache"
+      },
+      {
+        "box": [
+          828.25,
+          975.18,
+          71.65,
+          16.78
+        ],
+        "answer": "Accessories"
+      },
+      {
+        "box": [
+          937.0,
+          947.74,
+          78.6,
+          15.93
+        ],
+        "answer": "Smart clothes"
+      },
+      {
+        "box": [
+          937.0,
+          975.49,
+          53.51,
+          15.93
+        ],
+        "answer": "umbrella"
+      },
+      {
+        "box": [
+          937.0,
+          1003.24,
+          61.83,
+          15.93
+        ],
+        "answer": "bowler hat"
+      },
+      {
+        "box": [
+          828.25,
+          1044.55,
+          50.02,
+          16.78
+        ],
+        "answer": "Manner"
+      },
+      {
+        "box": [
+          915.25,
+          1030.99,
+          54.15,
+          15.93
+        ],
+        "answer": "Reserved"
+      },
+      {
+        "box": [
+          915.25,
+          1058.74,
+          125.24,
+          15.93
+        ],
+        "answer": "little interest in others"
+      },
+      {
+        "box": [
+          828.25,
+          1113.93,
+          42.46,
+          16.78
+        ],
+        "answer": "Habits"
+      },
+      {
+        "box": [
+          907.75,
+          1086.49,
+          43.07,
+          15.93
+        ],
+        "answer": "Cricket"
+      },
+      {
+        "box": [
+          907.75,
+          1114.24,
+          77.91,
+          15.93
+        ],
+        "answer": "pipe-smoking"
+      },
+      {
+        "box": [
+          907.75,
+          1141.99,
+          128.82,
+          15.93
+        ],
+        "answer": "tea/beer/whiskey lover"
+      },
+      {
+        "box": [
+          673.75,
+          1349.8,
+          167.72,
+          16.78
+        ],
+        "answer": "Observation of James Saxon"
+      },
+      {
+        "box": [
+          878.5,
+          1190.24,
+          52.51,
+          16.78
+        ],
+        "answer": "Matches"
+      },
+      {
+        "box": [
+          967.75,
+          1169.74,
+          91.41,
+          15.93
+        ],
+        "answer": "Rolled umbrella"
+      },
+      {
+        "box": [
+          967.75,
+          1211.36,
+          77.35,
+          15.93
+        ],
+        "answer": "quiet manner"
+      },
+      {
+        "box": [
+          1081.75,
+          1211.05,
+          68.86,
+          16.78
+        ],
+        "answer": "Expression"
+      },
+      {
+        "box": [
+          1187.5,
+          1197.49,
+          69.32,
+          15.93
+        ],
+        "answer": "slight frown"
+      },
+      {
+        "box": [
+          1187.5,
+          1225.24,
+          68.38,
+          15.93
+        ],
+        "answer": "serious face"
+      },
+      {
+        "box": [
+          878.5,
+          1322.05,
+          70.87,
+          16.78
+        ],
+        "answer": "Differences"
+      },
+      {
+        "box": [
+          986.5,
+          1252.99,
+          84.6,
+          15.93
+        ],
+        "answer": "Average height"
+      },
+      {
+        "box": [
+          986.5,
+          1280.74,
+          59.12,
+          15.93
+        ],
+        "answer": "dark curls"
+      },
+      {
+        "box": [
+          986.5,
+          1308.49,
+          74.67,
+          15.93
+        ],
+        "answer": "clean-shaven"
+      },
+      {
+        "box": [
+          986.5,
+          1336.24,
+          39.72,
+          15.93
+        ],
+        "answer": "No hat"
+      },
+      {
+        "box": [
+          986.5,
+          1391.74,
+          77.91,
+          15.93
+        ],
+        "answer": "Crooked nose"
+      },
+      {
+        "box": [
+          878.5,
+          1479.74,
+          73.2,
+          16.78
+        ],
+        "answer": "Appearance"
+      },
+      {
+        "box": [
+          878.5,
+          1502.05,
+          93.25,
+          54.25
+        ],
+        "answer": "Appearance illustration"
+      },
+      {
+        "box": [
+          1008.25,
+          1460.8,
+          53.42,
+          16.78
+        ],
+        "answer": "Clothing"
+      },
+      {
+        "box": [
+          1098.25,
+          1419.49,
+          123.46,
+          15.93
+        ],
+        "answer": "Old, well-brushed suit"
+      },
+      {
+        "box": [
+          1098.25,
+          1447.24,
+          130.29,
+          15.93
+        ],
+        "answer": "neatly pressed trousers"
+      },
+      {
+        "box": [
+          1098.25,
+          1474.99,
+          89.77,
+          15.93
+        ],
+        "answer": "Bulging pockets"
+      },
+      {
+        "box": [
+          1098.25,
+          1502.74,
+          180.74,
+          15.93
+        ],
+        "answer": "dull, old-fashioned leather shoes"
+      },
+      {
+        "box": [
+          1008.25,
+          1557.93,
+          71.65,
+          16.78
+        ],
+        "answer": "Accessories"
+      },
+      {
+        "box": [
+          1117.0,
+          1530.49,
+          91.5,
+          15.93
+        ],
+        "answer": "Fur-lined gloves"
+      },
+      {
+        "box": [
+          1117.0,
+          1558.24,
+          91.75,
+          15.93
+        ],
+        "answer": "no wedding ring"
+      },
+      {
+        "box": [
+          1117.0,
+          1586.36,
+          97.73,
+          15.93
+        ],
+        "answer": "Bulging briefcase"
+      },
+      {
+        "box": [
+          1251.25,
+          1585.99,
+          132.31,
+          15.93
+        ],
+        "answer": "zip won’t close properly"
+      },
+      {
+        "box": [
+          673.75,
+          1658.8,
+          75.39,
+          16.78
+        ],
+        "answer": "Paragraph 6"
+      },
+      {
+        "box": [
+          786.25,
+          1627.3,
+          68.79,
+          16.78
+        ],
+        "answer": "Judgement"
+      },
+      {
+        "box": [
+          892.0,
+          1613.74,
+          69.04,
+          15.93
+        ],
+        "answer": "Honest eyes"
+      },
+      {
+        "box": [
+          892.0,
+          1641.49,
+          114.24,
+          15.93
+        ],
+        "answer": "limited intelligence?"
+      },
+      {
+        "box": [
+          786.25,
+          1690.3,
+          50.88,
+          16.78
+        ],
+        "answer": "Guesses"
+      },
+      {
+        "box": [
+          874.0,
+          1669.3,
+          38.01,
+          16.78
+        ],
+        "answer": "Name"
+      },
+      {
+        "box": [
+          949.0,
+          1669.99,
+          26.62,
+          15.93
+        ],
+        "answer": "J. S."
+      },
+      {
+        "box": [
+          1012.75,
+          1669.61,
+          72.24,
+          15.93
+        ],
+        "answer": "John Smith?"
+      },
+      {
+        "box": [
+          874.0,
+          1711.3,
+          43.86,
+          16.78
+        ],
+        "answer": "Family"
+      },
+      {
+        "box": [
+          955.0,
+          1697.74,
+          54.36,
+          15.93
+        ],
+        "answer": "Married?"
+      },
+      {
+        "box": [
+          955.0,
+          1725.49,
+          127.9,
+          15.93
+        ],
+        "answer": "perhaps three children"
+      },
+      {
+        "box": [
+          549.25,
+          2064.46,
+          74.33,
+          16.78
+        ],
+        "answer": "Paragraph 7"
+      },
+      {
+        "box": [
+          668.5,
+          1915.11,
+          80.85,
+          16.78
+        ],
+        "answer": "Imagined life"
+      },
+      {
+        "box": [
+          668.5,
+          1937.43,
+          94.0,
+          70.0
+        ],
+        "answer": "Imagined life illustration"
+      },
+      {
+        "box": [
+          799.0,
+          1779.18,
+          70.26,
+          16.78
+        ],
+        "answer": "Occupation"
+      },
+      {
+        "box": [
+          906.25,
+          1751.74,
+          33.22,
+          15.93
+        ],
+        "answer": "Clerk"
+      },
+      {
+        "box": [
+          906.25,
+          1779.49,
+          80.76,
+          15.93
+        ],
+        "answer": "shop assistant"
+      },
+      {
+        "box": [
+          906.25,
+          1807.24,
+          50.37,
+          15.93
+        ],
+        "answer": "teacher?"
+      },
+      {
+        "box": [
+          799.0,
+          1848.55,
+          39.29,
+          16.78
+        ],
+        "answer": "Home"
+      },
+      {
+        "box": [
+          875.5,
+          1834.99,
+          69.95,
+          15.93
+        ],
+        "answer": "Small house"
+      },
+      {
+        "box": [
+          875.5,
+          1862.74,
+          65.69,
+          15.93
+        ],
+        "answer": "tiny garden"
+      },
+      {
+        "box": [
+          799.0,
+          1904.05,
+          43.86,
+          16.78
+        ],
+        "answer": "Family"
+      },
+      {
+        "box": [
+          880.0,
+          1890.49,
+          29.67,
+          15.93
+        ],
+        "answer": "Wife"
+      },
+      {
+        "box": [
+          880.0,
+          1918.61,
+          72.19,
+          15.93
+        ],
+        "answer": "five children"
+      },
+      {
+        "box": [
+          799.0,
+          1987.3,
+          47.81,
+          16.78
+        ],
+        "answer": "Leisure"
+      },
+      {
+        "box": [
+          883.75,
+          1945.99,
+          45.61,
+          15.93
+        ],
+        "answer": "Digging"
+      },
+      {
+        "box": [
+          883.75,
+          1973.74,
+          49.06,
+          15.93
+        ],
+        "answer": "weeding"
+      },
+      {
+        "box": [
+          883.75,
+          2001.49,
+          47.43,
+          15.93
+        ],
+        "answer": "mowing"
+      },
+      {
+        "box": [
+          883.75,
+          2029.24,
+          97.46,
+          15.93
+        ],
+        "answer": "painting the shed"
+      },
+      {
+        "box": [
+          799.0,
+          2070.55,
+          50.92,
+          16.78
+        ],
+        "answer": "Evening"
+      },
+      {
+        "box": [
+          886.75,
+          2071.24,
+          106.84,
+          15.93
+        ],
+        "answer": "Children’s bedtime"
+      },
+      {
+        "box": [
+          1030.75,
+          2056.99,
+          106.67,
+          15.93
+        ],
+        "answer": "cinema on payday?"
+      },
+      {
+        "box": [
+          1030.75,
+          2084.74,
+          30.55,
+          15.93
+        ],
+        "answer": "pub?"
+      },
+      {
+        "box": [
+          799.0,
+          2126.05,
+          43.86,
+          16.78
+        ],
+        "answer": "Drinks"
+      },
+      {
+        "box": [
+          880.0,
+          2112.49,
+          92.08,
+          15.93
+        ],
+        "answer": "Whisky or beer?"
+      },
+      {
+        "box": [
+          880.0,
+          2140.24,
+          56.57,
+          15.93
+        ],
+        "answer": "surely tea"
+      },
+      {
+        "box": [
+          668.5,
+          2176.3,
+          54.06,
+          16.78
+        ],
+        "answer": "Emotion"
+      },
+      {
+        "box": [
+          821.5,
+          2176.61,
+          185.85,
+          15.93
+        ],
+        "answer": "“Poor fellow! I am sorry for him.”"
+      },
+      {
+        "box": [
+          549.25,
+          2302.3,
+          145.93,
+          16.78
+        ],
+        "answer": "How Matti builds a story"
+      },
+      {
+        "box": [
+          732.25,
+          2211.55,
+          89.08,
+          16.78
+        ],
+        "answer": "1   Observation"
+      },
+      {
+        "box": [
+          858.25,
+          2211.86,
+          95.33,
+          15.93
+        ],
+        "answer": "What did he see?"
+      },
+      {
+        "box": [
+          732.25,
+          2240.05,
+          81.88,
+          16.78
+        ],
+        "answer": "2   Stereotype"
+      },
+      {
+        "box": [
+          850.75,
+          2240.36,
+          159.14,
+          15.93
+        ],
+        "answer": "What did he already believe?"
+      },
+      {
+        "box": [
+          732.25,
+          2268.55,
+          75.7,
+          16.78
+        ],
+        "answer": "3   Inference"
+      },
+      {
+        "box": [
+          844.75,
+          2268.86,
+          114.43,
+          15.93
+        ],
+        "answer": "What might be true?"
+      },
+      {
+        "box": [
+          732.25,
+          2297.05,
+          91.33,
+          16.78
+        ],
+        "answer": "4   Imagination"
+      },
+      {
+        "box": [
+          860.5,
+          2297.36,
+          124.56,
+          15.93
+        ],
+        "answer": "What could he invent?"
+      },
+      {
+        "box": [
+          732.25,
+          2342.05,
+          81.97,
+          16.78
+        ],
+        "answer": "5   Conviction"
+      },
+      {
+        "box": [
+          850.75,
+          2342.36,
+          164.76,
+          15.93
+        ],
+        "answer": "What did he take for granted?"
+      },
+      {
+        "box": [
+          1052.5,
+          2325.49,
+          150.22,
+          15.93
+        ],
+        "answer": "Does James have children?"
+      },
+      {
+        "box": [
+          1052.5,
+          2353.24,
+          195.05,
+          27.93
+        ],
+        "answer": "Can James afford to support all his children?"
+      },
+      {
+        "box": [
+          732.25,
+          2393.05,
+          69.92,
+          16.78
+        ],
+        "answer": "6   Emotion"
+      },
+      {
+        "box": [
+          838.75,
+          2393.36,
+          137.83,
+          15.93
+        ],
+        "answer": "How did he feel about it?"
+      },
+      {
+        "box": [
+          367.06,
+          3005.36,
+          125.39,
+          33.49
+        ],
+        "answer": "The truth revealed Paragraphs 8–13"
+      },
+      {
+        "box": [
+          546.25,
+          2527.68,
+          75.71,
+          16.78
+        ],
+        "answer": "Paragraph 8"
+      },
+      {
+        "box": [
+          658.75,
+          2456.05,
+          44.91,
+          16.78
+        ],
+        "answer": "Setting"
+      },
+      {
+        "box": [
+          740.5,
+          2441.8,
+          33.54,
+          16.78
+        ],
+        "answer": "Time"
+      },
+      {
+        "box": [
+          811.0,
+          2442.11,
+          124.35,
+          15.93
+        ],
+        "answer": "Shortly after 6:15 p.m."
+      },
+      {
+        "box": [
+          740.5,
+          2470.3,
+          34.87,
+          16.78
+        ],
+        "answer": "Place"
+      },
+      {
+        "box": [
+          812.5,
+          2470.99,
+          103.05,
+          15.93
+        ],
+        "answer": "Lakewell Junction"
+      },
+      {
+        "box": [
+          952.75,
+          2470.61,
+          104.3,
+          15.93
+        ],
+        "answer": "outside the station"
+      },
+      {
+        "box": [
+          658.75,
+          2513.05,
+          61.68,
+          16.78
+        ],
+        "answer": "Character"
+      },
+      {
+        "box": [
+          757.0,
+          2498.8,
+          54.12,
+          16.78
+        ],
+        "answer": "Geoffrey"
+      },
+      {
+        "box": [
+          847.75,
+          2499.11,
+          97.64,
+          15.93
+        ],
+        "answer": "Waiting for Matti"
+      },
+      {
+        "box": [
+          757.0,
+          2527.3,
+          35.13,
+          16.78
+        ],
+        "answer": "Matti"
+      },
+      {
+        "box": [
+          829.0,
+          2527.99,
+          79.19,
+          15.93
+        ],
+        "answer": "Missing ticket"
+      },
+      {
+        "box": [
+          945.25,
+          2527.61,
+          127.78,
+          15.93
+        ],
+        "answer": "his own bulging pocket"
+      },
+      {
+        "box": [
+          658.75,
+          2555.8,
+          56.54,
+          16.78
+        ],
+        "answer": "Evidence"
+      },
+      {
+        "box": [
+          658.75,
+          2578.12,
+          92.5,
+          82.0
+        ],
+        "answer": "Station scene"
+      },
+      {
+        "box": [
+          787.75,
+          2578.3,
+          24.6,
+          16.78
+        ],
+        "answer": "Car"
+      },
+      {
+        "box": [
+          954.25,
+          2578.61,
+          133.71,
+          15.93
+        ],
+        "answer": "beside the Jacksons’ car"
+      },
+      {
+        "box": [
+          787.75,
+          2620.3,
+          62.76,
+          16.78
+        ],
+        "answer": "Chauffeur"
+      },
+      {
+        "box": [
+          887.5,
+          2606.74,
+          63.6,
+          15.93
+        ],
+        "answer": "In uniform"
+      },
+      {
+        "box": [
+          887.5,
+          2634.49,
+          152.45,
+          15.93
+        ],
+        "answer": "opening the door for James"
+      },
+      {
+        "box": [
+          546.25,
+          2669.8,
+          75.39,
+          16.78
+        ],
+        "answer": "Paragraph 9"
+      },
+      {
+        "box": [
+          658.75,
+          2669.8,
+          55.45,
+          16.78
+        ],
+        "answer": "Reaction"
+      },
+      {
+        "box": [
+          751.0,
+          2670.49,
+          90.25,
+          15.93
+        ],
+        "answer": "Matti’s disbelief"
+      },
+      {
+        "box": [
+          877.75,
+          2670.11,
+          168.38,
+          15.93
+        ],
+        "answer": "a poorly paid clerk in that car?"
+      },
+      {
+        "box": [
+          546.25,
+          2696.8,
+          81.5,
+          16.78
+        ],
+        "answer": "Paragraph 10"
+      },
+      {
+        "box": [
+          664.75,
+          2696.8,
+          55.45,
+          16.78
+        ],
+        "answer": "Reaction"
+      },
+      {
+        "box": [
+          757.0,
+          2697.49,
+          107.47,
+          15.93
+        ],
+        "answer": "Geoffrey’s laughter"
+      },
+      {
+        "box": [
+          901.0,
+          2697.11,
+          41.63,
+          15.93
+        ],
+        "answer": "a joke?"
+      },
+      {
+        "box": [
+          546.25,
+          2883.93,
+          79.13,
+          16.78
+        ],
+        "answer": "Paragraph 11"
+      },
+      {
+        "box": [
+          662.5,
+          2786.05,
+          49.91,
+          16.78
+        ],
+        "answer": "Identity"
+      },
+      {
+        "box": [
+          749.5,
+          2737.3,
+          38.01,
+          16.78
+        ],
+        "answer": "Name"
+      },
+      {
+        "box": [
+          824.5,
+          2723.74,
+          93.06,
+          15.93
+        ],
+        "answer": "Sir James Saxon"
+      },
+      {
+        "box": [
+          824.5,
+          2751.49,
+          154.87,
+          15.93
+        ],
+        "answer": "originally Jussi Saksalainen"
+      },
+      {
+        "box": [
+          749.5,
+          2792.8,
+          68.86,
+          16.78
+        ],
+        "answer": "Nationality"
+      },
+      {
+        "box": [
+          855.25,
+          2779.24,
+          89.6,
+          15.93
+        ],
+        "answer": "Finnish parents"
+      },
+      {
+        "box": [
+          855.25,
+          2806.99,
+          144.99,
+          15.93
+        ],
+        "answer": "naturalised British citizen"
+      },
+      {
+        "box": [
+          749.5,
+          2834.8,
+          55.97,
+          16.78
+        ],
+        "answer": "Interests"
+      },
+      {
+        "box": [
+          842.5,
+          2835.11,
+          117.75,
+          15.93
+        ],
+        "answer": "No interest in cricket"
+      },
+      {
+        "box": [
+          662.5,
+          2981.8,
+          44.75,
+          16.78
+        ],
+        "answer": "Reality"
+      },
+      {
+        "box": [
+          744.25,
+          2876.8,
+          45.79,
+          16.78
+        ],
+        "answer": "Wealth"
+      },
+      {
+        "box": [
+          826.75,
+          2863.24,
+          95.1,
+          15.93
+        ],
+        "answer": "About £2 million"
+      },
+      {
+        "box": [
+          826.75,
+          2890.99,
+          151.39,
+          15.93
+        ],
+        "answer": "control of 42 local factories"
+      },
+      {
+        "box": [
+          744.25,
+          2918.8,
+          43.86,
+          16.78
+        ],
+        "answer": "Family"
+      },
+      {
+        "box": [
+          744.25,
+          2947.3,
+          39.29,
+          16.78
+        ],
+        "answer": "Home"
+      },
+      {
+        "box": [
+          820.75,
+          2947.99,
+          63.79,
+          15.93
+        ],
+        "answer": "Luxury flat"
+      },
+      {
+        "box": [
+          921.25,
+          2947.61,
+          104.47,
+          15.93
+        ],
+        "answer": "on the fourth floor"
+      },
+      {
+        "box": [
+          744.25,
+          3017.05,
+          40.93,
+          16.78
+        ],
+        "answer": "Travel"
+      },
+      {
+        "box": [
+          822.25,
+          2975.74,
+          154.08,
+          15.93
+        ],
+        "answer": "Freedom to visit the Riviera"
+      },
+      {
+        "box": [
+          822.25,
+          3003.49,
+          123.04,
+          15.93
+        ],
+        "answer": "business trip to Japan"
+      },
+      {
+        "box": [
+          822.25,
+          3031.24,
+          75.62,
+          15.93
+        ],
+        "answer": "Private plane"
+      },
+      {
+        "box": [
+          822.25,
+          3058.99,
+          116.63,
+          15.93
+        ],
+        "answer": "preference for trains"
+      },
+      {
+        "box": [
+          744.25,
+          3086.8,
+          53.42,
+          16.78
+        ],
+        "answer": "Clothing"
+      },
+      {
+        "box": [
+          834.25,
+          3087.49,
+          44.15,
+          15.93
+        ],
+        "answer": "21 suits"
+      },
+      {
+        "box": [
+          915.25,
+          3087.11,
+          133.96,
+          15.93
+        ],
+        "answer": "always the same old one"
+      },
+      {
+        "box": [
+          546.25,
+          3229.86,
+          80.66,
+          16.78
+        ],
+        "answer": "Paragraph 12"
+      },
+      {
+        "box": [
+          664.0,
+          3198.18,
+          97.29,
+          16.78
+        ],
+        "answer": "Geoffrey’s plans"
+      },
+      {
+        "box": [
+          798.25,
+          3163.3,
+          47.29,
+          16.78
+        ],
+        "answer": "Garden"
+      },
+      {
+        "box": [
+          882.25,
+          3121.99,
+          45.61,
+          15.93
+        ],
+        "answer": "Digging"
+      },
+      {
+        "box": [
+          882.25,
+          3149.74,
+          49.06,
+          15.93
+        ],
+        "answer": "weeding"
+      },
+      {
+        "box": [
+          882.25,
+          3177.49,
+          47.43,
+          15.93
+        ],
+        "answer": "mowing"
+      },
+      {
+        "box": [
+          882.25,
+          3205.24,
+          97.46,
+          15.93
+        ],
+        "answer": "painting the shed"
+      },
+      {
+        "box": [
+          798.25,
+          3233.05,
+          45.86,
+          16.78
+        ],
+        "answer": "Cricket"
+      },
+      {
+        "box": [
+          880.75,
+          3233.36,
+          156.09,
+          15.93
+        ],
+        "answer": "Saturday’s match with Matti"
+      },
+      {
+        "box": [
+          664.0,
+          3261.55,
+          66.27,
+          16.78
+        ],
+        "answer": "Stereotype"
+      },
+      {
+        "box": [
+          767.5,
+          3262.24,
+          87.93,
+          15.93
+        ],
+        "answer": "Geoffrey’s label"
+      },
+      {
+        "box": [
+          892.0,
+          3261.86,
+          99.34,
+          15.93
+        ],
+        "answer": "“Finnish reserve”"
+      },
+      {
+        "box": [
+          546.25,
+          3302.8,
+          80.65,
+          16.78
+        ],
+        "answer": "Paragraph 13"
+      },
+      {
+        "box": [
+          664.0,
+          3288.55,
+          52.7,
+          16.78
+        ],
+        "answer": "Memory"
+      },
+      {
+        "box": [
+          753.25,
+          3289.24,
+          103.55,
+          15.93
+        ],
+        "answer": "Teachers’ warning"
+      },
+      {
+        "box": [
+          664.0,
+          3317.05,
+          64.26,
+          16.78
+        ],
+        "answer": "Self-doubt"
+      },
+      {
+        "box": [
+          765.25,
+          3317.36,
+          183.18,
+          15.93
+        ],
+        "answer": "“Perhaps they are right after all.”"
+      },
+      {
+        "box": [
+          688.02,
+          3360.12,
+          269.46,
+          15.09
+        ],
+        "answer": "What we see does not necessarily reveal how people live."
+      },
+      {
+        "box": [
+          688.12,
+          3423.87,
+          357.01,
+          15.09
+        ],
+        "answer": "Even the person who exposes a stereotype may hold stereotypes of his own."
+      },
+      {
+        "box": [
+          688.06,
+          3487.62,
+          174.88,
+          15.09
+        ],
+        "answer": "The observer becomes the observed."
+      },
+      {
+        "box": [
+          688.19,
+          3575.16,
+          251.12,
+          19.81
+        ],
+        "answer": "Judging others → Questioning himself and 'ourselves'"
+      },
+      {
+        "box": [
+          546.25,
+          3497.8,
+          89.31,
+          16.78
+        ],
+        "answer": "The final irony"
+      },
+      {
+        "box": [
+          680.5,
+          3387.55,
+          128.7,
+          16.78
+        ],
+        "answer": "Appearance vs reality"
+      },
+      {
+        "box": [
+          846.25,
+          3388.24,
+          142.86,
+          15.93
+        ],
+        "answer": "Struggling father of seven"
+      },
+      {
+        "box": [
+          1026.25,
+          3387.86,
+          96.33,
+          15.93
+        ],
+        "answer": "wealthy bachelor"
+      },
+      {
+        "box": [
+          680.5,
+          3451.3,
+          101.82,
+          16.78
+        ],
+        "answer": "National identity"
+      },
+      {
+        "box": [
+          819.25,
+          3451.99,
+          121.62,
+          15.93
+        ],
+        "answer": "“Typical Englishman”"
+      },
+      {
+        "box": [
+          977.5,
+          3451.61,
+          76.53,
+          15.93
+        ],
+        "answer": "Finnish roots"
+      },
+      {
+        "box": [
+          680.5,
+          3528.55,
+          89.67,
+          16.78
+        ],
+        "answer": "Reversed roles"
+      },
+      {
+        "box": [
+          807.25,
+          3515.36,
+          98.76,
+          15.93
+        ],
+        "answer": "James’s briefcase"
+      },
+      {
+        "box": [
+          943.0,
+          3514.99,
+          79.9,
+          15.93
+        ],
+        "answer": "Matti’s pocket"
+      },
+      {
+        "box": [
+          807.25,
+          3543.11,
+          87.67,
+          15.93
+        ],
+        "answer": "English reserve"
+      },
+      {
+        "box": [
+          931.75,
+          3542.74,
+          88.44,
+          15.93
+        ],
+        "answer": "Finnish reserve"
+      },
+      {
+        "box": [
+          680.5,
+          3608.05,
+          79.05,
+          16.78
+        ],
+        "answer": "Point of view"
+      },
+      {
+        "box": [
+          796.75,
+          3608.74,
+          120.61,
+          15.93
+        ],
+        "answer": "Matti observes James"
+      },
+      {
+        "box": [
+          954.25,
+          3608.36,
+          142.18,
+          15.93
+        ],
+        "answer": "the reader observes Matti"
+      }
+    ],
+    "interactiveSvg": "04-never-trust-appearances.svg"
   },
   "05": {
     "title": "Courage",

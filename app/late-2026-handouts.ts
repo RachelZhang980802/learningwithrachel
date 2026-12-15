@@ -1862,5 +1862,1188 @@ export const late2026Handouts: readonly JanuaryMoreArticle[] = [
     ],
     "answerChoice": "C",
     "answerTranslation": "In showing us more of this couple’s interactions, including some tender ones, Alderton tries to illustrate how this family’s insular dynamic may have lulled them all—daughters included—into a sense of false security regarding the girls’ true circumstances."
+  },
+  {
+    "key": "dec1208",
+    "date": "2026.12.08",
+    "period": "2026年12月",
+    "folder": "面对 OpenAI 的糖衣炮弹，新闻业须保持清醒",
+    "titleZh": "面对 OpenAI 的糖衣炮弹，新闻业须保持清醒",
+    "title": "What Newsrooms Should Know Before They Take Money From OpenAI",
+    "topicEn": "Media & Technology",
+    "topicZh": "媒体与科技",
+    "byline": "By Richard J. Tofel, The Atlantic, Published October 16, 2026",
+    "highlightTitle": true,
+    "paragraphs": [
+      "As a newsroom executive, I have long tried to resist appeals to vet donors to nonprofit journalism for their politics or even the savoriness of their business practices. When you do that, you raise questions about whether you could fairly cover any potential donors on your banned list, and you also run the risk of offering some sort of implicit endorsement to the rest. Both of those perceptions are antithetical to the independent stance that good journalism requires. To take one notorious example, we never received a check from the Koch family’s interests when I was running the business side of ProPublica, but I would have been happy to take it if we had. Nor am I one of those people who think that it makes sense to refuse corporate contributions. Almost all major donors derive the money they are offering from a successful corporation.",
+      "With that said, I want to offer some cautionary thoughts on the largesse from the company that has become the leading corporate supporter of American journalism, OpenAI. In gifts through its People-First AI Fund, and in large grants disbursed through the American Journalism Project and the Lenfest Institute for Journalism, OpenAI has distributed $25 million in cash to U.S. newsrooms in the past few years, a large multiple of the journalism grants from Microsoft and Google.",
+      "OpenAI has also made a number of significant one-off gifts, so its total is considerably larger. Anthropic has not yet joined this party. (The Atlantic has a content-licensing agreement with OpenAI, although it does not receive grant funding from the company.)",
+      "I know that the money is needed, and I am not questioning the uses to which it is currently being put. I think newsrooms need to be more creative in the use of AI, not less; more innovative; and less afraid of the implications for particular kinds of work that may become outmoded.",
+      "Here’s what I think the recipients need to bear in mind.",
+      "The company’s motivation here is not altruistic. OpenAI says that its intent is “to benefit all of humanity,” but we know that some people there and elsewhere worry that it is, in fact, going to end up snuffing out humanity. We also see that, in the face of such warnings, the company races along, its CEO announcing that “the world should accept some bad things happening.” More narrowly, the firm’s spending on supporting news is almost certainly seen internally as a form of marketing and public relations, helping to spur product adoption and perhaps blunt any impulses toward regulation or taxation, both of which seem to be crucially and urgently necessary.",
+      "Our worldviews are at fundamental variance. The core principles of journalism focus on the search for accuracy with fairness and the discovery of truth. The essence of the business of generative artificial intelligence seems to be the maximization of profit, whether or not other goals are achieved.",
+      "The spigot could shut off at any time, and likely eventually will. We have been down this road before with tech firms, and need to assume that this funding won’t be sustained, and shouldn’t be part of any plan for sustainability. Facebook was a significant funder of news until it not only wasn’t, but then took steps to choke off the flow of news to its users. Google purported to be especially solicitous of news until, in my view, it detected insufficient gratitude and greater support for regulation (especially in Canada) and largely reversed course. (The Atlantic has received grant funding in the past from Facebook and Google but no longer accepts such grants to fund its journalism.)",
+      "The money may be material to us, but it isn’t to them. It should be sobering, for instance, that OpenAI spent roughly the same amount of money trying to intervene in a single Manhattan congressional primary this past spring as it has in newsroom funding over the years through Lenfest.",
+      "Inside the velvet glove is a mailed fist. Journalists should never forget that there is significant evidence that OpenAI has built its enormous machine in small but significant part by appropriating our intellectual property without compensation. That’s a nice way of saying that the company is arguing in court that it has the right to take our lifeblood while laying waste to important parts of our business. This is ultimately a legal question, but one in which the company—and, to be sure, its competitors at Anthropic, Google, Meta, and Microsoft—is our adversary. The stakes in those fights may be existential for newsrooms; they will not be for the platforms.",
+      "Transparency is always a good idea. When creating new AI tools or devising new methods or products using AI that are ultimately funded by an AI company, journalists owe it to their readers, listeners, and viewers to let them know about that funding. Don’t limit the disclosure to an intermediary source through which the money passed.",
+      "Innovation needs to be coupled with accountability. Even as OpenAI and, to a lesser extent, some of its competitors are paying newsrooms for more rapid and clever adoption of their products and services, it’s very important that anyone taking this funding also invest commensurately in increased accountability for these behemoths and the havoc they are wreaking in some local communities, many funding streams, and, moving forward, job markets. I do have faith in the ability of editors and publishers to maintain editorial independence from funders; I have seen it in action many times. But the larger the portions of food on offer, the greater the temptation not to bite the hand offering it. We need to help one another to resist this, including by pointing out compromises among colleagues if and when we see them.",
+      "One important caveat: I am far less concerned about the explosion almost certainly ahead in individual philanthropy derived from AI than I am about the direct provision of corporate funds. There may be issues with some individuals, of course. But the multiplicity of likely funders will help, as will their varying motivations.",
+      "The truth is that corporate philanthropy has always been something of an oxymoron. The duty of corporations is to their shareholders, and specifically to the maximizing of shareholder value. Journalists can take some comfort that, in companies with more enlightened management, this objective is sought over the long run, which may more closely align with societal interests. Managers with more limited vision, as well as those so enamored of their own capabilities as to conflate society’s objectives with their own, present a less happy case. All of us in the news business would do well to look hard at which of these types we believe are leading the AI revolution today."
+    ],
+    "paragraphTranslations": [
+      "作为一名新闻机构管理者，长期以来我一直拒绝这样一种呼声：按照捐赠者的政治立场，甚至其商业行为是否体面，来审查非营利新闻机构的资助方。一旦这么做，就会产生一个问题：对于被你列入黑名单的潜在资助方，你还能否做到公允报道；同时，你也相当于间接为其余资助方背书。这两种观感，都和优质新闻业所必需的独立立场背道而驰。举一个知名例子：我在负责 ProPublica 业务板块期间，从未收到科赫家族相关机构的捐款，但如果当时对方愿意捐助，我本会欣然接受。我也不属于那种认为应当拒绝企业捐款的人。几乎所有大额捐赠者的资金，都来自运营成功的企业。",
+      "尽管如此，针对如今美国新闻业最主要的企业资助方——OpenAI 提供的这笔慷慨资金，我想提出一些警示。过去几年，OpenAI 通过其“以人为本人工智能基金”直接捐赠，以及经由美国新闻项目、伦费斯特新闻研究所发放大额赠款，已经向美国各家新闻编辑室投入 2,500 万美元现金，这笔金额远超微软、谷歌给新闻业的资助总和。",
+      "OpenAI 还提供了多笔大额一次性捐赠，因此它的总投入远高于这个数字。Anthropic 目前还没有参与这类资助。（《大西洋月刊》与 OpenAI 签订了内容授权协议，但并未接受该公司的资助款。）",
+      "我清楚新闻行业急需资金，我也并非质疑这笔资金当下的用途。我认为新闻编辑室应当更有创意地运用人工智能，而不是保守退缩；要更加大胆创新，不必过度担心某些岗位会因此被淘汰。",
+      "以下是我认为受资助方应当牢记的要点。",
+      "这家公司的资助并非出于利他。OpenAI 宣称其宗旨是“造福全人类”，但我们知道，包括该公司内部在内，不少人都担心它最终可能反噬人类。即便有这类警示，这家公司依旧全速推进，其首席执行官甚至公开表示：“世界应当接受一些坏事发生。”落到这件事上，在公司内部，资助新闻行业几乎一定会被视作营销与公关手段：一方面推动自家产品普及，另一方面或许是为了削弱监管、征税的呼声——而监管与征税，恰恰是当下迫切且必要的举措。",
+      "我们双方的世界观有着根本分歧。新闻业的核心原则，是秉持公正、力求准确，探寻真相。而生成式人工智能行业的本质，似乎是追求利润最大化，无论其他目标能否实现。",
+      "资金供给随时可能中断，而且从长期看大概率会停掉。我们之前和科技公司打过类似交道，所以要假定这笔资金无法长期维持，不能把它纳入任何可持续发展方案当中。脸书曾经大力资助新闻业务，后来不仅停止资助，还采取措施，切断流向用户的新闻内容。谷歌也曾表现出对新闻行业的关照，但在我看来，当它发现新闻行业感恩不足、且越来越多呼声支持监管（尤其是加拿大）之后，就基本调转方向。（《大西洋月刊》过去曾收到脸书和谷歌的资助，但如今不再接受这类用于新闻采编的赠款。）",
+      "这笔钱对我们而言分量很重，对他们却不值一提。举个例子，OpenAI 今年春天，为干预曼哈顿一场国会初选投入的资金，和它多年来通过伦费斯特研究所给到新闻编辑室的资助总额大致相当，这一点值得我们警醒。",
+      "温柔表象之下，藏着强硬铁拳。新闻从业者们务必记住：有大量证据表明，OpenAI 搭建起这套庞大系统，有相当一部分是无偿取用我们的知识产权得来的。说得委婉一点：这家公司在法庭上主张，它有权拿走我们赖以生存的核心内容，同时重创我们业务的关键板块。这终究是一个法律问题，但在这场博弈里，OpenAI，当然还有它的竞争对手 Anthropic、谷歌、Meta 和微软，都是我们的对手。这场官司的结果，对新闻机构而言关乎生死存亡；对这些科技平台而言，却无关紧要。",
+      "保持透明永远是明智之举。如果开发全新人工智能工具，或是设计依托人工智能的新方案、新产品，且项目最终由人工智能公司资助，记者就应当向读者、听众和观众披露这笔资助。披露不能只停留在资金流转的中间渠道上。",
+      "创新必须配套问责。即便 OpenAI 以及规模稍小的一些竞品企业正在向新闻机构付费，推动它们更快、更积极地采用自家产品与服务，接受这笔资金的各方也必须同步投入相应力量，加强对这些巨头的监督，关注它们在部分地方社群、多条资金渠道，以及未来就业市场中造成的冲击。我相信编辑和出版方有能力在出资方面前守住编辑独立，这类案例我也见过很多次。但摆在面前的利益蛋糕越大，就越容易生出不愿去抨击资助方的心思。我们要互相提醒、共同抵制这种倾向，如果看到同行做出妥协，也应当指出来。",
+      "有一点需要着重说明：相比企业直接出资，我对未来几乎必然爆发的、来自人工智能领域个人慈善捐赠的担忧要小得多。当然，部分捐赠者个人或许也会带来问题。但潜在资助方数量众多，诉求各不相同，这本身就能起到缓冲作用。",
+      "事实上，企业慈善本身就有点自相矛盾。企业对股东负有责任，核心目标就是实现股东价值最大化。新闻工作者可以稍感宽慰：在管理理念更为开明的企业中，这一目标会被作为长期方向去追求，也更有可能和社会利益保持一致。而目光短浅的管理者，或是过度高估自身能力、把自己的目标等同于社会目标的管理者，就很难带来好结果。我们新闻行业所有人，都应当仔细审视：如今引领人工智能革命的，究竟是哪一类管理者。"
+    ],
+    "vocabulary": [
+      {
+        "form": "Newsrooms",
+        "headword": "newsroom",
+        "pos": "n.",
+        "meaning": "新闻编辑室，新闻编辑部",
+        "definition": "the room at a newspaper office or a radio or television station where news is received and prepared for printing or broadcasting",
+        "zh": "新闻编辑室，新闻编辑部",
+        "ipa": "/ˈnjuːzruːm/，/ˈnjuːzrʊm/"
+      },
+      {
+        "form": "vet",
+        "headword": "vet",
+        "pos": "v.",
+        "meaning": "审查，核查",
+        "definition": "to find out about a person's past life and career in order to decide if they are suitable for sth.",
+        "zh": "审查，核查",
+        "ipa": "/vet/"
+      },
+      {
+        "form": "savoriness",
+        "headword": "savoriness",
+        "pos": "n.",
+        "meaning": "合乎道德、体面正当的特质",
+        "definition": "the quality or state of being savory",
+        "zh": "合乎道德、体面正当的特质",
+        "ipa": "/ˈseɪvərinəs/"
+      },
+      {
+        "form": "cover",
+        "headword": "cover",
+        "pos": "v.",
+        "meaning": "报道，采访，播报",
+        "definition": "to report on an event for television, a newspaper, etc.; to show an event on television",
+        "zh": "报道，采访，播报",
+        "ipa": "/ˈkʌvə(r)/"
+      },
+      {
+        "form": "implicit",
+        "headword": "implicit",
+        "pos": "adj.",
+        "meaning": "暗示的，含蓄的，未直接言明的",
+        "definition": "suggested without being directly expressed",
+        "zh": "暗示的，含蓄的，未直接言明的",
+        "ipa": "/ɪmˈplɪsɪt/"
+      },
+      {
+        "form": "endorsement",
+        "headword": "endorsement",
+        "pos": "n.",
+        "meaning": "公开支持，赞同，背书",
+        "definition": "a public statement or action showing that you support sb./sth.",
+        "zh": "公开支持，赞同，背书",
+        "ipa": "/ɪnˈdɔːsmənt/"
+      },
+      {
+        "form": "antithetical",
+        "headword": "antithetical",
+        "pos": "adj.",
+        "meaning": "对立的，截然相反的",
+        "definition": "(formal) opposite to or completely different from sth.",
+        "zh": "对立的，截然相反的",
+        "ipa": "/ˌæntɪˈθetɪkl/"
+      },
+      {
+        "form": "notorious",
+        "headword": "notorious",
+        "pos": "adj.",
+        "meaning": "臭名昭著的，声名狼藉的",
+        "definition": "well known for being bad",
+        "zh": "臭名昭著的，声名狼藉的",
+        "ipa": "/nəʊˈtɔːriəs/"
+      },
+      {
+        "form": "derive",
+        "headword": "derive",
+        "pos": "v.",
+        "meaning": "从……获得，源自，取得",
+        "definition": "If you derive sth. such as pleasure or benefit from a person or from sth., you get it from them.",
+        "zh": "从……获得，源自，取得",
+        "ipa": "/dɪˈraɪv/"
+      },
+      {
+        "form": "cautionary",
+        "headword": "cautionary",
+        "pos": "adj.",
+        "meaning": "告诫的，警示性的",
+        "definition": "giving advice or a warning",
+        "zh": "告诫的，警示性的",
+        "ipa": "/ˈkɔːʃənəri/"
+      },
+      {
+        "form": "largesse",
+        "headword": "largesse",
+        "pos": "n.",
+        "meaning": "慷慨施予，（给他人的）赠款、捐助",
+        "definition": "(formal or humorous) the act or quality of being generous with money; money that you give to people who have less than you",
+        "zh": "慷慨施予，（给他人的）赠款、捐助",
+        "ipa": "/lɑːˈdʒes/"
+      },
+      {
+        "form": "grants",
+        "headword": "grant",
+        "pos": "n.",
+        "meaning": "拨款，补助金",
+        "definition": "a sum of money that is given by the government or by another organization to be used for a particular purpose",
+        "zh": "拨款，补助金",
+        "ipa": "/ɡrɑːnt/"
+      },
+      {
+        "form": "disbursed",
+        "headword": "disburse",
+        "pos": "v.",
+        "meaning": "拨付，发放",
+        "definition": "(formal) to pay money to sb. from a large amount that has been collected for a purpose",
+        "zh": "拨付，发放",
+        "ipa": "/dɪsˈbɜːs/"
+      },
+      {
+        "form": "one-off",
+        "headword": "one-off",
+        "pos": "adj.",
+        "meaning": "一次性的",
+        "definition": "made or happening only once and not regularly",
+        "zh": "一次性的",
+        "ipa": "/ˌwʌn ˈɒf/"
+      },
+      {
+        "form": "implications",
+        "headword": "implication",
+        "pos": "n.",
+        "meaning": "（行动、决定带来的）可能影响、后果",
+        "definition": "a possible effect or result of an action or a decision",
+        "zh": "（行动、决定带来的）可能影响、后果",
+        "ipa": "/ˌɪmplɪˈkeɪʃn/"
+      },
+      {
+        "form": "outmoded",
+        "headword": "outmoded",
+        "pos": "adj.",
+        "meaning": "过时的，不再流行的，不再适用的",
+        "definition": "(disapproving) no longer fashionable or useful",
+        "zh": "过时的，不再流行的，不再适用的",
+        "ipa": "/ˌaʊtˈməʊdɪd/"
+      },
+      {
+        "form": "recipients",
+        "headword": "recipient",
+        "pos": "n.",
+        "meaning": "接收者，接受方",
+        "definition": "(formal) a person who receives sth.",
+        "zh": "接收者，接受方",
+        "ipa": "/rɪˈsɪpiənt/"
+      },
+      {
+        "form": "altruistic",
+        "headword": "altruistic",
+        "pos": "adj.",
+        "meaning": "利他的",
+        "definition": "(formal) caring about the needs and happiness of other people and being willing to do things to help them, even if it brings no advantage to yourself",
+        "zh": "利他的",
+        "ipa": "/ˌæltruˈɪstɪk/"
+      },
+      {
+        "form": "snuffing out",
+        "headword": "snuff sth. out/snuff out sth.",
+        "pos": "phr.",
+        "meaning": "彻底终止，摧毁，扼杀",
+        "definition": "to stop or destroy sth. completely",
+        "zh": "彻底终止，摧毁，扼杀"
+      },
+      {
+        "form": "spur",
+        "headword": "spur",
+        "pos": "v.",
+        "meaning": "促使，刺激",
+        "definition": "to make sth. happen faster or sooner",
+        "zh": "促使，刺激",
+        "ipa": "/spɜː(r)/"
+      },
+      {
+        "form": "blunt",
+        "headword": "blunt",
+        "pos": "v.",
+        "meaning": "削弱，使变弱，使效果减退",
+        "definition": "to make sth. weaker or less effective",
+        "zh": "削弱，使变弱，使效果减退",
+        "ipa": "/blʌnt/"
+      },
+      {
+        "form": "variance",
+        "headword": "variance",
+        "pos": "n.",
+        "meaning": "差异，变动幅度",
+        "definition": "(formal) the amount by which sth. changes or is different from sth. else",
+        "zh": "差异，变动幅度",
+        "ipa": "/ˈveəriəns/"
+      },
+      {
+        "form": "spigot",
+        "headword": "spigot",
+        "pos": "n.",
+        "meaning": "龙头，旋塞",
+        "definition": "(specialist) a device in a tap that controls the flow of liquid from a container",
+        "zh": "龙头，旋塞",
+        "ipa": "/ˈspɪɡət/"
+      },
+      {
+        "form": "choke off",
+        "headword": "choke sth. off/choke off sth.",
+        "pos": "phr.",
+        "meaning": "阻止、遏制、限制某事（使其难以继续发展）",
+        "definition": "to prevent or limit sth.",
+        "zh": "阻止、遏制、限制某事（使其难以继续发展）"
+      },
+      {
+        "form": "purported",
+        "headword": "purport",
+        "pos": "v.",
+        "meaning": "声称，宣称",
+        "definition": "(formal) to claim to be sth. or to have done sth., when this may not be true",
+        "zh": "声称，宣称",
+        "ipa": "/pəˈpɔːt/"
+      },
+      {
+        "form": "solicitous",
+        "headword": "solicitous",
+        "pos": "adj.",
+        "meaning": "十分关切的，体贴的",
+        "definition": "(formal) being very concerned for sb. and wanting to make sure that they are comfortable, well or happy",
+        "zh": "十分关切的，体贴的",
+        "ipa": "/səˈlɪsɪtəs/"
+      },
+      {
+        "form": "material",
+        "headword": "material",
+        "pos": "adj.",
+        "meaning": "重要的，实质性的，必须予以考量的",
+        "definition": "(formal or law) important and needing to be considered",
+        "zh": "重要的，实质性的，必须予以考量的",
+        "ipa": "/məˈtɪəriəl/"
+      },
+      {
+        "form": "sobering",
+        "headword": "sobering",
+        "pos": "adj.",
+        "meaning": "令人警醒的，发人深思的",
+        "definition": "making you feel serious and think carefully",
+        "zh": "令人警醒的，发人深思的",
+        "ipa": "/ˈsəʊbərɪŋ/"
+      },
+      {
+        "form": "velvet glove",
+        "headword": "velvet glove",
+        "pos": "phr.",
+        "meaning": "温和的外表，柔和的手段（掩盖强硬、不容妥协的立场或意志）",
+        "definition": "superficial gentleness and courtesy masking a strong and unyielding will or determination",
+        "zh": "温和的外表，柔和的手段（掩盖强硬、不容妥协的立场或意志）"
+      },
+      {
+        "form": "mailed fist",
+        "headword": "mailed fist",
+        "pos": "phr.",
+        "meaning": "铁拳，武力威胁，强硬的压制手段",
+        "definition": "a threat of armed or overbearing force",
+        "zh": "铁拳，武力威胁，强硬的压制手段"
+      },
+      {
+        "form": "appropriating",
+        "headword": "appropriate",
+        "pos": "v.",
+        "meaning": "盗用，挪用，剽窃（他人想法、作品等）",
+        "definition": "(formal) to take sth., sb.'s ideas, etc. for your own use, especially illegally or without permission",
+        "zh": "盗用，挪用，剽窃（他人想法、作品等）",
+        "ipa": "/əˈprəʊprieɪt/"
+      },
+      {
+        "form": "laying waste to",
+        "headword": "lay waste to sth.",
+        "pos": "phr.",
+        "meaning": "彻底摧毁，蹂躏",
+        "definition": "(formal) to destroy a place completely",
+        "zh": "彻底摧毁，蹂躏"
+      },
+      {
+        "form": "disclosure",
+        "headword": "disclosure",
+        "pos": "n.",
+        "meaning": "披露，公开，透露",
+        "definition": "(formal) the act of making sth. known or public that was previously secret or private",
+        "zh": "披露，公开，透露",
+        "ipa": "/dɪsˈkləʊʒə(r)/"
+      },
+      {
+        "form": "be coupled with",
+        "headword": "(be) coupled with sb./sth.",
+        "pos": "phr.",
+        "meaning": "加上，连同，与……相结合",
+        "definition": "(of one thing, situation, etc.) to be linked to another thing, situation, etc.",
+        "zh": "加上，连同，与……相结合"
+      },
+      {
+        "form": "accountability",
+        "headword": "accountability",
+        "pos": "n.",
+        "meaning": "问责制，责任",
+        "definition": "(formal) the fact of being responsible for your decisions or actions and expected to explain them when you are asked",
+        "zh": "问责制，责任",
+        "ipa": "/əˌkaʊntəˈbɪləti/"
+      },
+      {
+        "form": "commensurately",
+        "headword": "commensurately",
+        "pos": "adv.",
+        "meaning": "相称地，相应地，匹配地",
+        "definition": "(formal) in a way that matches sth. in size, importance, quality, etc.",
+        "zh": "相称地，相应地，匹配地",
+        "ipa": "/kəˈmenʃərətli/"
+      },
+      {
+        "form": "behemoths",
+        "headword": "behemoth",
+        "pos": "n.",
+        "meaning": "庞然大物，巨头",
+        "definition": "(formal) sth. that is very big and powerful, especially a company or organization",
+        "zh": "庞然大物，巨头",
+        "ipa": "/bɪˈhiːməθ/"
+      },
+      {
+        "form": "havoc",
+        "headword": "havoc",
+        "pos": "n.",
+        "meaning": "大破坏，浩劫，混乱",
+        "definition": "a situation in which things are seriously damaged, destroyed or very confused",
+        "zh": "大破坏，浩劫，混乱",
+        "ipa": "/ˈhævək/"
+      },
+      {
+        "form": "wreaking",
+        "headword": "wreak",
+        "pos": "v.",
+        "meaning": "造成（巨大破坏、伤害），施行（报复）",
+        "definition": "(formal) to do great damage or harm to sb./sth.",
+        "zh": "造成（巨大破坏、伤害），施行（报复）",
+        "ipa": "/riːk/"
+      },
+      {
+        "form": "caveat",
+        "headword": "caveat",
+        "pos": "n.",
+        "meaning": "提醒，附带说明，注意事项",
+        "definition": "(from Latin, formal) a warning that particular things need to be considered before sth. can be done",
+        "zh": "提醒，附带说明，注意事项",
+        "ipa": "/ˈkæviæt/"
+      },
+      {
+        "form": "philanthropy",
+        "headword": "philanthropy",
+        "pos": "n.",
+        "meaning": "慈善，慈善事业",
+        "definition": "the practice of helping the poor and those in need, especially by giving money",
+        "zh": "慈善，慈善事业",
+        "ipa": "/fɪˈlænθrəpi/"
+      },
+      {
+        "form": "oxymoron",
+        "headword": "oxymoron",
+        "pos": "n.",
+        "meaning": "矛盾修辞法，矛盾修饰",
+        "definition": "(specialist) a phrase that combines two words that seem to be the opposite of each other, for example a deafening silence",
+        "zh": "矛盾修辞法，矛盾修饰",
+        "ipa": "/ˌɒksɪˈmɔːrɒn/"
+      },
+      {
+        "form": "enamored",
+        "headword": "enamored",
+        "pos": "adj.",
+        "meaning": "喜爱的，倾心的，热衷的",
+        "definition": "(formal) liking sth. a lot",
+        "zh": "喜爱的，倾心的，热衷的",
+        "ipa": "/ɪˈnæməd/"
+      },
+      {
+        "form": "conflate",
+        "headword": "conflate",
+        "pos": "v.",
+        "meaning": "混为一谈，合并（概念、事物）",
+        "definition": "(formal) to put two or more things or ideas together to make one new thing or idea, especially in a way that is not accurate or could be harmful because the two things or ideas are not really the same",
+        "zh": "混为一谈，合并（概念、事物）",
+        "ipa": "/kənˈfleɪt/"
+      }
+    ],
+    "exerciseVocabularyPrompts": [
+      "to find out about a person's past life and career in order to decide if they are suitable for sth.",
+      "the act or quality of being generous with money; money that you give to people who have less than you"
+    ],
+    "exerciseChoicePrompt": "Which of the following underlined words is closest in meaning to the one in the sentence \"When you do that, you raise questions about whether you could fairly cover any potential donors on your banned list, and you also run the risk of offering some sort of implicit endorsement to the rest.\"?",
+    "exerciseChoiceMarked": [
+      "cover"
+    ],
+    "exerciseOptions": [
+      {
+        "label": "A",
+        "text": "The media has consistently refused to cover the story.",
+        "marked": [
+          "cover"
+        ],
+        "zh": "报道这件事"
+      },
+      {
+        "label": "B",
+        "text": "Its head, body, and tail are completely covered with brown fur.",
+        "marked": [
+          "covered"
+        ],
+        "zh": "被棕色皮毛覆盖"
+      },
+      {
+        "label": "C",
+        "text": "They walked for a long time and covered a good deal of ground.",
+        "marked": [
+          "covered"
+        ],
+        "zh": "走过一大段路"
+      },
+      {
+        "label": "D",
+        "text": "Soak the dried mushrooms by covering them in boiling water for a few minutes.",
+        "marked": [
+          "covering"
+        ],
+        "zh": "用沸水浸没干蘑菇"
+      }
+    ],
+    "exerciseTranslationPrompt": "新闻业的核心原则，是秉持公正、力求准确，探寻真相。而生成式人工智能行业的本质，似乎是追求利润最大化，无论其他目标能否实现。",
+    "answerVocabularyList": [
+      "vet",
+      "largesse"
+    ],
+    "answerChoice": "A",
+    "answerTranslation": "The core principles of journalism focus on the search for accuracy with fairness and the discovery of truth. The essence of the business of generative artificial intelligence seems to be the maximization of profit, whether or not other goals are achieved."
+  },
+  {
+    "key": "dec1209",
+    "date": "2026.12.09",
+    "period": "2026年12月",
+    "folder": "沃伦·巴菲特：“奥马哈先知”的反差萌 1/2",
+    "titleZh": "沃伦·巴菲特：“奥马哈先知”的反差萌 1/2",
+    "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+    "topicEn": "Business & Finance",
+    "topicZh": "商业与金融",
+    "byline": "By Andrew Ross Sorkin and Michael J. de la Merced, The New York Times, Published Dec. 1, 2026",
+    "highlightTitle": false,
+    "paragraphs": [
+      "One of the richest men in the world, Mr. Buffett was admired by Main Street and Wall Street alike for his financial acumen and practical investment philosophies.",
+      "Warren Buffett, the billionaire investor and philanthropist whose enormous financial success made him a modern-day Midas, and whose Midwestern aphorisms and market advice made him an idol for capitalists all over the world, died on Tuesday. He was 96.",
+      "His company, Berkshire Hathaway, announced the death. No other details were immediately available.",
+      "Drawn to investing as a teenager, Mr. Buffett amassed a personal fortune of more than $160 billion from shrewd bets on stocks, including those of American stalwarts like Coca-Cola, Apple and American Express. That approach helped make Berkshire Hathaway, which he liked to call “my painting,” a business with a value of more than $1 trillion and one of the most valuable enterprises in modern history. By the time he stepped down as chief executive in 2025 and as chairman in September 2026, at age 96, he was ranked by Forbes magazine as the ninth-richest person in the world.",
+      "Mr. Buffett wielded his financial brush not from the gleaming citadels of Manhattan but from his hometown, Omaha. Key to his distinctive image of being a down-to-earth billionaire was his self-deprecating Nebraskan demeanor: He drove himself to work every day, regularly picked up breakfast at the drive-through at McDonald’s, lived in the same house he bought in 1958 for $31,500 where he raised his children, and called his second private jet the Indefensible.",
+      "It was that reputation and his financial acumen that turned him into the “Oracle of Omaha”: a hero to generations of investors who tracked his every pronouncement and stock trade as closely as sports fans followed favorite players’ statistics. Many of these so-called Buffettologists became millionaires themselves by buying shares in Berkshire: A $100 investment in the company when Mr. Buffett bought control in 1965 would be worth more than $4 million today.",
+      "Every year, tens of thousands of his investors made pilgrimages to Berkshire’s annual shareholder meetings in Omaha to hear Mr. Buffett and his longtime business partner, Charles T. Munger, dispense their thoughts on investing and life lessons—all in an effort to divine their wealth-creating formula. (Mr. Munger died in 2023.)",
+      "Mr. Buffett would talk as much about his successful investments as his biggest mistakes—what he called his “sins of omission rather than commission,” like declining to invest early on in Microsoft.",
+      "What at most companies are perfunctory, staid gatherings became, at Berkshire, a celebration of investing that Mr. Buffett himself dubbed “Woodstock for capitalists.”",
+      "Few in modern finance commanded more deference from Main Street, Wall Street and Washington. He advised presidents from both parties and central bankers and in 2011 was awarded the Presidential Medal of Freedom, America’s highest civilian honor, in recognition of his investing success and his philanthropy."
+    ],
+    "paragraphTranslations": [
+      "作为世界上最富有的人之一，巴菲特凭借出色的投资眼光和务实的投资理念，赢得了普通民众和华尔街人士的共同敬重。",
+      "亿万富翁投资者、慈善家沃伦·巴菲特于周二去世，享年 96 岁。他巨大的财务成功使他成为当代的“点金术士”，带有浓厚中西部风格的格言和市场建议更令他成为全世界资本家的偶像。",
+      "他的公司伯克希尔·哈撒韦宣布了这一消息。目前没有其他细节。",
+      "巴菲特十几岁时就对投资产生兴趣，通过对股票的精明投资积累了超过 1,600 亿美元的个人财富，其中包括可口可乐、苹果和美国运通等美国中坚企业的股票。这种方法帮助伯克希尔·哈撒韦公司——他喜欢称之为“我的画作”——成为一家价值超过 1 万亿美元的企业，也是现代史上最有价值的企业之一。2025 年，他卸任首席执行官；2026 年 9 月，他以 96 岁高龄卸任董事长。那时，他被《福布斯》杂志列为全球第九大富豪。",
+      "巴菲特挥舞金融画笔的地方不是曼哈顿闪闪发光的城堡，而是他的家乡奥马哈。他之所以能塑造出脚踏实地的亿万富翁形象，关键在于他略带自嘲的内布拉斯加人风格：他每天自己开车上班，经常在麦当劳得来速买早餐，一直住在 1958 年以 31,500 美元买下、并在此抚养子女长大的那栋房子里，还将他的第二架私人飞机命名为“无从辩解”。",
+      "正是这种声誉和他的投资智慧使他成为“奥马哈先知”，成了几代投资者心目中的英雄。他们密切关注他的每一句言论和每一笔股票交易，就像体育迷关注自己最喜爱球员的数据。许多所谓的“巴菲特学家”通过购买伯克希尔的股票，自己也成了百万富翁：如果在 1965 年巴菲特获得该公司控制权时投资 100 美元，如今这笔投资的价值将超过 400 万美元。",
+      "每年，数万名投资者前往奥马哈，参加伯克希尔的年度股东大会，聆听巴菲特和他的长期商业伙伴查理·芒格阐述投资见解和人生经验——这一切都是为了探寻他们创造财富的秘诀。（芒格于 2023 年去世。）",
+      "巴菲特会谈论成功的投资，也会谈论自己犯下的最大错误——他称之为“不作为之罪，而非作为之罪”，比如早年拒绝投资微软。",
+      "在大多数公司，股东大会只是例行公事，沉闷呆板；在伯克希尔，股东大会却成了投资庆典，巴菲特本人称之为“资本家的伍德斯托克”。",
+      "在现代金融界，鲜有人能像他一样同时赢得普通民众、华尔街和华盛顿的敬重。他曾为来自两党的总统和央行行长提供建议，并于 2011 年因投资成就和慈善事业，被授予美国最高平民荣誉——总统自由勋章。"
+    ],
+    "vocabulary": [
+      {
+        "form": "acumen",
+        "headword": "acumen",
+        "pos": "n.",
+        "meaning": "敏锐，洞察力，判断力",
+        "definition": "the ability to understand and decide things quickly and well",
+        "zh": "敏锐，洞察力，判断力",
+        "ipa": "/ˈækjəmən/, /əˈkjuːmən/"
+      },
+      {
+        "form": "philosophies",
+        "headword": "philosophy",
+        "pos": "n.",
+        "meaning": "哲学思想，理念，信条",
+        "definition": "a set of beliefs or an attitude to life that guides sb.'s behaviour",
+        "zh": "哲学思想，理念，信条",
+        "ipa": "/fəˈlɒsəfi/"
+      },
+      {
+        "form": "philanthropist",
+        "headword": "philanthropist",
+        "pos": "n.",
+        "meaning": "慈善家，慈善事业家，乐善好施者",
+        "definition": "a rich person who helps the poor and those in need, especially by giving money",
+        "zh": "慈善家，慈善事业家，乐善好施者",
+        "ipa": "/fɪˈlænθrəpɪst/"
+      },
+      {
+        "form": "Midas",
+        "headword": "Midas",
+        "pos": "n.",
+        "meaning": "迈达斯，点金术士",
+        "definition": "a king in Greek mythology who was given the power to turn everything he touched into gold",
+        "zh": "迈达斯，点金术士",
+        "ipa": "/ˈmaɪdəs/"
+      },
+      {
+        "form": "aphorisms",
+        "headword": "aphorism",
+        "pos": "n.",
+        "meaning": "格言，警句，箴言",
+        "definition": "a short phrase that says sth. true or wise",
+        "zh": "格言，警句，箴言",
+        "ipa": "/ˈæfərɪzəm/"
+      },
+      {
+        "form": "amassed",
+        "headword": "amass",
+        "pos": "v.",
+        "meaning": "积累，聚集，积聚",
+        "definition": "to collect sth., especially in large quantities over a period of time",
+        "zh": "积累，聚集，积聚",
+        "ipa": "/əˈmæs/"
+      },
+      {
+        "form": "shrewd",
+        "headword": "shrewd",
+        "pos": "adj.",
+        "meaning": "精明的，敏锐的，有判断力的",
+        "definition": "good at judging what people or situations are really like",
+        "zh": "精明的，敏锐的，有判断力的",
+        "ipa": "/ʃruːd/"
+      },
+      {
+        "form": "bets",
+        "headword": "bet",
+        "pos": "n.",
+        "meaning": "押注，冒险之举，投资选择",
+        "definition": "an act of risking money on the result of a future event",
+        "zh": "押注，冒险之举，投资选择",
+        "ipa": "/bet/"
+      },
+      {
+        "form": "stocks",
+        "headword": "stock",
+        "pos": "n.",
+        "meaning": "股票，股份，存货",
+        "definition": "a share that represents part of the value of a company",
+        "zh": "股票，股份，存货",
+        "ipa": "/stɒk/"
+      },
+      {
+        "form": "stalwarts",
+        "headword": "stalwart",
+        "pos": "n.",
+        "meaning": "坚定支持者，中坚力量，忠实成员",
+        "definition": "a person who has been a loyal supporter of a particular organization, team, political party, etc.",
+        "zh": "坚定支持者，中坚力量，忠实成员",
+        "ipa": "/ˈstɔːlwət/"
+      },
+      {
+        "form": "executive",
+        "headword": "executive",
+        "pos": "n.",
+        "meaning": "高管，主管，执行人员",
+        "definition": "a person who has an important job as a manager of a company or an organization",
+        "zh": "高管，主管，执行人员",
+        "ipa": "/ɪɡˈzekjətɪv/"
+      },
+      {
+        "form": "wielded",
+        "headword": "wield",
+        "pos": "v.",
+        "meaning": "手持（武器、工具）；运用，行使，掌握",
+        "definition": "to hold sth., ready to use it as a weapon or tool",
+        "zh": "手持（武器、工具）；运用，行使，掌握",
+        "ipa": "/wiːld/"
+      },
+      {
+        "form": "gleaming",
+        "headword": "gleaming",
+        "pos": "adj.",
+        "meaning": "闪闪发光的，光亮的，晶莹的",
+        "definition": "shining brightly, especially because of being clean",
+        "zh": "闪闪发光的，光亮的，晶莹的",
+        "ipa": "/ˈɡliːmɪŋ/"
+      },
+      {
+        "form": "citadels",
+        "headword": "citadel",
+        "pos": "n.",
+        "meaning": "城堡，要塞，堡垒",
+        "definition": "a castle or strong building in or near a city, where people could shelter for safety",
+        "zh": "城堡，要塞，堡垒",
+        "ipa": "/ˈsɪtədəl/, /ˈsɪtədel/"
+      },
+      {
+        "form": "down-to-earth",
+        "headword": "down-to-earth",
+        "pos": "adj.",
+        "meaning": "脚踏实地的，务实的，平易近人的",
+        "definition": "sensible and practical, in a way that is helpful and friendly",
+        "zh": "脚踏实地的，务实的，平易近人的",
+        "ipa": "/ˌdaʊn tu ˈɜːθ/"
+      },
+      {
+        "form": "self-deprecating",
+        "headword": "self-deprecating",
+        "pos": "adj.",
+        "meaning": "自嘲的，自我贬低的，谦逊自抑的",
+        "definition": "done in a way that makes your own achievements or abilities seem unimportant",
+        "zh": "自嘲的，自我贬低的，谦逊自抑的",
+        "ipa": "/ˌself ˈdeprəkeɪtɪŋ/"
+      },
+      {
+        "form": "demeanor",
+        "headword": "demeanor",
+        "pos": "n.",
+        "meaning": "举止，行为，风度",
+        "definition": "the way someone behaves, dresses, speaks, etc. that shows what their character is like",
+        "zh": "举止，行为，风度",
+        "ipa": "/dɪˈmiːnə(r)/"
+      },
+      {
+        "form": "Indefensible",
+        "headword": "indefensible",
+        "pos": "adj.",
+        "meaning": "无法辩护的，无可辩解的，站不住脚的",
+        "definition": "impossible to defend or excuse because it is morally unacceptable",
+        "zh": "无法辩护的，无可辩解的，站不住脚的",
+        "ipa": "/ˌɪndɪˈfensəbl/"
+      },
+      {
+        "form": "Oracle",
+        "headword": "oracle",
+        "pos": "n.",
+        "meaning": "先知，权威人士，智囊",
+        "definition": "a person or book that gives valuable advice or information",
+        "zh": "先知，权威人士，智囊",
+        "ipa": "/ˈɒrəkl/"
+      },
+      {
+        "form": "pilgrimages",
+        "headword": "pilgrimage",
+        "pos": "n.",
+        "meaning": "朝圣之行，瞻仰之旅，专程访问",
+        "definition": "a journey to a place that is special or interesting to you",
+        "zh": "朝圣之行，瞻仰之旅，专程访问",
+        "ipa": "/ˈpɪlɡrɪmɪdʒ/"
+      },
+      {
+        "form": "dispense",
+        "headword": "dispense",
+        "pos": "v.",
+        "meaning": "给予，提供，分发",
+        "definition": "(formal) to give out sth. to people",
+        "zh": "给予，提供，分发",
+        "ipa": "/dɪˈspens/"
+      },
+      {
+        "form": "divine",
+        "headword": "divine",
+        "pos": "v.",
+        "meaning": "猜出，推断出，察觉到",
+        "definition": "to find out sth. by guessing",
+        "zh": "猜出，推断出，察觉到",
+        "ipa": "/dɪˈvaɪn/"
+      },
+      {
+        "form": "formula",
+        "headword": "formula",
+        "pos": "n.",
+        "meaning": "方法，方案，秘诀",
+        "definition": "a particular method of doing or achieving sth.",
+        "zh": "方法，方案，秘诀",
+        "ipa": "/ˈfɔːmjələ/"
+      },
+      {
+        "form": "omission",
+        "headword": "omission",
+        "pos": "n.",
+        "meaning": "遗漏，省略，未做之事",
+        "definition": "the act of not including sb./sth. or not doing sth.; the fact of not being included or done",
+        "zh": "遗漏，省略，未做之事",
+        "ipa": "/əˈmɪʃn/"
+      },
+      {
+        "form": "commission",
+        "headword": "commission",
+        "pos": "n.",
+        "meaning": "犯下，实施",
+        "definition": "(formal) the act of doing sth. wrong or illegal",
+        "zh": "犯下，实施",
+        "ipa": "/kəˈmɪʃn/"
+      },
+      {
+        "form": "perfunctory",
+        "headword": "perfunctory",
+        "pos": "adj.",
+        "meaning": "敷衍的，草率的，马虎的",
+        "definition": "(of an action) done as a duty or habit, without real interest, attention or feeling",
+        "zh": "敷衍的，草率的，马虎的",
+        "ipa": "/pəˈfʌŋktəri/"
+      },
+      {
+        "form": "staid",
+        "headword": "staid",
+        "pos": "adj.",
+        "meaning": "沉闷的，古板的，乏味的",
+        "definition": "boring and old-fashioned",
+        "zh": "沉闷的，古板的，乏味的",
+        "ipa": "/steɪd/"
+      },
+      {
+        "form": "dubbed",
+        "headword": "dub",
+        "pos": "v.",
+        "meaning": "把……称为，给……起名，把……配音",
+        "definition": "to give sb./sth. a name that describes them in some way",
+        "zh": "把……称为，给……起名，把……配音",
+        "ipa": "/dʌb/"
+      },
+      {
+        "form": "deference",
+        "headword": "deference",
+        "pos": "n.",
+        "meaning": "敬意，尊重，恭敬",
+        "definition": "behaviour that shows that you respect sb./sth.",
+        "zh": "敬意，尊重，恭敬",
+        "ipa": "/ˈdefərəns/"
+      },
+      {
+        "form": "civilian",
+        "headword": "civilian",
+        "pos": "n.",
+        "meaning": "平民，百姓，非军职人员",
+        "definition": "a person who is not a member of the armed forces or the police",
+        "zh": "平民，百姓，非军职人员",
+        "ipa": "/səˈvɪliən/"
+      }
+    ],
+    "exerciseVocabularyPrompts": [
+      "the ability to understand and decide things quickly and well",
+      "good at judging what people or situations are really like"
+    ],
+    "exerciseChoicePrompt": "Which of the following underlined words is closest in meaning to the one in the sentence \"Mr. Buffett would talk as much about his successful investments as his biggest mistakes—what he called his \"sins of omission rather than commission,\" like declining to invest early on in Microsoft.\"?",
+    "exerciseChoiceMarked": [
+      "commission"
+    ],
+    "exerciseOptions": [
+      {
+        "label": "A",
+        "text": "The commission will publish its report next month.",
+        "marked": [
+          "commission"
+        ],
+        "zh": "委员会"
+      },
+      {
+        "label": "B",
+        "text": "He was accused of the commission of a crime.",
+        "marked": [
+          "commission"
+        ],
+        "zh": "实施犯罪"
+      },
+      {
+        "label": "C",
+        "text": "She earns a commission on every sale.",
+        "marked": [
+          "commission"
+        ],
+        "zh": "销售佣金"
+      },
+      {
+        "label": "D",
+        "text": "The bank charges a commission for changing money.",
+        "marked": [
+          "commission"
+        ],
+        "zh": "兑换货币的手续费"
+      }
+    ],
+    "exerciseTranslationPrompt": "亿万富翁投资者、慈善家沃伦·巴菲特（Warren Buffett）于周二去世，享年 96 岁。他巨大的财务成功使他成为当代的“点金术士”，带有浓厚中西部风格的格言和市场建议更令他成为全世界资本家的偶像。",
+    "answerVocabularyList": [
+      "acumen",
+      "shrewd"
+    ],
+    "answerChoice": "B",
+    "answerTranslation": "Warren Buffett, the billionaire investor and philanthropist whose enormous financial success made him a modern-day Midas, and whose Midwestern aphorisms and market advice made him an idol for capitalists all over the world, died on Tuesday. He was 96."
+  },
+  {
+    "key": "dec1210",
+    "date": "2026.12.10",
+    "period": "2026年12月",
+    "folder": "沃伦·巴菲特：“奥马哈先知”的反差萌 2/2",
+    "titleZh": "沃伦·巴菲特：“奥马哈先知”的反差萌 2/2",
+    "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+    "topicEn": "Business & Finance",
+    "topicZh": "商业与金融",
+    "byline": "By Andrew Ross Sorkin and Michael J. de la Merced, The New York Times, Published Dec. 1, 2026",
+    "highlightTitle": false,
+    "paragraphs": [
+      "A key appeal of Mr. Buffett was his steadfast commitment to straightforward talk and to a seemingly simple investment philosophy of buying underloved companies and staying invested for a long time. Or, as he put it, “Our favorite holding period is forever.”",
+      "His oft-quotable commentary frequently offered unstinting praise for companies—many times ones he had invested in, though not always—and sharp criticism for industries that he thought sought to take advantage of others.",
+      "“Praise by name, criticize by category,” was his polite mantra. He routinely derided Wall Street firms for turning the stock market into a “gambling parlor” and told investors to do their own research and avoid taking advice from brokers. “Never ask a barber if you need a haircut” was one of his favorite aphorisms.",
+      "“Wall Street makes money, one way or another, catching the crumbs that fall off the table of capitalism,” Mr. Buffett said at his annual meeting in 2022. “They don’t make money unless people do things, and they get a piece of them. They make a lot more money when people are gambling than when they are investing.”",
+      "Mr. Buffett, who enjoyed reading corporate annual reports the way many people enjoy reading novels, had only a select group of good friends. Among them was Bill Gates, the co-founder of Microsoft, who over several decades became his best friend, regular buddy in bridge games and partner in billion-dollar philanthropy.",
+      "Mr. Buffett “was the ultimate genius of keeping the long term in mind and not getting seduced by whatever the financial metric that made you look good in the short run,” Mr. Gates said in an interview in 2024.",
+      "In 2010, the two created the Giving Pledge, to encourage the world’s wealthiest to promise to steer their immense wealth to philanthropy. The pledge, which is voluntary and neither contractual nor publicly tracked, raised the standing of Mr. Buffett and Mr. Gates at a time when such grand wealth was being questioned, but it remains unclear whether it genuinely increased philanthropy levels among the very richest Americans.",
+      "Mr. Buffett’s giving plans shifted in the final years of his life. After saying for years that he would not leave his fortune to his children—“I don’t believe in dynastic wealth,” he said repeatedly—he rewrote his will to direct much of his wealth to be given away by his now adult children.",
+      "In 2006, Mr. Buffett had pledged to donate the bulk of his fortune to what is now the Gates Foundation, creating the largest private philanthropy in the world. (In 2026, he declined to donate to the Gates Foundation, following revelations about Mr. Gates’s ties to the disgraced financier and convicted sex offender Jeffrey Epstein.)",
+      "Thicket of Contradictions",
+      "By far the most consequential professional bond Mr. Buffett formed was with Mr. Munger, a fellow Nebraskan who as a teen had worked at the Buffett family’s grocery chain. After they were introduced in 1959 in Omaha, with Mr. Munger in town after his father’s death, the two later reconnected over a dinner and quickly hit it off.",
+      "“About five minutes into it, Charlie was sort of rolling on the floor laughing at his own jokes, which is exactly the same thing I did,” Mr. Buffett told CNBC in 2021. “I thought, ‘I’m not going to find another guy like this.’”",
+      "It was Mr. Munger, later becoming Mr. Buffett’s most trusted lieutenant as Berkshire’s vice chairman, who persuaded Mr. Buffett to change his investing approach from buying what they called “cigar butts”—cheap, near-failed companies that had one more puff in them—to high-quality companies.",
+      "“A great business at a fair price is superior to a fair business at a great price,” Mr. Munger told him. The two eventually established complementary personas, most evident at the company’s annual meetings: Mr. Buffett the sunny optimist straight-man, Mr. Munger, the sardonic, cutting pessimist.",
+      "“Warren, if people weren’t so often wrong, we wouldn’t be so rich,” Mr. Munger once deadpanned to a stadium of laughing admirers."
+    ],
+    "paragraphTranslations": [
+      "巴菲特的一大魅力在于他始终坚持直言不讳，并秉持一种看似简单的投资哲学：买入被市场低估的公司并长期持有。或者，用他自己的话来说：“我们最喜欢的持有期是永远。”",
+      "他经常被引用的评论常常毫不吝惜地赞扬企业——很多时候是他投资的公司，但并不总是如此，它同时也对那些他认为试图占他人便宜的行业给予尖锐批评。",
+      "“点名表扬，按类批评”是他一贯坚持的礼貌准则。他经常嘲笑华尔街公司把股市变成“赌场”，并告诉投资者要自己做研究，避免听取经纪人的建议。“永远不要问理发师你是否需要理发”是他最喜欢的格言之一。",
+      "“华尔街以这样或那样的方式赚钱，捡拾从资本主义餐桌上掉下来的碎屑，”巴菲特在 2022 年的年度股东大会上说。“只要人们有所行动，他们就能从中赚钱，并从中分一杯羹。当人们赌博时，他们赚的钱比人们投资时多得多。”",
+      "巴菲特喜欢读公司年报，就像许多人喜欢读小说一样。他只有一小群挚友，其中包括微软联合创始人比尔·盖茨。几十年来，盖茨不仅成了他的好友，也是他经常一起打桥牌的伙伴，更是他开展数十亿美元慈善事业的合作伙伴。",
+      "盖茨在 2024 年的一次采访中说，巴菲特“是保持长期思维、不被任何让你在短期看起来很出色的财务指标所诱惑的终极天才”。",
+      "2010 年，两人共同发起了“捐赠誓言”，鼓励世界上最富有的人承诺将巨额财富用于慈善事业。这一誓言是自愿的，既无合同约束，也不公开追踪。在巨额财富备受质疑的时期，它提升了巴菲特和盖茨的声望，但目前尚不清楚，它是否真正提高了美国最富有人群的慈善捐赠水平。",
+      "巴菲特的捐赠计划在生命最后几年发生了变化。多年来，他一直说不会把财富留给子女。“我不相信世袭财富，”他曾多次表示。但后来他改写了遗嘱，指示将大部分财富交由他现已成年的子女捐赠。",
+      "2006 年，巴菲特曾承诺将大部分财富捐给如今的盖茨基金会，创建世界上最大的私人慈善机构。（2026 年，在盖茨与声名狼藉的金融家、已定罪的性犯罪者杰弗里·爱泼斯坦的关系曝光后，巴菲特拒绝向盖茨基金会捐款。）",
+      "矛盾丛生",
+      "迄今为止，巴菲特建立的最具影响力的职业关系是与芒格的友谊。芒格也是内布拉斯加州人，十几岁时曾在巴菲特家族的杂货连锁店打过工。1959 年，芒格因父亲去世回到奥马哈，两人在当地经人介绍相识，后来在一次晚宴上重逢，很快成为挚友。",
+      "“大概聊了五分钟，查理就因为自己讲的笑话笑得快满地打滚了，这跟我一模一样，”巴菲特在 2021 年告诉 CNBC，“我当时想，‘我再也找不到像他这样的人了。’”",
+      "芒格后来成为伯克希尔副董事长和巴菲特最信赖的副手，他说服巴菲特改变了投资方式：不再买入他们所称的“烟蒂股”（那些廉价、濒临倒闭但还能再吸上一口的公司），而是转向优质公司。",
+      "“以合理的价格买入一家伟大的企业，胜过以便宜的价格买入一家平庸的企业，”芒格对他说。最终，两人形成了互补的人设，这在公司年度股东大会上体现得最为明显：巴菲特是阳光乐观的“捧哏”，芒格则是讥诮、尖刻的悲观主义者。",
+      "“沃伦，如果不是人们经常犯错，我们也不会这么有钱，”芒格曾面无表情地冷幽默道，引得满场崇拜者哄堂大笑。"
+    ],
+    "vocabulary": [
+      {
+        "form": "steadfast",
+        "headword": "steadfast",
+        "pos": "adj.",
+        "meaning": "坚定的，忠诚的，不动摇的",
+        "definition": "not changing in your attitudes or aims",
+        "zh": "坚定的，忠诚的，不动摇的",
+        "ipa": "/ˈstedfɑːst/"
+      },
+      {
+        "form": "underloved",
+        "headword": "underloved",
+        "pos": "adj.",
+        "meaning": "未受充分青睐的，关注不足的，未被充分看好的",
+        "definition": "not valued, appreciated or liked as much as sb./sth. deserves",
+        "zh": "未受充分青睐的，关注不足的，未被充分看好的",
+        "ipa": "/ˌʌndəˈlʌvd/"
+      },
+      {
+        "form": "oft-quotable",
+        "headword": "oft-quotable",
+        "pos": "adj.",
+        "meaning": "常被引用的，常被引述的，广为传引的",
+        "definition": "(of a statement) interesting or amusing and worth repeating",
+        "zh": "常被引用的，常被引述的，广为传引的",
+        "ipa": "/ˌɒft ˈkwəʊtəbl/"
+      },
+      {
+        "form": "unstinting",
+        "headword": "unstinting",
+        "pos": "adj.",
+        "meaning": "慷慨的，不吝惜的，毫不吝啬的",
+        "definition": "(formal) Unstinting support, help, praise, etc. is complete and given willingly.",
+        "zh": "慷慨的，不吝惜的，毫不吝啬的",
+        "ipa": "/ʌnˈstɪntɪŋ/"
+      },
+      {
+        "form": "mantra",
+        "headword": "mantra",
+        "pos": "n.",
+        "meaning": "口号，信条，反复念诵的话语",
+        "definition": "a statement or slogan that is often repeated",
+        "zh": "口号，信条，反复念诵的话语",
+        "ipa": "/ˈmæntrə/"
+      },
+      {
+        "form": "derided",
+        "headword": "deride",
+        "pos": "v.",
+        "meaning": "嘲笑，讥讽，奚落",
+        "definition": "(formal) to treat sb./sth. as silly and not worth considering seriously",
+        "zh": "嘲笑，讥讽，奚落",
+        "ipa": "/dɪˈraɪd/"
+      },
+      {
+        "form": "parlor",
+        "headword": "parlor",
+        "pos": "n.",
+        "meaning": "娱乐场所，厅室，专门店",
+        "definition": "a room or building used for a particular activity or service",
+        "zh": "娱乐场所，厅室，专门店",
+        "ipa": "/ˈpɑːlə(r)/"
+      },
+      {
+        "form": "brokers",
+        "headword": "broker",
+        "pos": "n.",
+        "meaning": "经纪人，代理人，中间人",
+        "definition": "a person or organization that buys and sells shares, foreign money, property, etc. for others",
+        "zh": "经纪人，代理人，中间人",
+        "ipa": "/ˈbrəʊkə(r)/"
+      },
+      {
+        "form": "crumbs",
+        "headword": "crumb",
+        "pos": "n.",
+        "meaning": "碎屑，少量，点滴",
+        "definition": "a very small amount of sth.",
+        "zh": "碎屑，少量，点滴",
+        "ipa": "/krʌm/"
+      },
+      {
+        "form": "ultimate",
+        "headword": "ultimate",
+        "pos": "adj.",
+        "meaning": "最终的，根本的，极致的",
+        "definition": "most important, powerful or influential",
+        "zh": "最终的，根本的，极致的",
+        "ipa": "/ˈʌltɪmət/"
+      },
+      {
+        "form": "seduced",
+        "headword": "seduce",
+        "pos": "v.",
+        "meaning": "诱使，诱惑，怂恿",
+        "definition": "to make sb. want to do sth. by making it seem very attractive or interesting to them",
+        "zh": "诱使，诱惑，怂恿",
+        "ipa": "/sɪˈdjuːs/"
+      },
+      {
+        "form": "Pledge",
+        "headword": "pledge",
+        "pos": "n.",
+        "meaning": "承诺，保证，誓言",
+        "definition": "a serious promise",
+        "zh": "承诺，保证，誓言",
+        "ipa": "/pledʒ/"
+      },
+      {
+        "form": "steer",
+        "headword": "steer",
+        "pos": "v.",
+        "meaning": "引导，引领",
+        "definition": "(idioms) to take control of a situation and influence the way in which it develops",
+        "zh": "引导，引领",
+        "ipa": "/stɪə(r)/"
+      },
+      {
+        "form": "contractual",
+        "headword": "contractual",
+        "pos": "adj.",
+        "meaning": "合同的，契约的，依合同规定的",
+        "definition": "connected with the conditions of a legal written agreement; agreed in a contract",
+        "zh": "合同的，契约的，依合同规定的",
+        "ipa": "/kənˈtræktʃuəl/"
+      },
+      {
+        "form": "standing",
+        "headword": "standing",
+        "pos": "n.",
+        "meaning": "地位，声望，身份",
+        "definition": "a person's status or reputation in a particular group or organization",
+        "zh": "地位，声望，身份",
+        "ipa": "/ˈstændɪŋ/"
+      },
+      {
+        "form": "dynastic",
+        "headword": "dynastic",
+        "pos": "adj.",
+        "meaning": "王朝的，世袭的，家族传承的",
+        "definition": "connected with a series of leaders of a country who all belong to the same family",
+        "zh": "王朝的，世袭的，家族传承的",
+        "ipa": "/dɪˈnæstɪk/"
+      },
+      {
+        "form": "will",
+        "headword": "will",
+        "pos": "n.",
+        "meaning": "遗嘱，遗赠文件",
+        "definition": "a legal document that says what is to happen to sb.'s money and property after they die",
+        "zh": "遗嘱，遗赠文件",
+        "ipa": "/wɪl/"
+      },
+      {
+        "form": "bulk",
+        "headword": "bulk",
+        "pos": "n.",
+        "meaning": "大部分，主体，多数",
+        "definition": "the main part of sth.",
+        "zh": "大部分，主体，多数",
+        "ipa": "/bʌlk/"
+      },
+      {
+        "form": "convicted",
+        "headword": "convict",
+        "pos": "v.",
+        "meaning": "判定有罪，宣判有罪，定罪",
+        "definition": "to decide and state officially in court that sb. is guilty of a crime",
+        "zh": "判定有罪，宣判有罪，定罪",
+        "ipa": "/kənˈvɪkt/"
+      },
+      {
+        "form": "offender",
+        "headword": "offender",
+        "pos": "n.",
+        "meaning": "违法者，罪犯，违规者",
+        "definition": "a person who commits a crime or does sth. wrong",
+        "zh": "违法者，罪犯，违规者",
+        "ipa": "/əˈfendə(r)/"
+      },
+      {
+        "form": "hit it off",
+        "headword": "hit it off",
+        "pos": "phr.",
+        "meaning": "合得来，一见如故",
+        "definition": "(informal) to like sb. and become friendly immediately",
+        "zh": "合得来，一见如故"
+      },
+      {
+        "form": "lieutenant",
+        "headword": "lieutenant",
+        "pos": "n.",
+        "meaning": "得力助手，亲信",
+        "definition": "a person who helps sb. who is above them in rank or who performs their duties when that person is unable to",
+        "zh": "得力助手，亲信",
+        "ipa": "/lefˈtenənt/, /luːˈtenənt/"
+      },
+      {
+        "form": "puff",
+        "headword": "puff",
+        "pos": "n.",
+        "meaning": "一口（烟），一阵（气）",
+        "definition": "an act of breathing in smoke from a cigarette, cigar, etc.",
+        "zh": "一口（烟），一阵（气）",
+        "ipa": "/pʌf/"
+      },
+      {
+        "form": "straight-man",
+        "headword": "straight-man",
+        "pos": "n.",
+        "meaning": "捧哏者，配合他人制造笑料的人",
+        "definition": "the serious person in a comedy act who helps another performer's jokes seem funnier",
+        "zh": "捧哏者，配合他人制造笑料的人"
+      },
+      {
+        "form": "sardonic",
+        "headword": "sardonic",
+        "pos": "adj.",
+        "meaning": "讥讽的，嘲弄的",
+        "definition": "showing that you think that you are better than other people and do not take them seriously",
+        "zh": "讥讽的，嘲弄的",
+        "ipa": "/sɑːˈdɒnɪk/, /sɑːrˈdɑːnɪk/"
+      },
+      {
+        "form": "pessimist",
+        "headword": "pessimist",
+        "pos": "n.",
+        "meaning": "悲观主义者，悲观的人",
+        "definition": "a person who usually expects bad things to happen",
+        "zh": "悲观主义者，悲观的人",
+        "ipa": "/ˈpesɪmɪst/"
+      },
+      {
+        "form": "deadpanned",
+        "headword": "deadpan",
+        "pos": "v.",
+        "meaning": "面无表情地说，故作严肃地说",
+        "definition": "to say sth. without showing any emotion, often when you are joking",
+        "zh": "面无表情地说，故作严肃地说",
+        "ipa": "/ˈdedpæn/"
+      }
+    ],
+    "exerciseVocabularyPrompts": [
+      "extremely generous with time, money, praise, help, etc.",
+      "to persuade sb. to do sth. that they would not usually do by making it seem attractive"
+    ],
+    "exerciseChoicePrompt": "Which of the following underlined words is closest in meaning to the one in the sentence \"In 2010, the two created the Giving Pledge, to encourage the world's wealthiest to promise to steer their immense wealth to philanthropy.\"?",
+    "exerciseChoiceMarked": [
+      "steer"
+    ],
+    "exerciseOptions": [
+      {
+        "label": "A",
+        "text": "He was steering with only one hand.",
+        "marked": [
+          "steering"
+        ],
+        "zh": "单手操控方向"
+      },
+      {
+        "label": "B",
+        "text": "The ship steered into port.",
+        "marked": [
+          "steered"
+        ],
+        "zh": "驶入港口"
+      },
+      {
+        "label": "C",
+        "text": "Steer clear of the centre of town at this time of the evening.",
+        "marked": [
+          "Steer"
+        ],
+        "zh": "避开市中心（steer clear of）"
+      },
+      {
+        "label": "D",
+        "text": "Schools no longer steer girls towards arts subjects.",
+        "marked": [
+          "steer"
+        ],
+        "zh": "引导女生选择文科"
+      }
+    ],
+    "exerciseTranslationPrompt": "他经常嘲笑华尔街公司把股市变成“赌场”，并告诉投资者要自己做研究，避免听取经纪人的建议。",
+    "answerVocabularyList": [
+      "unstinting",
+      "seduce"
+    ],
+    "answerChoice": "D",
+    "answerTranslation": "He routinely derided Wall Street firms for turning the stock market into a \"gambling parlor\" and told investors to do their own research and avoid taking advice from brokers.",
+    "sectionHeadings": [
+      "Thicket of Contradictions"
+    ]
   }
 ];

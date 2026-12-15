@@ -1,4 +1,7 @@
 "use client";
+import { ArchiveToolbar, useArchiveTarget } from "./ArchiveToolbar";
+import { allMoreArticles } from "./archive-catalog";
+import type { JanuaryMoreArticle } from "./january-more-articles";
 import { InquireArchive } from "./Inquire2025";
 import { article01ReadingLesson } from "./article01Structure";
 
@@ -48,12 +51,7 @@ import { H1BVisaArticleBody } from "./H1BVisaArticleBody";
 import { malaysiaHistoryTranscript, singaporeExpulsionTranscript, singaporeHistoryTranscript } from "./inquire-urban-history-transcripts";
 import { chinaTransitPolicyTranscript, shanghaiTransitVlogTranscript, threeCupChickenTranscript } from "./inquire-video-transcripts";
 import type { InquireFeatureArticle } from "./inquire-feature-articles";
-import { januaryMoreArticles, type JanuaryMoreArticle } from "./january-more-articles";
-import { februaryMarchMoreArticles } from "./february-march-more-articles";
-import { aprilSeptemberMoreArticles } from "./april-september-more-articles";
-import { octoberNovemberMoreArticles } from "./october-november-more-articles";
-import { novemberNewHandouts } from "./november-new-handouts";
-import { late2026Handouts } from "./late-2026-handouts";
+
 import { articleStudioConfigs } from "./article04StudioConfig";
 import { article05StudioConfig } from "./article05StudioConfig";
 import { articleStudioConfigs0610 } from "./article06to10StudioConfig";
@@ -458,7 +456,6 @@ function HomeLanding({ onNavigate, onOpenCourse }: {
                   <span>{course.title[0]}</span>
                   <span>{course.title[1]}</span>
                 </strong>
-                <span className="learning-barcode" aria-hidden="true" />
               </span>
             </a>
           ))}
@@ -644,7 +641,6 @@ export default function Home() {
 
       <section className="hero" aria-labelledby="library-title">
         <TextImageLetterHero lines={["Read", "between the lines"]} />
-        <p className="hero-copy">A quiet archive for close attention.<br />Begin with the text; reveal only what you need.</p>
       </section>
 
       <section className="carousel-section" aria-roledescription="carousel" aria-label="Ten close-reading texts">
@@ -685,7 +681,7 @@ export default function Home() {
                   <span className="cover-copy">
                     <strong>{article.title}</strong>
                     <em>{article.author}</em>
-                    {position === 0 && <small>ENTER TEXT ↗</small>}
+                    {position === 0 && <small>ENTER TEXT</small>}
                   </span>
                 </button>
               );
@@ -842,10 +838,6 @@ const inquirySets: InquiryPrompt[][] = [
   ],
 ];
 
-const allMoreArticles: readonly JanuaryMoreArticle[] = [
-  ...januaryMoreArticles, ...februaryMarchMoreArticles, ...aprilSeptemberMoreArticles,
-  ...octoberNovemberMoreArticles, ...novemberNewHandouts, ...late2026Handouts,
-];
 const moreReadingTopics: MoreReadingTopic[] = allMoreArticles.map((article) => ({
   key: article.key,
   date: article.date,
@@ -1163,11 +1155,20 @@ function InquireLab({ onNavigate, onHome }: { onNavigate: (view: View) => void; 
     </div>
   );
 
+  const setArchiveTarget = useArchiveTarget(selectedJanuaryArticle?.key ?? selectedMoreArchiveKey);
+  const archiveToolbar = <ArchiveToolbar onBack={() => { clearMoreReading(); window.scrollTo({ top: 0 }); }}
+    onSelect={hit => {
+      const topic = moreReadingTopics.find(item => item.key === hit.key);
+      if (topic) openMoreReading(topic);
+      else openMoreArchive(hit.key);
+      setReadingTarget(null);
+      setArchiveTarget(hit);
+    }} />;
+
   if ((selectedMoreYear === "2020" || selectedMoreYear === "2021" || selectedMoreYear === "2022" || selectedMoreYear === "2023" || selectedMoreYear === "2024" || selectedMoreYear === "2025") && selectedMoreArchiveKey) {
     return <main className="inquire-page is-more-page inquire25-page" data-archive-year={selectedMoreYear}>
       <Header view="guide" onNavigate={onNavigate} onHome={onHome} />
-      <InquireArchive year={selectedMoreYear} period={selectedMoreArchiveKey} onMonth={openMoreArchive}
-        onBack={() => { clearMoreReading(); window.scrollTo({ top: 0 }); }} />
+      <InquireArchive year={selectedMoreYear} period={selectedMoreArchiveKey} onMonth={openMoreArchive} toolbar={archiveToolbar} />
     </main>;
   }
 
@@ -1209,7 +1210,7 @@ function InquireLab({ onNavigate, onHome }: { onNavigate: (view: View) => void; 
 
       <section className={`inquire-workspace${selectedMorePeriod ? " is-more-publication" : ""}`} aria-label={selectedMorePeriod ? "More external reading" : "Inquire Lab workspace"}>
         {selectedMorePeriod && <nav className="inquire-more-navigation" aria-label="More archive navigation">
-          <button type="button" className="inquire-more-back" onClick={() => { clearMoreReading(); window.scrollTo({ top: 0 }); }}>← BACK TO INQUIRE LAB</button>
+          {archiveToolbar}
           {yearPeriods.length > 0 && <div className="inquire-more-period-links" aria-label={`${selectedMoreYear}年月份导航`}>
             {yearPeriods.map((periodKey) => <button type="button" className="inquire-more-period-link" key={periodKey}
               aria-current={selectedMorePeriodKey === periodKey ? "date" : undefined}

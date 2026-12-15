@@ -162,7 +162,9 @@ function layout() {
     const [width, height] = view?.size || defaultSize;
     return width / height;
   });
-  const availableHeight = manifest.fitViewport ? document.documentElement.clientHeight : Infinity;
+  const readerStyle = getComputedStyle(spread.parentElement);
+  const availableHeight = document.documentElement.clientHeight
+    - parseFloat(readerStyle.paddingTop) - parseFloat(readerStyle.paddingBottom);
   const height = Math.max(1, Math.min(availableHeight, spread.clientWidth / (ratios[0] + ratios[1])));
   [...spread.children].forEach((leaf, index) => {
     leaf.style.width = height * ratios[index] + 'px';

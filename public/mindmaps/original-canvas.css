@@ -59,9 +59,23 @@ body:has(#xmind-download:not([hidden])) #feedback { max-width: min(570px,calc(10
 .detail-gap .gap-number { display: none; }
 .detail-gap::after { min-width: 0; min-height: 0; }
 .detail-gap[aria-pressed="true"] { border-color: transparent; }
-#all-answers { width: auto; padding-inline: 8px; font-size: 12px; white-space: nowrap; }
+#all-answers, #hide-answers { width: auto; padding-inline: 8px; font-size: 12px; white-space: nowrap; }
 #feedback { max-width: min(570px, calc(100% - 278px)); }
 body:has(#xmind-download:not([hidden])) #feedback { max-width: min(570px, calc(100% - 320px)); }
 @media (max-width: 580px) {
   #feedback, body:has(#xmind-download:not([hidden])) #feedback { max-width: calc(100% - 20px); }
 }
+
+.interactive-pdf #sheet > svg { display: block; pointer-events: none; }
+.interactive-pdf .detail-gap { background: transparent; border-radius: 2px; }
+.interactive-pdf .detail-gap[aria-pressed="false"] { background: #fffaf45c; }
+.interactive-pdf .gap:not(.detail-gap) { z-index: 1; }
+.interactive-pdf .gap::after { display: none; }
+.interactive-pdf #feedback { bottom: 62px; max-width: calc(100% - 20px); }
+.interactive-pdf .map-tools { max-width: calc(100% - 20px); flex-wrap: wrap; justify-content: center; }
+@media (max-width: 400px) {
+  .interactive-pdf .map-tools :is(button,a) { width: 34px; }
+  .interactive-pdf #progress { padding: 0 5px; }
+  .interactive-pdf :is(#all-answers,#hide-answers) { width: auto; padding-inline: 5px; }
+}
+.interactive-pdf #viewport { bottom: 60px; }

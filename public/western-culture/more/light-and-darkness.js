@@ -1,5 +1,7 @@
 import {cachedTranslation, pageSentences, primeTranslations, sentenceAt, translateSentence} from './light-and-darkness-translation.js';
 
+import sectionContents from './light-and-darkness-contents.js';
+
 const total = 357;
 const bodyStart = 16;
 const bodyEnd = 356;
@@ -86,7 +88,7 @@ function filename(page) {
 
 function readPage(page) {
   if (!pageRequests.has(page)) {
-    const request = fetch('data/light-and-darkness/' + filename(page) + '.json').then(response => {
+    const request = fetch('data/light-and-darkness/' + filename(page) + (page >= 13 && page <= 15 ? '.json?v=contents-1' : '.json')).then(response => {
       if (!response.ok) throw new Error('Page text unavailable');
       return response.json();
     }).catch(error => {
@@ -202,7 +204,14 @@ async function showTranscript(leaf, page) {
     const lines = [];
     for (const [blockIndex, block] of data.blocks.entries()) {
       for (const [lineIndex, line] of block.lines.entries()) {
-        const element = document.createElement('span');
+        const contentsPage = sectionContents[page]?.[lines.length];
+        const targetPage = line.targetPage || contentsPage;
+        const element = document.createElement(targetPage ? 'a' : 'span');
+        if (targetPage) element.href = '#/page/' + targetPage;
+        if (contentsPage) {
+          element.title = '返回目录';
+          element.setAttribute('aria-label', line.text + ' · 返回目录');
+        }
         element.className = 'page-line';
         element.textContent = line.text;
         const [x, y, width, height] = line.box.map(value => value * 100);
@@ -213,7 +222,7 @@ async function showTranscript(leaf, page) {
           translationLines.set(element, {data, blockIndex, lineIndex});
         }
         lines.push({element, width, height});
-        if (line.review) {
+        if (line.review && !contentsPage) {
           const location = pageLabel(page) + ' · 左 ' + x.toFixed(1) + '%，上 ' + y.toFixed(1) + '%';
           element.title = '待核对 · ' + location;
         }
@@ -350,6 +359,11 @@ function render() {
     const label = pageLabel(page);
     leaf.setAttribute('aria-label', label);
     const image = leaf.querySelector('img');
+    image.addEventListener('load', () => {
+      if (image.naturalHeight) {
+        leaf.style.setProperty('--page-ratio', image.naturalWidth / image.naturalHeight);
+      }
+    });
     image.src = 'assets/history/light-and-darkness/' + filename(page) + '.jpg';
     image.alt = label + '扫描图';
     spread.append(leaf);
@@ -401,6 +415,7 @@ spread.addEventListener('click', event => {
       Math.hypot(event.clientX - start[0], event.clientY - start[1]) > 5 ||
       !window.getSelection()?.isCollapsed) return;
   const element = event.target.closest('.page-line');
+  if (element?.hasAttribute('href')) return;
   const line = translationLines.get(element);
   if (!line) return;
   const position = document.caretPositionFromPoint?.(event.clientX, event.clientY);
