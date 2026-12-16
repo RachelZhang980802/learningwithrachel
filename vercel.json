@@ -1120,7 +1120,7 @@
       "statusCode": 307
     },
     {
-      "source": "/writing-cards/:path((?!.*\\.html$).+)",
+      "source": "/writing-cards/:path((?!05-marriage\\.svg$|.*\\.html$).+)",
       "destination": "https://assets.negentropylearning.com.cn/releases/2026-10-22/writing-cards/:path",
       "statusCode": 307
     },
