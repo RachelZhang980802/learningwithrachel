@@ -104,6 +104,7 @@ const writingSteps = ["point", "explanation", "example", "evaluation", "link"] a
 const writingStepLabels = { point: "Point", explanation: "Explanation", example: "Example", evaluation: "Evaluation", link: "Link" };
 
 const writingThesisHighlights: Partial<Record<string, readonly [string, string]>> = {
+  "05": ["emotional fulfilment", "a more congenial family atmosphere"],
   "01": ["deepen understanding of a major", "applies beyond the classroom"],
   "02": ["dangerous", "more time for tasks that need care and judgement"],
 };
@@ -1514,7 +1515,7 @@ function SimplePage({ view, onNavigate, onHome }: { view: Exclude<View, "library
               <div className="writing-sample-topline">
                 <div>
                   <p className="writing-sample-kicker">MODEL ANSWER · {wordCount} WORDS</p>
-                  <h2 id="writing-sample-title">{article.title}</h2>
+                  <h2 id="writing-sample-title">{"title" in card ? card.title : article.title}</h2>
                 </div>
                 <a className="writing-sample-switch" href={writingTaskUrl(article.number)}>← View question</a>
               </div>
@@ -1568,7 +1569,19 @@ function SimplePage({ view, onNavigate, onHome }: { view: Exclude<View, "library
                   {answer.inquireSource && <li><a href={answer.inquireSource.url} target="_blank" rel="noopener noreferrer">{answer.inquireSource.label} ↗</a></li>}
                 </ul>
               </aside>
-              <p className="writing-sample-sources">Written for this study card. <a href={answer.sampleSource.url} target="_blank" rel="noopener noreferrer">Compare a published sample ↗</a> <a href={card.url} target="_blank" rel="noopener noreferrer">Question source ↗</a></p>
+              {"title" in card ? (
+                <details className="writing-sample-sources">
+                  <summary>Brainstorming · 审题与写作框架</summary>
+                  <p>Keywords · marriage, love, money<br />Micro-keywords · in an uncertain world</p>
+                  <p>审题 · 题目问的是择偶时该把什么放在首位。为什么经济不确定性会让人更看重金钱？这足以让金钱成为结婚的首要理由吗？</p>
+                  <p>立场 · 爱是婚姻的首要基础，但无视经济现实是不负责任的，也会削弱关系。</p>
+                  <p>1 · Introduction（3 句）<br />背景 → 概括双方观点 → 表明立场<br />As for me, although …, I support …</p>
+                  <p>2 · Financial security（6 句）<br />[💡当下财务考量—未来风险评估]<br />住房、交通和日常开支 → 疾病、失业与意外。还可以从保险、育儿和养老规划切入。</p>
+                  <p>3 · Marrying for love（6 句）<br />[💡个人—家庭层面]<br />理解、接纳与归属感 → 在相处中学会耐心与体谅，让孩子也学会关爱他人。</p>
+                  <p>两个主体段各用六句展开。主题句预告两点 → 解释第一点 → 举例 → 解释第二点 → 举例 → 回扣主题。</p>
+                  <p>4 · Conclusion（2 句）<br />总结金钱的作用与局限 → 从夫妻、子女延伸到社会。</p>
+                </details>
+              ) : (<p className="writing-sample-sources">Written for this study card. <a href={answer.sampleSource.url} target="_blank" rel="noopener noreferrer">Compare a published sample ↗</a> <a href={card.url} target="_blank" rel="noopener noreferrer">Question source ↗</a></p>)}
               <a className="writing-sample-switch writing-sample-bottom-switch" href={writingTaskUrl(article.number)}>← View question</a>
             </article>
           ) : (
@@ -1576,7 +1589,7 @@ function SimplePage({ view, onNavigate, onHome }: { view: Exclude<View, "library
               <a className="writing-task-question-button" href={writingTaskUrl(article.number, true)} aria-label={`Read sample answer for ${article.title}`}>
                 <img className="writing-task-image" src={card.image} alt={`Writing Task 2 study card ${article.number} for ${article.title}`} />
               </a>
-              <p className="writing-task-source">Question paraphrased for study · <a href={card.url} target="_blank" rel="noopener noreferrer">View source: {card.source} ↗</a></p>
+              {"title" in card ? <p className="writing-task-source">{card.source} · <a href={writingTaskUrl(article.number, true)}>{card.title} →</a></p> : (<p className="writing-task-source">Question paraphrased for study · <a href={card.url} target="_blank" rel="noopener noreferrer">View source: {card.source} ↗</a></p>)}
             </>
           )}
         </section>

@@ -1,5 +1,6 @@
 "use client";
 
+import { GrammarSlides } from "./GrammarSlides";
 import { Fragment, useId, useRef, useState, type ReactNode } from "react";
 import { SentenceBadge, type NotebookPanel } from "./ArticleOneNotebook";
 import { WordFileDesk, type WordFileCard } from "./WordFileDesk";
@@ -191,7 +192,7 @@ function PendingPdfWords({ lesson, sentence, initialSourceRow }: { lesson: Lesso
     </section> : <section className="word-primary"><h2>{entry.word}</h2><section className="word-context-meaning"><h3>Meaning in context</h3><p className="word-definition study-pending">{lesson.articleId === "06" ? "词义和音标正在依据已提供的词典资料核对；图片待补充。" : "词义、音标和图片待你提供。"}</p></section><p className="study-pending">{["09", "10"].includes(lesson.articleId) ? `讲义第 ${entry.pdfPages.join("、")} 页的原文词语；词义待核对。` : `已在讲义第 ${entry.pdfPages.join("、")} 页找到对应讲解。`}</p></section> },
     { id: "collocations", title: "Collocations", subtitle: "搭配", content: curated ? <div className="word-related"><section><h3>Collocations · 搭配</h3><CollocationLines values={curated.collocations}/></section><WordFamilyTreeGame root={curated.wordFamilyRoot ?? entry.word} entries={curated.family ?? []} distinctions={curated.wordFamilyDistinctions}/></div> : pending("Collocations · 搭配") },
     ...(curated?.compare?.length ? [{ id: "compare", title: "Compare", subtitle: "近义辨析", content: <div className="word-related"><section><h3>Compare · 近义辨析</h3><Lines values={curated.compare}/></section></div> }] : []),
-    { id: "usage", title: "Usage note", subtitle: "用法提醒", content: curated ? <div className="word-related"><section><h3>Usage note · 用法提醒</h3><p>{curated.usage}</p></section></div> : pending("Usage note · 用法提醒") },
+    { id: "usage", title: "Usage note", subtitle: "用法提醒", content: curated ? <div className="word-related"><section><h3>Usage note · 用法提醒</h3><p>{curated.usage}</p>{lesson.articleId === "05" && curated.usage.startsWith("follow form 表示") && <GrammarSlides/>}</section></div> : pending("Usage note · 用法提醒") },
   ];
   if (showPress) cards.push({ id: "press", title: "In the press", subtitle: "外刊用法", content: <section className="word-press"><h3>In the press · 外刊用法</h3>{pressExample ? <PressExample example={pressExample} terms={[entry.word, ...entry.forms]}/> : <p className="word-press-placeholder">外刊例句待补充。</p>}</section> });
   return <div className="word-workspace" data-source-row={entry.sourceRow}>

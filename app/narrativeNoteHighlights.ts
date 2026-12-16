@@ -5708,14 +5708,15 @@ const noteMarks: Record<string, NoteMark[]> = {
 };
 const noteDays: Record<string, number> = {"fat": 35, "necklace": 36, "reading-after-twenty": 41, "reading-last-leaf": 28, "reading-egg": 46, "reading-days-wait": 50, "reading-short-story": 52, "reading-early-autumn": 51, "reading-story-hour": 54, "reading-trifles": 64};
 function escapeText(s:string){return s.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");}
-export function renderNoteHighlights(story:string,paragraph:number,text:string){
+export function renderNoteHighlights(story:string,paragraph:number,text:string,from=0,to=text.length){
  const marks=(noteMarks[story]||[]).filter(m=>m.paragraph===paragraph && text.slice(m.start,m.end)===m.quote);
- let html="",cursor=0;
+ let html="",cursor=from;
  for(const m of marks){
+  if (m.end<=from || m.start>=to) continue;
   html+=escapeText(text.slice(cursor,m.start));
   const classes=["reading-note-mark",m.bg?`note-${m.bg}`:"",m.red?"note-red":"",m.italic?"note-italic":"",m.ink?`note-ink-${m.ink}`:"",m.bold?"note-bold":""].filter(Boolean).join(" ");
-  html+=`<mark class="${classes}" data-note-source="day-${noteDays[story]}" data-note-page="${m.page}">${escapeText(text.slice(m.start,m.end))}</mark>`;
+  html+=`<mark class="${classes}" data-note-source="day-${noteDays[story]}" data-note-page="${m.page}">${escapeText(text.slice(Math.max(from,m.start),Math.min(to,m.end)))}</mark>`;
   cursor=m.end;
  }
- return html+escapeText(text.slice(cursor));
+ return html+escapeText(text.slice(cursor,to));
 }

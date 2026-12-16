@@ -1,0 +1,4499 @@
+{
+ "necklace": {
+  "inquiry": "What price do the Loisels put on being seen as respectable?",
+  "passages": [
+   {
+    "n": 1,
+    "quote": "a slip of fate",
+    "start": 95,
+    "end": 109,
+    "notable": false,
+    "readings": {
+     "Personification": "Fate makes a clerical error. This account of birth already accepts Mathilde’s belief that beauty entitles her to a different class.",
+     "Metaphor": "An accident of birth sounds like an entry in the wrong ledger. The financial reckoning later becomes literal."
+    }
+   },
+   {
+    "n": 2,
+    "quote": "fallen from a higher station",
+    "start": 95,
+    "end": 123,
+    "notable": false,
+    "readings": {
+     "Metaphor": "Class becomes height. The imagined fall prepares for a real loss of standing after the ball."
+    }
+   },
+   {
+    "n": 3,
+    "quote": "all delicacies and all luxuries",
+    "start": 61,
+    "end": 92,
+    "notable": false,
+    "readings": {
+     "Parallelism": "Matched phrases with repeated ‘all’ give desire no natural stopping point."
+    }
+   },
+   {
+    "n": 3,
+    "quote": "tortured her",
+    "start": 318,
+    "end": 330,
+    "notable": false,
+    "readings": {
+     "Hyperbole": "Ordinary furnishings acquire the force of physical torment. Later work will actually mark her hands."
+    }
+   },
+   {
+    "n": 26,
+    "quote": "four hundred francs",
+    "start": 58,
+    "end": 77,
+    "notable": false,
+    "readings": {
+     "Plot": "Giving the dress a precise price makes the final valuation sting. What seems a large sacrifice here will look small beside the debt."
+    }
+   },
+   {
+    "n": 43,
+    "quote": "then a pearl necklace",
+    "start": 30,
+    "end": 51,
+    "notable": false,
+    "readings": {
+     "Enumeration": "Successive objects keep displacing one another. Each new possibility makes selection harder."
+    }
+   },
+   {
+    "n": 51,
+    "quote": "She was remarked by the minister himself.",
+    "start": 285,
+    "end": 326,
+    "notable": false,
+    "readings": {
+     "Characterization": "The passive construction makes being noticed the measure of success. Even the highest official supplies an approving gaze."
+    }
+   },
+   {
+    "n": 52,
+    "quote": "intoxicated by pleasure",
+    "start": 39,
+    "end": 62,
+    "notable": true,
+    "readings": {
+     "Metaphor": "Delight acts like drink. The cost of the evening slips out of her awareness."
+    }
+   },
+   {
+    "n": 54,
+    "quote": "the modest wraps",
+    "start": 54,
+    "end": 70,
+    "notable": false,
+    "readings": {
+     "Contrast": "The covering that should protect her also reveals the class she has hidden. It explains the haste of her exit."
+    }
+   },
+   {
+    "n": 57,
+    "quote": "ashamed to show their shabbiness",
+    "start": 150,
+    "end": 182,
+    "notable": true,
+    "readings": {
+     "Personification": "The cabs share the embarrassment Mathilde feels about her clothes. Even the street seems governed by appearances."
+    }
+   },
+   {
+    "n": 77,
+    "quote": "all day",
+    "start": 11,
+    "end": 18,
+    "notable": false,
+    "readings": {
+     "Structure": "A single night of triumph expands into a day of dread, then a decade of work."
+    }
+   },
+   {
+    "n": 83,
+    "quote": "the box",
+    "start": 23,
+    "end": 30,
+    "notable": false,
+    "readings": {
+     "Foreshadowing": "The couple can trace the container more readily than its contents. The gap should prompt a question about the stones."
+    }
+   },
+   {
+    "n": 86,
+    "quote": "seemed to them exactly like",
+    "start": 69,
+    "end": 96,
+    "notable": false,
+    "readings": {
+     "Focalization": "‘To them’ limits the claim to visual judgement. Resemblance cannot certify material value."
+    }
+   },
+   {
+    "n": 89,
+    "quote": "a thousand francs of one, five hundred of another",
+    "start": 22,
+    "end": 71,
+    "notable": false,
+    "readings": {
+     "Enumeration": "The catalogue now counts creditors instead of luxuries. Each number introduces another obligation."
+    }
+   },
+   {
+    "n": 91,
+    "quote": "I might have needed it",
+    "start": 37,
+    "end": 59,
+    "notable": false,
+    "readings": {
+     "Situational Irony": "A routine complaint about lateness meets an extraordinary sacrifice that the lender cannot yet see."
+    }
+   },
+   {
+    "n": 93,
+    "quote": "dismissed their servant",
+    "start": 172,
+    "end": 195,
+    "notable": false,
+    "readings": {
+     "Reversal": "Mathilde will perform the labour she once watched another woman do."
+    }
+   },
+   {
+    "n": 97,
+    "quote": "This life lasted ten years.",
+    "start": 0,
+    "end": 27,
+    "notable": true,
+    "readings": {
+     "Understatement": "Five words carry a decade. The contrast with the expansive account of the ball forces readers to supply the repetition of labour."
+    }
+   },
+   {
+    "n": 99,
+    "quote": "strong and hard and rough",
+    "start": 82,
+    "end": 107,
+    "notable": false,
+    "readings": {
+     "Polysyndeton": "The accumulating conjunctions give each acquired quality its own weight."
+    }
+   },
+   {
+    "n": 101,
+    "quote": "still young, still beautiful, still charming",
+    "start": 195,
+    "end": 239,
+    "notable": false,
+    "readings": {
+     "Anaphora": "Each ‘still’ seems to stop time for Forestier, sharpening the bodily cost of the same years for Mathilde."
+    }
+   },
+   {
+    "n": 122,
+    "quote": "my necklace was paste!",
+    "start": 28,
+    "end": 50,
+    "notable": true,
+    "readings": {
+     "Situational Irony": "Returning an apparently equivalent object has destroyed the economic equivalence the couple hoped to restore.",
+     "Reversal": "The word ‘paste’ changes the value of the original without undoing a day of the work."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "How much does Mathilde request for the dress?",
+    "options": [
+     "Five hundred francs",
+     "Ten years of income",
+     "Four hundred francs",
+     "A thousand francs"
+    ],
+    "reasons": [
+     "That is the final estimate for the original necklace..",
+     "Ten years measures repayment time..",
+     "She names this figure after hesitating..",
+     "That sum appears among the loans.."
+    ],
+    "evidence": [
+     {
+      "n": 26,
+      "quote": "four hundred francs",
+      "start": 58,
+      "end": 77
+     }
+    ],
+    "answer": 2,
+    "level": "Locate"
+   },
+   {
+    "level": "Locate",
+    "prompt": "Why does Mathilde visit Mme. Forestier?",
+    "options": [
+     "To borrow some jewelry for the party",
+     "To sell her new dress",
+     "To invite her to the party",
+     "To return a previous loan"
+    ],
+    "answer": 0,
+    "reasons": [
+     "She visits her former schoolmate to borrow jewelry and asks to take the necklace.",
+     "The passage supports a different answer. She visits her former schoolmate to borrow jewelry and asks to take the necklace.",
+     "The passage supports a different answer. She visits her former schoolmate to borrow jewelry and asks to take the necklace.",
+     "The passage supports a different answer. She visits her former schoolmate to borrow jewelry and asks to take the necklace."
+    ],
+    "evidence": [
+     {
+      "n": 48,
+      "quote": "Will you lend me this",
+      "start": 1,
+      "end": 22
+     }
+    ]
+   },
+   {
+    "level": "Locate",
+    "prompt": "What does Mathilde discover when she admires herself in the mirror?",
+    "options": [
+     "She looks more beautiful than ever before",
+     "The necklace she borrowed is gone",
+     "She prefers her natural look without jewelry",
+     "Her dress is damaged"
+    ],
+    "answer": 1,
+    "reasons": [
+     "The passage supports a different answer. The mirror scene reveals that the borrowed necklace is missing.",
+     "The mirror scene reveals that the borrowed necklace is missing.",
+     "The passage supports a different answer. The mirror scene reveals that the borrowed necklace is missing.",
+     "The passage supports a different answer. The mirror scene reveals that the borrowed necklace is missing."
+    ],
+    "evidence": [
+     {
+      "n": 59,
+      "quote": "She no longer had the necklace around her neck",
+      "start": 120,
+      "end": 166
+     }
+    ]
+   },
+   {
+    "level": "Locate",
+    "prompt": "How do the Loisels' lives change after the party?",
+    "options": [
+     "They dismiss their maid and live in a garret apartment",
+     "They live a modest life with their maid",
+     "They move to a larger and more luxurious apartment",
+     "They become wealthy through an unexpected inheritance"
+    ],
+    "answer": 0,
+    "reasons": [
+     "To pay the debt, they dismiss the servant and move into a garret.",
+     "The passage supports a different answer. To pay the debt, they dismiss the servant and move into a garret.",
+     "The passage supports a different answer. To pay the debt, they dismiss the servant and move into a garret.",
+     "The passage supports a different answer. To pay the debt, they dismiss the servant and move into a garret."
+    ],
+    "evidence": [
+     {
+      "n": 93,
+      "quote": "They dismissed their servant",
+      "start": 167,
+      "end": 195
+     }
+    ]
+   },
+   {
+    "level": "Locate",
+    "prompt": "What happens when Mathilde encounters Mme. Forestier on the Champs Elysées?",
+    "options": [
+     "Mme. Forestier fails to recognize Mathilde due to her changed appearance",
+     "They reminisce about the old times and plan to meet again",
+     "Mme. Forestier does not remember Mathilde at all",
+     "Mathilde avoids Mme. Forestier because she's ashamed of her appearance"
+    ],
+    "answer": 0,
+    "reasons": [
+     "Forestier initially fails to recognize Mathilde because years of hardship have changed her appearance.",
+     "The passage supports a different answer. Forestier initially fails to recognize Mathilde because years of hardship have changed her appearance.",
+     "The passage supports a different answer. Forestier initially fails to recognize Mathilde because years of hardship have changed her appearance.",
+     "The passage supports a different answer. Forestier initially fails to recognize Mathilde because years of hardship have changed her appearance."
+    ],
+    "evidence": [
+     {
+      "n": 105,
+      "quote": "did not recognize her at all",
+      "start": 74,
+      "end": 102
+     }
+    ]
+   },
+   {
+    "prompt": "Why does she hurry away from the ball?",
+    "options": [
+     "Her wraps might betray her means",
+     "She fears the minister",
+     "She has seen the empty case",
+     "Her husband refuses a cab"
+    ],
+    "reasons": [
+     "The other women have costly furs..",
+     "His attention was a triumph..",
+     "The loss is discovered later..",
+     "He offers to call one.."
+    ],
+    "evidence": [
+     {
+      "n": 54,
+      "quote": "the modest wraps",
+      "start": 54,
+      "end": 70
+     }
+    ],
+    "answer": 0,
+    "level": "Explain"
+   },
+   {
+    "level": "Explain",
+    "prompt": "Why is Mathilde constantly unhappy with her life?",
+    "options": [
+     "She finds her job unsatisfying",
+     "She believes she deserves a life of luxury",
+     "She is isolated from society",
+     "Her husband does not understand her"
+    ],
+    "answer": 1,
+    "reasons": [
+     "The passage supports a different answer. She sees luxury as her due, so ordinary furnishings feel like a personal deprivation.",
+     "She sees luxury as her due, so ordinary furnishings feel like a personal deprivation.",
+     "The passage supports a different answer. She sees luxury as her due, so ordinary furnishings feel like a personal deprivation.",
+     "The passage supports a different answer. She sees luxury as her due, so ordinary furnishings feel like a personal deprivation."
+    ],
+    "evidence": [
+     {
+      "n": 3,
+      "quote": "born to enjoy all delicacies and all luxuries",
+      "start": 47,
+      "end": 92
+     }
+    ]
+   },
+   {
+    "level": "Explain",
+    "prompt": "Why does Mathilde initially reject the invitation to the elegant party?",
+    "options": [
+     "She feels overwhelmed by social gatherings",
+     "She dislikes the Minister of Education",
+     "She believes she has nothing suitable to wear",
+     "She is too busy with other commitments"
+    ],
+    "answer": 2,
+    "reasons": [
+     "The passage supports a different answer. Mathilde says she cannot attend without suitable clothing.",
+     "The passage supports a different answer. Mathilde says she cannot attend without suitable clothing.",
+     "Mathilde says she cannot attend without suitable clothing.",
+     "The passage supports a different answer. Mathilde says she cannot attend without suitable clothing."
+    ],
+    "evidence": [
+     {
+      "n": 21,
+      "quote": "I have no gown",
+      "start": 15,
+      "end": 29
+     }
+    ]
+   },
+   {
+    "prompt": "Why is the box an unreliable guide?",
+    "options": [
+     "It lacks any name",
+     "It establishes a purchase price",
+     "It identifies a jeweller without certifying the stones",
+     "It proves a theft"
+    ],
+    "reasons": [
+     "A name directs the search..",
+     "The price comes from another source..",
+     "The container and contents can have different histories..",
+     "It provides no witness.."
+    ],
+    "evidence": [
+     {
+      "n": 83,
+      "quote": "the box",
+      "start": 23,
+      "end": 30
+     }
+    ],
+    "answer": 2,
+    "level": "Infer"
+   },
+   {
+    "level": "Infer",
+    "prompt": "What does the story's introduction of Mathilde hint at?",
+    "options": [
+     "That the story will present the adventures of a beautiful woman",
+     "That the story will show the impact of beauty on one's sense of self",
+     "That the story will explore relationship between beauty and social ambition",
+     "That the story will demonstrate the importance of wit in society"
+    ],
+    "answer": 2,
+    "reasons": [
+     "The passage supports a different answer. The opening places Mathilde’s beauty alongside the lack of money and connections that could improve her social position.",
+     "The passage supports a different answer. The opening places Mathilde’s beauty alongside the lack of money and connections that could improve her social position.",
+     "The opening places Mathilde’s beauty alongside the lack of money and connections that could improve her social position.",
+     "The passage supports a different answer. The opening places Mathilde’s beauty alongside the lack of money and connections that could improve her social position."
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "quote": "no dowry",
+      "start": 144,
+      "end": 152
+     }
+    ]
+   },
+   {
+    "level": "Infer",
+    "prompt": "What does M. Loisel's response to Mathilde's request for money indicate about his priorities?",
+    "options": [
+     "He prioritizes his own leisure activities",
+     "He prioritizes his public image as a generous man",
+     "He prioritizes maintaining his social status at any cost",
+     "He prioritizes Mathilde's happiness over his own"
+    ],
+    "answer": 3,
+    "reasons": [
+     "The passage supports a different answer. He gives her money he had been saving for a gun. The sacrifice shows which desire he puts first.",
+     "The passage supports a different answer. He gives her money he had been saving for a gun. The sacrifice shows which desire he puts first.",
+     "The passage supports a different answer. He gives her money he had been saving for a gun. The sacrifice shows which desire he puts first.",
+     "He gives her money he had been saving for a gun. The sacrifice shows which desire he puts first."
+    ],
+    "evidence": [
+     {
+      "n": 27,
+      "quote": "laying aside just that amount",
+      "start": 38,
+      "end": 67
+     }
+    ]
+   },
+   {
+    "prompt": "How does the borrowing list change our sense of luxury?",
+    "options": [
+     "It marks a rise in social status",
+     "Desire becomes a series of obligations",
+     "It proves the family has savings enough",
+     "It records purchases at the ball"
+    ],
+    "reasons": [
+     "More lenders mean heavier burdens..",
+     "The repeated amounts turn a visual catalogue into liabilities..",
+     "The resort to creditors contradicts that..",
+     "The money is for replacement.."
+    ],
+    "evidence": [
+     {
+      "n": 89,
+      "quote": "a thousand francs of one, five hundred of another",
+      "start": 22,
+      "end": 71
+     }
+    ],
+    "answer": 1,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "What does the short sentence about ten years achieve?",
+    "options": [
+     "It compresses prolonged labour into a stark measure",
+     "It places the ball after the debt",
+     "It dates the original purchase",
+     "It makes ten years seem enjoyable"
+    ],
+    "reasons": [
+     "The ending makes readers reassess that cost..",
+     "The evening precedes the borrowing..",
+     "The span concerns repayment..",
+     "The surrounding account describes hardship.."
+    ],
+    "evidence": [
+     {
+      "n": 97,
+      "quote": "This life lasted ten years.",
+      "start": 0,
+      "end": 27
+     }
+    ],
+    "answer": 0,
+    "level": "Analyze"
+   },
+   {
+    "level": "Analyze",
+    "prompt": "How does Mathilde's husband's contentment contrast with her desires?",
+    "options": [
+     "He is unhappy with their financial situation, while she dreams of improvement",
+     "He wants to move to a larger house, while she is content with their apartment",
+     "He enjoys social gatherings, while she prefers solitude",
+     "He prefers a simple lifestyle, while she desires luxury and elegance"
+    ],
+    "answer": 3,
+    "reasons": [
+     "The passage supports a different answer. Loisel’s delight in the soup contrasts with the elaborate dinners Mathilde imagines during the very same meal.",
+     "The passage supports a different answer. Loisel’s delight in the soup contrasts with the elaborate dinners Mathilde imagines during the very same meal.",
+     "The passage supports a different answer. Loisel’s delight in the soup contrasts with the elaborate dinners Mathilde imagines during the very same meal.",
+     "Loisel’s delight in the soup contrasts with the elaborate dinners Mathilde imagines during the very same meal."
+    ],
+    "evidence": [
+     {
+      "n": 4,
+      "quote": "I don’t know anything better than that",
+      "start": 204,
+      "end": 242
+     }
+    ]
+   },
+   {
+    "level": "Analyze",
+    "prompt": "What does the condition of the carriage that Mathilde and her husband take home from the party symbolize to Mathilde?",
+    "options": [
+     "A new beginning and hope for a better future",
+     "The glamour and excitement of the night",
+     "The adventure and unpredictability of life",
+     "A return to her unsatisfactory reality"
+    ],
+    "answer": 3,
+    "reasons": [
+     "The passage supports a different answer. The shabby night cab signals a return to everyday poverty after the elegance of the ball.",
+     "The passage supports a different answer. The shabby night cab signals a return to everyday poverty after the elegance of the ball.",
+     "The passage supports a different answer. The shabby night cab signals a return to everyday poverty after the elegance of the ball.",
+     "The shabby night cab signals a return to everyday poverty after the elegance of the ball."
+    ],
+    "evidence": [
+     {
+      "n": 57,
+      "quote": "ashamed to show their shabbiness",
+      "start": 150,
+      "end": 182
+     }
+    ]
+   },
+   {
+    "prompt": "Which judgement best fits the final valuation?",
+    "options": [
+     "Forestier planned to profit from the loss",
+     "The original had no value at all",
+     "The revelation cancels their sacrifice",
+     "The effort to appear trustworthy rests on an untested assumption"
+    ],
+    "reasons": [
+     "Her surprise offers no evidence of a scheme..",
+     "She gives an upper estimate..",
+     "The lost years cannot be returned..",
+     "They replace what they believe to be diamonds without verifying the original.."
+    ],
+    "evidence": [
+     {
+      "n": 122,
+      "quote": "my necklace was paste!",
+      "start": 28,
+      "end": 50
+     }
+    ],
+    "answer": 3,
+    "level": "Evaluate"
+   }
+  ],
+  "lenses": [
+   {
+    "n": 4,
+    "name": "Allusion",
+    "title": "The Sphinx at dinner",
+    "quote": "sphinxlike smile",
+    "definition": "A reference that draws meaning from a familiar figure or story.",
+    "reading": "The Sphinx suggests a face that is difficult to read. Mathilde imagines wearing that expression in a world of elegant conversation, while her husband openly delights in his soup.",
+    "question": "What sort of social confidence does Mathilde imagine here?",
+    "start": 544,
+    "end": 560
+   },
+   {
+    "n": 46,
+    "name": "Symbolism",
+    "title": "The mirror and the necklace",
+    "quote": "her reflection in the mirror",
+    "definition": "An object accrues meaning through its appearances in a story.",
+    "reading": "The mirror first lets Mathilde see herself as the woman she wants to be. When she looks again after the ball (§59), it reveals the missing necklace. The same object stages both the fantasy of status and its collapse.",
+    "question": "What changes between the two moments at the mirror?",
+    "start": 251,
+    "end": 279
+   },
+   {
+    "n": 52,
+    "name": "Metaphor",
+    "title": "Intoxication and burden",
+    "quote": "intoxicated by pleasure",
+    "definition": "A metaphor describes one experience through the qualities of another.",
+    "reading": "Admiration affects Mathilde like intoxication, absorbing her attention and blurring the rest of the world. Compare §89, where “black misery” is about to fall on Loisel. Pleasure lifts her out of ordinary life while the cost descends on him.",
+    "question": "What does the shift from intoxication to a falling weight make physical?",
+    "start": 39,
+    "end": 62
+   },
+   {
+    "name": "Setting",
+    "title": "Borrowed status",
+    "definition": "The physical and social conditions in which action becomes possible.",
+    "reading": "The covering that should protect her also reveals the class she has hidden. It explains the haste of her exit. The modest dining room, the ministerial ball, and the garret form a sequence of social spaces. The cloak brings the first of those worlds into the second just as Mathilde is leaving.",
+    "question": "What does the cloak disclose that the dress conceals?",
+    "n": 54,
+    "quote": "the modest wraps",
+    "start": 54,
+    "end": 70
+   },
+   {
+    "n": 84,
+    "name": "Foreshadowing",
+    "title": "What the case can prove",
+    "quote": "furnished the case",
+    "definition": "An early detail prepares for a later revelation.",
+    "reading": "The jeweler can account for the case alone. This separates the visible packaging from the necklace’s provenance and prepares the reader to reconsider its supposed value in the final scene.",
+    "question": "What conclusion can the Loisels reasonably draw at this point?",
+    "start": 66,
+    "end": 84
+   },
+   {
+    "name": "Plot",
+    "title": "A second inventory",
+    "definition": "The selection and ordering of events to shape expectation.",
+    "reading": "The catalogue now counts creditors instead of luxuries. Each number introduces another obligation. Trace the causal sequence from aspiration and opportunity through loss and concealment to sacrifice and revelation. The decision to replace the necklace quietly turns an accident into years of debt.",
+    "question": "How would immediate disclosure change the plot?",
+    "n": 89,
+    "quote": "a thousand francs of one, five hundred of another",
+    "start": 22,
+    "end": 71
+   },
+   {
+    "name": "Characterization",
+    "title": "A changed body",
+    "definition": "The way actions, words and descriptions suggest who a person is.",
+    "reading": "The accumulating conjunctions give each acquired quality its own weight. The narrator introduces Mathilde directly as “pretty and charming” (§1), but the decade of labor is made visible through her red hands. Loisel is characterized chiefly through his choices. He gives up the money set aside for a gun (§27–29) and offers to retrace their route on foot (§73).",
+    "question": "Which qualities does the narrator newly value?",
+    "n": 99,
+    "quote": "strong and hard and rough",
+    "start": 82,
+    "end": 107
+   },
+   {
+    "n": 102,
+    "name": "Point of view",
+    "title": "What Mathilde knows",
+    "quote": "Should she speak to her?",
+    "definition": "Narrative perspective shapes which experiences and facts readers have access to.",
+    "reading": "The narrator gives us Mathilde’s questions and impulse to confess. Forestier’s knowledge of the original necklace remains outside that intimate view until she speaks, so the last revelation surprises both Mathilde and the first-time reader.",
+    "question": "How would early access to Forestier’s knowledge change the ending?",
+    "start": 26,
+    "end": 50
+   },
+   {
+    "name": "Theme",
+    "title": "The price of an image",
+    "definition": "A question about experience developed through recurring choices and images.",
+    "reading": "Returning an apparently equivalent object has destroyed the economic equivalence the couple hoped to restore.",
+    "question": "Whose judgement turned imitation into real debt?",
+    "n": 122,
+    "quote": "my necklace was paste!",
+    "start": 28,
+    "end": 50
+   }
+  ]
+ },
+ "fat": {
+  "inquiry": "Why does the waitress keep telling a story that Rita cannot finish for her?",
+  "passages": [
+   {
+    "n": 1,
+    "quote": "I am sitting",
+    "start": 0,
+    "end": 12,
+    "notable": false,
+    "readings": {
+     "Narrative voice": "The present tense places us beside Rita. The meal comes to us through a second social encounter."
+    }
+   },
+   {
+    "n": 1,
+    "quote": "telling her about it",
+    "start": 69,
+    "end": 89,
+    "notable": false,
+    "readings": {
+     "Foreshadowing": "The empty ‘it’ promises a point. Rita will still be waiting for that point at the end."
+    }
+   },
+   {
+    "n": 4,
+    "quote": "fattest person I have ever seen",
+    "start": 20,
+    "end": 51,
+    "notable": false,
+    "readings": {
+     "Focalization": "The superlative measures the limits of the waitress’s experience. She immediately complicates the label with details of dress."
+    }
+   },
+   {
+    "n": 4,
+    "quote": "three times the size",
+    "start": 272,
+    "end": 292,
+    "notable": true,
+    "readings": {
+     "Hyperbole": "The precise-sounding multiplier conveys astonishment rather than an actual measurement."
+    }
+   },
+   {
+    "n": 4,
+    "quote": "long, thick, creamy fingers",
+    "start": 324,
+    "end": 351,
+    "notable": false,
+    "readings": {
+     "Imagery": "The waitress borrows a food texture to describe a person. Rita’s fingers later become an unsettling comparison."
+    }
+   },
+   {
+    "n": 8,
+    "quote": "we’re ready to order",
+    "start": 52,
+    "end": 72,
+    "notable": false,
+    "readings": {
+     "Dialogue": "The plural makes a solitary diner sound like a party. It may signal self-protection or habit. The waitress cannot settle which."
+    }
+   },
+   {
+    "n": 9,
+    "quote": "puffing sound",
+    "start": 77,
+    "end": 90,
+    "notable": false,
+    "readings": {
+     "Onomatopoeia": "The breathy release in ‘puff’ lets us hear the effort that breaks up his courtesy."
+    }
+   },
+   {
+    "n": 19,
+    "quote": "You know the size",
+    "start": 72,
+    "end": 89,
+    "notable": false,
+    "readings": {
+     "Narrative voice": "A question pulls Rita into the work of measuring. The listener helps construct the scale of the meal."
+    }
+   },
+   {
+    "n": 29,
+    "quote": "You’ll have to excuse us",
+    "start": 78,
+    "end": 102,
+    "notable": false,
+    "readings": {
+     "Characterization": "The guest apologizes even as a paying customer. His politeness anticipates the staff’s judgements."
+    }
+   },
+   {
+    "n": 33,
+    "quote": "so shut up",
+    "start": 25,
+    "end": 35,
+    "notable": false,
+    "readings": {
+     "Register": "The blunt imperative breaks the conventions of service speech to defend the guest."
+    }
+   },
+   {
+    "n": 43,
+    "quote": "puffs again",
+    "start": 94,
+    "end": 105,
+    "notable": false,
+    "readings": {
+     "Repetition": "Breathing punctuates even a routine expression of thanks. The sound outlasts any single order."
+    }
+   },
+   {
+    "n": 55,
+    "quote": "fat-stuff",
+    "start": 33,
+    "end": 42,
+    "notable": false,
+    "readings": {
+     "Metonymy": "A bodily feature replaces a name. The dismissive compound also turns a customer into material."
+    }
+   },
+   {
+    "n": 60,
+    "quote": "a feeling comes over me",
+    "start": 34,
+    "end": 57,
+    "notable": false,
+    "readings": {
+     "Foreshadowing": "The feeling has no name yet. The later bedroom scene will give it a bodily form."
+    }
+   },
+   {
+    "n": 65,
+    "quote": "What else?",
+    "start": 0,
+    "end": 10,
+    "notable": false,
+    "readings": {
+     "Dialogue": "Rita wants a further event. The waitress is struggling to describe a change in perception."
+    }
+   },
+   {
+    "n": 71,
+    "quote": "Rudy is a tiny thing",
+    "start": 332,
+    "end": 352,
+    "notable": true,
+    "readings": {
+     "Hyperbole": "The waitress’s imagined size reduces Rudy almost to nothing.",
+     "Reversal": "The woman who measured the diner now measures herself against her partner."
+    }
+   },
+   {
+    "n": 72,
+    "quote": "a funny story",
+    "start": 7,
+    "end": 20,
+    "notable": false,
+    "readings": {
+     "Contrast": "Rita offers the category of comedy. The teller’s depression resists it."
+    }
+   },
+   {
+    "n": 74,
+    "quote": "her dainty fingers",
+    "start": 24,
+    "end": 42,
+    "notable": false,
+    "readings": {
+     "Echo": "The guest’s large fingers return in miniature. The listener too is now a body under inspection."
+    }
+   },
+   {
+    "n": 75,
+    "quote": "Waiting for what?",
+    "start": 0,
+    "end": 17,
+    "notable": false,
+    "readings": {
+     "Rhetorical question": "The teller questions the demand for a conclusion just before making a prediction."
+    }
+   },
+   {
+    "n": 76,
+    "quote": "It is August.",
+    "start": 0,
+    "end": 13,
+    "notable": false,
+    "readings": {
+     "Syntax": "A bare date interrupts the search for meaning. It supplies a present without specifying a future."
+    }
+   },
+   {
+    "n": 77,
+    "quote": "My life is going to change. I feel it.",
+    "start": 0,
+    "end": 38,
+    "notable": true,
+    "readings": {
+     "Structure": "The prediction ends with sensation rather than an event. The word ‘it’ returns from the opening with a new possible referent."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "Who hears the account over coffee?",
+    "options": [
+     "The diner",
+     "Rita",
+     "Rudy",
+     "The entire staff"
+    ],
+    "reasons": [
+     "He is the subject of the account..",
+     "The opening names the friend..",
+     "He appears inside the account..",
+     "The opening places us at a friend’s home.."
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "quote": "I am sitting over coffee and cigarettes at my friend Rita’s and I am telling her about it",
+      "start": 0,
+      "end": 89
+     }
+    ],
+    "answer": 1,
+    "level": "Locate"
+   },
+   {
+    "prompt": "What makes the order sound unusual?",
+    "options": [
+     "Rita orders for him",
+     "One guest speaks in the plural",
+     "He orders in silence",
+     "He asks to leave"
+    ],
+    "reasons": [
+     "Rita hears the later account..",
+     "The waitress calls attention to his manner of speaking..",
+     "We hear direct speech..",
+     "He announces readiness to order.."
+    ],
+    "evidence": [
+     {
+      "n": 8,
+      "quote": "we’re ready to order",
+      "start": 52,
+      "end": 72
+     }
+    ],
+    "answer": 1,
+    "level": "Explain"
+   },
+   {
+    "prompt": "What is suggested by the guest’s apology?",
+    "options": [
+     "He dislikes the waitress",
+     "He cannot remember his order",
+     "He anticipates being judged",
+     "He has no money"
+    ],
+    "reasons": [
+     "His language remains courteous..",
+     "He comments on his habits..",
+     "He accounts for his eating before being asked to justify it..",
+     "He discusses his appetite rather than his bill.."
+    ],
+    "evidence": [
+     {
+      "n": 29,
+      "quote": "You’ll have to excuse us",
+      "start": 78,
+      "end": 102
+     }
+    ],
+    "answer": 2,
+    "level": "Infer"
+   },
+   {
+    "prompt": "How does the waitress respond to mockery?",
+    "options": [
+     "She asks the guest to eat less",
+     "She interrupts it",
+     "She asks Rita to intervene",
+     "She repeats the insult as praise"
+    ],
+    "reasons": [
+     "Her words address the critic..",
+     "A blunt command defends the diner..",
+     "Rita is outside this scene..",
+     "The command rejects the talk.."
+    ],
+    "evidence": [
+     {
+      "n": 33,
+      "quote": "so shut up",
+      "start": 25,
+      "end": 35
+     }
+    ],
+    "answer": 1,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "What has shifted since the description of the fingers?",
+    "options": [
+     "Scale now expresses the teller’s relation to Rudy",
+     "Rudy has literally shrunk",
+     "A medical explanation replaces imagery",
+     "The customer is speaking again"
+    ],
+    "reasons": [
+     "The observer becomes the imagined large figure..",
+     "The passage reports a feeling..",
+     "There is no diagnosis..",
+     "The first person belongs to the waitress.."
+    ],
+    "evidence": [
+     {
+      "n": 71,
+      "quote": "Rudy is a tiny thing",
+      "start": 332,
+      "end": 352
+     }
+    ],
+    "answer": 0,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "What can we responsibly conclude about the prediction?",
+    "options": [
+     "She feels a change she cannot yet specify",
+     "She has left Rudy",
+     "The diner has promised to return",
+     "Rita has explained the change"
+    ],
+    "reasons": [
+     "The final certainty concerns a feeling..",
+     "No departure is narrated..",
+     "The prediction concerns the teller..",
+     "Rita still expects more.."
+    ],
+    "evidence": [
+     {
+      "n": 77,
+      "quote": "My life is going to change. I feel it.",
+      "start": 0,
+      "end": 38
+     }
+    ],
+    "answer": 0,
+    "level": "Evaluate"
+   }
+  ],
+  "lenses": [
+   {
+    "name": "Point of view",
+    "title": "A story told twice",
+    "definition": "The position from which events are perceived and reported.",
+    "reading": "The present tense places us beside Rita. The meal comes to us through a second social encounter.",
+    "question": "Where might Rita interrupt your own reading?",
+    "n": 1,
+    "quote": "I am sitting",
+    "start": 0,
+    "end": 12
+   },
+   {
+    "name": "Characterization",
+    "title": "Speaking up",
+    "definition": "The way actions, words and descriptions suggest who a person is.",
+    "reading": "The blunt imperative breaks the conventions of service speech to defend the guest.",
+    "question": "Does defending someone prevent objectifying them?",
+    "n": 33,
+    "quote": "so shut up",
+    "start": 25,
+    "end": 35
+   },
+   {
+    "name": "Symbolism",
+    "title": "Hands at two tables",
+    "definition": "A material detail gathers meanings beyond its immediate use.",
+    "reading": "The guest’s large fingers return in miniature. The listener too is now a body under inspection.",
+    "question": "What links the guest to the listener?",
+    "n": 74,
+    "quote": "her dainty fingers",
+    "start": 24,
+    "end": 42
+   },
+   {
+    "name": "Theme",
+    "title": "An ending without an outcome",
+    "definition": "A question about experience developed through recurring choices and images.",
+    "reading": "The prediction ends with sensation rather than an event. The word ‘it’ returns from the opening with a new possible referent.",
+    "question": "What can a teller feel before she can explain it?",
+    "n": 77,
+    "quote": "My life is going to change. I feel it.",
+    "start": 0,
+    "end": 38
+   }
+  ]
+ },
+ "after-twenty": {
+  "inquiry": "Who recognizes whom first, and what does each recognition cost?",
+  "passages": [
+   {
+    "n": 1,
+    "quote": "impressively",
+    "start": 46,
+    "end": 58,
+    "notable": false,
+    "readings": {
+     "Characterization": "The narrator first gives us a professional manner. The private identity behind the uniform comes last."
+    }
+   },
+   {
+    "n": 1,
+    "quote": "spectators were few",
+    "start": 114,
+    "end": 133,
+    "notable": false,
+    "readings": {
+     "Understatement": "The quiet correction rules out a performance for applause. Duty seems habitual even in an empty street."
+    }
+   },
+   {
+    "n": 2,
+    "quote": "Trying doors",
+    "start": 0,
+    "end": 12,
+    "notable": false,
+    "readings": {
+     "Foreshadowing": "The officer checks what can be trusted. His apparently routine stop will become a test of a friend."
+    }
+   },
+   {
+    "n": 5,
+    "quote": "five years ago",
+    "start": 7,
+    "end": 21,
+    "notable": false,
+    "readings": {
+     "Setting": "The restaurant has disappeared before the reunion. A precise correction quietly establishes local knowledge."
+    }
+   },
+   {
+    "n": 6,
+    "quote": "struck a match",
+    "start": 23,
+    "end": 37,
+    "notable": true,
+    "readings": {
+     "Foreshadowing": "An instant of light gives Jimmy the evidence that Bob never realizes he has supplied.",
+     "Symbolism": "The brief flame exposes a face but leaves the officer’s identity in darkness."
+    }
+   },
+   {
+    "n": 6,
+    "quote": "a little white scar",
+    "start": 120,
+    "end": 139,
+    "notable": false,
+    "readings": {
+     "Imagery": "A small permanent mark makes the face identifiable across years. It also teaches the reader to inspect faces."
+    }
+   },
+   {
+    "n": 7,
+    "quote": "like two brothers",
+    "start": 188,
+    "end": 205,
+    "notable": false,
+    "readings": {
+     "Simile": "Bob compares chosen loyalty to kinship. That makes the later conflict with public duty personal."
+    }
+   },
+   {
+    "n": 10,
+    "quote": "watch",
+    "start": 38,
+    "end": 43,
+    "notable": false,
+    "readings": {
+     "Symbolism": "The watch can measure punctuality but cannot establish that its owner knows his friend."
+    }
+   },
+   {
+    "n": 18,
+    "quote": "fine, cold drizzle",
+    "start": 16,
+    "end": 34,
+    "notable": false,
+    "readings": {
+     "Setting": "The rain thins the street and makes a raised collar seem natural. Weather helps sustain the mistake."
+    }
+   },
+   {
+    "n": 20,
+    "quote": "Is that you, Bob?",
+    "start": 1,
+    "end": 18,
+    "notable": false,
+    "readings": {
+     "Dialogue": "The newcomer asks rather than identifying himself. Bob supplies the identity he hopes to meet."
+    }
+   },
+   {
+    "n": 21,
+    "quote": "Is that you, Jimmy Wells?",
+    "start": 1,
+    "end": 26,
+    "notable": false,
+    "readings": {
+     "Parallelism": "Mirrored questions suggest equal uncertainty, although only one man really needs an answer."
+    }
+   },
+   {
+    "n": 24,
+    "quote": "I grew a bit",
+    "start": 5,
+    "end": 17,
+    "notable": false,
+    "readings": {
+     "Understatement": "The casual explanation minimizes a physical discrepancy that will shortly matter."
+    }
+   },
+   {
+    "n": 26,
+    "quote": "I have a position",
+    "start": 13,
+    "end": 30,
+    "notable": false,
+    "readings": {
+     "Verbal irony": "The reply fits Bob’s small talk while concealing what the man actually does for a living."
+    }
+   },
+   {
+    "n": 28,
+    "quote": "brilliant with electric lights",
+    "start": 34,
+    "end": 64,
+    "notable": true,
+    "readings": {
+     "Echo": "The matchlight of §6 returns on a larger scale. This time Bob gets to inspect a face."
+    }
+   },
+   {
+    "n": 28,
+    "quote": "simultaneously",
+    "start": 117,
+    "end": 131,
+    "notable": false,
+    "readings": {
+     "Situational Irony": "The men look together but their discoveries are not simultaneous. The arresting officer already knows his companion."
+    }
+   },
+   {
+    "n": 30,
+    "quote": "from a Roman to a pug",
+    "start": 111,
+    "end": 132,
+    "notable": false,
+    "readings": {
+     "Contrast": "The two nose shapes supply a limit to what time can explain. The physical test succeeds only after trust has failed."
+    }
+   },
+   {
+    "n": 31,
+    "quote": "a good man",
+    "start": 22,
+    "end": 32,
+    "notable": false,
+    "readings": {
+     "Wordplay": "The reply changes the subject from what time does to a nose to what it does to character."
+    }
+   },
+   {
+    "n": 33,
+    "quote": "I was at the appointed place on time.",
+    "start": 5,
+    "end": 42,
+    "notable": false,
+    "readings": {
+     "Reversal": "The meeting Bob thought he was still awaiting had already happened."
+    }
+   },
+   {
+    "n": 33,
+    "quote": "Somehow I couldn’t",
+    "start": 141,
+    "end": 159,
+    "notable": true,
+    "readings": {
+     "Characterization": "The hesitation admits a personal limit. Jimmy can arrange the arrest but cannot carry it out himself."
+    }
+   },
+   {
+    "n": 34,
+    "quote": "JIMMY",
+    "start": 0,
+    "end": 5,
+    "notable": false,
+    "readings": {
+     "Structure": "The familiar signature finally joins the private friend and the public officer in a single name."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "What briefly reveals the waiting man’s face?",
+    "options": [
+     "A patrol lantern",
+     "His watch",
+     "A shop lamp",
+     "A match"
+    ],
+    "reasons": [
+     "No lantern is raised..",
+     "The watch tells time..",
+     "The bright store comes later..",
+     "He lights a cigar.."
+    ],
+    "evidence": [
+     {
+      "n": 6,
+      "quote": "struck a match and lit his cigar. The light showed a pale, square-jawed face with keen eyes, and a little white scar",
+      "start": 23,
+      "end": 139
+     }
+    ],
+    "answer": 3,
+    "level": "Locate"
+   },
+   {
+    "prompt": "What does the comparison to brothers explain?",
+    "options": [
+     "Why the old appointment matters",
+     "Why they share a surname",
+     "Why both became policemen",
+     "Why the restaurant closed"
+    ],
+    "reasons": [
+     "Bob describes chosen intimacy..",
+     "The comparison is figurative..",
+     "Their careers diverge..",
+     "Friendship does not explain the closure.."
+    ],
+    "evidence": [
+     {
+      "n": 7,
+      "quote": "like two brothers",
+      "start": 188,
+      "end": 205
+     }
+    ],
+    "answer": 0,
+    "level": "Explain"
+   },
+   {
+    "prompt": "Why might Bob accept the explanation about height?",
+    "options": [
+     "He has met this man recently",
+     "He sees a badge",
+     "He expects twenty years to alter appearances",
+     "He has checked police records"
+    ],
+    "reasons": [
+     "He believes two decades have passed..",
+     "The man is in plain clothes..",
+     "He accepts growth more readily than a different nose..",
+     "The officers have the information.."
+    ],
+    "evidence": [
+     {
+      "n": 24,
+      "quote": "I grew a bit",
+      "start": 5,
+      "end": 17
+     }
+    ],
+    "answer": 2,
+    "level": "Infer"
+   },
+   {
+    "prompt": "How does the store lighting answer the earlier match?",
+    "options": [
+     "It hides both identities",
+     "It reverses who can inspect a face",
+     "It shows Jimmy returning",
+     "It confirms Bob’s first guess"
+    ],
+    "reasons": [
+     "The glare reveals details..",
+     "Bob finally gets his own close look..",
+     "The companion is another officer..",
+     "He rejects the identification.."
+    ],
+    "evidence": [
+     {
+      "n": 28,
+      "quote": "brilliant with electric lights. When they came into this glare each of them turned simultaneously",
+      "start": 34,
+      "end": 131
+     }
+    ],
+    "answer": 1,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "Which distinction lets Bob expose the mistake?",
+    "options": [
+     "A watch can never be replaced",
+     "A collar proves an occupation",
+     "Only a scar can identify Jimmy",
+     "Age may change height but not that nose shape"
+    ],
+    "reasons": [
+     "He makes no such argument..",
+     "The disguise works for a time..",
+     "The earlier scar belongs to Bob..",
+     "His objection identifies a feature he considers stable.."
+    ],
+    "evidence": [
+     {
+      "n": 30,
+      "quote": "from a Roman to a pug",
+      "start": 111,
+      "end": 132
+     }
+    ],
+    "answer": 3,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "Which reading does Jimmy’s note best support?",
+    "options": [
+     "He protects Bob from arrest",
+     "He forgets the appointment",
+     "He keeps the appointment and delegates the arrest",
+     "He enjoys making the arrest himself"
+    ],
+    "reasons": [
+     "Another officer arrests him..",
+     "He states that he was on time..",
+     "The note records punctuality and an emotional limit..",
+     "His admission contradicts both claims.."
+    ],
+    "evidence": [
+     {
+      "n": 33,
+      "quote": "I was at the appointed place on time. When you struck the match to light your cigar I saw it was the face of the man wanted in Chicago. Somehow I couldn’t",
+      "start": 5,
+      "end": 159
+     }
+    ],
+    "answer": 2,
+    "level": "Evaluate"
+   }
+  ],
+  "lenses": [
+   {
+    "name": "Setting",
+    "title": "Shelter and concealment",
+    "definition": "The physical and social conditions in which action becomes possible.",
+    "reading": "The rain thins the street and makes a raised collar seem natural. Weather helps sustain the mistake.",
+    "question": "What changes when they leave the doorway?",
+    "n": 18,
+    "quote": "fine, cold drizzle",
+    "start": 16,
+    "end": 34
+   },
+   {
+    "name": "Plot",
+    "title": "Two moments of light",
+    "definition": "The selection and ordering of events to shape expectation.",
+    "reading": "An instant of light gives Jimmy the evidence that Bob never realizes he has supplied.",
+    "question": "How much could a first reader infer from the flame?",
+    "n": 6,
+    "quote": "struck a match",
+    "start": 23,
+    "end": 37
+   },
+   {
+    "name": "Characterization",
+    "title": "A test of identity",
+    "definition": "The way actions, words and descriptions suggest who a person is.",
+    "reading": "The two nose shapes supply a limit to what time can explain. The physical test succeeds only after trust has failed.",
+    "question": "What does Bob trust more than conversation?",
+    "n": 30,
+    "quote": "from a Roman to a pug",
+    "start": 111,
+    "end": 132
+   },
+   {
+    "name": "Theme",
+    "title": "Two kinds of loyalty",
+    "definition": "A question about experience developed through recurring choices and images.",
+    "reading": "The meeting Bob thought he was still awaiting had already happened.",
+    "question": "What does delegating the arrest achieve morally?",
+    "n": 33,
+    "quote": "I was at the appointed place on time.",
+    "start": 5,
+    "end": 42
+   }
+  ]
+ },
+ "last-leaf": {
+  "inquiry": "How does a painted object change what counts as evidence of life?",
+  "passages": [
+   {
+    "n": 1,
+    "quote": "had their studio",
+    "start": 59,
+    "end": 75,
+    "notable": false,
+    "readings": {
+     "Setting": "Shared work and living space allow art to enter a sickroom. The wall outside will become another working surface."
+    }
+   },
+   {
+    "n": 2,
+    "quote": "a cold, unseen stranger",
+    "start": 29,
+    "end": 52,
+    "notable": true,
+    "readings": {
+     "Personification": "An illness enters the neighbourhood as an unwelcome visitor.",
+     "Metaphor": "Disease becomes a stranger whose movements connect individual rooms."
+    }
+   },
+   {
+    "n": 2,
+    "quote": "his icy finger",
+    "start": 150,
+    "end": 164,
+    "notable": false,
+    "readings": {
+     "Imagery": "A touch makes infection bodily and gives November’s cold an apparent intention."
+    }
+   },
+   {
+    "n": 4,
+    "quote": "one chance in ten",
+    "start": 9,
+    "end": 26,
+    "notable": false,
+    "readings": {
+     "Foreshadowing": "The doctor expresses risk as a number. Johnsy will turn falling leaves into a second, private calculation."
+    }
+   },
+   {
+    "n": 5,
+    "quote": "Bay of Naples",
+    "start": 31,
+    "end": 44,
+    "notable": false,
+    "readings": {
+     "Motif": "The unpainted landscape gives Johnsy a project beyond her bed. Listen for its return after the storm."
+    }
+   },
+   {
+    "n": 10,
+    "quote": "Twelve",
+    "start": 1,
+    "end": 7,
+    "notable": false,
+    "readings": {
+     "Syntax": "A number stands alone before we know what is being counted. We share Sue’s need to interpret the scene."
+    }
+   },
+   {
+    "n": 11,
+    "quote": "What was there to count?",
+    "start": 30,
+    "end": 54,
+    "notable": false,
+    "readings": {
+     "Focalization": "We inspect the yard through Sue’s uncertainty. The answer will come from Johnsy."
+    }
+   },
+   {
+    "n": 11,
+    "quote": "cold breath of autumn",
+    "start": 219,
+    "end": 240,
+    "notable": false,
+    "readings": {
+     "Personification": "The season breathes on the vine as if continuing the work of the icy visitor."
+    }
+   },
+   {
+    "n": 14,
+    "quote": "ivy vine",
+    "start": 16,
+    "end": 24,
+    "notable": false,
+    "readings": {
+     "Symbolism": "Johnsy treats a plant as a clock for her own remaining life. The connection is hers rather than a medical fact."
+    }
+   },
+   {
+    "n": 16,
+    "quote": "down, down, just like one of those poor, tired leaves",
+    "start": 332,
+    "end": 385,
+    "notable": true,
+    "readings": {
+     "Simile": "The imagined descent gives up human agency for the movement of a leaf.",
+     "Repetition": "Repeating ‘down’ slows the imagined surrender."
+    }
+   },
+   {
+    "n": 18,
+    "quote": "guard dog",
+    "start": 589,
+    "end": 598,
+    "notable": false,
+    "readings": {
+     "Metaphor": "Behrman casts himself as a protector. His later work fulfils a role his gruff manner tends to obscure."
+    }
+   },
+   {
+    "n": 19,
+    "quote": "light and fragile as a leaf",
+    "start": 289,
+    "end": 316,
+    "notable": false,
+    "readings": {
+     "Simile": "The leaf comparison enters another perspective. The same fragility can call forth care instead of resignation."
+    }
+   },
+   {
+    "n": 21,
+    "quote": "an upturned kettle for a rock",
+    "start": 357,
+    "end": 386,
+    "notable": false,
+    "readings": {
+     "Foreshadowing": "One object already stands in for another in the studio. The next substitution will be harder to detect."
+    }
+   },
+   {
+    "n": 24,
+    "quote": "Wearily Sue obeyed.",
+    "start": 0,
+    "end": 19,
+    "notable": false,
+    "readings": {
+     "Syntax": "Three words hold the shade at a threshold. We wait with Sue before seeing the wall."
+    }
+   },
+   {
+    "n": 29,
+    "quote": "The ivy leaf was still there.",
+    "start": 0,
+    "end": 29,
+    "notable": true,
+    "readings": {
+     "Repetition": "The short declaration fixes the leaf in place after a night of movement."
+    }
+   },
+   {
+    "n": 31,
+    "quote": "hand-mirror",
+    "start": 243,
+    "end": 254,
+    "notable": false,
+    "readings": {
+     "Symbolism": "Looking at herself again redirects attention from the wall to a body she can care for."
+    }
+   },
+   {
+    "n": 33,
+    "quote": "some day I hope to paint",
+    "start": 8,
+    "end": 32,
+    "notable": false,
+    "readings": {
+     "Echo": "The early ambition returns in Johnsy’s own future tense. Planning replaces counting down."
+    }
+   },
+   {
+    "n": 39,
+    "quote": "never fluttered or moved",
+    "start": 616,
+    "end": 640,
+    "notable": false,
+    "readings": {
+     "Foreshadowing": "The missing motion becomes evidence in retrospect. A painted surface can resist weather differently from a leaf."
+    }
+   },
+   {
+    "n": 39,
+    "quote": "Behrman’s masterpiece",
+    "start": 679,
+    "end": 700,
+    "notable": true,
+    "readings": {
+     "Situational Irony": "The long-awaited work succeeds by going unrecognized as art. The painter dies while the illusion helps Johnsy live."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "What is Johnsy counting?",
+    "options": [
+     "Remaining ivy leaves",
+     "Passing days",
+     "Coins for medicine",
+     "Windows across the yard"
+    ],
+    "reasons": [
+     "Her later answer identifies the vine..",
+     "Time matters but the objects are visible..",
+     "Sue mentions expenses elsewhere..",
+     "She watches the wall.."
+    ],
+    "evidence": [
+     {
+      "n": 10,
+      "quote": "Twelve",
+      "start": 1,
+      "end": 7
+     }
+    ],
+    "answer": 0,
+    "level": "Locate"
+   },
+   {
+    "prompt": "Why is the count frightening to Sue?",
+    "options": [
+     "The landlord ordered removal",
+     "The doctor set a deadline",
+     "The vine blocks daylight",
+     "Johnsy links the final fall to her death"
+    ],
+    "reasons": [
+     "No such order is reported..",
+     "His estimate is a probability..",
+     "The concern is its disappearing leaves..",
+     "The rule gives the plant power over hope.."
+    ],
+    "evidence": [
+     {
+      "n": 14,
+      "quote": "ivy vine",
+      "start": 16,
+      "end": 24
+     }
+    ],
+    "answer": 3,
+    "level": "Explain"
+   },
+   {
+    "prompt": "How does the guard dog image prepare us for Behrman’s action?",
+    "options": [
+     "It explains his medical training",
+     "It connects gruffness with protection",
+     "It shows he owns a pet",
+     "It proves he wants payment"
+    ],
+    "reasons": [
+     "He is an artist..",
+     "The image permits both traits at once..",
+     "He applies the image to himself..",
+     "The final effort is private.."
+    ],
+    "evidence": [
+     {
+      "n": 18,
+      "quote": "guard dog",
+      "start": 589,
+      "end": 598
+     }
+    ],
+    "answer": 1,
+    "level": "Infer"
+   },
+   {
+    "prompt": "Why isolate the surviving leaf in one sentence?",
+    "options": [
+     "It names the painter immediately",
+     "It announces a medical cure",
+     "The pause makes persistence an event",
+     "It records a new leaf growing"
+    ],
+    "reasons": [
+     "The explanation is delayed..",
+     "Recovery has yet to be assessed..",
+     "Stillness becomes surprising after the storm..",
+     "Continuity is the point.."
+    ],
+    "evidence": [
+     {
+      "n": 29,
+      "quote": "The ivy leaf was still there.",
+      "start": 0,
+      "end": 29
+     }
+    ],
+    "answer": 2,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "How does the Bay of Naples change meaning when mentioned again?",
+    "options": [
+     "It replaces art with travel",
+     "It becomes Behrman’s last painting",
+     "It identifies the setting",
+     "A reported ambition becomes a future Johnsy claims"
+    ],
+    "reasons": [
+     "Painting remains the stated aim..",
+     "He paints the leaf..",
+     "The artists remain in the city..",
+     "She now says she hopes to paint.."
+    ],
+    "evidence": [
+     {
+      "n": 33,
+      "quote": "some day I hope to paint",
+      "start": 8,
+      "end": 32
+     }
+    ],
+    "answer": 3,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "What is most unusual about the masterpiece’s success?",
+    "options": [
+     "It saves the painter",
+     "Its first viewer needs to mistake it for nature",
+     "It proves the storm was mild",
+     "It wins a public competition"
+    ],
+    "reasons": [
+     "The painter dies..",
+     "Its convincing stillness supports the illusion..",
+     "The exposure was dangerous..",
+     "Sue reveals it privately.."
+    ],
+    "evidence": [
+     {
+      "n": 39,
+      "quote": "never fluttered or moved when the wind blew? Ah, darling, it’s Behrman’s masterpiece",
+      "start": 616,
+      "end": 700
+     }
+    ],
+    "answer": 1,
+    "level": "Evaluate"
+   }
+  ],
+  "lenses": [
+   {
+    "name": "Setting",
+    "title": "A shared studio",
+    "definition": "The physical and social conditions in which action becomes possible.",
+    "reading": "Shared work and living space allow art to enter a sickroom. The wall outside will become another working surface.",
+    "question": "How does the neighbourhood make care possible?",
+    "n": 1,
+    "quote": "had their studio",
+    "start": 59,
+    "end": 75
+   },
+   {
+    "name": "Symbolism",
+    "title": "A private clock",
+    "definition": "A material detail gathers meanings beyond its immediate use.",
+    "reading": "Johnsy treats a plant as a clock for her own remaining life. The connection is hers rather than a medical fact.",
+    "question": "Who changes the meaning of the leaf?",
+    "n": 14,
+    "quote": "ivy vine",
+    "start": 16,
+    "end": 24
+   },
+   {
+    "name": "Characterization",
+    "title": "An unlikely guardian",
+    "definition": "The way actions, words and descriptions suggest who a person is.",
+    "reading": "Behrman casts himself as a protector. His later work fulfils a role his gruff manner tends to obscure.",
+    "question": "Why give the protector a rough voice?",
+    "n": 18,
+    "quote": "guard dog",
+    "start": 589,
+    "end": 598
+   },
+   {
+    "name": "Theme",
+    "title": "Invisible work",
+    "definition": "A question about experience developed through recurring choices and images.",
+    "reading": "The missing motion becomes evidence in retrospect. A painted surface can resist weather differently from a leaf.",
+    "question": "Would the painting work if it were signed?",
+    "n": 39,
+    "quote": "never fluttered or moved",
+    "start": 616,
+    "end": 640
+   }
+  ]
+ },
+ "flowers": {
+  "inquiry": "How does gathering flowers become an act of remembrance?",
+  "passages": [
+   {
+    "n": 1,
+    "quote": "skipped lightly",
+    "start": 25,
+    "end": 40,
+    "notable": false,
+    "readings": {
+     "Focalization": "The landscape first arrives at the pace of a child’s feet. Her later steps change what she can see."
+    }
+   },
+   {
+    "n": 1,
+    "quote": "corn and cotton",
+    "start": 205,
+    "end": 220,
+    "notable": false,
+    "readings": {
+     "Alliteration": "Paired hard consonants give the crop list a beat that the stick soon takes up."
+    }
+   },
+   {
+    "n": 1,
+    "quote": "a golden surprise",
+    "start": 256,
+    "end": 273,
+    "notable": true,
+    "readings": {
+     "Metaphor": "Harvest light and the value of a gift meet in the colour of a day."
+    }
+   },
+   {
+    "n": 2,
+    "quote": "nothing existed for her",
+    "start": 208,
+    "end": 231,
+    "notable": false,
+    "readings": {
+     "Hyperbole": "The absolute claim measures the narrowness of her attention, not the limits of the world."
+    }
+   },
+   {
+    "n": 2,
+    "quote": "tat-de-ta-ta-ta",
+    "start": 297,
+    "end": 312,
+    "notable": false,
+    "readings": {
+     "Onomatopoeia": "The syllables perform the sound of stick against fence. The later silence has a rhythm to interrupt."
+    }
+   },
+   {
+    "n": 3,
+    "quote": "sharecropper cabin",
+    "start": 53,
+    "end": 71,
+    "notable": false,
+    "readings": {
+     "Setting": "The family’s labour and housing enter the scene in a single modifier that Myop is already turning away from."
+    }
+   },
+   {
+    "n": 3,
+    "quote": "silently rose and slid",
+    "start": 369,
+    "end": 391,
+    "notable": false,
+    "readings": {
+     "Alliteration": "The repeated s sounds follow the water’s quiet motion past a disturbed surface."
+    }
+   },
+   {
+    "n": 4,
+    "quote": "her own path",
+    "start": 154,
+    "end": 166,
+    "notable": false,
+    "readings": {
+     "Characterization": "Independence appears as a change of route. Her mother’s familiar pattern offers no guide to this discovery."
+    }
+   },
+   {
+    "n": 4,
+    "quote": "snakes",
+    "start": 231,
+    "end": 237,
+    "notable": false,
+    "readings": {
+     "Foreshadowing": "The child expects danger at ground level but looks for a living threat. The discovery redirects that expectation."
+    }
+   },
+   {
+    "n": 4,
+    "quote": "velvety ridges",
+    "start": 348,
+    "end": 362,
+    "notable": false,
+    "readings": {
+     "Imagery": "The flowers invite touch as well as sight. A different ridge will catch her heel."
+    }
+   },
+   {
+    "n": 5,
+    "quote": "usual haunts",
+    "start": 193,
+    "end": 205,
+    "notable": false,
+    "readings": {
+     "Contrast": "The distance is familiar. What changes is the feeling of the place."
+    }
+   },
+   {
+    "n": 5,
+    "quote": "silence close",
+    "start": 293,
+    "end": 306,
+    "notable": false,
+    "readings": {
+     "Imagery": "Silence feels spatially oppressive. The earlier tapping has vanished."
+    }
+   },
+   {
+    "n": 6,
+    "quote": "back to the house, back to the peacefulness",
+    "start": 21,
+    "end": 64,
+    "notable": false,
+    "readings": {
+     "Parallelism": "The repeated direction joins a physical destination to a state of mind. Only the first can be recovered."
+    }
+   },
+   {
+    "n": 6,
+    "quote": "she stepped smack into his eyes",
+    "start": 93,
+    "end": 124,
+    "notable": true,
+    "readings": {
+     "Structure": "The possessive ‘his’ arrives before any introduction. Readers encounter a person as abruptly as Myop does."
+    }
+   },
+   {
+    "n": 6,
+    "quote": "naked grin",
+    "start": 278,
+    "end": 288,
+    "notable": false,
+    "readings": {
+     "Metaphor": "Exposed teeth look like a social expression, though there is no one alive to smile."
+    }
+   },
+   {
+    "n": 7,
+    "quote": "cracked or broken",
+    "start": 206,
+    "end": 223,
+    "notable": false,
+    "readings": {
+     "Imagery": "The damaged teeth interrupt the inventory of size and strength. The body bears evidence the child cannot yet explain."
+    }
+   },
+   {
+    "n": 8,
+    "quote": "wild pink rose",
+    "start": 92,
+    "end": 106,
+    "notable": false,
+    "readings": {
+     "Symbolism": "The beautiful object brings her eyes to the rope. Looking for flowers becomes a way of reading the past."
+    }
+   },
+   {
+    "n": 8,
+    "quote": "blending benignly",
+    "start": 277,
+    "end": 294,
+    "notable": false,
+    "readings": {
+     "Alliteration": "The soft repeated b makes a violent object sound harmless as it disappears into the ground.",
+     "Verbal irony": "The apparent harmlessness of decay conflicts with what a noose signifies."
+    }
+   },
+   {
+    "n": 8,
+    "quote": "spinning restlessly",
+    "start": 438,
+    "end": 457,
+    "notable": false,
+    "readings": {
+     "Personification": "Movement gives the surviving rope an unease that the narrator never directly attributes to Myop."
+    }
+   },
+   {
+    "n": 8,
+    "quote": "Myop laid down her flowers.",
+    "start": 473,
+    "end": 500,
+    "notable": true,
+    "readings": {
+     "Reversal": "The collecting hand now relinquishes its finds. The gesture can be read as a memorial without requiring a speech."
+    }
+   },
+   {
+    "n": 9,
+    "quote": "And the summer was over.",
+    "start": 0,
+    "end": 24,
+    "notable": true,
+    "readings": {
+     "Metaphor": "The end of a season compresses the loss of an earlier way of seeing.",
+     "Understatement": "A plain calendar statement bears the shock the narrator leaves unspoken."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "What accompanies Myop’s song?",
+    "options": [
+     "Her mother’s voice",
+     "An instrument in the cabin",
+     "A church bell",
+     "A stick striking the fence"
+    ],
+    "reasons": [
+     "She is exploring alone..",
+     "She is outdoors..",
+     "The sound comes from the farm..",
+     "Her hand supplies the beat.."
+    ],
+    "evidence": [
+     {
+      "n": 2,
+      "quote": "nothing existed for her but her song, the stick clutched in her dark brown hand, and the tat-de-ta-ta-ta",
+      "start": 208,
+      "end": 312
+     }
+    ],
+    "answer": 3,
+    "level": "Locate"
+   },
+   {
+    "prompt": "How is today different from earlier trips?",
+    "options": [
+     "She has never entered the woods",
+     "She has come to collect nuts with her mother",
+     "She makes her own path",
+     "She has stopped looking for plants"
+    ],
+    "reasons": [
+     "The paragraph says she has explored them often..",
+     "That is the earlier pattern..",
+     "Earlier gathering trips included her mother..",
+     "Flowers fill her arms.."
+    ],
+    "evidence": [
+     {
+      "n": 4,
+      "quote": "her own path, bouncing this way and that way, vaguely keeping an eye out for snakes. She found, in addition to various common but pretty ferns and leaves, an armful of strange blue flowers with velvety ridges",
+      "start": 154,
+      "end": 362
+     }
+    ],
+    "answer": 2,
+    "level": "Explain"
+   },
+   {
+    "prompt": "Why does distance alone fail to explain her unease?",
+    "options": [
+     "Her mother has called her back",
+     "She has gone as far before",
+     "She can see the cabin",
+     "She is already home"
+    ],
+    "reasons": [
+     "She decides to return herself..",
+     "The unfamiliar quality of this place matters..",
+     "No sightline is established..",
+     "The return has only begun.."
+    ],
+    "evidence": [
+     {
+      "n": 5,
+      "quote": "usual haunts. It seemed gloomy in the little cove in which she found herself. The air was damp, the silence close",
+      "start": 193,
+      "end": 306
+     }
+    ],
+    "answer": 1,
+    "level": "Infer"
+   },
+   {
+    "prompt": "What does ‘his’ do before a man is introduced?",
+    "options": [
+     "It changes the speaker to the man",
+     "It shows she expected a body",
+     "It makes recognition lag behind contact",
+     "It identifies a family member"
+    ],
+    "reasons": [
+     "The narration remains in third person..",
+     "Her surprise contradicts this..",
+     "The reader encounters the person abruptly with Myop..",
+     "No relationship is given.."
+    ],
+    "evidence": [
+     {
+      "n": 6,
+      "quote": "back to the house, back to the peacefulness",
+      "start": 21,
+      "end": 64
+     }
+    ],
+    "answer": 2,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "Why put a rose beside the rope?",
+    "options": [
+     "The rose identifies the victim",
+     "The search for beauty reveals evidence of violence",
+     "The rope was used to tie her bouquet",
+     "The rose dates the death"
+    ],
+    "reasons": [
+     "He remains unnamed..",
+     "Picking the rose directs attention to its root..",
+     "It is already decaying..",
+     "It supplies no date.."
+    ],
+    "evidence": [
+     {
+      "n": 8,
+      "quote": "wild pink rose",
+      "start": 92,
+      "end": 106
+     }
+    ],
+    "answer": 1,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "Which reading best explains the abrupt ending?",
+    "options": [
+     "The last line reports a sudden snowfall",
+     "A season names a change in awareness",
+     "The child now knows the entire history",
+     "The walk has lasted several months"
+    ],
+    "reasons": [
+     "No snow is described..",
+     "The line follows the surrender of the flowers..",
+     "The text leaves the victim unnamed..",
+     "The narrative follows one outing.."
+    ],
+    "evidence": [
+     {
+      "n": 9,
+      "quote": "And the summer was over.",
+      "start": 0,
+      "end": 24
+     }
+    ],
+    "answer": 1,
+    "level": "Evaluate"
+   }
+  ],
+  "lenses": [
+   {
+    "name": "Setting",
+    "title": "Land and labour",
+    "definition": "The physical and social conditions in which action becomes possible.",
+    "reading": "The family’s labour and housing enter the scene in a single modifier that Myop is already turning away from.",
+    "question": "What might an adult see in the cabin that Myop passes by?",
+    "n": 3,
+    "quote": "sharecropper cabin",
+    "start": 53,
+    "end": 71
+   },
+   {
+    "name": "Characterization",
+    "title": "A path of her own",
+    "definition": "The way actions, words and descriptions suggest who a person is.",
+    "reading": "Independence appears as a change of route. Her mother’s familiar pattern offers no guide to this discovery.",
+    "question": "How much of the discovery is a result of curiosity?",
+    "n": 4,
+    "quote": "her own path",
+    "start": 154,
+    "end": 166
+   },
+   {
+    "name": "Symbolism",
+    "title": "The rose and the rope",
+    "definition": "A material detail gathers meanings beyond its immediate use.",
+    "reading": "The beautiful object brings her eyes to the rope. Looking for flowers becomes a way of reading the past.",
+    "question": "Why does the rose matter even after the rope is visible?",
+    "n": 8,
+    "quote": "wild pink rose",
+    "start": 92,
+    "end": 106
+   },
+   {
+    "name": "Theme",
+    "title": "The end of a season",
+    "definition": "A question about experience developed through recurring choices and images.",
+    "reading": "The end of a season compresses the loss of an earlier way of seeing.",
+    "question": "What remains unknown after the final line?",
+    "n": 9,
+    "quote": "And the summer was over.",
+    "start": 0,
+    "end": 24
+   }
+  ]
+ },
+ "egg": {
+  "inquiry": "What does a son inherit when his father’s business fails?",
+  "passages": [
+   {
+    "n": 1,
+    "quote": "I am sure",
+    "start": 15,
+    "end": 24,
+    "notable": false,
+    "readings": {
+     "Narrative voice": "The adult son opens with certainty about an intention he cannot have witnessed. Later admissions of invention qualify this confidence."
+    }
+   },
+   {
+    "n": 2,
+    "quote": "The American passion for getting up in the world took possession of them.",
+    "start": 241,
+    "end": 314,
+    "notable": true,
+    "readings": {
+     "Personification": "Ambition takes control like an invading will. The parents become its objects.",
+     "Metaphor": "The promise of upward movement will be tested by an egg that will not stand."
+    }
+   },
+   {
+    "n": 3,
+    "quote": "For herself she wanted nothing. For father and myself",
+    "start": 543,
+    "end": 596,
+    "notable": false,
+    "readings": {
+     "Parallelism": "Balanced openings distribute sacrifice and aspiration unevenly. Giving up personal wants can still impose ambition on others."
+    }
+   },
+   {
+    "n": 3,
+    "quote": "incurably ambitious",
+    "start": 605,
+    "end": 624,
+    "notable": false,
+    "readings": {
+     "Metaphor": "Desire becomes a chronic illness. The earlier hope of improvement now sounds dangerous."
+    }
+   },
+   {
+    "n": 4,
+    "quote": "the happy joyous days of childhood",
+    "start": 457,
+    "end": 491,
+    "notable": false,
+    "readings": {
+     "Verbal irony": "The adult voice invokes a conventional childhood idyll precisely to expose its absence on the farm."
+    }
+   },
+   {
+    "n": 5,
+    "quote": "tiny fluffy thing",
+    "start": 161,
+    "end": 178,
+    "notable": false,
+    "readings": {
+     "Imagery": "The Easter-card texture makes a sentimental beginning. The immediate loss of feathers spoils that image."
+    }
+   },
+   {
+    "n": 5,
+    "quote": "so much like people",
+    "start": 955,
+    "end": 974,
+    "notable": false,
+    "readings": {
+     "Simile": "The chicken’s precarious career becomes a way of judging human striving. The comparison brings the family into the joke."
+    }
+   },
+   {
+    "n": 6,
+    "quote": "I, however, digress.",
+    "start": 0,
+    "end": 20,
+    "notable": false,
+    "readings": {
+     "Narrative voice": "The correction advertises a detour, yet the account of chickens has already supplied the pattern of the human tale."
+    }
+   },
+   {
+    "n": 8,
+    "quote": "like a broad road",
+    "start": 904,
+    "end": 921,
+    "notable": true,
+    "readings": {
+     "Simile": "The child converts a strip of scalp into a landscape. His imagination can travel farther than the family wagon."
+    }
+   },
+   {
+    "n": 8,
+    "quote": "like forests",
+    "start": 1109,
+    "end": 1121,
+    "notable": false,
+    "readings": {
+     "Simile": "The hairs extend the road into a miniature world. Monumental scale and domestic intimacy coexist."
+    }
+   },
+   {
+    "n": 11,
+    "quote": "valuable",
+    "start": 705,
+    "end": 713,
+    "notable": false,
+    "readings": {
+     "Focalization": "The father imagines a paying audience for preserved failures. The narrator keeps the valuation attached to its speaker."
+    }
+   },
+   {
+    "n": 14,
+    "quote": "remain open at night",
+    "start": 42,
+    "end": 62,
+    "notable": false,
+    "readings": {
+     "Setting": "Train schedules reorganize family rhythms and isolate the father with an audience he cannot choose."
+    }
+   },
+   {
+    "n": 16,
+    "quote": "My own imagination has filled in the blanks.",
+    "start": 1171,
+    "end": 1215,
+    "notable": true,
+    "readings": {
+     "Narrative voice": "The son admits that the scene is partly reconstructed. Vivid detail does not guarantee eyewitness authority."
+    }
+   },
+   {
+    "n": 17,
+    "quote": "like a boy",
+    "start": 1560,
+    "end": 1570,
+    "notable": false,
+    "readings": {
+     "Simile": "The father’s tears briefly reverse the expected relation of child and protector."
+    }
+   },
+   {
+    "n": 18,
+    "quote": "as though I had been a witness",
+    "start": 87,
+    "end": 117,
+    "notable": false,
+    "readings": {
+     "Focalization": "Closeness is asserted through an explicitly hypothetical comparison. Compare the admission in §16."
+    }
+   },
+   {
+    "n": 21,
+    "quote": "what to do with his hands",
+    "start": 31,
+    "end": 56,
+    "notable": false,
+    "readings": {
+     "Characterization": "An entertainer who cannot manage his hands is about to attempt a feat of dexterity."
+    }
+   },
+   {
+    "n": 21,
+    "quote": "That Christopher Columbus",
+    "start": 407,
+    "end": 432,
+    "notable": false,
+    "readings": {
+     "Allusion": "A famous feat of ingenuity lends borrowed grandeur to a nervous restaurant performance."
+    }
+   },
+   {
+    "n": 23,
+    "quote": "again and again",
+    "start": 76,
+    "end": 91,
+    "notable": false,
+    "readings": {
+     "Repetition": "The trick is supposed to astonish at once. Repetition instead extends the customer’s exposure to failure."
+    }
+   },
+   {
+    "n": 24,
+    "quote": "Afire with the showman’s passion",
+    "start": 0,
+    "end": 32,
+    "notable": false,
+    "readings": {
+     "Metaphor": "Enthusiasm burns more intensely as control slips away."
+    }
+   },
+   {
+    "n": 25,
+    "quote": "turned and laughed",
+    "start": 1450,
+    "end": 1468,
+    "notable": false,
+    "readings": {
+     "Situational Irony": "The father finally produces laughter when the performance goes wrong. The audience laughs at him instead of sharing the trick."
+    }
+   },
+   {
+    "n": 26,
+    "quote": "A roar of anger rose",
+    "start": 0,
+    "end": 20,
+    "notable": false,
+    "readings": {
+     "Alliteration": "The repeated r makes the eruption audible before it becomes action."
+    }
+   },
+   {
+    "n": 27,
+    "quote": "complete and final triumph of the egg",
+    "start": 1037,
+    "end": 1074,
+    "notable": true,
+    "readings": {
+     "Personification": "The object is awarded the victory that both generations sought.",
+     "Hyperbole": "Grand language gives an ordinary egg an epic conquest. The qualifying family phrase immediately limits the claim."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "What is the family’s first venture?",
+    "options": [
+     "A railway business",
+     "A restaurant",
+     "A chicken farm",
+     "A travelling show"
+    ],
+    "reasons": [
+     "Rail workers become customers..",
+     "That comes after the farm..",
+     "The narrator connects the business with childhood..",
+     "The father later imagines entertainment.."
+    ],
+    "evidence": [
+     {
+      "n": 4,
+      "quote": "the happy joyous days of childhood",
+      "start": 457,
+      "end": 491
+     }
+    ],
+    "answer": 2,
+    "level": "Locate"
+   },
+   {
+    "prompt": "Why are the specimens kept?",
+    "options": [
+     "They can hatch later",
+     "They are orders from customers",
+     "The father imagines people will value oddities",
+     "The son wants pets"
+    ],
+    "reasons": [
+     "They are preserved remains..",
+     "He has no committed buyers..",
+     "He turns failed development into a commercial possibility..",
+     "The plan belongs to the father.."
+    ],
+    "evidence": [
+     {
+      "n": 11,
+      "quote": "valuable",
+      "start": 705,
+      "end": 713
+     }
+    ],
+    "answer": 2,
+    "level": "Explain"
+   },
+   {
+    "prompt": "What limit does the narrator admit?",
+    "options": [
+     "He has forgotten the business entirely",
+     "He refuses to describe the evening",
+     "He never knew his father",
+     "He invents details to bridge gaps"
+    ],
+    "reasons": [
+     "The account gives precise routines..",
+     "He reconstructs it at length..",
+     "He recalls family scenes..",
+     "He explicitly acknowledges imagination.."
+    ],
+    "evidence": [
+     {
+      "n": 16,
+      "quote": "My own imagination has filled in the blanks.",
+      "start": 1171,
+      "end": 1215
+     }
+    ],
+    "answer": 3,
+    "level": "Infer"
+   },
+   {
+    "prompt": "What does the comparison to a boy do?",
+    "options": [
+     "It interrupts the expected authority of a parent",
+     "It dates the scene to the father’s childhood",
+     "It makes the son laugh",
+     "It introduces another customer"
+    ],
+    "reasons": [
+     "The child witnesses his father’s vulnerability..",
+     "The son is present..",
+     "He shares the distress..",
+     "The boy is a comparison.."
+    ],
+    "evidence": [
+     {
+      "n": 17,
+      "quote": "like a boy",
+      "start": 1560,
+      "end": 1570
+     }
+    ],
+    "answer": 0,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "Why repeat the attempt to stand the egg?",
+    "options": [
+     "It proves the trick always works",
+     "It trains a new employee",
+     "Each failure prolongs the pressure to entertain",
+     "Each attempt earns a fee"
+    ],
+    "reasons": [
+     "The egg keeps falling..",
+     "Joe is a customer..",
+     "The spectator must watch the effort itself..",
+     "No price is collected.."
+    ],
+    "evidence": [
+     {
+      "n": 23,
+      "quote": "again and again",
+      "start": 76,
+      "end": 91
+     }
+    ],
+    "answer": 2,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "What is ironic about Joe’s laughter?",
+    "options": [
+     "The father has stopped wanting any reaction",
+     "The father becomes the spectacle he hoped to control",
+     "Joe is laughing at a successful demonstration",
+     "Joe laughs before the attempt"
+    ],
+    "reasons": [
+     "His efforts seek attention..",
+     "Laughter follows an accident..",
+     "The contents spill..",
+     "He turns at the door.."
+    ],
+    "evidence": [
+     {
+      "n": 25,
+      "quote": "turned and laughed",
+      "start": 1450,
+      "end": 1468
+     }
+    ],
+    "answer": 1,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "How far does the final qualification reach?",
+    "options": [
+     "It transfers victory to the father",
+     "It guarantees every business must fail",
+     "It limits the sweeping claim to this family",
+     "It proves the problem is solved"
+    ],
+    "reasons": [
+     "The egg retains the title of victor..",
+     "The qualification narrows the claim..",
+     "The narrator checks his own grand language..",
+     "The son calls it unsolved.."
+    ],
+    "evidence": [
+     {
+      "n": 27,
+      "quote": "complete and final triumph of the egg",
+      "start": 1037,
+      "end": 1074
+     }
+    ],
+    "answer": 2,
+    "level": "Evaluate"
+   }
+  ],
+  "lenses": [
+   {
+    "name": "Point of view",
+    "title": "An adult remembers",
+    "definition": "The position from which events are perceived and reported.",
+    "reading": "The adult son opens with certainty about an intention he cannot have witnessed. Later admissions of invention qualify this confidence.",
+    "question": "Where does sympathy compromise certainty?",
+    "n": 1,
+    "quote": "I am sure",
+    "start": 15,
+    "end": 24
+   },
+   {
+    "name": "Setting",
+    "title": "An audience at night",
+    "definition": "The physical and social conditions in which action becomes possible.",
+    "reading": "Train schedules reorganize family rhythms and isolate the father with an audience he cannot choose.",
+    "question": "How do train schedules affect family life?",
+    "n": 14,
+    "quote": "remain open at night",
+    "start": 42,
+    "end": 62
+   },
+   {
+    "name": "Characterization",
+    "title": "The performer’s hands",
+    "definition": "The way actions, words and descriptions suggest who a person is.",
+    "reading": "An entertainer who cannot manage his hands is about to attempt a feat of dexterity.",
+    "question": "What can the son see that Joe might miss?",
+    "n": 21,
+    "quote": "what to do with his hands",
+    "start": 31,
+    "end": 56
+   },
+   {
+    "name": "Theme",
+    "title": "A family inheritance",
+    "definition": "A question about experience developed through recurring choices and images.",
+    "reading": "The object is awarded the victory that both generations sought.",
+    "question": "How far does the son repeat the desire to entertain?",
+    "n": 27,
+    "quote": "complete and final triumph of the egg",
+    "start": 1037,
+    "end": 1074
+   }
+  ]
+ },
+ "days-wait": {
+  "inquiry": "What can a careful observer still fail to understand?",
+  "passages": [
+   {
+    "n": 1,
+    "quote": "as though it ached to move",
+    "start": 153,
+    "end": 179,
+    "notable": false,
+    "readings": {
+     "Focalization": "The father infers pain from movement. The comparison reveals the limits of even close observation."
+    }
+   },
+   {
+    "n": 9,
+    "quote": "I’m all right",
+    "start": 1,
+    "end": 14,
+    "notable": false,
+    "readings": {
+     "Understatement": "The boy minimizes discomfort. Later his restraint will prove compatible with extreme fear."
+    }
+   },
+   {
+    "n": 12,
+    "quote": "One hundred and two",
+    "start": 1,
+    "end": 20,
+    "notable": false,
+    "readings": {
+     "Foreshadowing": "The number arrives without a scale. The missing unit makes two incompatible readings possible."
+    }
+   },
+   {
+    "n": 13,
+    "quote": "three different medicines",
+    "start": 28,
+    "end": 53,
+    "notable": false,
+    "readings": {
+     "Enumeration": "The father can organize treatment precisely. Administrative detail temporarily displaces the question of what the boy believes."
+    }
+   },
+   {
+    "n": 16,
+    "quote": "very detached",
+    "start": 140,
+    "end": 153,
+    "notable": false,
+    "readings": {
+     "Focalization": "The father reports an impression of distance. The boy’s intense concentration on death will give that distance a different meaning."
+    }
+   },
+   {
+    "n": 19,
+    "quote": "Just the same, so far",
+    "start": 1,
+    "end": 22,
+    "notable": false,
+    "readings": {
+     "Foreshadowing": "The qualification ‘so far’ suggests that the boy expects a future change more dramatic than recovery."
+    }
+   },
+   {
+    "n": 25,
+    "quote": "you don’t have to stay if it’s going to bother you",
+    "start": 12,
+    "end": 62,
+    "notable": true,
+    "readings": {
+     "Dialogue": "The father can hear an offer to leave. The ending lets us hear a child imagining the strain of witnessing a death."
+    }
+   },
+   {
+    "n": 27,
+    "quote": "varnished with ice",
+    "start": 192,
+    "end": 210,
+    "notable": false,
+    "readings": {
+     "Metaphor": "A polished coating makes the fields beautiful but difficult to stand on. A reassuring surface can be misleading."
+    }
+   },
+   {
+    "n": 27,
+    "quote": "slithered and fell twice",
+    "start": 386,
+    "end": 410,
+    "notable": false,
+    "readings": {
+     "Contrast": "The father struggles for physical balance outdoors while the boy maintains an invisible effort at control indoors."
+    }
+   },
+   {
+    "n": 29,
+    "quote": "refused to let anyone come into the room",
+    "start": 35,
+    "end": 75,
+    "notable": false,
+    "readings": {
+     "Plot": "The refusal looks like withdrawal until direct speech supplies a protective motive."
+    }
+   },
+   {
+    "n": 30,
+    "quote": "You mustn’t get what I have.",
+    "start": 31,
+    "end": 59,
+    "notable": false,
+    "readings": {
+     "Characterization": "The boy thinks first of transmitting the danger. Fear and concern coexist."
+    }
+   },
+   {
+    "n": 31,
+    "quote": "staring still, as he had stared",
+    "start": 138,
+    "end": 169,
+    "notable": false,
+    "readings": {
+     "Repetition": "The repeated verb holds the boy in one position across the father’s long excursion.",
+     "Alliteration": "The st sounds reinforce the impression of arrested movement."
+    }
+   },
+   {
+    "n": 34,
+    "quote": "Something like a hundred",
+    "start": 1,
+    "end": 25,
+    "notable": false,
+    "readings": {
+     "Understatement": "The adult casually rounds down a figure the child treats as exact and fatal."
+    }
+   },
+   {
+    "n": 46,
+    "quote": "About what time do you think I’m going to die?",
+    "start": 1,
+    "end": 47,
+    "notable": true,
+    "readings": {
+     "Dialogue": "The question assumes death and asks only for its hour. This is where the father finally hears the hidden premise."
+    }
+   },
+   {
+    "n": 52,
+    "quote": "forty-four degrees",
+    "start": 74,
+    "end": 92,
+    "notable": false,
+    "readings": {
+     "Reversal": "The memory of school in France supplies the rule that has organized the day. The child has reasoned from the wrong scale."
+    }
+   },
+   {
+    "n": 53,
+    "quote": "waiting to die all day",
+    "start": 12,
+    "end": 34,
+    "notable": true,
+    "readings": {
+     "Echo": "The title finally acquires an object. The day of routine care becomes a vigil."
+    }
+   },
+   {
+    "n": 54,
+    "quote": "like miles and kilometers",
+    "start": 50,
+    "end": 75,
+    "notable": false,
+    "readings": {
+     "Simile": "Two ways to measure distance make two ways to express one temperature imaginable."
+    }
+   },
+   {
+    "n": 56,
+    "quote": "like miles and kilometers",
+    "start": 28,
+    "end": 53,
+    "notable": false,
+    "readings": {
+     "Repetition": "The father repeats the comparison in response to doubt. Correct information must also become believable."
+    }
+   },
+   {
+    "n": 58,
+    "quote": "The hold over himself relaxed",
+    "start": 52,
+    "end": 81,
+    "notable": true,
+    "readings": {
+     "Metaphor": "Self-control is a grip that can slacken. The next day’s tears register the force required to maintain it."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "What number does the boy hear?",
+    "options": [
+     "44",
+     "98",
+     "102",
+     "100"
+    ],
+    "reasons": [
+     "The schoolboys supply this number..",
+     "The father later discusses a normal reading..",
+     "The reading is given without a named scale..",
+     "The father later rounds down.."
+    ],
+    "evidence": [
+     {
+      "n": 12,
+      "quote": "One hundred and two",
+      "start": 1,
+      "end": 20
+     }
+    ],
+    "answer": 2,
+    "level": "Locate"
+   },
+   {
+    "prompt": "How does the offer to let his father leave change on rereading?",
+    "options": [
+     "It may spare him the sight of a death",
+     "It requests another medicine",
+     "It shows the boy knows both scales",
+     "It asks permission to hunt"
+    ],
+    "reasons": [
+     "The boy expects to die..",
+     "He speaks about staying..",
+     "Confusion persists..",
+     "The father goes outdoors.."
+    ],
+    "evidence": [
+     {
+      "n": 25,
+      "quote": "you don’t have to stay if it’s going to bother you",
+      "start": 12,
+      "end": 62
+     }
+    ],
+    "answer": 0,
+    "level": "Explain"
+   },
+   {
+    "prompt": "Why does the boy refuse visitors?",
+    "options": [
+     "He wants to protect them",
+     "He has been ordered to isolate",
+     "He has lost his voice",
+     "He has fallen asleep"
+    ],
+    "reasons": [
+     "He warns against catching the illness..",
+     "He gives his own reason..",
+     "He issues a warning..",
+     "He speaks to them.."
+    ],
+    "evidence": [
+     {
+      "n": 30,
+      "quote": "You mustn’t get what I have.",
+      "start": 31,
+      "end": 59
+     }
+    ],
+    "answer": 0,
+    "level": "Infer"
+   },
+   {
+    "prompt": "What does the outdoor interval make visible on return?",
+    "options": [
+     "The father has learned about France",
+     "The boy has recovered completely",
+     "The room has frozen",
+     "The boy has barely changed position"
+    ],
+    "reasons": [
+     "The explanation comes later..",
+     "He remains tense..",
+     "The ice is outside..",
+     "His stillness contrasts with his father’s movement.."
+    ],
+    "evidence": [
+     {
+      "n": 31,
+      "quote": "staring still, as he had stared",
+      "start": 138,
+      "end": 169
+     }
+    ],
+    "answer": 3,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "Why is the question about time so revealing?",
+    "options": [
+     "It assumes that death is certain",
+     "It asks when school resumes",
+     "It asks about the next dose",
+     "It proves the doctor predicted death"
+    ],
+    "reasons": [
+     "Only the hour is in doubt for him..",
+     "School enters the explanation later..",
+     "The verb names death..",
+     "The doctor was reassuring.."
+    ],
+    "evidence": [
+     {
+      "n": 46,
+      "quote": "About what time do you think I’m going to die?",
+      "start": 1,
+      "end": 47
+     }
+    ],
+    "answer": 0,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "What makes the distance comparison useful?",
+    "options": [
+     "A mile equals a kilometre",
+     "Different numbers can describe one quantity",
+     "France has a different illness",
+     "Walking cures the fever"
+    ],
+    "reasons": [
+     "The example depends on unequal units..",
+     "Units alter the numerical reading..",
+     "The scales differ..",
+     "It is an analogy.."
+    ],
+    "evidence": [
+     {
+      "n": 54,
+      "quote": "like miles and kilometers",
+      "start": 50,
+      "end": 75
+     }
+    ],
+    "answer": 1,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "How should the next day’s tears affect our judgement?",
+    "options": [
+     "They prove his courage was pretended",
+     "They establish a new diagnosis",
+     "They suggest the cost of holding himself together",
+     "They show the explanation failed"
+    ],
+    "reasons": [
+     "Later tears do not erase earlier fear..",
+     "The ending records behaviour..",
+     "The narrative connects control and release..",
+     "His tension first relaxes.."
+    ],
+    "evidence": [
+     {
+      "n": 58,
+      "quote": "The hold over himself relaxed",
+      "start": 52,
+      "end": 81
+     }
+    ],
+    "answer": 2,
+    "level": "Evaluate"
+   }
+  ],
+  "lenses": [
+   {
+    "name": "Point of view",
+    "title": "A parent observing",
+    "definition": "The position from which events are perceived and reported.",
+    "reading": "The father infers pain from movement. The comparison reveals the limits of even close observation.",
+    "question": "What can the father see but not explain?",
+    "n": 1,
+    "quote": "as though it ached to move",
+    "start": 153,
+    "end": 179
+   },
+   {
+    "name": "Setting",
+    "title": "A deceptive surface",
+    "definition": "The physical and social conditions in which action becomes possible.",
+    "reading": "A polished coating makes the fields beautiful but difficult to stand on. A reassuring surface can be misleading.",
+    "question": "How might the excursion feel to someone waiting inside?",
+    "n": 27,
+    "quote": "varnished with ice",
+    "start": 192,
+    "end": 210
+   },
+   {
+    "name": "Characterization",
+    "title": "Fear for others",
+    "definition": "The way actions, words and descriptions suggest who a person is.",
+    "reading": "The boy thinks first of transmitting the danger. Fear and concern coexist.",
+    "question": "Which other gesture becomes protective on rereading?",
+    "n": 30,
+    "quote": "You mustn’t get what I have.",
+    "start": 31,
+    "end": 59
+   },
+   {
+    "name": "Plot",
+    "title": "A question of time",
+    "definition": "The selection and ordering of events to shape expectation.",
+    "reading": "The question assumes death and asks only for its hour. This is where the father finally hears the hidden premise.",
+    "question": "Why delay the question until after the walk?",
+    "n": 46,
+    "quote": "About what time do you think I’m going to die?",
+    "start": 1,
+    "end": 47
+   },
+   {
+    "name": "Theme",
+    "title": "Control and release",
+    "definition": "A question about experience developed through recurring choices and images.",
+    "reading": "Self-control is a grip that can slacken. The next day’s tears register the force required to maintain it.",
+    "question": "What does crying tell us that silence could not?",
+    "n": 58,
+    "quote": "The hold over himself relaxed",
+    "start": 52,
+    "end": 81
+   }
+  ]
+ },
+ "short-story": {
+  "inquiry": "What happens to promises when words arrive late?",
+  "passages": [
+   {
+    "n": 1,
+    "quote": "chimney swifts in the sky",
+    "start": 118,
+    "end": 143,
+    "notable": false,
+    "readings": {
+     "Alliteration": "The s sounds link birds and sky before the searchlights make the wartime setting felt."
+    }
+   },
+   {
+    "n": 1,
+    "quote": "the searchlights came out",
+    "start": 175,
+    "end": 200,
+    "notable": false,
+    "readings": {
+     "Setting": "War enters a quiet rooftop scene through a change of light rather than a battle report."
+    }
+   },
+   {
+    "n": 1,
+    "quote": "cool and fresh in the hot night",
+    "start": 332,
+    "end": 363,
+    "notable": true,
+    "readings": {
+     "Contrast": "The temperature difference makes Luz a source of relief. The cold rainy town later separates her from that remembered warmth."
+    }
+   },
+   {
+    "n": 2,
+    "quote": "friend or enema",
+    "start": 164,
+    "end": 179,
+    "notable": false,
+    "readings": {
+     "Wordplay": "The joke bends the familiar opposition of friend and enemy into hospital language. Private humour makes a clinical scene intimate."
+    }
+   },
+   {
+    "n": 2,
+    "quote": "blab about anything",
+    "start": 255,
+    "end": 274,
+    "notable": false,
+    "readings": {
+     "Register": "The casual verb makes the loss of control under anaesthetic sound like careless gossip."
+    }
+   },
+   {
+    "n": 2,
+    "quote": "take the temperatures",
+    "start": 341,
+    "end": 362,
+    "notable": false,
+    "readings": {
+     "Reversal": "The patient takes over a nursing task. Their intimacy briefly changes the hospital’s division of labour."
+    }
+   },
+   {
+    "n": 3,
+    "quote": "the banns",
+    "start": 191,
+    "end": 200,
+    "notable": false,
+    "readings": {
+     "Plot": "Marriage depends on public notice and paperwork. A private sense of commitment cannot supply missing time."
+    }
+   },
+   {
+    "n": 3,
+    "quote": "as though they were married",
+    "start": 256,
+    "end": 283,
+    "notable": false,
+    "readings": {
+     "Foreshadowing": "The comparison preserves a gap between feeling married and being married. The later letter exploits that gap."
+    }
+   },
+   {
+    "n": 4,
+    "quote": "Fifteen came in a bunch",
+    "start": 72,
+    "end": 95,
+    "notable": false,
+    "readings": {
+     "Structure": "Many separate moments arrive together. Sorting by date restores sequence but cannot recreate the time of writing."
+    }
+   },
+   {
+    "n": 4,
+    "quote": "and how much she loved him and how it was impossible",
+    "start": 211,
+    "end": 263,
+    "notable": false,
+    "readings": {
+     "Polysyndeton": "The clauses accumulate assurances. Their shared rhythm gives them a certainty that later events unsettle."
+    }
+   },
+   {
+    "n": 4,
+    "quote": "Only to get a job and be married.",
+    "start": 614,
+    "end": 647,
+    "notable": false,
+    "readings": {
+     "Syntax": "A fragment strips the future to two aims. Everything else seems dispensable."
+    }
+   },
+   {
+    "n": 4,
+    "quote": "they kissed good-bye, but were not finished with the quarrel",
+    "start": 802,
+    "end": 862,
+    "notable": true,
+    "readings": {
+     "Contrast": "A gesture closes the meeting without settling the argument. The remaining disagreement crosses the ocean."
+    }
+   },
+   {
+    "n": 5,
+    "quote": "muddy, rainy town",
+    "start": 192,
+    "end": 209,
+    "notable": false,
+    "readings": {
+     "Imagery": "The heavy physical surroundings contrast with the open air of the roof. The story leaves us to judge how much circumstances matter."
+    }
+   },
+   {
+    "n": 5,
+    "quote": "boy and girl affair",
+    "start": 371,
+    "end": 390,
+    "notable": false,
+    "readings": {
+     "Understatement": "The phrase reduces a planned marriage to youthful romance. It belongs to her retrospective explanation."
+    }
+   },
+   {
+    "n": 5,
+    "quote": "expected, absolutely unexpectedly",
+    "start": 529,
+    "end": 562,
+    "notable": true,
+    "readings": {
+     "Wordplay": "The shared root makes expectation and surprise collide. The emphasis exposes strain in the account."
+    }
+   },
+   {
+    "n": 5,
+    "quote": "only a boy and girl love",
+    "start": 646,
+    "end": 670,
+    "notable": false,
+    "readings": {
+     "Echo": "The repeated formula tries to settle the meaning of the relationship by renaming it."
+    }
+   },
+   {
+    "n": 6,
+    "quote": "or any other time",
+    "start": 43,
+    "end": 60,
+    "notable": false,
+    "readings": {
+     "Situational Irony": "The promised spring marriage is cancelled in five words. The future Luz treated as settled does not occur."
+    }
+   },
+   {
+    "n": 6,
+    "quote": "never got an answer",
+    "start": 66,
+    "end": 85,
+    "notable": false,
+    "readings": {
+     "Echo": "The earlier letters arrived late. The last communication remains unanswered."
+    }
+   },
+   {
+    "n": 6,
+    "quote": "contracted gonorrhea",
+    "start": 143,
+    "end": 163,
+    "notable": false,
+    "readings": {
+     "Bathos": "Clinical vocabulary abruptly replaces romantic plans. The ending reports a bodily consequence while withholding any account of his feelings."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "Where are the pair on the hot evening?",
+    "options": [
+     "On the roof",
+     "Inside the cathedral",
+     "In Chicago",
+     "At the station"
+    ],
+    "reasons": [
+     "He can look out over the town..",
+     "They go there before his return to the front..",
+     "That city belongs to the ending..",
+     "The farewell comes later.."
+    ],
+    "evidence": [
+     {
+      "n": 1,
+      "quote": "chimney swifts in the sky",
+      "start": 118,
+      "end": 143
+     }
+    ],
+    "answer": 0,
+    "level": "Locate"
+   },
+   {
+    "prompt": "How does the patient help Luz?",
+    "options": [
+     "He commands a battalion",
+     "He arranges their wedding",
+     "He takes temperatures",
+     "He performs an operation"
+    ],
+    "reasons": [
+     "The major is a different man..",
+     "The formalities remain incomplete..",
+     "She can stay in bed..",
+     "He is the patient.."
+    ],
+    "evidence": [
+     {
+      "n": 2,
+      "quote": "friend or enema. He went under the anaesthetic holding tight on to himself so he would not blab about anything during the silly, talky time. After he got on crutches he used to take the temperatures",
+      "start": 164,
+      "end": 362
+     }
+    ],
+    "answer": 2,
+    "level": "Explain"
+   },
+   {
+    "prompt": "Why distinguish feeling married from being married?",
+    "options": [
+     "They have already completed the banns",
+     "They lack time and documents for formal recognition",
+     "Luz has already married the major",
+     "They reject public recognition"
+    ],
+    "reasons": [
+     "Time is insufficient..",
+     "The private bond has no completed public act..",
+     "That marriage never happens..",
+     "They want everyone to know.."
+    ],
+    "evidence": [
+     {
+      "n": 3,
+      "quote": "the banns, and neither of them had birth certificates. They felt as though they were married",
+      "start": 191,
+      "end": 283
+     }
+    ],
+    "answer": 1,
+    "level": "Infer"
+   },
+   {
+    "prompt": "What is the effect of receiving fifteen letters together?",
+    "options": [
+     "A sequence of feelings reaches him in one compressed moment",
+     "He writes all fifteen",
+     "He cannot read them",
+     "He receives one letter each night"
+    ],
+    "reasons": [
+     "Sorting restores dates but not elapsed experience..",
+     "Luz sends them..",
+     "He reads straight through..",
+     "The delivery is grouped.."
+    ],
+    "evidence": [
+     {
+      "n": 4,
+      "quote": "Fifteen came in a bunch",
+      "start": 72,
+      "end": 95
+     }
+    ],
+    "answer": 0,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "What does the repeated description of youthful love accomplish?",
+    "options": [
+     "It reclassifies a relationship once treated as marriage",
+     "It announces their wedding",
+     "It quotes the major directly",
+     "It restores their agreement"
+    ],
+    "reasons": [
+     "Luz gives the past a different weight..",
+     "The letter withdraws the earlier plan..",
+     "We hear her account..",
+     "The new account breaks it.."
+    ],
+    "evidence": [
+     {
+      "n": 5,
+      "quote": "muddy, rainy town",
+      "start": 192,
+      "end": 209
+     }
+    ],
+    "answer": 0,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "Which interpretation best fits the final paragraph’s restraint?",
+    "options": [
+     "It promises reconciliation",
+     "It gives the man’s written explanation",
+     "It confirms the major married Luz",
+     "The narrator gives consequences without resolving feelings"
+    ],
+    "reasons": [
+     "The separate outcomes offer no such promise..",
+     "No answer arrives..",
+     "The first sentence denies this..",
+     "Marriage, silence and illness appear as compressed facts.."
+    ],
+    "evidence": [
+     {
+      "n": 6,
+      "quote": "or any other time. Luz never got an answer to the letter to Chicago about it. A short time after he contracted gonorrhea",
+      "start": 43,
+      "end": 163
+     }
+    ],
+    "answer": 3,
+    "level": "Evaluate"
+   }
+  ],
+  "lenses": [
+   {
+    "name": "Setting",
+    "title": "A rooftop in wartime",
+    "definition": "The physical and social conditions in which action becomes possible.",
+    "reading": "The s sounds link birds and sky before the searchlights make the wartime setting felt.",
+    "question": "Why place birds beside searchlights?",
+    "n": 1,
+    "quote": "chimney swifts in the sky",
+    "start": 118,
+    "end": 143
+   },
+   {
+    "name": "Plot",
+    "title": "An incomplete marriage",
+    "definition": "The selection and ordering of events to shape expectation.",
+    "reading": "Marriage depends on public notice and paperwork. A private sense of commitment cannot supply missing time.",
+    "question": "Which practical delays become emotional ones?",
+    "n": 3,
+    "quote": "the banns",
+    "start": 191,
+    "end": 200
+   },
+   {
+    "name": "Point of view",
+    "title": "Renaming the past",
+    "definition": "The position from which events are perceived and reported.",
+    "reading": "The heavy physical surroundings contrast with the open air of the roof. The story leaves us to judge how much circumstances matter.",
+    "question": "How much of this explanation belongs to Luz?",
+    "n": 5,
+    "quote": "muddy, rainy town",
+    "start": 192,
+    "end": 209
+   },
+   {
+    "name": "Theme",
+    "title": "The unanswered letter",
+    "definition": "A question about experience developed through recurring choices and images.",
+    "reading": "The promised spring marriage is cancelled in five words. The future Luz treated as settled does not occur.",
+    "question": "Does a lack of reply imply agreement?",
+    "n": 6,
+    "quote": "or any other time",
+    "start": 43,
+    "end": 60
+   }
+  ]
+ },
+ "story-hour": {
+  "inquiry": "Who gets to explain what Louise feels?",
+  "passages": [
+   {
+    "n": 1,
+    "quote": "heart trouble",
+    "start": 47,
+    "end": 60,
+    "notable": false,
+    "readings": {
+     "Foreshadowing": "The opening offers a medical explanation before we know anything about Louise’s desires. The doctors will return to it."
+    }
+   },
+   {
+    "n": 2,
+    "quote": "broken sentences",
+    "start": 45,
+    "end": 61,
+    "notable": false,
+    "readings": {
+     "Syntax": "The delivery of the news is itself fragmented. The reader hears about the effort to protect her before hearing her voice."
+    }
+   },
+   {
+    "n": 3,
+    "quote": "storm of grief",
+    "start": 197,
+    "end": 211,
+    "notable": true,
+    "readings": {
+     "Metaphor": "The intensity and passing of a storm allow grief to be genuine without making it permanent."
+    }
+   },
+   {
+    "n": 4,
+    "quote": "open window",
+    "start": 24,
+    "end": 35,
+    "notable": false,
+    "readings": {
+     "Symbolism": "The room gives privacy while the window opens a prospect beyond it. Closing the door does not close the world."
+    }
+   },
+   {
+    "n": 5,
+    "quote": "aquiver with the new spring life",
+    "start": 82,
+    "end": 114,
+    "notable": false,
+    "readings": {
+     "Imagery": "The tiny movements outside contrast with the death just reported. Renewal enters through sensation before thought."
+    }
+   },
+   {
+    "n": 5,
+    "quote": "delicious breath of rain",
+    "start": 120,
+    "end": 144,
+    "notable": false,
+    "readings": {
+     "Personification": "Rain breathes into the room like a living presence.",
+     "Imagery": "Taste and smell meet in ‘delicious’, making the outside world physically inviting."
+    }
+   },
+   {
+    "n": 6,
+    "quote": "as a child who has cried itself to sleep",
+    "start": 140,
+    "end": 180,
+    "notable": false,
+    "readings": {
+     "Simile": "An involuntary sob continues after active weeping. Bodily rhythm need not exactly track conscious thought."
+    }
+   },
+   {
+    "n": 7,
+    "quote": "repression",
+    "start": 59,
+    "end": 69,
+    "notable": false,
+    "readings": {
+     "Characterization": "The narrator reads a history of restraint in the face. The coming words will challenge that apparent stillness."
+    }
+   },
+   {
+    "n": 8,
+    "quote": "What was it?",
+    "start": 73,
+    "end": 85,
+    "notable": false,
+    "readings": {
+     "Focalization": "The narration shares her uncertainty, delaying a name for the feeling until she can give it one."
+    }
+   },
+   {
+    "n": 9,
+    "quote": "as powerless as her two white slender hands",
+    "start": 174,
+    "end": 217,
+    "notable": false,
+    "readings": {
+     "Simile": "An effort of will is measured against the reach of two hands. The feeling is given the force of a physical arrival."
+    }
+   },
+   {
+    "n": 9,
+    "quote": "free, free, free",
+    "start": 365,
+    "end": 381,
+    "notable": false,
+    "readings": {
+     "Repetition": "The repeated monosyllable turns an uncertain whisper into a recognition her body can sustain."
+    }
+   },
+   {
+    "n": 10,
+    "quote": "a long procession of years",
+    "start": 207,
+    "end": 233,
+    "notable": true,
+    "readings": {
+     "Metaphor": "The future moves toward her in a visible line. A word suited to mourning now introduces the prospect of independent life."
+    }
+   },
+   {
+    "n": 11,
+    "quote": "sometimes. Often she had not.",
+    "start": 28,
+    "end": 57,
+    "notable": false,
+    "readings": {
+     "Contrast": "The full stop interrupts a conventional declaration of love. The second sentence gives absence its own weight."
+    }
+   },
+   {
+    "n": 12,
+    "quote": "Body and soul free",
+    "start": 7,
+    "end": 25,
+    "notable": true,
+    "readings": {
+     "Parallelism": "Paired nouns extend the claim to both physical and inward existence."
+    }
+   },
+   {
+    "n": 13,
+    "quote": "kneeling before",
+    "start": 14,
+    "end": 29,
+    "notable": false,
+    "readings": {
+     "Dramatic Irony": "Josephine fears what isolation may do to her sister. We have heard Louise welcome the very experience Josephine wants to end."
+    }
+   },
+   {
+    "n": 14,
+    "quote": "drinking in a very elixir of life",
+    "start": 51,
+    "end": 84,
+    "notable": false,
+    "readings": {
+     "Metaphor": "Air becomes a life-giving potion. It reverses the expectation that the room is making her ill."
+    }
+   },
+   {
+    "n": 15,
+    "quote": "like a goddess of Victory",
+    "start": 149,
+    "end": 174,
+    "notable": false,
+    "readings": {
+     "Simile": "The descent looks triumphant on a mythic scale. The ordinary latchkey will undo that image."
+    }
+   },
+   {
+    "n": 16,
+    "quote": "a latchkey",
+    "start": 40,
+    "end": 50,
+    "notable": false,
+    "readings": {
+     "Situational Irony": "The routine act of entering one’s home destroys the extraordinary future Louise has just imagined."
+    }
+   },
+   {
+    "n": 17,
+    "quote": "But Richards was too late.",
+    "start": 0,
+    "end": 26,
+    "notable": false,
+    "readings": {
+     "Syntax": "A short isolated sentence cuts off the attempt to shield her before any explanation can intervene."
+    }
+   },
+   {
+    "n": 18,
+    "quote": "the joy that kills",
+    "start": 67,
+    "end": 85,
+    "notable": true,
+    "readings": {
+     "Dramatic Irony": "The doctors infer joy at the reunion. Readers know of a different joy that the return has interrupted.",
+     "Paradox": "The final phrase puts delight and destruction together without giving access to Louise’s final thought."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "Who delivers the news to Louise?",
+    "options": [
+     "Brently",
+     "Richards",
+     "A doctor",
+     "Josephine"
+    ],
+    "reasons": [
+     "He returns later..",
+     "He verifies the report and is present..",
+     "The doctors interpret the death at the end..",
+     "Her sister breaks the news.."
+    ],
+    "evidence": [
+     {
+      "n": 2,
+      "quote": "broken sentences",
+      "start": 45,
+      "end": 61
+     }
+    ],
+    "answer": 3,
+    "level": "Locate"
+   },
+   {
+    "prompt": "What complicates a reading of simple relief?",
+    "options": [
+     "She orders a celebration",
+     "She weeps immediately",
+     "She doubts the news throughout",
+     "She laughs at the news"
+    ],
+    "reasons": [
+     "She seeks solitude..",
+     "The story gives her grief real force..",
+     "She imagines seeing the body..",
+     "She weeps in her sister’s arms.."
+    ],
+    "evidence": [
+     {
+      "n": 3,
+      "quote": "storm of grief",
+      "start": 197,
+      "end": 211
+     }
+    ],
+    "answer": 1,
+    "level": "Explain"
+   },
+   {
+    "prompt": "Why emphasize spring beyond the window?",
+    "options": [
+     "Renewal becomes perceptible before she names freedom",
+     "It shows Josephine has left",
+     "It explains the husband’s route",
+     "It proves the accident occurred outside"
+    ],
+    "reasons": [
+     "Sensory life precedes understanding..",
+     "She remains nearby..",
+     "The street view supplies no itinerary..",
+     "The report concerns a railroad disaster.."
+    ],
+    "evidence": [
+     {
+      "n": 5,
+      "quote": "aquiver with the new spring life. The delicious breath of rain",
+      "start": 82,
+      "end": 144
+     }
+    ],
+    "answer": 0,
+    "level": "Infer"
+   },
+   {
+    "prompt": "What distinction does Louise draw?",
+    "options": [
+     "She regards autonomy as trivial",
+     "She never felt any affection",
+     "Love and self-direction are separate questions",
+     "She wants another marriage"
+    ],
+    "reasons": [
+     "She calls self-assertion powerful..",
+     "She admits she sometimes loved him..",
+     "She acknowledges changing affection while valuing autonomy..",
+     "Her imagined future belongs to her.."
+    ],
+    "evidence": [
+     {
+      "n": 11,
+      "quote": "sometimes. Often she had not.",
+      "start": 28,
+      "end": 57
+     }
+    ],
+    "answer": 2,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "What does the reader know that Josephine cannot see?",
+    "options": [
+     "Richards invented the report",
+     "Louise experiences solitude as renewal",
+     "Brently has opened the door",
+     "The doctors have explained the death"
+    ],
+    "reasons": [
+     "He sought confirmation..",
+     "Her inner account conflicts with the plea outside..",
+     "His entrance is later..",
+     "The diagnosis closes the story.."
+    ],
+    "evidence": [
+     {
+      "n": 13,
+      "quote": "kneeling before",
+      "start": 14,
+      "end": 29
+     }
+    ],
+    "answer": 1,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "What does the Victory comparison prepare?",
+    "options": [
+     "An ascent to her room",
+     "A peak of confidence just before reversal",
+     "A conscious performance for Richards",
+     "A public award"
+    ],
+    "reasons": [
+     "She is descending..",
+     "Her bearing contrasts with what awaits downstairs..",
+     "She carries herself unwittingly..",
+     "The figure is a comparison.."
+    ],
+    "evidence": [
+     {
+      "n": 15,
+      "quote": "like a goddess of Victory",
+      "start": 149,
+      "end": 174
+     }
+    ],
+    "answer": 1,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "Why treat the doctors’ conclusion cautiously?",
+    "options": [
+     "Louise explains her last thought aloud",
+     "The husband confirms their account",
+     "Their label misses the private future readers have witnessed",
+     "The narration supplies a second clinical diagnosis"
+    ],
+    "reasons": [
+     "Her final thought remains unreported..",
+     "He is bewildered by the response..",
+     "Their access to her experience is limited..",
+     "No alternative clinical finding is given.."
+    ],
+    "evidence": [
+     {
+      "n": 18,
+      "quote": "the joy that kills",
+      "start": 67,
+      "end": 85
+     }
+    ],
+    "answer": 2,
+    "level": "Evaluate"
+   }
+  ],
+  "lenses": [
+   {
+    "name": "Symbolism",
+    "title": "An opening",
+    "definition": "A material detail gathers meanings beyond its immediate use.",
+    "reading": "The room gives privacy while the window opens a prospect beyond it. Closing the door does not close the world.",
+    "question": "Which sounds can enter the room while Josephine cannot?",
+    "n": 4,
+    "quote": "open window",
+    "start": 24,
+    "end": 35
+   },
+   {
+    "name": "Point of view",
+    "title": "A feeling without a name",
+    "definition": "The position from which events are perceived and reported.",
+    "reading": "The narration shares her uncertainty, delaying a name for the feeling until she can give it one.",
+    "question": "When does the reader begin to suspect what is coming?",
+    "n": 8,
+    "quote": "What was it?",
+    "start": 73,
+    "end": 85
+   },
+   {
+    "name": "Plot",
+    "title": "A descent",
+    "definition": "The selection and ordering of events to shape expectation.",
+    "reading": "The descent looks triumphant on a mythic scale. The ordinary latchkey will undo that image.",
+    "question": "How does descending alter the image of triumph?",
+    "n": 15,
+    "quote": "like a goddess of Victory",
+    "start": 149,
+    "end": 174
+   },
+   {
+    "name": "Theme",
+    "title": "Authority to interpret",
+    "definition": "A question about experience developed through recurring choices and images.",
+    "reading": "The doctors infer joy at the reunion. Readers know of a different joy that the return has interrupted.",
+    "question": "Whose account becomes public and whose remains private?",
+    "n": 18,
+    "quote": "the joy that kills",
+    "start": 67,
+    "end": 85
+   }
+  ]
+ },
+ "trifles": {
+  "inquiry": "What makes an object count as evidence, and who gets to decide?",
+  "passages": [
+   {
+    "n": 3,
+    "quote": "gloomy kitchen",
+    "start": 62,
+    "end": 76,
+    "notable": false,
+    "readings": {
+     "Setting": "The room is described before a witness speaks. Domestic disorder becomes something the audience can inspect."
+    }
+   },
+   {
+    "n": 3,
+    "quote": "unwashed pans",
+    "start": 120,
+    "end": 133,
+    "notable": false,
+    "readings": {
+     "Imagery": "Unfinished work suggests interruption. The men will treat such signs as evidence about housekeeping instead."
+    }
+   },
+   {
+    "n": 23,
+    "quote": "pleating at her apron",
+    "start": 178,
+    "end": 199,
+    "notable": false,
+    "readings": {
+     "Characterization": "The small repeated hand movement lets the witness describe agitation without being able to explain it."
+    }
+   },
+   {
+    "n": 33,
+    "quote": "her fruit",
+    "start": 37,
+    "end": 46,
+    "notable": false,
+    "readings": {
+     "Metonymy": "The jars stand for a season of work and for Minnie’s continuing responsibilities even in custody."
+    }
+   },
+   {
+    "n": 36,
+    "quote": "women are used to worrying over trifles",
+    "start": 12,
+    "end": 51,
+    "notable": true,
+    "readings": {
+     "Situational Irony": "Hale means to dismiss the objects. The title borrows his judgement so the action can expose its inadequacy."
+    }
+   },
+   {
+    "n": 57,
+    "quote": "men coming into my kitchen",
+    "start": 27,
+    "end": 53,
+    "notable": false,
+    "readings": {
+     "Point of view": "Mrs Hale imagines being inspected herself. Identification changes the terms of the inquiry."
+    }
+   },
+   {
+    "n": 89,
+    "quote": "quilt it or just knot it",
+    "start": 41,
+    "end": 65,
+    "notable": false,
+    "readings": {
+     "Foreshadowing": "The alternatives sound harmless. The final reply will make the second verb carry the memory of a rope."
+    }
+   },
+   {
+    "n": 95,
+    "quote": "all over the place",
+    "start": 201,
+    "end": 219,
+    "notable": false,
+    "readings": {
+     "Contrast": "The erratic block matters because other stitching is orderly. The women read a difference rather than a general stereotype."
+    }
+   },
+   {
+    "n": 97,
+    "quote": "what are you doing",
+    "start": 16,
+    "end": 34,
+    "notable": false,
+    "readings": {
+     "Dialogue": "The question pauses an apparently helpful gesture and makes the audience consider whether repair alters evidence."
+    }
+   },
+   {
+    "n": 111,
+    "quote": "One hinge is",
+    "start": 69,
+    "end": 81,
+    "notable": false,
+    "readings": {
+     "Plot": "A small mechanical detail turns an empty cage into a question about force."
+    }
+   },
+   {
+    "n": 123,
+    "quote": "Like a raw wind that gets to the bone",
+    "start": 184,
+    "end": 221,
+    "notable": true,
+    "readings": {
+     "Simile": "The cold associated with the house becomes a way of describing the experience of speaking to Wright."
+    }
+   },
+   {
+    "n": 128,
+    "quote": "like a bird herself",
+    "start": 51,
+    "end": 70,
+    "notable": false,
+    "readings": {
+     "Simile": "Mrs Hale recalls Minnie through sweetness and timidity. The comparison makes the fate of a pet relevant to the history of a marriage."
+    }
+   },
+   {
+    "n": 128,
+    "quote": "How—she—did—change.",
+    "start": 126,
+    "end": 145,
+    "notable": false,
+    "readings": {
+     "Syntax": "Each dash separates a word. The pauses make the speaker dwell on a transformation she failed to witness closely."
+    }
+   },
+   {
+    "n": 136,
+    "quote": "Look at its neck!",
+    "start": 62,
+    "end": 79,
+    "notable": false,
+    "readings": {
+     "Repetition": "The imperative keeps directing attention back to a visible injury. The audience must connect it to Hale’s earlier report."
+    }
+   },
+   {
+    "n": 137,
+    "quote": "Somebody—wrung—its—neck.",
+    "start": 12,
+    "end": 36,
+    "notable": true,
+    "readings": {
+     "Echo": "The manner of the bird’s death recalls the strangling upstairs.",
+     "Syntax": "The dashes separate agent, action and victim. ‘Somebody’ leaves the agent unnamed."
+    }
+   },
+   {
+    "n": 150,
+    "quote": "She used to sing. He killed that, too.",
+    "start": 167,
+    "end": 205,
+    "notable": false,
+    "readings": {
+     "Metaphor": "The killing of a voice extends the physical injury to the destruction of a capacity for joy."
+    }
+   },
+   {
+    "n": 155,
+    "quote": "rests on the bird-cage",
+    "start": 23,
+    "end": 45,
+    "notable": false,
+    "readings": {
+     "Symbolism": "The silent gesture gives the cage a human connection beyond its use as a clue."
+    }
+   },
+   {
+    "n": 178,
+    "quote": "the pocket of her big coat",
+    "start": 598,
+    "end": 624,
+    "notable": false,
+    "readings": {
+     "Dramatic Irony": "The audience sees the box hidden. The investigators who enter immediately afterwards do not."
+    }
+   },
+   {
+    "n": 179,
+    "quote": "facetiously",
+    "start": 18,
+    "end": 29,
+    "notable": false,
+    "readings": {
+     "Dramatic Irony": "The direction tells the actor to joke just when the audience understands the seriousness of the decision."
+    }
+   },
+   {
+    "n": 180,
+    "quote": "knot it",
+    "start": 51,
+    "end": 58,
+    "notable": true,
+    "readings": {
+     "Wordplay": "The sewing term answers the literal question and recalls the method of death.",
+     "Echo": "The repeated joke of §89 now belongs to the woman who knows what has been concealed."
+    }
+   }
+  ],
+  "quiz": [
+   {
+    "prompt": "What household loss worries Minnie?",
+    "options": [
+     "A lost coat",
+     "A missing stove",
+     "Frozen preserves",
+     "A burnt quilt"
+    ],
+    "reasons": [
+     "The coat matters later..",
+     "The kitchen has a stove..",
+     "Her concern is that the jars will break..",
+     "The stitching is examined later.."
+    ],
+    "evidence": [
+     {
+      "n": 33,
+      "quote": "her fruit",
+      "start": 37,
+      "end": 46
+     }
+    ],
+    "answer": 2,
+    "level": "Locate"
+   },
+   {
+    "prompt": "What does Hale’s remark do to the investigation?",
+    "options": [
+     "It dismisses domestic concerns as insignificant",
+     "It identifies a suspect by name",
+     "It asks the women to lead",
+     "It explains the bird’s death"
+    ],
+    "reasons": [
+     "It establishes a hierarchy of evidence..",
+     "The line generalizes about women..",
+     "He discounts their interests..",
+     "The bird is not yet discovered.."
+    ],
+    "evidence": [
+     {
+      "n": 36,
+      "quote": "women are used to worrying over trifles",
+      "start": 12,
+      "end": 51
+     }
+    ],
+    "answer": 0,
+    "level": "Explain"
+   },
+   {
+    "prompt": "What makes one patch significant?",
+    "options": [
+     "It differs from the surrounding work",
+     "It names a witness",
+     "It contains the dead bird",
+     "It is unfinished like all the rest"
+    ],
+    "reasons": [
+     "The contrast suggests a change in state of mind..",
+     "No name is sewn into it..",
+     "The bird is in a box..",
+     "The women notice irregularity.."
+    ],
+    "evidence": [
+     {
+      "n": 95,
+      "quote": "all over the place",
+      "start": 201,
+      "end": 219
+     }
+    ],
+    "answer": 0,
+    "level": "Infer"
+   },
+   {
+    "prompt": "What does the hinge allow the women to infer?",
+    "options": [
+     "The sheriff has inspected the hinge",
+     "Someone may have handled the cage violently",
+     "They know exactly who broke it",
+     "The bird always lived outside"
+    ],
+    "reasons": [
+     "The women make the observation..",
+     "The damaged door suggests force..",
+     "Damage does not identify an agent..",
+     "The cage suggests captivity.."
+    ],
+    "evidence": [
+     {
+      "n": 111,
+      "quote": "One hinge is",
+      "start": 69,
+      "end": 81
+     }
+    ],
+    "answer": 1,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "Why compare Minnie to a bird before revealing the injury?",
+    "options": [
+     "It proves she still performs in public",
+     "It identifies her as the owner through paperwork",
+     "It links a remembered voice with a vulnerable creature",
+     "It makes the cage unimportant"
+    ],
+    "reasons": [
+     "The singing belongs to her past..",
+     "The analogy concerns character..",
+     "The discovery acquires personal significance..",
+     "The comparison increases its importance.."
+    ],
+    "evidence": [
+     {
+      "n": 128,
+      "quote": "like a bird herself—real sweet\nand pretty, but kind of timid and—fluttery. How—she—did—change.",
+      "start": 51,
+      "end": 145
+     }
+    ],
+    "answer": 2,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "What connects the bird to the investigation upstairs?",
+    "options": [
+     "An injury to the neck",
+     "Both were found in the same room",
+     "Both deaths were witnessed",
+     "The same weapon is displayed"
+    ],
+    "reasons": [
+     "The parallel suggests a possible motive..",
+     "The bird is discovered downstairs..",
+     "The events are reconstructed..",
+     "The precise instrument is not established for both.."
+    ],
+    "evidence": [
+     {
+      "n": 137,
+      "quote": "Somebody—wrung—its—neck.",
+      "start": 12,
+      "end": 36
+     }
+    ],
+    "answer": 0,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "What changes when the audience sees the box concealed?",
+    "options": [
+     "The sheriff sees the concealment",
+     "The audience knows more than the returning men",
+     "Minnie enters to explain herself",
+     "The audience loses sight of the decision"
+    ],
+    "reasons": [
+     "He returns afterwards..",
+     "The stage direction distributes knowledge unequally..",
+     "She remains absent..",
+     "The action is staged visibly.."
+    ],
+    "evidence": [
+     {
+      "n": 178,
+      "quote": "the pocket of her big coat",
+      "start": 598,
+      "end": 624
+     }
+    ],
+    "answer": 1,
+    "level": "Analyze"
+   },
+   {
+    "prompt": "What makes the final answer ethically unsettling?",
+    "options": [
+     "It reveals the box to the attorney",
+     "It is a formal acquittal",
+     "A literal sewing answer also protects a secret",
+     "It proves Minnie confessed"
+    ],
+    "reasons": [
+     "The answer conceals its significance..",
+     "The women issue no legal verdict..",
+     "The audience knows the hidden evidence and hears the echo of strangling..",
+     "The play gives no confession.."
+    ],
+    "evidence": [
+     {
+      "n": 180,
+      "quote": "knot it",
+      "start": 51,
+      "end": 58
+     }
+    ],
+    "answer": 2,
+    "level": "Evaluate"
+   }
+  ],
+  "lenses": [
+   {
+    "name": "Setting",
+    "title": "The kitchen as a record",
+    "definition": "The physical and social conditions in which action becomes possible.",
+    "reading": "The room is described before a witness speaks. Domestic disorder becomes something the audience can inspect.",
+    "question": "Which objects could an audience notice before the actors speak?",
+    "n": 3,
+    "quote": "gloomy kitchen",
+    "start": 62,
+    "end": 76
+   },
+   {
+    "name": "Characterization",
+    "title": "Reading the stitches",
+    "definition": "The way actions, words and descriptions suggest who a person is.",
+    "reading": "The erratic block matters because other stitching is orderly. The women read a difference rather than a general stereotype.",
+    "question": "What prior knowledge makes disorder legible?",
+    "n": 95,
+    "quote": "all over the place",
+    "start": 201,
+    "end": 219
+   },
+   {
+    "name": "Symbolism",
+    "title": "Voice and captivity",
+    "definition": "A material detail gathers meanings beyond its immediate use.",
+    "reading": "Mrs Hale recalls Minnie through sweetness and timidity. The comparison makes the fate of a pet relevant to the history of a marriage.",
+    "question": "What is lost if the bird is treated only as proof?",
+    "n": 128,
+    "quote": "like a bird herself",
+    "start": 51,
+    "end": 70
+   },
+   {
+    "name": "Point of view",
+    "title": "The audience as witness",
+    "definition": "The position from which events are perceived and reported.",
+    "reading": "The audience sees the box hidden. The investigators who enter immediately afterwards do not.",
+    "question": "How would a different stage position change our responsibility?",
+    "n": 178,
+    "quote": "the pocket of her big coat",
+    "start": 598,
+    "end": 624
+   },
+   {
+    "name": "Theme",
+    "title": "Justice and silence",
+    "definition": "A question about experience developed through recurring choices and images.",
+    "reading": "The sewing term answers the literal question and recalls the method of death.",
+    "question": "Does understanding a motive justify hiding evidence?",
+    "n": 180,
+    "quote": "knot it",
+    "start": 51,
+    "end": 58
+   }
+  ]
+ }
+}

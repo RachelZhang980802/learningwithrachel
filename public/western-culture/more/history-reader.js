@@ -1,3 +1,4 @@
+import inPageContents from './in-page-contents.js';
 import {requestChineseTranslation} from './translation-helper.js';
 
 const narrative = document.documentElement.dataset.readerCollection === 'narrative'
@@ -135,14 +136,16 @@ function makeLeaf(page, fallbackSize) {
     element.textContent = line.text;
     if (line.review) element.title = 'OCR review · ' + label + ' · ' + Math.round(x * 100) + '% from left, ' + Math.round(y * 100) + '% from top';
     const link = page.links?.find(([box]) => inBox(box, x + width / 2, y + height / 2));
-    if (link) {
+    const targetPage = inPageContents[book]?.[page.page]?.[index] ?? link?.[1];
+    if (targetPage) {
       element.classList.add('is-link');
       element.setAttribute('role', 'link');
       element.tabIndex = 0;
+      element.dataset.targetPage = targetPage;
       element.addEventListener('keydown', event => {
         if (event.key !== 'Enter' && event.key !== ' ') return;
         event.preventDefault();
-        go(link[1]);
+        go(targetPage);
       });
     }
     layer.append(element);
@@ -536,12 +539,13 @@ spread.addEventListener('click', event => {
   const rect = scan.getBoundingClientRect();
   const x = (event.clientX - rect.left) / rect.width;
   const y = (event.clientY - rect.top) / rect.height;
+  const line = event.target.closest('[data-line]');
   const link = view.page.links?.find(([box]) => inBox(box, x, y));
-  if (link) {
-    go(link[1]);
+  const targetPage = Number(line?.dataset.targetPage) || link?.[1];
+  if (targetPage) {
+    go(targetPage);
     return;
   }
-  const line = event.target.closest('[data-line]');
   translateAt(view, line ? Number(line.dataset.line) : null, event, x, y);
 });
 document.addEventListener('pointerdown', event => {

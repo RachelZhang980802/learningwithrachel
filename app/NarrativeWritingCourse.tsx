@@ -1,6 +1,8 @@
 "use client";
 
 import { memo, useCallback, useEffect, useRef, useState } from "react";
+import { extendedLessons } from "./extendedLessons";
+import { CopReading, AutumnReading } from "./CopReading";
 import { createPortal } from "react-dom";
 import "./narrative-writing.css";
 import "./unit-two-knowledge.css";
@@ -155,6 +157,9 @@ export function isNarrativeCourseHash(hash = "") {
 
 export function NarrativeWritingCourse({ onHome }: { onHome: () => void }) {
   const rootRef = useRef<HTMLDivElement>(null);
+  const [autumnSlot,setAutumnSlot]=useState<HTMLElement|null>(null);
+  const [slots,setSlots]=useState<Record<string,HTMLElement>>({});
+  const [copSlot, setCopSlot] = useState<HTMLElement | null>(null);
   const [characterSlot, setCharacterSlot] = useState<HTMLElement | null>(null);
   const [settingSlot, setSettingSlot] = useState<HTMLElement | null>(null);
   const [storybookSlot, setStorybookSlot] = useState<HTMLElement | null>(null);
@@ -1007,6 +1012,7 @@ export function NarrativeWritingCourse({ onHome }: { onHome: () => void }) {
     onHome();
   };
 
+  const Extended=extendedLessons[route.view];
   const unitMatch = /^unit-(one|two|three|four|five|six)(?:-knowledge)?$/.exec(route.view);
   const activeUnit = unitMatch ? ["one", "two", "three", "four", "five", "six"].indexOf(unitMatch[1]) + 1 : null;
   const navigateFromDeck = (hash: string) => {
@@ -1019,6 +1025,9 @@ export function NarrativeWritingCourse({ onHome }: { onHome: () => void }) {
 
   const setNarrativeRoot = useCallback((node: HTMLDivElement | null) => {
     rootRef.current = node;
+    setAutumnSlot(node?.querySelector<HTMLElement>("#autumn-reading-slot") ?? null);
+    setSlots(Object.fromEntries(Array.from(node?.querySelectorAll<HTMLElement>(".extended-slot")??[],el=>["reading-"+el.dataset.lesson,el])));
+    setCopSlot(node?.querySelector<HTMLElement>("#cop-reading-slot") ?? null);
     setCharacterSlot(node?.querySelector<HTMLElement>("#character-reference-slot") ?? null);
     setSettingSlot(node?.querySelector<HTMLElement>("#setting-reference-slot") ?? null);
     setStorybookSlot(node?.querySelector<HTMLElement>("#storybook-slot") ?? null);
@@ -1035,6 +1044,9 @@ export function NarrativeWritingCourse({ onHome }: { onHome: () => void }) {
       data-editable-skip
     >
       <NarrativeMarkup />
+      {Extended && slots[route.view] && createPortal(<Extended/>,slots[route.view],route.view)}
+      {route.view === "reading-early-autumn" && autumnSlot && createPortal(<AutumnReading />, autumnSlot)}
+      {route.view === "reading-cop-anthem" && copSlot && createPortal(<CopReading />, copSlot)}
       {route.view === "unit-five" ? (
         <section className="unit-five-theme" aria-label="Unit 5 interactive lesson">
           <a href="#units" onClick={event => { event.preventDefault(); navigateFromDeck("#units"); }}>← Units</a>

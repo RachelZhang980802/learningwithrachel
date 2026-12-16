@@ -1,7 +1,6 @@
 import { renderNoteHighlights } from "./narrativeNoteHighlights";
 import { literaryConcepts } from "./literaryConcepts";
 import { afterTwentyStoryParagraphs } from "./afterTwentyStoryText";
-import { copAnthemStoryParagraphs } from "./copAnthemStoryText";
 import { daysWaitStoryParagraphs } from "./daysWaitStoryText";
 import { earlyAutumnStoryParagraphs } from "./earlyAutumnStoryText";
 import { eggStoryParagraphs } from "./eggStoryText";
@@ -197,25 +196,6 @@ const veryShortNotes: Readonly<Record<number, string>> = {
   3: renderFatThinkingSpark(6,"The Soldier’s Plan","What is the soldier expected to do after returning to the United States?",`<p>He is expected to find a steady job so Luz can join him and they can marry.</p>`) + renderFatThinkingSpark(7,"The Soldier’s View of the Relationship","What does the soldier’s view reveal about him and the relationship?",`<p>He believes love and hard work will lead naturally to marriage. The plan also makes the relationship vulnerable because it depends on distance, time, and a future job he cannot guarantee.</p>`),
   4: renderFatThinkingSpark(8,"“Boy and Girl Affair”","What does Luz mean when she calls their relationship a “boy and girl affair”?",`<p>She describes their love as immature and contrasts the soldier with the older, higher-ranking major, whose status and prospects appear more adult and secure.</p>`) + renderFatThinkingSpark(9,"The Major’s Title","Why does the story emphasize the title “Major”?",`<p>His rank signals status and prospects. It helps explain Luz’s shift from wartime romance toward a more practical, status-based choice, which breaks the engagement.</p>`) + renderFatThinkingSpark(11,"“Expected, Absolutely and Unexpectedly”","Why is Luz’s expectation of marriage described as “absolutely unexpectedly”?",`<p>The phrase is ironic: Luz feels certain she will marry in the spring, but that confidence seems misplaced in light of the relationship’s delays and her decision to leave the soldier.</p>`) + renderFatThinkingSpark(14,"Foreshadowing","Which details foreshadow the relationship’s failure?",`<p>They cannot arrange the marriage documents, part after an unresolved quarrel, and depend on delayed letters and a future job. The lonely, rainy setting at Pordonone and Luz’s unfamiliarity with Italians also precede her relationship with the major.</p>`),
   5: renderFatThinkingSpark(12,"Tone","What is the tone of the story?",`<p>The tone is detached, understated, and quietly ironic. Plain, report-like sentences describe painful events without overt sentiment.</p>`) + renderFatThinkingSpark(17,"The Ending","How does the story end, and why leave the soldier in that condition?",`<p>The soldier ends up in Chicago, contracts gonorrhea, and receives no reconciliation or closure. The harsh ending refuses a comforting romantic resolution and emphasizes the cruelty and instability of war and love.</p>`) + renderFatThinkingSpark(18,"Understatement","How does understatement shape the story?",`<p>Hemingway’s short, direct sentences withhold emotional explanation. Readers must infer the pain and irony, which makes the ending more forceful.</p>`) + renderAnalysisNote("literary-device","Intertextual Analysis · <em>A Farewell to Arms</em>",`<p>The PDF links the story to Hemingway’s later novel through their shared source in his wartime relationship with nurse Agnes von Kurowsky. The novel revises that autobiographical material into a longer, more elegiac treatment of fragile love, war, and loss.</p>`),
-};
-
-const copAnthemNotes: Readonly<Record<number, string>> = {
-  0: renderAnalysisNote("setting","Setting · New York and the Island",`<p>In early-20th-century New York, Soapy’s winter home is a park bench. Blackwell’s Island prison seems safer than the street, exposing how poverty turns basic shelter into a desperate need.</p>`),
-  1: renderAnalysisNote("literary-device","Metaphor and Personification · Jack Frost’s Card",`<p>The dead leaf becomes Jack Frost’s “card,” a metaphor for winter’s warning. Jack Frost is personified as a visitor who hands his calling card to the North Wind, imagined as a footman in the mansion of the outdoors.</p>`),
-  2: renderAnalysisNote("literary-device","Metaphor · The Committee of Ways and Means",`<p>Soapy’s plan to survive winter is described as becoming a “Committee of Ways and Means.” The mock-formal metaphor makes his private struggle sound like official business.</p>`),
-  3: renderAnalysisNote("literary-device","Understatement · “Not of the highest”",`<p>Calling Soapy’s desperate wish to escape homelessness “not of the highest” deliberately understates his need. The formal phrasing makes the hardship darkly comic.</p>`),
-  4: renderAnalysisNote("literary-device","Alliteration · “Board and bed”",`<p>“Board and bed and congenial company, safe from Boreas and bluecoats” repeats the b sound. The rhythm turns Soapy’s wish for prison into a comic, almost attractive package.</p>`),
-  5: renderAnalysisNote("literary-device","Allusion · Caesar and Brutus",`<p>Soapy compares charity’s hidden demands to Caesar’s trusted friend Brutus: apparent help carries a painful price. A charitable bed requires a bath and a loaf of bread brings personal questioning, so Soapy sees prison as less humiliating.</p>`),
-  14: renderAnalysisNote("literary-device","Dramatic Irony · The broken window",`<p>Readers know Soapy broke the window on purpose to be arrested. The policeman assumes a real criminal would run, so he chases someone else while Soapy is left free.</p>`),
-  17: renderAnalysisNote("literary-device","Simile · The waiter’s voice and eye",`<p>The waiter’s voice is “like butter cakes” and his eye “like the cherry in a Manhattan cocktail.” The comparisons make his voice seem sweet and smooth while his eye appears bright and watchful.</p>`),
-  18: renderAnalysisNote("literary-device","Simile and Metaphor · Rejected arrest",`<p>Soapy rises “as a carpenter’s rule opens,” making his awkward recovery comic. Calling arrest a “rosy dream” reverses its usual meaning: prison is the shelter he hopes to reach.</p>`),
-  25: renderAnalysisNote("literary-device","Metaphor · Ivy and oak",`<p>The young woman plays “the clinging ivy” to Soapy’s “oak.” The metaphor turns their unwanted pairing into an image of a vine wrapped around a sturdy tree, adding comic force to his failed plan.</p>`),
-  27: renderAnalysisNote("literary-device","Hyperbole · The welkin",`<p>Soapy “disturbed the welkin”: his shouting is exaggerated as if it shook the sky. The overstatement makes his desperate attempt to attract a policeman comic.</p>`),
-  30: renderAnalysisNote("literary-device","Allusion and Hyperbole · Arcadia",`<p>Soapy calls the Island “an unattainable Arcadia,” alluding to an idealized Greek paradise. Describing prison as a distant utopia is deliberate exaggeration that shows how badly he wants shelter.</p>`),
-  40: renderAnalysisNote("pov","Point of View · Third-Person Limited",`<p>The third-person narrator stays close to Soapy’s thoughts. Readers understand his plans, frustration, and sudden resolve, even when other characters misread what he is doing.</p>`),
-  41: renderAnalysisNote("literary-device","Onomatopoeia · Sparrows",`<p>The sparrows “twittered sleepily.” “Twittered” faintly echoes their chirping and reinforces the quiet mood before the ironic arrest.</p>`),
-  43: renderAnalysisNote("indirect","Characterization · Soapy",`<p>Soapy’s schemes show resourcefulness and persistence, while his educated, ironic thoughts reveal intelligence beneath his shabby appearance. The anthem awakens a genuine wish to work and regain self-respect.</p>`),
-  48: renderAnalysisNote("literary-device","Situational Irony · The arrest",`<p>Soapy wants prison all day, but every deliberate attempt fails. Once he sincerely resolves to change, he is arrested for loitering and sentenced to the Island.</p>`) + renderAnalysisNote("plot","Plot · Failed schemes and reversal",`<h3>Exposition</h3><p>On a cold New York winter night, Soapy seeks shelter on Blackwell’s Island.</p><h3>Rising Action</h3><p>His planned offenses repeatedly fail to get him arrested.</p><h3>Climax</h3><p>An anthem outside a church awakens his wish to reform.</p><h3>Falling Action and Resolution</h3><p>As he turns toward a new life, a policeman arrests him for loitering; he is sentenced to three months on the Island.</p><p class="reading-plot-chain">Need for shelter → Failed schemes → New resolve → Arrest</p>`) + renderAnalysisNote("theme","Themes · Poverty, justice, and belonging",`<p><strong>Poverty and crime:</strong> Indifference toward the poor can deepen the conditions that push them toward petty crime.</p><p><strong>The American Dream:</strong> A promise of opportunity rings hollow when a person lacks the means to improve his circumstances.</p><p><strong>Power and stereotypes:</strong> Appearance and social status shape who is trusted and who faces consequences.</p><p><strong>Home and community:</strong> Soapy’s search for shelter is also a search for a place where he belongs.</p><p><strong>Arbitrary justice:</strong> The law arrests him only after he sincerely decides to change, exposing the system’s cruel timing.</p>`),
 };
 
 const earlyAutumnTestQuestions: readonly ReadingTestQuestion[] = [
@@ -414,7 +394,7 @@ function addDefinitionsAndExamples(markup: string) {
   }));
 }
 
-export const narrativeWritingMarkup = addDefinitionsAndExamples(String.raw`
+const originalCourse = addDefinitionsAndExamples(String.raw`
     <header class="site-nav" aria-label="Primary navigation">
       <nav class="nav-pill">
         <span id="narrative-home-slot"></span>
@@ -856,15 +836,16 @@ export const narrativeWritingMarkup = addDefinitionsAndExamples(String.raw`
           <p>Soapy is a homeless guy who prefers the warm cell to the cold night under the New York sky. He does everything he can think of in order to draw the attention of the police. However without any success. Until he hears a magical organ anthem.</p>
           <p>O. Henry</p>
         </article>
-        ${renderFullTextArticle({
-          id: "reading-cop-anthem",
-          title: "The Cop and the Anthem",
-          deck: "Soapy tries every way he can imagine to be arrested before winter, until music awakens a different resolve.",
-          author: "O. Henry",
-          paragraphs: copAnthemStoryParagraphs,
-          testQuestions: narrativeBloomQuestions["cop-anthem"],
-          analysisNotes: copAnthemNotes,
-        })}
+        <article class="reading-full-text reading-full-text--has-test-notes" aria-labelledby="reading-cop-anthem-text-title">
+          <header class="reading-full-text-header">
+            <p class="reading-full-text-kicker">FICTION · FULL TEXT</p>
+            <h2 id="reading-cop-anthem-text-title">The Cop and the Anthem</h2>
+            <p class="reading-full-text-deck">Soapy tries every way he can imagine to be arrested before winter, until music awakens a different resolve.</p>
+            <div class="reading-full-text-byline">${renderReadingAuthorBio("O. Henry")}<span>Short fiction</span></div>
+          </header>
+          <div id="cop-reading-slot"></div>
+          <footer>THE END</footer>
+        </article>
       </section>
 
       <section class="slide reading-detail-slide reading-detail-slide--with-text reading-detail-slide--with-test-notes reading-detail-slide--with-analysis-notes" id="reading-detail-early-autumn" aria-labelledby="reading-detail-early-autumn-title">
@@ -876,15 +857,16 @@ export const narrativeWritingMarkup = addDefinitionsAndExamples(String.raw`
           <p>Two former lovers, Bill and Mary, cross paths in Washington Square in New York.</p>
           <p>Langston Hughes</p>
         </article>
-        ${renderFullTextArticle({
-          id: "reading-early-autumn",
-          title: "Early Autumn",
-          deck: "Two former lovers meet by chance in Washington Square and confront the distance that time has placed between them.",
-          author: "Langston Hughes",
-          paragraphs: earlyAutumnStoryParagraphs,
-          testQuestions: earlyAutumnTestQuestions,
-          analysisNotes: earlyAutumnNotes,
-        })}
+        <article class="reading-full-text reading-full-text--has-test-notes" aria-labelledby="reading-early-autumn-text-title">
+          <header class="reading-full-text-header">
+            <p class="reading-full-text-kicker">FICTION · FULL TEXT</p>
+            <h2 id="reading-early-autumn-text-title">Early Autumn</h2>
+            <p class="reading-full-text-deck">Two former lovers meet by chance in Washington Square and confront the distance that time has placed between them.</p>
+            <div class="reading-full-text-byline">${renderReadingAuthorBio("Langston Hughes")}<span>Short fiction</span></div>
+          </header>
+          <div id="autumn-reading-slot"></div>
+          <footer>THE END</footer>
+        </article>
       </section>
 
       <section class="slide reading-detail-slide reading-detail-slide--with-text reading-detail-slide--with-test-notes reading-detail-slide--with-analysis-notes" id="reading-detail-story-hour" aria-labelledby="reading-detail-story-hour-title">
@@ -965,3 +947,22 @@ export const narrativeWritingMarkup = addDefinitionsAndExamples(String.raw`
       <div class="lightbox-inner"><img src="" alt="" /><div><h2 id="lightbox-title"></h2><p></p></div></div>
     </div>
 `);
+
+// Keep the original header, test bank and annotations. Render the reading body
+// only once, in the portal for the active story.
+export const narrativeWritingMarkup = originalCourse.replace(
+  /<section class="slide reading-detail-slide [^>]*id="reading-detail-([a-z-]+)"[^>]*>[\s\S]*?<footer>THE END<\/footer>[\s\S]*?<\/section>/g,
+  (section:string, slug:string) => {
+    if (!["necklace", "fat", "after-twenty", "last-leaf", "flowers", "egg", "days-wait", "short-story", "story-hour", "trifles"].includes(slug)) return section;
+    const start=section.indexOf("</header>")+9;
+    const end=section.lastIndexOf("<footer>");
+    if(start<9||end<start) return section;
+    const source=section.slice(start,end);
+    const notes=source.match(/<details [^>]*class="reading-analysis-note[^"]*"[^>]*>[\s\S]*?<\/details>/g)??[];
+    const questions=source.match(/<aside class="reading-test-notes"[\s\S]*?<\/aside>/)?.[0]??"";
+    const archive=((slug==="necklace"?"":questions)+notes.join("")).replace(/ class="[^"]*"/g,"");
+    return section.slice(0,start).replace('class="slide ', 'class="slide extended-reading ')+
+      `<div class="extended-slot" data-lesson="${slug}"></div>`+
+      (archive?`<details class="reading-archive"><summary>${slug==="necklace"?"Original notes":"Original notes &amp; exercises"}</summary>${archive}</details>`:"")+section.slice(end);
+  }
+);

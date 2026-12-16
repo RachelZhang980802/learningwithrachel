@@ -162,34 +162,29 @@ export const writingSampleAnswers: readonly WritingSampleAnswer[] = [
     sampleSource: { label: "Simply IELTS · first impressions sample", url: "https://simplyielts.com/first-impressions-of-character-cambridge-ielts-18-writing-task-2/" }
   },
   {
-    introduction: "Some people prefer friends who nearly always share their opinions, while others welcome friends who are willing to challenge them from time to time. I appreciate the comfort of agreement when I need support, but value the freedom to disagree more when a decision matters.",
-    anchors: ["Comfort of agreement", "Freedom to disagree"],
+    introduction: "Marriage has been a fundamental institution across cultures for centuries. In today’s world, marked by soaring living costs and economic uncertainty, some people choose a partner primarily for financial security, whereas others insist that marriage should be based purely on love. As for me, although material conditions can offer a higher standard of living and predictability, I support the stance that a marriage nurtured by love brings deeper emotional fulfilment and a more congenial family atmosphere.",
+    anchors: ["Emotional fulfillment", "A caring home"],
     body: [
       {
         practiceElement: "evaluation",
-        point: "The comfort of agreement matters when a friend under pressure needs practical help and someone who understands their priorities.",
-        explanation: "Much of the comfort comes from knowing that the other person understands what is at stake before you have finished explaining it.",
-        example: "A student who gives up a weekend trip to visit her grandfather might welcome a friend who simply offers to take her shift at the campus café.",
-        evaluation: "If every such choice prompted a debate about her priorities, she might eventually stop mentioning the things that worried her most.",
-        link: "Shared values can therefore make a friendship a place where it is safe to ask for help.",
+        point: "Undeniably, those who prioritise financial security argue from a pragmatic standpoint.",
+        explanation: "For many couples, the immediate concern is how to cope with day-to-day financial pressure, so choosing a partner with stable income can make married life more manageable.",
+        example: "In China, for example, it is common for marriage to be linked with practical prerequisites such as housing and transport, since these reduce disputes over rent, commuting, and child-related spending from the outset.",
+        evaluation: "Beyond present expenses, financial security is also valued as a buffer against future shocks, such as unemployment, medical emergencies, or an unexpected downturn. For instance, a spouse with a steady job and social insurance can help the household stay afloat during a layoff or a serious illness, buying time to recover rather than forcing the couple into constant conflict.",
+        link: "In a sense, overlooking financial realities in marriage may result in persistent disputes, thereby undermining trust and affection.",
       },
       {
         practiceElement: "link",
-        citations: {
-          explanation: [{ source: "inquire", label: "Kirkpatrick, 2020, Beauvoir on freedom", passage: "with projects for her life that must be of her choosing" }],
-          evaluation: [{ source: "unit", label: "Minatoya, Courage, Chie and Naomi’s final exchange" }],
-        },
-        point: "The freedom to disagree matters more when a friend is about to make a decision based on an assumption they have never tested.",
-        explanation: "In her essay on Simone de Beauvoir, Kate Kirkpatrick explains that caring for someone involves giving them room to choose what to do with their own life.",
-        example: "Suppose I am about to turn down a scholarship because I assume my family wants me nearby, and a friend asks whether I have actually asked them.",
-        evaluation: "In Courage, Chie expects Naomi to laugh at Akira’s proposal, but Naomi’s answer reveals a choice her mother had barely thought possible.",
-        link: "A friend who asks what I actually want gives me the same chance to speak for myself.",
+        point: "However, a marriage grounded in love offers benefits—emotional fulfilment and loving parenting—that money cannot replicate.",
+        explanation: "At its core, love provides emotional pleasure and psychological security: when partners feel valued and understood, everyday life becomes less about mere survival and more about shared meaning.",
+        example: "For example, after a stressful day at work, a supportive spouse who listens without judgement and offers reassurance can significantly reduce anxiety, making the home a place of recovery rather than another battlefield.",
+        evaluation: "Beyond individual well-being, love also helps cultivate a healthier family environment for children. A love-based marriage, for instance, shows children how to communicate with empathy and resolve conflicts respectfully; over time, they may internalise these patterns as a stable template for relationships, and later reproduce in their own parenting, thereby strengthening intergenerational bonds.",
+        link: "Nevertheless, financial stability does not ensure marital well-being; without love, long-term companionship and family cohesion are difficult to sustain.",
       },
     ],
-    conclusion: "Agreement can carry a friend through a hard day, but honest disagreement can change a decision that will shape years of that friend’s life. I would choose the friend with whom either conversation is possible.",
-    readingConnection: "Courage supplies Chie’s mistaken expectation. The scholarship example applies Kirkpatrick’s account of respecting the other person’s choices to a friendship.",
-    inquireSource: { label: "Kate Kirkpatrick · Love Is a Joint Project · Aeon", url: "https://aeon.co/essays/simone-de-beauvoirs-authentic-love-is-a-project-of-equals" },
-    sampleSource: { label: "Simply IELTS · friendship sample", url: "https://simplyielts.com/friends-with-the-same-opinions-cambridge-ielts-14-writing-task-2/" }
+    conclusion: "To conclude, money can purchase comfort and reduce uncertainty, but it cannot replace the emotional bonds that give life direction and family cohesion. A love-based marriage does not merely benefit two individuals; it also cultivates empathy, cooperation, and psychological security that ripple outward through children and, ultimately, the wider community.",
+    readingConnection: "In Courage, Chie expects Naomi to laugh at Akira’s proposal, but Naomi’s response makes Chie reconsider what her daughter wants. What would you want Naomi and Akira to discuss about their life together before they marry?",
+    sampleSource: { label: "What Makes a Good Marriage?", url: "/writing-tasks?article=05" }
   },
   {
     introduction: "Some predict that once everything people want to read is freely available online, nobody will buy printed books or newspapers. I expect print sales to fall, but I doubt they will disappear altogether because some readers will still pay for good reporting or buy a copy to keep.",
