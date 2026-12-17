@@ -1671,6 +1671,15 @@ function ReadingPage({ article, index, showMuckRakeIntro, onOpenMuckRakeIntro, o
       <header className="article-header">
         <p className="eyebrow">TEXT {article.number} · {article.theme}</p>
         <h1><a className="article-source-link" href={articleSourceLinks[article.number]} target="_blank" rel="noopener noreferrer" title="Open the original WeChat article">{article.title}</a></h1>
+        {article.number === "08" && getLesson(article.number)?.vocabulary.filter(word => word.titleOnly).map(word => (
+          <button key={word.sourceRow} type="button" className="vocabulary-highlight"
+            aria-label={`查看标题词 ${word.word} 的词汇卡`}
+            onClick={() => {
+              setVocabularyTarget({ sentence: word.occurrences[0], sourceRow: word.sourceRow });
+              setAnalysisMode(true);
+              window.scrollTo(0, 0);
+            }}>Title word · {word.word}</button>
+        ))}
         {index === 0 ? (
           <button
             type="button"

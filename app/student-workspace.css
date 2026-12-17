@@ -355,3 +355,15 @@
 .library-grammar-preview header { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .45rem; }
 .library-grammar-preview header button { min-width: 2.4rem; min-height: 2.4rem; font: 1.4rem/1 system-ui; cursor: pointer; }
 .library-grammar-preview img { aspect-ratio: auto; max-height: 79dvh; }
+
+.word-primary > .word-context-picture {
+  width: min(100%, 384px);
+  margin: 16px auto 22px;
+  cursor: zoom-in;
+}
+.word-primary > .word-context-picture img {
+  height: auto;
+  max-height: none;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgb(83 55 31 / 10%);
+}

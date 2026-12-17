@@ -160,6 +160,12 @@ function PendingPdfWords({ lesson, sentence, initialSourceRow }: { lesson: Lesso
     : lesson.articleId === "03" ? article03PressExamples[entry.sourceRow] : article04to05PressExamples[lesson.articleId]?.[entry.sourceRow];
   const showPress = Boolean(pressExample) || !(lesson.articleId === "05" && entry.word === "yoshi");
   const curated = baseCurated && contextual ? { ...baseCurated, ...contextual } : baseCurated;
+  const illustration = curated?.contextImage ?? (curated
+    ? {
+        src: `/library-context/${lesson.articleId}-${entry.sourceRow}${contextual ? "-" + sentence.id : ""}.webp`,
+        alt: `${entry.word} — ${curated.english}`,
+      }
+    : undefined);
   const recording = ({ ...localAudio, ...article06LocalAudio, ...article07LocalAudio, ...article08LocalAudio, ...article09LocalAudio, ...article10LocalAudio } as Record<string, Record<string, { file: string }>>)[lesson.articleId]?.[String(entry.sourceRow)];
   const pending = (heading: string) => <div className="word-related"><section><h3>{heading}</h3><p className="study-pending">{["06", "07"].includes(lesson.articleId) ? "已收到你提供的词典资料，正在逐词核对整理。" : "等待你提供词典资料后整理。"}</p></section></div>;
   const cards: WordFileCard[] = [
@@ -169,10 +175,6 @@ function PendingPdfWords({ lesson, sentence, initialSourceRow }: { lesson: Lesso
       <section className="word-context-meaning">
         <h3>Meaning in context <span className="word-sense-pos">{curated.contextPartOfSpeech ?? curated.partOfSpeech}</span></h3>
         <p className="word-definition word-definition-en" lang="en">{curated.english}</p>
-        {curated.contextImage && <a className="word-picture word-context-picture" href={curated.contextImage.src} target="_blank" rel="noopener noreferrer">
-          <img src={curated.contextImage.src} alt={curated.contextImage.alt} width={curated.contextImage.width} height={curated.contextImage.height} loading="lazy"/>
-          <span>↗ 查看原图</span>
-        </a>}
         <p className="word-definition word-definition-zh" lang="zh-CN">{curated.chinese}</p>
         {curated.dictionaryExample && <details className="word-context-example">
           <summary>{curated.dictionaryExample.source.startsWith("Oxford") ? "Oxford example · 牛津例句" : "Example · 例句"}</summary>
@@ -183,6 +185,10 @@ function PendingPdfWords({ lesson, sentence, initialSourceRow }: { lesson: Lesso
           </div>
         </details>}
       </section>
+      {illustration && <a className="word-picture word-context-picture" href={illustration.src} target="_blank" rel="noopener noreferrer" aria-label={`查看 ${entry.word} 的语境配图`}>
+        <img key={illustration.src} src={illustration.src} alt={illustration.alt} loading="lazy" decoding="async"/>
+        <span>↗ 查看原图</span>
+      </a>}
       {curated.image && <a className="word-picture" href={curated.image} target="_blank" rel="noopener noreferrer" aria-label={`查看 ${entry.word} 原图`}><img src={curated.image} alt={`${entry.word} · 词汇配图`} loading="lazy"/><span>↗ 查看原图</span></a>}
       {curated.otherMeanings.length > 0 && <section className="word-other"><h3>Other meanings</h3><MeaningExamples word={entry.word} items={curated.otherMeanings} useCatalog={false}/></section>}
       {curated.otherMeaningsStatus === "reviewed_single_sense" && <section className="word-other"><h3>Other meanings</h3><p className="word-single-sense">本词或表达没有需要另列的其他常用义项。</p></section>}
