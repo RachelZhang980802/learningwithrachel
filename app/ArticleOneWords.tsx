@@ -82,7 +82,7 @@ export function ArticleOneWords({ sentence, text, initialSourceRow, contextAdorn
   ];
   groups.forEach(group => {
     const items = parsed.filter(item => group.matches(item.title));
-    if (items.length || group.id === "collocations") cards.push({ ...group, content: <div className="word-related">{items.map((item, index) => <section key={index}><h3>{labels[item.title] ?? item.title}</h3>{item.title === "Pattern & Collocation" ? <CollocationLines values={item.content.split("\n").filter(Boolean)}/> : <p>{item.content}</p>}</section>)}{group.id === "collocations" && <WordFamilyTreeGame root={family?.root ?? entry.word} entries={familyEntries} distinctions={family?.distinctions}/>}</div> });
+    if (items.length || group.id === "collocations") cards.push({ ...group, content: <div className="word-related">{items.map((item, index) => <section key={index}><h3>{labels[item.title] ?? item.title}</h3>{item.title === "Pattern & Collocation" ? <CollocationLines values={item.content.split("\n").filter(Boolean)}/> : <p>{item.content}</p>}</section>)}{group.id === "collocations" && <WordFamilyTreeGame key={entry.sourceRow} article="01" row={entry.sourceRow} root={family?.root ?? entry.word} entries={familyEntries} distinctions={family?.distinctions} rootClue={(!family?.root || family.root.toLowerCase() === entry.word.toLowerCase()) && entry.partOfSpeech ? `${entry.partOfSpeech} ${entry.definition}` : undefined}/>}</div> });
   });
   const hasPressExample = Boolean(entry.examples?.trim() && entry.examples.trim() !== "—");
   const pressExample = parsePressExample(entry.examples ?? "");

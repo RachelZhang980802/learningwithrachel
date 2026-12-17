@@ -24924,7 +24924,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
       }
     ],
     "exerciseVocabularyPrompts": [
-      "completely ready for sth. or to do sth.",
+      "the middle value in an ordered set of measurements, or the average of the two middle values",
       "to make sb. feel very excited and enthusiastic about sth."
     ],
     "exerciseChoicePrompt": "Which of the following underlined words is closest in meaning to the one in the sentence \"In a key clinical trial, patients who got the pill, daraxonrasib, lived twice as long as those who got.\" ?",
@@ -24960,7 +24960,7 @@ export const aprilSeptemberMoreArticles: readonly JanuaryMoreArticle[] = [
     ],
     "exerciseTranslationPrompt": "预计绝大部分费用将由保险覆盖，患者需自付部分费用，具体金额因人而异。",
     "answerVocabularyList": [
-      "poised",
+      "median",
       "electrify"
     ],
     "answerChoice": "B",

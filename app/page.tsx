@@ -1,4 +1,6 @@
 "use client";
+import { courseVocabulary } from "./courseVocabulary";
+import { HomeLanding, courseUrls, type HomeCourse } from "./HomeLanding";
 import { ArchiveToolbar, useArchiveTarget } from "./ArchiveToolbar";
 import { allMoreArticles } from "./archive-catalog";
 import type { JanuaryMoreArticle } from "./january-more-articles";
@@ -9,6 +11,7 @@ import { CSSProperties, Fragment, useContext, useEffect, useMemo, useRef, useSta
 import { taylorCommencementArticle } from "./taylor-commencement";
 import { TaylorVocabularyArticleBody } from "./TaylorVocabularyNotes";
 import { BrooksVocabularyArticleBody, VocabularyArticleBody, type VocabularyNoteTerm } from "./BrooksVocabularyNotes";
+import { PublicationExercises } from "./PublicationExercises";
 import { AnswerBlank } from "./CommencementExercises";
 import { CrawfordVocabularyArticleBody } from "./CrawfordVocabularyNotes";
 import { HarvardVocabularyArticleBody } from "./HarvardVocabularyNotes";
@@ -63,7 +66,7 @@ import { StructureDiagram } from "./ClauseMemo";
 import { ClauseEntry } from "./ClauseEntry";
 import { VocabularyParagraph, vocabularyMatches as article01VocabularyMatches, type VocabularyTarget } from "./ArticleVocabulary";
 import { ArticleOneWords } from "./ArticleOneWords";
-import { LessonVocabularyParagraph, LessonVocabularyTitle, LessonWords, LessonStructure, LessonActivities } from "./ArticleLessonContent";
+import { LessonVocabularyParagraph, LessonWords, LessonStructure, LessonActivities } from "./ArticleLessonContent";
 import { getLesson, paragraphSegments, vocabularyMatches as lessonVocabularyMatches } from "./articleLessons";
 import { GrammarLegend, grammarRole } from "./GrammarLegend";
 import { PendingWordWorkspace } from "./WordFileDesk";
@@ -75,7 +78,7 @@ import { notebookPanelsForSentence } from "./notebookPanels";
 import { ArticleOneQuiz } from "./ArticleOneQuiz";
 import { articles02to05QuizData } from "./articles02to05QuizData";
 import { articles06to10QuizData } from "./articles06to10QuizData";
-import { TextImageLetterHero } from "./TextImageLetterHero";
+import "./library-art.css";
 import { isNarrativeCourseHash, NarrativeWritingCourse } from "./NarrativeWritingCourse";
 import { XiumiArticleShelf } from "./XiumiArticleShelf";
 import { toMediaUrl } from "./mediaUrl";
@@ -224,6 +227,19 @@ function canUseEditorialDropCap(articleId: string, paragraph: string) {
 }
 
 
+const articleSourceLinks: Record<string, string> = {
+  "01": "https://mp.weixin.qq.com/s/wm3mKdB5jDXk8vD74iJJlA",
+  "02": "https://mp.weixin.qq.com/s/PZ-DL0WtMYPdzcqxa3cb-Q",
+  "03": "https://mp.weixin.qq.com/s/FkIo069_js0u6SdPEIsFEg",
+  "04": "https://mp.weixin.qq.com/s/o9uiOr4lEHoPH1HOv5QrCg",
+  "05": "https://mp.weixin.qq.com/s/RbTqFC-n4qJ4-93iJSAGlA",
+  "06": "https://mp.weixin.qq.com/s/0d_w2XQomUSwJ_Oa1n3ghQ",
+  "07": "https://mp.weixin.qq.com/s/5UVnjLMRa3aIgRTRk2Kt7w",
+  "08": "https://mp.weixin.qq.com/s/SFuvgoo0qmXgcQ9MBfUvSQ",
+  "09": "https://mp.weixin.qq.com/s/ke684Geckhh-TloAxaxmdQ",
+  "10": "https://mp.weixin.qq.com/s/EQ37gmJVZ2aOJ9LeTN7COA",
+};
+
 const articles: Article[] = [
   { number: "01", title: "I Become a Student", author: "Lincoln Steffens", theme: "Education", image: "https://assets.negentropylearning.com.cn/media/covers/01-student.webp" },
   { number: "02", title: "Should the Robots Be Taxed?", author: "Kumar Sachidanandam", theme: "Technology", image: "https://assets.negentropylearning.com.cn/media/covers/02-taxed.webp" },
@@ -315,7 +331,7 @@ function relativePosition(index: number, active: number) {
   let distance = index - active;
   const half = articles.length / 2;
   if (distance > half) distance -= articles.length;
-  if (distance < -half) distance += articles.length;
+  if (distance <= -half) distance += articles.length;
   return distance;
 }
 
@@ -333,7 +349,7 @@ function Header({ view, onNavigate, onHome }: { view: View; onNavigate: (view: V
     <header className="site-header">
       <Brand className="wordmark" href={view === "index" ? "/" : undefined} onClick={view === "index" ? undefined : onHome ?? (() => onNavigate("library"))} aria-label="Learning with Rachel home">
         <span className="ink-mark" aria-hidden="true">
-          <img src="https://assets.negentropylearning.com.cn/media/brand/fat-cat-wordmark.png" alt="" />
+          <img src={view === "library" ? "/home/gallery/cat.webp" : "https://assets.negentropylearning.com.cn/media/brand/fat-cat-wordmark.png"} alt="" />
         </span>
         <span className="brand-name">NegentropyLearning</span>
       </Brand>
@@ -383,90 +399,6 @@ function PrimaryNavigation({ current, onNavigate }: { current: Section; onNaviga
   );
 }
 
-const homeCourses = [
-  {
-    id: "narrative",
-    title: ["Narrative", "Writing"],
-    image: "https://assets.negentropylearning.com.cn/home/narrative-writing.jpg",
-    paper: "#bcc6ad",
-    ink: "#233b55",
-  },
-  {
-    id: "expository",
-    title: ["Expository", "Writing"],
-    image: "https://assets.negentropylearning.com.cn/home/expository-writing.jpg",
-    paper: "#dfaaa1",
-    ink: "#4c3036",
-  },
-  {
-    id: "integrated",
-    title: ["Integrated", "English"],
-    image: "https://assets.negentropylearning.com.cn/home/integrated-english.jpg",
-    paper: "#e8c97b",
-    ink: "#3c3b34",
-  },
-  {
-    id: "culture",
-    title: ["Western", "Culture"],
-    image: "https://assets.negentropylearning.com.cn/home/western-culture.webp",
-    paper: "#bdcbd7",
-    ink: "#26394c",
-  },
-] as const;
-
-const courseUrls = {
-  narrative: "/#cover",
-  expository: "/?open=expository",
-  integrated: "/?open=library",
-  culture: "/western-culture/index.html",
-} as const;
-
-type HomeCourse = keyof typeof courseUrls;
-
-function HomeLanding({ onNavigate, onOpenCourse }: {
-  onNavigate: (section: Section) => void;
-  onOpenCourse: (course: HomeCourse) => void;
-}) {
-  return (
-    <main className="learning-home">
-      <PrimaryNavigation current="home" onNavigate={onNavigate} />
-      <section className="learning-home-hero" aria-labelledby="learning-home-title">
-        <h1 id="learning-home-title" className="learning-brand-title">Learning with Rachel</h1>
-        <div className="learning-course-grid" aria-label="Learning paths">
-          {homeCourses.map((course, index) => (
-            <a
-              key={course.id}
-              href={courseUrls[course.id]}
-              onClick={(event) => {
-                // Keep native new-tab/window behavior, but do not reload all
-                // course data for an ordinary click within the learning app.
-                if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-                event.preventDefault();
-                onOpenCourse(course.id);
-              }}
-              className="learning-course-card"
-              style={{ "--card-paper": course.paper, "--card-ink": course.ink, "--card-index": index } as CSSProperties}
-              aria-label={`Open ${course.title.join(" ")}`}
-            >
-              <span className="learning-course-image">
-                <img src={course.image} alt="" draggable="false" decoding="async" loading={index === 0 ? "eager" : "lazy"} fetchPriority={index === 0 ? "high" : "auto"} />
-              </span>
-              <span className="learning-course-meta">
-                <span className="learning-card-dots" aria-hidden="true" />
-                <strong className="learning-course-title">
-                  <span>{course.title[0]}</span>
-                  <span>{course.title[1]}</span>
-                </strong>
-              </span>
-            </a>
-          ))}
-        </div>
-      </section>
-
-    </main>
-  );
-}
-
 function LearningSectionPage({
   section,
   writingTrack,
@@ -488,6 +420,7 @@ function LearningSectionPage({
         <p>{isWriting ? "WRITING STUDIO" : "CULTURE ARCHIVE"}</p>
         <h1 id="learning-section-title">{title}</h1>
         <span>Learning with Rachel</span>
+        {isWriting && writingTrack === "expository" && <a href="/writing-tasks">Explore writing tasks →</a>}
         {isWriting && <a href="/narrative-course/books/landing.html">Browse writing books →</a>}
         <button type="button" className="learning-secondary-back" onClick={() => onNavigate("home")}>← Back home</button>
       </section>
@@ -497,7 +430,7 @@ function LearningSectionPage({
 
 export default function Home() {
   const writingEntry = useContext(WritingEntry);
-  const [active, setActive] = useState(0);
+  const [active, setActive] = useState(4);
   const [view, setView] = useState<View>(writingEntry ? "index" : "library");
   const [section, setSection] = useState<Section>(writingEntry ? "reading" : "home");
   const [writingTrack, setWritingTrack] = useState<WritingTrack>("narrative");
@@ -526,7 +459,7 @@ export default function Home() {
       }
     };
     try {
-      const saved = Number(sessionStorage.getItem("close-reading-active"));
+      const saved = Number(sessionStorage.getItem("close-reading-active") ?? 4);
       if (Number.isInteger(saved) && saved >= 0 && saved < articles.length) setActive(saved);
     } catch { /* Course navigation also works when browser storage is unavailable. */ }
     restoreLocation();
@@ -551,6 +484,28 @@ export default function Home() {
     };
     window.addEventListener("keydown", handleKey);
     return () => window.removeEventListener("keydown", handleKey);
+  }, [section, view]);
+
+  const [slidesPaused, setSlidesPaused] = useState(false);
+  const [fanHovered, setFanHovered] = useState(false);
+  const [fanFocused, setFanFocused] = useState(false);
+  const playing = section === "reading" && view === "library" && !slidesPaused && !fanHovered && !fanFocused;
+
+  useEffect(() => {
+    if (!playing) return;
+    const timer = window.setInterval(() => {
+      if (!document.hidden && touchStart.current === null) {
+        setActive(value => (value + 1) % articles.length);
+      }
+    }, 4500);
+    return () => window.clearInterval(timer);
+  }, [playing, active]);
+
+  useEffect(() => {
+    if (view !== "library" || section !== "reading") {
+      setFanHovered(false);
+      setFanFocused(false);
+    }
   }, [section, view]);
 
   const navigate = (destination: View) => {
@@ -605,7 +560,7 @@ export default function Home() {
   };
 
   if (section === "home") {
-    return <HomeLanding onNavigate={openSection} onOpenCourse={openCourse} />;
+    return <HomeLanding onOpenCourse={openCourse} />;
   }
 
   if (section === "writing" && writingTrack === "narrative") {
@@ -633,81 +588,62 @@ export default function Home() {
   const current = articles[active];
 
   return (
-    <main className="library-page">
-      <div className="library-embroidery" aria-hidden="true">
-        <img className="library-embroidery-flower library-embroidery-flower-left" src="https://assets.negentropylearning.com.cn/media/library-background/embroidery-left.png" alt="" draggable={false} />
-        <img className="library-embroidery-flower library-embroidery-flower-right" src="https://assets.negentropylearning.com.cn/media/library-background/embroidery-right.png" alt="" draggable={false} />
-      </div>
+    <main className="library-page library-art">
       <Header view={view} onNavigate={navigate} onHome={() => openSection("home")} />
-
-      <section className="hero" aria-labelledby="library-title">
-        <TextImageLetterHero lines={["Read", "between the lines"]} />
-      </section>
-
-      <section className="carousel-section" aria-roledescription="carousel" aria-label="Ten close-reading texts">
-        <div
-          className="carousel-shell"
-          onTouchStart={(event) => { touchStart.current = event.touches[0].clientX; }}
-          onTouchEnd={(event) => {
-            if (touchStart.current === null) return;
-            const delta = event.changedTouches[0].clientX - touchStart.current;
-            if (Math.abs(delta) > 48) delta > 0 ? previous() : next();
-            touchStart.current = null;
-          }}
+      <div className="lily-stage">
+        <h1 id="library-title">Read <span>between the lines</span></h1>
+        <section aria-roledescription="carousel" aria-label="Ten close-reading texts"
+          onFocus={event => setFanFocused(event.target.matches(":focus-visible") && !event.target.closest(".lily-playback"))}
+          onBlur={() => setFanFocused(false)}
         >
-          <svg className="clip-defs" width="0" height="0" aria-hidden="true">
-            <defs>
-              <clipPath id="continuousArc" clipPathUnits="objectBoundingBox">
-                <path d="M0,0 C0.18,0.18 0.82,0.18 1,0 L1,1 C0.82,0.82 0.18,0.82 0,1 Z" />
-              </clipPath>
-            </defs>
-          </svg>
-          <div className="arc-window">
+          <div className="lily-fan"
+            onPointerMove={event => { if (event.pointerType === "mouse") setFanHovered(true); }}
+            onPointerLeave={() => setFanHovered(false)}
+            onTouchCancel={() => { touchStart.current = null; }}
+            onTouchStart={(event) => { touchStart.current = event.touches[0].clientX; }}
+            onTouchEnd={(event) => {
+              if (touchStart.current === null) return;
+              const delta = event.changedTouches[0].clientX - touchStart.current;
+              if (Math.abs(delta) > 48) delta > 0 ? previous() : next();
+              touchStart.current = null;
+            }}
+          >
             {articles.map((article, index) => {
-              const position = relativePosition(index, active);
-              const visible = Math.abs(position) <= 3;
+              const offset = relativePosition(index, active);
               return (
-                <button
-                  key={article.number}
-                  className={`cover-card ${position === 0 ? "is-active" : ""}`}
-                  style={{ "--offset": position, "--depth": Math.abs(position) } as CSSProperties}
+                <button key={article.number} className="lily-cover"
+                  style={{ "--step": offset, zIndex: 5 - Math.abs(offset) } as CSSProperties}
+                  data-depth={Math.abs(offset)}
+                  tabIndex={offset === 0 ? 0 : -1}
                   onClick={() => openReading(index)}
-                  tabIndex={visible ? 0 : -1}
-                  aria-label={`Enter ${article.title}`}
-                  aria-hidden={!visible}
-                >
-                  <img src={article.image} alt="" draggable="false" />
-                  <span className="wash" aria-hidden="true" />
-                  <span className="cover-number">{article.number}</span>
-                  <span className="cover-copy">
-                    <strong>{article.title}</strong>
-                    <em>{article.author}</em>
-                    {position === 0 && <small>ENTER TEXT</small>}
-                  </span>
+                  aria-label={`Enter ${article.title}`}>
+                  <img src={article.image.replace(/^.*\//, "/library-art/")} alt="" draggable={false} />
+                  <span>{article.number}</span>
                 </button>
               );
             })}
           </div>
-        </div>
-
-        <div className="carousel-meta" aria-live="polite">
-          <div className="article-caption">
-            <span>{current.number} / 10</span>
-            <p>{current.theme}</p>
-          </div>
-          <div className="carousel-controls">
+          <div className="lily-controls">
             <button onClick={previous} aria-label="Previous text"><Arrow direction="left" /></button>
+            <div aria-live={playing ? "off" : "polite"} aria-atomic="true">
+              <span>{current.number} / 10</span>
+              <button className="lily-title" data-long={current.title.length > 18} onClick={() => openReading(active)}>{current.title}</button>
+              <em>{current.author}</em>
+            </div>
             <button onClick={next} aria-label="Next text"><Arrow direction="right" /></button>
           </div>
-          <div className="number-index" aria-label="Jump to a text">
+          <div className="lily-dots" aria-label="Jump to a text">
+            <button className="lily-playback" aria-label={slidesPaused ? "Play slideshow" : "Pause slideshow"} onClick={() => setSlidesPaused(value => !value)}>
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path d={slidesPaused ? "M4 2L14 8L4 14Z" : "M3 2H6V14H3ZM10 2H13V14H10Z"} />
+              </svg>
+            </button>
             {articles.map((article, index) => (
-              <button key={article.number} className={index === active ? "is-active" : ""} onClick={() => setActive(index)} aria-label={`Text ${article.number}: ${article.title}`}>
-                {article.number}
-              </button>
+              <button key={article.number} aria-current={index === active} onClick={() => setActive(index)} aria-label={`Text ${article.number}: ${article.title}`} />
             ))}
           </div>
-        </div>
-      </section>
+        </section>
+      </div>
       <XiumiArticleShelf />
 
 
@@ -1249,6 +1185,7 @@ function InquireLab({ onNavigate, onHome }: { onNavigate: (view: View) => void; 
                 <h1><a href={selectedResourceData?.url} target="_blank" rel="noreferrer">{taylorCommencementArticle.title}</a></h1>
                 <p className="inquire-publication-byline">{taylorCommencementArticle.byline}</p>
                 <TaylorVocabularyArticleBody />
+                <PublicationExercises article={taylorCommencementArticle} />
               </> : isCommencementArticle ? <>
                 <p className="eyebrow">EXTERNAL READING · THE ATLANTIC · EXCERPT</p>
                 <h1><a href={selectedResourceData?.url} target="_blank" rel="noreferrer">{commencementArticle.title}</a></h1>
@@ -1275,6 +1212,7 @@ function InquireLab({ onNavigate, onHome }: { onNavigate: (view: View) => void; 
                 {selectedJanuaryArticle ? <JanuaryExternalArticleBody key={selectedJanuaryArticle.key} article={selectedJanuaryArticle} /> : selectedFeatureArticle === h1bVisaArticle ? <H1BVisaArticleBody article={selectedFeatureArticle} /> : selectedFeatureArticle === chinaClimateLeaderArticle ? <ChinaClimateVocabularyArticleBody /> : selectedFeatureArticle === foxEyeArticle ? <FoxEyeVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === caseAgainstTravelArticle ? <CaseAgainstTravelVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === hanKangArticle ? <HanKangVocabularyArticleBody paragraphs={[selectedFeatureArticle.dek, ...selectedFeatureArticle.paragraphs]} /> : selectedFeatureArticle === orientalismArticle ? <OrientalismVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === livingCityArticle ? <LivingCityArticleBody article={selectedFeatureArticle} /> : selectedFeatureArticle === loveJointArticle ? <LoveJointVocabularyArticleBody /> : selectedFeatureArticle === healthyUnhealthyLoveArticle ? <HealthyLoveVocabularyArticleBody /> : selectedFeatureArticle === gaslightArticle ? <GaslightVocabularyArticleBody /> : selectedFeatureArticle === catLadiesArticle ? <CatLadiesVocabularyArticleBody sourceUrl={publicationSource} /> : selectedFeatureArticle === stereotypesArticle ? <StereotypesVocabularyArticleBody /> : selectedFeatureArticle === diversityArticle ? <DiversityVocabularyArticleBody /> : selectedFeatureArticle === womenLeadersArticle ? <WomenLeadersVocabularyArticleBody /> : selectedFeatureArticle === raiseABullyArticle ? <RaiseABullyVocabularyArticleBody /> : selectedFeatureArticle === parentifiedChildArticle ? <>{selectedFeatureArticle.dek && <p className="inquire-publication-dek">{selectedFeatureArticle.dek}</p>}<ParentifiedChildVocabularyArticleBody /></> : selectedFeatureArticle === dictionaryArticle ? <DictionaryVocabularyArticleBody /> : selectedFeatureArticle === aiMathArticle ? <AiMathVocabularyArticleBody /> : selectedFeatureArticle === carHandlesArticle ? <>{selectedFeatureArticle.dek && <p className="inquire-publication-dek">{selectedFeatureArticle.dek}</p>}<CarHandlesVocabularyArticleBody /></> : selectedFeatureArticle === deepSeekArticle ? <DeepSeekVocabularyArticleBody /> : selectedFeatureArticle === columbiaArticle ? <ColumbiaVocabularyArticleBody /> : selectedFeatureArticle === harvardArticle ? <HarvardVocabularyArticleBody dek={selectedFeatureArticle.dek} /> : <>{selectedFeatureArticle.dek && <p className="inquire-publication-dek">{selectedFeatureArticle.dek}</p>}{selectedFeatureArticle === individualismArticle ? <CrawfordVocabularyArticleBody /> : selectedFeatureArticle === slateArticle ? <SlateVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === readingIsAViceArticle ? <ViceVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === liZiqiArticle ? <LiZiqiVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} /> : selectedFeatureArticle === tokyoArticle ? <TokyoVocabularyArticleBody paragraphs={selectedFeatureArticle.paragraphs} sectionHeadings={selectedFeatureArticle.sectionHeadings} /> : <div className="inquire-publication-body">{selectedFeatureArticle.paragraphs.map((paragraph, paragraphIndex) => selectedFeatureArticle.sectionHeadings?.includes(paragraph)
                   ? <Fragment key={paragraphIndex}><h2 className="inquire-publication-section-title">{paragraph}</h2>{selectedFeatureArticle.paragraphTranslations?.[paragraphIndex] && <details className="supplementary-translation"><summary aria-label="展开或收起本段中文翻译" title="点击 ☞ 查看本段中文翻译"><span aria-hidden="true">☞</span></summary><p lang="zh-CN">{selectedFeatureArticle.paragraphTranslations[paragraphIndex]}</p></details>}</Fragment>
                   : <Fragment key={paragraphIndex}><p className={selectedFeatureArticle.quoteParagraphIndexes?.includes(paragraphIndex) ? "inquire-publication-quote" : undefined}>{paragraph}</p>{selectedFeatureArticle.paragraphTranslations?.[paragraphIndex] && <details className="supplementary-translation"><summary aria-label="展开或收起本段中文翻译" title="点击 ☞ 查看本段中文翻译"><span aria-hidden="true">☞</span></summary><p lang="zh-CN">{selectedFeatureArticle.paragraphTranslations[paragraphIndex]}</p></details>}</Fragment>)}</div>}</>}
+                <PublicationExercises key={selectedFeatureArticle.title} article={selectedFeatureArticle} />
               </> : <>
                 <p className="eyebrow">EXTERNAL READING</p>
                 <h1>{selectedResourceData?.url ? <a href={selectedResourceData.url} target="_blank" rel="noreferrer">{selectedResourceData.title}</a> : selectedResourceData?.title}</h1>
@@ -1460,15 +1398,14 @@ function JanuaryExternalArticleBody({ article }: { article: JanuaryMoreArticle }
       unicodeWordBoundaries
     />
     <section className="january-exercises" aria-labelledby={`${article.key}-exercises-title`}>
-      <hr />
       <h2 id={`${article.key}-exercises-title`}>Exercises</h2>
       <section className="january-exercises-question">
         <h3>1. Vocabulary in Context</h3>
-        {article.exerciseVocabularyPrompts.map((prompt, index) => <p key={`${article.key}-vocab-${index}`}><AnswerBlank answer={article.answerVocabularyList[index]} label={`第 1 题第 ${index + 1} 空答案`} />: {prompt}</p>)}
+        {article.exerciseVocabularyPrompts.map((prompt, index) => <p key={`${article.key}-vocab-${index}`}><AnswerBlank readingKey={article.key} answer={article.answerVocabularyList[index]} label={`第 1 题第 ${index + 1} 空答案`} />: {prompt}</p>)}
       </section>
       <section className="january-exercises-question" data-choice-question>
         <h3>2. Word Meaning in Context</h3>
-        <p>{renderExerciseUnderlines(article.exerciseChoicePrompt, article.exerciseChoiceMarked)} <AnswerBlank answer={article.answerChoice} label="第 2 题答案" variant="choice" /></p>
+        <p>{renderExerciseUnderlines(article.exerciseChoicePrompt, article.exerciseChoiceMarked)} <AnswerBlank readingKey={article.key} answer={article.answerChoice} label="第 2 题答案" variant="choice" /></p>
         {article.exerciseOptions.length > 0 && <ol className="january-exercise-options" type="A">{article.exerciseOptions.map((option, optionIndex) => {
           const optionMeaning = option.zh || januaryOptionMeanings[article.key]?.[optionIndex];
           return <li key={option.label}>{renderExerciseUnderlines(option.text, option.marked)}{optionMeaning && <span className="january-option-meaning" lang="zh-CN">（{optionMeaning}）</span>}</li>;
@@ -1641,6 +1578,15 @@ function ReadingPage({ article, index, showMuckRakeIntro, onOpenMuckRakeIntro, o
       const url = new URL(window.location.href);
       const hash = url.hash.slice(1);
       if (hash.startsWith("text-word-")) readingWordJump.current = hash;
+      const row = url.searchParams.get("word");
+      if (row && !hash && url.searchParams.get("article") === article.number && !url.searchParams.has("panel")) {
+        const target = courseVocabulary(article.number).find(entry => String(entry.sourceRow) === row);
+        const sentence = target?.occurrences.find(n => n > 0);
+        if (target && sentence) {
+          setVocabularyTarget({ sentence, sourceRow: target.sourceRow });
+          setAnalysisMode(true);
+        }
+      }
       setNotesOpen(url.searchParams.get("panel") === "mindmap" && url.searchParams.get("article") === article.number);
     };
     readLocation();
@@ -1724,7 +1670,7 @@ function ReadingPage({ article, index, showMuckRakeIntro, onOpenMuckRakeIntro, o
       {navigation("text")}
       <header className="article-header">
         <p className="eyebrow">TEXT {article.number} · {article.theme}</p>
-        <h1>{index >= 5 && getLesson(article.number) ? <LessonVocabularyTitle articleId={article.number} text={article.title} onSelect={(target) => { setVocabularyTarget(target); setAnalysisMode(true); window.scrollTo(0, 0); }}/> : article.title}</h1>
+        <h1><a className="article-source-link" href={articleSourceLinks[article.number]} target="_blank" rel="noopener noreferrer" title="Open the original WeChat article">{article.title}</a></h1>
         {index === 0 ? (
           <button
             type="button"

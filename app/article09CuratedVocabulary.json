@@ -133,7 +133,21 @@
       "dictionaryExample": null,
       "otherMeanings": [],
       "otherMeaningsStatus": "none_in_excerpt",
-      "family": []
+      "family": [
+        "wrapper n. 包装纸；包裹物",
+        "wrapping n. 裹包用的材料；包装行为",
+        "wrapped adj. 被包裹的"
+      ],
+      "wordFamilyRoot": "wrap",
+      "wordFamilyDistinctions": [
+        {
+          "forms": [
+            "wrapper",
+            "wrapping"
+          ],
+          "distinction": "wrapper 通常是某件物品外面的一层可数包装，如 a candy wrapper；wrapping 常泛指包装材料或包装动作，如 gift wrapping。 搭配对照：a candy wrapper；gift wrapping。"
+        }
+      ]
     },
     "3": {
       "word": "condensed wisdom",
@@ -354,7 +368,7 @@
             "wise",
             "unwise"
           ],
-          "distinction": "a wise decision 是判断周全的决定；an unwise decision 是欠考虑的决定，un- 是否定评价，不只是语气变轻。"
+          "distinction": "a wise decision 是判断周全的决定；an unwise decision 是欠考虑的决定，un- 是否定评价，不只是语气变轻。 搭配对照：a wise decision；an unwise decision。"
         }
       ]
     },
@@ -398,7 +412,7 @@
             "recurrent",
             "recurring"
           ],
-          "distinction": "recurrent 多用于周期性或反复出现的现象；recurring 常指某事一再出现，语气更日常。"
+          "distinction": "recurrent 多用于周期性或反复出现的现象；recurring 常指某事一再出现，语气更日常。 搭配对照：recurrent infections；a recurring theme。"
         }
       ]
     },
@@ -450,7 +464,7 @@
             "aggression",
             "aggressiveness"
           ],
-          "distinction": "aggression 指攻击行为或侵略；aggressiveness 指易攻击或积极进取的性格倾向。"
+          "distinction": "aggression 指攻击行为或侵略；aggressiveness 指易攻击或积极进取的性格倾向。 搭配对照：an act of aggression；competitive aggressiveness。"
         }
       ]
     },
@@ -493,7 +507,7 @@
             "directive",
             "direction"
           ],
-          "distinction": "directive 是机构或上级要求执行的正式指令，如 follow a directive；direction 可指方向，复数 directions 也可指操作步骤，如 ask for directions，不自带上级命令的意味。"
+          "distinction": "directive 是机构或上级要求执行的正式指令，如 follow a directive；direction 可指方向，复数 directions 也可指操作步骤，如 ask for directions，不自带上级命令的意味。 搭配对照：a government directive；ask for directions。"
         }
       ]
     },
@@ -594,7 +608,7 @@
             "knowledgeable",
             "unknown"
           ],
-          "distinction": "a known place 是已为人所知的地点；a knowing smile 暗示说话人掌握内情；be knowledgeable about a place 表示对它了解很多；an unknown place 则尚未被认出或广为人知。"
+          "distinction": "a known place 是已为人所知的地点；a knowing smile 暗示说话人掌握内情；be knowledgeable about a place 表示对它了解很多；an unknown place 则尚未被认出或广为人知。 搭配对照：a known fact；a knowing smile；knowledgeable about local history；an unknown cause。"
         }
       ]
     },
@@ -720,7 +734,7 @@
             "laundry",
             "laundering"
           ],
-          "distinction": "laundry 指待洗或洗好的衣物，可说 do the laundry；laundering 指洗涤这一过程，还用于 money laundering“洗钱”，不能用它指一堆衣服。"
+          "distinction": "laundry 指待洗或洗好的衣物，可说 do the laundry；laundering 指洗涤这一过程，还用于 money laundering“洗钱”，不能用它指一堆衣服。 搭配对照：do the laundry；money laundering。"
         }
       ]
     },
@@ -900,7 +914,7 @@
             "stunning",
             "stunned"
           ],
-          "distinction": "stunning 形容事物令人惊艳；stunned 形容人感到震惊。"
+          "distinction": "stunning 形容事物令人惊艳；stunned 形容人感到震惊。 搭配对照：a stunning view；stunned by the news。"
         }
       ]
     },
@@ -1055,7 +1069,10 @@
         }
       ],
       "otherMeaningsStatus": "present",
-      "family": []
+      "family": [
+        "turquoise-blue adj. 绿松石蓝色的"
+      ],
+      "wordFamilyRoot": "turquoise"
     },
     "20": {
       "word": "cramped",
@@ -1145,7 +1162,7 @@
             "commute",
             "commuter"
           ],
-          "distinction": "a commute 是定期上下班的往返路程，如 a long commute；a commuter 是每天走这段路的人，如 rail commuters，不能用 commuter 指路程。"
+          "distinction": "a commute 是定期上下班的往返路程，如 a long commute；a commuter 是每天走这段路的人，如 rail commuters，不能用 commuter 指路程。 搭配对照：a long commute；rail commuters。"
         }
       ]
     },
@@ -1231,7 +1248,7 @@
             "pharmacist",
             "pharmaceuticals"
           ],
-          "distinction": "去 pharmacy（药店）配药，会向 pharmacist（药剂师）咨询；pharmaceuticals 指药品或制药业，不能用来称药店或药剂师。"
+          "distinction": "去 pharmacy（药店）配药，会向 pharmacist（药剂师）咨询；pharmaceuticals 指药品或制药业，不能用来称药店或药剂师。 搭配对照：a local pharmacy；consult a pharmacist；manufacture pharmaceuticals。"
         }
       ]
     },
@@ -1342,7 +1359,10 @@
       "dictionaryExample": null,
       "otherMeanings": [],
       "otherMeaningsStatus": "missing_source",
-      "family": []
+      "family": [
+        "Parisian adj./n. 巴黎的；巴黎人"
+      ],
+      "wordFamilyRoot": "Paris"
     },
     "23": {
       "word": "nibble",
@@ -1424,7 +1444,7 @@
             "pastry",
             "pastry-making"
           ],
-          "distinction": "pastry 在本文指可以吃的油酥点心；pastry-making 指制作糕点的手艺或过程，如 learn pastry-making，不能用它指桌上的一块点心。"
+          "distinction": "pastry 在本文指可以吃的油酥点心；pastry-making 指制作糕点的手艺或过程，如 learn pastry-making，不能用它指桌上的一块点心。 搭配对照：a flaky pastry；learn pastry-making。"
         }
       ]
     },
@@ -1562,7 +1582,7 @@
             "savings",
             "saver"
           ],
-          "distinction": "a saving of £20 是一次节省下来的金额；savings 通常指逐渐积攒的存款，如 use your savings；a saver 是存钱的人，也可指节能产品。"
+          "distinction": "a saving of £20 是一次节省下来的金额；savings 通常指逐渐积攒的存款，如 use your savings；a saver 是存钱的人，也可指节能产品。 搭配对照：a saving of twenty pounds；use one's savings；a regular saver。"
         }
       ]
     },
@@ -1630,7 +1650,10 @@
         }
       ],
       "otherMeaningsStatus": "present",
-      "family": []
+      "family": [
+        "takeout n./adj. 外卖；外带的"
+      ],
+      "wordFamilyRoot": "take out"
     },
     "26": {
       "word": "junky",
@@ -1721,7 +1744,7 @@
             "drained",
             "draining"
           ],
-          "distinction": "drained 形容人已经精疲力尽；draining 形容活动令人疲惫。"
+          "distinction": "drained 形容人已经精疲力尽；draining 形容活动令人疲惫。 搭配对照：feel drained；an emotionally draining day。"
         }
       ]
     },
@@ -1900,14 +1923,14 @@
             "remedy",
             "remediation"
           ],
-          "distinction": "remedy 作名词是具体的补救办法；remediation 是补救或修复的过程。"
+          "distinction": "remedy 作名词是具体的补救办法；remediation 是补救或修复的过程。 搭配对照：a remedy for the problem; remedy a defect；environmental remediation。"
         },
         {
           "forms": [
             "remedy",
             "remediate"
           ],
-          "distinction": "remedy 作动词较常用；remediate 多用于正式或专业语境的修复、补救。"
+          "distinction": "remedy 作动词较常用；remediate 多用于正式或专业语境的修复、补救。 搭配对照：a remedy for the problem; remedy a defect；remediate contaminated land。"
         }
       ]
     },
@@ -2018,7 +2041,7 @@
             "dork",
             "dorkiness"
           ],
-          "distinction": "称某人 a dork 是给人贴“呆子”标签，可能冒犯；dorkiness 指行为或气质显出的呆气，可说 the dorkiness of his outfit，不能直接指那个人。"
+          "distinction": "称某人 a dork 是给人贴“呆子”标签，可能冒犯；dorkiness 指行为或气质显出的呆气，可说 the dorkiness of his outfit，不能直接指那个人。 搭配对照：feel like a dork；the dorkiness of the outfit。"
         }
       ]
     },
@@ -2162,7 +2185,7 @@
             "hospitable",
             "inhospitable"
           ],
-          "distinction": "hospitable 说待客热情或环境适宜。inhospitable 说待客冷淡，形容地方时常指环境恶劣。"
+          "distinction": "hospitable 说待客热情或环境适宜。inhospitable 说待客冷淡，形容地方时常指环境恶劣。 搭配对照：hospitable hosts；an inhospitable climate。"
         }
       ]
     },
@@ -2217,7 +2240,7 @@
             "plea",
             "pleading"
           ],
-          "distinction": "a plea for help 指一次具体的求助；pleading 可指持续恳求的行为或语气，如 pleading in her voice，不能把一次请求直接叫作 a pleading。"
+          "distinction": "plea 是一次请求或法律上的答辩，如 a plea for help、enter a guilty plea；pleading 可指持续恳求（pleading in her voice），法律名词 pleadings 通常复数指诉状等文书。a pleading 在法律语境可以成立，不能一概断言该词永远不可数。"
         }
       ]
     },
@@ -2266,7 +2289,7 @@
             "ceramics",
             "ceramicist"
           ],
-          "distinction": "study ceramics 是学习陶艺，buy ceramics 是购买陶瓷制品；a ceramicist 则是制作陶瓷的艺术家，指人而不指作品或技艺。"
+          "distinction": "study ceramics 是学习陶艺，buy ceramics 是购买陶瓷制品；a ceramicist 则是制作陶瓷的艺术家，指人而不指作品或技艺。 搭配对照：study ceramics；a skilled ceramicist。"
         }
       ]
     },
@@ -2321,7 +2344,7 @@
             "invitation",
             "invitee"
           ],
-          "distinction": "an invite 是口语的“一次邀请”；invitation 是较通用、正式的说法，也可指请柬；invitee 是收到邀请的人，不能用来指邀请本身。"
+          "distinction": "an invite 是口语的“一次邀请”；invitation 是较通用、正式的说法，也可指请柬；invitee 是收到邀请的人，不能用来指邀请本身。 搭配对照：an invite to a party；receive an invitation；a conference invitee。"
         }
       ]
     },
@@ -2398,7 +2421,7 @@
             "pottery",
             "potter"
           ],
-          "distinction": "pottery 可指陶器，也可指制陶这门手艺，如 learn pottery；a potter 是制作陶器的人，可说 a potter makes pottery，二者不能互换。"
+          "distinction": "pottery 可指陶器，也可指制陶这门手艺，如 learn pottery；a potter 是制作陶器的人，可说 a potter makes pottery，二者不能互换。 搭配对照：learn pottery；a local potter。"
         }
       ]
     },
@@ -2483,7 +2506,7 @@
             "artisan",
             "artisanal"
           ],
-          "distinction": "artisan bread 与 artisanal bread 都强调传统手艺制作；artisan 还可作名词指工匠，如 a skilled artisan，而 artisanal 只能作形容词修饰产品或工艺。"
+          "distinction": "artisan bread 与 artisanal bread 都强调传统手艺制作；artisan 还可作名词指工匠，如 a skilled artisan，而 artisanal 只能作形容词修饰产品或工艺。 搭配对照：a skilled artisan; artisan bread；artisanal cheese。"
         }
       ]
     },
@@ -2687,7 +2710,7 @@
             "grateful",
             "ungrateful"
           ],
-          "distinction": "be grateful for help 表示感谢得到帮助；称受助者 ungrateful 则是在批评其不领情，前缀 un- 在这里把评价方向完全反过来。"
+          "distinction": "be grateful for help 表示感谢得到帮助；称受助者 ungrateful 则是在批评其不领情，前缀 un- 在这里把评价方向完全反过来。 搭配对照：grateful for the help；an ungrateful response。"
         }
       ]
     },
@@ -2810,7 +2833,7 @@
             "stuck",
             "sticky"
           ],
-          "distinction": "stuck 描写已经被卡住或黏住的结果，如 a boat stuck in mud；sticky 描写东西本身有黏性，如 sticky mud，也可比喻棘手的局面。"
+          "distinction": "stuck 描写已经被卡住或黏住的结果，如 a boat stuck in mud；sticky 描写东西本身有黏性，如 sticky mud，也可比喻棘手的局面。 搭配对照：stuck in mud；a sticky substance。"
         }
       ]
     },
@@ -2879,7 +2902,16 @@
         "fit adj./v. 适合的；适合",
         "fitting adj. 恰当的；合适的"
       ],
-      "wordFamilyRoot": "fit"
+      "wordFamilyRoot": "fit",
+      "wordFamilyDistinctions": [
+        {
+          "forms": [
+            "fit",
+            "fitting"
+          ],
+          "distinction": "fit 作形容词指身体健康或适合某用途，常用 fit for；fitting 指合乎场合或恰当，如 a fitting tribute。fit in 是融入群体。 搭配对照：fit for purpose；a fitting tribute。"
+        }
+      ]
     },
     "81": {
       "word": "customs",
@@ -3010,7 +3042,7 @@
             "happening",
             "happenstance"
           ],
-          "distinction": "a happening 是发生的一件事；by happenstance 表示事情碰巧发生，强调偶然因素，而不指那件事本身。"
+          "distinction": "a happening 是发生的一件事；by happenstance 表示事情碰巧发生，强调偶然因素，而不指那件事本身。 搭配对照：an unusual happening；meet by happenstance。"
         }
       ]
     },
@@ -3135,7 +3167,7 @@
             "cruiser",
             "cruising"
           ],
-          "distinction": "a cruiser 是用于巡游的船或车辆，可说 board a cruiser；cruising 是巡游活动，可说 go cruising，不能用活动名称指那艘船。"
+          "distinction": "a cruiser 是用于巡游的船或车辆，可说 board a cruiser；cruising 是巡游活动，可说 go cruising，不能用活动名称指那艘船。 搭配对照：a pleasure cruiser；go cruising。"
         }
       ]
     },

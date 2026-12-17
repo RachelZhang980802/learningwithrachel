@@ -170,8 +170,8 @@
       "meaning": "通常在地图上做的） 三角测量，三角定位"
     }
   ],
-  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______:  an opinion that everyone in a group agrees with or accepts\n______:  a method of finding out distance and position, usually on a map, by measuring the distance\nbetween two fixed points and then measuring the angle from each of these to the third point\n\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the phrase \"Head of\noperations (people [recruiting, training, and HR], finance, legal, and office)\"? ____\nA. Regular servicing guarantees the smooth operation of the engine.\nB. The firm set up its own property development operation.\nC. A scheme is being brought into operation to see how these changes would work.\nD. She's going to need an operation on her ankle.\n\n3. 翻译：根据给定中文回译英文\n很难制定薪酬、加薪和晋升的客观标准，但有一些模型。\n_____________________________________________________________________________________\n_____________________________________________________________________",
-  "answers": "1.consensus;triangulation\n2.4\n3. It is difficult to create objective criteria for compensation, raises, and promotions, but there are\nmodels.",
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______:  an opinion that everyone in a group agrees with or accepts\n______:  a method of finding out distance and position, usually on a map, by measuring the distance\nbetween two fixed points and then measuring the angle from each of these to the third point\n\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the phrase \"Head of\noperations (people [recruiting, training, and HR], finance, legal, and office)\"? ____\nA. Regular servicing guarantees the smooth operation of the engine.\nB. She oversees the daily operations of the company.\nC. A scheme is being brought into operation to see how these changes would work.\nD. She's going to need an operation on her ankle.\n\n3. 翻译：根据给定中文回译英文\n很难制定薪酬、加薪和晋升的客观标准，但有一些模型。\n_____________________________________________________________________________________\n_____________________________________________________________________",
+  "answers": "1.consensus;triangulation\n2. B\n3. It is difficult to create objective criteria for compensation, raises, and promotions, but there are\nmodels.",
   "exerciseTypes": {
     "1": "vocabulary",
     "2": "choice",
@@ -181,15 +181,15 @@
     "stem": "operations",
     "options": [
       "operation",
-      "operation",
+      "operations",
       "operation",
       "operation"
     ]
   },
   "optionMeanings": [
-    "操作",
-    "操作",
-    "运作",
+    "机器运转",
+    "日常业务运营",
+    "开始实施",
     "手术"
   ]
 }

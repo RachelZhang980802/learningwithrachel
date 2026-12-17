@@ -1,0 +1,574 @@
+@font-face {
+  font-family: GalleryHand;
+  src: url("/fonts/caveat/Caveat-Variable.ttf") format("truetype");
+  font-display: swap;
+}
+.course-gallery {
+  --edge: 4.35vw;
+  --gold: #f6d79e;
+  --ivory: #fffbef;
+  --shade: 17, 30, 26;
+  --serif: Baskerville, "Times New Roman", serif;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: max(100svh, 47vw, 498px);
+  color: var(--ivory);
+  background: #172523;
+  font:
+    400 1.13vw "Avenir Next",
+    Arial,
+    sans-serif;
+}
+.course-gallery[data-course="expository"] {
+  --shade: 20, 31, 26;
+}
+.course-gallery[data-course="integrated"] {
+  --shade: 23, 35, 42;
+}
+.course-gallery[data-course="culture"] {
+  --shade: 44, 32, 36;
+}
+.course-gallery * {
+  box-sizing: border-box;
+}
+.course-gallery :is(a, button) {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.course-gallery :is(a, button):focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+.course-gallery svg {
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+.gallery-stage,
+.gallery-art,
+.gallery-scene,
+.gallery-art:after,
+.gallery-preview:after {
+  position: absolute;
+  inset: 0;
+}
+.gallery-scene {
+  opacity: 0;
+  overflow: hidden;
+}
+.gallery-scene.is-front {
+  z-index: 1;
+  opacity: 1;
+}
+.gallery-scene img,
+.gallery-preview img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+.gallery-art:after {
+  content: "";
+  z-index: 2;
+  background:
+    radial-gradient(ellipse 45% 51% at 23% 65%, rgba(5, 14, 12, 0.56), transparent 88%),
+    linear-gradient(to top, rgba(var(--shade), 0.85), rgba(var(--shade), 0.48) 23%, transparent 71%),
+    linear-gradient(
+      90deg,
+      rgba(var(--shade), 0.62),
+      rgba(var(--shade), 0.3) 40%,
+      rgba(var(--shade), 0.03) 64%,
+      rgba(var(--shade), 0.18)
+    ),
+    linear-gradient(180deg, rgba(var(--shade), 0.75), transparent 26%);
+}
+.gallery-stage {
+  z-index: 3;
+  touch-action: pan-y pinch-zoom;
+  transition: opacity 0.3s ease;
+}
+.course-gallery[data-searching="true"] .gallery-stage {
+  opacity: 0.56;
+}
+.gallery-lettering h1 a:after {
+  content: "↗";
+  position: absolute;
+  left: 100%;
+  top: 9%;
+  font:
+    400 0.34em Georgia,
+    serif;
+  color: var(--gold);
+  opacity: 0;
+  transform: translate(-6px, 6px);
+  transition:
+    transform 0.3s,
+    opacity 0.3s;
+}
+.gallery-lettering h1 a:is(:hover, :focus-visible):after {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+.gallery-header {
+  position: relative;
+  z-index: 5;
+  margin: 0 var(--edge);
+  height: max(6.35vw, 74px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.course-gallery .gallery-brand,
+.gallery-header nav {
+  display: flex;
+  align-items: center;
+  font: 500 max(1.44vw, 15px) var(--site-nav-font, Futura, sans-serif);
+  gap: 0.7vw;
+  letter-spacing: -0.045em;
+}
+.gallery-brand img {
+  width: max(3.12vw, 34px);
+  height: max(3.6vw, 40px);
+  object-fit: contain;
+  filter: invert(1);
+}
+.gallery-header nav {
+  gap: 3.6vw;
+  font-size: max(1.15vw, 13px);
+  letter-spacing: 0;
+}
+.gallery-header nav :is(a, button) {
+  position: relative;
+  padding: 0.5em 0;
+}
+.gallery-header nav > a:after,
+.gallery-writing > button:after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  bottom: 0;
+  background: var(--gold);
+  transform: scaleX(0);
+  transition: transform 0.3s;
+}
+.gallery-header nav :is([aria-current], a:hover, button:hover, [aria-expanded="true"]):after {
+  transform: scaleX(1);
+}
+.gallery-writing {
+  position: relative;
+}
+.gallery-writing div {
+  position: absolute;
+  top: 115%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.5em;
+  border: 1px solid #fff6d46b;
+  background: #132623c9;
+  backdrop-filter: blur(24px);
+  border-radius: 14px;
+  white-space: nowrap;
+}
+.gallery-writing div a {
+  display: block;
+  padding: 0.77em 1em;
+  border-radius: 9px;
+}
+.gallery-writing div a:hover {
+  background: #ffffff1a;
+  color: var(--gold);
+}
+.gallery-copy {
+  position: absolute;
+  left: 3.2vw;
+  width: 47vw;
+  top: 42%;
+  text-align: center;
+  text-shadow: 0 0.16vw 1.2vw #150e0470;
+}
+.gallery-lettering h1 {
+  margin: 0;
+  font:
+    400 6.45vw/1.18 "Snell Roundhand",
+    "Apple Chancery",
+    GalleryHand,
+    cursive;
+  letter-spacing: -0.025em;
+  word-spacing: 0.04em;
+}
+.gallery-lettering h1 a {
+  display: inline-block;
+  position: relative;
+  isolation: isolate;
+  transition: transform 0.35s;
+  white-space: nowrap;
+}
+.gallery-lettering h1 a:before {
+  content: "";
+  position: absolute;
+  inset: 36% -2.9vw 1% -2.75vw;
+  background: url("/home/gallery/vermilion.svg") center/100% 100% no-repeat;
+  z-index: -1;
+  animation: gallery-ink 0.72s 0.45s cubic-bezier(0.55, 0, 0.13, 1) backwards;
+}
+.gallery-lettering h1 span {
+  display: block;
+  animation: gallery-rise 0.68s 0.68s both;
+}
+.gallery-lettering figure {
+  display: table;
+  margin: 0 auto;
+  font: 400 2.34vw/1.27 var(--serif);
+  animation: gallery-rise 0.7s 0.93s both;
+}
+.gallery-lettering blockquote {
+  margin: 0;
+}
+.gallery-lettering blockquote span {
+  display: block;
+}
+.course-gallery:not([data-course="narrative"]) blockquote {
+  font-size: 2.54vw;
+  line-height: 1.35;
+}
+.gallery-lettering figcaption {
+  font-size: max(1.54vw, 14px);
+  text-align: right;
+  color: var(--gold);
+  letter-spacing: 0.035em;
+  margin-top: 1.18vw;
+  animation: gallery-rise 0.6s 1.11s both;
+}
+.gallery-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.12vw;
+  color: var(--gold);
+  height: 2.9vw;
+  margin: 1.16vw auto 0.91vw;
+}
+.gallery-divider i {
+  height: 2.1vw;
+  font:
+    400 4.7vw/0.99 Georgia,
+    serif;
+}
+.gallery-divider:before,
+.gallery-divider:after {
+  content: "";
+  height: 1px;
+  width: 8.2vw;
+  background: linear-gradient(90deg, transparent, #f0ce90bc);
+}
+.gallery-divider:after {
+  transform: rotate(180deg);
+}
+.gallery-rail {
+  animation: gallery-arrive 0.8s 0.15s ease-out backwards;
+  position: absolute;
+  right: var(--edge);
+  bottom: 21%;
+  width: 38.5vw;
+}
+.gallery-deck {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25vw;
+}
+.course-gallery .gallery-preview {
+  height: 19vw;
+  position: relative;
+  overflow: hidden;
+  border-radius: max(0.85vw, 9px);
+  box-shadow: 0 0.8vw 2vw #16202736;
+  text-align: left;
+  transition:
+    translate 0.36s,
+    box-shadow 0.36s;
+}
+.gallery-preview img {
+  transition: transform 0.65s;
+}
+.gallery-preview:after {
+  content: "";
+  border-radius: inherit;
+  border: 1px solid #fff8e581;
+  background: linear-gradient(transparent 32%, #0c14170d 41%, #0e1316d9);
+}
+.gallery-preview span {
+  position: absolute;
+  left: 1.1vw;
+  bottom: 1.35vw;
+  z-index: 1;
+  font: 400 1.82vw/1.02 var(--serif);
+  letter-spacing: -0.02em;
+  text-shadow: 0 1px 6px #17120777;
+}
+@media (hover: hover) {
+  .gallery-lettering h1 a:hover {
+    transform: translateY(-0.18vw) scale(1.025);
+  }
+  .gallery-preview:hover {
+    translate: 0 -8px;
+    box-shadow: 0 14px 27px #061a174f;
+  }
+  .gallery-preview:hover img {
+    transform: scale(1.065);
+  }
+}
+.gallery-controls {
+  display: flex;
+  gap: max(0.55vw, 6px);
+  align-items: center;
+  position: absolute;
+  top: calc(100% + max(2.32vw, 15px));
+  width: 100%;
+}
+.gallery-controls button {
+  display: grid;
+  place-items: center;
+  width: max(3.08vw, 35px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid #ffffffad;
+  background: #16252157;
+  backdrop-filter: blur(9px);
+  transition: background 0.2s;
+}
+.gallery-controls button:hover {
+  background: #ffffff36;
+}
+.gallery-controls svg {
+  width: 56%;
+  height: auto;
+}
+.gallery-prev svg {
+  transform: rotate(180deg);
+}
+.gallery-progress {
+  height: 2px;
+  background: #ffffff52;
+  flex: 1;
+  margin: 0 1vw;
+}
+.gallery-progress i {
+  display: block;
+  height: 100%;
+  background: var(--gold);
+  transition: width 0.78s ease;
+}
+.gallery-number {
+  font: 400 max(1.54vw, 16px) var(--serif);
+  font-variant-numeric: lining-nums;
+}
+.gallery-number b {
+  display: inline-block;
+  font-weight: 400;
+  animation: gallery-rise 0.5s both;
+}
+.gallery-number small {
+  font:
+    400 max(1.1vw, 12px) "Avenir Next",
+    sans-serif;
+  opacity: 0.86;
+}
+.gallery-controls .gallery-play {
+  border: none;
+  background: transparent;
+  backdrop-filter: none;
+  width: max(2vw, 30px);
+}
+.gallery-play svg {
+  fill: currentColor;
+  stroke: none;
+}
+@keyframes gallery-arrive {
+  from {
+    opacity: 0;
+    transform: translateX(2.5vw);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes gallery-ink {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+@keyframes gallery-rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (max-width: 1050px) {
+  .gallery-header nav {
+    gap: 2.1vw;
+  }
+  .gallery-lettering figure {
+    font-size: 2.52vw;
+  }
+  .gallery-rail {
+    bottom: 22%;
+    width: 40vw;
+  }
+  .gallery-preview span {
+    font-size: 1.98vw;
+  }
+  .course-gallery .gallery-preview {
+    height: 21vw;
+  }
+}
+@media (max-width: 790px), (max-aspect-ratio: 1/1) {
+  .course-gallery {
+    min-height: 100svh;
+    --edge: 5vw;
+    display: flex;
+    flex-direction: column;
+  }
+  .gallery-header {
+    display: grid;
+    height: auto;
+    padding: 14px 0;
+    gap: 12px 0;
+    grid-template-columns: auto 1fr;
+  }
+  .gallery-header nav {
+    justify-content: flex-end;
+    font-size: clamp(12px, 2.32vw, 15px);
+    gap: 2.55vw;
+  }
+  .course-gallery .gallery-brand {
+    font-size: clamp(12px, 3vw, 18px);
+  }
+  .gallery-brand img {
+    width: clamp(24px, 6vw, 37px);
+    height: auto;
+  }
+  .gallery-writing div {
+    left: auto;
+    right: -4vw;
+    transform: none;
+    top: 120%;
+    font-size: 14px;
+  }
+  .gallery-stage {
+    position: relative;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: clamp(22px, 5svh, 60px);
+    padding: clamp(56px, 15svh, 180px) 0 max(4svh, 24px);
+  }
+  .gallery-art:after {
+    background: linear-gradient(
+      180deg,
+      #101919b3,
+      transparent 23%,
+      rgba(var(--shade), 0.57) 36%,
+      rgba(var(--shade), 0.8) 70%,
+      rgba(var(--shade), 0.9)
+    );
+  }
+  .gallery-copy,
+  .gallery-rail {
+    position: static;
+    width: min(89vw, 590px);
+  }
+  .gallery-lettering h1 {
+    font-size: min(12.1vw, 80px);
+  }
+  .gallery-lettering h1 a:before {
+    inset: 36% -4.3vw 1%;
+  }
+  .gallery-divider {
+    height: min(7vw, 40px);
+    gap: 2vw;
+    margin: 2vw auto 1.8vw;
+  }
+  .gallery-divider i {
+    height: min(4.5vw, 26px);
+    font-size: min(10vw, 58px);
+  }
+  .gallery-divider:after,
+  .gallery-divider:before {
+    width: 17vw;
+  }
+  .gallery-lettering figure,
+  .course-gallery:not([data-course="narrative"]) blockquote {
+    font-size: min(5vw, 29px);
+    line-height: 1.3;
+  }
+  .gallery-lettering figcaption {
+    font-size: min(3.8vw, 21px);
+    margin-top: 0.68em;
+  }
+  .gallery-deck {
+    gap: min(3vw, 20px);
+  }
+  .course-gallery .gallery-preview {
+    height: min(41vw, 26svh, 260px);
+    min-height: 115px;
+    border-radius: 11px;
+  }
+  .gallery-preview span {
+    left: 2.3vw;
+    bottom: 2.9vw;
+    font-size: min(4.55vw, 27px);
+  }
+  .gallery-controls {
+    position: static;
+    margin-top: 18px;
+    gap: 9px;
+  }
+  .gallery-controls button {
+    width: 40px;
+  }
+  .gallery-progress {
+    margin: 0 2vw;
+  }
+  .gallery-controls .gallery-play {
+    width: 33px;
+  }
+}
+@media (max-width: 370px) {
+  .course-gallery {
+    --edge: 3.2vw;
+  }
+  .gallery-header nav {
+    gap: 1.7vw;
+    font-size: 11px;
+  }
+  .gallery-brand img {
+    width: 19px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .course-gallery *,
+  .course-gallery *:before,
+  .course-gallery *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

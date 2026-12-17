@@ -51,8 +51,8 @@
       ],
       "otherMeaningsStatus": "present",
       "family": [
-        "fondness n. 喜爱；钟爱",
-        "fondly adv. 深情地；喜爱地"
+        "fondness n. 喜爱；钟爱（have a fondness for reading）",
+        "fondly adv. 深情地；怀念地（remember someone fondly）"
       ],
       "wordFamilyRoot": "fond"
     },
@@ -145,7 +145,7 @@
             "pilgrim",
             "pilgrimage"
           ],
-          "distinction": "pilgrim 是踏上宗教或精神旅途的人；pilgrimage 是这段旅途，所以可说 a pilgrim makes a pilgrimage。"
+          "distinction": "pilgrim 是踏上宗教或精神旅途的人；pilgrimage 是这段旅途，所以可说 a pilgrim makes a pilgrimage。 搭配对照：a religious pilgrim；make a pilgrimage。"
         }
       ]
     },
@@ -210,7 +210,11 @@
             "source": "Oxford Advanced Learner’s English-Chinese Dictionary (10th ed.; user-provided excerpt)"
           }
         }
-      }
+      },
+      "wordFamilyRoot": "volume",
+      "family": [
+        "voluminous adj. 大量的；篇幅很长的；宽大的"
+      ]
     },
     "66": {
       "word": "enable",
@@ -318,7 +322,7 @@
             "consistent",
             "inconsistent"
           ],
-          "distinction": "consistent 表示做法或说法保持一致，inconsistent 表示前后变化或互相矛盾。consist of 则用于交代由哪些部分组成。"
+          "distinction": "consistent 表示做法或说法保持一致，inconsistent 表示前后变化或互相矛盾。consist of 则用于交代由哪些部分组成。 搭配对照：consistent with the evidence；inconsistent accounts。"
         }
       ]
     },
@@ -358,7 +362,7 @@
             "polemic",
             "polemicist"
           ],
-          "distinction": "polemic 可指激烈抨击或辩护的文章或言论，polemicist 指发表这类文章或言论的人。"
+          "distinction": "polemic 可指激烈抨击或辩护的文章或言论，polemicist 指发表这类文章或言论的人。 搭配对照：a polemic against the policy；a political polemicist。"
         }
       ]
     },
@@ -506,7 +510,7 @@
             "resolved",
             "resolute"
           ],
-          "distinction": "resolved 强调某人已经下定决心；resolute 形容一贯坚定、面对困难也不动摇。"
+          "distinction": "resolved 强调某人已经下定决心；resolute 形容一贯坚定、面对困难也不动摇。 搭配对照：resolved to continue；resolute opposition。"
         }
       ]
     },
@@ -543,7 +547,7 @@
             "clergyman",
             "cleric"
           ],
-          "distinction": "clergyman 特指男性神职人员，常见于较旧的英语；cleric 不限定性别，是较正式的神职人员通称。"
+          "distinction": "clergyman 特指男性神职人员，常见于较旧的英语；cleric 不限定性别，是较正式的神职人员通称。 搭配对照：a parish clergyman；a senior cleric。"
         }
       ]
     },
@@ -660,7 +664,7 @@
             "thought",
             "thinker"
           ],
-          "distinction": "thought 是头脑中的想法或思想；thinker 指提出、研究思想的人，例如政治思想家。"
+          "distinction": "thought 是头脑中的想法或思想；thinker 指提出、研究思想的人，例如政治思想家。 搭配对照：a disturbing thought；a political thinker。"
         }
       ]
     },
@@ -940,7 +944,7 @@
             "determined",
             "determining"
           ],
-          "distinction": "determined 形容人有决心；determining 形容因素起决定作用。"
+          "distinction": "determined 形容人有决心；determining 形容因素起决定作用。 搭配对照：determined to succeed；a determining factor。"
         }
       ]
     },
@@ -1001,7 +1005,7 @@
             "professional",
             "professionalism"
           ],
-          "distinction": "profession 指需训练的职业领域；professional 作名词指从事该职业的人；professionalism 指其职业操守与专业表现。"
+          "distinction": "profession 指需训练的职业领域；professional 作名词指从事该职业的人；professionalism 指其职业操守与专业表现。 搭配对照：the medical profession；a qualified professional；show professionalism。"
         }
       ]
     },
@@ -1266,7 +1270,7 @@
             "impatience",
             "patience"
           ],
-          "distinction": "impatience 常表现为等不及或对拖延不耐烦；patience 指即使需要等待或反复尝试仍能保持耐心。"
+          "distinction": "impatience 常表现为等不及或对拖延不耐烦；patience 指即使需要等待或反复尝试仍能保持耐心。 搭配对照：impatience with delays；have patience with a child。"
         }
       ]
     },
@@ -1321,7 +1325,7 @@
             "binding",
             "bound"
           ],
-          "distinction": "binding 常修饰契约或承诺，说明它对人有法律或道义约束力；bound 常形容受约束的人，如 be bound by a contract。"
+          "distinction": "binding 常修饰契约或承诺，说明它对人有法律或道义约束力；bound 常形容受约束的人，如 be bound by a contract。 搭配对照：a legally binding agreement；bound by a contract。"
         }
       ]
     },
@@ -1498,7 +1502,7 @@
             "apprentice",
             "apprenticeship"
           ],
-          "distinction": "apprentice 指正在跟师傅学手艺的人，如 a printer’s apprentice；apprenticeship 指其培训期或制度，如 a three-year apprenticeship。"
+          "distinction": "apprentice 指正在跟师傅学手艺的人，如 a printer’s apprentice；apprenticeship 指其培训期或制度，如 a three-year apprenticeship。 搭配对照：a printer's apprentice；serve an apprenticeship。"
         }
       ]
     },
@@ -1614,7 +1618,7 @@
             "useful",
             "useless"
           ],
-          "distinction": "useful 形容能帮助完成具体任务的东西；useless 形容对该任务无助，不能仅因不喜欢某物就说它 useless。"
+          "distinction": "useful 形容能帮助完成具体任务的东西；useless 形容对该任务无助，不能仅因不喜欢某物就说它 useless。 搭配对照：useful for revision；useless for this purpose。"
         }
       ]
     },
@@ -1647,7 +1651,7 @@
             "accessible",
             "inaccessible"
           ],
-          "distinction": "accessible 形容可进入、可取得或易懂；inaccessible 表示距离、价格、制度或表达方式使人难以接近。"
+          "distinction": "accessible 形容可进入、可取得或易懂；inaccessible 表示距离、价格、制度或表达方式使人难以接近。 搭配对照：accessible to the public；inaccessible to most readers。"
         }
       ]
     },
@@ -1716,7 +1720,7 @@
             "acquainted",
             "unacquainted"
           ],
-          "distinction": "acquainted 表示已认识某人或了解某事，unacquainted 表示尚不认识或不熟悉。"
+          "distinction": "acquainted 表示已认识某人或了解某事，unacquainted 表示尚不认识或不熟悉。 搭配对照：acquainted with the facts；unacquainted with local customs。"
         }
       ]
     },
@@ -1975,7 +1979,7 @@
             "noticeable",
             "unnoticed"
           ],
-          "distinction": "noticeable 说某事明显到容易被看见；unnoticed 说某事事实上没有被注意到，前者谈可见程度，后者谈结果。"
+          "distinction": "noticeable 说某事明显到容易被看见；unnoticed 说某事事实上没有被注意到，前者谈可见程度，后者谈结果。 搭配对照：a noticeable difference；go unnoticed。"
         }
       ]
     },
@@ -2106,7 +2110,11 @@
         "source": "Oxford Advanced Learner’s English-Chinese Dictionary (10th ed.; user-provided excerpt)"
       },
       "otherMeanings": [],
-      "otherMeaningsStatus": "none_in_excerpt"
+      "otherMeaningsStatus": "none_in_excerpt",
+      "wordFamilyRoot": "ballad",
+      "family": [
+        "balladeer n. 民谣歌手"
+      ]
     },
     "93": {
       "word": "contain",
@@ -2154,7 +2162,7 @@
             "container",
             "containment"
           ],
-          "distinction": "container 是盛放东西的容器；containment 是控制某物扩散的行动或状态，如 disease containment。"
+          "distinction": "container 是盛放东西的容器；containment 是控制某物扩散的行动或状态，如 disease containment。 搭配对照：a storage container；disease containment。"
         }
       ]
     },
@@ -2267,7 +2275,11 @@
         }
       ],
       "otherMeaningsStatus": "present",
-      "family": [],
+      "family": [
+        "accountant n. 会计师",
+        "accounting n. 会计工作；会计学",
+        "accountable adj. 应负责的"
+      ],
       "relatedSayings": [
         {
           "phrase": "there’s no accounting for taste",
@@ -2397,7 +2409,7 @@
             "pirate",
             "piracy"
           ],
-          "distinction": "pirate 是在海上劫掠的人；piracy 是海盗劫掠这一行为，也可指现代的盗版行为。"
+          "distinction": "pirate 是在海上劫掠的人；piracy 是海盗劫掠这一行为，也可指现代的盗版行为。 搭配对照：a notorious pirate；acts of piracy。"
         }
       ]
     },
@@ -2605,7 +2617,7 @@
             "flattery",
             "flatterer"
           ],
-          "distinction": "flattery 可指一句为了讨好而说的奉承话，如 empty flattery；flatterer 则是经常这样说话的人，不能用来指赞美的话本身。"
+          "distinction": "flattery 通常不可数，指奉承言辞或行为，如 empty flattery、be susceptible to flattery；flatterer 是奉承者，如 a shameless flatterer。flattering 可表讨好的，也可表使外表显得更好的，如 a flattering photograph。不要把一句奉承话写成 a flattery。"
         }
       ]
     },
@@ -2772,7 +2784,7 @@
             "beggar",
             "begging"
           ],
-          "distinction": "beggar 是乞讨的人；begging 是乞讨这一行为，如 begging for money。"
+          "distinction": "beggar 是乞讨的人；begging 是乞讨这一行为，如 begging for money。 搭配对照：a street beggar；begging for food。"
         }
       ]
     },
@@ -2795,7 +2807,10 @@
       "articleExample": "So I escaped being a poet, most probably a very bad one; but as prose writing had been of great use to me in the course of my life, and was a principal means of my advancement, I shall tell you how, in such a situation, I acquired what little ability I have in that way.",
       "otherMeanings": [],
       "otherMeaningsStatus": "none_in_excerpt",
-      "family": [],
+      "family": [
+        "escapee n. 逃脱者",
+        "escapism n. 逃避现实"
+      ],
       "wordFamilyRoot": "escape"
     },
     "28": {
@@ -2854,7 +2869,7 @@
             "useful",
             "useless"
           ],
-          "distinction": "useful 形容能帮助完成具体任务的东西；useless 形容对该任务无助，不能仅因不喜欢某物就说它 useless。"
+          "distinction": "useful 形容能帮助完成具体任务的东西；useless 形容对该任务无助，不能仅因不喜欢某物就说它 useless。 搭配对照：useful for revision；useless for this purpose。"
         }
       ]
     },
@@ -3077,7 +3092,7 @@
             "advanced",
             "advancing"
           ],
-          "distinction": "advanced 指已经达到较高水平；advancing 指正在向前发展。"
+          "distinction": "advanced 指已经达到较高水平；advancing 指正在向前发展。 搭配对照：advanced technology；an advancing army。"
         }
       ]
     },
@@ -3242,7 +3257,7 @@
             "acquainted",
             "unacquainted"
           ],
-          "distinction": "be acquainted with 表示认识某人或熟悉某事；be unacquainted with 表示尚不了解，二者都常与 with 连用。"
+          "distinction": "be acquainted with 表示认识某人或熟悉某事；be unacquainted with 表示尚不了解，二者都常与 with 连用。 搭配对照：acquainted with the facts；unacquainted with local customs。"
         }
       ]
     },
@@ -3296,7 +3311,7 @@
             "disputed",
             "disputable"
           ],
-          "distinction": "disputed 说明某个说法实际上正受到争议；disputable 说明它有被质疑的余地，即使尚无人提出异议。"
+          "distinction": "disputed 说明某个说法实际上正受到争议；disputable 说明它有被质疑的余地，即使尚无人提出异议。 搭配对照：disputed territory；a disputable claim。"
         }
       ]
     },
@@ -3336,7 +3351,7 @@
             "desirous",
             "desirable"
           ],
-          "distinction": "desirous 形容想得到东西的人；desirable 形容值得被人想得到的事物。"
+          "distinction": "desirous 形容想得到东西的人；desirable 形容值得被人想得到的事物。 搭配对照：desirous of change；a desirable outcome。"
         }
       ]
     },
@@ -3383,7 +3398,21 @@
       "articleExample": "We sometimes disputed, and very fond we were of argument, and very desirous of confuting one another, which disputatious turn, by the way, is apt to become a very bad habit, making people often extremely disagreeable in company by the contradiction that is necessary to bring it into practice; and thence, besides souring and spoiling the conversation, is productive of disgusts and, perhaps enmities where you may have occasion for friendship.",
       "dictionaryExample": null,
       "otherMeanings": [],
-      "otherMeaningsStatus": "missing_source"
+      "otherMeaningsStatus": "missing_source",
+      "wordFamilyRoot": "dispute",
+      "family": [
+        "disputatious adj. 好争辩的",
+        "disputed adj. 有争议的"
+      ],
+      "wordFamilyDistinctions": [
+        {
+          "forms": [
+            "disputatious",
+            "disputed"
+          ],
+          "distinction": "disputatious 形容人或态度好争辩；disputed 指某项权利、领土或说法正受到争议，如 disputed territory。 搭配对照：a disputatious colleague；disputed territory。"
+        }
+      ]
     },
     "35": {
       "word": "apt / be apt to",
@@ -3703,7 +3732,7 @@
             "production",
             "productivity"
           ],
-          "distinction": "product 是生产出的物品或结果；production 是生产过程或产量；productivity 衡量在一定时间或资源下产出多少。"
+          "distinction": "product 是生产出的物品或结果；production 是生产过程或产量；productivity 衡量在一定时间或资源下产出多少。 搭配对照：an agricultural product；industrial production；labour productivity。"
         }
       ]
     },
@@ -3750,7 +3779,7 @@
             "disgusted",
             "disgusting"
           ],
-          "distinction": "disgusted 说人感到厌恶；disgusting 说事物使人厌恶。"
+          "distinction": "disgusted 说人感到厌恶；disgusting 说事物使人厌恶。 搭配对照：disgusted by the behaviour；a disgusting smell。"
         }
       ]
     },
@@ -4240,7 +4269,7 @@
             "antagonist",
             "antagonism"
           ],
-          "distinction": "antagonist 指争论或故事中的对手；antagonism 指双方持续的敌对关系或情绪。"
+          "distinction": "antagonist 指争论或故事中的对手；antagonism 指双方持续的敌对关系或情绪。 搭配对照：a political antagonist；antagonism between groups。"
         }
       ]
     },
@@ -4264,8 +4293,11 @@
       "dictionaryExample": null,
       "otherMeanings": [],
       "otherMeaningsStatus": "none_in_excerpt",
-      "family": [],
-      "wordFamilyRoot": "pointing"
+      "family": [
+        "pointed adj. 尖的；尖锐的",
+        "pointedly adv. 尖锐地；有意地"
+      ],
+      "wordFamilyRoot": "point"
     },
     "125": {
       "word": "owe to",
@@ -4322,7 +4354,7 @@
             "shortfall",
             "shortage"
           ],
-          "distinction": "shortfall 是实际数量未达到目标的缺口，常可算出差额；shortage 是供应不足的状态，如 a shortage of teachers。"
+          "distinction": "shortfall 是实际数量未达到目标的缺口，常可算出差额；shortage 是供应不足的状态，如 a shortage of teachers。 搭配对照：a budget shortfall；a shortage of teachers。"
         }
       ]
     },
@@ -4431,7 +4463,7 @@
             "attentive",
             "inattentive"
           ],
-          "distinction": "attentive 形容认真留意别人或任务；inattentive 形容注意力不集中，也可指对他人需要不够留心。"
+          "distinction": "attentive 形容认真留意别人或任务；inattentive 形容注意力不集中，也可指对他人需要不够留心。 搭配对照：attentive to detail；an inattentive driver。"
         }
       ]
     },
@@ -4466,7 +4498,7 @@
             "determined",
             "determining"
           ],
-          "distinction": "determined 形容人有决心；determining 形容因素起决定作用。"
+          "distinction": "determined 形容人有决心；determining 形容因素起决定作用。 搭配对照：determined to succeed；a determining factor。"
         }
       ]
     },
@@ -4538,7 +4570,7 @@
             "delighted",
             "delightful"
           ],
-          "distinction": "delighted 说人感到高兴；delightful 说人或事物令人愉快。"
+          "distinction": "delighted 说人感到高兴；delightful 说人或事物令人愉快。 搭配对照：delighted with the result；a delightful evening。"
         }
       ]
     },
@@ -4573,8 +4605,21 @@
         }
       ],
       "otherMeaningsStatus": "present",
-      "family": [],
-      "wordFamilyRoot": "sentiment"
+      "family": [
+        "sentimental adj. 感伤的；重感情的",
+        "sentimentally adv. 感伤地",
+        "sentimentality n. 感伤；多愁善感"
+      ],
+      "wordFamilyRoot": "sentiment",
+      "wordFamilyDistinctions": [
+        {
+          "forms": [
+            "sentiment",
+            "sentimentality"
+          ],
+          "distinction": "sentiment 在本文指句子的思想或意思，如 the sentiment of a passage；另可指情感或意见（public sentiment）。sentimental 是感伤的，sentimentality 是过分感伤，不能把原文每一条思想都读成煽情。sentimentally 常见 sentimentally attached。"
+        }
+      ]
     },
     "130": {
       "word": "lay by",
@@ -4873,7 +4918,22 @@
           "chinese": "导入；输入；移入"
         }
       ],
-      "otherMeaningsStatus": "present"
+      "otherMeaningsStatus": "present",
+      "wordFamilyRoot": "import",
+      "family": [
+        "importer n. 进口商",
+        "importation n. 进口行为"
+      ],
+      "wordFamilyDistinctions": [
+        {
+          "forms": [
+            "import",
+            "importer",
+            "importation"
+          ],
+          "distinction": "import 在本文指含义或意旨，如 the import of a sentence；importer 是进口商（a food importer），importation 是进口行为（the importation of goods），来自贸易义。二者都是常用相关名词，但前者指人或机构，后者指行为，不直接解释本句的含义义。"
+        }
+      ]
     },
     "132": {
       "word": "measure",
@@ -5002,7 +5062,10 @@
         }
       ],
       "otherMeaningsStatus": "present",
-      "family": [],
+      "family": [
+        "measurement n. 测量；测量结果",
+        "measurable adj. 可以测量的；明显的"
+      ],
       "wordFamilyRoot": "measure"
     },
     "133": {
@@ -5350,7 +5413,7 @@
             "tolerant",
             "tolerable"
           ],
-          "distinction": "tolerant 形容人或态度能接纳差异；tolerable 形容事情尚可忍受，未必令人满意。"
+          "distinction": "tolerant 形容人或态度能接纳差异；tolerable 形容事情尚可忍受，未必令人满意。 搭配对照：tolerant of criticism；tolerable conditions。"
         }
       ]
     },
@@ -5516,7 +5579,7 @@
             "attendance",
             "attendant"
           ],
-          "distinction": "attendance 指出席行为或出席人数；attendant 指在场提供服务的人，如 museum attendant。"
+          "distinction": "attendance 指出席行为或出席人数；attendant 指在场提供服务的人，如 museum attendant。 搭配对照：school attendance；a museum attendant。"
         }
       ]
     },
@@ -5579,7 +5642,7 @@
             "worship",
             "worshipper"
           ],
-          "distinction": "worship 是敬拜活动或宗教礼拜；worshipper 是参加礼拜或敬拜某位神明的人。"
+          "distinction": "worship 是敬拜活动或宗教礼拜；worshipper 是参加礼拜或敬拜某位神明的人。 搭配对照：religious worship；a regular worshipper。"
         }
       ]
     },

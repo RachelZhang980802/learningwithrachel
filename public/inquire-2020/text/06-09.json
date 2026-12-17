@@ -134,7 +134,26 @@
       "meaning": "投标（书）"
     }
   ],
-  "exercise": "",
-  "answers": "",
-  "exerciseTypes": {}
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______: highly respected because of its reputation or achievements\n______: to examine someone or something very carefully, especially to check whether they meet a requirement\n\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence “For example, many procurement notices from the PLA require organisations submitting tenders to hold security credentials.”? ____\nA. The hall can hold two hundred people.\nB. They will hold a meeting tomorrow.\nC. Applicants must hold a valid licence.\nD. Please hold the door open.\n3. 翻译：根据给定中文回译英文\n该追踪项目在非军事院校中识别出了超过 160 个以国防为研究重点的实验室。\n____________________________________________________________________________________\n____________________________________________________________________________________",
+  "answers": "1. prestigious; scrutinise\n2. C\n3. The China Defence Universities Tracker has identified more than 160 defence-focused laboratories in civilian universities.",
+  "exerciseTypes": {
+    "1": "vocabulary",
+    "2": "choice",
+    "3": "translation"
+  },
+  "exerciseFocus": {
+    "stem": "hold",
+    "options": [
+      "hold",
+      "hold",
+      "hold",
+      "hold"
+    ]
+  },
+  "optionMeanings": [
+    "容纳",
+    "举行",
+    "持有资格或证件",
+    "使保持某种状态"
+  ]
 }

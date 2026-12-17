@@ -82,7 +82,8 @@
   "answers": "1.instrument; illicit\n2.B\n3.The information revolution and globalization are changing world politics in a way that means\nthat even if the US prevails in great power competition, it cannot achieve many of its goals acting\nalone.",
   "exerciseTypes": {
     "1": "vocabulary",
-    "2": "translation"
+    "2": "choice",
+    "3": "translation"
   },
   "exerciseFocus": {
     "stem": "prevails",
@@ -94,9 +95,9 @@
     ]
   },
   "optionMeanings": [
-    "占优势",
     "盛行",
+    "获胜；占上风",
     "说服",
-    "说服  \n\n1. 美国无法单独实现许多目标。"
+    "说服"
   ]
 }

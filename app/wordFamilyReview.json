@@ -1,0 +1,1585 @@
+{
+  "01": {
+    "5": {
+      "word": "thesis",
+      "note": "thesis 在本文是作者提出并论证的主张，如 support a thesis；学位论文义见 write a doctoral thesis。复数为 theses，是屈折变化，不能当作新派生词。没有必要添加生僻派生词。"
+    },
+    "7": {
+      "word": "get around",
+      "note": "get around a difficulty 表设法绕过困难；不能按字面理解为四处走动。get 的过去式 got 等属于屈折变化；不把 around 拆成词族词根，也不把同义的 overcome 当作词族。"
+    },
+    "8": {
+      "word": "faculty",
+      "note": "faculty 在本文统指大学教师，如 the teaching faculty、a faculty member；在英式英语中还可指大学的学院，如 the Faculty of Arts。faculties 是复数，不是派生词；facilitate 不属于它的常用词族。"
+    },
+    "10": {
+      "word": "degree",
+      "note": "学位义常用 earn a degree、a degree in history、a bachelor's degree。degrees 只是复数；degrade 不能因拼写含有 degree 的一部分就归入这个词族。"
+    },
+    "13": {
+      "word": "so much as",
+      "note": "本文 not worth so much as 表示价值还不如某物；另有 not so much as a word（连一句话都没有）。这是多词表达，应掌握整组结构，不人为拼接派生词。"
+    },
+    "15": {
+      "word": "hit on",
+      "note": "hit on an idea 表偶然想到办法，hit upon 也可这样用。hit 的过去式仍为 hit，是屈折变化；不把与击打有关的 hitter 强塞进本文想到主意的语境。"
+    },
+    "22": {
+      "word": "junior",
+      "root": "junior",
+      "entries": [],
+      "note": "junior 在本文指美国大学三年级的学生或该年级的，如 a college junior、junior year；不是初级岗位的意思。junior-level 只是复合形容词，不能为了填树状图而当作独立派生词。保留名词与形容词的语境区别即可。"
+    },
+    "23": {
+      "word": "cinch",
+      "note": "cinch 是非正式名词，a cinch 指轻而易举的事，如 The exam was a cinch。不是短语动词。另有 cinch a belt（系紧腰带）的动词义，但与本文容易的事分开理解；不强加生僻派生词。"
+    },
+    "64": {
+      "word": "era",
+      "note": "era 是一个具有特征的时代，如 a new era、the Victorian era；eras 是复数。没有适合本卡基础学习的常用派生形态，不把 epoch 等近义词放进词族。"
+    },
+    "106": {
+      "word": "cry out",
+      "note": "cry out for 在本文是迫切需要，如 history crying out for rewriting；不是实际发出叫声。另有 cry out for help（大声求助）。cry—cried—cried 是屈折；crier 主要见 town crier 等职业称谓，不为本句强加低频分支。"
+    },
+    "3": {
+      "note": "proportional to 表数值成比例；proportionate to 也可表比例，但更常评价大小或程度是否相称，如 punishment proportionate to the offence；两者含义有重叠。副词分别见 increase proportionally、pay proportionately。",
+      "word": "proportion"
+    },
+    "4": {
+      "note": "method 指具体做法，如 a teaching method；methodology 指方法体系或研究方法的原则，如 research methodology。methodical 是做事有步骤，如 a methodical approach；methodological 是方法论方面，如 methodological problems。副词分别用 work methodically、methodologically sound。",
+      "word": "methodical"
+    },
+    "6": {
+      "note": "illustration 是图或说明事例，如 a book illustration、an illustration of the point；illustrator 是画插图的人，如 a children's book illustrator。illustrative examples 说明观点；an illustrated edition 配有插图。",
+      "word": "illustrate"
+    },
+    "9": {
+      "note": "mind-fixing 是本文的语境复合词，按 fix 展开。fixed ideas 指难以改变的观念；a fixation on grades 指对成绩的执念。fixed 是形容词，fixation 是名词；不要把作者的临时构词当作普遍的教学术语。",
+      "word": "mind-fixing"
+    },
+    "12": {
+      "note": "worth 接名词或 -ing，如 worth the effort、worth reading；worthwhile 可用 a worthwhile activity 或 worthwhile to do/doing；worthy 常用 worthy of respect，也可用 worthy to be remembered。worthiness 指值得尊重的品质，worthlessness 指无价值的状态。",
+      "word": "worth"
+    },
+    "14": {
+      "note": "capacity for learning、capacity to learn 和 capability to do something 都可谈能力，不能硬分为潜能与实绩。capacity 还指容量，如 storage capacity；capabilities 常指具体功能，如 technical capabilities；incapacity 常见 incapacity for work。capable of doing 与 incapable of doing 对应。",
+      "word": "capacity"
+    },
+    "11": {
+      "note": "本文 drive 是内在干劲，如 the drive to learn；driver 是驾驶员或促成变化的因素，如 a key driver of growth。driven 常描写有强烈目标的人，如 a highly driven student；driving 常修饰起推动作用的因素，如 a driving force。",
+      "word": "drive"
+    },
+    "101": {
+      "note": "by accident 是偶然地；accidental damage 指意外损坏，accidentally delete a file 指误删文件。accidentally 是副词，不与 accidental 互换；accident-prone 是容易发生事故的，不能表示偶然。",
+      "word": "by accident"
+    },
+    "16": {
+      "note": "an instinctive reaction 强调不经思索的反应；instinctual behaviour 较多用于本能驱动的行为，两者并无绝对边界。instinctively reach for something 修饰动作；instinct 本身常用 by instinct。",
+      "word": "instinct"
+    },
+    "17": {
+      "note": "special 指特别或特意安排，如 a special occasion；specialized 指专门领域，如 specialized training；specialist 可作名词也可修饰名词，如 a specialist、specialist knowledge。specialty 是专长或特色产品，specialization 是专业化或专攻方向。specially prepared 是特意准备，尤其不可与 especially（尤其）机械替换。",
+      "word": "specialize"
+    },
+    "18": {
+      "note": "prescription 是处方或规定，如 a medical prescription；prescriber 是有权开处方的人，如 an independent prescriber。prescriptive rules 规定应该怎样做；prescribed reading 是教师指定的阅读材料，prescribed medicine 是处方药。",
+      "word": "prescribe"
+    },
+    "19": {
+      "note": "concentrate on a task 表专注；concentration 可指专注力（lose concentration），也可指浓度（a high concentration of salt）；concentrated effort 指集中的努力，concentrated juice 指浓缩果汁。避免把所有 concentration 都译为专注力。",
+      "word": "concentrate on"
+    },
+    "20": {
+      "note": "intense 强调程度强，如 intense heat；intensive 强调短期高投入或密集安排，如 an intensive course。intensely interested 是兴趣强烈，study intensively 是密集深入地学习。intensity 是强度，intensification 是增强过程，如 the intensification of conflict。",
+      "word": "intensively"
+    },
+    "24": {
+      "note": "a neglected garden 指无人照料的花园；a neglectful parent 指疏于照顾的家长，常用 neglectful of one's duties；a negligent driver 指未尽应有注意义务的司机，语气较正式。negligence 是疏忽行为或状态，如 medical negligence；negligently 修饰动作，如 drive negligently。",
+      "word": "neglect"
+    },
+    "25": {
+      "note": "rebel against authority 是反抗权威；rebel at the suggestion 表反感、不愿接受这一提议。rebellion 是反叛行为，如 an armed rebellion；rebellious 形容反叛的人或态度，如 a rebellious teenager；rebelliously refuse 是副词修饰拒绝。",
+      "word": "rebel at"
+    },
+    "26": {
+      "note": "positive knowledge 在本文指确实的知识，词族按 know 展开。knowledge 常不可数，如 knowledge of history；knowledgeable 形容人懂得多，接 about；known/unknown 描述已知或未知的事物，如 a known fact、an unknown cause，不能代替 knowledgeable 来评价知识储备。",
+      "word": "positive knowledge"
+    },
+    "27": {
+      "note": "relation 和 relationship 在联系义上常重叠，如 the relation/relationship between A and B；relationship 更常用于人际关系。related to 与 unrelated to 表有无联系；relative to 表相对于，relatively small 表相对较小。related 与 relative 的语法结构不同。",
+      "word": "unrelated to"
+    },
+    "28": {
+      "note": "be blessed with something 表有幸拥有某种条件；本文却写坏记性是一种福气，具有反讽意味，它使作者不能只死记硬背。blessed 是有幸的，blessing 是祝福或幸事，如 give one’s blessing、a blessing in disguise；不要抹去原文的反讽。",
+      "word": "blessed with"
+    },
+    "29": {
+      "note": "commit something to memory 是把内容记住；commitment to a cause 是对事业的投入或承诺；committed to doing something 是尽心投入做某事。后两者的 to 是介词；原文 memory 表达不能改写成 commitment memory。",
+      "word": "commit sth to memory"
+    },
+    "30": {
+      "note": "intellect 是智力，如 a keen intellect；intellectual 可作形容词（intellectual development）或名词（a leading intellectual，知识分子）。intellectually demanding 表对智力要求高。intellectualize 可指理性分析，也可指用分析回避情绪，不能一概译为使聪明。",
+      "word": "intellectually"
+    },
+    "31": {
+      "note": "bare walls 是光秃的墙，bare facts 是最基本的事实；bareness 是裸露或空无的状态。barely 是几乎不，如 barely understand，不等于以赤裸方式；barely enough 是勉强足够，注意其近于否定的意味。",
+      "word": "bare"
+    },
+    "102": {
+      "note": "irrelative 是罕见旧词，现代通常用 unrelated to 表无关联。relative to 是相对于，related to 是有联系，不能因同根而互换。relation/relationship 可用 the relation/relationship between the ideas；relatively 是相对地，如 relatively clear。",
+      "word": "irrelative"
+    },
+    "32": {
+      "note": "throw/shed light on a problem 是阐明问题。enlighten somebody about something 是使某人明白；enlightening 常修饰内容，如 an enlightening discussion；enlightenment 是获得理解或启悟，如 spiritual enlightenment。the Enlightenment 大写时常指启蒙运动。",
+      "word": "throw light upon"
+    },
+    "33": {
+      "note": "propose to do 在本文是打算做某事，如 propose to specialize in history；proposal 是提案或建议（a proposal to reform the system），proposer 是提议者（the proposer of a motion），proposition 可指论证命题或商业提议（a mathematical proposition、a business proposition）。proposed changes 是拟议中的改变。",
+      "word": "propose"
+    },
+    "34": {
+      "note": "attention 指注意力或关注，如 pay attention to；attentiveness 强调持续留心或体贴这一品质，如 attentiveness to detail。attentive to the speaker 与 inattentive in class 表相反状态；listen attentively 与 listen inattentively 用副词修饰动作。",
+      "word": "attentively"
+    },
+    "36": {
+      "note": "constitutional 与 constitutionally 除宪法义外，还可谈体质或天性，如 a constitutional weakness、constitutionally unable to lie。unconstitutional 只对应违宪义，如 an unconstitutional law；unconstitutionally 限于违宪的方式，不能当作天性上这一义项的反义副词。",
+      "word": "constitutional"
+    },
+    "103": {
+      "note": "reference 可指提及、参考或推荐证明，如 a reference to the book、a letter of reference；referral 指转介，如 a referral to a specialist。referential 常用于语言或符号的指称作用，如 referential meaning，语体较专业。",
+      "word": "reference"
+    },
+    "38": {
+      "note": "memo 是 memorandum 的常用简称，都可指内部备忘录，如 an internal memo、a memorandum to staff。memorandum 更正式，法律外交中还用 memorandum of understanding。复数 memos 与 memoranda/memorandums 是词形变化，不是新词族。",
+      "word": "memorandum"
+    },
+    "59": {
+      "note": "differ on/about an issue 表在某问题上意见不一；differ from 表彼此不同。different opinions 泛指不同意见；differing opinions 强调意见彼此有异，常可互换。difference 常用 a difference between、a difference of opinion；differently 用 think differently。",
+      "word": "differ on"
+    },
+    "60": {
+      "note": "authority 可指权力，也可指专家或权威资料，如 an authority on history；authorization 是正式授权，如 written authorization；authoritarianism 是威权主义。authoritative sources 是可信资料，authoritarian rule 是专制统治，authorized access 是获准访问。speak authoritatively 是有权威地说。",
+      "word": "authority"
+    },
+    "61": {
+      "note": "agreement 是一致或协议，如 reach an agreement；disagreement 是分歧，如 a disagreement over money。agreeable 可指令人愉快（agreeable company），也可用 agreeable to a proposal 表愿意接受；disagreeable 通常是令人不快，不直接等于意见不同。disagree with somebody on/about an issue 才表在问题上不赞同。",
+      "word": "disagree on"
+    },
+    "39": {
+      "note": "appeal to somebody for help 是向某人求助；appealing 也常指有吸引力，如 an appealing idea；appealingly 可表示恳求地，如 look appealingly at somebody。appeal 的求助义与吸引力义相关，但不是每个 appealing 都在请求帮助。",
+      "word": "appeal to sb for help"
+    },
+    "40": {
+      "note": "call on somebody 可表拜访，也可表请某人发言或行动，如 call on students to answer。caller 是来访者或来电者，如 a telephone caller；不是每次 call on 的宾语都能称为 caller。",
+      "word": "call on"
+    },
+    "41": {
+      "note": "industrious 形容勤奋的人，如 an industrious student；industrial 修饰工业，如 industrial production。work industriously 是勤奋地工作；industrially developed 是工业发达。industry 在本文是勤勉，industrialization 指工业化过程，如 rapid industrialization。",
+      "word": "industry"
+    },
+    "62": {
+      "note": "curiosity 既可指好奇心（out of curiosity），也可指奇物（a historical curiosity）。curious about something 指好奇，a curious incident 也可指奇怪的事；incurious about politics 指不感兴趣。curiously 可指好奇地，也可作句子评注表示奇怪的是。",
+      "word": "curious"
+    },
+    "43": {
+      "note": "mystery 是谜或未解之事，如 solve a mystery；mystification 是困惑或故弄玄虚，如 to my mystification。mysterious circumstances 是神秘的情况；mysteriously disappear 是神秘地消失；mystify somebody 是使某人不解。",
+      "word": "mystery"
+    },
+    "104": {
+      "note": "clear up a misunderstanding 是消除误会；clarify a point 是澄清要点。clarity 指清楚这一性质，如 clarity of expression；clarification 指解释澄清的行为或结果，如 ask for clarification。unclear instructions 指不清楚的指示；clearly explain 修饰解释方式。",
+      "word": "clear up"
+    },
+    "45": {
+      "note": "fascinated 形容被吸引的人，如 fascinated by history；fascinating 形容吸引人的内容，如 a fascinating account。fascination 可用 a fascination with history，也可指吸引力；不能用 fascinating 代替 fascinated 描写兴趣状态。",
+      "word": "fascinate"
+    },
+    "46": {
+      "note": "essential 在本文 essential differences 中指本质性、根本的差异；另有必不可少的义（essential to success）。essence 指本质（the essence of the argument），essentials 通常复数，指基础要点或必需品（the essentials of grammar）；essentially 表本质上或基本上（essentially the same）。",
+      "word": "essential"
+    },
+    "47": {
+      "note": "suspect somebody of something 表怀疑某人；suspicion 常用 suspicion of、arouse suspicion。suspicious 可描写起疑的人（suspicious of strangers）或可疑事物（a suspicious package）；unsuspecting victims 是毫无戒心的受害者。suspiciously large 是大得可疑，look suspiciously at 是怀疑地看。",
+      "word": "suspect"
+    },
+    "48": {
+      "note": "sacredness 表神圣性或不可侵犯性，如 the sacredness of human life。sacred 常用 sacred to a community；sacrificial 虽与宗教有关，不能作为 sacred 的直接派生词随意加入。",
+      "word": "sacred"
+    },
+    "50": {
+      "note": "democracy 指民主制度，如 parliamentary democracy；democrat 是民主主义者，大写 Democrat 可指美国民主党成员；democratization 是民主化过程。democratic elections 与 undemocratic practices 对照；democratically elected 表以民主方式选出。",
+      "word": "democratic"
+    },
+    "51": {
+      "note": "Napoleon 是专名，形容词 Napoleonic 指拿破仑本人、时代或有关风格，如 the Napoleonic Wars。保留大写；不能把所有法国事物都称为 Napoleonic。",
+      "word": "Napoleon"
+    },
+    "52": {
+      "note": "trap 可作名词或动词，如 set a trap、trap an animal；trapper 是以陷阱捕猎的人。trapping 是捕猎活动，如 fur trapping；trapped 是被困状态，如 trapped miners。trappings 常另指外在标志，如 the trappings of power，不应解释成许多捕猎动作。",
+      "word": "trapper"
+    },
+    "53": {
+      "note": "maker 指制作者，如 a furniture maker；making 是制作过程，如 the making of a film。in the making 表形成中，the making of somebody 可表造就某人的因素；不要仅按 make 的动作义逐字翻译固定搭配。",
+      "word": "making"
+    },
+    "105": {
+      "note": "disagreeing 在原文作分词定语，表示意见不一致；不是自动等于令人讨厌的 disagreeable。disagreement about/on/over a question 指分歧，agreement on a plan 指一致。agreeable company 是令人愉快的陪伴；disagreeable weather 是令人不快的天气。",
+      "word": "disagreeing"
+    },
+    "54": {
+      "note": "clinch an argument 表提供决定性证据以定论；a clinching argument 是决定性论据。clincher 是决定性的事实或因素，如 That fact was the clincher。不要与拳击中 clinch 的扭抱义混同。",
+      "word": "clinching"
+    },
+    "55": {
+      "note": "vanity 是虚荣心，如 appeal to somebody's vanity；vain 除虚荣的外还可指徒劳，如 a vain attempt。vainly try to do 是徒劳地尝试，in vain 也是徒劳地，不能把此处 vainly 都译为虚荣地。",
+      "word": "vanity"
+    },
+    "56": {
+      "note": "rule 作动词是统治或支配，如 rule a country；ruler 是统治者，也可指尺子；ruling 作形容词见 the ruling party。ruling 另可作名词指裁决，如 a court ruling，应与统治者 ruler 区别。",
+      "word": "ruling"
+    },
+    "57": {
+      "note": "quicken 可表使加快或活跃，如 quicken the pulse；quickening interest 是逐渐增强的兴趣。quickly 表迅速地做，quickness 是敏捷或反应速度，如 quickness of mind。本文 quickening 不等于快速完成的。",
+      "word": "quickening"
+    }
+  },
+  "02": {
+    "4": {
+      "word": "sometime",
+      "note": "sometime 表不确定的某个时间，如 sometime next week；sometimes 表有时，如 sometimes work late；some time 是一段时间，如 need some time。属于拼写与语法辨析，不能当作三个派生词。"
+    },
+    "6": {
+      "word": "European Parliament",
+      "root": "parliament",
+      "entries": [
+        "parliamentary adj. 议会的（parliamentary elections）"
+      ],
+      "note": "European Parliament 是机构专名；parliamentary elections 指议会选举，parliamentary 是 parliament 的形容词，不是 European 的派生词。parliamentary procedure 指议事程序。"
+    },
+    "10": {
+      "word": "European Commission",
+      "root": "commission",
+      "entries": [
+        "commissioner n. 委员；专员（European Commissioner）"
+      ],
+      "note": "European Commission 是欧盟委员会；commissioner 指委员或专员，如 a European Commissioner。commission 作一般名词还可指佣金或委托，与该机构名称分开理解。"
+    },
+    "13": {
+      "word": "see … as",
+      "note": "see A as B 是把 A 视为 B，如 see automation as an opportunity；as 后可接名词短语。不把 see 的各种屈折形式或 vision 等远源相关词凑作本表达的常用派生词。"
+    },
+    "16": {
+      "word": "a case in point",
+      "note": "a case in point 指能说明当前论点的实例，如 This factory is a case in point；in point 不能随意换成 on point。没有合适的整组派生词。"
+    },
+    "17": {
+      "word": "textile",
+      "note": "textile 指纺织品，也可作定语，如 textile production；textiles 常指纺织品或纺织业。复数不是派生，优先掌握 the textile industry、a textile mill。"
+    },
+    "19": {
+      "word": "handloom",
+      "root": "handloom",
+      "entries": [],
+      "note": "handloom 是手织机，如 a handloom weaver；hand-woven fabric 是手工织物，loom 是织机。handloom-woven 是透明的复合修饰语，不作为必须记忆的独立派生词。"
+    },
+    "22": {
+      "word": "cottage",
+      "root": "cottage",
+      "entries": [],
+      "note": "cottage 是乡间小屋，如 a holiday cottage；cottage industry 是家庭手工业。cottager 表小屋住户，但使用范围较窄，不列为基础必学词族。"
+    },
+    "26": {
+      "word": "now that",
+      "note": "now that 引导既已成立的新情况，如 Now that machines do the work, jobs may change。它是连词性表达，不是 now 的派生形态；不要加逗号拆开 now 与 that。"
+    },
+    "32": {
+      "word": "go through",
+      "note": "go through a change 是经历变化，go through a document 是仔细检查；go—went—gone 是屈折，不是新词族。按宾语区分短语义项。"
+    },
+    "34": {
+      "word": "plummet",
+      "note": "plummet 是骤降，如 prices plummet、plummeting sales；plummeted/plummeting 是屈折形式。不要用有垂直测深义的 plumb 凑成本文下降义的词族。"
+    },
+    "39": {
+      "word": "per capita",
+      "note": "per capita 是按人均计算，可修饰数字或指标，如 income per capita、per capita income；capita 来源于拉丁语复数，不能按英语词缀强造派生词。"
+    },
+    "42": {
+      "word": "flashpoint",
+      "note": "flashpoint 是可能引发冲突的地点或问题，如 a political flashpoint、a flashpoint for unrest；flashpoints 是复数。不将 flash 或 point 各自的派生词当作本词同义扩展。"
+    },
+    "2": {
+      "note": "universal 指普遍适用，如 universal access；universality 是普遍性，如 the universality of human rights；universally 是副词，如 universally accepted。universe 是宇宙，通常不作为普遍收入义的直接语义扩展。",
+      "word": "universal income"
+    },
+    "23": {
+      "note": "machine 是可数的一台机器，如 a sewing machine；machinery 通常不可数，指机器设备总称，如 heavy machinery，不说 a machinery。mechanisation/mechanization 是机械化过程；mechanical 是机械的，如 mechanical equipment。",
+      "word": "machinery"
+    },
+    "28": {
+      "note": "effect 是结果或作用，如 an effect on employment；effective/ineffective 评价是否有效，如 an effective/ineffective policy。effectiveness 是有效性；effectively 可表有效地，也可表实际上，后者不等于副作用 side effect。",
+      "word": "side effect"
+    },
+    "49": {
+      "note": "empathetic 与 empathic 均表示具有同理心，两者有重叠，如 an empathetic listener、an empathic response。empathize/empathise with somebody 指理解他人的感受，不能直接接人作宾语。",
+      "entries": [
+        "empathise / empathize v. 设身处地理解（empathize with someone）",
+        "empathetic adj. 有同理心的（an empathetic listener）",
+        "empathic adj. 有同理心的（an empathic response）",
+        "empathetically adv. 有同理心地（respond empathetically）"
+      ],
+      "word": "empathy"
+    },
+    "29": {
+      "note": "automated 表已经自动化，如 an automated process；automatic 表无需人手操作或自动的，如 an automatic door；automatable 是可以自动化的，如 an automatable task。可能性、改造结果和运行方式有区别，但语义并非互斥。",
+      "word": "automation"
+    },
+    "48": {
+      "note": "equilibrium 是平衡状态，如 reach equilibrium；disequilibrium 是失衡，如 economic disequilibrium。两者通常不可数，学术语境可讨论不同均衡，但不能以 a/an 机械套用所有场合。",
+      "word": "equilibrium"
+    },
+    "27": {
+      "note": "lag 在本文是时间差，如 a time lag；lag 作动词见 lag behind，lagging 形容落后的，如 lagging sales，也可指管道保温材料。laggard 指落后者，常见 a technological laggard；不能把保温材料义套在经济滞后上。",
+      "entries": [
+        "lagging adj. 落后的（lagging sales）",
+        "laggard n. 落后者（a technological laggard）"
+      ],
+      "word": "lag"
+    }
+  },
+  "03": {
+    "8": {
+      "word": "take for granted",
+      "note": "take somebody/something for granted 是视作理所当然；不能用 granted 的授予义推断整组意思。take—took—taken 属于屈折，优先掌握 take one's family for granted。"
+    },
+    "10": {
+      "word": "synagogue",
+      "note": "synagogue 是犹太教会堂，可用 attend a synagogue、a local synagogue。synagogal 等派生形式较专业，不为基础词族强行添加；church 与 temple 是相关概念，不是其派生词。"
+    },
+    "11": {
+      "word": "strife",
+      "note": "strife 是较正式的不可数名词，常用 civil strife、ethnic strife；strive 表努力，虽然拼写近似，不能当作 strife 的现代常规动词形态。"
+    },
+    "13": {
+      "word": "turn up",
+      "note": "turn up 在本文是调大音量，如 turn up the radio、turn up the volume；turn up late 另指出现、露面。不能用露面义替换本句；turned/turning 是屈折，不作为新派生词族。"
+    },
+    "17": {
+      "word": "emissary",
+      "note": "emissary 是受派遣的使者，如 send an emissary、a diplomatic emissary。emissaries 是复数；emission 表排放或发射，不属于这张使者卡适合直接扩展的常用词形。"
+    },
+    "25": {
+      "word": "Yiddish",
+      "note": "Yiddish 可指意第绪语，也可作形容词，如 speak Yiddish、Yiddish literature。大写，语言名通常不用 a；不把 Jewish 当成同一词的屈折或派生形态。"
+    },
+    "31": {
+      "word": "cholera",
+      "note": "cholera 是霍乱，通常不可数，如 a cholera outbreak、contract cholera；choleric 通常形容易怒，不能用作霍乱的日常形容词来教。"
+    },
+    "37": {
+      "word": "make of",
+      "note": "What do you make of it? 是你如何理解或评价它；make—made—made 是屈折。maker 表制造者，不能解释这组理解义短语。"
+    },
+    "40": {
+      "word": "staccato",
+      "note": "staccato 可作形容词或副词，指断续的、以断奏方式，如 staccato notes、play staccato；本文可比喻断续声响。名词音乐术语不强制展开为低频词族。"
+    },
+    "47": {
+      "word": "in spite of",
+      "note": "in spite of 接名词或 -ing，如 in spite of the noise、in spite of feeling tired；不直接接完整陈述句。despite 是近义表达，不是同根派生词。"
+    },
+    "49": {
+      "word": "Ann Arbor",
+      "note": "Ann Arbor 是美国城市安娜堡的专名，如 in Ann Arbor。不能把 city、resident 等一般相关词作为它的词族；保留两词大写。"
+    },
+    "53": {
+      "word": "preliminary",
+      "note": "preliminary 作形容词指初步的，如 preliminary findings、preliminary talks；preliminaries 可作复数名词指准备步骤或预赛。它是同词名词化及复数用法，不必硬加生僻派生词。"
+    },
+    "72": {
+      "word": "undershirt",
+      "note": "undershirt 是贴身汗衫，如 a cotton undershirt；under- 是前缀，shirt 是衣物名词。underwear 是相关的上位词，不是 undershirt 的派生词。"
+    },
+    "74": {
+      "word": "nostril",
+      "note": "nostril 是一个鼻孔，如 breathe through one nostril；nostrils 是复数，常用 flared nostrils。nasal 是 nose 相关的词，不能因同一身体部位就当作 nostril 的派生形态。"
+    },
+    "76": {
+      "word": "come along",
+      "note": "come along 可表跟随、来到或进展，如 come along with us、How is the work coming along?；按语境辨义。came/coming 是屈折，不人为添加整组词族。"
+    },
+    "1": {
+      "note": "late 可作形容词或副词，如 a late arrival、arrive late；lately 是最近，如 I have not seen him lately。lateness 是迟到或时间晚这一性质，如 apologize for one’s lateness；lately 不能用来表示迟到。",
+      "word": "come late to"
+    },
+    "35": {
+      "note": "static 在本文是不可数的静电噪声，如 radio static；statically 来自静态的形容词义，如 statically loaded，不是以噪声方式。为避免跨义项误导，不将专业静力学副词列为本卡基础扩展。",
+      "entries": [],
+      "word": "static"
+    },
+    "48": {
+      "note": "joint 作名词是接合处，如 a loose joint，作形容词是共同的，如 a joint decision；joiner 通常是细木工，也可指爱参加社团的人。joining 是连接过程，不是木工本人。",
+      "word": "join"
+    },
+    "54": {
+      "note": "consist of 表由……组成；consistent with 表与……一致，consistency of results 表结果一致性。虽然词族相关，词性和介词不能机械套换；the consistency of a sauce 还可指酱的浓稠度。",
+      "word": "consist of"
+    },
+    "28": {
+      "note": "boil 在本文 Boils sprouted on the intestines 中是可数名词疖或脓肿，复数 boils。boil 作动词可指煮沸，boiler 是锅炉（a gas boiler），属于另一义支，不用来扩展本句身体病变义的词族。疖义没有需要为基础卡强加的常用派生词。",
+      "word": "boil",
+      "entries": []
+    },
+    "14": {
+      "note": "volume 在本文是音量（turn down the volume），也可指体积或书卷。voluminous 多形容篇幅浩繁（voluminous writings）或宽大的衣服；volumetric 是专业的体积测量方面（volumetric analysis），不能说 volumetric music 表音量大。",
+      "word": "volume"
+    }
+  },
+  "04": {
+    "10": {
+      "word": "may well",
+      "note": "may well do 表很可能，如 He may well be right；well 在这里加强可能性，不是身体健康。may/might 是情态表达，不按普通词根派生。"
+    },
+    "11": {
+      "word": "so as to",
+      "note": "so as to do 表目的，如 leave early so as to catch the train；否定用 so as not to do。它是多词语法结构，不拆成词族。"
+    },
+    "19": {
+      "word": "bowler hat",
+      "note": "bowler hat 是圆顶硬礼帽；bowler 在其他语境可指投球手。hatter 是 hat 的派生词，不是 bowler 的帽子义派生形式；本卡先学 wear a bowler hat。"
+    },
+    "24": {
+      "word": "ought to",
+      "note": "ought to 在本文表示按刻板印象推测的应当如此（a real Englishman ought to have a moustache），不是实际义务。另可表应当做某事；后接原形，否定 ought not to do。不按普通词根生成派生树。"
+    },
+    "31": {
+      "word": "anything but",
+      "note": "anything but quiet 是一点也不安静；but 在这里有除了的意思，不是普通转折。不把 any/thing 拆开扩展词族。"
+    },
+    "32": {
+      "word": "rather",
+      "note": "rather 可作程度副词（rather tired），也用于 rather than、would rather；三个结构语法不同。rather 没有适合本卡的常用派生词。"
+    },
+    "36": {
+      "word": "far / far too",
+      "note": "far too expensive 表贵得过分，far more interesting 表有趣得多。far 在这些结构中修饰程度；farther/further 是比较形式，不是新派生词。"
+    },
+    "44": {
+      "word": "though (sentence-final)",
+      "note": "句末 though 补充转折，如 It was expensive, though，常见于口语。不能因其位置在句末就解释成虽然引导从句；没有常用词族扩展。"
+    },
+    "45": {
+      "word": "anyhow",
+      "note": "anyhow 可表无论如何或总之，如 Anyhow, let's leave；也可表随便地，如 throw things down anyhow。anyway 是近义词，不是同词派生形式。"
+    },
+    "48": {
+      "word": "shed",
+      "note": "shed 在本文是棚屋，如 a garden shed、a tool shed；动词 shed（shed leaves）属于另一义项，不应把 shedding 自动归入棚屋词族。复数 sheds 不是派生词。"
+    },
+    "52": {
+      "word": "give sth up",
+      "note": "give something up 在本文是交出车票，如 give the ticket up to the ticket-collector；不是放弃行程。give up smoking 另表戒烟，give up a plan 表放弃计划。代词放在中间（give it up），不能依据 giver 的给予者义解释所有给出或放弃结构。"
+    },
+    "58": {
+      "word": "the Riviera",
+      "note": "the Riviera 是里维埃拉地区，常见 the French Riviera。地名大写，并注意通常带 the；不以海岸相关同义词凑词族。"
+    },
+    "59": {
+      "word": "aeroplane",
+      "note": "aeroplane 与 airplane 都是飞机；前者偏英式，后者偏美式，如 board an aeroplane/airplane。它们是同义地区变体，不是彼此的派生词。"
+    },
+    "2": {
+      "note": "provincial 在本文 a provincial town 中是首都或大城市以外的地方城镇，并非直接说居民眼界狭窄。province 是省或外省地区（a coastal province）；provincialism 可指地方特点或地方偏狭（a charge of provincialism），后者带评价色彩，不能强加给原句。",
+      "entries": [
+        "province n. 省；外省地区（a coastal province）",
+        "provincialism n. 地方偏狭；地方特点（a charge of provincialism）"
+      ],
+      "word": "provincial"
+    },
+    "22": {
+      "note": "fair 在本文指肤色或发色浅，如 fair hair、a fair complexion；fairness 在美貌义和公平义都有用法，但日常更常见 fairness in selection。fairly tall 是相当高；unfair/unfairly 只对应不公正等义，不能表示深色头发。",
+      "word": "fair"
+    },
+    "35": {
+      "note": "well-pressed trousers 是熨烫平整的裤子；press a shirt 是熨衣服。pressure 是压力，如 under pressure，不能拿来表示一条裤子熨过。pressed 是过去分词，不是独立新派生词。",
+      "word": "well pressed"
+    },
+    "43": {
+      "note": "initial 作形容词是最初的（an initial impression）；作名词可指姓名首字母（her initials）。initialism 是由首字母组成、通常逐字母读的缩略语，如 BBC；initially 是起初，如 initially doubtful。",
+      "word": "initial"
+    },
+    "61": {
+      "note": "naturalise/naturalize somebody 指使某人归化入籍；naturalisation/naturalization 是归化过程，如 apply for naturalization。naturalized citizen 是已归化的公民。nationality 是国籍概念，不是本动词的直接派生。",
+      "word": "naturalised"
+    },
+    "57": {
+      "note": "storey 是楼层，英式复数 storeys；美式常写 story/stories。single-storey house 是单层房屋，multi-storey car park 是多层停车场，作复合定语时 storey 保持单数；不是比较级。",
+      "word": "storey"
+    },
+    "5": {
+      "note": "be checked 在本文是受阻（traffic checked by a red light）；check a document 是核查，checker 是检查者或工具，checklist 是核查清单。checked shirt 属格纹义，unchecked growth 表未受控制；它们不是本句受阻义的逐项对应。",
+      "word": "be checked"
+    },
+    "13": {
+      "note": "reserved 在本文指预留的座位（a reserved seat），unreserved seating 指不指定座位；reserved person 指矜持的人。reservation 可表预订（make a reservation）或保留意见（have reservations about），语法和意义均需依宾语区分。",
+      "word": "reserved"
+    }
+  },
+  "05": {
+    "3": {
+      "word": "go-between",
+      "note": "go-between 是中间人，如 act as a go-between、a go-between between the families；复数 go-betweens。intermediary 是近义词，不是其词族；不要从 go 和 between 拆出无关分支。"
+    },
+    "5": {
+      "word": "eve",
+      "note": "eve 在本文用作文学或旧式的傍晚、夜晚；现代更常见事件前夜或前夕，如 on the eve of the wedding、New Year’s Eve。evening 与它相关，但不把 -ning 当作可自由套用的英语派生后缀。"
+    },
+    "8": {
+      "word": "veranda",
+      "note": "veranda/verandah 是同词异拼，常见 sit on the veranda；通常指房屋外带顶游廊。两种拼写只需识别，不作为两个不同派生词。"
+    },
+    "13": {
+      "word": "drawing room",
+      "note": "drawing room 是客厅或会客室，如 enter the drawing room；并非按字面指绘画室。drawing 在这个复合词中不适合展开为 draw 的绘画相关词族。"
+    },
+    "15": {
+      "word": "atop",
+      "note": "atop 是在……上面，如 a lamp atop the cabinet，语体较书面；top 是构词相关词，但整组介词不需要强加派生树。"
+    },
+    "16": {
+      "word": "charcoal",
+      "note": "charcoal 可作不可数名词指木炭（a charcoal fire）或炭笔材料（a charcoal drawing）。charred 来自 char，不能只凭颜色相近就当作 charcoal 的日常派生词。"
+    },
+    "17": {
+      "word": "brazier",
+      "note": "brazier 是火盆，如 a charcoal brazier、light a brazier；不要与 brass（黄铜）或 braze（钎焊）混成一个基础词族。"
+    },
+    "19": {
+      "word": "tuck",
+      "note": "tuck a shirt into trousers 是把衣服掖好，tuck a child in 是给孩子掖好被子。tucked/tucking 是屈折；tuck-in 另有英式口语大吃一顿义，不用于解释掖被子。"
+    },
+    "21": {
+      "word": "tray",
+      "note": "tray 是托盘，如 a tea tray、carry a tray；trays 是复数。没有适合本卡的常用派生词，相关器物 plate 不属于词族。"
+    },
+    "38": {
+      "word": "peek",
+      "note": "peek 作动词是偷看，如 peek through the door；作名词见 take a peek。是同词词性转换，不必列成新派生词；peak/pique 是不同词。"
+    },
+    "41": {
+      "word": "Seattle",
+      "root": "Seattle",
+      "entries": [
+        "Seattleite n. 西雅图居民（a lifelong Seattleite）"
+      ],
+      "note": "Seattle 是西雅图，Seattleite 是当地居民，如 a lifelong Seattleite；均保留大写。Seattleite 作名词指人，不是城市本身。"
+    },
+    "51": {
+      "word": "ask for sb's hand",
+      "note": "ask for somebody's hand (in marriage) 是求婚这一传统表达；hand 在这里借指婚姻，不扩展成 handy 等方便义词形。"
+    },
+    "55": {
+      "word": "come down to",
+      "note": "come down to something 表归结为，如 It comes down to trust；不能用 downstairs 等表示向下位置的词解释其抽象意思。"
+    },
+    "58": {
+      "word": "yoshi",
+      "note": "yoshi 是本文的日语文化用语，需依原文收养继承人背景理解；不是英语常规可派生词根。不凭罗马字拼写添加日语姓名等无关词形。"
+    },
+    "66": {
+      "word": "make off with",
+      "note": "make off with something 是携带某物逃走或偷走，如 make off with the money。make—made—made 是屈折；maker 不解释这组盗走义表达。"
+    },
+    "4": {
+      "note": "receipt 可指收据（keep the receipt）或收到（on receipt of the letter）；recipient 是受领人（a scholarship recipient），receiver 常是接收设备（a radio receiver），也可指人。reception 可指接待、接收或招待会（a wedding reception）；receptivity 是接纳意愿（receptivity to new ideas）；receptionist 是前台工作人员（a hotel receptionist）。这些名词不能互换。",
+      "word": "receptive"
+    },
+    "40": {
+      "note": "receipt 可指收据（keep the receipt）或收到（on receipt of the letter）；recipient 是受领人（a scholarship recipient），receiver 常是接收设备（a radio receiver），也可指人。reception 可指接待、接收或招待会（a wedding reception）；receptivity 是接纳意愿（receptivity to new ideas）；receptionist 是前台工作人员（a hotel receptionist）。这些名词不能互换。",
+      "word": "receive word"
+    },
+    "14": {
+      "note": "cozy 是美式、cosy 是英式；对应名词 coziness/cosiness，副词 cozily/cosily，分别如 the coziness of the room、sit cozily by the fire。地区拼写变体并不是彼此不同的词性。",
+      "word": "cozy"
+    },
+    "24": {
+      "note": "entry 在本文指门厅附近或入口，如 stand in the entry；entrance 更常指入口本身，如 the main entrance；entrant 是参赛者或新加入者，如 a competition entrant。enter 作动词通常直接接地点，不说 enter into the room。",
+      "word": "entry"
+    },
+    "31": {
+      "note": "reflection 可以是反光、倒影或反思，如 a reflection in the water、reflection on an event；reflector 是反光装置，如 a bicycle reflector。reflective 可表反光或深思的，如 reflective material、a reflective mood；reflectively 主要表沉思地，如 pause reflectively。",
+      "word": "reflection"
+    },
+    "37": {
+      "note": "deferential 是恭敬顺从的，如 a deferential manner；deference 常不可数，用 show deference to somebody。defer to somebody 是尊重其判断而听从；defer a decision 则是推迟决定，与 deferment/deferred 的延期义分开。",
+      "word": "deferential"
+    },
+    "43": {
+      "note": "notable 强调显著或出众，如 a notable achievement；noted 常见 noted for（以……著名），如 a scholar noted for her research；noteworthy 是值得注意的，如 a noteworthy detail。notation 是记法或符号系统，如 musical notation，不是普通注意。",
+      "word": "note"
+    },
+    "52": {
+      "note": "damp 与 dampen 都可作动词，表使略湿，如 damp/dampen a cloth；dampen 还常用 dampen enthusiasm（打击热情）。dampness 指略湿状态，如 dampness in the air；damp 作名词常见 rising damp（房屋返潮）。damply 是潮湿地，如 clothes clinging damply。",
+      "word": "dampness"
+    },
+    "59": {
+      "note": "secure 可作形容词（a secure job）或动词（secure a position）；security 指安全或保障（job security），insecurity 指缺乏保障或内心不安（financial insecurity）。secured loan 是有抵押担保贷款，secure loan 不作为同义固定形式；insecure person 是缺乏安全感的人。",
+      "word": "secure"
+    },
+    "65": {
+      "note": "take one’s ease 是悠闲休息；easy 是容易的或自在的（an easy task），easily 是容易地（learn easily），uneasy 是不安的（feel uneasy about）。ease 作动词可表减轻，如 ease tension；uneasiness 是不安，如 a feeling of uneasiness。",
+      "entries": [
+        "easy adj. 容易的；自在的（an easy task）",
+        "easily adv. 容易地（learn easily）",
+        "uneasy adj. 不安的（feel uneasy about）",
+        "uneasiness n. 不安；忧虑（a feeling of uneasiness）"
+      ],
+      "word": "take one's ease"
+    },
+    "9": {
+      "note": "maid 在历史语境可指女佣，现代也见 hotel maid；housemaid 更明确指家务女佣，maidservant 是旧式女仆称呼。三者均指人，后两词与历史社会语境有关，不宜当作所有现代清洁岗位的中性名称。",
+      "word": "maid"
+    },
+    "26": {
+      "note": "bow 在本文是鞠躬，bowing 是鞠躬动作；a bowed head 指低下的头。bowing 在音乐中还指弓法或运弓，但对应的 bow 读音不同，不能据拼写相同把鞠躬和弦乐动作当作同一语境义。",
+      "word": "bow"
+    },
+    "36": {
+      "note": "steal 在本文指悄悄做动作，如 steal a glance；不是实际偷走财物。stealth 是隐秘行动，stealthy glance 指偷偷一瞥；stolen goods 是被盗物品，stealing 是偷盗行为，属于本词其他常用义项。",
+      "word": "steal"
+    },
+    "46": {
+      "note": "maternal 指母亲的或母性的，如 maternal affection；maternity 常指母亲身份或孕产，如 maternity leave。maternally 可表母亲般地，如 smile maternally；不能把 maternity leave 直译为母性的离开。",
+      "word": "maternal"
+    }
+  },
+  "06": {
+    "2": {
+      "word": "chapman",
+      "note": "chapman 是旧式名词，指流动小贩，如 a travelling chapman；现代通常用 pedlar/peddler。后者是近义替换，不是词族派生；chapmen 是复数。"
+    },
+    "74": {
+      "word": "press",
+      "root": "press",
+      "entries": [
+        "pressing adj. 紧迫的（a pressing problem）",
+        "pressure n. 压力（under pressure）"
+      ],
+      "note": "press 在本文是印刷机，如 a printing press；常见相关形态 pressing（a pressing problem，紧迫的问题）和 pressure（under pressure，承受压力）主要对应按压或施压的意义。pressroom 是印刷车间，属于复合词；不能把紧迫与压力当作印刷机的同义词。"
+    },
+    "75": {
+      "word": "letters (printing type)",
+      "root": "letter",
+      "entries": [
+        "lettering n. 字样；成组的字体（brass lettering）",
+        "letterpress n. 凸版印刷（letterpress printing）"
+      ],
+      "note": "本文 letters 指印刷用字母字形或铅字；lettering 是呈现的一组字样，如 brass lettering；letterpress 是凸版印刷工艺，如 letterpress printing。letter 的书信义（write a letter）与本句不同。"
+    },
+    "78": {
+      "word": "stand out",
+      "root": "stand out",
+      "entries": [
+        "outstanding adj. 出众的（an outstanding student）"
+      ],
+      "note": "stand out 在本文 I stood out some time 中是旧式的一度坚持不肯答应。现代 stand out from the crowd 表突出；outstanding student 表杰出，outstanding debts 表未清偿。outstanding 来自突出等用法，不能解释原文坚持拒绝。"
+    },
+    "80": {
+      "word": "yet but",
+      "note": "yet but 是原文旧式组合，应结合原句理解为仍然只是／不过；现代表达通常拆成 yet、but 各自结构学习，不构造整组派生词。"
+    },
+    "85": {
+      "word": "be to do",
+      "note": "be to do 在本文表预定安排或应当做的事；如 be to serve as an apprentice。be 的 was/were 等是屈折形式，不是词族分支。"
+    },
+    "81": {
+      "word": "only (except that)",
+      "note": "only 在这里相当于 except that，补充限制或例外；如 I would go, only I am busy。only 的仅仅义另见 only one，不为该连词用法添加形似派生词。"
+    },
+    "17": {
+      "word": "journeyman",
+      "root": "journeyman",
+      "entries": [],
+      "note": "journeyman 是完成学徒期但尚非师傅的熟练工；本文与 apprentice、master 的等级关系有关。journey 表旅程，不能凭拼写推断该职业是旅行者；不强加低频派生。"
+    },
+    "19": {
+      "word": "sit up",
+      "note": "sit up 可表坐直，也可表熬夜，如 sit up reading；坐下后的状态要依原句判断。sat 是 sit 的屈折，不把 sitter 的保姆义混入此处。"
+    },
+    "20": {
+      "word": "lest",
+      "note": "lest 表以免，语体较正式，后可接原形或 should，如 lest he fail、lest he should fail；不要在从句再加 not 来机械翻译以免。"
+    },
+    "86": {
+      "word": "pretty",
+      "note": "pretty 在本文是程度副词，如 pretty good，近似相当。prettiness 源于漂亮的形容词义，如 the prettiness of the garden；不能当作本文程度副词的名词对应。"
+    },
+    "89": {
+      "word": "take a fancy to",
+      "note": "take a fancy to something 是开始喜欢，如 take a fancy to poetry；fancy 可作名词或动词，但 fanciful 指想象丰富或不切实际，不等于有喜爱之情。"
+    },
+    "90": {
+      "word": "turn to account",
+      "note": "turn something to account 是利用某物获得好处，如 turn one's reading to account；accountant 的会计师义不能解释这组获益表达。"
+    },
+    "91": {
+      "word": "put sb. on doing",
+      "note": "put somebody on doing 在原文是旧式使某人从事某事的结构，现代可用 set somebody to work doing；保留语境说明，不推成普遍高频短语或人为派生词族。"
+    },
+    "95": {
+      "word": "taking",
+      "root": "take",
+      "entries": [
+        "taking n. 抓获；占领（the taking of a city）",
+        "taker n. 接受某物或提议的人（find no takers）"
+      ],
+      "note": "taking 在原文指抓获，如 the taking of a pirate；taker 指接受某物或提议的人，如 find no takers。两者同为名词，前者是动作，后者是人，不能把接受者译为被抓者。"
+    },
+    "96": {
+      "word": "Grub-street",
+      "note": "Grub Street 是伦敦旧地名，后来借指低酬文人写作圈，如 a Grub Street writer。专名与文化借义要保留，不将 grub 的虫子义词族放进来。"
+    },
+    "97": {
+      "word": "send sb. about",
+      "note": "原文 sent me about the town to sell them 是派作者到城里各处卖歌谣；about the town 表活动范围，不是打发走的固定短语。send somebody away 才是另一种遣走表达；sender 是寄件人，也不对应本句销售跑腿的人。"
+    },
+    "28": {
+      "word": "prose",
+      "root": "prose",
+      "entries": [
+        "prosaic adj. 平淡无奇的（a prosaic explanation）"
+      ],
+      "note": "prose 是非诗体文字，如 prose writing；prosaic 在现代常形容平淡乏味，如 a prosaic explanation，并不等于所有散文都有的。不要用 prosaic 表示散文写得好。"
+    },
+    "104": {
+      "word": "course",
+      "note": "in the course of one's life 表在人生历程中；take a course 表修课，change course 表改变路线。course 是多义词，coursework 指课程作业，与本文人生历程义分开学习。"
+    },
+    "29": {
+      "word": "lad",
+      "note": "lad 是男孩或年轻男子，偏英式，如 a young lad、a local lad。laddish 常带男孩子群体粗放、喧闹的贬义，不作为本卡中性男孩义的必学派生。"
+    },
+    "107": {
+      "word": "by name",
+      "note": "by name 在原文表示名叫某人；如 a bookseller by name。另有 know somebody by name（知道名字），结构相同但语义角色不同。"
+    },
+    "109": {
+      "word": "in company",
+      "note": "in company 指与他人同处，如 behave differently in company；company 的公司义与此不同。companion 虽有关联，不当作 company 的简单现代派生词。"
+    },
+    "37": {
+      "word": "thence",
+      "note": "thence 是旧式或书面副词，意为从那里或由此，如 from thence（旧式）；现代常用 from there。then 不是其常规派生形式。"
+    },
+    "39": {
+      "word": "spoil",
+      "root": "spoil",
+      "entries": [
+        "spoiler n. 剧透信息；破坏结果的人或物（avoid spoilers）",
+        "spoilage n. 食品变质（prevent food spoilage）",
+        "spoiled / spoilt adj. 被宠坏的；变质的（a spoiled child / spoiled food）"
+      ],
+      "note": "spoil 在本文指败坏气氛或交往；spoiler 可指破坏者或剧透信息，如 avoid spoilers；spoilage 通常不可数，主要指食品等变质，如 food spoilage。spoiled/spoilt 都可指被宠坏或变质，属地区屈折变体。"
+    },
+    "40": {
+      "word": "enmity",
+      "note": "enmity 指敌意，常不可数，如 enmity between rivals；enemy 指敌人，是可数名词，如 an enemy of reform。二者相关，但一个是关系或感情，一个是人或敌对实体。",
+      "entries": [
+        "enemy n. 敌人；敌对实体（make an enemy / an enemy of reform）"
+      ],
+      "root": "enmity"
+    },
+    "41": {
+      "word": "breed",
+      "root": "breed",
+      "entries": [
+        "breeding n. 教养；繁育（good breeding / selective breeding）",
+        "breeder n. 繁育者（a dog breeder）",
+        "well-bred adj. 有教养的（well-bred manners）",
+        "ill-bred adj. 缺乏教养的（ill-bred behaviour）"
+      ],
+      "note": "bred at Edinburgh 在本文指在爱丁堡受教育或培养，是 breed—bred—bred 的旧式育养义。breeding 可指教养（good breeding），也可指繁育（selective breeding）；breeder 是繁育者（a dog breeder）。well-bred/ill-bred 分别为有教养/缺乏教养，如 well-bred manners、ill-bred behaviour，不能把本句翻作繁殖或产生敌意。"
+    },
+    "117": {
+      "word": "somehow or other",
+      "note": "somehow or other 在本文 A question was once, somehow or other, started 中表示不知怎的，作者没交代争论话题如何引起；也可在其他句子表总会以某种办法，如 somehow or other finish the task。不能把原句读成有计划地设法引发争论，不强加整组派生词。"
+    },
+    "118": {
+      "word": "be of opinion",
+      "note": "be of opinion 是旧式认为，现代较常见 be of the opinion that 或 think that；opinionated 表固执己见，不能当作普通持有观点的中性形容词。"
+    },
+    "43": {
+      "word": "for sb.'s/sth.'s sake",
+      "note": "for somebody's sake 是为某人着想，for the sake of clarity 是为清楚起见。sake 在此不作为生产性词根，不把其拼写相同的日语酒名混入。"
+    },
+    "120": {
+      "word": "as I thought",
+      "note": "as I thought 表正如我原先所想；thought 是 think 的过去式，也可作名词思想。该句式不是由 as 派生出的新词族。"
+    },
+    "45": {
+      "word": "bear down",
+      "note": "bear down 在原文指压倒对手；现代常见 bear down on somebody/something（逼近、施压）。bear—bore—borne 是动词屈折，不能与熊的词义混教。"
+    },
+    "48": {
+      "word": "endeavor",
+      "note": "endeavor 是美式拼写，endeavour 偏英式；两者均可作名词或动词，如 a joint endeavour、endeavour to improve。拼写变体并不是两种独立派生词。"
+    },
+    "130": {
+      "word": "lay by",
+      "note": "lay by 在本文 laid them by a few days 是把文章搁置几天，留待稍后重写，不是存钱。lay by money 另可指积攒钱；lay-by 作名词可指英式路边停车带。这些语境不能混同，laid 是 lay 的过去式和过去分词。"
+    },
+    "50": {
+      "word": "come to hand",
+      "note": "come to hand 指物品到了手边或可以取得；came to hand 是过去式。不要与手工制作的 handmade 混为词族扩展。"
+    },
+    "51": {
+      "word": "stock",
+      "root": "stock",
+      "entries": [
+        "stockpile n./v. 大量储备；囤积（a stockpile of fuel / stockpile food）",
+        "restock v. 补货（restock the shelves）"
+      ],
+      "note": "stock 在本文是储备或积累；stockpile 作动词强调大量囤积，如 stockpile fuel；restock 是补足已有库存，如 restock the shelves。a stockpile 是可数储备堆，stock 在库存义常整体使用。"
+    },
+    "138": {
+      "word": "in time",
+      "note": "in time 可表及时或终有一天，如 arrive in time for dinner、understand in time；on time 是准点。两个介词短语是语义辨析，不是派生词族。"
+    },
+    "4": {
+      "note": "divine 可指神的或极好的，如 divine power、a divine meal；divinity 指神性、神学，也可指一位神（a divinity）。divinely 是副词，如 divinely beautiful；不能将神学学科和神本人两种名词用法混同。",
+      "word": "divinity"
+    },
+    "8": {
+      "note": "principal 在本文指主要的，如 the principal means；作名词可指校长（a school principal）或本金（repay the principal）。principally 是主要地；principle 是原则，读音接近但不是它的派生。",
+      "word": "principal"
+    },
+    "10": {
+      "note": "inclination 可表倾向（an inclination to argue）或斜度（the inclination of a slope）；inclined 常用 inclined to do 表倾向于，也可用 inclined surface 表倾斜表面。incline 作为动词可表倾向或使倾斜。",
+      "word": "inclination"
+    },
+    "13": {
+      "note": "apprehended 在本文 the apprehended effect 中是担心可能出现的不良后果，并非已经理解的效果。apprehend 另可表逮捕或正式的理解；apprehension 可指担忧、理解或逮捕。apprehensive 主要表忧虑（apprehensive about the result），apprehensively 用 look apprehensively at。",
+      "word": "apprehend"
+    },
+    "35": {
+      "note": "be apt to argue 在本文指容易或倾向于争辩；apt 也可表贴切，如 an apt comparison，aptly named 表命名贴切。aptitude 是天资，如 an aptitude for languages；不能用 aptitude 表示每一种发生倾向。",
+      "word": "apt / be apt to"
+    },
+    "53": {
+      "note": "verse 是诗或诗行，如 write in verse；versify 是作诗或把文字写成诗，较正式；versifier 是作诗者，有时带技巧平庸或机械作诗的评价。poet 是近义称呼，不能把 versifier 当作任何语境都中性的职业称谓。",
+      "word": "verse / verse-makers"
+    },
+    "62": {
+      "note": "exact 在本文作动词指严格要求或强求，如 exact obedience；exacting 是要求高的，如 an exacting task。exact 作形容词是精确的（the exact number），exactly 是精确地（exactly right）；不能用 exacting 表示精确无误。",
+      "entries": [
+        "exacting adj. 要求高的（an exacting task）",
+        "exactly adv. 精确地；恰好（exactly right）",
+        "exactness n. 精确性（the exactness of a measurement）"
+      ],
+      "word": "exact"
+    },
+    "94": {
+      "note": "account 在本文指叙述，如 an account of an accident；accountant、accounting 常见于会计义，如 a qualified accountant、financial accounting；accountable 常用 accountable to somebody for something 表承担责任。后三者不直接替换叙述义。",
+      "word": "account"
+    },
+    "100": {
+      "note": "flattery 通常不可数，指奉承言辞或行为，如 empty flattery、be susceptible to flattery；flatterer 是奉承者，如 a shameless flatterer。flattering 可表讨好的，也可表使外表显得更好的，如 a flattering photograph。不要把一句奉承话写成 a flattery。",
+      "word": "flatter"
+    },
+    "113": {
+      "note": "have occasion for 在原文指有需要；occasion 可指场合（a formal occasion），occasional 可指偶尔的（an occasional visit）或为特定场合的（occasional verse）。occasionally 是偶尔，如 visit occasionally，不直接表示有需要。",
+      "word": "have occasion for"
+    },
+    "121": {
+      "note": "take occasion to do 是旧式利用机会做某事；occasional visit 是偶尔拜访，occasional verse 是应景诗，occasionally visit 是偶尔去。不能把 take occasion to do 翻成偶尔做某事。",
+      "word": "take occasion to do"
+    },
+    "125": {
+      "note": "owe something to somebody 可表欠某人或归因于某人，如 owe one’s success to practice；owing to 是介词性由于，如 owing to rain。owing 在这里不是新的人或物名称，属于分词形成的固定用法。",
+      "word": "owe to"
+    },
+    "54": {
+      "note": "import 在本文指含义或意旨，如 the import of a sentence；importer 是进口商（a food importer），importation 是进口行为（the importation of goods），来自贸易义。二者都是常用相关名词，但前者指人或机构，后者指行为，不直接解释本句的含义义。",
+      "entries": [
+        "importer n. 进口商（a food importer）",
+        "importation n. 进口行为（the importation of goods）"
+      ],
+      "word": "import"
+    },
+    "102": {
+      "note": "escape doing 是避免做某事，如 escape being punished；escapee 是实际逃离拘禁等的人（a prison escapee），escapism 是心理上的逃避现实（pure escapism）。两者同为名词，分别指人和活动倾向，不能替换 avoided doing 的结构。",
+      "word": "escape doing"
+    },
+    "57": {
+      "note": "tolerant 形容能包容的人或态度（tolerant of criticism），tolerable 形容事情尚可忍受（tolerable conditions）；tolerance 是容忍、耐受度或技术公差，toleration 常指容许异见或宗教信仰的行为（religious toleration），二者在容忍义可重叠。tolerably well 是还算不错，不等于很包容地。",
+      "word": "tolerable"
+    },
+    "11": {
+      "note": "at length 在本文是终于（At length he agreed），也可指详细地（discuss at length）。lengthy discussion 是冗长讨论，lengthen the discussion 是延长讨论；不以 lengthy 替换本句终于这一短语。",
+      "word": "at length"
+    },
+    "87": {
+      "note": "frequent 在本文是动词常去，如 frequent a bookshop；频率名词 frequency 见 the frequency of visits。frequent/infrequent 作形容词分别为频繁、不常发生，如 frequent visits、infrequent meetings；副词用 frequently visit，不能 frequent visit。",
+      "word": "frequent"
+    },
+    "124": {
+      "note": "pointing 在原文是旧式标点用法，相当于 punctuation；pointed/pointedly 在现代多指尖锐或有意，如 a pointed remark、pointedly ignore a question，不能当成会正确使用标点的形容词和副词。",
+      "word": "pointing"
+    },
+    "129": {
+      "note": "sentiment 在本文指句子的思想或意思，如 the sentiment of a passage；另可指情感或意见（public sentiment）。sentimental 是感伤的，sentimentality 是过分感伤，不能把原文每一条思想都读成煽情。sentimentally 常见 sentimentally attached。",
+      "word": "sentiment"
+    },
+    "132": {
+      "note": "measure 在本文指诗歌节奏或格律，属文学用法；measurement 指测量过程或结果（take a measurement），measurable 指可测量（measurable progress），属于数量测定义，不能直接作格律的释义替换。",
+      "word": "measure"
+    },
+    "136": {
+      "note": "reduce A into B 在原文是旧式把散乱材料归整为某种形式；现代 reduce 常指减少或简化，如 reduce costs、reduction in costs、reduced prices。不能把原文改写整理成诗的动作一律解释为数量减少。",
+      "word": "reduce A into B"
+    }
+  },
+  "07": {
+    "2": {
+      "word": "protohuman",
+      "note": "protohuman 由 proto- 与 human 构成，可作形容词或名词，如 protohuman ancestors；前缀表早期形态。humanity 是 human 的词族词，不应暗示为 protohuman 的直接抽象名词。"
+    },
+    "3": {
+      "word": "chimpanzee",
+      "note": "chimpanzee 是黑猩猩，可数，如 a group of chimpanzees；chimp 是常见简称，不是词缀派生。chimpanzees 是复数。"
+    },
+    "47": {
+      "word": "band",
+      "note": "band 在本文指一小群人，如 a band of hunters；banded/banding 多是结群、绑带或加环等动词屈折，与小群体义相关但不作为新派生词。"
+    },
+    "48": {
+      "word": "setting",
+      "root": "set",
+      "entries": [],
+      "note": "setting 在本文指生活环境，如 an urban setting、a rural setting；它本身是常用名词。set 的其他大量义项不适合全部归入环境词族，保留该语境义即可。"
+    },
+    "8": {
+      "word": "in return (for sth.)",
+      "note": "in return for something 表作为交换或回报，如 offer help in return for food；returnee 指归来者，不用来解释该交换表达。"
+    },
+    "53": {
+      "word": "issue",
+      "note": "issue 在本文是议题，如 raise an issue、address an issue；issuer 是发行者，如 a bond issuer，来自发行义。不要把发行者当作议题义的名词派生。"
+    },
+    "54": {
+      "word": "in effect",
+      "note": "in effect 可表实际上，如 in effect a tax；也可表示法规生效，如 remain in effect。effective 虽相关，但需区分有效的与生效的，不能直接替代整个短语。"
+    },
+    "55": {
+      "word": "micro-country",
+      "note": "micro-country 是由 micro-（微小）与 country 构成的语境复合词；可用 a tiny country 解释。microstate 是相关近义词，不是该复合词的派生形态。"
+    },
+    "58": {
+      "word": "square mile",
+      "note": "a square mile 是一平方英里，two square miles 是两平方英里；作前置复合定语时可用 a two-square-mile area，单位通常单数。属于单位语法，不人为扩展词族。"
+    },
+    "59": {
+      "word": "strait",
+      "note": "strait 是海峡，如 a narrow strait、the Strait of Gibraltar；straits 作复数还见 in dire straits（处境困难）。straight 是另一个词，不是它的形容词派生。"
+    },
+    "61": {
+      "word": "real estate",
+      "root": "real estate",
+      "entries": [],
+      "note": "real estate 是房地产或不动产，常整体使用，如 prime real estate。real-estate agent 是相关职业复合词；Realtor 是专业协会会员称谓，不能当作 real estate 的一般派生词，也不能泛指所有经纪人。"
+    },
+    "69": {
+      "word": "pot",
+      "root": "pot",
+      "entries": [
+        "potted adj. 盆栽的（potted plants）",
+        "potting n. 盆栽栽种（potting soil）"
+      ],
+      "note": "pot 在本文是花盆，如 a flowerpot；potting 指上盆栽种或相关材料，如 potting soil；potted plants 指盆栽植物。potted 不是盆的复数，pots 才是复数。"
+    },
+    "70": {
+      "word": "lest",
+      "note": "lest 是较正式的以免，常接动词原形或 should，如 lest water collect、lest water should collect；不要机械再加 not。"
+    },
+    "16": {
+      "word": "flush",
+      "note": "flush 在本文指冲洗，如 flush a toilet、flush away waste；flushed/flushing 是屈折。flushed cheeks 属脸红义，不用来解释冲水动作。"
+    },
+    "78": {
+      "word": "first-class",
+      "note": "first-class 作前置形容词常有连字符，如 first-class service；travel first class 中 first class 作副词性短语，通常不加连字符。属于构词和位置差异，不造新派生词。"
+    },
+    "79": {
+      "word": "property",
+      "root": "property",
+      "entries": [],
+      "note": "property 指所有的财物或土地，如 private property、on one's property；property owner 和 property ownership 是 owner/ownership 构成的搭配，不是 property 的派生词。proprietor 是业主或经营者，语义相关但不把它当成所有 property 语境的替换。"
+    },
+    "85": {
+      "word": "free-for-all",
+      "note": "free-for-all 是无规则混战或争抢，如 a political free-for-all；连字符表示整组作为名词，复数可用 free-for-alls。不是 free 的自由义所有派生词的集合。"
+    },
+    "22": {
+      "word": "pesticide",
+      "note": "pesticide 是杀虫或农药类药剂，如 pesticide residues、apply pesticides；insecticide 是特指杀虫剂，属于更具体的相关词，不是 pesticide 的派生。pesticides 是复数。"
+    },
+    "88": {
+      "word": "end up",
+      "note": "end up 表最终处于某种状态，如 end up alone、end up living abroad、end up in trouble；不接 to do 表最终做某事。ending 是 end 的名词化，不表示整个 end up 结构。"
+    },
+    "89": {
+      "word": "bay",
+      "note": "bay 在本文指海湾，如 a sheltered bay、sail across the bay；bay 的犬吠义是另一义项，不将 baying 混作海湾的常用派生。"
+    },
+    "23": {
+      "word": "intermediate",
+      "note": "intermediate 表中间的或中级的，如 an intermediate stage、intermediate learners；intermediary 指中间人，如 an intermediary between the parties，是相关词而非可在所有句子替换的形式。优先掌握本文阶段义。"
+    },
+    "24": {
+      "word": "whence",
+      "note": "whence 是书面或旧式从何处、从那里，如 the place whence they came；现代常用 from where。when 不是它的派生形式。"
+    },
+    "94": {
+      "word": "legacy",
+      "note": "legacy 指前人留下的遗产或影响，如 leave a legacy、a legacy of pollution；legacies 是复数。legal 表法律的，不能按拼写相似作为其形容词。"
+    },
+    "95": {
+      "word": "live on",
+      "note": "live on 在本文指继续存在，如 a tradition lives on；live on rice 另指以米为食，live on a pension 指靠养老金生活。按宾语和语境区分，不用单一生存义覆盖所有用法。"
+    },
+    "34": {
+      "word": "sidewalk",
+      "note": "sidewalk 是美式人行道，如 walk along the sidewalk；pavement 在英式可有对应义，是地区近义词，不是 sidewalk 的派生词。"
+    },
+    "35": {
+      "word": "importune",
+      "root": "importune",
+      "entries": [
+        "importunate adj. 纠缠恳求的（an importunate caller，正式）"
+      ],
+      "note": "importune 指纠缠恳求，语体正式，如 importune somebody for money；importunate 形容纠缠不休，如 an importunate caller。不是 import（进口）的派生，注意拼写和词义。"
+    },
+    "36": {
+      "word": "clan",
+      "root": "clan",
+      "entries": [
+        "clansman n. 宗族或氏族成员（a Scottish clansman）",
+        "clannish adj. 排外的；只与小圈子往来的（a clannish group）"
+      ],
+      "note": "clansman 是氏族成员，如 a Scottish clansman；clannish 常带只与本圈子交往、排外的评价，如 a clannish group。clan 本身可中性指氏族，不能默认族群都排外。"
+    },
+    "37": {
+      "word": "bewail",
+      "note": "bewail 是正式的悲叹，如 bewail the loss of something；wail 是哭号或哀号，如 wail in grief，是构词相关动词。bewailing 是屈折，不为凑数添加生僻名词。"
+    },
+    "39": {
+      "word": "thereby",
+      "note": "thereby 表通过前述行为而产生结果，如 reduce costs, thereby improving profits；后接 -ing 很常见。therefore 是因此，逻辑作用相关，但不是它的派生词。"
+    },
+    "40": {
+      "word": "drawback",
+      "note": "drawback 是缺点或不利因素，如 the main drawback、a drawback of the plan；draw back 是动词短语退缩，两词分写，不能当作缺点义的规则动词化。"
+    },
+    "107": {
+      "word": "come down to",
+      "note": "come down to 在本文表归结为，如 The choice comes down to cost；不是字面向下移动。comeback 等复合名词不能据此视为本表达的词族。"
+    },
+    "13": {
+      "note": "furnish 可表布置家具，也可表提供，如 furnish somebody with information；furnished flat 是配家具公寓。furnishings 通常复数指家具及室内陈设（soft furnishings），furniture 是不可数的家具总称（a piece of furniture）。",
+      "entries": [
+        "furnished adj. 配有家具的；配备了……的（a furnished flat）",
+        "furnishings n. 家具及室内陈设（soft furnishings）",
+        "furniture n. 家具（a piece of furniture）"
+      ],
+      "word": "furnish"
+    },
+    "25": {
+      "note": "millennial 可形容千年的事物，也可作名词指千禧一代成员，如 millennial traditions、millennial consumers。millennia/millenniums 是 millennium 的复数，不作为独立派生词节点。",
+      "entries": [
+        "millennial adj./n. 千年的；千禧一代的；千禧一代成员（millennial consumers）"
+      ],
+      "word": "millennium"
+    },
+    "32": {
+      "note": "romanticize 是浪漫化或美化，如 romanticize the past；romanticization 是美化过程。romantically 通常表浪漫地（romantically involved），不能直接替换 romanticize 的动作。romanticism/Romanticism 可指理想化倾向或浪漫主义。",
+      "word": "romanticize"
+    },
+    "76": {
+      "note": "horrified 描写惊恐者（horrified at the news），horrifying 描写可怕的事（a horrifying experience）。horrifically 来自 horrific，常见 horrifically injured，语气很强；不是 horrified 简单加 -ly。",
+      "entries": [
+        "horror n. 恐惧；惊恐（in horror）",
+        "horrified adj. 感到惊恐的（horrified at the news）",
+        "horrifying adj. 令人惊恐的（a horrifying experience）",
+        "horrific adj. 极其可怕的（a horrific accident）",
+        "horrifically adv. 极其可怕地（horrifically injured）"
+      ],
+      "word": "horror"
+    },
+    "87": {
+      "note": "vanishing numbers 指逐渐减少的数量；vanishingly small 表小得几乎没有、极其小。vanishingly 通常用于程度很低的搭配，不等于在所有语境中都能替换 extremely。",
+      "word": "vanish"
+    },
+    "11": {
+      "note": "spur 在本文指促使，如 spur growth、spur somebody to act；spurred/spurring 是屈折，双写 r 只是拼写规则。spur 作名词是马刺或刺激因素，属于同词转换，不必把过去式列为派生词族。",
+      "entries": [],
+      "word": "spur"
+    },
+    "18": {
+      "note": "bristle 在本文指生气或反感，常用 bristle at a suggestion；bristly 是长有粗硬毛的，如 a bristly beard，来自字面刚毛义。不能用 bristly 替换表心理反应的 bristle at。",
+      "word": "bristle"
+    },
+    "73": {
+      "note": "cast 在本文是投下阴影，如 cast a shadow；casting 可指选角或铸造，如 film casting、metal casting，是其他常用义项。cast 的过去式仍为 cast，不将这两个专业名词直接套在阴影上。",
+      "word": "cast"
+    }
+  },
+  "08": {
+    "5": {
+      "word": "ingredient",
+      "note": "ingredient 可指材料或成功等的要素，如 a key ingredient、an ingredient in success；ingredients 是复数。没有适合本卡的常用派生词，不将相关词 recipe 当作词族。"
+    },
+    "48": {
+      "word": "chef",
+      "root": "chef",
+      "entries": [],
+      "note": "chef 指职业厨师，尤其专业厨房中的厨师；head chef 是主厨，sous-chef 是副主厨。后二者是职业复合词，不是 chef 加常规词缀的派生；如 work as a sous-chef、appoint a head chef。"
+    },
+    "10": {
+      "word": "sushi",
+      "note": "sushi 通常指寿司这一食品，如 a sushi roll、a sushi restaurant；谈种类时可有 types of sushi。sashimi 是另一种菜品，不是寿司的派生词。"
+    },
+    "11": {
+      "word": "cucumber",
+      "note": "cucumber 是黄瓜，如 slice a cucumber、cucumber salad；cucumbers 是复数。没有合适的常用派生词，不加入同类蔬菜凑词族。"
+    },
+    "12": {
+      "word": "mayonnaise",
+      "note": "mayonnaise 通常不可数，如 a spoonful of mayonnaise、homemade mayonnaise；mayo 是非正式简称，不是词缀派生。"
+    },
+    "52": {
+      "word": "pork sung",
+      "note": "pork sung 在本文指肉松，常作食品搭配，如 a pork sung bun；pork floss 是另一个名称，不是 sung 的词族。尤其不要把 sung 当作 sing 的过去分词来解释食品名称。"
+    },
+    "13": {
+      "word": "Spam",
+      "note": "Spam 大写指午餐肉品牌或产品，如 a Spam sandwich；小写 spam 常指垃圾信息，已产生 spammer、spamming 等网络义形式，不能当作原文食品义的直接词族来教。"
+    },
+    "14": {
+      "word": "hip",
+      "root": "hip",
+      "entries": [
+        "hipness n. 时髦感（a sense of hipness）",
+        "hipster n. 追求另类时尚者（a hipster café；可含调侃）"
+      ],
+      "note": "hip 在本文是时髦的，如 a hip café；hipness 是时髦感，如 a sense of hipness；hipster 指追求另类时尚者，可能含调侃。hipness 是性质，hipster 是人；均与 hip 的髋部义分开。"
+    },
+    "58": {
+      "word": "cuisine",
+      "note": "cuisine 指烹饪风格或菜系，如 regional cuisine、Thai cuisine；culinary 是相关形容词，如 culinary traditions，不能机械教成 cuisine 加词缀得到 culinary。"
+    },
+    "62": {
+      "word": "Thai",
+      "note": "Thai 可作形容词（Thai cuisine）、语言名（speak Thai）或人群称呼；Thailand 是国名。语言名通常不可数，形容词没有复数，不另造国籍派生。"
+    },
+    "63": {
+      "word": "Vietnamese",
+      "note": "Vietnamese 可作形容词、语言名或越南人称呼，如 Vietnamese food、speak Vietnamese；Vietnam 是国名。people/person 可帮助明确单复数，不加 Vietnamese-s。"
+    },
+    "64": {
+      "word": "Indian",
+      "note": "Indian 在本文指印度的，如 Indian food；India 是国名。谈语言需具体说明 Hindi、Tamil 等，不能把 Indian 教成印度唯一语言的名称。"
+    },
+    "65": {
+      "word": "Ethiopian",
+      "note": "Ethiopian 可作形容词（Ethiopian cuisine）或名词（an Ethiopian）；Ethiopia 是国名。族称/国名对应可辨认，但不把所有当地语言统称为 Ethiopian。"
+    },
+    "66": {
+      "word": "Mexican",
+      "note": "Mexican 可作形容词（Mexican food）或名词（a Mexican）；Mexico 是国名。食物名词 tacos 等是文化相关词，不是 Mexican 的派生。"
+    },
+    "69": {
+      "word": "other than",
+      "note": "other than 可表除了或不同于，如 no food other than rice、a language other than English；需要按句子结构解释。another 是不同限定词，不作为整组派生词。"
+    },
+    "22": {
+      "word": "ramen",
+      "note": "ramen 常指拉面，如 a bowl of ramen、a ramen shop；借词不按英语常规词缀任意衍生。noodle 是相关上位词，不是其词族。"
+    },
+    "23": {
+      "word": "taco",
+      "note": "taco 是可数食物名词，如 a fish taco、two tacos；taco shell 指外壳。复数 tacos 不是新派生词，不将其他墨西哥食物当作词族。"
+    },
+    "24": {
+      "word": "curry",
+      "note": "curry 在本文是咖喱菜，如 chicken curry、a vegetable curry；curry powder 是咖喱粉。动词 curry favour 表讨好，语源和用法不同，不能当作食品名的常规派生。"
+    },
+    "70": {
+      "word": "end up doing",
+      "note": "end up doing something 表最终做了某事，如 end up eating there；不用 end up to do。up 不是用于生成人名或形容词的后缀。"
+    },
+    "29": {
+      "word": "stem from sth.",
+      "note": "stem from something 表由……造成，如 prejudice stems from ignorance；stem 在这里是动词，stemmed/stemming 是屈折。植物茎义与比喻来源义有关，但不等于所有植物术语都是词族。"
+    },
+    "37": {
+      "word": "quinoa",
+      "note": "quinoa 通常不可数，指藜麦，如 quinoa salad、a bowl of quinoa；不因食物来源地而添加国名作为词族。"
+    },
+    "83": {
+      "word": "Bolivia",
+      "root": "Bolivia",
+      "entries": [
+        "Bolivian adj./n. 玻利维亚的；玻利维亚人（Bolivian cuisine / a Bolivian）"
+      ],
+      "note": "Bolivia 是玻利维亚，Bolivian 可作形容词（Bolivian cuisine）或指居民的名词（a Bolivian）。两者都大写，形容词不加复数。"
+    },
+    "38": {
+      "word": "collard green",
+      "note": "collard greens 常用复数指羽衣甘蓝类叶菜，如 cook collard greens、a bunch of collard greens；单数 collard 可指植株。green 的环保义派生词与本菜名无关。"
+    },
+    "39": {
+      "word": "kale",
+      "note": "kale 通常不可数，如 kale salad、chopped kale；没有需要为基础词族添加的常见派生词。kales 在园艺分类中可指种类，不作为新派生。"
+    },
+    "40": {
+      "word": "coconut",
+      "note": "coconut 是可数椰子，也可指不可数椰肉，如 crack a coconut、grated coconut；coconut milk 是复合名词，不是 coconut 的派生词。"
+    },
+    "42": {
+      "word": "tempeh",
+      "note": "tempeh 是天贝，一种发酵豆制品，通常不可数，如 a block of tempeh、fried tempeh。soy 是相关原料名称，不是派生词。"
+    },
+    "43": {
+      "word": "staple",
+      "note": "staple 在本文指有机食品市场里经常销售、使用的主要商品（staples at food markets）；a staple food、a dietary staple 也可指主食。另有订书钉义，stapler（订书机）来自钉合义，不能当作食物或日常主要商品义的派生。"
+    },
+    "85": {
+      "word": "truck",
+      "root": "truck",
+      "entries": [
+        "trucker n. 卡车司机（a long-haul trucker）",
+        "trucking n. 卡车运输（the trucking industry）"
+      ],
+      "note": "truck 是卡车，如 a food truck；trucker 是卡车司机，trucking 是卡车运输业务，如 a long-haul trucker、the trucking industry。车辆、人和业务三个名词不可互换。"
+    },
+    "86": {
+      "word": "try out",
+      "root": "try out",
+      "entries": [
+        "tryout / try-out n. 试用；试训；选拔（a team tryout / give it a try-out）"
+      ],
+      "note": "try out 是试用或试验，如 try out a recipe；tryout/try-out 是名词，常指试训、选拔或试用，如 a team tryout。动词分写，名词连写或有连字符；不是所有试吃都叫 team tryout。"
+    },
+    "15": {
+      "note": "appropriate 作动词在本文是挪用，重音后移，常见 appropriate cultural symbols；appropriative 形容带挪用性质的行为（appropriative practices），appropriated 是被挪用（appropriated symbols）。appropriate 作形容词是恰当的（appropriate behaviour），appropriately 是恰当地，不能混作挪用义的直接副词。",
+      "word": "appropriate"
+    },
+    "54": {
+      "note": "appropriate 作动词在本文是挪用，重音后移，常见 appropriate cultural symbols；appropriative 形容带挪用性质的行为（appropriative practices），appropriated 是被挪用（appropriated symbols）。appropriate 作形容词是恰当的（appropriate behaviour），appropriately 是恰当地，不能混作挪用义的直接副词。",
+      "word": "appropriation"
+    },
+    "2": {
+      "note": "appropriate 作动词在本文是挪用，重音后移，常见 appropriate cultural symbols；appropriative 形容带挪用性质的行为（appropriative practices），appropriated 是被挪用（appropriated symbols）。appropriate 作形容词是恰当的（appropriate behaviour），appropriately 是恰当地，不能混作挪用义的直接副词。",
+      "word": "appropriative"
+    },
+    "18": {
+      "note": "fetishism 是物恋或执迷的观念，如 commodity fetishism；fetishization 是把对象简化、物化为迷恋目标的过程，如 the fetishization of a culture。fetishistic 是形容词，如 fetishistic attention；不能简单把所有欣赏异国文化都定义为物化。",
+      "word": "fetishize"
+    },
+    "57": {
+      "note": "commercial 是商业的（commercial interests），commercialize 是使商业化（commercialize a tradition），commercialization 是商业化过程。commercially 可表商业上，如 commercially successful，不等于所有情况下都是为了牟利。",
+      "word": "commercialize"
+    },
+    "26": {
+      "note": "authenticity 是真实或正宗的性质（the authenticity of a dish）；authentication 是核验真伪或身份的程序（user authentication）。authentic/inauthentic 评价是否真实，authentically 用 cook authentically，authenticate 用 authenticate a document。",
+      "word": "authentic / authenticity"
+    },
+    "67": {
+      "note": "perceptive 形容人观察敏锐（a perceptive reader）；perceptible 形容变化可察觉（a perceptible change），imperceptible 表难以察觉（an imperceptible movement）。perceive A as B 是将 A 看作 B；perception 是感知或看法，如 public perception。",
+      "word": "be perceived as"
+    },
+    "28": {
+      "note": "perceptive 形容人观察敏锐（a perceptive reader）；perceptible 形容变化可察觉（a perceptible change），imperceptible 表难以察觉（an imperceptible movement）。perceive A as B 是将 A 看作 B；perception 是感知或看法，如 public perception。",
+      "word": "perception"
+    },
+    "73": {
+      "note": "freeze 在本文比喻将文化固化；frozen image 是凝固的形象。freezing 可作极冷的（freezing weather），freezer 是冷冻柜，更多见实体冷冻义；不拿这些词直接代替文化僵化义。",
+      "word": "freeze"
+    },
+    "87": {
+      "note": "critical 在本文是至关重要的，如 critical to success；critic 是评论者（a film critic），criticism 是批评或评论（constructive criticism），critique 是系统评析（a critique of the policy）。critically 可表批判性地（think critically）或极其严重地（critically ill），不能一概译为关键地。",
+      "word": "critical"
+    },
+    "32": {
+      "note": "colonization 是殖民或生物定殖过程（the colonization of a territory）；colonist 是殖民定居者（early colonists），decolonization 是去殖民化（the decolonization of Africa）。colonize/recolonize/decolonize 分别为殖民、再次殖民、结束殖民或去殖民影响，前缀改变方向，不是语气强弱变化。",
+      "word": "colonization / re-colonize"
+    },
+    "51": {
+      "note": "a sinking feeling 指不祥的预感；sunken 描写沉没或凹陷，如 a sunken ship、sunken eyes。sinking ship 是正在下沉，sunken ship 是已经沉没；本句心理感受不能换成 sunken feeling。",
+      "word": "sinking"
+    },
+    "78": {
+      "note": "labor 在本文作动词指劳动（labor in a kitchen）；laborer 是劳动者，常偏体力工作，如 a construction laborer；laborious 是费力的（a laborious process），不是勤劳的同义词。英式拼写为 labour/labourer。",
+      "word": "labor"
+    }
+  },
+  "09": {
+    "2": {
+      "word": "stumble around",
+      "root": "stumble",
+      "entries": [
+        "stumbling adj. 踉跄的（a stumbling walk）"
+      ],
+      "note": "stumble around 表踉跄或摸索地走；stumbling 作分词修饰语可见 a stumbling walk。a stumble 是一次踉跄或失误，如 recover from a stumble，是同词名词化，不单列为新派生形式。"
+    },
+    "5": {
+      "word": "interloper",
+      "note": "interloper 指不受欢迎的闯入者，如 an unwelcome interloper；interlope 是罕见动词，不列为基础必学词族。intruder 是近义词，不是它的派生。"
+    },
+    "56": {
+      "word": "only-here",
+      "note": "only-here 是作者临时复合修饰语，强调只有这里才有；如 an only-here experience。它不是常规可继续派生的词根。"
+    },
+    "57": {
+      "word": "hit / greatest hits",
+      "note": "greatest hits 原指最受欢迎的歌曲合集，本文借指热门景点；如 a greatest-hits collection。hit 的成功义与击打义分开，hits 是复数而非派生。"
+    },
+    "9": {
+      "word": "inside scoop",
+      "note": "inside scoop 是内幕消息，如 get the inside scoop on a place；scoop 还指独家新闻或勺子，不能把 scooper 的工具义教成内幕消息的派生人物。"
+    },
+    "13": {
+      "word": "zillion",
+      "note": "zillion 是口语夸张的大数，如 a zillion things、zillions of people；不是确定数字。zillionaire 是幽默的极富者，语体特殊，不列为基础数词派生。"
+    },
+    "15": {
+      "word": "chore",
+      "note": "chore 是烦琐日常工作，如 do household chores、a tedious chore；chores 是复数。choral 是合唱的，不能凭拼写相近放入词族。"
+    },
+    "62": {
+      "word": "crank-your-neck-tall",
+      "note": "crank-your-neck-tall 是作者创造的连字符复合修饰语，形容高得要仰起脖子；需按整组理解。crank 的怪人或手柄义派生与此处无关。"
+    },
+    "63": {
+      "word": "Art Deco",
+      "note": "Art Deco 是装饰艺术风格的专名，如 an Art Deco building；artistic 来自 art，不能作为整个风格名的直接派生词。"
+    },
+    "65": {
+      "word": "scurry",
+      "note": "scurry 指急促小步移动，如 scurry across the street、scurry away；scurried/scurrying 是屈折。a scurry 也可名词化表示急跑，不必当作新词形。"
+    },
+    "22": {
+      "word": "humdrum",
+      "note": "humdrum 是乏味平凡的，如 a humdrum routine、a humdrum life；hum 和 drum 是其他词，不能逐字推断该形容词意思或凑其派生树。"
+    },
+    "67": {
+      "word": "Chilango",
+      "note": "Chilango 在本文指墨西哥城居民，如 a Chilango，复数 Chilangos；原句强调短期游客不会自动成为当地人。保留原文大写，不按英语 -er 规则另造居民名称；不与旅游景点的名称混同。"
+    },
+    "23": {
+      "word": "nibble",
+      "root": "nibble",
+      "entries": [],
+      "note": "nibble 作动词是小口咬，如 nibble at a biscuit；作名词 a nibble 是一小口，nibbles 可指少量点心。是同词转换，不与完整一餐 meal 混同。"
+    },
+    "71": {
+      "word": "tuck into",
+      "note": "tuck into something 是英式非正式表达，指津津有味地吃，如 tuck into breakfast；与 tuck a child in 的掖被子义不同。不添加掖被子义构词来解释食物。"
+    },
+    "27": {
+      "word": "pajamas",
+      "note": "pajamas 是美式，pyjamas 是英式，通常为复数名词，常见 a pair of pajamas/pyjamas。两种拼写是变体，不是两个派生词。"
+    },
+    "32": {
+      "word": "chock-full",
+      "note": "chock-full 是满满的，常接 of，如 chock-full of surprises；不用 chock-full with 作为基础搭配。是整体形容词，不拆出无关派生词。"
+    },
+    "74": {
+      "word": "arise from",
+      "note": "arise from 表产生于，如 problems arising from ignorance；arise—arose—arisen 是屈折，不与 raise（举起、提出）混淆。"
+    },
+    "76": {
+      "word": "kintsugi",
+      "note": "kintsugi 是日本金缮修复工艺，如 kintsugi pottery；是文化借词。golden 和 repair 是相关解释词，不是该借词的派生。"
+    },
+    "41": {
+      "word": "whisk",
+      "root": "whisk",
+      "entries": [],
+      "note": "whisk 在本文是迅速带走，常用 whisk somebody away/off，如 whisk a visitor away；不涉及搅打食物。whisk the eggs 是快速搅打，a wire whisk 是打蛋器；它们是其他用法，不把同词名词转换重复当成新派生词。"
+    },
+    "43": {
+      "word": "macaroon",
+      "note": "macaroon 常指椰丝等制成的小甜饼，如 a coconut macaroon；macaron 通常指法式夹心杏仁饼。两个食品名称不同，不能作为同词拼写变体或派生关系。"
+    },
+    "77": {
+      "word": "gusto",
+      "note": "gusto 指热情或兴致，常不可数，如 eat with gusto、sing with gusto。gustatory 指味觉的，不等于充满热情的，不凑作直接形容词。"
+    },
+    "45": {
+      "word": "embrace",
+      "root": "embrace",
+      "entries": [],
+      "note": "embrace 作动词可表拥抱或欣然接受，如 embrace change；作名词见 a warm embrace、an embrace of change。是同词词性转换，不把名词拥抱和态度改变机械等同。"
+    },
+    "47": {
+      "word": "de rigueur",
+      "note": "de rigueur 是来自法语的固定表达，表时尚或礼仪要求的，如 Evening dress is de rigueur；不是英语中可按 -er/-ness 常规延伸的词根。"
+    },
+    "48": {
+      "word": "anorak",
+      "note": "anorak 是带兜帽防水外套，如 a waterproof anorak；英式俚语也可指沉迷冷门爱好的人，可能贬义。不要把该人物义当作物品的派生词形。"
+    },
+    "78": {
+      "word": "Copenhagen",
+      "note": "Copenhagen 是哥本哈根专名，如 in Copenhagen、a Copenhagen café；Danish 是丹麦相关形容词，不是城市名直接派生词。"
+    },
+    "83": {
+      "word": "Cloisters",
+      "note": "the Cloisters 在原文是特定博物馆名称；普通名词 cloister 指修道院回廊，cloistered 可形容与世隔绝。不能把普通词的隐居义直接套在专名机构上。"
+    },
+    "84": {
+      "word": "Mt. Holyoke",
+      "note": "Mt. Holyoke range 在本文指作者儿时住处附近的霍利奥克山脉；Mt. 是 Mount 的缩写。原句写 hiked through the Mt. Holyoke range，不能解释为同名的 Mount Holyoke College。地名不是 Holy 的词族，不添加无关派生。"
+    },
+    "20": {
+      "note": "cramped 是局促的，如 a cramped room；cramp 作动词见 cramp one’s style（限制发挥），作名词见 muscle cramp（肌肉痉挛）。cramping 是分词，常见 cramping pain，不能把它当作局促的通用形容词替代 cramped。",
+      "entries": [
+        "cramp n./v. 痉挛；限制（muscle cramp / cramp one’s style）"
+      ],
+      "word": "cramped"
+    },
+    "29": {
+      "note": "sore 是疼痛的，如 sore feet；soreness 是疼痛状态，如 muscle soreness。sorely 在现代常表非常或严重地，常见 sorely missed、sorely disappointed；不能教作普通身体动作疼痛地的通用副词。",
+      "entries": [
+        "soreness n. 疼痛；酸痛（muscle soreness）",
+        "sorely adv. 非常；严重地（sorely missed / sorely disappointed）"
+      ],
+      "word": "sore"
+    },
+    "30": {
+      "note": "ignorance 是不知道或不了解（ignorance of the rules）；ignorant 是无知或不知情（ignorant of the facts）。ignore 是有意不理会（ignore a warning），并不等于不知道；两者有关联但不能互换。",
+      "word": "ignorance"
+    },
+    "38": {
+      "note": "plea 是一次请求或法律上的答辩，如 a plea for help、enter a guilty plea；pleading 可指持续恳求（pleading in her voice），法律名词 pleadings 通常复数指诉状等文书。a pleading 在法律语境可以成立，不能一概断言该词永远不可数。",
+      "word": "plea"
+    },
+    "44": {
+      "note": "cheery/cheerful 都可形容快乐的人或神态，如 a cheery smile、a cheerful disposition，差别是倾向，不是绝对规则。cheerily 常写明快声调（greet somebody cheerily），cheerfully 常写乐观态度（accept cheerfully）；两者可重叠。cheeriness 指愉快的性质，cheer 可指欢呼或振作情绪。",
+      "word": "cheery"
+    },
+    "50": {
+      "note": "likely/unlikely 常接 to do，如 likely/unlikely to rain；likelihood 是可能性，如 the likelihood of rain、in all likelihood。likely 在美式等语境也可作副词（will likely happen），正式学习中 probably 是更普适的替代说法。",
+      "word": "likelihood"
+    },
+    "19": {
+      "note": "turquoise 是绿松石或绿松石蓝，可作名词或颜色形容词，如 turquoise jewellery、turquoise water；turquoise-blue 是进一步明确蓝绿色的复合形容词，如 a turquoise-blue sea。后者不是所有 turquoise 都必须换用的规范形式。",
+      "word": "turquoise"
+    },
+    "70": {
+      "note": "overlook 在本文是俯瞰（a room overlooking the square）；overlooked 常见于另一义项忽略，如 an overlooked detail。不能把 room overlooking the square 读成忽视广场的房间。",
+      "word": "overlook"
+    },
+    "52": {
+      "note": "cruise 在本文是悠闲地逛浏览（cruise social media）；cruiser 主要是船或特定车辆，如 a pleasure cruiser，cruising 是巡游活动（go cruising）。不是每位随意浏览网页的人都称 cruiser。",
+      "word": "cruise"
+    }
+  },
+  "10": {
+    "55": {
+      "word": "vessel",
+      "note": "vessel 在本文是船，如 a cargo vessel、a fishing vessel；另可指容器或血管。vessels 是复数，不添加血管术语作为船义的派生词。"
+    },
+    "63": {
+      "word": "hue",
+      "root": "hue",
+      "entries": [
+        "hued adj. 呈某种色调的（常见于复合词，如 a golden-hued sky）"
+      ],
+      "note": "hue 是色调，如 a golden hue；hued 常见于复合形容词，如 a golden-hued sky。不能任意单用 a hued sky 表示有某种明确色调。"
+    },
+    "23": {
+      "word": "bough",
+      "note": "bough 指树的大枝，如 an overhanging bough、the boughs of a tree；boughs 是复数。bow 是另一个词，不属于它的派生。"
+    },
+    "28": {
+      "word": "twilight",
+      "note": "twilight 是暮光或晨昏微光，本文常用 at twilight、the twilight sky；twilit 是文学性的暮光笼罩的，如 a twilit garden，可作识别扩展，不误作 daylight 的反义派生。"
+    },
+    "30": {
+      "word": "bluff",
+      "root": "bluff",
+      "entries": [],
+      "note": "bluff 在本文修饰 reef，指水下礁脊陡然隆起（a bluff reef），不是一面岸边陆地峭壁。bluff 作名词可指陡崖，另有虚张声势义；bluffer 来自后者，不当作水下地貌义的派生词。"
+    },
+    "31": {
+      "word": "reef",
+      "note": "reef 在本文是危险的水下隆起脊，可指沙脊；a coral reef 是另一常见的珊瑚礁搭配。reef a sail 是缩帆这一航海动词用法，不是形成水下脊的动作；reefs 是复数，不强造新派生。"
+    },
+    "32": {
+      "word": "bar",
+      "note": "bar 在本文是浅滩或沙洲，如 a bar at the river mouth、a sandbar；bartender/barmaid 属酒吧义，不能作为原文地貌义派生词来教。"
+    },
+    "77": {
+      "word": "channel",
+      "note": "channel 在本文是航道，如 a navigation channel、dredge the channel；channeling/channelling 可表疏导或引导，属动词用法，不将传播频道义混作同一语境。"
+    },
+    "34": {
+      "word": "yonder",
+      "note": "yonder 是文学或方言的那边，如 over yonder、yonder hill；可作副词或限定式修饰。没有需要基础学习的常用派生词。"
+    },
+    "39": {
+      "word": "compass",
+      "note": "compass 在本文 compassing the safe piloting 中是旧式动词，表实现、促成，如 compass one’s ends；不是指南针。名词 a magnetic compass 是另一用法；compassing 是屈折。encompass 意为包含、环绕（encompass several areas），不能直接代换原句实现安全领航的意思。",
+      "entries": [
+        "encompass v. 包含；环绕（encompass several areas）"
+      ]
+    },
+    "49": {
+      "note": "原文是 sparkingly，按 spark 的火花意象理解，不改写原文为 sparklingly。sparkling 及 sparkle 属另一词根形式，虽语义相近，不列为 sparkingly 的直接派生。sparking 是 spark 的分词，如 sparking wires；原文副词属不常见文学表达。",
+      "entries": [
+        "spark n./v. 火花；引发（a spark of interest / spark a debate）",
+        "sparking adj. 迸出火花的（sparking wires）"
+      ],
+      "root": "spark",
+      "word": "sparkingly"
+    },
+    "57": {
+      "note": "in dead earnest 是非常认真的，dead 在这里加强程度；earnest 是认真的（an earnest request），earnestly 用 plead earnestly，earnestness 是认真态度（speak with earnestness）。dead-earnest 的连字符依句中位置与原文保留，不把它当作新的常规词根。",
+      "entries": [
+        "earnest adj. 认真的；诚恳的（an earnest request）",
+        "earnestly adv. 认真地；恳切地（plead earnestly）",
+        "earnestness n. 认真；诚恳（speak with earnestness）"
+      ],
+      "root": "earnest",
+      "word": "dead-earnest"
+    },
+    "67": {
+      "note": "trace 在原文是细线勾勒；a tracing 是描摹图，tracing paper 是描图纸。traceable/untraceable 通常说来源可否追踪（traceable to its source），traceability 是可追溯性；不把它们直接解释为图画画得出与画不出。",
+      "entries": [
+        "tracing n. 描摹；描摹图（tracing paper / a tracing of the plan）",
+        "traceable adj. 可追溯的（traceable to its source）",
+        "traceability n. 可追溯性（product traceability）",
+        "untraceable adj. 无法追踪的（an untraceable call）"
+      ],
+      "word": "delicately traced"
+    },
+    "7": {
+      "note": "legend 在本文是题字或说明文字，如 a map legend；legendary 在现代更常表传奇的或著名的，如 a legendary hero。不能将说明文字义的 legend 一律回译成传奇故事。",
+      "word": "legend"
+    },
+    "59": {
+      "note": "border 在本文是沿边界延伸，如 trees bordering the river；bordering countries 是接壤国家，borderless world 是无国界世界。边界相邻与没有边界不是同义。",
+      "word": "border"
+    },
+    "75": {
+      "note": "fashion 在本文是方式（in this fashion），也可作动词塑造（fashion a tool）；fashionable、fashionably 常对应服装时尚义，如 fashionable clothes、fashionably dressed，不用于替代任何表示方式的 fashion。",
+      "word": "fashion"
+    },
+    "79": {
+      "note": "furnish 在本文是提供，如 furnish evidence、furnish somebody with information；furnished flat 指配家具的公寓。furniture 是不可数家具，furnishings 指家具及陈设，常用 soft furnishings。二者属于布置房间这一义支，不能拿来翻译原文提供结论。",
+      "word": "furnish"
+    }
+  }
+}

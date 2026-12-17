@@ -16,12 +16,12 @@ export function HarvardExercises() {
     </section>
     <section className={styles.question} aria-labelledby="harvard-choice-title">
       <h3 id="harvard-choice-title">2. Word Meaning in Context</h3>
-      <p>Which of the following underlined words is closest in meaning to the one in the sentence &quot;The Heritage Foundation, which produced Project 2025, published Project Esther, &apos;a blueprint to <u>counter</u> antisemitism&apos;&quot;? <AnswerBlank answer="B" label="第 2 题答案" variant="choice" /></p>
+      <p>Which of the following underlined words is closest in meaning to the one in the sentence &quot;The development was a stunning <u>break</u> from the submission to government coercion that, in recent decades, I’d come to expect.&quot;? <AnswerBlank answer="C" label="第 2 题答案" variant="choice" /></p>
       <ol className={styles.options} type="A">
-        <li>The diplomat tried to <u>counter</u> the ambassador&apos;s accusations with solid evidence. <span className={styles.optionMeaning} lang="zh-CN">（反驳；回应）</span></li>
-        <li>The government introduced new policies to <u>counter</u> the rise in unemployment. <span className={styles.optionMeaning} lang="zh-CN">（对抗；应对）</span></li>
-        <li>Butler has <u>countered</u> with a lawsuit against the firm. <span className={styles.optionMeaning} lang="zh-CN">（提出反诉）</span></li>
-        <li>Such arguments are not easily <u>countered</u>. <span className={styles.optionMeaning} lang="zh-CN">（反驳；驳斥）</span></li>
+        <li>We took a short <u>break</u> after lunch. <span className={styles.optionMeaning} lang="zh-CN">（休息）</span></li>
+        <li>Her first big <u>break</u> came at a local theatre. <span className={styles.optionMeaning} lang="zh-CN">（难得的机遇）</span></li>
+        <li>The reform was a sharp <u>break</u> with tradition. <span className={styles.optionMeaning} lang="zh-CN">（与旧有做法的决裂）</span></li>
+        <li>A <u>break</u> in the pipe caused a leak. <span className={styles.optionMeaning} lang="zh-CN">（破裂处）</span></li>
       </ol>
     </section>
     <section className={styles.question} aria-labelledby="harvard-translation-title">

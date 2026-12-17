@@ -7620,13 +7620,13 @@ export const februaryMarchMoreArticles: readonly JanuaryMoreArticle[] = [
         "zh": "遭敌军攻击"
       }
     ],
-    "exerciseTranslationPrompt": "1973 年的石油禁运展示了能源供应冲击如何瓦解经济、颠覆政治，并让恐惧成为一种与战争本身同样强大的力量。",
+    "exerciseTranslationPrompt": "当阿拉伯产油国实施禁运、削减供应以抗议美国支持以色列时，油价已经在急剧上涨。",
     "answerVocabularyList": [
       "run-up",
       "slur"
     ],
     "answerChoice": "A",
-    "answerTranslation": "The 1973 oil embargo showed how a shock to energy supplies can unravel economies, upend politics and make fear a force as powerful as war itself.",
+    "answerTranslation": "The price of oil was already rising sharply when Arab producers imposed an embargo, cutting supplies in protest at US support for Israel.",
     "exerciseChoiceMarked": [
       "assailed"
     ]

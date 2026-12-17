@@ -16,14 +16,14 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "proportionate",
           "disproportionate"
         ],
-        "distinction": "proportional 侧重按数值比例变化；proportionate 侧重程度与情况相称；disproportionate 表示比例失衡。"
+        "distinction": "proportional to 表数值成比例；proportionate to 也可表比例，但更常评价大小或程度是否相称，如 punishment proportionate to the offence；两者含义有重叠。副词分别见 increase proportionally、pay proportionately。"
       },
       {
         "forms": [
           "proportionally",
           "proportionately"
         ],
-        "distinction": "proportionally 常表示按数学比例变化；proportionately 也可表示程度恰当、与情况相称。"
+        "distinction": "proportional to 表数值成比例；proportionate to 也可表比例，但更常评价大小或程度是否相称，如 punishment proportionate to the offence；两者含义有重叠。副词分别见 increase proportionally、pay proportionately。"
       }
     ]
   },
@@ -41,21 +41,21 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "method",
           "methodology"
         ],
-        "distinction": "method 是具体做法；methodology 是一套研究方法或对方法的研究。"
+        "distinction": "method 指具体做法，如 a teaching method；methodology 指方法体系或研究方法的原则，如 research methodology。methodical 是做事有步骤，如 a methodical approach；methodological 是方法论方面，如 methodological problems。副词分别用 work methodically、methodologically sound。"
       },
       {
         "forms": [
           "methodical",
           "methodological"
         ],
-        "distinction": "methodical 形容做事有条理、按步骤；methodological 形容研究方法或方法论方面的内容。"
+        "distinction": "method 指具体做法，如 a teaching method；methodology 指方法体系或研究方法的原则，如 research methodology。methodical 是做事有步骤，如 a methodical approach；methodological 是方法论方面，如 methodological problems。副词分别用 work methodically、methodologically sound。"
       },
       {
         "forms": [
           "methodically",
           "methodologically"
         ],
-        "distinction": "methodically 说做事有条理；methodologically 说研究或论证的方法是否恰当。"
+        "distinction": "method 指具体做法，如 a teaching method；methodology 指方法体系或研究方法的原则，如 research methodology。methodical 是做事有步骤，如 a methodical approach；methodological 是方法论方面，如 methodological problems。副词分别用 work methodically、methodologically sound。"
       }
     ]
   },
@@ -72,14 +72,14 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "illustration",
           "illustrator"
         ],
-        "distinction": "illustration 是说明或插图；illustrator 是绘制插图的人。"
+        "distinction": "illustration 是图或说明事例，如 a book illustration、an illustration of the point；illustrator 是画插图的人，如 a children's book illustrator。illustrative examples 说明观点；an illustrated edition 配有插图。"
       },
       {
         "forms": [
           "illustrative",
           "illustrated"
         ],
-        "distinction": "illustrative 表有助于说明观点；illustrated 表配有插图。"
+        "distinction": "illustration 是图或说明事例，如 a book illustration、an illustration of the point；illustrator 是画插图的人，如 a children's book illustrator。illustrative examples 说明观点；an illustrated edition 配有插图。"
       }
     ]
   },
@@ -102,14 +102,14 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "drive",
           "driver"
         ],
-        "distinction": "drive 在本文指内在干劲；driver 指推动某种变化的因素或驾驶员，不能直接替换 the drive to learn 中的 drive。"
+        "distinction": "本文 drive 是内在干劲，如 the drive to learn；driver 是驾驶员或促成变化的因素，如 a key driver of growth。driven 常描写有强烈目标的人，如 a highly driven student；driving 常修饰起推动作用的因素，如 a driving force。"
       },
       {
         "forms": [
           "driven",
           "driving"
         ],
-        "distinction": "driven 常形容人有很强的目标感；driving 修饰起推动作用的力量或因素。"
+        "distinction": "本文 drive 是内在干劲，如 the drive to learn；driver 是驾驶员或促成变化的因素，如 a key driver of growth。driven 常描写有强烈目标的人，如 a highly driven student；driving 常修饰起推动作用的因素，如 a driving force。"
       }
     ]
   },
@@ -129,14 +129,14 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "worthy",
           "worthless"
         ],
-        "distinction": "worth 在 be worth doing 中表示‘值得做’；worthwhile 常说一项活动值得花时间；worthy 常说人或事值得尊重或关注；worthless 则表示没有价值。"
+        "distinction": "worth 接名词或 -ing，如 worth the effort、worth reading；worthwhile 可用 a worthwhile activity 或 worthwhile to do/doing；worthy 常用 worthy of respect，也可用 worthy to be remembered。worthiness 指值得尊重的品质，worthlessness 指无价值的状态。"
       },
       {
         "forms": [
           "worthiness",
           "worthlessness"
         ],
-        "distinction": "worthiness 是值得尊重的品质；worthlessness 是缺乏价值。"
+        "distinction": "worth 接名词或 -ing，如 worth the effort、worth reading；worthwhile 可用 a worthwhile activity 或 worthwhile to do/doing；worthy 常用 worthy of respect，也可用 worthy to be remembered。worthiness 指值得尊重的品质，worthlessness 指无价值的状态。"
       }
     ]
   },
@@ -154,7 +154,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "capable",
           "incapable"
         ],
-        "distinction": "capable 表有能力做某事；incapable 表无能力做某事。"
+        "distinction": "capacity for learning、capacity to learn 和 capability to do something 都可谈能力，不能硬分为潜能与实绩。capacity 还指容量，如 storage capacity；capabilities 常指具体功能，如 technical capabilities；incapacity 常见 incapacity for work。capable of doing 与 incapable of doing 对应。"
       },
       {
         "forms": [
@@ -162,7 +162,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "capability",
           "incapacity"
         ],
-        "distinction": "capacity 和 capability 在“能力”义上常可重叠；capacity 还可指容量，capability 常指具备的本领或具体性能；incapacity 表无能力或丧失能力。不能仅凭一个词形就断言能力一定只是潜能或已经得到实际发挥。"
+        "distinction": "capacity for learning、capacity to learn 和 capability to do something 都可谈能力，不能硬分为潜能与实绩。capacity 还指容量，如 storage capacity；capabilities 常指具体功能，如 technical capabilities；incapacity 常见 incapacity for work。capable of doing 与 incapable of doing 对应。"
       }
     ]
   },
@@ -178,7 +178,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "instinctive",
           "instinctual"
         ],
-        "distinction": "instinctive 更常形容即时反应；instinctual 更强调由天性或本能驱动，两者常可互换。"
+        "distinction": "an instinctive reaction 强调不经思索的反应；instinctual behaviour 较多用于本能驱动的行为，两者并无绝对边界。instinctively reach for something 修饰动作；instinct 本身常用 by instinct。"
       }
     ]
   },
@@ -197,7 +197,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "special",
           "specialized"
         ],
-        "distinction": "special 说与众不同；specialized 说专门针对某一领域。"
+        "distinction": "special 指特别或特意安排，如 a special occasion；specialized 指专门领域，如 specialized training；specialist 可作名词也可修饰名词，如 a specialist、specialist knowledge。specialty 是专长或特色产品，specialization 是专业化或专攻方向。specially prepared 是特意准备，尤其不可与 especially（尤其）机械替换。"
       },
       {
         "forms": [
@@ -205,7 +205,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "specialty",
           "specialization"
         ],
-        "distinction": "specialist 是专家；specialty 是专长或专业领域；specialization 是专攻的过程或结果。"
+        "distinction": "special 指特别或特意安排，如 a special occasion；specialized 指专门领域，如 specialized training；specialist 可作名词也可修饰名词，如 a specialist、specialist knowledge。specialty 是专长或特色产品，specialization 是专业化或专攻方向。specially prepared 是特意准备，尤其不可与 especially（尤其）机械替换。"
       }
     ]
   },
@@ -222,14 +222,14 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "prescription",
           "prescriber"
         ],
-        "distinction": "prescription 是规定或处方；prescriber 是开处方的人。"
+        "distinction": "prescription 是处方或规定，如 a medical prescription；prescriber 是有权开处方的人，如 an independent prescriber。prescriptive rules 规定应该怎样做；prescribed reading 是教师指定的阅读材料，prescribed medicine 是处方药。"
       },
       {
         "forms": [
           "prescriptive",
           "prescribed"
         ],
-        "distinction": "prescriptive 指规定做法；prescribed 指已经被规定或开具处方。"
+        "distinction": "prescription 是处方或规定，如 a medical prescription；prescriber 是有权开处方的人，如 an independent prescriber。prescriptive rules 规定应该怎样做；prescribed reading 是教师指定的阅读材料，prescribed medicine 是处方药。"
       }
     ]
   },
@@ -256,14 +256,14 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "intensely",
           "intensively"
         ],
-        "distinction": "intensely 强调感受或程度强烈；intensively 强调训练、研究或工作投入密集。"
+        "distinction": "intense 强调程度强，如 intense heat；intensive 强调短期高投入或密集安排，如 an intensive course。intensely interested 是兴趣强烈，study intensively 是密集深入地学习。intensity 是强度，intensification 是增强过程，如 the intensification of conflict。"
       },
       {
         "forms": [
           "intensity",
           "intensification"
         ],
-        "distinction": "intensity 是强度；intensification 是强度增加的过程。"
+        "distinction": "intense 强调程度强，如 intense heat；intensive 强调短期高投入或密集安排，如 an intensive course。intensely interested 是兴趣强烈，study intensively 是密集深入地学习。intensity 是强度，intensification 是增强过程，如 the intensification of conflict。"
       }
     ]
   },
@@ -282,7 +282,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "neglectful",
           "negligent"
         ],
-        "distinction": "neglected 说人或事被忽视；neglectful、negligent 说人疏于履责，其中 negligent 更常用于正式或法律语境。"
+        "distinction": "a neglected garden 指无人照料的花园；a neglectful parent 指疏于照顾的家长，常用 neglectful of one's duties；a negligent driver 指未尽应有注意义务的司机，语气较正式。negligence 是疏忽行为或状态，如 medical negligence；negligently 修饰动作，如 drive negligently。"
       }
     ]
   },
@@ -309,7 +309,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "known",
           "unknown"
         ],
-        "distinction": "knowledgeable 形容人有知识；known 表已知或知名；unknown 表未知。"
+        "distinction": "positive knowledge 在本文指确实的知识，词族按 know 展开。knowledge 常不可数，如 knowledge of history；knowledgeable 形容人懂得多，接 about；known/unknown 描述已知或未知的事物，如 a known fact、an unknown cause，不能代替 knowledgeable 来评价知识储备。"
       }
     ]
   },
@@ -329,7 +329,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "relation",
           "relationship"
         ],
-        "distinction": "relation 可泛指两事物的联系；relationship 常指人际关系或较稳定的联系。"
+        "distinction": "relation 和 relationship 在联系义上常重叠，如 the relation/relationship between A and B；relationship 更常用于人际关系。related to 与 unrelated to 表有无联系；relative to 表相对于，relatively small 表相对较小。related 与 relative 的语法结构不同。"
       },
       {
         "forms": [
@@ -337,7 +337,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "unrelated",
           "relative"
         ],
-        "distinction": "related 表有关联，unrelated 表无关联；relative 通常表示相对的，不等于 related。"
+        "distinction": "relation 和 relationship 在联系义上常重叠，如 the relation/relationship between A and B；relationship 更常用于人际关系。related to 与 unrelated to 表有无联系；relative to 表相对于，relatively small 表相对较小。related 与 relative 的语法结构不同。"
       }
     ]
   },
@@ -390,7 +390,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "proposal",
           "proposer"
         ],
-        "distinction": "proposal 是提出的建议；proposer 是提出建议的人。"
+        "distinction": "propose to do 在本文是打算做某事，如 propose to specialize in history；proposal 是提案或建议（a proposal to reform the system），proposer 是提议者（the proposer of a motion），proposition 可指论证命题或商业提议（a mathematical proposition、a business proposition）。proposed changes 是拟议中的改变。"
       },
       {
         "forms": [
@@ -398,7 +398,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "proposer",
           "proposition"
         ],
-        "distinction": "proposal 多指提出的具体计划，proposer 指提出的人，proposition 可指有待论证的命题或商业提议。"
+        "distinction": "propose to do 在本文是打算做某事，如 propose to specialize in history；proposal 是提案或建议（a proposal to reform the system），proposer 是提议者（the proposer of a motion），proposition 可指论证命题或商业提议（a mathematical proposition、a business proposition）。proposed changes 是拟议中的改变。"
       }
     ]
   },
@@ -418,21 +418,21 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "attention",
           "attentiveness"
         ],
-        "distinction": "attention 是注意力；attentiveness 是持续留心或体贴的品质。"
+        "distinction": "attention 指注意力或关注，如 pay attention to；attentiveness 强调持续留心或体贴这一品质，如 attentiveness to detail。attentive to the speaker 与 inattentive in class 表相反状态；listen attentively 与 listen inattentively 用副词修饰动作。"
       },
       {
         "forms": [
           "attentive",
           "inattentive"
         ],
-        "distinction": "attentive 表专心或体贴；inattentive 表不专心。"
+        "distinction": "attention 指注意力或关注，如 pay attention to；attentiveness 强调持续留心或体贴这一品质，如 attentiveness to detail。attentive to the speaker 与 inattentive in class 表相反状态；listen attentively 与 listen inattentively 用副词修饰动作。"
       },
       {
         "forms": [
           "attentively",
           "inattentively"
         ],
-        "distinction": "attentively 表专心地；inattentively 表心不在焉地。"
+        "distinction": "attention 指注意力或关注，如 pay attention to；attentiveness 强调持续留心或体贴这一品质，如 attentiveness to detail。attentive to the speaker 与 inattentive in class 表相反状态；listen attentively 与 listen inattentively 用副词修饰动作。"
       }
     ]
   },
@@ -451,14 +451,14 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "constitutional",
           "unconstitutional"
         ],
-        "distinction": "constitutional 可以指‘宪法的’或‘合宪的’；unconstitutional 专指违宪。"
+        "distinction": "constitutional 与 constitutionally 除宪法义外，还可谈体质或天性，如 a constitutional weakness、constitutionally unable to lie。unconstitutional 只对应违宪义，如 an unconstitutional law；unconstitutionally 限于违宪的方式，不能当作天性上这一义项的反义副词。"
       },
       {
         "forms": [
           "constitutionally",
           "unconstitutionally"
         ],
-        "distinction": "constitutionally 可指依宪法，也可指在体质或天性上；unconstitutionally 只说违宪。constitutionally unable to lie 说一个人天性如此，不能机械地拿 unconstitutionally 当作它的反义。"
+        "distinction": "constitutional 与 constitutionally 除宪法义外，还可谈体质或天性，如 a constitutional weakness、constitutionally unable to lie。unconstitutional 只对应违宪义，如 an unconstitutional law；unconstitutionally 限于违宪的方式，不能当作天性上这一义项的反义副词。"
       }
     ]
   },
@@ -472,14 +472,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "memorandum",
           "memo"
         ],
-        "distinction": "memorandum 是完整、较正式的说法；memo 是其缩写，在工作邮件和日常办公中更常见。"
-      },
-      {
-        "forms": [
-          "memorandum",
-          "memo"
-        ],
-        "distinction": "两个词都可指备忘录。memorandum 多用于正式文件，memo 是常用简称，也常指简短的内部通知。"
+        "distinction": "memo 是 memorandum 的常用简称，都可指内部备忘录，如 an internal memo、a memorandum to staff。memorandum 更正式，法律外交中还用 memorandum of understanding。复数 memos 与 memoranda/memorandums 是词形变化，不是新词族。"
       }
     ]
   },
@@ -511,21 +504,21 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "industrious",
           "industrial"
         ],
-        "distinction": "industrious 形容人勤奋；industrial 形容工业或产业。"
+        "distinction": "industrious 形容勤奋的人，如 an industrious student；industrial 修饰工业，如 industrial production。work industriously 是勤奋地工作；industrially developed 是工业发达。industry 在本文是勤勉，industrialization 指工业化过程，如 rapid industrialization。"
       },
       {
         "forms": [
           "industriously",
           "industrially"
         ],
-        "distinction": "industriously 说勤奋地做事；industrially 说在工业或产业方面。"
+        "distinction": "industrious 形容勤奋的人，如 an industrious student；industrial 修饰工业，如 industrial production。work industriously 是勤奋地工作；industrially developed 是工业发达。industry 在本文是勤勉，industrialization 指工业化过程，如 rapid industrialization。"
       },
       {
         "forms": [
           "industry",
           "industrialization"
         ],
-        "distinction": "industry 在本文指人的勤勉，也可指工业；industrialization 则专指一个地区或社会发展工业的过程。"
+        "distinction": "industrious 形容勤奋的人，如 an industrious student；industrial 修饰工业，如 industrial production。work industriously 是勤奋地工作；industrially developed 是工业发达。industry 在本文是勤勉，industrialization 指工业化过程，如 rapid industrialization。"
       }
     ]
   },
@@ -542,7 +535,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "mystery",
           "mystification"
         ],
-        "distinction": "mystery 是尚未解开的疑问；mystification 是令人迷惑的过程或状态，也可指故意把事情说得玄而又玄。"
+        "distinction": "mystery 是谜或未解之事，如 solve a mystery；mystification 是困惑或故弄玄虚，如 to my mystification。mysterious circumstances 是神秘的情况；mysteriously disappear 是神秘地消失；mystify somebody 是使某人不解。"
       }
     ]
   },
@@ -558,7 +551,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "fascinated",
           "fascinating"
         ],
-        "distinction": "fascinated 形容人感到着迷；fascinating 形容事物令人着迷。"
+        "distinction": "fascinated 形容被吸引的人，如 fascinated by history；fascinating 形容吸引人的内容，如 a fascinating account。fascination 可用 a fascination with history，也可指吸引力；不能用 fascinating 代替 fascinated 描写兴趣状态。"
       }
     ]
   },
@@ -576,7 +569,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "essential",
           "nonessential"
         ],
-        "distinction": "essential 表本质的或必要的；nonessential 表非必需的。"
+        "distinction": "essential 在本文 essential differences 中指本质性、根本的差异；另有必不可少的义（essential to success）。essence 指本质（the essence of the argument），essentials 通常复数，指基础要点或必需品（the essentials of grammar）；essentially 表本质上或基本上（essentially the same）。"
       }
     ]
   },
@@ -593,7 +586,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "suspicious",
           "unsuspecting"
         ],
-        "distinction": "suspicious 可说人起疑或事物可疑；unsuspecting 说人没有察觉危险或骗局。"
+        "distinction": "suspect somebody of something 表怀疑某人；suspicion 常用 suspicion of、arouse suspicion。suspicious 可描写起疑的人（suspicious of strangers）或可疑事物（a suspicious package）；unsuspecting victims 是毫无戒心的受害者。suspiciously large 是大得可疑，look suspiciously at 是怀疑地看。"
       }
     ]
   },
@@ -618,14 +611,14 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "democrat",
           "democratization"
         ],
-        "distinction": "democrat 是人；democratization 是变得更加民主的过程。"
+        "distinction": "democracy 指民主制度，如 parliamentary democracy；democrat 是民主主义者，大写 Democrat 可指美国民主党成员；democratization 是民主化过程。democratic elections 与 undemocratic practices 对照；democratically elected 表以民主方式选出。"
       },
       {
         "forms": [
           "democratic",
           "undemocratic"
         ],
-        "distinction": "democratic 表民主的；undemocratic 表违背民主原则。"
+        "distinction": "democracy 指民主制度，如 parliamentary democracy；democrat 是民主主义者，大写 Democrat 可指美国民主党成员；democratization 是民主化过程。democratic elections 与 undemocratic practices 对照；democratically elected 表以民主方式选出。"
       }
     ]
   },
@@ -647,7 +640,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "trapper",
           "trapping"
         ],
-        "distinction": "trapper 是捕猎者；trapping 是使用陷阱捕猎的活动。"
+        "distinction": "trap 可作名词或动词，如 set a trap、trap an animal；trapper 是以陷阱捕猎的人。trapping 是捕猎活动，如 fur trapping；trapped 是被困状态，如 trapped miners。trappings 常另指外在标志，如 the trappings of power，不应解释成许多捕猎动作。"
       }
     ]
   },
@@ -663,7 +656,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "maker",
           "making"
         ],
-        "distinction": "maker 是制作者；making 是制作或形成的过程。"
+        "distinction": "maker 指制作者，如 a furniture maker；making 是制作过程，如 the making of a film。in the making 表形成中，the making of somebody 可表造就某人的因素；不要仅按 make 的动作义逐字翻译固定搭配。"
       }
     ]
   },
@@ -711,7 +704,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "different",
           "differing"
         ],
-        "distinction": "different 泛指不同；differing 常强调意见、说法或版本彼此有差异。"
+        "distinction": "differ on/about an issue 表在某问题上意见不一；differ from 表彼此不同。different opinions 泛指不同意见；differing opinions 强调意见彼此有异，常可互换。difference 常用 a difference between、a difference of opinion；differently 用 think differently。"
       }
     ]
   },
@@ -732,7 +725,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "authorization",
           "authoritarianism"
         ],
-        "distinction": "authority 在本文指值得信赖的权威资料，也可指权力；authorization 是正式批准或授权；authoritarianism 是要求服从权威的政治主张，与资料是否可靠无关。"
+        "distinction": "authority 可指权力，也可指专家或权威资料，如 an authority on history；authorization 是正式授权，如 written authorization；authoritarianism 是威权主义。authoritative sources 是可信资料，authoritarian rule 是专制统治，authorized access 是获准访问。speak authoritatively 是有权威地说。"
       },
       {
         "forms": [
@@ -740,7 +733,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "authoritarian",
           "authorized"
         ],
-        "distinction": "authoritative 表有权威、可信；authoritarian 表专制、强调服从；authorized 表已获授权。"
+        "distinction": "authority 可指权力，也可指专家或权威资料，如 an authority on history；authorization 是正式授权，如 written authorization；authoritarianism 是威权主义。authoritative sources 是可信资料，authoritarian rule 是专制统治，authorized access 是获准访问。speak authoritatively 是有权威地说。"
       }
     ]
   },
@@ -759,14 +752,14 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "agreement",
           "disagreement"
         ],
-        "distinction": "agreement 表一致或协议；disagreement 表意见分歧。"
+        "distinction": "agreement 是一致或协议，如 reach an agreement；disagreement 是分歧，如 a disagreement over money。agreeable 可指令人愉快（agreeable company），也可用 agreeable to a proposal 表愿意接受；disagreeable 通常是令人不快，不直接等于意见不同。disagree with somebody on/about an issue 才表在问题上不赞同。"
       },
       {
         "forms": [
           "agreeable",
           "disagreeable"
         ],
-        "distinction": "agreeable 可指令人愉快或愿意配合；disagreeable 指令人不快。"
+        "distinction": "agreement 是一致或协议，如 reach an agreement；disagreement 是分歧，如 a disagreement over money。agreeable 可指令人愉快（agreeable company），也可用 agreeable to a proposal 表愿意接受；disagreeable 通常是令人不快，不直接等于意见不同。disagree with somebody on/about an issue 才表在问题上不赞同。"
       }
     ]
   },
@@ -782,7 +775,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "curious",
           "incurious"
         ],
-        "distinction": "curious 形容人想弄清问题；incurious 形容人对此缺乏兴趣或求知欲。"
+        "distinction": "curiosity 既可指好奇心（out of curiosity），也可指奇物（a historical curiosity）。curious about something 指好奇，a curious incident 也可指奇怪的事；incurious about politics 指不感兴趣。curiously 可指好奇地，也可作句子评注表示奇怪的是。"
       }
     ]
   },
@@ -810,7 +803,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "relation",
           "relationship"
         ],
-        "distinction": "relation 泛指联系；relationship 常指人际或较稳定的联系。"
+        "distinction": "irrelative 是罕见旧词，现代通常用 unrelated to 表无关联。relative to 是相对于，related to 是有联系，不能因同根而互换。relation/relationship 可用 the relation/relationship between the ideas；relatively 是相对地，如 relatively clear。"
       },
       {
         "forms": [
@@ -819,7 +812,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "relative",
           "irrelative"
         ],
-        "distinction": "related 表有关联；unrelated 是现代常用的‘无关联’；relative 通常表相对的；irrelative 是罕见的旧词。"
+        "distinction": "irrelative 是罕见旧词，现代通常用 unrelated to 表无关联。relative to 是相对于，related to 是有联系，不能因同根而互换。relation/relationship 可用 the relation/relationship between the ideas；relatively 是相对地，如 relatively clear。"
       }
     ]
   },
@@ -836,7 +829,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "reference",
           "referral"
         ],
-        "distinction": "reference 是参考资料或提及；referral 是把人转介给其他服务或专业人员。"
+        "distinction": "reference 可指提及、参考或推荐证明，如 a reference to the book、a letter of reference；referral 指转介，如 a referral to a specialist。referential 常用于语言或符号的指称作用，如 referential meaning，语体较专业。"
       }
     ]
   },
@@ -855,7 +848,7 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "clarity",
           "clarification"
         ],
-        "distinction": "clarity 是清楚明白的状态；clarification 是把事情解释清楚的行为或结果。"
+        "distinction": "clear up a misunderstanding 是消除误会；clarify a point 是澄清要点。clarity 指清楚这一性质，如 clarity of expression；clarification 指解释澄清的行为或结果，如 ask for clarification。unclear instructions 指不清楚的指示；clearly explain 修饰解释方式。"
       }
     ]
   },
@@ -874,14 +867,14 @@ export const article01WordFamilies: Record<number, WordFamily> = {
           "agreement",
           "disagreement"
         ],
-        "distinction": "agreement 表一致或协议；disagreement 表意见分歧。"
+        "distinction": "disagreeing 在原文作分词定语，表示意见不一致；不是自动等于令人讨厌的 disagreeable。disagreement about/on/over a question 指分歧，agreement on a plan 指一致。agreeable company 是令人愉快的陪伴；disagreeable weather 是令人不快的天气。"
       },
       {
         "forms": [
           "agreeable",
           "disagreeable"
         ],
-        "distinction": "agreeable 可指令人愉快或愿意配合；disagreeable 指令人不快。"
+        "distinction": "disagreeing 在原文作分词定语，表示意见不一致；不是自动等于令人讨厌的 disagreeable。disagreement about/on/over a question 指分歧，agreement on a plan 指一致。agreeable company 是令人愉快的陪伴；disagreeable weather 是令人不快的天气。"
       }
     ]
   }

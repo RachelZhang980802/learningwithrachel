@@ -5013,7 +5013,6 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
 .january-answer-block{margin-top:10px;border-top:1px dashed rgba(113,67,50,.25)}
 .january-answer-block summary{font-size:11px}
 .january-exercises{max-width:680px;margin:52px 0 0;color:#211f1b;font:clamp(18px,1.65vw,23px)/1.76 Georgia,"Times New Roman","Songti SC",serif}
-.january-exercises>hr{height:0;margin:0 0 32px;border:0;border-top:1px solid rgba(54,48,40,.38)}
 .january-exercises>h2{margin:0;color:#8d4735;font:500 30px/1.3 Georgia,"Songti SC",serif}
 .january-exercises-question{margin-top:38px}
 .january-exercises-question h3{margin:0 0 22px;font:700 1em/1.65 Georgia,"Songti SC",serif}
@@ -5022,7 +5021,7 @@ body:has(.article-mindmap-frame) #site-footer,.editable-site-shell:has(> .articl
 .january-exercises [data-choice-question] u{text-decoration-thickness:.08em;text-underline-offset:.14em}
 .january-exercise-options{margin:22px 0 0;padding-left:1.6em;list-style-type:upper-alpha}
 .january-exercise-options li{padding-left:.1em;margin:4px 0}
-.january-option-meaning{display:none;margin-left:.35em;color:#8d4735;font-size:.84em}
+.january-option-meaning{display:none;margin-left:.35em;color:#a43131;font-size:.84em}
 .january-exercises-question[data-choice-question][data-choice-answer-revealed="true"] .january-option-meaning{display:inline}
 .january-pdf-exercise-source{margin-top:34px;border-top:1px solid rgba(54,48,40,.25)}
 .january-pdf-exercise-source summary{padding:13px 0;color:#8d4735;cursor:pointer;font:700 12px/1.4 Arial,sans-serif;letter-spacing:.12em}
@@ -6487,3 +6486,7 @@ a.learning-course-card { text-decoration: none; color: inherit; }
   .library-page .site-header nav { gap: clamp(3px, 1vw, 10px); flex-wrap: wrap; }
   .library-page .site-header nav :is(button, a) { padding: 5px; font-size: clamp(10px, 1.65vw, 13px); white-space: nowrap; }
 }
+
+/* Library article headings link to their supplied original publications. */
+.article-header .article-source-link { color: inherit; text-decoration: none; }
+.article-header .article-source-link:hover { text-decoration: underline; text-underline-offset: .1em; text-decoration-thickness: .035em; }

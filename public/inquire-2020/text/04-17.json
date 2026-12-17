@@ -151,8 +151,8 @@
       "meaning": "远距离）上下班往返的人"
     }
   ],
-  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______:  a large part or amount of something\n______:  to try to remove the bad effects of something you have done\n\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"Foreign\nworkers who are now stranded under Malaysia's Movement Control Order—many from Indonesia—\ncomplain that they are living in dangerously crowded quarters and running out of money.\"? ____\nA. I found a small flat in the student quarter.\nB. Our database is updated every quarter.\nC. I'll meet you in a quarter of an hour.\nD. Our troops were quartered in Boston until June.\n\n3. 翻译：根据给定中文回译英文\n而今，许多人将继续被困在这样的地方长达数周，而那些回到家乡或者待在自己工作的城市的人们，\n则面临着朝不保夕的生活。\n_____________________________________________________________________________________\n_________________________________________________________________",
-  "answers": "1.chunk;undo\n2.4\n3. Many will now remain stuck in such places for weeks, while those who turned back or stayed put\nin the cities where thev work face a precarious existence.",
+  "exercise": "1. 根据英文释义写出文中出现的对应单词\n______:  a large part or amount of something\n______:  to try to remove the bad effects of something you have done\n\n2. 一词多义\nWhich of the following underlined words is closest in meaning to the one in the sentence \"Foreign\nworkers who are now stranded under Malaysia's Movement Control Order—many from Indonesia—\ncomplain that they are living in dangerously crowded quarters and running out of money.\"? ____\nA. The crew shared cramped sleeping quarters below deck.\nB. Our database is updated every quarter.\nC. I'll meet you in a quarter of an hour.\nD. Our troops were quartered in Boston until June.\n\n3. 翻译：根据给定中文回译英文\n而今，许多人将继续被困在这样的地方长达数周，而那些回到家乡或者待在自己工作的城市的人们，\n则面临着朝不保夕的生活。\n_____________________________________________________________________________________\n_________________________________________________________________",
+  "answers": "1.chunk;undo\n2. A\n3. Many will now remain stuck in such places for weeks, while those who turned back or stayed put\nin the cities where thev work face a precarious existence.",
   "exerciseTypes": {
     "1": "vocabulary",
     "2": "choice",
@@ -161,16 +161,16 @@
   "exerciseFocus": {
     "stem": "quarters",
     "options": [
-      "quarter",
+      "quarters",
       "quarter",
       "quarter",
       "quartered"
     ]
   },
   "optionMeanings": [
-    "街区",
+    "住处",
     "季度",
     "一刻钟",
-    "分设"
+    "安排驻扎"
   ]
 }

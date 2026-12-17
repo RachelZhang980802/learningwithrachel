@@ -92,7 +92,7 @@ function FocusWord({ text, term }: { text: string; term?: FocusTerm }) {
   return <>{text.split(pattern).map((part, index) => index % 2 ? <u key={index}>{part}</u> : part)}</>;
 }
 
-function ExerciseQuestion({ number, prompt, answer, meanings, choiceNote, focus, type }: { number: string; prompt: string; answer: string; meanings: string[]; choiceNote?: string; focus?: ExerciseFocus; type?: ExerciseType }) {
+function ExerciseQuestion({ readingKey, number, prompt, answer, meanings, choiceNote, focus, type }: { readingKey: string; number: string; prompt: string; answer: string; meanings: string[]; choiceNote?: string; focus?: ExerciseFocus; type?: ExerciseType }) {
   const questionType = type ?? (number === "1" ? "vocabulary" : number === "2" ? "choice" : "translation");
   const cleaned = prompt.replace(/^(?:根据英文释义[^\n]*|一词多义|翻译[：:]?\s*根据给定中文回译英文|根据给定中文回译英文)\s*/u, "");
   if (questionType === "vocabulary") {
@@ -100,13 +100,13 @@ function ExerciseQuestion({ number, prompt, answer, meanings, choiceNote, focus,
     const words = answer.split(/[;；]/).map(joinLines);
     const intro = joinLines(parts[0]);
     return <>{intro && <p>{intro}</p>}{parts.slice(1).map((text, index) =>
-      <p key={index}><AnswerBlank answer={words[index] ?? joinLines(answer)} label={`第 1 题第 ${index + 1} 空答案`} />{joinLines(text)}</p>
-    )}{parts.length === 1 && <AnswerBlank answer={joinLines(answer)} label="第 1 题答案" />}</>;
+      <p key={index}><AnswerBlank readingKey={readingKey} answer={words[index] ?? joinLines(answer)} label={`第 1 题第 ${index + 1} 空答案`} />{joinLines(text)}</p>
+    )}{parts.length === 1 && <AnswerBlank readingKey={readingKey} answer={joinLines(answer)} label="第 1 题答案" />}</>;
   }
   if (questionType === "choice") {
     const options = [...cleaned.matchAll(/(?:^|\n)[ \t]*[A-D][.．、][ \t]*([\s\S]*?)(?=\n[ \t]*[A-D][.．、]|$)/g)];
     const stem = joinLines(cleaned.slice(0, options[0]?.index ?? cleaned.length).replace(blankPattern, ""));
-    return <><p><FocusWord text={stem} term={focus?.stem} />{" "}<AnswerBlank answer={joinLines(answer)} label={`第 ${number} 题答案`} variant="choice" /></p>
+    return <><p><FocusWord text={stem} term={focus?.stem} />{" "}<AnswerBlank readingKey={readingKey} answer={joinLines(answer)} label={`第 ${number} 题答案`} variant="choice" /></p>
       {options.length > 0 && <ol className={exerciseStyles.options} type="A">
         {options.map((option, index) => <li key={index}><FocusWord text={joinLines(option[1])} term={focus?.options[index]} />
           {meanings[index] && <span lang="zh-CN" className={`${exerciseStyles.optionMeaning} inquire25-option-meaning`}>（{meanings[index]}）</span>}
@@ -114,7 +114,7 @@ function ExerciseQuestion({ number, prompt, answer, meanings, choiceNote, focus,
       </ol>}{choiceNote && <p className={exerciseStyles.optionMeaning} lang="zh-CN">{choiceNote}</p>}</>;
   }
   return <><p lang={/[\u3400-\u9fff]/u.test(cleaned) ? "zh-CN" : "en"}>{joinLines(cleaned.replace(blankPattern, ""))}</p>
-    <AnswerBlank answer={joinLines(answer)} label={`第 ${number} 题参考译文`} variant="translation" /></>;
+    <AnswerBlank readingKey={readingKey} answer={joinLines(answer)} label={`第 ${number} 题参考译文`} variant="translation" /></>;
 }
 
 function Reading({ year, reading, onBack, monthKey }: { year: ArchiveYear; reading: ReadingEntry; onBack: () => void; monthKey: string }) {
@@ -171,7 +171,7 @@ function Reading({ year, reading, onBack, monthKey }: { year: ArchiveYear; readi
         {questions.map(([number, prompt]) => <section className={exerciseStyles.question} key={number}>
           <h3>{number}. {(data.exerciseTitles ?? exerciseTitles)[Number(number) - 1]}</h3>
           {data.exerciseNotes?.[number] && <p lang="zh-CN">{data.exerciseNotes[number]}</p>}
-          <ExerciseQuestion number={number} type={data.exerciseTypes?.[number]} prompt={prompt} answer={answers[number] || (year !== "2025" ? "原稿答案待核实" : "")} choiceNote={number === "2" ? data.choiceNote : undefined} meanings={data.optionMeaningsByQuestion?.[number] ?? (number === "2" ? data.optionMeanings ?? (year === "2025" ? meaningsByReading[reading.id] : undefined) : undefined) ?? []} focus={data.exerciseFocusByQuestion?.[number] ?? (number === "2" ? data.exerciseFocus : undefined)} />
+          <ExerciseQuestion readingKey={`${year}-${reading.id}-1`} number={number} type={data.exerciseTypes?.[number]} prompt={prompt} answer={answers[number] || (year !== "2025" ? "原稿答案待核实" : "")} choiceNote={number === "2" ? data.choiceNote : undefined} meanings={data.optionMeaningsByQuestion?.[number] ?? (number === "2" ? data.optionMeanings ?? (year === "2025" ? meaningsByReading[reading.id] : undefined) : undefined) ?? []} focus={data.exerciseFocusByQuestion?.[number] ?? (number === "2" ? data.exerciseFocus : undefined)} />
         </section>)}
       </section>}
     </>}

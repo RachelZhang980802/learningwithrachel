@@ -1,25 +1,93 @@
 "use client";
 
-import { useState, type ReactNode } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
+import { createPortal } from "react-dom";
+import { findSource } from "./exerciseSource";
+import glosses from "./exerciseGlosses.json";
+import forms from "./exerciseForms.json";
+import themeGlosses from "./themeGlosses.json";
 import styles from "./CommencementExercises.module.css";
 
-export function AnswerBlank({ answer, label, variant = "word" }: { answer: ReactNode; label: string; variant?: "word" | "choice" | "translation" }) {
+const meanings: Record<string, Record<string, string>> = glosses;
+const surfaceForms: Record<string, Record<string, string>> = forms;
+const themes: Record<string, string> = themeGlosses;
+
+export function AnswerBlank({ answer, label, variant = "word", readingKey = "" }: {
+  answer: ReactNode; label: string; variant?: "word" | "choice" | "translation"; readingKey?: string;
+}) {
   const [revealed, setRevealed] = useState(false);
-  return <button
+  const ref = useRef<HTMLButtonElement>(null);
+  const [feedback, setFeedback] = useState<{ host: Element; source: ReturnType<typeof findSource>; zh?: string }>();
+  const [visiting, setVisiting] = useState(false);
+  useLayoutEffect(() => {
+    const button = ref.current;
+    if (!button || !revealed) return;
+    const word = button.textContent?.trim() ?? "";
+    const group = button.closest("[data-choice-question]") ?? button.closest("section");
+    let zh = (meanings[readingKey] ?? themes)[word];
+    if (variant === "choice") {
+      const index = word.match(/[A-D]/)?.[0]?.charCodeAt(0);
+      if (index) zh = meanings[readingKey]?.choice ?? group?.querySelectorAll("ol li")[index - 65]?.querySelector('[lang="zh-CN"]')?.textContent?.replace(/^（|）$/g, "") ?? "";
+    }
+    if (variant === "translation") {
+      const prompt = button.previousElementSibling;
+      if (prompt?.matches('p[lang="zh-CN"]')) prompt.classList.add(styles.translated);
+    }
+    setFeedback({host: button.closest("p") ?? button.parentElement!, source: findSource(button, variant, surfaceForms[readingKey]?.[word]), zh});
+    const prompt = button.previousElementSibling;
+    return () => prompt?.classList.remove(styles.translated);
+  }, [revealed, readingKey, variant]);
+  useEffect(() => {
+    const source = feedback?.source;
+    if (!visiting || !source) return;
+    const { el, range } = source;
+    el.classList.add("inquire-source-paragraph");
+    if (typeof Highlight !== "undefined") CSS.highlights.set("inquire-source", new Highlight(range));
+    const rect = range.getBoundingClientRect();
+    window.scrollBy({top: rect.top - Math.max(110, (window.innerHeight - rect.height) / 2), behavior:"instant"});
+    const leave = () => setVisiting(false);
+    const escape = (e: KeyboardEvent) => { if (e.key === "Escape") returnToExercise(); };
+    document.addEventListener("inquire-source-change", leave);
+    document.addEventListener("keydown", escape);
+    return () => {
+      el.classList.remove("inquire-source-paragraph");
+      CSS.highlights?.delete("inquire-source");
+      document.removeEventListener("keydown", escape);
+      document.removeEventListener("inquire-source-change", leave);
+    };
+  }, [visiting, feedback]);
+
+  function returnToExercise() {
+    setVisiting(false);
+    ref.current?.focus({preventScroll:true});
+    ref.current?.scrollIntoView({block:"center", behavior:"instant"});
+  }
+
+  return <><button ref={ref}
     type="button"
     className={`${styles.blank} ${styles[variant]}`}
     aria-label={`${revealed ? "隐藏" : "显示"}${label}`}
     aria-expanded={revealed}
     data-editable-skip
     onClick={(event) => {
-      const next = !revealed;
-      setRevealed(next);
+      setRevealed(!revealed);
+      setFeedback(undefined);
+      setVisiting(false);
       if (variant === "choice") {
         const group = event.currentTarget.closest("[data-choice-question]") ?? event.currentTarget.closest("section");
-        group?.setAttribute("data-choice-answer-revealed", String(next));
+        group?.setAttribute("data-choice-answer-revealed", String(!revealed));
       }
     }}
-  ><span aria-live="polite">{revealed ? answer : <span aria-hidden="true">{variant === "choice" ? "（　）" : "\u00a0"}</span>}</span></button>;
+  ><span aria-live="polite">{revealed ? answer : <span aria-hidden="true">{variant === "choice" ? "（　）" : "\u00a0"}</span>}</span></button>
+  {revealed && feedback && createPortal(<span className={styles.feedback} lang="zh-CN" data-editable-skip>
+    {feedback.zh && <span>（{feedback.zh}）</span>}
+    {feedback.source ? <button type="button" className={styles.source}
+      aria-label={feedback.source.termOnly ? "查看原词" : "查看原文"}
+      onClick={() => { document.dispatchEvent(new Event("inquire-source-change")); setVisiting(true); }}><span aria-hidden="true">❄︎</span></button>
+      : <small>当前摘录中未找到对应原句</small>}
+  </span>, feedback.host)}
+  {visiting && createPortal(<button type="button" className={styles.back} onClick={returnToExercise}>返回练习</button>, document.body)}
+  </>;
 }
 
 export function CommencementExercises() {

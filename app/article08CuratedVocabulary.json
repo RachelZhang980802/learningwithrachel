@@ -27,7 +27,11 @@
           "exampleChinese": "美食博客"
         }
       ],
-      "otherMeaningsStatus": "present"
+      "otherMeaningsStatus": "present",
+      "wordFamilyRoot": "food",
+      "family": [
+        "foodie n. 美食爱好者"
+      ]
     },
     "3": {
       "word": "bizarre",
@@ -165,7 +169,7 @@
             "associated",
             "associative"
           ],
-          "distinction": "associated 指已经与某事发生联系的人或物；associative 更常描述依靠联想运作的思维或过程，如 associative memory。"
+          "distinction": "associated 指已经与某事发生联系的人或物；associative 更常描述依靠联想运作的思维或过程，如 associative memory。 搭配对照：associated symptoms；associative memory。"
         }
       ]
     },
@@ -200,7 +204,7 @@
             "stinky",
             "stinking"
           ],
-          "distinction": "stinky 是口语中形容气味难闻；stinking 常表示臭味更强，也能在非正式语境中加强负面评价。"
+          "distinction": "stinky 是口语中形容气味难闻；stinking 常表示臭味更强，也能在非正式语境中加强负面评价。 搭配对照：stinky cheese；a stinking drain。"
         }
       ]
     },
@@ -249,7 +253,7 @@
             "spectacle",
             "spectator"
           ],
-          "distinction": "spectacle 是供人观看的景象或场面，spectator 是观看比赛或表演的人。"
+          "distinction": "spectacle 是供人观看的景象或场面，spectator 是观看比赛或表演的人。 搭配对照：a spectacular public spectacle；a football spectator。"
         }
       ]
     },
@@ -391,7 +395,7 @@
             "themed",
             "thematic"
           ],
-          "distinction": "themed 常形容餐厅、派对等特意按一个主题布置；thematic 常形容文章、研究或作品的主题内容。"
+          "distinction": "themed 常形容餐厅、派对等特意按一个主题布置；thematic 常形容文章、研究或作品的主题内容。 搭配对照：a themed restaurant；a thematic analysis。"
         }
       ]
     },
@@ -431,7 +435,7 @@
             "diverse",
             "diversified"
           ],
-          "distinction": "diverse 说明现有成员种类不同；diversified 强调经过扩展或调整后变得多样，常用于产业或投资组合。"
+          "distinction": "diverse 说明现有成员种类不同；diversified 强调经过扩展或调整后变得多样，常用于产业或投资组合。 搭配对照：a diverse population；a diversified economy。"
         }
       ]
     },
@@ -513,7 +517,7 @@
             "sinking",
             "sunken"
           ],
-          "distinction": "sinking 可形容正在下沉或心头一沉的不安；sunken 形容已经沉下或凹陷的外观。"
+          "distinction": "sinking 可形容正在下沉或心头一沉的不安；sunken 形容已经沉下或凹陷的外观。 搭配对照：a sinking feeling；a sunken ship。"
         }
       ]
     },
@@ -943,14 +947,14 @@
             "oppressed",
             "oppressive"
           ],
-          "distinction": "oppressed 描述受到压迫的人；oppressive 描述造成压迫的制度、环境或行为。"
+          "distinction": "oppressed 描述受到压迫的人；oppressive 描述造成压迫的制度、环境或行为。 搭配对照：oppressed people；an oppressive regime。"
         },
         {
           "forms": [
             "oppression",
             "oppressor"
           ],
-          "distinction": "oppression 是人们所承受的压迫状态，如 live under oppression；oppressor 是造成这种状态的个人或群体。"
+          "distinction": "oppression 是人们所承受的压迫状态，如 live under oppression；oppressor 是造成这种状态的个人或群体。 搭配对照：live under oppression；resist an oppressor。"
         }
       ]
     },
@@ -991,14 +995,14 @@
             "oppression",
             "oppressor"
           ],
-          "distinction": "oppression 是压迫的制度、状态或行为；oppressor 是施加压迫的人或群体。"
+          "distinction": "oppression 是压迫的制度、状态或行为；oppressor 是施加压迫的人或群体。 搭配对照：live under oppression；resist an oppressor。"
         },
         {
           "forms": [
             "oppressed",
             "oppressive"
           ],
-          "distinction": "oppressed 形容承受压迫的人；oppressive 形容造成压迫的制度、环境或行为。"
+          "distinction": "oppressed 形容承受压迫的人；oppressive 形容造成压迫的制度、环境或行为。 搭配对照：oppressed people；an oppressive regime。"
         }
       ]
     },
@@ -1020,8 +1024,10 @@
       "dictionaryExample": null,
       "otherMeanings": [],
       "otherMeaningsStatus": "missing_source",
-      "wordFamilyRoot": "hand-pulled",
-      "family": []
+      "wordFamilyRoot": "pull",
+      "family": [
+        "hand-pulled adj. 手工拉制的"
+      ]
     },
     "18": {
       "word": "fetishize",
@@ -1138,7 +1144,7 @@
             "hoarding",
             "hoarder"
           ],
-          "distinction": "hoarding 指囤积行为，如 hoarding food during a shortage；hoarder 是反复囤积物品的人，不能指被囤积的东西。"
+          "distinction": "hoarding 指囤积行为，如 hoarding food during a shortage；hoarder 是反复囤积物品的人，不能指被囤积的东西。 搭配对照：food hoarding；a compulsive hoarder。"
         }
       ]
     },
@@ -1196,7 +1202,7 @@
             "reduced",
             "reducible"
           ],
-          "distinction": "reduced 说明事物已被减少或简化；reducible 说明它能够被减少或简化，谈的是可能性而非结果。"
+          "distinction": "reduced 说明事物已被减少或简化；reducible 说明它能够被减少或简化，谈的是可能性而非结果。 搭配对照：reduced prices；reducible to simple terms。"
         }
       ]
     },
@@ -1309,7 +1315,7 @@
             "consumer",
             "consumable"
           ],
-          "distinction": "consumption 是使用或吃掉资源的过程；consumer 是使用商品的人；consumable 作名词指用完后需要补充的物品。"
+          "distinction": "consumption 是使用或吃掉资源的过程；consumer 是使用商品的人；consumable 作名词指用完后需要补充的物品。 搭配对照：water consumption；consumer rights；consumable supplies; office consumables。"
         }
       ]
     },
@@ -1614,8 +1620,20 @@
         }
       ],
       "otherMeaningsStatus": "present",
-      "family": [],
-      "wordFamilyRoot": "folk"
+      "family": [
+        "folklore n. 民间传说与传统",
+        "folksy adj. 朴实亲切的；有民间风格的"
+      ],
+      "wordFamilyRoot": "folk",
+      "wordFamilyDistinctions": [
+        {
+          "forms": [
+            "folk",
+            "folklore"
+          ],
+          "distinction": "folk 作名词时指人，常见 folks；folklore 是不可数的文化材料，指流传的故事、信仰与习俗。 搭配对照：local folk；local folklore。"
+        }
+      ]
     },
     "69": {
       "word": "other than",
@@ -1784,7 +1802,7 @@
             "homogenization",
             "homogeneity"
           ],
-          "distinction": "homogenization 指把不同事物变得一致的过程；homogeneity 指由此形成的同质状态，不表示正在改变。"
+          "distinction": "homogenization 指把不同事物变得一致的过程；homogeneity 指由此形成的同质状态，不表示正在改变。 搭配对照：cultural homogenization；cultural homogeneity。"
         }
       ]
     },
@@ -1881,7 +1899,7 @@
             "immersed",
             "immersive"
           ],
-          "distinction": "immersed 描述人已经沉浸其中；immersive 描述体验本身使人沉浸。"
+          "distinction": "immersed 描述人已经沉浸其中；immersive 描述体验本身使人沉浸。 搭配对照：immersed in a culture；an immersive experience。"
         }
       ]
     },
@@ -1955,7 +1973,7 @@
             "representation",
             "representative"
           ],
-          "distinction": "representation 指群体在作品或机构中的呈现／代言，如 political representation；representative 作名词指替群体发声的人。"
+          "distinction": "representation 指群体在作品或机构中的呈现／代言，如 political representation；representative 作名词指替群体发声的人。 搭配对照：political representation；a representative of the community。"
         }
       ]
     },
@@ -2139,7 +2157,7 @@
             "narration",
             "narrator"
           ],
-          "distinction": "narrative 是有组织的故事或叙述框架；narration 是讲述这一行为或旁白；narrator 是讲故事的叙述者。"
+          "distinction": "narrative 是有组织的故事或叙述框架；narration 是讲述这一行为或旁白；narrator 是讲故事的叙述者。 搭配对照：a dominant narrative；first-person narration；an unreliable narrator。"
         }
       ]
     },
@@ -2189,7 +2207,7 @@
             "colonist",
             "decolonization"
           ],
-          "distinction": "colonization 指建立殖民控制的过程；colonist 是参与定居殖民的人；decolonization 指废除殖民统治及其影响的过程。"
+          "distinction": "colonization 指建立殖民控制的过程；colonist 是参与定居殖民的人；decolonization 指废除殖民统治及其影响的过程。 搭配对照：the colonization of the region；early colonists；the decolonization of Africa。"
         },
         {
           "forms": [
@@ -2197,7 +2215,7 @@
             "recolonize",
             "decolonize"
           ],
-          "distinction": "colonize 指开始殖民统治，recolonize 表示再次殖民，decolonize 指结束殖民统治或消除殖民影响。"
+          "distinction": "colonize 指开始殖民统治，recolonize 表示再次殖民，decolonize 指结束殖民统治或消除殖民影响。 搭配对照：colonize a territory；recolonize a former territory；decolonize the curriculum。"
         }
       ]
     },
@@ -2251,7 +2269,7 @@
             "devastated",
             "devastating"
           ],
-          "distinction": "devastated 描述遭受重创的人或地方；devastating 描述造成严重破坏的事。"
+          "distinction": "devastated 描述遭受重创的人或地方；devastating 描述造成严重破坏的事。 搭配对照：a devastated community；a devastating impact。"
         }
       ]
     },
@@ -2399,14 +2417,14 @@
             "disconnection",
             "connection"
           ],
-          "distinction": "connection 是人与文化之间仍存在的联系；disconnection 指这种联系中断或缺失的状态。"
+          "distinction": "connection 是人与文化之间仍存在的联系；disconnection 指这种联系中断或缺失的状态。 搭配对照：a sense of disconnection；a connection with one's heritage。"
         },
         {
           "forms": [
             "disconnected",
             "connected"
           ],
-          "distinction": "connected 形容仍与人群或文化保持联系；disconnected 形容联系已经断开，不只是“与别人不同”。"
+          "distinction": "connected 形容仍与人群或文化保持联系；disconnected 形容联系已经断开，不只是“与别人不同”。 搭配对照：disconnected from the community；connected to one's roots。"
         }
       ]
     },
@@ -2453,7 +2471,7 @@
             "immigration",
             "immigrant"
           ],
-          "distinction": "immigration 指迁入一国的过程，如 immigration policy 所管理的流动；immigrant 指完成或正在经历这种迁移的人。"
+          "distinction": "immigration 指迁入一国的过程，如 immigration policy 所管理的流动；immigrant 指完成或正在经历这种迁移的人。 搭配对照：immigration policy；an immigrant family。"
         }
       ]
     },
@@ -2497,7 +2515,7 @@
             "stereotypical",
             "stereotyped"
           ],
-          "distinction": "stereotypical 指符合刻板印象；stereotyped 指被人按刻板印象来描绘。"
+          "distinction": "stereotypical 指符合刻板印象；stereotyped 指被人按刻板印象来描绘。 搭配对照：a stereotypical image；a stereotyped portrayal。"
         }
       ]
     },
@@ -2569,7 +2587,7 @@
             "isolated",
             "isolating"
           ],
-          "distinction": "isolated 是处于孤立状态；isolating 是使人感到孤立的。"
+          "distinction": "isolated 是处于孤立状态；isolating 是使人感到孤立的。 搭配对照：an isolated community；an isolating experience。"
         }
       ]
     },
@@ -2647,7 +2665,7 @@
             "accessible",
             "inaccessible"
           ],
-          "distinction": "accessible 形容可进入、可取得或易懂；inaccessible 表示距离、价格、制度或表达方式使人难以接近。"
+          "distinction": "accessible 形容可进入、可取得或易懂；inaccessible 表示距离、价格、制度或表达方式使人难以接近。 搭配对照：accessible to the public；inaccessible to most readers。"
         }
       ]
     },
@@ -2717,7 +2735,7 @@
             "labor",
             "laborer"
           ],
-          "distinction": "labor 作名词指劳动活动或劳动力；laborer 指从事劳动的人，尤其是体力劳动者。"
+          "distinction": "labor 作名词指劳动活动或劳动力；laborer 指从事劳动的人，尤其是体力劳动者。 搭配对照：manual labor；a construction laborer。"
         }
       ]
     },
@@ -2997,7 +3015,7 @@
             "soy",
             "soybean"
           ],
-          "distinction": "soy 可泛指大豆这种作物及其食品，常作不可数名词；soybean 指一粒大豆或豆株，是可数名词。"
+          "distinction": "soy 可泛指大豆这种作物及其食品，常作不可数名词；soybean 指一粒大豆或豆株，是可数名词。 搭配对照：soy milk；a soybean crop。"
         }
       ]
     },
@@ -3181,7 +3199,7 @@
             "sustained",
             "sustainable"
           ],
-          "distinction": "sustained 指已经持续一段时间；sustainable 指能长期维持下去。"
+          "distinction": "sustained 指已经持续一段时间；sustainable 指能长期维持下去。 搭配对照：sustained growth；sustainable development。"
         }
       ]
     },

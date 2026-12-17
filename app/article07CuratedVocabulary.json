@@ -228,8 +228,21 @@
         }
       ],
       "otherMeaningsStatus": "present",
-      "family": [],
-      "wordFamilyRoot": "landscape"
+      "family": [
+        "landscaping n. 景观设计或美化；景观工程",
+        "landscaper n. 园林景观设计或施工人员"
+      ],
+      "wordFamilyRoot": "landscape",
+      "wordFamilyDistinctions": [
+        {
+          "forms": [
+            "landscape",
+            "landscaping",
+            "landscaper"
+          ],
+          "distinction": "landscape 指可见的景观，如 a rural landscape；landscaping 指布置或改善绿地的工作，如 landscaping the garden；landscaper 是从事这项工作的人。 搭配对照：a rural landscape；garden landscaping；a professional landscaper。"
+        }
+      ]
     },
     "47": {
       "word": "band",
@@ -438,7 +451,7 @@
             "inhabited",
             "uninhabited"
           ],
-          "distinction": "inhabited 说明某地有人居住，不表示人口稠密；uninhabited 说明无人常住，不表示从未有人到访。"
+          "distinction": "inhabited 说明某地有人居住，不表示人口稠密；uninhabited 说明无人常住，不表示从未有人到访。 搭配对照：an inhabited island；an uninhabited island。"
         }
       ]
     },
@@ -485,7 +498,7 @@
             "urban",
             "urbanized"
           ],
-          "distinction": "urban 只说明与城市有关；urbanized 说明某地经过城市化，常暗示人口或建设方式发生了变化。"
+          "distinction": "urban 只说明与城市有关；urbanized 说明某地经过城市化，常暗示人口或建设方式发生了变化。 搭配对照：urban development；an urbanized region。"
         }
       ]
     },
@@ -520,7 +533,7 @@
             "trade-off",
             "trade sth. off against sth."
           ],
-          "distinction": "trade-off 是名词，常用 a trade-off between A and B。动词结构 trade A off against B 表示在 A 和 B 之间作取舍。"
+          "distinction": "trade-off 是名词，常用 a trade-off between A and B。动词结构 trade A off against B 表示在 A 和 B 之间作取舍。 搭配对照：a trade-off between cost and quality；trade cost off against quality。"
         }
       ]
     },
@@ -591,7 +604,7 @@
             "benefit",
             "beneficiary"
           ],
-          "distinction": "benefit 是获得的好处或利益；beneficiary 是取得这项好处的人，常见于政策、保险或遗嘱语境。"
+          "distinction": "benefit 是获得的好处或利益；beneficiary 是取得这项好处的人，常见于政策、保险或遗嘱语境。 搭配对照：a public benefit；a beneficiary of the scheme。"
         }
       ]
     },
@@ -667,7 +680,7 @@
             "disadvantageous",
             "advantageous"
           ],
-          "distinction": "disadvantaged 常形容缺少资源或机会的人群；disadvantageous 形容会造成不利结果的条件；advantageous 则形容带来优势的条件。"
+          "distinction": "disadvantaged 常形容缺少资源或机会的人群；disadvantageous 形容会造成不利结果的条件；advantageous 则形容带来优势的条件。 搭配对照：disadvantaged children；a disadvantageous position；advantageous to both parties。"
         }
       ]
     },
@@ -726,7 +739,7 @@
             "considered",
             "considerate"
           ],
-          "distinction": "considered 强调意见或决定经过周密思考；considerate 强调体贴他人的感受。"
+          "distinction": "considered 强调意见或决定经过周密思考；considerate 强调体贴他人的感受。 搭配对照：a considered response；considerate towards others。"
         }
       ]
     },
@@ -761,9 +774,9 @@
       "otherMeaningsStatus": "present",
       "wordFamilyRoot": "anonymous",
       "family": [
-        "anonymity n. 匿名状态；不为人知",
+        "anonymity n. 匿名状态；身份不为人知",
         "anonymously adv. 匿名地",
-        "anonymize / anonymise v. 去除可识别个人身份的信息",
+        "anonymize / anonymise v. 去除可识别身份的信息",
         "anonymization / anonymisation n. 匿名化处理"
       ],
       "wordFamilyDistinctions": [
@@ -772,7 +785,7 @@
             "anonymity",
             "anonymization"
           ],
-          "distinction": "anonymity 是身份不为人知的状态，anonymization 是去除身份识别信息的处理过程。"
+          "distinction": "anonymity 是身份不为人知的状态，如 request anonymity；anonymization 是主动移除可识别信息的处理过程，如 data anonymization。 搭配对照：request anonymity；data anonymization。"
         }
       ]
     },
@@ -1128,7 +1141,7 @@
             "prime",
             "primary"
           ],
-          "distinction": "prime 在 prime real estate 中形容位置或品质上乘；primary 表示主要的或第一顺位，不等于“高档”。"
+          "distinction": "prime 在 prime real estate 中形容位置或品质上乘；primary 表示主要的或第一顺位，不等于“高档”。 搭配对照：prime real estate；the primary concern。"
         }
       ]
     },
@@ -1260,14 +1273,14 @@
             "racial",
             "racist"
           ],
-          "distinction": "racial 表示与种族分类有关，本身不必含歧视；racist 则表示种族主义或种族歧视。"
+          "distinction": "racial 表示与种族分类有关，本身不必含歧视；racist 则表示种族主义或种族歧视。 搭配对照：racial identity；racist remarks; an outspoken racist。"
         },
         {
           "forms": [
             "racist",
             "racism"
           ],
-          "distinction": "racist 作名词指持种族主义观念的人；racism 指这种思想、制度或歧视行为，不指某一个人。"
+          "distinction": "racist 作名词指持种族主义观念的人；racism 指这种思想、制度或歧视行为，不指某一个人。 搭配对照：racist remarks; an outspoken racist；institutional racism。"
         }
       ]
     },
@@ -1543,7 +1556,7 @@
             "citizenship",
             "citizenry"
           ],
-          "distinction": "citizen 是一个国家的公民；citizenship 是个人的公民身份及相关权利；citizenry 是一国或一地的全体公民。"
+          "distinction": "citizen 是一个国家的公民；citizenship 是个人的公民身份及相关权利；citizenry 是一国或一地的全体公民。 搭配对照：a citizen of Canada；apply for citizenship；the citizenry of the city。"
         }
       ]
     },
@@ -1654,7 +1667,7 @@
             "inspector",
             "inspection"
           ],
-          "distinction": "inspector 是执行检查的人；inspection 是检查这一程序或一次具体检查，如 a safety inspection。"
+          "distinction": "inspector 是执行检查的人；inspection 是检查这一程序或一次具体检查，如 a safety inspection。 搭配对照：a building inspector；a safety inspection。"
         }
       ]
     },
@@ -1947,7 +1960,7 @@
             "breeding",
             "breeder"
           ],
-          "distinction": "breeding 指培育过程，如 selective breeding；breeder 指从事培育的人或机构，如 a dog breeder。"
+          "distinction": "breeding 指培育过程，如 selective breeding；breeder 指从事培育的人或机构，如 a dog breeder。 搭配对照：selective breeding；a dog breeder。"
         }
       ]
     },
@@ -1995,7 +2008,7 @@
             "transmission",
             "transmitter"
           ],
-          "distinction": "transmission 是疾病、信号或信息传播的过程；transmitter 是传送信号的设备，也可指传播者。"
+          "distinction": "transmission 是疾病、信号或信息传播的过程；transmitter 是传送信号的设备，也可指传播者。 搭配对照：disease transmission；a radio transmitter。"
         }
       ]
     },
@@ -2035,7 +2048,7 @@
             "sensor",
             "sensitivity"
           ],
-          "distinction": "sensor 是探测变化的装置；sensitivity 是它能对多小的变化作出反应的敏感度，不能把性质当作设备。"
+          "distinction": "sensor 是探测变化的装置；sensitivity 是它能对多小的变化作出反应的敏感度，不能把性质当作设备。 搭配对照：a temperature sensor；the sensitivity of the sensor。"
         }
       ]
     },
@@ -2275,7 +2288,9 @@
         }
       ],
       "otherMeaningsStatus": "present",
-      "family": [],
+      "family": [
+        "casting n. 选角；铸造"
+      ],
       "relatedSayings": [
         {
           "phrase": "the die is cast",
@@ -2426,7 +2441,7 @@
             "tracking",
             "tracker"
           ],
-          "distinction": "tracking 指持续跟踪的活动，如 vehicle tracking；tracker 指执行跟踪的人或装置，如 a fitness tracker。"
+          "distinction": "tracking 指持续跟踪的活动，如 vehicle tracking；tracker 指执行跟踪的人或装置，如 a fitness tracker。 搭配对照：vehicle tracking；a fitness tracker。"
         }
       ]
     },
@@ -2478,7 +2493,7 @@
             "consumer",
             "consumable"
           ],
-          "distinction": "consumption 指资源被使用或消耗的过程或数量；consumer 是使用商品的人；consumable 作名词指会用完、需补充的物品。"
+          "distinction": "consumption 指资源被使用或消耗的过程或数量；consumer 是使用商品的人；consumable 作名词指会用完、需补充的物品。 搭配对照：water consumption；consumer rights；consumable supplies; office consumables。"
         }
       ]
     },
@@ -2703,7 +2718,7 @@
             "bargaining",
             "bargainer"
           ],
-          "distinction": "bargain 可指谈成的交易或协议；bargaining 是讨价还价的过程；bargainer 是参与或擅长讨价还价的人。"
+          "distinction": "bargain 可指谈成的交易或协议；bargaining 是讨价还价的过程；bargainer 是参与或擅长讨价还价的人。 搭配对照：a good bargain；collective bargaining；a tough bargainer。"
         }
       ]
     },
@@ -2807,7 +2822,7 @@
             "tile",
             "tiling"
           ],
-          "distinction": "tile 是一块屋瓦或瓷砖；tiling 指铺瓦／贴砖的工作，也可指铺成的一整片覆盖层。"
+          "distinction": "tile 是一块屋瓦或瓷砖；tiling 指铺瓦／贴砖的工作，也可指铺成的一整片覆盖层。 搭配对照：a roof tile；bathroom tiling。"
         }
       ]
     },
@@ -2987,7 +3002,7 @@
             "restricted",
             "restrictive"
           ],
-          "distinction": "restricted 说某人或某物已经受限；restrictive 说规则或条件会限制别人。"
+          "distinction": "restricted 说某人或某物已经受限；restrictive 说规则或条件会限制别人。 搭配对照：restricted access；restrictive rules。"
         }
       ]
     },
@@ -3064,7 +3079,7 @@
             "extreme",
             "extremity"
           ],
-          "distinction": "extreme 作名词可指两端中的极端立场；extremity 常指身体末端、最远端或极端困境，具体搭配不同。"
+          "distinction": "extreme 作名词可指两端中的极端立场；extremity 常指身体末端、最远端或极端困境，具体搭配不同。 搭配对照：go to extremes；the extremities of the body。"
         }
       ]
     },
@@ -3194,17 +3209,10 @@
         {
           "forms": [
             "permissible",
-            "permissive"
-          ],
-          "distinction": "permissible 表规则允许某事；permissive 形容人或制度允许很多事、管得宽松。"
-        },
-        {
-          "forms": [
-            "permissible",
             "permitted",
             "permissive"
           ],
-          "distinction": "permissible 强调合乎规则，permitted 强调已获许可，permissive 描述规定或态度宽松。"
+          "distinction": "permissible 强调合乎规则，permitted 强调已获许可，permissive 描述规定或态度宽松。 搭配对照：permissible under the rules；permitted activities；a permissive society。"
         }
       ]
     },
@@ -3244,7 +3252,7 @@
             "existence",
             "nonexistence"
           ],
-          "distinction": "existence 指某物确实存在或存在的状态；nonexistence 指其不存在，不能把后者理解为暂时没有看到。"
+          "distinction": "existence 指某物确实存在或存在的状态；nonexistence 指其不存在，不能把后者理解为暂时没有看到。 搭配对照：the existence of life；proof of nonexistence。"
         }
       ]
     },
@@ -3285,7 +3293,10 @@
         }
       ],
       "otherMeaningsStatus": "present",
-      "family": [],
+      "family": [
+        "vanishing adj. 日渐消失的",
+        "vanishingly adv. 极其（常用 vanishingly small）"
+      ],
       "wordFamilyRoot": "vanish"
     },
     "20": {
@@ -3330,7 +3341,7 @@
             "excavation",
             "excavator"
           ],
-          "distinction": "excavation 是挖掘工作或挖出的坑；excavator 是进行挖掘的人或机器。"
+          "distinction": "excavation 是挖掘工作或挖出的坑；excavator 是进行挖掘的人或机器。 搭配对照：an archaeological excavation；a mechanical excavator。"
         }
       ]
     },
@@ -3770,7 +3781,7 @@
             "frontier",
             "frontiersman"
           ],
-          "distinction": "frontier 是已定居地区边缘的边疆地带；frontiersman 是历史上在这种边地生活或开拓的男性。"
+          "distinction": "frontier 是已定居地区边缘的边疆地带；frontiersman 是历史上在这种边地生活或开拓的男性。 搭配对照：the western frontier；an American frontiersman。"
         }
       ]
     },
@@ -3841,7 +3852,7 @@
             "settlement",
             "settler"
           ],
-          "distinction": "settlement 是定居形成的地方，如 a frontier settlement；settler 是迁去并在当地建立生活的人。"
+          "distinction": "settlement 是定居形成的地方，如 a frontier settlement；settler 是迁去并在当地建立生活的人。 搭配对照：a frontier settlement; a legal settlement；early settlers。"
         }
       ]
     },
@@ -4076,6 +4087,12 @@
           "sourceLabel": "Oxford Learner’s Dictionaries · saying",
           "sourceUrl": "https://www.oxfordlearnersdictionaries.com/definition/english/practice_1"
         }
+      ],
+      "wordFamilyRoot": "practice",
+      "family": [
+        "practise v. 练习；从事（英式动词拼写）",
+        "practised / practiced adj. 熟练的；老练的",
+        "practitioner n. 从业者"
       ]
     },
     "27": {
@@ -4290,7 +4307,7 @@
             "isolated",
             "isolating"
           ],
-          "distinction": "isolated 描述已经孤立的状态；isolating 描述使人感到孤立的环境或经历。"
+          "distinction": "isolated 描述已经孤立的状态；isolating 描述使人感到孤立的环境或经历。 搭配对照：an isolated community；an isolating experience。"
         }
       ]
     },
@@ -4373,7 +4390,7 @@
             "criminal",
             "criminality"
           ],
-          "distinction": "crime 指违法行为或犯罪活动；criminal 作名词指犯罪者；criminality 指犯罪性或某地犯罪行为的总体程度。"
+          "distinction": "crime 指违法行为或犯罪活动；criminal 作名词指犯罪者；criminality 指犯罪性或某地犯罪行为的总体程度。 搭配对照：commit a crime；a convicted criminal；levels of criminality。"
         }
       ]
     },
@@ -4412,7 +4429,7 @@
             "dweller",
             "dwelling"
           ],
-          "distinction": "dweller 是住在某处的人，如 city dweller；dwelling 是供人居住的房屋或住所。"
+          "distinction": "dweller 是住在某处的人，如 city dweller；dwelling 是供人居住的房屋或住所。 搭配对照：a city dweller；a private dwelling。"
         }
       ]
     },
@@ -4483,7 +4500,7 @@
             "suffocating",
             "suffocated"
           ],
-          "distinction": "suffocating 描述让人透不过气的事物或处境，suffocated 描述人受到压迫或窒息时的状态。"
+          "distinction": "suffocating 描述让人透不过气的事物或处境，suffocated 描述人受到压迫或窒息时的状态。 搭配对照：suffocating heat；feel suffocated by expectations。"
         }
       ]
     },
@@ -4892,7 +4909,7 @@
             "compromising",
             "uncompromising"
           ],
-          "distinction": "compromising 作形容词时常指照片或资料可能损害声誉。uncompromising 形容立场强硬。compromising on privacy 中的 compromising 是动词形式，表示在隐私上让步。"
+          "distinction": "compromising 作形容词时常指照片或资料可能损害声誉。uncompromising 形容立场强硬。compromising on privacy 中的 compromising 是动词形式，表示在隐私上让步。 搭配对照：a compromising photograph；an uncompromising stance。"
         }
       ]
     },
@@ -5047,7 +5064,7 @@
             "meter",
             "metering"
           ],
-          "distinction": "meter 是记录水电等用量的仪表；metering 是用仪表计量的过程，如 smart metering。"
+          "distinction": "meter 是记录水电等用量的仪表；metering 是用仪表计量的过程，如 smart metering。 搭配对照：a water meter；smart metering。"
         }
       ]
     },
