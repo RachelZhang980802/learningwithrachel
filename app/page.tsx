@@ -48,7 +48,7 @@ import { h1bVisaArticle } from "./inquire-h1b-visa-article";
 import { railroadWorkersArticle } from "./inquire-railroad-workers-article";
 import { chinaClimateLeaderArticle } from "./inquire-china-climate-article";
 import { ChinaClimateVocabularyArticleBody } from "./ChinaClimateVocabularyNotes";
-import { ArticleSyntaxReading } from "./ArticleSyntaxReading";
+import { ArticleSyntaxReading, type ReadingArticleId } from "./ArticleSyntaxReading";
 import { AnalysisReadingWords, AnalysisTitleWords, readingWordHref } from "./ArticleReadingWords";
 import { H1BVisaArticleBody } from "./H1BVisaArticleBody";
 import { malaysiaHistoryTranscript, singaporeExpulsionTranscript, singaporeHistoryTranscript } from "./inquire-urban-history-transcripts";
@@ -428,6 +428,29 @@ function LearningSectionPage({
   );
 }
 
+function trailWand(event: React.PointerEvent<HTMLElement>) {
+  if (event.pointerType !== "mouse" || event.buttons ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const page = event.currentTarget;
+  if (event.timeStamp - Number(page.dataset.lastSpark ?? 0) < 36) return;
+  page.dataset.lastSpark = String(event.timeStamp);
+
+  const spark = document.createElement("i");
+  spark.className = "wand-spark";
+  spark.setAttribute("aria-hidden", "true");
+  const size = 1 + Math.random() * 2;
+  Object.assign(spark.style, {
+    left: event.clientX + "px", top: event.clientY + "px",
+    width: size + "px", height: size + "px",
+  });
+  page.appendChild(spark);
+  spark.animate([
+    { opacity: 0.85, transform: "translate(-50%, -50%)" },
+    { opacity: 0, transform: `translate(${Math.random() * 10 - 5}px, 10px) scale(.2)` },
+  ], { duration: 380, easing: "ease-out", fill: "forwards" });
+  window.setTimeout(() => spark.remove(), 400);
+}
+
 export default function Home() {
   const writingEntry = useContext(WritingEntry);
   const [active, setActive] = useState(4);
@@ -572,7 +595,7 @@ export default function Home() {
   }
 
   if (view === "reading") {
-    return <ReadingPage article={articles[active]} index={active} showMuckRakeIntro={firstIntroOpen} onOpenMuckRakeIntro={() => setFirstIntroOpen(true)} onDismissMuckRakeIntro={() => setFirstIntroOpen(false)} onBack={() => navigate("library")} onPrevious={active > 0 ? () => changeReadingArticle(active - 1) : undefined} onNext={active < articles.length - 1 ? () => changeReadingArticle(active + 1) : undefined} />;
+    return <ReadingPage key={articles[active].number} article={articles[active]} index={active} showMuckRakeIntro={firstIntroOpen} onOpenMuckRakeIntro={() => setFirstIntroOpen(true)} onDismissMuckRakeIntro={() => setFirstIntroOpen(false)} onBack={() => navigate("library")} onPrevious={active > 0 ? () => changeReadingArticle(active - 1) : undefined} onNext={active < articles.length - 1 ? () => changeReadingArticle(active + 1) : undefined} />;
   }
 
   if (view === "guide") {
@@ -588,7 +611,7 @@ export default function Home() {
   const current = articles[active];
 
   return (
-    <main className="library-page library-art">
+    <main className="library-page library-art" onPointerMove={trailWand}>
       <Header view={view} onNavigate={navigate} onHome={() => openSection("home")} />
       <div className="lily-stage">
         <h1 id="library-title">Read <span>between the lines</span></h1>
@@ -1562,8 +1585,15 @@ function SimplePage({ view, onNavigate, onHome }: { view: Exclude<View, "library
 }
 
 function ReadingPage({ article, index, showMuckRakeIntro, onOpenMuckRakeIntro, onDismissMuckRakeIntro, onBack, onPrevious, onNext }: { article: Article; index: number; showMuckRakeIntro: boolean; onOpenMuckRakeIntro: () => void; onDismissMuckRakeIntro: () => void; onBack: () => void; onPrevious?: () => void; onNext?: () => void }) {
-  const [panel, setPanel] = useState<"education" | "syntax" | "irony" | "why" | null>(null);
-  const [syntaxLevel, setSyntaxLevel] = useState(1);
+  const [markedSentences, setMarkedSentences] = useState(() => new Set<number>());
+  function toggleSentence(id: number) {
+    setMarkedSentences(previous => {
+      const next = new Set(previous);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  }
   const [notesOpen, setNotesOpen] = useState(false);
   const [analysisMode, setAnalysisMode] = useState(false);
   const [quizOpen, setQuizOpen] = useState(false);
@@ -1578,6 +1608,15 @@ function ReadingPage({ article, index, showMuckRakeIntro, onOpenMuckRakeIntro, o
       const url = new URL(window.location.href);
       const hash = url.hash.slice(1);
       if (hash.startsWith("text-word-")) readingWordJump.current = hash;
+      const panel = url.searchParams.get("panel");
+      if (url.searchParams.get("article") === article.number &&
+          (panel === "author" || panel === "analysis" || panel === "quizzes")) {
+        setAuthorProfileOpen(panel === "author" && hasAuthorProfile(article.number));
+        setAnalysisMode(panel === "analysis");
+        setQuizOpen(panel === "quizzes");
+        url.searchParams.delete("panel");
+        window.history.replaceState(window.history.state, "", url);
+      }
       const row = url.searchParams.get("word");
       if (row && !hash && url.searchParams.get("article") === article.number && !url.searchParams.has("panel")) {
         const target = courseVocabulary(article.number).find(entry => String(entry.sourceRow) === row);
@@ -1628,22 +1667,66 @@ function ReadingPage({ article, index, showMuckRakeIntro, onOpenMuckRakeIntro, o
     setNotesOpen(false);
     window.requestAnimationFrame(() => document.querySelector<HTMLButtonElement>(".reading-nav-mindmap")?.focus({ preventScroll: true }));
   };
-  const navigation = (active: "text" | "analysis" | "quizzes") => <nav className="reading-nav" aria-label="Article navigation">
-    <button onClick={onBack}>← Library</button>
-    <a className={`reading-nav-tab${active === "text" ? " is-active" : ""}`} href="#text" aria-current={active === "text" ? "location" : undefined} onClick={() => { setAnalysisMode(false); setQuizOpen(false); setNotesOpen(false); setVocabularyTarget(undefined); }}>Text</a>
-    <button className={`reading-nav-tab${active === "analysis" ? " is-active" : ""}`} onClick={() => { if (!analysisMode) setVocabularyTarget(undefined); setQuizOpen(false); setAnalysisMode(true); setNotesOpen(false); }}>Analysis</button>
-    <button className={`reading-nav-tab${active === "quizzes" ? " is-active" : ""}`} onClick={() => { setAnalysisMode(false); setQuizOpen(true); setNotesOpen(false); }}>Quizzes</button>
-    <button className="reading-nav-tab reading-nav-mindmap" onClick={showMindmap}>Mindmap</button>
-    <span className="reading-nav-count">{article.number} / 10</span>
-    {onPrevious && <button className="reading-nav-previous" onClick={() => { setVocabularyTarget(undefined); onPrevious(); }} aria-label="Previous article">← Previous</button>}
-    {onNext && <button onClick={() => { setVocabularyTarget(undefined); onNext(); }} aria-label="Next article">Next →</button>}
-  </nav>;
+  type ReadingTab = "text" | "analysis" | "quizzes" | "mindmap";
+  const selectTab = (tab: ReadingTab) => {
+    if (tab === "mindmap") {
+      if (!notesOpen) showMindmap();
+      return;
+    }
+    if (notesOpen) {
+      const url = new URL(window.location.href);
+      url.searchParams.delete("panel");
+      const state = { ...window.history.state };
+      delete state.readingMindmap;
+      window.history.replaceState(state, "", url);
+      setNotesOpen(false);
+    }
+    if (!analysisMode || tab !== "analysis") setVocabularyTarget(undefined);
+    setAnalysisMode(tab === "analysis");
+    setQuizOpen(tab === "quizzes");
+    window.scrollTo(0, 0);
+  };
+  const textMenu = useRef<HTMLDivElement>(null);
+  const navigation = (active: ReadingTab) => (
+    <nav className="petal-nav" data-panel={active} aria-label="Article navigation">
+      <a className="petal-brand" href="/"><img src="/home/gallery/cat.webp" alt="" />NegentropyLearning</a>
+      <div>
+        <button onClick={onBack}>Library</button>
+        <button type="button" popoverTarget="text-menu" aria-current={active === "text" ? "page" : undefined}
+          onClick={event => {
+            const rect = event.currentTarget.getBoundingClientRect();
+            const menu = textMenu.current;
+            if (!menu) return;
+            menu.style.setProperty("--menu-top", rect.bottom + 18 + "px");
+            menu.style.setProperty("--menu-x", rect.left + rect.width / 2 + "px");
+          }}>Text</button>
+        <button aria-current={active === "analysis" ? "page" : undefined} onClick={() => selectTab("analysis")}>Analysis</button>
+        <button aria-current={active === "quizzes" ? "page" : undefined} onClick={() => selectTab("quizzes")}>Quizzes</button>
+        <button className="reading-nav-mindmap" aria-current={active === "mindmap" ? "page" : undefined} onClick={() => selectTab("mindmap")}>Mindmap</button>
+      </div>
+      <div id="text-menu" ref={textMenu} popover="auto" role="group" aria-label="Article texts">
+        {articles.map(item => <a key={item.number} href={`/?open=reading&article=${item.number}#text`}
+          aria-current={item.number === article.number ? "page" : undefined}
+          onClick={event => {
+            if (item.number !== article.number || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            textMenu.current?.hidePopover();
+            selectTab("text");
+          }}>
+          <span>{item.number}</span>{item.title}
+        </a>)}
+      </div>
+    </nav>
+  );
   if (clozeOpen && index <= 9) {
     const onClozeBack = () => { setClozeOpen(false); window.requestAnimationFrame(() => window.scrollTo(0, clozeReturnScroll.current)); };
     return index === 0 ? <ArticleOneCloze onBack={onClozeBack} /> : <ArticleClozeExercise key={article.number} articleId={article.number} onBack={onClozeBack} />;
   }
   if (notesOpen) {
-    return <ArticleMindmap articleId={article.number} title={article.title} onClose={closeMindmap} />;
+    return <div className="petal-panel petal-map">
+      {navigation("mindmap")}
+      <ArticleMindmap articleId={article.number} title={article.title} onClose={closeMindmap} />
+    </div>;
   }
 
   if (analysisMode && index <= 9) {
@@ -1651,10 +1734,15 @@ function ReadingPage({ article, index, showMuckRakeIntro, onOpenMuckRakeIntro, o
   }
 
   if (quizOpen) {
-    if (index === 0) return <ArticleOneQuiz onBack={() => setQuizOpen(false)} articleId={article.number} />;
-    const suppliedQuiz = [...articles02to05QuizData, ...articles06to10QuizData].find((item) => item.articleNumber === article.number);
-    if (suppliedQuiz) return <ArticleOneQuiz key={article.number} onBack={() => setQuizOpen(false)} articleId={article.number} categories={[...suppliedQuiz.categories]} unitLabel={suppliedQuiz.unitLabel} articleTitle={suppliedQuiz.articleTitle} />;
-    return <div className="article-learning-shell">{navigation("quizzes")}<QuizWorkspace article={article} onExit={() => setQuizOpen(false)} /></div>;
+    const suppliedQuiz = [...articles02to05QuizData, ...articles06to10QuizData].find(item => item.articleNumber === article.number);
+    const back = () => selectTab("text");
+    return <div className="petal-panel">
+      {navigation("quizzes")}
+      {index === 0 ? <ArticleOneQuiz articleId={article.number} />
+        : suppliedQuiz ? <ArticleOneQuiz key={article.number} articleId={article.number}
+            categories={[...suppliedQuiz.categories]} unitLabel={suppliedQuiz.unitLabel} articleTitle={suppliedQuiz.articleTitle} />
+        : <QuizWorkspace article={article} onExit={back} />}
+    </div>;
   }
 
   if (index === 0 && showMuckRakeIntro) {
@@ -1665,21 +1753,28 @@ function ReadingPage({ article, index, showMuckRakeIntro, onOpenMuckRakeIntro, o
     return <AuthorProfilePage articleId={article.number} onBackToText={() => { setAuthorProfileOpen(false); window.requestAnimationFrame(() => window.scrollTo(0, 0)); }} />;
   }
 
+  const titleWord = markedSentences.size > 0 && article.number === "08"
+    ? getLesson(article.number)?.vocabulary.find(word => word.titleOnly) : undefined;
+  const titleIndex = titleWord ? article.title.toLowerCase().indexOf(titleWord.word.toLowerCase()) : -1;
+  const sourceLink = (text: string) => <a href={articleSourceLinks[article.number]} target="_blank" rel="noopener noreferrer">{text}</a>;
+  const audio = index === 0 ? "https://assets.negentropylearning.com.cn/media/audio-i-become-a-student.mp3"
+    : index === 1 ? "https://assets.negentropylearning.com.cn/media/audio-should-the-robots-be-taxed.mp3" : suppliedAudio[index];
   return (
-    <main className="reading-page">
+    <main className="petal-reader">
       {navigation("text")}
-      <header className="article-header">
-        <p className="eyebrow">TEXT {article.number} · {article.theme}</p>
-        <h1><a className="article-source-link" href={articleSourceLinks[article.number]} target="_blank" rel="noopener noreferrer" title="Open the original WeChat article">{article.title}</a></h1>
-        {article.number === "08" && getLesson(article.number)?.vocabulary.filter(word => word.titleOnly).map(word => (
-          <button key={word.sourceRow} type="button" className="vocabulary-highlight"
-            aria-label={`查看标题词 ${word.word} 的词汇卡`}
+      <article id="text" key={article.number}>
+        <header><h1>{titleWord && titleIndex >= 0 ? <>
+          {sourceLink(article.title.slice(0, titleIndex))}
+          <button type="button" className="petal-title-word" aria-label={`查看标题词 ${titleWord.word} 的词汇卡`}
             onClick={() => {
-              setVocabularyTarget({ sentence: word.occurrences[0], sourceRow: word.sourceRow });
+              setVocabularyTarget({ sentence: titleWord.occurrences[0], sourceRow: titleWord.sourceRow });
               setAnalysisMode(true);
               window.scrollTo(0, 0);
-            }}>Title word · {word.word}</button>
-        ))}
+            }}>{article.title.slice(titleIndex, titleIndex + titleWord.word.length)}</button>
+          {sourceLink(article.title.slice(titleIndex + titleWord.word.length))}
+        </> : sourceLink(article.title)}</h1>
+          <span>{article.theme}　 /　 {article.number}</span></header>
+        <div className="petal-by">
         {index === 0 ? (
           <button
             type="button"
@@ -1699,45 +1794,14 @@ function ReadingPage({ article, index, showMuckRakeIntro, onOpenMuckRakeIntro, o
             {article.author}
           </button>
         ) : <p>{article.author}</p>}
-      </header>
-
-      {index >= 2 && index <= 9 ? (
-        <article id="text" className="reading-column"><div className="audio-dock"><span>LISTEN TO THE READING</span><audio controls preload="metadata" src={suppliedAudio[index]} /></div><div className="article-cloze-entry"><p className="chapter-label">THE ORIGINAL TEXT · READ FIRST</p><button type="button" className="article-cloze-trigger" aria-label="Open a 20-gap vocabulary exercise for this text" title="20-gap word-family exercise" onClick={() => { clozeReturnScroll.current = window.scrollY; setClozeOpen(true); window.scrollTo(0, 0); }}>☺︎</button></div>{(article.number === "03" || article.number === "04" || article.number === "05" || article.number === "06" || article.number === "07" || article.number === "08" || article.number === "09" || article.number === "10") ? <ArticleSyntaxReading articleId={article.number} paragraphs={fullArticleParagraphs[index]} onSelect={(target) => { setVocabularyTarget(target); setAnalysisMode(true); window.scrollTo(0, 0); }}/> : (<div className="original-text">{fullArticleParagraphs[index].map((paragraph, paragraphIndex) => <p className={`prose${paragraphIndex === 0 && canUseEditorialDropCap(article.number, paragraph) ? " prose-opening" : ""}`} key={paragraphIndex}><span className="paragraph-number">{String(paragraphIndex + 1).padStart(2, "0")}</span><span className="prose-copy">{getLesson(article.number) ? <LessonVocabularyParagraph articleId={article.number} paragraph={paragraphIndex + 1} text={paragraph} onSelect={(target) => { setVocabularyTarget(target); setAnalysisMode(true); window.scrollTo(0, 0); }}/> : paragraph}</span></p>)}</div>)} </article>
-      ) : index > 9 ? (
-        <section className="placeholder-text"><span className="ink-orbit" aria-hidden="true" /><p>The complete text has not yet been supplied.</p><small>This place is held without invented commentary.</small></section>
-      ) : index === 1 ? (
-        <article id="text" className="reading-column">
-          <div className="audio-dock"><span>LISTEN TO THE READING</span><audio controls preload="metadata" src="https://assets.negentropylearning.com.cn/media/audio-should-the-robots-be-taxed.mp3" /></div>
-          <div className="article-cloze-entry"><p className="chapter-label">THE ORIGINAL TEXT · READ FIRST</p><button type="button" className="article-cloze-trigger" aria-label="Open a 20-gap vocabulary exercise for this text" title="20-gap word-family exercise" onClick={() => { clozeReturnScroll.current = window.scrollY; setClozeOpen(true); window.scrollTo(0, 0); }}>☺︎</button></div>
-          <ArticleSyntaxReading articleId="02" paragraphs={robotsParagraphs} onSelect={(target) => { setVocabularyTarget(target); setAnalysisMode(true); window.scrollTo(0, 0); }}/>
-        </article>
-      ) : (
-        <article id="text" className="reading-column">
-          <div className="audio-dock"><span>LISTEN TO THE READING</span><audio controls preload="metadata" src="https://assets.negentropylearning.com.cn/media/audio-i-become-a-student.mp3" /></div>
-          <div className="article-cloze-entry"><p className="chapter-label">THE ORIGINAL TEXT · READ FIRST</p><button type="button" className="article-cloze-trigger" aria-label="Open a 20-gap vocabulary exercise for this text" title="20-gap word-family exercise" onClick={() => { clozeReturnScroll.current = window.scrollY; setClozeOpen(true); window.scrollTo(0, 0); }}>☺︎</button></div>
-          <ArticleSyntaxReading articleId="01" paragraphs={steffensParagraphs} onSelect={(target) => { setVocabularyTarget(target); setAnalysisMode(true); window.scrollTo(0, 0); }}/>
-          {analysisMode && <section className="sentence-atlas" aria-label="Sentence analysis cards">
-            <p className="chapter-label">SENTENCE ATLAS · SELECT A CARD</p>
-            <div className="sentence-grid">
-              {["It is possible to get an education at a university.", "It has been done; not often, but the fact that a proportion, however small, of college students do get a start in interested, methodical study, proves my thesis.", "My method was hit on by accident and some instinct.", "I specialized.", "The historians did not know!", "History was not a science, but a field for research, a field for me.", "I was fascinated.", "There was something for Youth to do."].map((sentence, sentenceIndex) => <div className={`sentence-card ${sentenceIndex === 0 ? "featured" : ""}`} key={sentence}><span className="card-index">SENTENCE {String(sentenceIndex + 1).padStart(2, "0")}</span><p>{sentence}</p><div className="card-actions">{sentenceIndex === 0 ? <><button onClick={() => setPanel(panel === "syntax" ? null : "syntax")}>syntax?</button><button onClick={() => setPanel(panel === "education" ? null : "education")}>word?</button><button onClick={() => setPanel(panel === "irony" ? null : "irony")}>rhetoric?</button></> : <button>open a note ↗</button>}</div></div>)}
-            </div>
-          </section>}
-          {analysisMode && <div className="annotated-sentence">
-            <p>It is possible to get an education at a university.</p>
-            <div className="annotation-triggers" aria-label="Annotations for this sentence">
-              <button aria-expanded={panel === "why"} onClick={() => setPanel(panel === "why" ? null : "why")}>↖ why “it”?</button>
-              <button aria-expanded={panel === "education"} onClick={() => setPanel(panel === "education" ? null : "education")}>education? ↗</button>
-              <button aria-expanded={panel === "syntax"} onClick={() => { setPanel(panel === "syntax" ? null : "syntax"); setSyntaxLevel(1); }}>syntax? ↘</button>
-              <button aria-expanded={panel === "irony"} onClick={() => setPanel(panel === "irony" ? null : "irony")}>irony? ↘</button>
-            </div>
-          </div>}
-
-          {panel && <AnnotationReveal panel={panel} syntaxLevel={syntaxLevel} setSyntaxLevel={setSyntaxLevel} />}
-
-        </article>
-      )}
-
-      {notesOpen && <aside className="notes-panel" aria-label="Revealed notes"><button onClick={() => setNotesOpen(false)} aria-label="Close notes">×</button><p className="eyebrow">YOUR NOTES</p><h2>What you noticed</h2>{panel ? <p><strong>{panel}</strong><br />Sentence 01 · revealed</p> : <p>Nothing revealed yet.<br /><small>Open a marginal note and it will appear here.</small></p>}</aside>}
+          <audio controls preload="metadata" src={process.env.NODE_ENV === "development" ? new URL(audio).pathname : audio} />
+        </div>
+        <ArticleSyntaxReading articleId={article.number as ReadingArticleId}
+          markedSentences={markedSentences} onToggleSentence={toggleSentence}
+          paragraphs={index === 0 ? steffensParagraphs : index === 1 ? robotsParagraphs : fullArticleParagraphs[index]}
+          onExercise={() => { clozeReturnScroll.current = window.scrollY; setClozeOpen(true); window.scrollTo(0, 0); }}
+          onSelect={target => { setVocabularyTarget(target); setAnalysisMode(true); window.scrollTo(0, 0); }} />
+      </article>
     </main>
   );
 }

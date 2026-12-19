@@ -17,6 +17,9 @@
 
   function reflectionCount() {
     const count = activeChapter.parts.flatMap(p => p.sections.flatMap(s => s.questions)).filter(q => checks[`${activeChapter.id}-${q.number}`] === true).length;
+    const progress = document.getElementById('review-progress');
+    progress.max = activeChapter.count;
+    progress.value = count;
     document.getElementById('review-reflection-count').textContent = `${count} / ${activeChapter.count} self-reflections`;
     if (!savingAvailable) {
       const note = document.getElementById('review-save-note');
@@ -66,8 +69,8 @@
       else link.removeAttribute('aria-current');
     });
     partNav.innerHTML = chapter.parts.map((part, index) => `<details ${index === 0 ? 'open' : ''} data-part="${part.id}"><summary>${escape(part.number)} · ${escape(part.title)}</summary><ul><li><a href="#chapter-${chapter.id}/${part.id}">View this part</a></li>${part.sections.map(s => `<li><a href="#chapter-${chapter.id}/${s.id}">${escape(s.code)} ${escape(s.title)}</a></li>`).join('')}</ul></details>`).join('');
-    jump.innerHTML = '<option value="">Choose a section…</option>' + chapter.parts.map(part => `<optgroup label="${escape(part.number + ' · ' + part.title)}"><option value="${part.id}">View this part</option>${part.sections.map(s => `<option value="${s.id}">${escape(s.code + ' ' + s.title)}</option>`).join('')}</optgroup>`).join('') + (chapter.id === 'one' ? '<option value="appendix">Greek &amp; Roman mythology · Reference table</option>' : '');
-    root.innerHTML = chapter.parts.map(part => `<section class="review-part" id="${part.id}" aria-labelledby="${part.id}-heading"><header class="review-part-heading"><span class="review-part-number">${escape(part.number)}</span><h3 id="${part.id}-heading">${escape(part.title)}</h3></header>${part.sections.map((s, index) => sectionHtml(s, chapter, index)).join('')}</section>`).join('');
+    jump.innerHTML = '<option value="">Parts &amp; sections</option>' + chapter.parts.map(part => `<optgroup label="${escape(part.number + ' · ' + part.title)}"><option value="${part.id}">View this part</option>${part.sections.map(s => `<option value="${s.id}">${escape(s.code + ' ' + s.title)}</option>`).join('')}</optgroup>`).join('') + (chapter.id === 'one' ? '<option value="appendix">Greek &amp; Roman mythology · Reference table</option>' : '');
+    root.innerHTML = chapter.parts.map(part => `<section class="review-part" id="${part.id}" aria-labelledby="${part.id}-heading"><header class="review-part-heading"><span class="review-part-number">Part ${pad(part.number)}</span><h3 id="${part.id}-heading">${escape(part.title)}</h3></header>${part.sections.map((s, index) => sectionHtml(s, chapter, index)).join('')}</section>`).join('');
     if (chapter.id === 'one') {
       root.insertAdjacentHTML('beforeend', `<section class="review-appendix" id="appendix" aria-labelledby="appendix-title"><h3 id="appendix-title">${escape(data.appendix.title)}</h3><p>Gods, heroes and other mythological figures · Adapted from the original PDF, pp. 17–18. Names and wording have been standardized in English. Relationships vary across ancient accounts; blank cells indicate information not listed in this table.</p><div class="review-table-wrap" tabindex="0" role="region" aria-label="Greek and Roman mythology reference table"><table><thead><tr>${data.appendix.headers.map(h => `<th scope="col">${escape(h)}</th>`).join('')}</tr></thead><tbody>${appendixRows(data.appendix.rows)}</tbody></table></div></section>`);
     }
@@ -104,6 +107,27 @@
     try { localStorage.setItem(storageKey, JSON.stringify(checks)); }
     catch { savingAvailable = false; }
     reflectionCount();
+  });
+  const trigger = document.getElementById('chapter-trigger');
+  const menu = document.getElementById('chapter-menu');
+  window.addEventListener('load', () => {
+    const bar = trigger.closest('nav');
+    bar.scrollLeft += Math.max(0, trigger.getBoundingClientRect().right - bar.getBoundingClientRect().right + 4);
+  });
+  function placeMenu() {
+    const rect = trigger.getBoundingClientRect();
+    menu.style.top = (rect.bottom + 12) + 'px';
+    menu.style.left = Math.max(10, Math.min(rect.left + rect.width / 2 - menu.offsetWidth / 2, innerWidth - menu.offsetWidth - 10)) + 'px';
+  }
+  menu.addEventListener('toggle', () => {
+    const open = menu.matches(':popover-open');
+    trigger.setAttribute('aria-expanded', String(open));
+    if (open) placeMenu();
+  });
+  window.addEventListener('resize', placeMenu);
+  trigger.closest('nav').addEventListener('scroll', placeMenu);
+  menu.addEventListener('click', event => {
+    if (event.target.closest('[data-chapter]')) menu.hidePopover();
   });
   jump.addEventListener('change', () => { if (jump.value) location.hash = `chapter-${activeChapter.id}/${jump.value}`; });
   document.querySelectorAll('[data-chapter]').forEach(link => link.addEventListener('click', () => {

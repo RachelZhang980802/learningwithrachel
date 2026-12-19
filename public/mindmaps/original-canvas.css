@@ -24,15 +24,6 @@ button { color: inherit; font: inherit; cursor: pointer; }
 .gap[aria-pressed="true"]:hover, .gap[aria-pressed="true"]:focus-visible { outline: .08em dashed #97661d; }
 .floating { position: absolute; z-index: 2; background: #fffffff5; border: 1px solid #26353030;
   box-shadow: 0 2px 10px #18241e12; border-radius: 9px; }
-.map-footer-link {
-  top: calc(max(10px, env(safe-area-inset-top)) + 48px);
-  right: max(10px, env(safe-area-inset-right));
-  padding: 6px 9px;
-  color: inherit;
-  text-decoration: none;
-  font-size: 12px;
-}
-.map-footer-link:hover { text-decoration: underline; }
 #close { top: max(10px,env(safe-area-inset-top)); right: max(10px,env(safe-area-inset-right));
   width: 38px; height: 38px; padding: 0; font-size: 26px; line-height: 1; }
 .map-tools { right: max(10px,env(safe-area-inset-right)); bottom: max(10px,env(safe-area-inset-bottom));

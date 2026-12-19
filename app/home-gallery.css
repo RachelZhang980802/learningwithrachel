@@ -97,25 +97,6 @@
 .course-gallery[data-searching="true"] .gallery-stage {
   opacity: 0.56;
 }
-.gallery-lettering h1 a:after {
-  content: "↗";
-  position: absolute;
-  left: 100%;
-  top: 9%;
-  font:
-    400 0.34em Georgia,
-    serif;
-  color: var(--gold);
-  opacity: 0;
-  transform: translate(-6px, 6px);
-  transition:
-    transform 0.3s,
-    opacity 0.3s;
-}
-.gallery-lettering h1 a:is(:hover, :focus-visible):after {
-  opacity: 1;
-  transform: translate(0, 0);
-}
 .gallery-header {
   position: relative;
   z-index: 5;

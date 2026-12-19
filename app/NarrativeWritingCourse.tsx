@@ -1,5 +1,6 @@
 "use client";
 
+import { setupWritingCover } from "./writingCover";
 import { memo, useCallback, useEffect, useRef, useState } from "react";
 import { extendedLessons } from "./extendedLessons";
 import { CopReading, AutumnReading } from "./CopReading";
@@ -86,27 +87,7 @@ const viewHashes: Partial<Record<NarrativeView, string>> = {
   sample: "#sample",
 };
 
-const flowerStickerFiles = [
-  "01-W.webp",
-  "02-r.webp",
-  "03-i.webp",
-  "04-t.webp",
-  "05-e.webp",
-  "06-W.webp",
-  "07-h.webp",
-  "08-a.webp",
-  "09-t.webp",
-  "10-M.webp",
-  "11-a.webp",
-  "12-t.webp",
-  "13-t.webp",
-  "14-e.webp",
-  "15-r.webp",
-  "16-s.webp",
-] as const;
 
-const flowerAngles = [-8, 6, -4, 9, -6, 5, -7, 4, -5, 8, -3, 6, -8, 5, -4, 7] as const;
-const tallLowercase = new Set(["h", "i", "t"]);
 
 const NarrativeMarkup = memo(function NarrativeMarkup() {
   return <div className="narrative-legacy" dangerouslySetInnerHTML={{ __html: narrativeWritingMarkup }} />;
@@ -250,12 +231,6 @@ export function NarrativeWritingCourse({ onHome }: { onHome: () => void }) {
       timers.add(timer);
       return timer;
     };
-    const clearLater = (timer: number | undefined) => {
-      if (timer === undefined) return;
-      window.clearTimeout(timer);
-      timers.delete(timer);
-    };
-
     const showView = (
       key: NarrativeView,
       { historyMode = "push", focusId = null }: { historyMode?: "push" | "none"; focusId?: string | null } = {},
@@ -684,174 +659,11 @@ export function NarrativeWritingCourse({ onHome }: { onHome: () => void }) {
       focusId: initialView === "reading" && initialHash.toLowerCase().startsWith("#reading-") ? initialHash.slice(1) : null,
     });
 
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const bookImages = Array.from(root.querySelectorAll<HTMLImageElement>(".cover-book img"));
-
-    root.querySelectorAll<HTMLElement>(".cover-book").forEach((book) => {
-      const image = book.querySelector<HTMLImageElement>("img");
-      if (!image) return;
-      let lastPluck = -Infinity;
-      let lastX = 0;
-      let lastY = 0;
-
-      const pluck = (event: PointerEvent, entering = false) => {
-        if (event.pointerType === "touch" || reducedMotion.matches || typeof image.animate !== "function") return;
-        const now = performance.now();
-        const distance = Math.hypot(event.clientX - lastX, event.clientY - lastY);
-        if (now - lastPluck < 420 || (!entering && distance < 12)) return;
-        lastPluck = now;
-        lastX = event.clientX;
-        lastY = event.clientY;
-        image.getAnimations().forEach((animation) => animation.cancel());
-        image.animate(
-          [
-            { transform: "translateY(0)", offset: 0 },
-            { transform: "translateY(calc(-1 * var(--book-lift)))", offset: 0.22 },
-            { transform: "translateY(calc(-0.12 * var(--book-lift)))", offset: 0.55 },
-            { transform: "translateY(calc(-0.3 * var(--book-lift)))", offset: 0.73 },
-            { transform: "translateY(0)", offset: 1 },
-          ],
-          { duration: 540, easing: "cubic-bezier(.22,.61,.36,1)" },
-        );
-      };
-      const handlePointerEnter = (event: PointerEvent) => pluck(event, true);
-      const handlePointerMove = (event: PointerEvent) => pluck(event);
-      book.addEventListener("pointerenter", handlePointerEnter);
-      book.addEventListener("pointermove", handlePointerMove);
-      cleanup.push(() => {
-        book.removeEventListener("pointerenter", handlePointerEnter);
-        book.removeEventListener("pointermove", handlePointerMove);
-      });
-    });
-
-    const stopBookAnimations = () => {
-      if (reducedMotion.matches) {
-        bookImages.forEach((image) => image.getAnimations().forEach((animation) => animation.cancel()));
-      }
-    };
-    reducedMotion.addEventListener("change", stopBookAnimations);
-    cleanup.push(() => reducedMotion.removeEventListener("change", stopBookAnimations));
-
-    const interactiveCoverTitle = root.querySelector<HTMLElement>("[data-interactive-title]");
-    if (interactiveCoverTitle) {
-      const titleText = interactiveCoverTitle.dataset.interactiveTitle?.trim() || interactiveCoverTitle.textContent?.trim() || "";
-      const titleFragment = document.createDocumentFragment();
-      const titleReturnTimers = new WeakMap<HTMLElement, number>();
-      let flowerIndex = 0;
-      let activeTitleLetter: HTMLElement | null = null;
-
-      interactiveCoverTitle.setAttribute("aria-label", titleText);
-      interactiveCoverTitle.textContent = "";
-
-      for (const character of titleText) {
-        if (/\s/.test(character)) {
-          titleFragment.append(document.createTextNode(character));
-          continue;
-        }
-
-        const letter = document.createElement("span");
-        const glyph = document.createElement("span");
-        const sticker = document.createElement("img");
-        const imageFile = flowerStickerFiles[flowerIndex];
-        const isUppercase = character === character.toUpperCase() && character !== character.toLowerCase();
-        const stickerHeight = isUppercase ? "1.04em" : tallLowercase.has(character) ? "0.98em" : "0.76em";
-        const stickerBottom = isUppercase || tallLowercase.has(character) ? "-0.02em" : "0.045em";
-
-        letter.className = "cover-letter";
-        letter.dataset.titleIndex = String(flowerIndex);
-        letter.style.setProperty("--flower-angle", `${flowerAngles[flowerIndex] || 0}deg`);
-        letter.style.setProperty("--sticker-height", stickerHeight);
-        letter.style.setProperty("--sticker-bottom", stickerBottom);
-        glyph.className = "cover-letter-glyph";
-        glyph.textContent = character;
-        sticker.className = "cover-letter-sticker";
-        sticker.src = toMediaUrl(`/narrative-writing/assets/flower-letter-stickers/${imageFile}`);
-        sticker.alt = "";
-        sticker.setAttribute("aria-hidden", "true");
-        sticker.decoding = "async";
-        sticker.draggable = false;
-        letter.append(glyph, sticker);
-        titleFragment.append(letter);
-        flowerIndex += 1;
-      }
-
-      interactiveCoverTitle.append(titleFragment);
-
-      const clearTitleReturn = (letter: HTMLElement) => clearLater(titleReturnTimers.get(letter));
-      const bloomTitleLetter = (letter: HTMLElement | null) => {
-        if (reducedMotion.matches || !letter) return;
-        clearTitleReturn(letter);
-        letter.classList.remove("is-returning", "is-blooming");
-        void letter.offsetWidth;
-        letter.classList.add("is-blooming");
-      };
-      const returnTitleLetter = (letter: HTMLElement | null, delay = 0) => {
-        if (!letter) return;
-        clearTitleReturn(letter);
-        const timer = later(() => {
-          letter.classList.remove("is-blooming");
-          void letter.offsetWidth;
-          letter.classList.add("is-returning");
-          later(() => letter.classList.remove("is-returning"), 390);
-        }, delay);
-        titleReturnTimers.set(letter, timer);
-      };
-      const selectTitleLetter = (letter: HTMLElement | null) => {
-        if (reducedMotion.matches || !letter || letter === activeTitleLetter) return;
-        const previousLetter = activeTitleLetter;
-        activeTitleLetter = letter;
-        if (previousLetter) returnTitleLetter(previousLetter, 130);
-        bloomTitleLetter(letter);
-      };
-
-      const handleTitlePointerMove = (event: PointerEvent) => {
-        if (event.pointerType === "touch") return;
-        const target = event.target instanceof Element ? event.target.closest<HTMLElement>(".cover-letter") : null;
-        if (!target || !interactiveCoverTitle.contains(target)) {
-          const previousLetter = activeTitleLetter;
-          activeTitleLetter = null;
-          returnTitleLetter(previousLetter, 120);
-          return;
-        }
-        selectTitleLetter(target);
-      };
-      const handleTitlePointerLeave = () => {
-        const previousLetter = activeTitleLetter;
-        activeTitleLetter = null;
-        returnTitleLetter(previousLetter, 150);
-      };
-      const handleTitlePointerDown = (event: PointerEvent) => {
-        if (event.pointerType === "mouse") return;
-        const target = event.target instanceof Element ? event.target.closest<HTMLElement>(".cover-letter") : null;
-        if (!target || !interactiveCoverTitle.contains(target)) return;
-        event.preventDefault();
-        selectTitleLetter(target);
-      };
-      const handleReducedMotionChange = () => {
-        if (!reducedMotion.matches) return;
-        activeTitleLetter = null;
-        interactiveCoverTitle.querySelectorAll<HTMLElement>(".cover-letter").forEach((letter) => {
-          clearTitleReturn(letter);
-          letter.classList.remove("is-blooming", "is-returning");
-        });
-      };
-
-      interactiveCoverTitle.addEventListener("pointermove", handleTitlePointerMove);
-      interactiveCoverTitle.addEventListener("pointerleave", handleTitlePointerLeave);
-      interactiveCoverTitle.addEventListener("pointerdown", handleTitlePointerDown);
-      reducedMotion.addEventListener("change", handleReducedMotionChange);
-      cleanup.push(() => {
-        interactiveCoverTitle.removeEventListener("pointermove", handleTitlePointerMove);
-        interactiveCoverTitle.removeEventListener("pointerleave", handleTitlePointerLeave);
-        interactiveCoverTitle.removeEventListener("pointerdown", handleTitlePointerDown);
-        reducedMotion.removeEventListener("change", handleReducedMotionChange);
-      });
-    }
+    cleanup.push(setupWritingCover(root, later));
 
     return () => {
       cleanup.forEach((dispose) => dispose());
       timers.forEach((timer) => window.clearTimeout(timer));
-      bookImages.forEach((image) => image.getAnimations().forEach((animation) => animation.cancel()));
     };
   }, []);
 

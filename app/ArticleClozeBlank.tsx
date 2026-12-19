@@ -1,9 +1,7 @@
 "use client";
 
-import { useState } from "react";
-
-export function ArticleClozeBlank({ index, answer, noteId }: { index: number; answer: string; noteId?: string }) {
-  const [revealed, setRevealed] = useState(false);
+export function ArticleClozeBlank({ index, answer, revealed, onReveal }: { index: number; answer: string; revealed: boolean; onReveal: () => void }) {
+  const noteId = `cloze-note-${index}`;
   const number = String(index + 1).padStart(2, "0");
 
   return <span className="article-cloze-blank">
@@ -15,7 +13,7 @@ export function ArticleClozeBlank({ index, answer, noteId }: { index: number; an
       aria-pressed={revealed}
       aria-controls={noteId}
       aria-describedby={revealed ? noteId : undefined}
-      onClick={() => setRevealed(value => !value)}
+      onClick={onReveal}
     >{revealed ? answer : "\u00a0"}</button>
   </span>;
 }

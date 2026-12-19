@@ -120,3 +120,16 @@
     line-height: 1.15;
   }
 }
+
+.review-site-header.shared-review-header .glass-nav.shared-glass-nav {
+  justify-content: safe flex-end;
+  box-sizing: border-box;
+}
+.review-site-header.shared-review-header,
+.review-site-header.shared-review-header .nav-item { box-sizing:border-box; text-decoration:none; }
+@media(max-width:850px){
+  .review-site-header.shared-review-header .glass-nav.shared-glass-nav { justify-content:flex-start; }
+}
+@media(max-width:600px){
+  .review-site-header.shared-review-header .review-brand div { display:none; }
+}

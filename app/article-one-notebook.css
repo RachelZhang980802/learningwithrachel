@@ -1,12 +1,12 @@
 @font-face{font-family:"Notebook Typewriter";src:url("/fonts/special-elite/SpecialElite-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
 
-/* Deliberately scoped to the first article's sentence lesson. */
+.article-learning-shell:has(> .article-one-notebook){background:#e7d8ba}
 .article-one-notebook{--notebook-ink:#3b3024;--notebook-rust:#99482f;--notebook-line:#c8b99c;--notebook-type:"Notebook Typewriter","Special Elite","Courier New",monospace;min-height:100vh;background:#e7d8ba;color:var(--notebook-ink);padding:24px 28px 38px;font:16px/1.6 Georgia,"Songti SC",serif}
 .article-one-notebook button{cursor:pointer;touch-action:manipulation}
 .article-one-notebook button:disabled{cursor:default;opacity:.4}
 .article-one-notebook :is(button,a,input,summary):focus-visible{outline:2px solid var(--notebook-rust);outline-offset:5px}
 .article-one-notebook .notebook-icon{display:inline-block;width:24px;height:24px;flex-shrink:0;vertical-align:middle;filter:sepia(.6)}
-.article-one-notebook .notebook-top{max-width:1370px;margin:0 auto 28px;padding:0 0 16px;display:flex;align-items:center;gap:24px;border-bottom:1px solid #b39a75}
+.article-one-notebook .notebook-top{max-width:1370px;margin:0 auto 28px;padding:0 0 16px;display:flex;align-items:center;gap:24px}
 .article-one-notebook .notebook-top>span{font-size:21px;flex:1}
 .article-one-notebook .notebook-exit{display:flex;gap:8px;align-items:center;border:0;background:none;font-size:14px}
 .article-one-notebook .notebook-jump{position:relative;color:var(--notebook-rust);font:16px/1.4 var(--notebook-type);z-index:20}
@@ -42,8 +42,7 @@
 .article-one-notebook .notebook-player p{width:100%;margin:0;font-size:14px}
 .article-one-notebook .notebook-draw-row{display:flex;justify-content:flex-end;margin:92px -26px 22px 0}
 .article-one-notebook .notebook-draw{width:300px;position:relative;background:#f6ecd8;border:1px solid #d7c8aa;border-radius:3px;box-shadow:0 3px 6px #684d2920;padding:12px 15px 8px}
-.article-one-notebook .notebook-draw-cat{position:absolute;top:-64px;left:50%;right:auto;width:84px;height:84px;z-index:2;padding:0;border:0;background:none;mix-blend-mode:multiply;transform:translate(calc(-50% + var(--cat-offset-x, 0px)),var(--cat-offset-y, 0px));cursor:grab;touch-action:none;user-select:none}
-.article-one-notebook .notebook-draw-cat.is-cat-dragging{cursor:grabbing}
+.article-one-notebook .notebook-draw-cat{position:absolute;top:-1px;left:50%;right:auto;width:84px;height:84px;z-index:2;padding:0;border:0;background:none;mix-blend-mode:multiply;transform:translate(-50%,-90%);cursor:pointer;user-select:none}
 .article-one-notebook .notebook-draw-cat img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none;-webkit-user-drag:none}
 .article-one-notebook .notebook-draw-cat:disabled{opacity:1}
 .article-one-notebook .notebook-draw-main{display:flex;align-items:center;justify-content:space-between;gap:16px}
@@ -53,13 +52,6 @@
 .article-one-notebook .notebook-draw-main>button img{width:18px;height:18px}
 .article-one-notebook .notebook-draw-bottom{display:flex;justify-content:space-between;gap:8px;border-top:1px dashed #bba98b;padding-top:7px;margin-top:5px}
 .article-one-notebook .notebook-draw-bottom small{font-size:12px;white-space:nowrap}
-.article-one-notebook .notebook-cat-reset{margin-left:auto;padding:0;border:0;border-bottom:1px solid #bba98b;background:none;color:#8f634b;font:11px/1.4 Georgia,"Songti SC",serif;white-space:nowrap}
-.article-one-notebook .notebook-draw-bottom summary{font-size:13px;cursor:pointer;color:var(--notebook-rust);list-style:disclosure-closed}
-.article-one-notebook .notebook-draw-bottom details[open] summary{list-style:disclosure-open}
-.article-one-notebook .notebook-draw-history{position:absolute;top:100%;right:0;width:300px;background:#fff7e7;border:1px solid var(--notebook-line);padding:12px 15px;box-shadow:0 4px 12px #60452622;font-size:14px;z-index:8}
-.article-one-notebook .notebook-draw-history p{margin:0 0 8px}
-.article-one-notebook .notebook-draw-history button{border:0;background:none;text-decoration:underline;color:var(--notebook-rust);padding:5px 0}
-.article-one-notebook .notebook-draw.is-drawing .notebook-draw-cat{animation:notebook-cat-bob-centered .24s ease 2}
 .article-one-notebook .notebook-footer{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 46px 28px}
 .article-one-notebook .notebook-footer button,.article-one-notebook .notebook-back-header button{display:flex;align-items:center;gap:12px;background:none;border:0;color:var(--notebook-rust);font-size:20px;min-height:44px;white-space:nowrap}
 .article-one-notebook .notebook-footer p{font-size:16px;color:#7c684b;margin:0;text-align:center}
@@ -199,7 +191,6 @@
 }
 @keyframes notebook-page-in{from{opacity:.3;transform:rotateY(-70deg)}to{opacity:1;transform:rotateY(0)}}
 @keyframes notebook-inner-flip{from{transform:perspective(1200px) rotateX(-24deg);opacity:.5}to{transform:perspective(1200px) rotateX(0);opacity:1}}
-@keyframes notebook-cat-bob{50%{transform:translateY(-4px)}}
 @media(min-width:961px){
  .article-one-notebook .notebook-front>.notebook-badge{margin-left:-15px;gap:40px;min-height:100px}
  .article-one-notebook .notebook-front>.notebook-badge>img{width:200px;height:100px}
@@ -224,7 +215,7 @@
  .article-one-notebook .notebook-sheet{min-height:680px;border-radius:0 0 12px 12px}.article-one-notebook .notebook-front{padding:35px 22px 0}.article-one-notebook .notebook-badge{min-height:52px;gap:10px}.article-one-notebook .notebook-badge>img{width:85px;height:50px}.article-one-notebook .notebook-badge summary{font-size:16px}.article-one-notebook .notebook-badge summary span{display:block;font-size:14px}
  .article-one-notebook .notebook-folder.is-front-only .notebook-sheet{border-radius:15px 18px 13px 17px}
  .article-one-notebook .notebook-original{font-size:27px;min-height:160px;line-height:1.65;margin:30px 0}.article-one-notebook .notebook-original.is-long{font-size:24px}.article-one-notebook .notebook-player{gap:12px;font-size:17px}.article-one-notebook .notebook-play{width:44px;height:44px}
- .article-one-notebook .notebook-draw-row{margin:85px 0 12px}.article-one-notebook .notebook-draw{width:min(300px,100%);padding:12px 12px 8px}.article-one-notebook .notebook-draw-history{width:100%}.article-one-notebook .notebook-draw-main>button{font-size:16px}
+ .article-one-notebook .notebook-draw-row{margin:85px 0 12px}.article-one-notebook .notebook-draw{width:min(300px,100%);padding:12px 12px 8px}.article-one-notebook .notebook-draw-main>button{font-size:16px}
  .article-one-notebook .notebook-footer{flex-wrap:wrap;padding:15px 18px 20px;gap:8px}.article-one-notebook .notebook-footer p{order:-1;flex-basis:100%;font-size:14px}.article-one-notebook .notebook-footer button{font-size:16px;min-height:44px}
  .article-one-notebook .notebook-back{padding:28px 16px 15px}.article-one-notebook .notebook-back-header{padding-right:20px;font-size:14px}.article-one-notebook .notebook-back-header button{font-size:14px}.article-one-notebook .notebook-context,.article-one-notebook .word-context{padding:12px 14px;font-size:18px}.article-one-notebook .notebook-context>p{font-size:18px}.article-one-notebook .notebook-badge.is-compact summary{font-size:14px}
  .article-one-notebook .lexi-module h2{font-size:21px!important}.article-one-notebook .lexi-module h2 span{font-size:20px}.article-one-notebook .lexi-turn,.article-one-notebook .clause-module-head,.article-one-notebook .functions-answer{padding:20px 16px!important}.article-one-notebook .function-unit strong{font-size:20px}.article-one-notebook .structure-review-note{font-size:16px;margin:18px 16px}
@@ -252,7 +243,7 @@
  .article-one-notebook .notebook-play{width:clamp(44px,6.5svh,52px);height:clamp(44px,6.5svh,52px)}
  .article-one-notebook .notebook-draw-row{margin:clamp(42px,7svh,68px) -10px clamp(4px,1svh,10px) 0}
  .article-one-notebook .notebook-draw{width:clamp(260px,24vw,300px);padding:9px 13px 7px}
- .article-one-notebook .notebook-draw-cat{top:clamp(-64px,-8svh,-56px);width:clamp(66px,10svh,80px);height:clamp(66px,10svh,80px)}
+ .article-one-notebook .notebook-draw-cat{width:clamp(66px,10svh,80px);height:clamp(66px,10svh,80px)}
  .article-one-notebook .notebook-draw-main output{font-size:clamp(25px,3.8svh,30px);min-height:30px}
  .article-one-notebook .notebook-draw-main>button{font-size:clamp(15px,2.1svh,17px)}
  .article-one-notebook .notebook-footer{padding:clamp(7px,1.2svh,13px) clamp(24px,3vw,42px) clamp(10px,1.7svh,20px);flex:0 0 auto}
@@ -263,8 +254,6 @@
 }
 
 /* Keep the number-draw cat centered and high enough for its paws to meet the card edge. */
-@keyframes notebook-cat-bob-centered{50%{transform:translate(calc(-50% + var(--cat-offset-x, 0px)),calc(var(--cat-offset-y, 0px) - 4px))}}
-.article-one-notebook .notebook-cat-saved{position:absolute;right:8px;bottom:-22px;color:var(--notebook-rust);font-size:12px;white-space:nowrap}
 
 /* Keep each illustration attached to the sentence, at every viewport width. */
 .article-one-notebook .notebook-sentence-group{flex:1;display:flex;flex-direction:column;justify-content:center;padding:12px 0 26px;min-width:0}

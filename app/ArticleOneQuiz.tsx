@@ -6,7 +6,6 @@ import { QuizPaperBackdrop, QuizFolderTint } from "./QuizPaperMaterial";
 import { toMediaUrl } from "./mediaUrl";
 
 type ArticleOneQuizProps = {
-  onBack: () => void;
   articleId?: string;
   categories?: QuizCategory[];
   unitLabel?: string;
@@ -85,7 +84,7 @@ const folderOutline = (tab: FolderTabLayout, width: number, height: number, scal
   ].join(" ");
 };
 
-export function ArticleOneQuiz({ onBack, articleId = "01", categories = article01QuizCategories, unitLabel = "UNIT 1 · A FRESH START", articleTitle = "I Become a Student" }: ArticleOneQuizProps) {
+export function ArticleOneQuiz({ articleId = "01", categories = article01QuizCategories, unitLabel = "UNIT 1 · A FRESH START", articleTitle = "I Become a Student" }: ArticleOneQuizProps) {
   const folderNumber = (id: string) => {
     const index = categories.findIndex((category) => category.id === id);
     return index >= 0 ? String(index + 1).padStart(2, "0") : undefined;
@@ -185,10 +184,6 @@ export function ArticleOneQuiz({ onBack, articleId = "01", categories = article0
     } as CSSProperties}>
       <QuizPaperBackdrop scale={designScale} />
       <header className="integrated-quiz-header">
-        <button className="integrated-quiz-back" type="button" aria-label="Back" onClick={onBack}>
-          <svg aria-hidden="true" viewBox="0 0 46 24"><path d="M43 12H4m0 0L15 2M4 12l11 10" /></svg>
-          <span className="integrated-quiz-back-label" aria-hidden="true"><img src="https://assets.negentropylearning.com.cn/quiz-label-back.png" alt="" /></span>
-        </button>
         <div className="integrated-quiz-wordmark" aria-hidden="true" />
       </header>
 

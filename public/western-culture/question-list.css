@@ -182,3 +182,75 @@ html:has(.review-page) { height: auto; overflow: visible; scroll-padding-top: 0;
 @media (prefers-reduced-motion: reduce) {
   .review-page :is(a, summary, .review-heading, .review-part-heading, .review-section-heading, .review-question, .review-appendix tbody tr, .review-source-note details p, .review-mobile-jump select, .review-check input) { transition: none; }
 }
+
+.review-page { --review-header:76px; --review-tabs:0px; }
+#chapter-trigger { border:0; cursor:pointer; white-space:nowrap; }
+#chapter-menu {
+  position:fixed; inset:76px auto auto 10px; margin:0; padding:6px;
+  width:min(260px,calc(100vw - 20px)); max-height:calc(100dvh - 96px);
+  border:1px solid white; border-radius:18px; background:#fffdf8f5;
+  box-shadow:0 12px 32px #39261726; overflow:auto; color:#24221f;
+}
+#chapter-menu .review-chapters-inner { display:block; padding:0; }
+#chapter-menu a {display:flex; gap:16px; text-align:left; padding:10px 14px; border:0; border-radius:12px}
+#chapter-menu a>div {font-size:17px;line-height:1.3}
+#chapter-menu small {font-size:12px;line-height:1.5}
+#chapter-menu a[aria-current=page] {background:#f3e5df;color:#781f23}
+#chapter-menu a:is(:hover,:focus-visible) {background:#eeeae2}
+
+@media screen {
+  body.review-page {
+    --review-red: #8a343d;
+    --review-blue: #68584a;
+    --review-hover: #ffffff66;
+    background: #f6f3ed;
+    color: #302a26;
+    isolation: isolate;
+  }
+  .review-page::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(ellipse 62% 165px at 24% 177px, #faf8f2ea, transparent), linear-gradient(#f6f3ed33, #f6f3ed 85%), url(floral-linen.webp) center top / cover;
+  }
+  .review-page .review-site-header.shared-review-header { background: rgba(255,253,248,.91); }
+  .review-layout { display: block; width: min(1120px,92%); max-width: none; margin: auto; padding: 44px 0 60px; }
+  .review-contents { display: none; }
+  .review-heading { text-shadow: 0 0 12px #fffdfa, 0 0 25px white; }
+  .review-course, .review-part-number { font: bold 13px/1.6 Georgia,serif; text-transform: uppercase; letter-spacing: .15em; color: var(--review-red); }
+  .review-heading h1 { margin: 6px 0 10px; }
+  .review-heading h2 { font-size: clamp(19px,2vw,26px); }
+  .review-meta, .review-section {
+    background: linear-gradient(115deg,#fffefaed,#f1ebdfbf 56%,#d7cfc4ab);
+    backdrop-filter: blur(17px);
+    -webkit-backdrop-filter: blur(17px);
+    border: 1px solid #ffffffed;
+    border-radius: 26px;
+    box-shadow: inset 0 1px 3px #ffffffa6,0 9px 26px #58452812;
+  }
+  .review-meta { align-items: center; padding: 9px 22px; margin-top: 24px; gap: 2vw; font-size: 14px; }
+  #review-jump { width: 175px; max-width: 100%; padding: 8px; background: transparent; color: #45382e; border: none; font: 16px Georgia,serif; cursor: pointer; }
+  #review-progress { flex: 1; min-width: 48px; height: 7px; accent-color: var(--review-red); }
+  .review-part, .review-part + .review-part { margin-top: 30px; }
+  .review-part-heading { align-items: center; margin-bottom: 16px; }
+  .review-part-heading::after { content: ""; flex: 1; height: 1px; background: #893a3945; }
+  .review-part-heading h3 { font-weight: bold; }
+  .review-part-number { white-space: nowrap; }
+  .review-section { padding: clamp(18px,2.6vw,34px); margin-bottom: 20px; }
+  .review-section-code { text-decoration: none; }
+  .review-pages { color: #706459; }
+  .review-self-label { font-style: italic; color: var(--review-red); }
+  .review-question { padding: 3px 0; }
+  .review-question-copy { font-size: clamp(17px,1.6vw,21px); }
+  .review-check input { border-radius: 5px; border-color: #897969; }
+  .review-page :is(.review-heading,.review-part-heading,.review-section-heading):hover { background: transparent; box-shadow: none; }
+}
+@media screen and (max-width: 700px) {
+  .review-meta { display: grid; grid-template-columns: 1fr auto; padding: 10px 14px; font-size: 12px; }
+  #review-progress, #review-jump { width: 100%; min-width: 0; }
+  #review-jump { padding-inline: 0; font-size: 14px; }
+  .review-section h4, .review-question { gap: 7px; overflow-wrap: anywhere; }
+  .review-section h4 { font-size: 19px; }
+  .review-part-heading h3 { font-size: 21px; }
+}

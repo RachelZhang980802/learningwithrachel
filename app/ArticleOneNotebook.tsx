@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type CSSProperties, type PointerEvent as ReactPointerEvent, type ReactNode } from "react";
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { toMediaUrl } from "./mediaUrl";
 import "./article-one-notebook.css";
 
@@ -60,26 +60,12 @@ export function ArticleOneNotebook({ sentences, selected, paragraph, ranges, pan
   originalSentence?: ReactNode; titleVocabulary?: ReactNode;
 }) {
   const [drawn, setDrawn] = useState<number | null>(null);
-  const [history, setHistory] = useState<number[]>([]);
   const [drawing, setDrawing] = useState(false);
-  const [catPosition, setCatPosition] = useState({ x: 0, y: 0 });
-  const [catDragging, setCatDragging] = useState(false);
-  const [catSaved, setCatSaved] = useState(false);
   const recent = useRef<number[]>([]);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const jumpMenu = useRef<HTMLDetailsElement>(null);
   const top = useRef<HTMLDivElement>(null);
-  const catDrag = useRef<{ pointerId: number; startX: number; startY: number; originX: number; originY: number; moved: boolean } | null>(null);
-  const suppressCatClick = useRef(false);
   useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
-  useEffect(() => {
-    try {
-      const saved = JSON.parse(window.localStorage.getItem(`close-reading-cat-position-v1:${articleId}`) || "null");
-      if (saved && Number.isFinite(saved.x) && Number.isFinite(saved.y)) setCatPosition({ x: saved.x, y: saved.y });
-    } catch {
-      // Storage can be unavailable in private browsing contexts.
-    }
-  }, [articleId]);
   const draw = () => {
     if (timer.current) return;
     const pool = Array.from({ length: 50 }, (_, i) => i + 1).filter(number => !recent.current.includes(number));
@@ -87,54 +73,8 @@ export function ArticleOneNotebook({ sentences, selected, paragraph, ranges, pan
     setDrawing(true);
     timer.current = setTimeout(() => {
       recent.current = [...recent.current, number].slice(-7);
-      setHistory([...recent.current]); setDrawn(number); setDrawing(false); timer.current = null;
+      setDrawn(number); setDrawing(false); timer.current = null;
     }, 480);
-  };
-  const clearDraws = () => { if (timer.current) clearTimeout(timer.current); timer.current = null; recent.current = []; setHistory([]); setDrawn(null); setDrawing(false); };
-  const beginCatDrag = (event: ReactPointerEvent<HTMLButtonElement>) => {
-    event.currentTarget.setPointerCapture(event.pointerId);
-    catDrag.current = { pointerId: event.pointerId, startX: event.clientX, startY: event.clientY, originX: catPosition.x, originY: catPosition.y, moved: false };
-    setCatDragging(true);
-  };
-  const moveCat = (event: ReactPointerEvent<HTMLButtonElement>) => {
-    const drag = catDrag.current;
-    if (!drag || drag.pointerId !== event.pointerId) return;
-    const nextX = Math.max(-180, Math.min(180, drag.originX + event.clientX - drag.startX));
-    const nextY = Math.max(-170, Math.min(170, drag.originY + event.clientY - drag.startY));
-    if (Math.abs(nextX - drag.originX) > 3 || Math.abs(nextY - drag.originY) > 3) drag.moved = true;
-    setCatPosition({ x: nextX, y: nextY });
-  };
-  const finishCatDrag = (event: ReactPointerEvent<HTMLButtonElement>) => {
-    const drag = catDrag.current;
-    if (!drag || drag.pointerId !== event.pointerId) return;
-    if (drag.moved) {
-      const finalPosition = {
-        x: Math.max(-180, Math.min(180, drag.originX + event.clientX - drag.startX)),
-        y: Math.max(-170, Math.min(170, drag.originY + event.clientY - drag.startY)),
-      };
-      setCatPosition(finalPosition);
-      suppressCatClick.current = true;
-      try { window.localStorage.setItem(`close-reading-cat-position-v1:${articleId}`, JSON.stringify(finalPosition)); } catch {
-        // Storage can be unavailable in private browsing contexts.
-      }
-      setCatSaved(true);
-      window.setTimeout(() => setCatSaved(false), 1600);
-    }
-    catDrag.current = null;
-    setCatDragging(false);
-  };
-  const resetCatPosition = () => {
-    const defaultPosition = { x: 0, y: 0 };
-    setCatPosition(defaultPosition);
-    try { window.localStorage.removeItem(`close-reading-cat-position-v1:${articleId}`); } catch {
-      // Storage can be unavailable in private browsing contexts.
-    }
-    setCatSaved(true);
-    window.setTimeout(() => setCatSaved(false), 1600);
-  };
-  const clickCat = () => {
-    if (suppressCatClick.current) { suppressCatClick.current = false; return; }
-    draw();
   };
   const move = (direction: -1 | 1) => { onStep(direction); top.current?.scrollIntoView({ block: "start" }); };
   const visibleTabs = availablePanels ? tabs.filter(tab => availablePanels.includes(tab.id)) : tabs;
@@ -167,10 +107,9 @@ export function ArticleOneNotebook({ sentences, selected, paragraph, ranges, pan
             <SentencePlayer key={`${articleId}-${selected}`} sentence={selected + 1} hidden={isBack} audioSrc={audioSrc}/>
             <div className="notebook-draw-row">
               <section className={`notebook-draw${drawing ? " is-drawing" : ""}`} aria-label="Student ID draw card">
-                <button type="button" className={`notebook-draw-cat${catDragging ? " is-cat-dragging" : ""}`} onClick={clickCat} onPointerDown={beginCatDrag} onPointerMove={moveCat} onPointerUp={finishCatDrag} onPointerCancel={finishCatDrag} disabled={drawing} aria-label="Drag the cat to adjust its position; release to save, or click to draw a student ID" style={{ "--cat-offset-x": `${catPosition.x}px`, "--cat-offset-y": `${catPosition.y}px` } as CSSProperties}><img src={catSrc} alt={articleId === "01" ? "Cat in a graduation cap holding the card" : `Theme cat for article ${Number(articleId)}`} width="84" height="84"/></button>
+                <button type="button" className="notebook-draw-cat" onClick={draw} disabled={drawing} aria-label="Draw a student ID"><img src={catSrc} draggable={false} alt="" width="84" height="84"/></button>
                 <div className="notebook-draw-main"><div><span>Student ID</span><output aria-live="polite" aria-atomic="true">{drawing ? "··" : drawn === null ? "—" : String(drawn).padStart(2, "0")}</output></div><button type="button" onClick={draw} disabled={drawing}>{drawing ? "Drawing" : drawn === null ? "Draw student ID" : "Draw again"}<Icon name="refresh"/></button></div>
-                <div className="notebook-draw-bottom"><small>01–50 · no repeats among the last 7</small><button type="button" className="notebook-cat-reset" onClick={resetCatPosition}>Reset cat</button><details><summary>History</summary><div className="notebook-draw-history"><p>{history.length ? history.map(n => String(n).padStart(2, "0")).join(" · ") : "No draws yet"}</p><button type="button" onClick={clearDraws} disabled={!history.length && !drawing}>Clear history</button></div></details></div>
-                {catSaved && <small className="notebook-cat-saved" role="status">Position saved</small>}
+                <div className="notebook-draw-bottom"><small>01–50 · no repeats among the last 7</small></div>
               </section>
             </div>
           </> : <>

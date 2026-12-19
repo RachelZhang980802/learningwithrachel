@@ -123,7 +123,7 @@
     flex-wrap: nowrap;
     min-width: 0;
     overflow-x: auto;
-    justify-content: flex-start;
+    justify-content: safe flex-end;
     scrollbar-width: none;
     gap: 10px;
   }
@@ -133,6 +133,6 @@
   .writing-gallery-page .site-header .brand-name { display: none; }
   .writing-gallery-page .site-header { gap: 5px; padding-inline: 7px; }
   .writing-gallery-page .site-header .ink-mark { width: 32px; height: 36px; }
-  .writing-gallery-page .site-header nav { gap: 4px; flex: 1; justify-content: safe space-between; }
+  .writing-gallery-page .site-header nav { gap: 4px; flex: 1; justify-content: safe flex-end; }
   .writing-gallery-page .site-header nav a { padding-inline: 2px; font-size: 11px; }
 }

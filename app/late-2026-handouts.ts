@@ -3045,5 +3045,1644 @@ export const late2026Handouts: readonly JanuaryMoreArticle[] = [
     "sectionHeadings": [
       "Thicket of Contradictions"
     ]
+  },
+  {
+    "key": "dec1211",
+    "date": "2026.12.11",
+    "period": "2026年12月",
+    "folder": "一个包子教会我们的事",
+    "titleZh": "一个包子教会我们的事",
+    "title": "On Japan’s Shinkansen trains, pork buns split reality in two",
+    "topicEn": "Culture & Science",
+    "topicZh": "文化与科学",
+    "byline": "By Yusuke Fujioka, Psyche, Published October 27, 2026",
+    "url": "https://psyche.co/ideas/on-japans-shinkansen-trains-pork-buns-split-reality-in-two",
+    "paragraphs": [
+      "Each day, Japan’s high-speed Shinkansen rail network carries roughly half a million passengers between Osaka and Tokyo. Passengers begin their journey by boarding the train and, after finding their assigned seat, settling in. But, once the doors on the express trains close, there’s no stepping off again until they have reached their final stop—whether that’s two hours away or five. Within this mobile confinement, ‘pork bun terrorism’ periodically erupts.",
+      "The ‘attack’ begins innocently: a passenger purchases a steaming-hot pork bun at Shin-Osaka station, for example, anticipating the modest pleasure of consuming it during the journey. Yet, once the package is opened and the passenger begins to eat, the smell of steamed dough, onion and hot pork fat spreads through the surrounding rows. A swift—and sometimes vociferous—rebuke from a nearby passenger may follow.",
+      "The question of whether pork buns should be eaten aboard Shinkansen trains has sharply polarised opinion into two seemingly irreconcilable camps. On one side are the passengers who feel entitled to eat what they like on board (especially when it involves food they see as harmless), and on the other side are those who consider the unwanted smell of pork buns to be an inescapable imposition. What makes the dispute unusually combustible is that both sides regard their own experience as self-evident.",
+      "I find myself siding with those who oppose eating pork buns on the Shinkansen. The smell causes me intense, visceral discomfort. I have long struggled to understand how anyone could introduce such a pervasive odour into a confined space where others cannot escape it. By contrast, those who defend the eating of pork buns appear entirely bewildered by this response. They argue that they are merely enjoying a delicious local delicacy sold at the station and cannot understand why they are met with what they regard as misplaced anger, from critics who seem intolerant and hypersensitive.",
+      "As a neurologist who studies the brain and sensory perception, I have arrived at a specific hypothesis.",
+      "A profound misconception lies at the root of this conflict. The misconception is this: because we occupy the same physical space and are exposed to the same odours, we assume that the person next to us perceives them exactly as we do. More generally, we mistake shared space for shared perception.",
+      "So how, exactly, does this premise of shared experience break down inside a Shinkansen carriage? Differences in our genes can shape how we perceive smells. The best-known example of this phenomenon involves the plant Coriandrum sativum (known as coriander or cilantro). While some individuals relish it as a refreshing herb, others find it deeply unpleasant, perceiving an odour reminiscent of soap or stink bugs. This divergence has been linked to a genetic variant near OR6A2, a gene involved in detecting smells.",
+      "The pork bun controversy seems to reflect a similar form of olfactory diversity. It is known that pork fat can contain a volatile steroid compound called androstenone, which contributes to what is often characterised as an animal-like odour. Intriguingly, how people perceive this compound is strongly associated with variation in the olfactory receptor gene OR7D4. In everyday life, one person may bear a disproportionate sensory burden that others do not recognise.",
+      "Noise disputes offer a clear parallel: for a person with misophonia, a disorder in which certain sounds may lead to a disproportionate emotional reaction, merely hearing someone chewing or breathing may provoke intense, involuntary distress.",
+      "Another problem is that, in each case, the less-affected person often decides what counts as a reasonable reaction. If the stimulus seems tolerable to them, they assume that it should be tolerable to everyone. The person who is more affected is then dismissed as overreacting, even though the burden is not equally shared.",
+      "Following this logic, it becomes clear that such conflicts cannot be adequately resolved by rigid rules, nor by demanding equal concessions from both sides. Hidden biological differences may be undermining the assumptions that make social cooperation possible. Equipped with scientific knowledge, we have a responsibility to explain these hidden asymmetries so that we can comprehend each other’s lived realities. Scientific understanding does not automatically make people kinder, but it can show us where empathy is needed.",
+      "The next time ‘pork bun terrorism’ erupts on a Shinkansen, perhaps there will be a pause before the first bite or the first rebuke. Could etiquette begin in that pause, as two Shinkansen passengers realise that the same pork bun may be taking their noses on very different journeys?"
+    ],
+    "paragraphTranslations": [
+      "日本新干线每天运送约五十万人次往返大阪和东京。乘客上车，找到指定座位，安顿下来。可是快车车门一关，不管还要坐两小时还是五小时，不到目的地就下不了车。在这个移动的密闭空间里，时不时就会爆发一场“肉包恐袭”。",
+      "“袭击”的起因再平常不过。比如，一位乘客在新大阪站买了个热气腾腾的猪肉包，盼着在旅途中享受这点小小的乐趣。可一打开包装吃起来，蒸面皮、洋葱和热猪油的气味便弥漫到周围几排座位。邻座可能立刻出言指责，有时还会大声呵斥。",
+      "该不该在新干线上吃肉包？这个问题让人们分成了看似水火不容的两派。一派认为在车上想吃什么是自己的权利，尤其是他们觉得无害的食物。另一派则觉得，肉包的气味强加于人，躲都躲不开。争论之所以格外容易激化，是因为双方都认为自己的切身感受理所当然，根本无需解释。",
+      "我发现自己站在反对在新干线上吃肉包的那一边。那股味道让我从生理上感到极度不适。我一直不理解，怎么会有人把如此无孔不入的气味带进一个别人无处可逃的密闭空间。赞成吃肉包的人却对这种反应大惑不解。他们说，自己不过是在享用车站出售的地方美食，不明白为什么要承受这种在他们看来毫无道理的怒火，批评者似乎既不宽容又过于敏感。",
+      "作为一名研究大脑和感官知觉的神经科医生，我提出了一个具体的假设。",
+      "这场冲突根源于一个很深的误解。我们身处同一个物理空间，接触同样的气味，便以为身旁的人闻到的和自己完全一样。说得更普遍些，我们误以为共享空间就意味着共享感受。",
+      "那么，在新干线车厢里，体验相同这一假设究竟是怎么失效的？基因差异会影响我们感知气味的方式。最有名的例子是香菜，学名 Coriandrum sativum，英语里叫 coriander 或 cilantro。有些人喜欢它的清香，另一些人却觉得它难闻至极，闻起来像肥皂或臭屁虫。研究发现，这种差异与参与气味识别的 OR6A2 基因附近的一个遗传变异有关。",
+      "肉包之争似乎也反映了类似的嗅觉差异。已知猪脂肪中可能含有一种叫雄烯酮的挥发性类固醇化合物，人们常说的那股动物腥臊味就部分来自它。有意思的是，人们如何感知这种化合物，与嗅觉受体基因 OR7D4 的变异密切相关。日常生活中，一个人承受的感官负担可能远比别人重，旁人却毫无察觉。",
+      "噪声纠纷就是很好的例子。对患有恐音症的人来说，某些声音会引发格外强烈的情绪反应。仅仅听见别人咀嚼或呼吸，就可能让他们不由自主地陷入极度痛苦。",
+      "还有一个问题。每逢这种情况，往往由受影响较小的人来判定怎样的反应才合理。他们觉得某种刺激可以忍受，就认定人人都该受得了。受影响较大的人于是被轻描淡写地斥为反应过度，尽管双方承受的负担并不相等。",
+      "顺着这个思路就会明白，靠死板的规矩，或要求双方作出同等让步，都无法妥善解决这类冲突。隐而不见的生理差异，可能正动摇着社会合作赖以成立的前提。掌握科学知识的我们有责任讲清这些看不见的差异，让彼此理解对方真实的生活体验。懂得科学不会自动让人变得更友善，却能告诉我们，哪里需要多一分体谅。",
+      "下次新干线上再爆发“肉包恐袭”，也许有人会在咬下第一口或说出第一句责备之前稍稍停顿。当两位乘客意识到，同一个肉包可能正带着两人的鼻子踏上截然不同的旅程，礼仪会不会就从这一刻的停顿开始？"
+    ],
+    "vocabulary": [
+      {
+        "form": "boarding",
+        "headword": "board",
+        "pos": "v.",
+        "meaning": "登机，登船，上车",
+        "definition": "(formal) to get on a ship, train, plane, bus, etc.",
+        "zh": "登机，登船，上车",
+        "ipa": "/bɔːd/"
+      },
+      {
+        "form": "confinement",
+        "headword": "confinement",
+        "pos": "n.",
+        "meaning": "禁闭，监禁，局限，封闭状态",
+        "definition": "the state of being forced to stay in a closed space, prison, etc.; the act of putting sb. there",
+        "zh": "禁闭，监禁，局限，封闭状态",
+        "ipa": "/kənˈfaɪnmənt/"
+      },
+      {
+        "form": "periodically",
+        "headword": "periodically",
+        "pos": "adv.",
+        "meaning": "定期地，周期性地，时不时",
+        "definition": "in a way that happens fairly often and regularly",
+        "zh": "定期地，周期性地，时不时",
+        "ipa": "/ˌpɪəriˈɒdɪkli/"
+      },
+      {
+        "form": "erupts",
+        "headword": "erupt",
+        "pos": "v.",
+        "meaning": "突然爆发，猛烈发生",
+        "definition": "to start happening, suddenly and violently",
+        "zh": "突然爆发，猛烈发生",
+        "ipa": "/ɪˈrʌpt/"
+      },
+      {
+        "form": "innocently",
+        "headword": "innocently",
+        "pos": "adv.",
+        "meaning": "无意地，并无恶意地",
+        "definition": "in a way that is not intended to cause harm or upset sb.",
+        "zh": "无意地，并无恶意地",
+        "ipa": "/ˈɪnəsntli/"
+      },
+      {
+        "form": "modest",
+        "headword": "modest",
+        "pos": "adj.",
+        "meaning": "不大的，适度的，有限的，不昂贵的",
+        "definition": "not very large, expensive, important, etc.",
+        "zh": "不大的，适度的，有限的，不昂贵的",
+        "ipa": "/ˈmɒdɪst/"
+      },
+      {
+        "form": "consuming",
+        "headword": "consume",
+        "pos": "v.",
+        "meaning": "食用，饮用",
+        "definition": "(formal) to eat or drink sth.",
+        "zh": "食用，饮用",
+        "ipa": "/kənˈsjuːm/"
+      },
+      {
+        "form": "dough",
+        "headword": "dough",
+        "pos": "n.",
+        "meaning": "面团",
+        "definition": "a mixture of flour, water, etc. that is made into bread and pastry",
+        "zh": "面团",
+        "ipa": "/dəʊ/"
+      },
+      {
+        "form": "vociferous",
+        "headword": "vociferous",
+        "pos": "adj.",
+        "meaning": "大声疾呼的，激烈反对的，直言不讳的",
+        "definition": "(formal) expressing your opinions or feelings in a loud and confident way",
+        "zh": "大声疾呼的，激烈反对的，直言不讳的",
+        "ipa": "/vəˈsɪfərəs/"
+      },
+      {
+        "form": "rebuke",
+        "headword": "rebuke",
+        "pos": "n.",
+        "meaning": "斥责，指责",
+        "definition": "(formal) the act of speaking severely to sb. because they have done sth. wrong",
+        "zh": "斥责，指责",
+        "ipa": "/rɪˈbjuːk/"
+      },
+      {
+        "form": "polarised",
+        "headword": "polarise",
+        "pos": "v.",
+        "meaning": "（使）两极分化",
+        "definition": "to separate or make people separate into two groups with completely opposite opinions",
+        "zh": "（使）两极分化",
+        "ipa": "/ˈpəʊləraɪz/"
+      },
+      {
+        "form": "irreconcilable",
+        "headword": "irreconcilable",
+        "pos": "adj.",
+        "meaning": "无法调和的，互不相容的",
+        "definition": "if an idea or opinion is irreconcilable with another, it is impossible for sb. to have both of them together",
+        "zh": "无法调和的，互不相容的",
+        "ipa": "/ɪˌrekənˈsaɪləbl,ɪˈrekənsaɪləbl/"
+      },
+      {
+        "form": "imposition",
+        "headword": "imposition",
+        "pos": "n.",
+        "meaning": "强加的要求，添麻烦，强人所难",
+        "definition": "an unfair or unreasonable thing that sb. expects or asks you to do",
+        "zh": "强加的要求，添麻烦，强人所难",
+        "ipa": "/ˌɪmpəˈzɪʃn/"
+      },
+      {
+        "form": "combustible",
+        "headword": "combustible",
+        "pos": "adj.",
+        "meaning": "易激化的，一触即发的",
+        "definition": "A combustible situation is likely to result in conflict or trouble.",
+        "zh": "易激化的，一触即发的",
+        "ipa": "/kəmˈbʌstəbl/"
+      },
+      {
+        "form": "visceral",
+        "headword": "visceral",
+        "pos": "adj.",
+        "meaning": "发自本能的，发自内心深处的",
+        "definition": "(literary) resulting from strong feelings rather than careful thought",
+        "zh": "发自本能的，发自内心深处的",
+        "ipa": "/ˈvɪsərəl/"
+      },
+      {
+        "form": "pervasive",
+        "headword": "pervasive",
+        "pos": "adj.",
+        "meaning": "无处不在的，弥漫的，普遍深入的",
+        "definition": "existing in all parts of a place or thing; spreading gradually to affect all parts of a place or thing",
+        "zh": "无处不在的，弥漫的，普遍深入的",
+        "ipa": "/pəˈveɪsɪv/"
+      },
+      {
+        "form": "odour",
+        "headword": "odour",
+        "pos": "n.",
+        "meaning": "气味，尤指难闻的气味",
+        "definition": "(formal) a smell, especially one that is unpleasant",
+        "zh": "气味，尤指难闻的气味",
+        "ipa": "/ˈəʊdə(r)/"
+      },
+      {
+        "form": "bewildered",
+        "headword": "bewilder",
+        "pos": "v.",
+        "meaning": "使困惑，使茫然，摸不着头脑",
+        "definition": "to confuse sb.",
+        "zh": "使困惑，使茫然，摸不着头脑",
+        "ipa": "/bɪˈwɪldə(r)/"
+      },
+      {
+        "form": "misplaced",
+        "headword": "misplaced",
+        "pos": "adj.",
+        "meaning": "不恰当的，不合时宜的",
+        "definition": "not appropriate or correct in the situation",
+        "zh": "不恰当的，不合时宜的",
+        "ipa": "/ˌmɪsˈpleɪst/"
+      },
+      {
+        "form": "coriander",
+        "headword": "coriander",
+        "pos": "n.",
+        "meaning": "芫荽，香菜",
+        "definition": "a plant with leaves that are used in cooking as a herb and with seeds that are used as a spice",
+        "zh": "芫荽，香菜",
+        "ipa": "/ˌkɒriˈændə(r)/"
+      },
+      {
+        "form": "cilantro",
+        "headword": "cilantro",
+        "pos": "n.",
+        "meaning": "香菜",
+        "definition": "the leaves of the coriander plant, used in cooking as a herb",
+        "zh": "香菜",
+        "ipa": "/sɪˈlæntrəʊ/"
+      },
+      {
+        "form": "relish",
+        "headword": "relish",
+        "pos": "v.",
+        "meaning": "享受，喜爱，乐于",
+        "definition": "to get great pleasure from sth.; to want very much to do or have sth.",
+        "zh": "享受，喜爱，乐于",
+        "ipa": "/ˈrelɪʃ/"
+      },
+      {
+        "form": "reminiscent",
+        "headword": "reminiscent",
+        "pos": "adj.",
+        "meaning": "使人联想到的",
+        "definition": "(reminiscent of sb./sth.) reminding you of sb./sth.",
+        "zh": "使人联想到的",
+        "ipa": "/ˌremɪˈnɪsnt/"
+      },
+      {
+        "form": "stink",
+        "headword": "stink",
+        "pos": "n.",
+        "meaning": "恶臭，臭味",
+        "definition": "a very unpleasant smell",
+        "zh": "恶臭，臭味",
+        "ipa": "/stɪŋk/"
+      },
+      {
+        "form": "olfactory",
+        "headword": "olfactory",
+        "pos": "adj.",
+        "meaning": "嗅觉的",
+        "definition": "(specialist) relating to the sense of smell",
+        "zh": "嗅觉的",
+        "ipa": "/ɒlˈfæktəri/"
+      },
+      {
+        "form": "volatile",
+        "headword": "volatile",
+        "pos": "adj.",
+        "meaning": "易挥发的",
+        "definition": "(of a substance) that changes easily into a gas",
+        "zh": "易挥发的",
+        "ipa": "/ˈvɒlətaɪl/"
+      },
+      {
+        "form": "misophonia",
+        "headword": "misophonia",
+        "pos": "n.",
+        "meaning": "恐音症",
+        "definition": "a condition in which certain sounds cause a strong negative reaction in someone",
+        "zh": "恐音症",
+        "ipa": "/ˌmɪsəˈfəʊniə/"
+      },
+      {
+        "form": "rigid",
+        "headword": "rigid",
+        "pos": "adj.",
+        "meaning": "（规则、方法等）死板的，僵化的，难以变通的",
+        "definition": "(of rules, methods, etc.) very strict and difficult to change",
+        "zh": "（规则、方法等）死板的，僵化的，难以变通的",
+        "ipa": "/ˈrɪdʒɪd/"
+      },
+      {
+        "form": "concessions",
+        "headword": "concession",
+        "pos": "n.",
+        "meaning": "让步，妥协",
+        "definition": "sth. that you allow or do, or allow sb. to have, in order to end an argument or to make a situation less difficult",
+        "zh": "让步，妥协",
+        "ipa": "/kənˈseʃn/"
+      },
+      {
+        "form": "asymmetries",
+        "headword": "asymmetry",
+        "pos": "n.",
+        "meaning": "不对称，不匀称，不对称之处；不对等，不均衡",
+        "definition": "the quality of having two sides or parts that are not the same in size or shape; something that creates this quality",
+        "zh": "不对称，不匀称，不对称之处；不对等，不均衡",
+        "ipa": "/ˌeɪˈsɪmətri/"
+      },
+      {
+        "form": "etiquette",
+        "headword": "etiquette",
+        "pos": "n.",
+        "meaning": "（社会、特定行业或活动领域里）得体、礼貌行为的正式规范，礼仪，礼节",
+        "definition": "the formal rules of correct or polite behaviour in society, among members of a particular profession or in a particular area of activity",
+        "zh": "（社会、特定行业或活动领域里）得体、礼貌行为的正式规范，礼仪，礼节",
+        "ipa": "/ˈetɪkət,ˈetɪket/"
+      }
+    ],
+    "exerciseVocabularyPrompts": [
+      "expressing your opinions or feelings in a loud and confident way",
+      "resulting from strong feelings rather than careful thought"
+    ],
+    "exerciseChoicePrompt": "Which of the following underlined words is closest in meaning to the one in the sentence “It is known that pork fat can contain a volatile steroid compound called androstenone, which contributes to what is often characterised as an animal-like odour.”?",
+    "exerciseChoiceMarked": [
+      "volatile"
+    ],
+    "exerciseOptions": [
+      {
+        "label": "A",
+        "text": "These volatile solvents must be kept in tightly sealed containers.",
+        "marked": [
+          "volatile"
+        ],
+        "zh": "易挥发的溶剂"
+      },
+      {
+        "label": "B",
+        "text": "The stock market was highly volatile in the early part of the year.",
+        "marked": [
+          "volatile"
+        ],
+        "zh": "股市剧烈波动"
+      },
+      {
+        "label": "C",
+        "text": "He had a volatile temper and couldn’t have been easy to live with.",
+        "marked": [
+          "volatile"
+        ],
+        "zh": "脾气暴躁易变"
+      },
+      {
+        "label": "D",
+        "text": "Exporting the product was difficult due to a volatile exchange rate.",
+        "marked": [
+          "volatile"
+        ],
+        "zh": "汇率波动不定"
+      }
+    ],
+    "exerciseTranslationPrompt": "关于是否应该在新干线上吃猪肉包的问题，已经使人们的意见严重分化，形成了两个看似水火不容的阵营。",
+    "answerVocabularyList": [
+      "vociferous",
+      "visceral"
+    ],
+    "answerChoice": "A",
+    "answerTranslation": "The question of whether pork buns should be eaten aboard Shinkansen trains has sharply polarised opinion into two seemingly irreconcilable camps."
+  },
+  {
+    "key": "dec1214",
+    "date": "2026.12.14",
+    "period": "2026年12月",
+    "folder": "纽约地铁的悲剧，原本是可以避免的",
+    "titleZh": "纽约地铁的悲剧，原本是可以避免的",
+    "title": "Why New York Sacrificed Its Safe Subways",
+    "topicEn": "Public Safety",
+    "topicZh": "公共安全",
+    "byline": "By Nicole Gelinas, The Atlantic, Published December 10, 2026",
+    "url": "https://www.theatlantic.com/ideas/2026/12/jacky-liang-subway-safety/689731/",
+    "paragraphs": [
+      "Gelinas argues that New York can prevent subway killings by enforcing minor rules again and making sure repeat offenders face consequences.",
+      "Nobody who watches the video of Liang Jie Cai, or “Jacky,” in the last moments of his life can fail to be disgusted or demoralised. Three adolescents surround Liang, 42, a Chinese immigrant taking a Brooklyn subway train home from work on Thanksgiving eve. They taunt, surround, and attack him. When he tries to escape, they follow him off the train and beat him unconscious on the platform. Then a 12-year-old boy, leaping in the air to gain physical power, stomps on his neck.",
+      "Liang died in the hospital on December 4. Although New York is a safe city by American standards, subway killings went up as the coronavirus pandemic set in, and the system remains unacceptably dangerous. Liang’s killing was one of many; it was part of a pattern—and it was preventable.",
+      "We know that we can sharply reduce subway murders, because we did so in the past. To save lives such as Liang’s, though, New York’s voters and elected officials must do something that makes many people in the progressive city uncomfortable. They must acknowledge that small crimes and behavioral infractions are warning signs. The city and state must return to deterring seemingly trivial transgressions, including through policing, before they turn deadly. What went wrong? Starting in the mid-2010s, New York City, and the state government that sets many of its laws, decided as part of its less assertive approach to criminality that it no longer needed to police the subway aggressively.",
+      "The subway killings since 2020 have generally had one or more factors in common. The perpetrators have entered without paying. They’ve had a criminal or psychiatric history, or both, as with the then-12-year-old in the Liang case (he turned 13 after the crime). They’ve been implicated in earlier violent crimes. Another commonality: The killer behaved badly on the train before the deadly encounter, as in the Liang and the Rodriguez cases. And in at least two-thirds of these 50 incidents, the victim and their killer had no prior relationship.",
+      "New York could reduce these killings by returning to what worked in 1990: preventative policing. More broadly, outside of the transit system, it should incapacitate chronic lawbreakers, putting them either in prison or a secure mental-health setting, so that they aren’t free to enter the transit system to kill. The 12-year-old boy who jumped on Liang’s neck should have been in secure juvenile detention because of his earlier attacks. But when such anti-social actors do remain free to roam the transit system, the city should catch them before they kill, by intercepting them at the fare gate or for some other transit infraction.",
+      "When the judiciary refuses to take transit offenses seriously, the efficacy of New York’s go-to answer to each new sensational crime is diluted. After each killing, New York’s governor or mayor, or both, vows to deploy more police to trains. These actions haven’t worked, because the criminal-justice system offers no consequences for committing a small crime in transit. Police may catch perpetrators, but the same offenders go free to re-offend again and again.",
+      "The solution to this crisis is both easy and hard. It’s easy because we know what to do: A perpetrator who beats the fare or who commits another small crime in transit, such as smoking, should face real consequences. It’s hard because this solution goes against what New York’s local and state governments have pushed for for a decade now: criminal-justice leniency. The hurdle is not the technocracy of changing the law, but that of changing the culture—getting voters, and thus elected officials, to support the notion that bad behavior should incur a penalty. Getting arrested does not have to mean going to jail the first time or even the second time. An arrestee who is not mentally incapacitated could perform community service or pay a hefty fine to discharge their obligation. And if an arrestee is mentally incapacitated, the city and state should sequester them in a mental-health facility until or unless they are able to care for themselves, a level of competence indicated by being able to act in a normal manner in public.",
+      "Yet returning to a basic behavior standard is difficult.",
+      "A contingent of urbanists and progressive elected officials insists that concern over quality-of-life infractions on transit is frivolous. If a man muttering on the train makes you uncomfortable, if a woman screaming that she wants to stab someone makes you uncomfortable, if a person smoking or playing loud music on the train makes you uncomfortable, the problem is you. You are just not cut out for unpredictable city life. This contingent further argues that cars are more dangerous than trains, and that crime rates in red states are higher than in blue states—in other words, changing the subject. Hochul and Mamdani should not be complacent, and neither should potential Democratic presidential candidates (a group that could include Hochul). It’s not just that what happened to Liang could have happened to any train rider. It’s that it should have happened to no one. And until the past seven years, New York was willing to do everything possible to make sure it didn’t."
+    ],
+    "paragraphTranslations": [
+      "格利纳斯认为，纽约若恢复对轻微违规行为的执法，并让屡犯者切实承担后果，就能防止地铁命案发生。",
+      "看过 Liang Jie Cai（人称“Jacky”）生命最后时刻的录像，任谁都会感到愤慨或沮丧。感恩节前夜，这位四十二岁的华人移民下班后乘布鲁克林的地铁回家，三名少年围住了他。他们嘲弄他、围堵他、殴打他。他试图逃脱，他们就追下车，在站台上把他打得不省人事。接着，一名十二岁男孩跳起来借力，猛踩他的脖子。",
+      "梁先生于十二月四日在医院去世。按美国标准，纽约算是安全的城市，但新冠疫情暴发后，地铁命案增多，至今地铁的危险程度仍令人难以接受。梁先生遇害只是许多命案中的一起。这类案件有迹可循，而这起悲剧原本可以避免。",
+      "我们知道地铁凶杀案可以大幅减少，因为过去就做到过。不过，要挽救像梁先生这样的生命，纽约选民和民选官员必须做一件让这座进步派城市中许多人不自在的事。他们得承认，轻微犯罪和违规行为都是警讯。纽约市和州政府必须重新采取包括警务执法在内的手段，在看似微不足道的越轨行为酿成人命之前加以遏止。问题出在哪儿？从二〇一〇年代中期开始，纽约市和为其制定许多法律的州政府放缓了打击犯罪的力度，认定不再需要对地铁实行严格的治安管理。",
+      "二〇二〇年以来的地铁命案通常有一个或多个共同点。行凶者逃票进站，有犯罪前科或精神病史，或两者兼有，就像梁先生案中当时十二岁的男孩（案发后他满了十三岁）。有的曾牵涉其他暴力犯罪。另一个共同点是，凶手在致命冲突前就在车上行为不端，梁先生案和罗德里格斯案都是如此。在这五十起案件中，至少三分之二的受害者与凶手此前互不相识。",
+      "纽约可以重拾一九九〇年行之有效的预防性警务，减少这类命案。放眼公交系统以外，纽约还应把惯犯关进监狱或有安保措施的精神卫生机构，限制他们的行动，使其无法随意进入公交系统杀人。跳起来踩梁先生脖子的十二岁男孩，早该因先前的袭击行为被送进严管的少年拘留所。但如果这类危害他人的人仍能自由出入公交系统，市政府就该在他们杀人前，在检票闸口或发现其他乘车违规行为时拦下他们。",
+      "司法部门不认真对待公交违法行为，纽约每逢轰动一时的新案件就惯用的那套对策，效果也会大打折扣。每次命案发生后，州长或市长，或两人一起，都会承诺给地铁增派警力。这些措施没有奏效，因为刑事司法体系并不让在公交系统犯小罪的人承担后果。警察或许抓得到人，同一批人却获释后又一再犯案。",
+      "解决这场危机既容易又难。容易在于我们知道该怎么办。逃票或在公交系统犯下吸烟之类轻微违法行为的人，应切实承担后果。难在这与纽约市和州政府十年来推动的刑事司法宽缓政策背道而驰。难点不在修法的技术细节，而在改变风气，让选民进而让民选官员认同行为不端就该受罚。第一次甚至第二次被捕也不一定要坐牢。精神上有行为能力的被捕者可以做社区服务或缴纳高额罚款来履行义务。对精神上丧失行为能力的人，市和州政府应将其安置在精神卫生机构，直到他们能够自理，否则就继续安置。能在公共场合正常行事是具备这种能力的标志。",
+      "然而，恢复最基本的行为规范并不容易。",
+      "一批城市主义者和进步派民选官员坚持认为，担心公交系统里影响生活品质的违规行为是小题大做。照他们的说法，车上有人喃喃自语，有女人尖叫着说要捅人，有人吸烟或大声放音乐，如果这些让你不舒服，那就是你的问题。你只是不适合难以预料的城市生活。他们还说，汽车比地铁危险，红州的犯罪率比蓝州高。换句话说，他们在转移话题。霍楚尔和曼达尼不该掉以轻心，可能参选总统的民主党人也一样，其中或许就包括霍楚尔。问题不仅在于任何地铁乘客都可能遭遇梁先生的不幸，更在于这种事本不该发生在任何人身上。直到七年前，纽约还愿意竭尽所能防止这种事发生。"
+    ],
+    "vocabulary": [
+      {
+        "form": "demoralised",
+        "headword": "demoralize",
+        "pos": "v.",
+        "meaning": "使灰心丧气",
+        "definition": "to make somebody lose confidence or hope",
+        "zh": "使灰心丧气",
+        "ipa": "/dɪˈmɒrəlaɪz/"
+      },
+      {
+        "form": "adolescents",
+        "headword": "adolescent",
+        "pos": "n.",
+        "meaning": "青少年",
+        "definition": "a young person who is developing from a child into an adult",
+        "zh": "青少年",
+        "ipa": "/ˌædəˈlesnt/"
+      },
+      {
+        "form": "taunt",
+        "headword": "taunt",
+        "pos": "v.",
+        "meaning": "嘲弄；出言挑衅",
+        "definition": "to try to make somebody angry or upset by saying unkind things about them, laughing at their failures, etc.",
+        "zh": "嘲弄；出言挑衅",
+        "ipa": "/tɔːnt/"
+      },
+      {
+        "form": "progressive",
+        "headword": "progressive",
+        "pos": "adj.",
+        "meaning": "进步的；政治上倾向进步派的",
+        "definition": "in favour of new ideas, modern methods and change",
+        "zh": "进步的；政治上倾向进步派的",
+        "ipa": "/prəˈɡresɪv/"
+      },
+      {
+        "form": "deterring",
+        "headword": "deter",
+        "pos": "v.",
+        "meaning": "使有所顾忌而不敢做；威慑",
+        "definition": "to make somebody decide not to do something or continue doing something, especially by making them understand the difficulties and unpleasant results of their actions",
+        "zh": "使有所顾忌而不敢做；威慑",
+        "ipa": "/dɪˈtɜː(r)/"
+      },
+      {
+        "form": "transgressions",
+        "headword": "transgression",
+        "pos": "n.",
+        "meaning": "越轨行为；违规",
+        "definition": "an act that goes beyond the limits of what is morally or legally acceptable",
+        "zh": "越轨行为；违规",
+        "ipa": "/trænzˈɡreʃn/"
+      },
+      {
+        "form": "assertive",
+        "headword": "assertive",
+        "pos": "adj.",
+        "meaning": "自信而强势的；果敢的",
+        "definition": "expressing opinions or desires strongly and with confidence, so that people take notice",
+        "zh": "自信而强势的；果敢的",
+        "ipa": "/əˈsɜːtɪv/"
+      },
+      {
+        "form": "perpetrators",
+        "headword": "perpetrator",
+        "pos": "n.",
+        "meaning": "犯罪者；行凶者",
+        "definition": "a person who commits a crime or does something that is wrong or evil",
+        "zh": "犯罪者；行凶者",
+        "ipa": "/ˈpɜːpətreɪtə(r)/"
+      },
+      {
+        "form": "implicated",
+        "headword": "implicate",
+        "pos": "v.",
+        "meaning": "使牵连其中",
+        "definition": "to show or suggest that somebody is involved in something bad or criminal",
+        "zh": "使牵连其中",
+        "ipa": "/ˈɪmplɪkeɪt/"
+      },
+      {
+        "form": "commonality",
+        "headword": "commonality",
+        "pos": "n.",
+        "meaning": "共同点；共性",
+        "definition": "a shared feature",
+        "zh": "共同点；共性",
+        "ipa": "/ˌkɒmənˈæləti/"
+      },
+      {
+        "form": "incapacitate",
+        "headword": "incapacitate",
+        "pos": "v.",
+        "meaning": "使丧失行为能力",
+        "definition": "to make somebody/something unable to live or work normally",
+        "zh": "使丧失行为能力",
+        "ipa": "/ˌɪnkəˈpæsɪteɪt/"
+      },
+      {
+        "form": "roam",
+        "headword": "roam",
+        "pos": "v.",
+        "meaning": "漫游；闲逛",
+        "definition": "to walk or travel around an area without any definite aim or direction",
+        "zh": "漫游；闲逛",
+        "ipa": "/rəʊm/"
+      },
+      {
+        "form": "intercepting",
+        "headword": "intercept",
+        "pos": "v.",
+        "meaning": "拦截；中途截住",
+        "definition": "to stop somebody/something that is going from one place to another from arriving",
+        "zh": "拦截；中途截住",
+        "ipa": "/ˌɪntəˈsept/"
+      },
+      {
+        "form": "judiciary",
+        "headword": "judiciary",
+        "pos": "n.",
+        "meaning": "司法部门；法官群体",
+        "definition": "the judges of a country or a state, when they are considered as a group",
+        "zh": "司法部门；法官群体",
+        "ipa": "/dʒuˈdɪʃəri/"
+      },
+      {
+        "form": "efficacy",
+        "headword": "efficacy",
+        "pos": "n.",
+        "meaning": "功效；效力",
+        "definition": "the ability of something to produce the results that are wanted",
+        "zh": "功效；效力",
+        "ipa": "/ˈefɪkəsi/"
+      },
+      {
+        "form": "sensational",
+        "headword": "sensational",
+        "pos": "adj.",
+        "meaning": "轰动的；耸人听闻的",
+        "definition": "causing great surprise, excitement, or interest",
+        "zh": "轰动的；耸人听闻的",
+        "ipa": "/senˈseɪʃənl/"
+      },
+      {
+        "form": "diluted",
+        "headword": "dilute",
+        "pos": "v.",
+        "meaning": "削弱；使打折扣",
+        "definition": "to make something weaker or less effective",
+        "zh": "削弱；使打折扣",
+        "ipa": "/daɪˈluːt/"
+      },
+      {
+        "form": "vows",
+        "headword": "vow",
+        "pos": "v.",
+        "meaning": "发誓；郑重承诺",
+        "definition": "to make a formal and serious promise to do something or a formal statement that is true",
+        "zh": "发誓；郑重承诺",
+        "ipa": "/vaʊ/"
+      },
+      {
+        "form": "leniency",
+        "headword": "leniency",
+        "pos": "n.",
+        "meaning": "宽大；宽容",
+        "definition": "the fact of being less strict than expected when punishing somebody or when making sure that rules are obeyed",
+        "zh": "宽大；宽容",
+        "ipa": "/ˈliːniənsi/"
+      },
+      {
+        "form": "hurdle",
+        "headword": "hurdle",
+        "pos": "n.",
+        "meaning": "障碍；难关",
+        "definition": "a problem or difficulty that must be solved or dealt with before you can achieve something",
+        "zh": "障碍；难关",
+        "ipa": "/ˈhɜːdl/"
+      },
+      {
+        "form": "hefty",
+        "headword": "hefty",
+        "pos": "adj.",
+        "meaning": "数额可观的；大量的",
+        "definition": "large; larger than usual or expected",
+        "zh": "数额可观的；大量的",
+        "ipa": "/ˈhefti/"
+      },
+      {
+        "form": "contingent",
+        "headword": "contingent",
+        "pos": "n.",
+        "meaning": "（具有共同点的）一群人",
+        "definition": "a group of people at a meeting or an event who have something in common, especially the place they come from, that is not shared by other people at the event",
+        "zh": "（具有共同点的）一群人",
+        "ipa": "/kənˈtɪndʒənt/"
+      },
+      {
+        "form": "frivolous",
+        "headword": "frivolous",
+        "pos": "adj.",
+        "meaning": "无聊的；不值得认真对待的",
+        "definition": "having no useful or serious purpose",
+        "zh": "无聊的；不值得认真对待的",
+        "ipa": "/ˈfrɪvələs/"
+      },
+      {
+        "form": "muttering",
+        "headword": "mutter",
+        "pos": "v.",
+        "meaning": "低声嘟囔",
+        "definition": "to speak or say something in a quiet voice that is difficult to hear, especially because you are annoyed about something",
+        "zh": "低声嘟囔",
+        "ipa": "/ˈmʌtə(r)/"
+      },
+      {
+        "form": "complacent",
+        "headword": "complacent",
+        "pos": "adj.",
+        "meaning": "自满的；沾沾自喜的",
+        "definition": "too satisfied with yourself or with a situation, so that you do not feel that any change is necessary; showing or feeling complacency",
+        "zh": "自满的；沾沾自喜的",
+        "ipa": "/kəmˈpleɪsnt/"
+      }
+    ],
+    "exerciseVocabularyPrompts": [
+      "the ability of something to produce the results that are wanted",
+      "the fact of being less strict than expected when punishing somebody or when making sure that rules are obeyed"
+    ],
+    "exerciseChoicePrompt": "Which of the following uses of the underlined word is CLOSEST in meaning to the one in “An arrestee who is not mentally incapacitated could perform community service or pay a hefty fine to discharge their obligation.”?",
+    "exerciseChoiceMarked": [
+      "discharge"
+    ],
+    "exerciseOptions": [
+      {
+        "label": "A",
+        "text": "The factory was fined for discharging chemicals into the river.",
+        "marked": [
+          "discharging"
+        ],
+        "zh": "排放化学品"
+      },
+      {
+        "label": "B",
+        "text": "He could not properly discharge his duties.",
+        "marked": [
+          "discharge"
+        ],
+        "zh": "履行职责"
+      },
+      {
+        "label": "C",
+        "text": "He was conditionally discharged after admitting the theft.",
+        "marked": [
+          "discharged"
+        ],
+        "zh": "获有条件释放"
+      },
+      {
+        "label": "D",
+        "text": "The police officer accidentally discharged a firearm while unloading it.",
+        "marked": [
+          "discharged"
+        ],
+        "zh": "枪支走火"
+      }
+    ],
+    "exerciseTranslationPrompt": "难就难在改变风气，至于如何修法，技术上的难题倒在其次。得先让选民、进而让民选官员赞同一个道理，行为不端就该受罚。",
+    "answerVocabularyList": [
+      "efficacy",
+      "leniency"
+    ],
+    "answerChoice": "B",
+    "answerTranslation": "The hurdle is not the technocracy of changing the law, but that of changing the culture—getting voters, and thus elected officials, to support the notion that bad behavior should incur a penalty."
+  },
+  {
+    "key": "dec1215",
+    "date": "2026.12.15",
+    "period": "2026年12月",
+    "folder": "杀子疑云：当精神疾病遇上谋杀指控",
+    "titleZh": "杀子疑云：当精神疾病遇上谋杀指控",
+    "title": "‘Emotional rollercoaster’—Lindsay Clancy jurors speak out on what led to mistrial",
+    "topicEn": "Law & Society",
+    "topicZh": "法律与社会",
+    "byline": "By Sareen Habeshian, BBC, Published September 9, 2026",
+    "url": "https://www.bbc.com/news/articles/c74k13kpv2no",
+    "paragraphs": [
+      "Jurors in the Lindsay Clancy trial have made their first public remarks about the secret deliberations and what led to their deadlock before the high-profile case ended in a mistrial.",
+      "Three female jurors—including the foreperson—told NBC the panel was ready to enter a verdict that Clancy was not guilty by way of insanity in the murder of her three children, but one juror would not agree.",
+      "The foreperson said the male juror “admitted he had reasonable doubt” in her criminal responsibility but wouldn’t agree to a not guilty verdict.",
+      "Clancy has not denied the killings but her attorneys argued she had been suffering from postpartum psychosis.",
+      "Prosecutors argued she made a calculated decision.",
+      "In the interview with the local Boston NBC affiliate NBC10, which aired on Tuesday, the jury foreperson—a retired fifth-grade teacher—called not being able to reach a verdict in the case “awful” and an “emotional roller coaster”.",
+      "A foreperson acts as a spokesperson for a jury in any US legal case, meaning they are the person delivering a verdict and sending notes to the judge on behalf of the 12-person panel.",
+      "She said the deliberations were difficult and filled with “lots of crying” and “lots of tears and then hugging”.",
+      "“I was so sad, so sad that we couldn’t come up with a verdict for Lindsay. It was so heartbreaking,” she added.",
+      "Throughout the interview, the three women said the jury was in nearly unanimous agreement to enter their verdict but the holdout juror would not change his mind.",
+      "The three jurors who spoke to NBC noted their deliberations led to fights and yelling, which at times could be heard through the walls.",
+      "Under Massachusetts law, there was no burden on Clancy to prove her mental illness and that she lacked criminal responsibility.",
+      "Rather, it was on the prosecution to prove beyond reasonable doubt she was criminally responsible when she killed her children, criminal defence lawyer Elyse Hershon previously told the BBC.",
+      "“We weren’t trying to figure out if she murdered the children. She did and she’s admitted that,” the foreperson explained in the interview with NBC.",
+      "“We’re trying to figure out—did she know right from wrong at that time.”",
+      "The three jurors noted they didn’t feel persuaded by the prosecution.",
+      "“Everything proved that she loved her children so she had to have snapped and not known what she was doing,” the foreperson said.",
+      "Throughout the trial, prosecutors called dozens of witnesses, including several doctors, seeking to prove Clancy had made a calculated decision to murder her children in the basement of their Massachusetts home.",
+      "The grim case led to a series of dramatic twists and turns as the jury deliberated for nearly 40 hours over seven days to determine Clancy’s fate.",
+      "They signalled multiple times they were facing a deadlock—and at one point told the judge that one member of the panel was not following the judge’s instructions on reasonable doubt.",
+      "The development led to Clancy’s defence attorney requesting the holdout juror be removed from the panel—a request that was quickly denied—before the panel again said they could not come to a unanimous decision.",
+      "Judge William Sullivan then declared a mistrial on Friday.",
+      "The mistrial leaves both the case and Clancy’s future uncertain, as prosecutors determine whether they want to take the case to trial a second time with a new jury.",
+      "Clancy’s lawyer, Kevin Reddington, has since said he hopes to reach an agreement with prosecutors so the case doesn’t see a second trial.",
+      "The three jurors told NBC they hoped there wasn’t a second trial—but if there is—all three said they plan to attend in support of Clancy."
+    ],
+    "paragraphTranslations": [
+      "林赛·克兰西案的陪审员首次公开谈及闭门评议的经过，以及这起备受瞩目的案件在被宣布审判无效之前，陪审团为何陷入僵局。",
+      "包括陪审团主席在内的三名女陪审员告诉美国全国广播公司（NBC），陪审团本已准备就克兰西谋杀三个孩子的指控，裁定她因精神失常而无罪，但有一名陪审员不同意。",
+      "陪审团主席说，那名男陪审员“承认自己有合理理由怀疑”她是否应负刑事责任，却不肯同意作出无罪裁决。",
+      "克兰西没有否认杀害孩子，但她的律师辩称，她当时患有产后精神病。",
+      "检方则认为，她是经过周密谋划才作出决定的。",
+      "周二播出的波士顿当地 NBC 旗下电视台 NBC10 的采访中，曾任小学五年级教师、现已退休的陪审团主席说，没能达成裁决的感觉“糟透了”，心情“像坐过山车一样”。",
+      "在美国的司法案件中，陪审团主席担任陪审团的发言人，代表十二名陪审员宣布裁决，并向法官递交字条。",
+      "她说，评议过程十分艰难，大家“哭了很多次”，“流了很多眼泪，然后又相互拥抱”。",
+      "她又说：“没能就林赛的案子作出裁决，我太难过了，真的太难过了。那种感觉让人心碎。”",
+      "采访中，三名女性反复表示，陪审团对准备作出的裁决几乎已取得一致意见，唯独那名持异议的陪审员不肯改变主意。",
+      "三名接受 NBC 采访的陪审员提到，评议时大家争吵、叫喊，有时隔着墙都听得见。",
+      "根据马萨诸塞州法律，克兰西不负有证明自己患有精神疾病且不具备刑事责任能力的举证责任。",
+      "刑事辩护律师埃莉斯·赫尔肖恩此前告诉 BBC，举证责任在检方。检方须证明克兰西在杀害孩子时具有刑事责任能力，且证据必须达到排除合理怀疑的程度。",
+      "陪审团主席在接受 NBC 采访时解释说：“我们要弄清的并不是她有没有杀害孩子。她确实杀了他们，自己也承认了。”",
+      "“我们想弄清的是，她当时知不知道什么是对，什么是错。”",
+      "三名陪审员表示，检方没能说服她们。",
+      "陪审团主席说：“一切都表明她爱自己的孩子，所以她当时一定是突然失控了，根本不知道自己在做什么。”",
+      "审判期间，检方传唤了数十名证人，包括几位医生，试图证明克兰西经过周密谋划，决定在马萨诸塞州家中的地下室谋杀孩子。",
+      "为了决定克兰西的命运，陪审团在七天里评议了近四十个小时，这起令人沉痛的案件也经历了一连串戏剧性的转折。",
+      "陪审员多次表示评议陷入僵局，一度还向法官报告，有一名成员没有遵循法官关于合理怀疑的指示。",
+      "克兰西的辩护律师于是申请撤换那名持异议的陪审员。申请很快被驳回，随后陪审团再次表示无法达成一致裁决。",
+      "威廉·沙利文法官随后于周五宣布本次审判无效。",
+      "审判无效让案情走向和克兰西的未来都充满变数。检方正在考虑是否另组陪审团，再次将此案交付审判。",
+      "克兰西的律师凯文·雷丁顿此后表示，他希望与检方达成协议，避免再次开庭审理此案。",
+      "三名陪审员告诉 NBC，她们都希望案件不再重审。不过，如果重审，三人都打算到庭支持克兰西。"
+    ],
+    "vocabulary": [
+      {
+        "form": "roller coaster",
+        "headword": "roller coaster",
+        "pos": "n.",
+        "meaning": "起伏不定、变化非常快的情况或经历",
+        "definition": "a situation that keeps changing very quickly",
+        "zh": "起伏不定、变化非常快的情况或经历",
+        "ipa": ""
+      },
+      {
+        "form": "mistrial",
+        "headword": "mistrial",
+        "pos": "n.",
+        "meaning": "无效审判",
+        "definition": "(law) a trial in which the jury cannot reach a decision",
+        "zh": "无效审判",
+        "ipa": "/ˈmɪstraɪəl/"
+      },
+      {
+        "form": "deliberations",
+        "headword": "deliberation",
+        "pos": "n.",
+        "meaning": "仔细斟酌，审议，（陪审团的）评议",
+        "definition": "(formal) the process of carefully considering or discussing sth.",
+        "zh": "仔细斟酌，审议，（陪审团的）评议",
+        "ipa": "/dɪˌlɪbəˈreɪʃn/"
+      },
+      {
+        "form": "deadlock",
+        "headword": "deadlock",
+        "pos": "n.",
+        "meaning": "僵局，僵持状态",
+        "definition": "a complete failure to reach agreement or settle an argument",
+        "zh": "僵局，僵持状态",
+        "ipa": "/ˈdedlɒk/"
+      },
+      {
+        "form": "high-profile",
+        "headword": "high-profile",
+        "pos": "adj.",
+        "meaning": "备受媒体关注的，引人瞩目的，高调的",
+        "definition": "receiving or involving a lot of attention and discussion in the media",
+        "zh": "备受媒体关注的，引人瞩目的，高调的",
+        "ipa": "/ˌhaɪˈprəʊfaɪl/"
+      },
+      {
+        "form": "foreperson",
+        "headword": "foreperson",
+        "pos": "n.",
+        "meaning": "首席陪审员，陪审团团长",
+        "definition": "the presiding member of the jury and the one who speaks on their behalf",
+        "zh": "首席陪审员，陪审团团长",
+        "ipa": "/ˈfɔːpɜːsən/"
+      },
+      {
+        "form": "verdict",
+        "headword": "verdict",
+        "pos": "n.",
+        "meaning": "（法庭）裁决，裁定",
+        "definition": "an official judgement made in court or at an inquest (= an official investigation into sb.’s death)",
+        "zh": "（法庭）裁决，裁定",
+        "ipa": "/ˈvɜːdɪkt/"
+      },
+      {
+        "form": "insanity",
+        "headword": "insanity",
+        "pos": "n.",
+        "meaning": "精神失常",
+        "definition": "(formal, law or old-fashioned, often offensive) the state of being insane",
+        "zh": "精神失常",
+        "ipa": "/ɪnˈsænəti/"
+      },
+      {
+        "form": "postpartum",
+        "headword": "post-partum",
+        "pos": "adj.",
+        "meaning": "产后的",
+        "definition": "relating to the period after the birth of a child",
+        "zh": "产后的",
+        "ipa": "/ˌpəʊstˈpɑːtəm/"
+      },
+      {
+        "form": "psychosis",
+        "headword": "psychosis",
+        "pos": "n.",
+        "meaning": "精神错乱（重性精神障碍）",
+        "definition": "a serious mental health condition in which sb. sees or hears things that are not there, or believes things that are not true",
+        "zh": "精神错乱（重性精神障碍）",
+        "ipa": "/saɪˈkəʊsɪs/"
+      },
+      {
+        "form": "Prosecutors",
+        "headword": "prosecutor",
+        "pos": "n.",
+        "meaning": "检察官",
+        "definition": "a public official who charges sb. officially with a crime and prosecutes them in court",
+        "zh": "检察官",
+        "ipa": "/ˈprɒsɪkjuːtə(r)/"
+      },
+      {
+        "form": "affiliate",
+        "headword": "affiliate",
+        "pos": "n.",
+        "meaning": "附属公司，分支机构",
+        "definition": "a company, an organization, etc. that is connected with or controlled by another, larger one",
+        "zh": "附属公司，分支机构",
+        "ipa": "/əˈfɪliət/"
+      },
+      {
+        "form": "aired",
+        "headword": "air",
+        "pos": "v.",
+        "meaning": "播出，播放（广播、电视节目）",
+        "definition": "to broadcast a programme on the radio or on television; to be broadcast",
+        "zh": "播出，播放（广播、电视节目）",
+        "ipa": "/eə(r)/"
+      },
+      {
+        "form": "unanimous",
+        "headword": "unanimous",
+        "pos": "adj.",
+        "meaning": "全体一致的，一致同意的",
+        "definition": "if a group of people are unanimous, they all agree about sth.",
+        "zh": "全体一致的，一致同意的",
+        "ipa": "/juˈnænɪməs/"
+      },
+      {
+        "form": "holdout",
+        "headword": "holdout",
+        "pos": "n.",
+        "meaning": "拒不同意者，拒不行动者，拒不让步者",
+        "definition": "a person, organization, or country that continues to refuse to accept sth. that others have already accepted, despite other people trying to persuade them to",
+        "zh": "拒不同意者，拒不行动者，拒不让步者",
+        "ipa": "/ˈhəʊldaʊt/"
+      },
+      {
+        "form": "snapped",
+        "headword": "snap",
+        "pos": "v.",
+        "meaning": "（因压力、困难或情绪积累）突然控制不住自己的情绪，忍耐到极限后爆发",
+        "definition": "to suddenly be unable to control your feelings any longer because the situation has become too difficult",
+        "zh": "（因压力、困难或情绪积累）突然控制不住自己的情绪，忍耐到极限后爆发",
+        "ipa": "/snæp/"
+      },
+      {
+        "form": "grim",
+        "headword": "grim",
+        "pos": "adj.",
+        "meaning": "令人不快的，令人沮丧的，严峻的，令人担忧的",
+        "definition": "unpleasant and depressing",
+        "zh": "令人不快的，令人沮丧的，严峻的，令人担忧的",
+        "ipa": "/ɡrɪm/"
+      }
+    ],
+    "exerciseVocabularyPrompts": [
+      "a situation that keeps changing very quickly",
+      "unpleasant and depressing"
+    ],
+    "exerciseChoicePrompt": "Which of the following underlined words is closest in meaning to the one in the sentence “‘Everything proved that she loved her children so she had to have snapped and not known what she was doing,’ the foreperson said.”?",
+    "exerciseChoiceMarked": [
+      "snapped"
+    ],
+    "exerciseOptions": [
+      {
+        "label": "A",
+        "text": "He was arrested for snapping photos of a military parade.",
+        "marked": [
+          "snapping"
+        ],
+        "zh": "抓拍照片"
+      },
+      {
+        "label": "B",
+        "text": "The guard dog was snarling and snapping behind the fence.",
+        "marked": [
+          "snapping"
+        ],
+        "zh": "龇牙猛咬"
+      },
+      {
+        "label": "C",
+        "text": "She gripped the pipe with both hands, trying to snap it in half.",
+        "marked": [
+          "snap"
+        ],
+        "zh": "折成两截"
+      },
+      {
+        "label": "D",
+        "text": "He finally snapped when she prevented their children from visiting him one weekend.",
+        "marked": [
+          "snapped"
+        ],
+        "zh": "情绪突然失控"
+      }
+    ],
+    "exerciseTranslationPrompt": "林赛·克兰西（Lindsay Clancy）案的陪审员首次公开发声，讲述了闭门评议过程，以及这起备受关注的案件最终陷入僵局、宣告无效审判的缘由。",
+    "answerVocabularyList": [
+      "roller coaster",
+      "grim"
+    ],
+    "answerChoice": "D",
+    "answerTranslation": "Jurors in the Lindsay Clancy trial have made their first public remarks about the secret deliberations and what led to their deadlock before the high-profile case ended in a mistrial."
+  },
+  {
+    "key": "dec1216",
+    "date": "2026.12.16",
+    "period": "2026年12月",
+    "folder": "沃伦·巴菲特：慈笑之下的冰霜3",
+    "titleZh": "沃伦·巴菲特：慈笑之下的冰霜3",
+    "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
+    "topicEn": "Business & Finance",
+    "topicZh": "商业与金融",
+    "byline": "By Andrew Ross Sorkin and Michael J. de la Merced, The New York Times, Published Dec. 1, 2026",
+    "url": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html",
+    "paragraphs": [
+      "Perhaps Mr. Buffett’s most astute investing insight was buying insurance companies, notably including Geico, and investing the premiums customers paid before that money had to be paid out.",
+      "That cash, which he called the “float,” became a powerful financial tool to support his stock-picking, standing at $377 billion as of November 2026. He grew Berkshire by acquiring hundreds of businesses, often striking billion-dollar deals over a weekend and, unusually, in many cases only telling his own board after he had agreed to the deal. The directors and shareholders gave him wide latitude unmatched nearly at any publicly traded company to run it as was his wont, with few checks and balances, given his extraordinary success.",
+      "As much as Mr. Buffett was known for his folksiness, his rare public displays of steel are etched into the wider public consciousness. When he testified before Congress in 1991 about the investment bank Salomon Brothers, which he had recently taken over as chief executive after its near-collapse, he warned its employees at the hearing: “Lose money for the firm, and I will be understanding; lose a shred of reputation for the firm, and I will be ruthless.”",
+      "Mr. Buffett’s mostly cheery mien masked an often unemotional, sometimes stone-cold approach to business, driven by a sharply analytical financial mind and a fierce devotion to becoming as wealthy as possible.",
+      "“I can’t recall any time in the history of Berkshire that we made an emotional decision,” Mr. Buffett said. “You don’t want to be a no-emotion person in all of your life, but you definitely want to be a no-emotion person when making an investment or business decision.”",
+      "He was unafraid of flexing Berkshire’s financial heft to command exceptionally favorable terms in deal making: When he invested a combined $8 billion in General Electric and Goldman Sachs during the depths of the 2008 financial crisis, he demanded an onerous 10 percent interest rate from each. In exchange, G.E. and Goldman got his money and—more important—his personal seal of approval, an invaluable asset that executives said helped them survive the worst economic calamity since the Great Depression.",
+      "Mr. Buffett made no secret of his Democratic leanings, supporting President Barack Obama and later Hillary Clinton in her unsuccessful 2016 presidential campaign. But he also eschewed what he viewed as political correctness: He stood by Coca-Cola, where Berkshire remains the biggest single investor, despite health concerns about products like his beloved Cherry Coke. He also pushed back against efforts by shareholders to disclose more information about Berkshire companies’ actions on climate change and work force diversity.",
+      "Mr. Buffett spoke out about the need for billionaires, including himself, to pay higher personal taxes—in 2011, Mr. Obama named a proposed tax rule meant to raise rates on the wealthy after him. (The measure died in the Senate in 2012.) But the Berkshire chief also organized his finances and those of Berkshire to pay the lowest amount possible."
+    ],
+    "paragraphTranslations": [
+      "巴菲特最精明的投资眼光，或许就体现在收购保险公司，尤其是盖可保险，并在需要支付赔款之前，先把客户缴纳的保费用于投资。",
+      "他把这笔钱称作“浮存金”。截至二〇二六年十一月，浮存金已达三千七百七十亿美元，成为支撑他选股投资的强大金融工具。他收购了数百家企业，让伯克希尔不断壮大，常常一个周末就敲定数十亿美元的买卖。不同寻常的是，他往往同意交易后才通知自己的董事会。鉴于他取得的非凡成就，董事和股东给了他几乎任何上市公司都难以比拟的自主权，让他按自己的老习惯经营公司，鲜有制衡。",
+      "巴菲特以平易近人著称，可他偶尔在公众面前显露的铁腕也深深印在了人们心里。一九九一年，他到国会就投行所罗门兄弟公司一事作证。当时这家公司险些倒闭，他刚接任首席执行官不久。他在听证会上警告员工：“让公司亏了钱，我会体谅。让公司名誉受损哪怕一丝一毫，我也绝不留情。”",
+      "巴菲特大多时候笑容满面，做起生意来却常常不动感情，有时甚至冷酷无情。支配这种作风的，是他敏锐的财务分析头脑，以及尽可能积累财富的强烈决心。",
+      "“在伯克希尔的历史上，我想不起有哪一次我们是感情用事作的决定。”巴菲特说，“你不会希望自己一辈子事事都不带感情，可在作投资或商业决策的时候，你绝对应该把感情放在一边。”",
+      "他毫不忌讳动用伯克希尔雄厚的财力，在交易中争取格外优厚的条件。二〇〇八年金融危机最严重时，他向通用电气和高盛合计投资八十亿美元，要求两家公司各自支付高达百分之十的利息。作为交换，两家公司得到了他的资金，更重要的是得到了他本人的背书。高管们说，这笔无价的资产帮助他们渡过了大萧条以来最严重的经济灾难。",
+      "巴菲特从不掩饰自己倾向民主党。他支持过奥巴马总统，后来又在希拉里·克林顿二〇一六年竞选总统失利的那场选战中支持她。但他也拒绝迎合自己眼中的政治正确。尽管他钟爱的樱桃可乐等产品引发了健康方面的担忧，他仍力挺可口可乐，伯克希尔至今仍是该公司最大的单一投资者。他还反对股东要求伯克希尔旗下公司进一步披露应对气候变化和促进员工多元化举措的努力。",
+      "巴菲特曾公开呼吁包括他自己在内的亿万富翁缴纳更多个人税款。二〇一一年，奥巴马以他的名字命名了一项旨在提高富人税率的税收提案（该提案于二〇一二年在参议院夭折）。但这位伯克希尔掌门人也会筹划个人和公司的财务，尽可能少缴税。"
+    ],
+    "vocabulary": [
+      {
+        "form": "astute",
+        "headword": "astute",
+        "pos": "adj.",
+        "meaning": "精明的，敏锐的，善于判断的",
+        "definition": "very clever and quick at seeing what to do in a particular situation, especially how to get an advantage",
+        "zh": "精明的，敏锐的，善于判断的",
+        "ipa": "/əˈstjuːt/"
+      },
+      {
+        "form": "premiums",
+        "headword": "premium",
+        "pos": "n.",
+        "meaning": "保险费，保费",
+        "definition": "an amount of money that you pay regularly to an insurance company",
+        "zh": "保险费，保费",
+        "ipa": "/ˈpriːmiəm/"
+      },
+      {
+        "form": "paid out",
+        "headword": "pay out",
+        "pos": "phr.",
+        "meaning": "支付，赔付",
+        "definition": "to pay money, especially a large amount of money, to sb.",
+        "zh": "支付，赔付",
+        "ipa": ""
+      },
+      {
+        "form": "latitude",
+        "headword": "latitude",
+        "pos": "n.",
+        "meaning": "自由度，自主权",
+        "definition": "(formal) freedom to choose what you do or say",
+        "zh": "自由度，自主权",
+        "ipa": "/ˈlætɪtjuːd/"
+      },
+      {
+        "form": "as was his wont",
+        "headword": "as is sb.’s wont",
+        "pos": "phr.",
+        "meaning": "某人一贯如此，正如某人的惯常做法",
+        "definition": "(formal) used to say that it is sb.’s habit to do sth.",
+        "zh": "某人一贯如此，正如某人的惯常做法",
+        "ipa": ""
+      },
+      {
+        "form": "folksiness",
+        "headword": "folksiness",
+        "pos": "n.",
+        "meaning": "亲切随和，朴实亲民",
+        "definition": "a simple, friendly and informal manner or quality",
+        "zh": "亲切随和，朴实亲民",
+        "ipa": "/ˈfəʊksinəs/"
+      },
+      {
+        "form": "etched",
+        "headword": "etch",
+        "pos": "v.",
+        "meaning": "铭刻，深深印在",
+        "definition": "If an experience, name, etc. is etched on your memory or mind, you cannot forget it and you think of it often.",
+        "zh": "铭刻，深深印在",
+        "ipa": "/etʃ/"
+      },
+      {
+        "form": "testified",
+        "headword": "testify",
+        "pos": "v.",
+        "meaning": "作证，出庭作证",
+        "definition": "to make a formal statement of what is true, especially in a court of law",
+        "zh": "作证，出庭作证",
+        "ipa": "/ˈtestɪfaɪ/"
+      },
+      {
+        "form": "shred",
+        "headword": "shred",
+        "pos": "n.",
+        "meaning": "碎片，碎屑",
+        "definition": "a small thin piece that is torn or cut roughly from sth.",
+        "zh": "碎片，碎屑",
+        "ipa": "/ʃred/"
+      },
+      {
+        "form": "ruthless",
+        "headword": "ruthless",
+        "pos": "adj.",
+        "meaning": "无情的，冷酷的，毫不留情的",
+        "definition": "so determined to get what you want that you do not care if you have to hurt other people in order to do it",
+        "zh": "无情的，冷酷的，毫不留情的",
+        "ipa": "/ˈruːθləs/"
+      },
+      {
+        "form": "cheery",
+        "headword": "cheery",
+        "pos": "adj.",
+        "meaning": "愉快的，乐观的",
+        "definition": "happy or making you feel happy",
+        "zh": "愉快的，乐观的",
+        "ipa": "/ˈtʃɪəri/"
+      },
+      {
+        "form": "mien",
+        "headword": "mien",
+        "pos": "n.",
+        "meaning": "神态，仪态，举止",
+        "definition": "(literary) a person’s typical expression or appearance",
+        "zh": "神态，仪态，举止",
+        "ipa": "/miːn/"
+      },
+      {
+        "form": "fierce",
+        "headword": "fierce",
+        "pos": "adj.",
+        "meaning": "强烈的，激烈的，猛烈的",
+        "definition": "extremely strong or intense",
+        "zh": "强烈的，激烈的，猛烈的",
+        "ipa": "/fɪəs/"
+      },
+      {
+        "form": "devotion",
+        "headword": "devotion",
+        "pos": "n.",
+        "meaning": "奉献，投入，执着",
+        "definition": "the loyalty that you show towards a person, job, etc., especially by working hard",
+        "zh": "奉献，投入，执着",
+        "ipa": "/dɪˈvəʊʃən/"
+      },
+      {
+        "form": "flexing",
+        "headword": "flex",
+        "pos": "v.",
+        "meaning": "展示实力，施展力量，彰显影响力",
+        "definition": "to demonstrate how much strength, power or influence you possess",
+        "zh": "展示实力，施展力量，彰显影响力",
+        "ipa": "/fleks/"
+      },
+      {
+        "form": "heft",
+        "headword": "heft",
+        "pos": "n.",
+        "meaning": "实力，影响力，分量",
+        "definition": "the importance, strength or influence that sb. or sth. has",
+        "zh": "实力，影响力，分量",
+        "ipa": "/heft/"
+      },
+      {
+        "form": "command",
+        "headword": "command",
+        "pos": "v.",
+        "meaning": "赢得，获得，博得",
+        "definition": "to obtain sth. such as respect, attention or a high price because of your position or qualities",
+        "zh": "赢得，获得，博得",
+        "ipa": "/kəˈmɑːnd/"
+      },
+      {
+        "form": "combined",
+        "headword": "combined",
+        "pos": "adj.",
+        "meaning": "合计的，联合的，组合的",
+        "definition": "put, added or joined together",
+        "zh": "合计的，联合的，组合的",
+        "ipa": "/kəmˈbaɪnd/"
+      },
+      {
+        "form": "the depths of",
+        "headword": "the depths of sth.",
+        "pos": "phr.",
+        "meaning": "……最严重的时期，……的最低谷",
+        "definition": "when a bad feeling or situation is at its worst level",
+        "zh": "……最严重的时期，……的最低谷",
+        "ipa": ""
+      },
+      {
+        "form": "onerous",
+        "headword": "onerous",
+        "pos": "adj.",
+        "meaning": "繁重的，苛刻的，难以承担的",
+        "definition": "(formal) requiring considerable effort or causing difficulty and worry",
+        "zh": "繁重的，苛刻的，难以承担的",
+        "ipa": "/ˈəʊnərəs/"
+      },
+      {
+        "form": "seal of approval",
+        "headword": "seal of approval",
+        "pos": "phr.",
+        "meaning": "认可，正式支持，背书",
+        "definition": "If you give sth. your seal of approval, you say that you approve of it, especially officially.",
+        "zh": "认可，正式支持，背书",
+        "ipa": ""
+      },
+      {
+        "form": "calamity",
+        "headword": "calamity",
+        "pos": "n.",
+        "meaning": "灾难，灾祸，重大不幸",
+        "definition": "(formal) an event that causes serious damage, suffering or loss",
+        "zh": "灾难，灾祸，重大不幸",
+        "ipa": "/kəˈlæməti/"
+      },
+      {
+        "form": "leanings",
+        "headword": "leaning",
+        "pos": "n.",
+        "meaning": "倾向，偏好，倾向性观点",
+        "definition": "a tendency to support or favour a particular opinion, belief or political position",
+        "zh": "倾向，偏好，倾向性观点",
+        "ipa": "/ˈliːnɪŋ/"
+      },
+      {
+        "form": "eschewed",
+        "headword": "eschew",
+        "pos": "v.",
+        "meaning": "避开，回避，摒弃",
+        "definition": "(formal) to deliberately avoid or choose not to use sth.",
+        "zh": "避开，回避，摒弃",
+        "ipa": "/ɪsˈtʃuː/"
+      },
+      {
+        "form": "pushed back against",
+        "headword": "push back against sth.",
+        "pos": "phr.",
+        "meaning": "抵制，反对，抗拒",
+        "definition": "to resist or express opposition to an idea, decision or demand",
+        "zh": "抵制，反对，抗拒",
+        "ipa": ""
+      },
+      {
+        "form": "disclose",
+        "headword": "disclose",
+        "pos": "v.",
+        "meaning": "披露，公开，透露",
+        "definition": "(formal) to make previously secret or unknown information available to others",
+        "zh": "披露，公开，透露",
+        "ipa": "/dɪsˈkləʊz/"
+      },
+      {
+        "form": "proposed",
+        "headword": "proposed",
+        "pos": "adj.",
+        "meaning": "拟议的，提议的，建议的",
+        "definition": "a proposed change, plan, development, etc. is one that has been formally suggested to an official person or group",
+        "zh": "拟议的，提议的，建议的",
+        "ipa": "/prəˈpəʊzd/"
+      }
+    ],
+    "exerciseVocabularyPrompts": [
+      "freedom to choose what you do or say",
+      "a person’s typical expression or appearance"
+    ],
+    "exerciseChoicePrompt": "Which of the following underlined words is closest in meaning to the one in the sentence “As much as Mr. Buffett was known for his folksiness, his rare public displays of steel are etched into the wider public consciousness.”?",
+    "exerciseChoiceMarked": [
+      "etched"
+    ],
+    "exerciseOptions": [
+      {
+        "label": "A",
+        "text": "The artist etched his initials onto a silver ring.",
+        "marked": [
+          "etched"
+        ],
+        "zh": "在银戒指上刻字"
+      },
+      {
+        "label": "B",
+        "text": "Her face was etched with tiredness.",
+        "marked": [
+          "etched"
+        ],
+        "zh": "脸上显出倦容"
+      },
+      {
+        "label": "C",
+        "text": "The events of that day are forever etched in my memory.",
+        "marked": [
+          "etched"
+        ],
+        "zh": "深深印在记忆里"
+      },
+      {
+        "label": "D",
+        "text": "The acid gradually etched away the surface of the metal.",
+        "marked": [
+          "etched"
+        ],
+        "zh": "逐渐腐蚀金属"
+      }
+    ],
+    "exerciseTranslationPrompt": "鉴于他所取得的非凡成功，董事和股东们赋予了他几乎在任何上市公司都无法比拟的巨大自主权，任由他按自己的方式经营公司，几乎不受任何制衡。",
+    "answerVocabularyList": [
+      "latitude",
+      "mien"
+    ],
+    "answerChoice": "C",
+    "answerTranslation": "The directors and shareholders gave him wide latitude unmatched nearly at any publicly traded company to run it as was his wont, with few checks and balances, given his extraordinary success."
+  },
+  {
+    "key": "dec1217",
+    "date": "2026.12.17",
+    "period": "2026年12月",
+    "folder": "残疾学生可以延长考试时间，这公平吗？",
+    "titleZh": "残疾学生可以延长考试时间，这公平吗？",
+    "title": "Accommodation Nation",
+    "topicEn": "Education",
+    "topicZh": "教育",
+    "byline": "By Rose Horowitch, The Atlantic, Published December 2, 2025",
+    "url": "https://www.theatlantic.com/magazine/2026/01/elite-university-student-accommodation/684946/",
+    "paragraphs": [
+      "America’s colleges have an extra-time-on-tests problem.",
+      "Administering an exam used to be straightforward: All a college professor needed was an open room and a stack of blue books. At many American universities, this is no longer true. Professors now struggle to accommodate the many students with an official disability designation, which may entitle them to extra time, a distraction-free environment, or the use of otherwise-prohibited technology. The University of Michigan has two centers where students with disabilities can take exams, but they frequently fill to capacity, leaving professors scrambling to find more desks and proctors. Juan Collar, a physicist at the University of Chicago, told me that so many students now take their exams in the school’s low-distraction testing outposts that they have become more distracting than the main classrooms.",
+      "Accommodations in higher education were supposed to help disabled Americans enjoy the same opportunities as everyone else. No one should be kept from taking a class, for example, because they are physically unable to enter the building where it’s taught. Over the past decade and a half, however, the share of students at selective universities who qualify for accommodations—often, extra time on tests—has grown at a breathtaking pace. At the University of Chicago, the number has more than tripled over the past eight years; at UC Berkeley, it has nearly quintupled over the past 15 years.",
+      "The increase is driven by more young people getting diagnosed with conditions such as ADHD, anxiety, and depression, and by universities making the process of getting accommodations easier. The change has occurred disproportionately at the most prestigious and expensive institutions. At Brown and Harvard, more than 20 percent of undergraduates are registered as disabled. At Amherst, that figure is 34 percent. Not all of those students receive accommodations, but researchers told me that most do. The schools that enroll the most academically successful students, in other words, also have the largest share of students with a disability that could prevent them from succeeding academically.",
+      "“You hear ‘students with disabilities’ and it’s not kids in wheelchairs,” one professor at a selective university, who requested anonymity because he doesn’t have tenure, told me. “It’s just not. It’s rich kids getting extra time on tests.”",
+      "Even as poor students with disabilities still struggle to get necessary provisions, elite universities have entered an age of accommodation. Instead of leveling the playing field, the system has put the entire idea of fairness at risk.",
+      "Forty years ago, students with disabilities could count on few protections in higher education. Federal law prohibited discrimination against disabled students, but in practice schools did little to address their needs. Michael Ashley Stein, a disability-rights expert who teaches at Harvard Law, recalled the challenges of attending law school as a student using a wheelchair in the 1980s. “I sat in the back of the classroom, could not enter certain buildings in a normal way, became the first person on the law review with a disability, and dragged myself up the stairs,” he told me.",
+      "The Americans with Disabilities Act, passed in 1990, was meant to make life fairer for people like Stein. The law required public and private institutions to provide reasonable accommodations to individuals with “a physical or mental impairment” that “substantially limits one or more major life activities.”",
+      "Change was slow at first, in part because Supreme Court rulings narrowed the scope of the law. Professors I spoke with told me that, even in the early 2000s, they taught only a handful of students with disabilities. Then, in 2008, Congress amended the ADA to restore the law’s original intent. The government broadened the definition of disability, effectively expanding the number of people the law covered. It also included a list of major life activities that could be disrupted by a disability (“learning, reading, concentrating, thinking,” among others) and clarified that individuals were protected under the ADA even if their impairment didn’t severely restrict their daily life.",
+      "In response to the 2008 amendments, the Association on Higher Education and Disability (AHEAD), an organization of disability-services staff, released guidance urging universities to give greater weight to students’ own accounts of how their disability affected them, rather than relying solely on a medical diagnosis. “Requiring extensive medical and scientific evidence perpetuates a deviance model of disability, undervalues the individual’s history and experience with disability and is inappropriate and burdensome under the revised statute and regulations,” AHEAD wrote.",
+      "Schools began relaxing their requirements. A 2013 analysis of disability offices at 200 postsecondary institutions found that most “required little” from a student besides a doctor’s note in order to grant accommodations for ADHD. At the same time, getting such a note became easier. In 2013, the American Psychiatric Association expanded the definition of ADHD. Previously, the threshold for diagnosis had been “clear evidence of clinically significant impairment.” After the release of the DSM-5, the symptoms needed only to “interfere with, or reduce the quality” of, academic functioning.",
+      "Lindstrom worries that the system encourages students to see themselves as less capable than they actually are. By attributing all of their difficulties to a disability, they are pathologizing normal challenges. “When it comes to a disorder like ADHD, we all have those symptoms sometimes,” Lindstrom told me. “But most of us aren’t impaired by them.”"
+    ],
+    "paragraphTranslations": [
+      "美国大学正面临一个难题，越来越多学生需要延长考试时间。",
+      "过去组织考试很简单，大学老师只需要一间空教室和一摞蓝皮答题册。如今在美国许多大学，情况已大不相同。大量学生获得了正式的残障认定，可能有权延长考试时间、在不受干扰的环境中应试，或使用通常禁用的技术设备。教授们为满足这些需求颇费周折。密歇根大学有两个供残障学生应试的中心，却常常满员，教授们只得赶忙四处寻找更多课桌和监考人员。芝加哥大学物理学家胡安·科利亚尔告诉我，如今到学校专为减少干扰而设的考点参加考试的学生太多，那里反而比普通教室还让人分心。",
+      "高等教育中的便利措施，本意是让有残障的美国人享有与其他人相同的机会。比如，谁都不应因为身体条件所限进不了教学楼，就无法修读某门课。然而，过去十五年来，在录取严格的大学里，有资格获得便利措施（通常是延长考试时间）的学生比例增长惊人。芝加哥大学的相关人数在过去八年里增至原来的三倍多，加州大学伯克利分校则在过去十五年里增至近五倍。",
+      "增长一方面是因为更多年轻人被诊断出注意缺陷多动障碍（ADHD）、焦虑症和抑郁症等，另一方面是因为大学简化了申请手续。这一变化在声望最高、学费最贵的院校尤为突出。布朗大学和哈佛大学登记为残障人士的本科生都超过两成，阿默斯特学院更达百分之三十四。并非所有登记的学生都享受了便利措施，但研究人员告诉我，大多数人都享受到了。换言之，招收学业最优秀学生的学校里，可能因残障而难以取得优异成绩的学生占比也最高。",
+      "一位任教于录取严格的大学、因尚未取得终身教职而要求匿名的教授告诉我：“听到‘残障学生’，你想到的是坐轮椅的孩子，可这里说的真不是他们。是那些能多拿考试时间的有钱人家的孩子。”",
+      "家境贫困的残障学生仍在为争取必要的支持而苦苦努力，精英大学却已进入一个处处提供便利的时代。这套制度非但没能让大家站在同一起跑线上，反而让公平这个理念本身都面临危机。",
+      "四十年前，残障学生在高等教育中能指望的保障寥寥无几。联邦法律虽禁止歧视残障学生，学校实际上却很少照顾他们的需要。在哈佛法学院任教的残障权利专家迈克尔·阿什利·斯坦回忆起上世纪八十年代坐轮椅读法学院的艰辛。他告诉我：“我坐在教室后排，没法从正常通道进入某些楼。我成了法律评论编辑部第一名残障成员，还得靠双手把自己拖上楼梯。”",
+      "一九九〇年通过的《美国残疾人法》（ADA）旨在让斯坦这样的人得到更公平的待遇。法律要求公私机构为那些因“身体或精神损伤”而使“一项或多项主要生活活动受到实质性限制”的人提供合理便利。",
+      "最初进展缓慢，部分原因是最高法院的裁决缩小了法律适用范围。受访教授说，即便到了二十一世纪初，他们教过的残障学生也屈指可数。二〇〇八年，国会修订了这部法律，以恢复立法初衷。政府放宽了残障的定义，实际上扩大了受保护人群的范围。修正案还列举了可能受残障影响的主要生活活动，包括学习、阅读、集中注意力和思考等，并明确即使损伤并未严重限制个人的日常生活，当事人也受该法保护。",
+      "为回应二〇〇八年的修正案，由残障服务人员组成的高等教育与残障协会（AHEAD）发布指引，敦促大学更加重视学生本人对残障如何影响自己的陈述，避免仅凭医学诊断作判断。协会写道：“要求提供大量医学和科学证据，会延续将残障视为偏离常态的观念，轻视个人的残障史和切身经历。按修订后的法律法规，这样做既不恰当，又给人带来沉重负担。”",
+      "学校开始放宽要求。二〇一三年一项针对两百所高等院校残障服务办公室的分析发现，多数学校在批准 ADHD 相关便利措施时，除了医生证明之外，对学生“几乎没有其他要求”。与此同时，开到证明也更容易了。二〇一三年，美国精神医学学会扩大了 ADHD 的定义。以往的诊断门槛是“有明确证据表明存在具有临床意义的功能损害”。《精神障碍诊断与统计手册》第五版发布后，症状只需“干扰或降低”学业表现的质量即可。",
+      "林德斯特伦担心，这套制度让学生低估自己的能力。他们把遇到的一切困难都归因于残障，便把正常挑战也当成了病症。林德斯特伦告诉我：“像 ADHD 这样的障碍，它的那些症状我们每个人偶尔都会有。可我们大多数人的功能并不会因此受损。”"
+    ],
+    "vocabulary": [
+      {
+        "form": "Administering",
+        "headword": "administer",
+        "pos": "v.",
+        "meaning": "监管（国家、法律、考试等）",
+        "definition": "If someone administers sth. such as a country, the law, or a test, they take responsibility for organizing and supervising it.",
+        "zh": "监管（国家、法律、考试等）",
+        "ipa": "/ədˈmɪnɪstə(r)/"
+      },
+      {
+        "form": "designation",
+        "headword": "designation",
+        "pos": "n.",
+        "meaning": "指定，划定，授予（某种身份/ 用途）",
+        "definition": "(formal) the action of choosing a person or thing for a particular purpose, or of giving them or it a particular status",
+        "zh": "指定，划定，授予（某种身份/ 用途）",
+        "ipa": "/ˌdezɪɡˈneɪʃn/"
+      },
+      {
+        "form": "entitle",
+        "headword": "entitle",
+        "pos": "v.",
+        "meaning": "使享有权利，使有资格",
+        "definition": "to give sb. the right to have or to do sth.",
+        "zh": "使享有权利，使有资格",
+        "ipa": "/ɪnˈtaɪtl/"
+      },
+      {
+        "form": "capacity",
+        "headword": "capacity",
+        "pos": "n.",
+        "meaning": "容量，容纳量",
+        "definition": "the number of things or people that a container or space can hold",
+        "zh": "容量，容纳量",
+        "ipa": "/kəˈpæsəti/"
+      },
+      {
+        "form": "scrambling",
+        "headword": "scramble",
+        "pos": "v.",
+        "meaning": "仓促艰难地完成，勉强做成",
+        "definition": "to manage to achieve sth. with difficulty, or in a hurry, without much control",
+        "zh": "仓促艰难地完成，勉强做成",
+        "ipa": "/ˈskræmbl/"
+      },
+      {
+        "form": "proctors",
+        "headword": "proctor",
+        "pos": "n.",
+        "meaning": "监考员，监考人",
+        "definition": "a person who watches people while they are taking an exam to make sure that they have everything they need, that they keep to the rules, etc.",
+        "zh": "监考员，监考人",
+        "ipa": "/ˈprɒktə(r)/"
+      },
+      {
+        "form": "outposts",
+        "headword": "outpost",
+        "pos": "n.",
+        "meaning": "前哨站，边远据点",
+        "definition": "a group of buildings in a place far from cities or towns, usually established as a military camp or a place for trade",
+        "zh": "前哨站，边远据点",
+        "ipa": "/ˈaʊtpəʊst/"
+      },
+      {
+        "form": "selective",
+        "headword": "selective",
+        "pos": "adj.",
+        "meaning": "审慎挑选的，择优的，有选择性的",
+        "definition": "tending to be careful about what or who you choose",
+        "zh": "审慎挑选的，择优的，有选择性的",
+        "ipa": "/sɪˈlektɪv/"
+      },
+      {
+        "form": "breathtaking",
+        "headword": "breathtaking",
+        "pos": "adj.",
+        "meaning": "令人震撼的，激动人心的，惊人的",
+        "definition": "very impressive, exciting, or surprising",
+        "zh": "令人震撼的，激动人心的，惊人的",
+        "ipa": "/ˈbreθteɪkɪŋ/"
+      },
+      {
+        "form": "tripled",
+        "headword": "triple",
+        "pos": "v.",
+        "meaning": "（使）增至三倍",
+        "definition": "to become, or to make sth., three times as much or as many",
+        "zh": "（使）增至三倍",
+        "ipa": "/ˈtrɪpl/"
+      },
+      {
+        "form": "quintupled",
+        "headword": "quintuple",
+        "pos": "v.",
+        "meaning": "（使）增至五倍",
+        "definition": "to become five times bigger; to make sth. five times bigger",
+        "zh": "（使）增至五倍",
+        "ipa": "/ˈkwɪntjʊpl/"
+      },
+      {
+        "form": "disproportionately",
+        "headword": "disproportionately",
+        "pos": "adv.",
+        "meaning": "不成比例地",
+        "definition": "in a way that is too large or too small when compared with sth. else",
+        "zh": "不成比例地",
+        "ipa": "/ˌdɪsprəˈpɔːʃənətli/"
+      },
+      {
+        "form": "prestigious",
+        "headword": "prestigious",
+        "pos": "adj.",
+        "meaning": "有声望的，声誉卓著的",
+        "definition": "respected and admired as very important or of very high quality",
+        "zh": "有声望的，声誉卓著的",
+        "ipa": "/preˈstɪdʒəs/"
+      },
+      {
+        "form": "enroll",
+        "headword": "enroll",
+        "pos": "v.",
+        "meaning": "报名，注册，招收",
+        "definition": "to arrange for yourself or for sb. else to officially join a course, school, etc.",
+        "zh": "报名，注册，招收",
+        "ipa": "/ɪnˈrəʊl/"
+      },
+      {
+        "form": "anonymity",
+        "headword": "anonymity",
+        "pos": "n.",
+        "meaning": "匿名，不公开姓名",
+        "definition": "the state of remaining unknown to most other people",
+        "zh": "匿名，不公开姓名",
+        "ipa": "/ˌænəˈnɪməti/"
+      },
+      {
+        "form": "tenure",
+        "headword": "tenure",
+        "pos": "n.",
+        "meaning": "终身任职权，（高校）终身教职",
+        "definition": "the right to stay permanently in your job, especially as a teacher at a university",
+        "zh": "终身任职权，（高校）终身教职",
+        "ipa": "/ˈtenjə(r)/"
+      },
+      {
+        "form": "provisions",
+        "headword": "provision",
+        "pos": "n.",
+        "meaning": "供给，提供",
+        "definition": "the act of supplying sb. with sth. that they need or want",
+        "zh": "供给，提供",
+        "ipa": "/prəˈvɪʒn/"
+      },
+      {
+        "form": "leveling the playing field",
+        "headword": "level the playing field",
+        "pos": "phr.",
+        "meaning": "创造公平竞争的环境，营造公平竞争的舞台",
+        "definition": "to create a situation where everyone has the same opportunities",
+        "zh": "创造公平竞争的环境，营造公平竞争的舞台",
+        "ipa": ""
+      },
+      {
+        "form": "count on",
+        "headword": "count on sb./sth.",
+        "pos": "phr.",
+        "meaning": "依靠，指望",
+        "definition": "to trust sb. to do sth. or to be sure that sth. will happen",
+        "zh": "依靠，指望",
+        "ipa": ""
+      },
+      {
+        "form": "address",
+        "headword": "address",
+        "pos": "v.",
+        "meaning": "处理，应对，着手解决",
+        "definition": "(formal) to think about a problem or a situation and decide how you are going to deal with it",
+        "zh": "处理，应对，着手解决",
+        "ipa": "/əˈdres/"
+      },
+      {
+        "form": "impairment",
+        "headword": "impairment",
+        "pos": "n.",
+        "meaning": "损伤，损害",
+        "definition": "an injury, illness or condition that means that part of your body or brain does not work as it normally would or as it does in most people",
+        "zh": "损伤，损害",
+        "ipa": "/ɪmˈpeəmənt/"
+      },
+      {
+        "form": "rulings",
+        "headword": "ruling",
+        "pos": "n.",
+        "meaning": "（权威人士，尤指法官作出的）正式裁决、裁定",
+        "definition": "an official decision made by sb. in a position of authority, especially a judge",
+        "zh": "（权威人士，尤指法官作出的）正式裁决、裁定",
+        "ipa": "/ˈruːlɪŋ/"
+      },
+      {
+        "form": "amended",
+        "headword": "amend",
+        "pos": "v.",
+        "meaning": "修改，修订",
+        "definition": "to change a law, document, statement, etc. slightly in order to correct a mistake or to improve it",
+        "zh": "修改，修订",
+        "ipa": "/əˈmend/"
+      },
+      {
+        "form": "give greater weight to",
+        "headword": "give weight to sth.",
+        "pos": "phr.",
+        "meaning": "重视某事，认为某事具有重要性",
+        "definition": "to consider sth. important or to give it a lot of importance when making a decision or forming an opinion",
+        "zh": "重视某事，认为某事具有重要性",
+        "ipa": ""
+      },
+      {
+        "form": "perpetuates",
+        "headword": "perpetuate",
+        "pos": "v.",
+        "meaning": "使（不好的局面、观念等）长期持续下去，使长存",
+        "definition": "(formal) to make sth. such as a bad situation, a belief, etc. continue for a long time",
+        "zh": "使（不好的局面、观念等）长期持续下去，使长存",
+        "ipa": "/pəˈpetʃueɪt/"
+      },
+      {
+        "form": "deviance",
+        "headword": "deviance",
+        "pos": "n.",
+        "meaning": "偏离常态，越轨",
+        "definition": "a difference from what most people consider to be normal or acceptable",
+        "zh": "偏离常态，越轨",
+        "ipa": "/ˈdiːviəns/"
+      },
+      {
+        "form": "burdensome",
+        "headword": "burdensome",
+        "pos": "adj.",
+        "meaning": "繁重的，难以负担的",
+        "definition": "(formal) causing worry, difficulty or hard work",
+        "zh": "繁重的，难以负担的",
+        "ipa": "/ˈbɜːdnsəm/"
+      },
+      {
+        "form": "statute",
+        "headword": "statute",
+        "pos": "n.",
+        "meaning": "成文法，法令",
+        "definition": "a law that is passed by a parliament, council, etc. and formally written down",
+        "zh": "成文法，法令",
+        "ipa": "/ˈstætʃuːt/"
+      },
+      {
+        "form": "threshold",
+        "headword": "threshold",
+        "pos": "n.",
+        "meaning": "门槛，起始临界点",
+        "definition": "the level at which sth. starts to happen or have an effect",
+        "zh": "门槛，起始临界点",
+        "ipa": "/ˈθreʃhəʊld/"
+      },
+      {
+        "form": "pathologizing",
+        "headword": "pathologize",
+        "pos": "v.",
+        "meaning": "将……病态化，将……视为病理问题",
+        "definition": "to unfairly or wrongly consider sth. or sb. as a problem, especially a medical problem",
+        "zh": "将……病态化，将……视为病理问题",
+        "ipa": "/pəˈθɒlədʒaɪz/"
+      }
+    ],
+    "exerciseVocabularyPrompts": [
+      "to create a situation where everyone has the same opportunities",
+      "causing worry, difficulty or hard work"
+    ],
+    "exerciseChoicePrompt": "In which sentence does the underlined verb have the same meaning as it does in this passage? “The University of Michigan has two centers where students with disabilities can take exams, but they frequently fill to capacity, leaving professors scrambling to find more desks and proctors.”",
+    "exerciseChoiceMarked": [
+      "scrambling"
+    ],
+    "exerciseOptions": [
+      {
+        "label": "A",
+        "text": "Alcohol seemed to have scrambled his brain.",
+        "marked": [
+          "scrambled"
+        ],
+        "zh": "使思维混乱"
+      },
+      {
+        "label": "B",
+        "text": "The chef was scrambling eggs for breakfast.",
+        "marked": [
+          "scrambling"
+        ],
+        "zh": "炒鸡蛋"
+      },
+      {
+        "label": "C",
+        "text": "He scrambled up the cliff and raced towards the car.",
+        "marked": [
+          "scrambled"
+        ],
+        "zh": "手脚并用地爬上"
+      },
+      {
+        "label": "D",
+        "text": "When the speaker canceled at the last minute, the organizers scrambled to find a replacement.",
+        "marked": [
+          "scrambled"
+        ],
+        "zh": "赶忙设法找到替补讲者"
+      }
+    ],
+    "exerciseTranslationPrompt": "修正案还列出了一系列可能受到残障影响的主要生活活动——其中包括“学习、阅读、集中注意力和思考”等——并明确规定：即使一个人的损伤没有严重限制其日常生活，他仍可能受到ADA 的保护。",
+    "answerVocabularyList": [
+      "level the playing field",
+      "burdensome"
+    ],
+    "answerChoice": "D",
+    "answerTranslation": "It also included a list of major life activities that could be disrupted by a disability (“learning, reading, concentrating, thinking,” among others) and clarified that individuals were protected under the ADA even if their impairment didn’t severely restrict their daily life."
   }
 ];

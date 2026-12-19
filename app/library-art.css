@@ -128,3 +128,19 @@
 @media(prefers-reduced-motion:reduce){
   .lily-fan .lily-cover,.lily-cover img {transition:none}
 }
+
+@media (any-pointer: fine) {
+  .library-page.library-art,
+  .library-page.library-art * {
+    cursor: url('/library-art/ice-wand.svg') 8 8, auto;
+  }
+}
+
+.library-art .wand-spark {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+  background: #d9f6ff;
+  box-shadow: 0 0 5px 1px #63bcff;
+  border-radius: 50%;
+}

@@ -408,17 +408,17 @@ const originalCourse = addDefinitionsAndExamples(String.raw`
     </header>
 
     <main>
-      <section class="slide cover-slide" id="cover" aria-labelledby="cover-title">
-        <div class="cover-content">
-          <h1 id="cover-title" class="cover-title cover-title--interactive" data-interactive-title="Write What Matters" aria-label="Write What Matters">Write What Matters</h1>
-        </div>
-        <div class="cover-books-wrap" role="group" aria-label="Six narrative writing unit books">
-          <div class="cover-book" style="--book-x: 0.933333%; --book-width: 15.933333%"><img src="https://assets.negentropylearning.com.cn/narrative-writing/assets/cover-book-01.png" width="239" height="426" alt="01 — Life and Value" draggable="false" /></div>
-          <div class="cover-book" style="--book-x: 16.933333%; --book-width: 18.066667%"><img src="https://assets.negentropylearning.com.cn/narrative-writing/assets/cover-book-02.png" width="271" height="426" alt="02 — Empathy and Justice" draggable="false" /></div>
-          <div class="cover-book" style="--book-x: 35%; --book-width: 8.933333%"><img src="https://assets.negentropylearning.com.cn/narrative-writing/assets/cover-book-03.png" width="134" height="426" alt="03 — Growth and Maturity" draggable="false" /></div>
-          <div class="cover-book" style="--book-x: 43.933333%; --book-width: 22.2%"><img src="https://assets.negentropylearning.com.cn/narrative-writing/assets/cover-book-04.png" width="333" height="426" alt="04 — Truth and Interpretation" draggable="false" /></div>
-          <div class="cover-book" style="--book-x: 66.133333%; --book-width: 16.466667%"><img src="https://assets.negentropylearning.com.cn/narrative-writing/assets/cover-book-05.png" width="247" height="426" alt="05 — Dream and Faith" draggable="false" /></div>
-          <div class="cover-book" style="--book-x: 82.6%; --book-width: 17.4%"><img src="https://assets.negentropylearning.com.cn/narrative-writing/assets/cover-book-06.png" width="261" height="426" alt="06 — Conflict and Harmony" draggable="false" /></div>
+      <section class="slide" id="cover" aria-labelledby="cover-title">
+        <div class="mist"></div>
+        <h1 id="cover-title" aria-label="Write What Matters"></h1>
+        <div class="unit-caption"></div>
+        <div class="shelf" role="group" aria-label="Six narrative writing unit books">
+          <a href="#unit-one" style="width:15.93333%"><img draggable="false" src="/wwm/01.png" alt="Life and Value"></a>
+          <a href="#unit-two" style="width:18.06667%"><img draggable="false" src="/wwm/02.png" alt="Empathy and Justice"></a>
+          <a href="#unit-three" style="width:8.93333%"><img draggable="false" src="/wwm/03.png" alt="Growth and Maturity"></a>
+          <a href="#unit-four" style="width:22.20000%"><img draggable="false" src="/wwm/04.png" alt="Truth and Interpretation"></a>
+          <a href="#unit-five" style="width:16.46667%"><img draggable="false" src="/wwm/05.png" alt="Dream and Faith"></a>
+          <a href="#unit-six" style="width:17.40000%"><img draggable="false" src="/wwm/06.png" alt="Conflict and Harmony"></a>
         </div>
       </section>
 

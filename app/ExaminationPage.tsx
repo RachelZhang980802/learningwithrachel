@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment, useEffect, useRef, useState, type CSSProperties, type KeyboardEvent } from "react";
+import { Fragment, useEffect, useRef, useState, type CSSProperties } from "react";
 import grammarData from "./examinationGrammar.json";
 import wordData from "./examinationWords.json";
 
@@ -30,63 +30,45 @@ function readSelection(): Selection {
   return { mode: params.get("mode") === "grammar" ? "grammar" : "word", article: articles.includes(requested) ? requested : "01" };
 }
 
-function ArticleMenu({ mode, selection, onChoose }: { mode: Mode; selection: Selection; onChoose: (selection: Selection) => void }) {
-  const [open, setOpen] = useState(false);
-  const root = useRef<HTMLDivElement>(null);
+function ExamHeader({ selection, onChoose }: { selection: Selection; onChoose: (selection: Selection) => void }) {
+  const menu = useRef<HTMLDivElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
-  const links = useRef<Array<HTMLAnchorElement | null>>([]);
-  const label = mode === "word" ? "Word" : "Grammar";
-
-  useEffect(() => {
-    if (!open) return;
-    const outside = (event: PointerEvent) => {
-      if (!root.current?.contains(event.target as Node)) setOpen(false);
-    };
-    document.addEventListener("pointerdown", outside);
-    return () => document.removeEventListener("pointerdown", outside);
-  }, [open]);
-
-  function moveFocus(event: KeyboardEvent<HTMLAnchorElement>, index: number) {
-    const offset = event.key === "ArrowDown" ? 1 : event.key === "ArrowUp" ? -1 : 0;
-    if (offset || event.key === "Home" || event.key === "End") {
-      event.preventDefault();
-      const next = event.key === "Home" ? 0 : event.key === "End" ? 9 : (index + offset + 10) % 10;
-      links.current[next]?.focus();
-    }
-  }
-
-  return <div ref={root} className="exam-menu"
-    onPointerEnter={event => { if (event.pointerType === "mouse") setOpen(true); }}
-    onPointerLeave={event => {
-      if (event.pointerType === "mouse" && !root.current?.contains(document.activeElement)) setOpen(false);
-    }}
-    onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setOpen(false); }}
-    onKeyDown={event => {
-      if (event.key === "Escape") { event.preventDefault(); setOpen(false); trigger.current?.focus(); }
-    }}>
-    <button ref={trigger} type="button" className={selection.mode === mode ? "is-active" : ""}
-      aria-expanded={open} aria-controls={"exam-menu-" + mode}
-      onClick={() => setOpen(true)}
-      onKeyDown={event => {
-        if (event.key === "ArrowDown" || event.key === "ArrowUp") {
-          event.preventDefault(); setOpen(true);
-          requestAnimationFrame(() => links.current[event.key === "ArrowUp" ? 9 : 0]?.focus());
-        }
-      }}>{label}<span className="exam-caret" aria-hidden="true">⌄</span></button>
-    <div id={"exam-menu-" + mode} className="exam-dropdown" hidden={!open} aria-label={label + " articles"}>
-      {articles.map((article, index) => <a key={article}
-        ref={node => { links.current[index] = node; }}
-        href={"/examination?mode=" + mode + "&article=" + article}
-        aria-current={selection.mode === mode && selection.article === article ? "page" : undefined}
-        onKeyDown={event => moveFocus(event, index)}
+  return <header className="site-header">
+    <a className="wordmark" href="/">
+      <span className="ink-mark" aria-hidden="true"><img src="https://assets.negentropylearning.com.cn/media/brand/fat-cat-wordmark.png" alt="" /></span>
+      <span className="brand-name">NegentropyLearning</span>
+    </a>
+    <nav aria-label="Global navigation">
+      <a href="/">Home</a>
+      <a href="/?open=library">Library</a>
+      <a href="/?open=inquire">Inquire Lab</a>
+      <a href="/writing-tasks">Writing</a>
+      <button ref={trigger} type="button" className="is-current" popoverTarget="exam-articles"
         onClick={event => {
-          if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-          event.preventDefault(); onChoose({ mode, article }); setOpen(false); trigger.current?.focus();
-        }}>
-        <span>Article {article}</span><small className="exam-menu-title">{articleTitles[index]}</small>
-      </a>)}
+          const bottom = event.currentTarget.closest("header")!.getBoundingClientRect().bottom;
+          menu.current?.style.setProperty("--exam-top", bottom + 8 + "px");
+        }}>Examination</button>
+    </nav>
+    <div id="exam-articles" popover="auto" ref={menu}>
+      {(["word", "grammar"] as const).map(mode => {
+        const label = mode === "word" ? "Words" : "Grammar";
+        return <section key={mode} aria-label={label}>
+          <strong>{label}</strong>
+          {articles.map((article, index) => <a key={article}
+            href={"/examination?mode=" + mode + "&article=" + article}
+            title={articleTitles[index]} aria-label={label + " " + article + " · " + articleTitles[index]}
+            aria-current={selection.mode === mode && selection.article === article ? "page" : undefined}
+            onClick={event => {
+              if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+              event.preventDefault();
+              menu.current?.hidePopover();
+              trigger.current?.focus();
+              onChoose({ mode, article });
+            }}>{article}</a>)}
+        </section>;
+      })}
     </div>
-  </div>;
+  </header>;
 }
 
 function Pager({ index, total, onChange, noun }: { index: number; total: number; onChange: (index: number) => void; noun: string }) {
@@ -237,11 +219,7 @@ export function ExaminationPage() {
   const answer = question && answers[question.id];
   return <main className={"examination-page exam-article-" + article}>
     <div className="exam-backdrop" aria-hidden="true"><img src={"/examination/article-" + article + (article === "07" ? "-cutout-complete.png" : Number(article) >= 6 ? "-cutout.png" : ".webp")} alt="" /></div>
-    <nav className="exam-nav" aria-label="Examination navigation">
-      <a className="exam-back" href="/?open=library#text">← <span>Back</span></a>
-      <ArticleMenu mode="word" selection={selection} onChoose={choose} />
-      <ArticleMenu mode="grammar" selection={selection} onChoose={choose} />
-    </nav>
+    <ExamHeader selection={selection} onChoose={choose} />
     <div ref={workspace} className="exam-workspace">
       {available ? selection.mode === "word"
         ? <WordQuiz key={key + "-" + index} card={cards[index]} index={index} total={cards.length} article={selection.article} onChange={changePosition} />

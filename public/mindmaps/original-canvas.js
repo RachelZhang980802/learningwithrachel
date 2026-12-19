@@ -20,6 +20,7 @@ function display(map) {
   document.title = map.title + " · Mindmap";
   viewport.setAttribute("aria-label", map.title + " — interactive mind map");
   document.body.style.setProperty("--paper", map.paper);
+  if (window.parent !== window) window.parent.postMessage({ type: "mindmap-paper", paper: map.paper }, location.origin);
   sheet.style.width = width + "px";
   sheet.style.height = height + "px";
   let scale = 1, x = 0, y = 0, fitted = true;

@@ -91,7 +91,7 @@ export function QuizPaperBackdrop({ scale = 1 }: { scale?: number }) {
       width="100%"
       height="100%"
       aria-hidden="true"
-      style={{ position: "absolute", inset: 0, pointerEvents: "none" }}
+      style={{ inset: 0, pointerEvents: "none" }}
     >
       <QuizPaperDefinitions scale={scale} />
       <rect width="100%" height="100%" fill="url(#quiz-reference-cream)" />

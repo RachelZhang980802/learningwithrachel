@@ -1,10 +1,9 @@
 export type ClozeGap = { root: string; answer: string };
 type StageHeading = { title: string; cue: string };
-type ClozeQuestion = { before: string; after: string; note: string };
-export type ClozeStage = StageHeading & ({ parts: string[] } | { questions: ClozeQuestion[] });
+export type ClozeStage = StageHeading & { parts: string[] };
 export type ClozeExercise = { title: string; sourceTitle: string; instructions?: string; gaps: ClozeGap[]; stages: ClozeStage[] };
 
-type DraftStage = StageHeading & ({ passage: string } | { questions: { prompt: string; note: string }[] });
+type DraftStage = StageHeading & { passage: string };
 type Draft = { title: string; sourceTitle: string; instructions?: string; stages: DraftStage[] };
 
 // Each stage tests five distinct entries from the article's highlighted vocabulary.
@@ -42,106 +41,22 @@ const draft: Record<string, Draft> = {
       {
         title: "A grandfather who never slowed down",
         cue: "Paragraphs 1–2",
-        questions: [
-          {
-            prompt: "Long after his friends had died, the grandfather still had the [[energetic:energy]] to mow the lawn on a hot summer afternoon.",
-            note: "第 1 段 · 形容词 energetic 变为名词 energy。have the energy to do something 表示有精力做某事。",
-          },
-          {
-            prompt: "The grandson often had to wrestle the mower away from the old man, who [[insist …:insisted on]] cutting the grass himself.",
-            note: "第 1 段 · insist on doing something 表示坚持要做某事。on 后接 cutting，himself 点明祖父坚持亲自割草。",
-          },
-          {
-            prompt: "His grandfather’s strength was something the boy [[take … for …:took for granted]]. He had never known him any other way.",
-            note: "第 1 段 · take something for granted 表示把某事视为理所当然。宾语 something 在前面，空里填过去式 took 和 for granted。",
-          },
-          {
-            prompt: "His grandfather was just as [[argue:argumentative]] at the synagogue as he was at the bakery, where he often shouted at his fellow workers.",
-            note: "第 2 段 · 动词 argue 变为形容词 argumentative，形容一个人爱争辩。as…as… 把祖父在两个地方的脾气联系起来。",
-          },
-          {
-            prompt: "Even a distant war held the old man’s attention. Whenever a war report came on TV, he [[turn …:turned up]] the volume.",
-            note: "第 2 段 · turn up the volume 表示把音量调大。讲过去的习惯用 turned up，宾语换成代词时说 turned it up。",
-          },
-        ],
+        passage: "Long after the last of his friends had died, the narrator’s grandfather still had the [[energetic:energy]] to mow the lawn on a hot summer afternoon. In fact, he [[insist …:insisted on]] doing it himself, and the boy usually had to wrestle the mower from his grip. Such strength was something the boy [[take … for …:took for granted]] because he had seen it all his life. The old man was just as [[argue:argumentative]] at the synagogue as he was at the bakery. Even a conflict far away drew him in. Whenever the news turned to war, he [[turn …:turned up]] the volume on the television.",
       },
       {
         title: "What the boy heard at bedtime",
         cue: "Paragraphs 3–4",
-        questions: [
-          {
-            prompt: "The bedtime lessons were the boy’s own idea. He [[voluntary:voluntarily]] took on the job of explaining things like electricity to his grandfather.",
-            note: "第 3 段 · voluntary 是形容词。这里用副词 voluntarily 修饰 took on，说明孩子是主动当起老师的。",
-          },
-          {
-            prompt: "A soft whistle followed by a puff of breath was [[character:characteristic]] of the old man’s snoring. The boy knew the sound well.",
-            note: "第 4 段 · 名词 character 变为形容词 characteristic。be characteristic of 表示某种表现是……的典型特征。",
-          },
-          {
-            prompt: "Even in his sleep, the grandfather had an [[explode:explosive]] temper. The boy learned to swear in two languages just by sharing his room.",
-            note: "第 4 段 · 动词 explode 变为形容词 explosive。an explosive temper 是一点就着的脾气，祖父说梦话时也会突然发怒。",
-          },
-          {
-            prompt: "The boy heard the curses at bedtime, but the grudges behind them [[stretch …:stretched back]] some seventy years.",
-            note: "第 4 段 · stretch back 用来追溯时间。这里用过去式 stretched back。some seventy years 是“大约七十年”。",
-          },
-          {
-            prompt: "What once sounded like radio static took on an almost [[music:musical]] quality in the grandson’s memory.",
-            note: "第 4 段 · 名词 music 变为形容词 musical，修饰 quality。小时候像杂音的梦话，后来在孙子的记忆里竟有了乐感。",
-          },
-        ],
+        passage: "As soon as the boy could read, he [[voluntary:voluntarily]] took on the role of teacher. At bedtime he would explain electricity to his grandfather, who had already put in twelve hours at work. Within minutes the boy would hear a soft whistle ending in a great puff of breath, a sound that was [[character:characteristic]] of his grandfather’s snoring. Even in sleep, the old man’s [[explode:explosive]] temper found an outlet. He cursed enemies in English and Yiddish over grievances that [[stretch …:stretched back]] some seventy years. To the child those outbursts were like radio static. In the grown man’s memory they had an almost [[music:musical]] quality.",
       },
       {
         title: "Roommates again in Ann Arbor",
         cue: "Paragraphs 5–7",
-        questions: [
-          {
-            prompt: "When he left for college, the narrator [[switch …:switched to]] roommates his own age. He and his grandfather shared a home again when he was in graduate school.",
-            note: "第 5 段 · switch to 后接新选择。这里从与祖父同住改为和同龄人同住，叙事用过去式 switched。",
-          },
-          {
-            prompt: "The grandfather had been one of the neighborhood’s [[inhabit:inhabitants]] for more than fifty years. With his old friends gone, he felt like a stranger there again.",
-            note: "第 5 段 · 动词 inhabit 变为指人的名词 inhabitant。one of 后接复数 inhabitants，指街区的居民。",
-          },
-          {
-            prompt: "The two men got along easily despite the sixty years between them. In his grandson, the old man had found a [[congeniality:congenial]] companion.",
-            note: "第 5 段 · 名词 congeniality 变为形容词 congenial。a congenial companion 是相处起来舒服、合得来的伙伴。",
-          },
-          {
-            prompt: "The grandson meant to keep studying, but sometimes he [[doze …:dozed off]] on the couch with his book still open in his lap.",
-            note: "第 7 段 · doze off 指不知不觉睡着，强调从醒到睡的那一刻。书还摊在腿上，正是这个短语的线索。",
-          },
-          {
-            prompt: "The old man picked up a pencil to [[mockingly:mock]] his grandson’s study habits. He began marking his newspaper just as the student marked his books.",
-            note: "第 7 段 · 副词 mockingly 变为动词 mock。to mock 表示拿笔的目的。祖父模仿孙子画线，是在取笑他的学习方式。",
-          },
-        ],
+        passage: "When he left for college, the narrator [[switch …:switched to]] roommates his own age. By the time he was in graduate school, his grandfather felt like a stranger in a community where he had been one of the [[inhabit:inhabitants]] for over half a century. His old friends were gone, and the most [[congeniality:congenial]] companion he could find was his grandson. So the two shared an apartment in Ann Arbor. The old man did most of the housework while his grandson studied for his exams. The student sometimes [[doze …:dozed off]] on the couch with a book in his lap. To imitate the student’s habit of highlighting passages, his grandfather would mark his newspaper with a pencil to [[mockingly:mock]] what the young man called work.",
       },
       {
         title: "Who was looking after whom?",
         cue: "Paragraphs 8–11",
-        questions: [
-          {
-            prompt: "His grandfather eventually joined the family in Houston despite his [[reluctant:reluctance]] to pack up and move yet again.",
-            note: "第 8 段 · 形容词 reluctant 变为名词 reluctance。despite his reluctance to move 表明他心里不愿搬，最后还是去了。",
-          },
-          {
-            prompt: "The family’s days began to revolve around the hospital after the narrator’s wife [[strike … with:was stricken with]] a serious neurological illness.",
-            note: "第 9 段 · be stricken with an illness 是描述突患重病的书面表达。妻子是患病的人，过去时用 was stricken with。",
-          },
-          {
-            prompt: "During his wife’s illness, the narrator withdrew from the people around him. He [[lose … with:lost touch with]] his friends and even his own children.",
-            note: "第 9 段 · lose touch with someone 表示逐渐失去联系。即使是家人，也可能在情感上疏远。过去式是 lost。",
-          },
-          {
-            prompt: "For about two years the grandson felt deeply [[depression:depressed]]. Eventually he began to join his grandfather in the everyday work of caring for the family.",
-            note: "第 9–10 段 · 名词 depression 变为形容词 depressed，放在 felt 后描述孙子的感受。depressing 则形容令人消沉的事物。",
-          },
-          {
-            prompt: "There was something [[irony:ironic]] about the way their roles turned out. The grandson had planned to care for his aging grandfather, yet it was the old man who kept the household going.",
-            note: "第 9–11 段 · 名词 irony 变为形容词 ironic，放在 something 后面。原先打算照顾别人的人最后需要帮助，这种反差就是文中的 irony。",
-          },
-        ],
+        passage: "Despite his [[reluctant:reluctance]] to move again, the old man joined his grandson’s family in Houston. The narrator expected to care for him there. Then his wife [[strike … with:was stricken with]] a serious neurological disease, and hospital visits came to dominate family life. He [[lose … with:lost touch with]] his friends, his work and even his children. For about two years he felt deeply [[depression:depressed]]. All the while, his grandfather took out the rubbish, played with the children and mowed the lawn. What was [[irony:ironic]] about this arrangement was that the man who had expected to give help was the one receiving it.",
       },
     ],
   },
@@ -151,22 +66,22 @@ const draft: Record<string, Draft> = {
       {
         title: "A stranger on the train",
         cue: "What does Matti observe before he starts making guesses?",
-        passage: "At rush hour, people [[move about:moved about]] on the busy streets of the provincial town, hurrying from one place to another. The trains grew crowded as passengers kept [[pack:packing]] into the carriages. On board, many men [[bury one's face in:buried their faces in]] their newspapers, hidden from view behind the pages. Saxon paid little attention to others because of his [[absorbed:absorption]] in the sports news. Taking a later train helped him get his usual corner seat. Matti studied him and made guesses about how an Englishman [[typical:typically]] dressed, imagining what most English men wore.",
+        passage: "As crowds [[move about:moved about]] in the town at rush hour, passengers were [[pack:packing]] into trains. Many men [[bury one's face in:buried their faces in]] their newspapers. James Saxon had waited for the 5:24 train to be sure of a corner seat, and his apparent [[absorbed:absorption]] in the sports news made him seem indifferent to the crowd. To Matti, a visitor from Finland, this passenger offered a chance to see how an Englishman [[typical:typically]] dressed and behaved.",
       },
       {
         title: "From clues to guesses",
         cue: "Which details does Matti use to invent the stranger's story?",
-        passage: "Matti expected an Englishman to have a moustache, but this man had [[shave:shaved]] so closely that there was no trace of facial hair. The man listened to others and said little. Matti mistook that quiet [[reserved:reserve]] for a national trait. He had expected hair much [[fair:fairer]] than the dark curls he saw. When the stranger [[frown:frowned]], drawing his eyebrows together, Matti assumed he looked worried. The sharp creases in the trousers showed that they had been [[press:pressed]] with an iron.",
+        passage: "Matti had expected a moustache, yet the stranger looked as though he had just [[shave:shaved]]. He took the man’s quiet [[reserved:reserve]] as evidence that he was English, but his dark curls puzzled him. Surely an Englishman’s hair would be much [[fair:fairer]] than that? The stranger [[frown:frowned]] slightly, and Matti began to imagine worries behind that serious expression. Even the clothes offered conflicting clues. The suit was old and out of shape, yet the trousers had been neatly [[press:pressed]].",
       },
       {
         title: "A car at the station",
         cue: "What finally makes Matti question his assumptions?",
-        passage: "So much had been crammed into Saxon's briefcase that its sides had [[bulge:bulged]] out and the fastener would not close. The letters J. S. on the case were the owner's [[initial:initials]], the first letters of his two names. Matti guessed that his name was John Smith. At the station, Matti found his ticket. After he had [[give sth up:given it up]] to the ticket collector, he looked for Geoffrey's car. Beside a Rolls-Royce stood a man in a driver's [[uniformed:uniform]], dressed for his job. The stranger from the train was being [[chauffeur:chauffeured]] away, with a driver at the wheel.",
+        passage: "The stranger’s briefcase [[bulge:bulged]] so much that the zip would not close properly. From the [[initial:initials]] J. S. on the case, Matti guessed that the man might be John Smith. At Lakewell Junction, Matti had trouble finding his own ticket in a bulging pocket. Once he had [[give sth up:given it up]] to the collector, he and Geoffrey went to look for Geoffrey’s father’s car. Nearby, a man in a driver’s [[uniformed:uniform]] held open the door of a Rolls-Royce. Was the poorly paid clerk of Matti’s imagination really about to be [[chauffeur:chauffeured]] away?",
       },
       {
         title: "What Geoffrey knows",
         cue: "Which facts overturn Matti's guesses about wealth, marriage and nationality?",
-        passage: "Matti had imagined that Saxon's wife and children lived in [[miserable:misery]]. Matti was surprised by Saxon's [[bachelor:bachelorhood]], the fact that he had never married. Saxon lived in a luxury flat on one of the building's upper [[storey:storeys]]. Saxon was of [[Finn:Finnish]] descent, with both parents from Finland. His original name was Jussi Saksalainen. He gained British citizenship through [[naturalise:naturalisation]], the legal process that made him a British subject.",
+        passage: "Matti had pictured a wife and children living in [[miserable:misery]] on a clerk’s wages. Geoffrey’s account of Sir James Saxon’s wealth and [[bachelor:bachelorhood]] disposed of both guesses at once. He lived in a luxury flat on the fourth [[storey:storey]] of a building. Even the supposed Englishman’s family background came as a surprise. Both parents were [[Finn:Finnish]], and Jussi Saksalainen had become a British subject by [[naturalise:naturalisation]]. As for that interest in cricket, Geoffrey said Saxon had none.",
       },
     ],
   },
@@ -176,22 +91,22 @@ const draft: Record<string, Draft> = {
       {
         title: "Breaking with custom",
         cue: "Why is Akira's visit so unusual?",
-        passage: "Akira bypassed the usual [[form:formalities]] that families observed when a marriage was proposed. Without anyone to speak on his behalf, he [[approach:approached]] Chie himself at her home. In such matters, [[go-between:go-betweens]] were normally asked to carry messages between the two sides. Even before deciding whether to grant permission, Chie had to be open to hearing Akira out. The opening question asks how a matchmaker might have affected her [[receptive:receptivity]] to his request. Before Chie met him, the maid brought her one of his [[calling card:calling cards]], with his name and address on it.",
+        passage: "Akira dispensed with the usual [[form:formalities]] of a marriage proposal when he [[approach:approached]] Chie himself. Ordinarily the families would have relied on intermediaries known as [[go-between:go-betweens]]. Would following that custom have increased Chie’s [[receptive:receptivity]] to his proposal? On the rainy evening of his visit, Chie was reading with Naomi when the maid brought in Akira’s [[calling card:calling card]]. At the sound of his name, Naomi drew a sharp breath.",
       },
       {
         title: "An unexpected opportunity",
         cue: "Why does he speak now, and how does Chie hear him?",
-        passage: "Akira apologized for [[disruption:disrupting]] Chie's quiet evening. He said his business was too [[urgency:urgent]] to wait another day. He addressed her [[deferential:deferentially]], speaking with the respect expected of a guest asking an elder for a favour. He had come after [[receive word:receiving word]] of a position as a dentist in Seattle. Chie was initially [[amusement:amused]] by his solemn manner. She smiled as a mother might at a child who was taking himself too seriously.",
+        passage: "Akira began by apologizing for [[disruption:disrupting]] the evening. His business was [[urgency:urgent]], he said, and when Chie invited him in, he replied that he did not want to trouble her. He glanced up [[deferential:deferentially]] as he explained why he had come in person. After [[receive word:receiving word]] of an opportunity to serve as a dentist in Seattle, he had little time to spare. Chie was [[amusement:amused]] by the young man’s formal little speech. What could a job in America possibly have to do with her?",
       },
       {
         title: "The marriage proposal",
         cue: "What decision is Akira asking Chie to make?",
-        passage: "Akira finally revealed that he was [[ask for sb's hand:asking for Naomi's hand]] in marriage. He worried that asking directly might be considered [[unseemliness:unseemly]] conduct for a suitor. It broke the rules of proper etiquette even though he spoke politely. Whether he spoke himself or sent a messenger, the decision [[come down to:came down to]] whether Chie would give her approval. He said he would join Naomi's family as a yoshi once Chie had [[consent:consented]] to the marriage. She was the one who could give him permission. Otherwise, he spoke of going to America and [[secure:securing]] a new home for his bride.",
+        passage: "Only when Akira explained that he was [[ask for sb's hand:asking for Naomi's hand]] in marriage did Chie understand. He knew that bypassing a matchmaker might seem [[unseemliness:unseemly]], but either approach ultimately [[come down to:came down to]] the same question. Would Naomi’s mother approve? If Chie [[consent:consented]] to the marriage, he would join the House of Fuji as Naomi’s yoshi. Without her approval, he would have to go to America with the aim of [[secure:securing]] a new home for his bride.",
       },
       {
         title: "Naomi speaks",
         cue: "What does Naomi's answer show about her own intentions?",
-        passage: "By then Akira felt he had [[make one's point:made his point]] about why the choice of messenger did not matter. His change of tone was [[abruptly:abrupt]]. His voice softened in an instant as he apologized. Chie knew that Naomi stood to [[heir:inherit]] the Fuji household as the family's successor. The idea of taking her away at a moment's notice struck Chie as [[preposterous:preposterously]] unrealistic. It sounded absurd enough that she expected Naomi to laugh. After a long silence, Naomi told her mother what she planned to do. She [[mean to do:meant to]] make Akira her husband.",
+        passage: "Having [[make one's point:made his point]] about parental approval, Akira noticed how startled Chie was. The change in his tone was [[abruptly:abrupt]]. He spoke gently, apologized and left. Chie turned to Naomi, the daughter who would [[heir:inherit]] the House of Fuji. Surely the young man was being [[preposterous:preposterously]] optimistic if he thought he could take the Fuji heir to America at a moment’s notice. Chie waited for her daughter to laugh. Instead, after a long pause, Naomi made it clear that she [[mean to:meant to]] marry him.",
       },
     ],
   },
@@ -201,22 +116,22 @@ const draft: Record<string, Draft> = {
       {
         title: "Books and the printing trade",
         cue: "How did work in the printing shop give Franklin more to read?",
-        passage: "Buying books was Franklin's main [[lay out sth.:outlay]] as a boy, taking nearly all the money he had. He was [[inclination:inclined]] to spend any spare time reading. At twelve he began an [[apprentice:apprenticeship]] with his brother, training to become a printer. He soon became [[proficiency:proficient]] in printing, mastering the work well enough to be useful to his brother. Through the people he met in the book trade, volumes he could not previously borrow became [[have access to:accessible]] to him.",
+        passage: "As a boy, Franklin spent what little money he had on books. His modest [[lay out:outlay]] bought him hours of pleasure. Seeing how strongly he was [[inclination:inclined]] towards books, his father chose a trade that would suit him. At twelve he began an [[apprentice:apprenticeship]] in his brother’s printing shop. As he grew more [[proficiency:proficient]] at the work, he also met people in the book trade. Their willingness to lend him books made whole collections [[have access to:accessible]] to him.",
       },
       {
         title: "From verse to argument",
         cue: "What did Franklin learn about the limits of verbal skill?",
-        passage: "Young Franklin had [[take a fancy to:taken a fancy to]] poetry, and this new interest led him to write ballads. He printed the ballads and sold them around town. His father [[ridicule:ridiculed]] his ambitions as a poet, making jokes at his expense. Franklin later credited prose writing with [[advancement:advancing]] his career. In debates with John Collins, each wanted to show the other was wrong. Each hoped he had conclusively [[confute:confuted]] the other's argument by pointing to evidence that ruled it out. Looking back, Franklin saw that people who constantly contradicted others could behave [[disagreeable:disagreeably]] in company and make conversation unpleasant.",
+        passage: "Franklin had [[take a fancy to:taken a fancy to]] poetry and even printed and sold his own ballads. His father [[ridicule:ridiculed]] the verses, however, and Franklin later credited his skill in prose with [[advancement:advancing]] his career. His fondness for argument gave him plenty of practice. In a dispute with John Collins, neither boy would readily admit that the other had [[confute:confuted]] his argument. Only later did Franklin realize how [[disagreeable:disagreeably]] people could behave when they were determined to win every discussion.",
       },
       {
         title: "Feedback on his letters",
-        cue: "How did his father distinguish fine speaking from clear writing?",
-        passage: "Collins's [[eloquent:eloquence]], his ability to speak fluently and persuasively, often gave him the upper hand. They remained [[antagonist:antagonists]] when they exchanged letters, each taking the opposite side. When his father found their letters, he [[remark:remarked]] on Franklin's good spelling and punctuation. Even so, he said Franklin had [[fall short in:fallen short in]] elegance and organization. His reasoning also needed to be more [[perspicuity:perspicuous]], so readers could follow each step on the first reading.",
+        cue: "What strengths and weaknesses did his father find in the letters?",
+        passage: "In a debate about the education of women, Collins’s [[eloquent:eloquence]] sometimes seemed to outweigh the strength of his reasons. The two [[antagonist:antagonists]] continued their dispute by letter. When Franklin’s father found the correspondence, he [[remark:remarked]] on his son’s superior spelling and punctuation but declined to judge the debate itself. As a writer, Franklin had [[fall short in:fallen short in]] elegance and method. His prose also needed to be more [[perspicuity:perspicuous]] so that readers could follow the argument.",
       },
       {
         title: "Learning by reconstruction",
         cue: "How did Franklin use The Spectator to build his own writing skills?",
-        passage: "After making brief notes from The Spectator, Franklin tried to rewrite the essays from his own [[recollect:recollection]] of the ideas, without reopening the book. Turning prose into verse made him find [[rhyme:rhyming]] words with the same ending sounds. He practised organizing his ideas by deliberately [[jumble:jumbling]] the notes into a confused order and then sorting them out. Comparing his work with the original, he made [[amend:amendments]] to correct faults. He hoped that with practice he might learn to write [[tolerable:tolerably]] well, even if he never became an outstanding writer.",
+        passage: "To work on these weaknesses, Franklin made brief notes on essays in The Spectator. Days later he tried to reconstruct each essay from his [[recollect:recollection]] of its ideas. He also turned prose into verse because finding [[rhyme:rhyming]] words forced him to search for alternatives. To practise arranging ideas, he tried [[jumble:jumbling]] his notes and then restoring them to a logical order. Each comparison with the original suggested further [[amend:amendments]] to his draft. Occasionally he even improved a detail, which gave him hope that he might one day write [[tolerable:tolerably]] well.",
       },
     ],
   },
@@ -226,22 +141,22 @@ const draft: Record<string, Draft> = {
       {
         title: "From small groups to cities",
         cue: "Why are the benefits of urban life tied to its costs?",
-        passage: "For much of human history, people lived in small bands. The wide [[scatter:scattering]] of these groups across the landscape meant that few people lived close together. Towns and cities today are [[density:densely]] populated, with many people living close together. Some of the largest cities are now [[inhabitant:inhabited]] by tens of millions of people who make their permanent homes there. Living close together can be [[benefit:beneficial]] to residents, especially when it gives them easier access to schools and clinics. Residents sometimes find themselves [[trade-off:trading off]] personal freedom against gains in safety. An increase in one comes at a cost to the other.",
+        passage: "For most of human history, a traveller would have encountered only a thin [[scatter:scattering]] of families and small bands across the landscape. Today, by contrast, many people live in [[density:densely]] populated cities. A single urban area may be [[inhabitant:inhabited]] by millions. Living so close together can be [[benefit:beneficial]] when neighbours cooperate to prevent disease, but what if that requires inspections inside every home? Residents may find themselves [[trade-off:trading off]] some personal freedom for better health.",
       },
       {
         title: "Freedom and shared rules",
         cue: "Why do residents accept rules that people elsewhere might resist?",
-        passage: "In Singapore, close [[monitor:monitoring]] allows the government to check what residents do over time. Sensors can track how much water each household [[consumption:consumes]]. The bargain is that tighter oversight comes with better health and security. Rules in some German cities [[restriction:restrict]] homeowners to certain types of roof tile and limit which trees they may cut down. The author imagines Americans [[bristle:bristling]] at such rules, taking offence at the limits. In Los Angeles, homeowners are [[permissible:permitted]] to build in almost any style, since the rules give them more freedom.",
+        passage: "In Singapore, close [[monitor:monitoring]] begins at home. Inspectors look for standing water where mosquitoes might breed, and the author describes plans for sensors to record how much water each household [[consumption:consumes]]. German cities also [[restriction:restrict]] individual choices, even specifying which roof tiles owners may use. The author imagines Americans [[bristle:bristling]] at such rules. In Los Angeles, by contrast, homeowners are [[permissible:permitted]] to build in almost any style, at the cost of a distinctive local character.",
       },
       {
         title: "History and social ties",
         cue: "How do older ways of living shape present choices?",
-        passage: "Earlier ways of living have left cultural [[legacy:legacies]], patterns passed down through generations that still shape each region. Traditional Chinese farmers worked [[communal:communally]], sharing the work across households. In the United States, frontier households far from their neighbours often achieved [[self-sufficient:self-sufficiency]], providing what they needed for themselves. Traditionally, many New Guinea villagers [[live out one's life:lived out their lives]] in the places where they were born, surrounded by old friends. Those who moved to cities often felt [[isolation:isolated]] among strangers, with no family or old friends nearby to talk to.",
+        passage: "Why do people accept such different bargains? The author looks to the cultural [[legacy:legacies]] of earlier ways of life. In China, farmers traditionally worked [[communal:communally]], whereas on the American frontier a household far from its neighbours had to aim for [[self-sufficient:self-sufficiency]]. History also shapes what people expect of their neighbours. In New Guinea, villagers who [[live out one's life:lived out their lives]] among familiar faces could count on support that newcomers to a city often missed. Surrounded by strangers, they could feel intensely [[isolation:isolated]].",
       },
       {
         title: "Belonging and privacy",
         cue: "What does the author ask city dwellers to weigh?",
-        passage: "The author warns against [[romanticize:romanticizing]] village life by remembering its warmth and leaving its pressures out of the picture. With others watching every choice, villagers can feel socially [[suffocating:suffocated]], with no room to breathe. One woman appreciated being [[anonymity:anonymous]] in a busy city café. She could read the paper without anyone knowing who she was. Pockets and opaque bags let people keep their purchases [[conceal:concealed]] from neighbours so they would not become the subject of gossip. Would the promise of greater safety justify [[compromise:compromising]] on privacy?",
+        passage: "Yet the author cautions against [[romanticize:romanticizing]] village life. Someone whose every move is watched may feel [[suffocating:suffocated]] by the very ties that offer support. One of the author’s friends from New Guinea loved being [[anonymity:anonymous]] in an American city. She could read in a café without relatives interrupting her to ask for money. Even an opaque shopping bag offered a small freedom by keeping its contents [[conceal:concealed]] from others. How much security would make [[compromise:compromising]] on that privacy worthwhile?",
       },
     ],
   },
@@ -251,22 +166,22 @@ const draft: Record<string, Draft> = {
       {
         title: "Family food in the spotlight",
         cue: "What happens when familiar family food becomes a trend?",
-        passage: "People who take a keen interest in food often call themselves [[foodie:foodies]]. The author shares their interest, but questions the [[exotic:exoticism]] of presenting an everyday ingredient as fascinating simply because it comes from somewhere the audience considers foreign. By [[make a spectacle out of:making a spectacle out of]] a familiar family dish for a television audience, a cooking show turns an ordinary meal into a public display. Some chefs have [[fusion:fused]] techniques and ingredients from different Asian cuisines to create hybrid dishes. The author asks what happens when dishes are culturally [[appropriation:appropriated]] by more powerful groups that claim the food as their own.",
+        passage: "The author often watches cooking shows. What makes an ingredient stand out in a televised [[competitive:competition]]? The appeal of a dish to a television audience may lie in how [[exoticism:exotic]] it seems, even when the author grew up eating it. By [[make a spectacle out of:making a spectacle out of]] ingredients such as preserved eggs or stinky tofu, a show can invite viewers to treat a family meal as a curiosity. The author notices a similar problem when chefs say they have [[fusion:fused]] the flavours of Asia without naming the traditions they draw on. Whose food is being [[appropriation:appropriated]], and who gets credit for it?",
       },
       {
         title: "Power and representation",
         cue: "When does enjoying a dish become an exercise of power?",
-        passage: "A powerful group may enjoy another community's food without experiencing the [[oppress:oppression]] faced by the people who make it. It can end up [[fetishize:fetishizing]] a single dish, so fixated on it that it overlooks the rest of the cuisine. A company might then oversee the [[commercialize:commercialization]] of the dish, turning it into a product to market and sell for profit. A menu can erase a country's differences by [[reduce sth. to sth.:reducing]] its culture to a single dish. When writers lump distinct communities together under one label, they make the region's food look [[homogenize:homogeneous]], as though every community cooked in the same way.",
+        passage: "The imbalance matters when diners can enjoy the food while the people who cook it still face [[oppress:oppression]]. Admiration can slide into [[fetishize:fetishizing]] a dish, treating it as an object of fascination while ignoring the people behind it. The [[commercialize:commercialization]] of a recipe can then turn that fascination into profit. By [[reduce sth. to sth.:reducing]] an entire culture to what appears on a menu, writers make diverse communities seem [[homogenize:homogeneous]], as though everyone ate the same way.",
       },
       {
         title: "In search of the real thing",
         cue: "Why is it misleading to look for one pure version of a cuisine?",
-        passage: "A diner asks whether the dish was cooked [[authenticity:authentically]], in a way that counts as genuine in the community where it originated. A meal [[perception:perceived]] as genuine by a visitor may be understood differently by a local cook. A visitor's picture of the cuisine often [[stem from sth.:stems from]] stories heard long before the trip. Such diners arrive with [[preconceived:preconceptions]], judgments already made about the food before they have even seen or tasted it. Some supposedly traditional tastes have [[colonization:colonial]] roots, shaped by periods of outside rule. One example is the spread of Spam in parts of Asia and the Pacific.",
+        passage: "When diners ask whether a dish has been prepared [[authenticity:authentically]], whose standard are they using? What is [[perception:perceived]] as traditional by a visitor may surprise the cook. Often the visitor’s judgment [[stem from sth.:stems from]] an image formed long before the first bite. Such [[preconceived:preconceptions]] leave little room for history. The popularity of Spam in parts of Asia and the Pacific, for example, makes more sense once we consider the region’s [[colonization:colonial]] history.",
       },
       {
         title: "Who still has access?",
         cue: "What can happen when a community's food becomes a luxury product?",
-        passage: "The author asks who gets the money when an outside business [[profit off:profits off]] a community's recipes. With each sale, the business can keep the proceeds even though the cooking traditions came from elsewhere. Foods that were once household [[staple:staples]], eaten day after day, can end up on luxury menus. As prices rise, the food becomes increasingly [[be inaccessible to:inaccessible]] to local families who can no longer afford it. A market becomes [[gentrification:gentrified]] when it starts serving wealthier shoppers and poor residents are priced out. Without affordable ingredients, [[sustain:sustaining]] a cooking tradition over time becomes harder.",
+        passage: "Who [[profit off:profits off]] a food once it becomes fashionable? The author points to tofu and tempeh, now familiar [[staple:staples]] in health food markets, and to coconut water sold as a luxury drink. In the case of quinoa, rising prices have made a local food [[be inaccessible to:inaccessible]] to some Bolivian communities. When a food market becomes [[gentrification:gentrified]], wealthier buyers can afford ingredients that local families can no longer buy. For those families, [[sustain:sustaining]] a culinary tradition becomes harder with every increase in price.",
       },
     ],
   },
@@ -276,22 +191,22 @@ const draft: Record<string, Draft> = {
       {
         title: "The travel slogan",
         cue: "What does “travel like a local” promise?",
-        passage: "The author sees visitors like herself as cultural [[interloper:interlopers]], outsiders passing through a place. The very same advice [[recur:recurs]] in one travel guide after another. Readers are [[directive:directed]] to behave like the people who live there. The advice contains a [[paradoxical myth:paradox]]. It asks visitors to go somewhere new, then to behave as if they have lived there all along. Treating the slogan as literal advice makes it look [[farce:farcical]], so absurd that it is laughable.",
+        passage: "Visitors hoping to avoid looking like [[interloper:interlopers]] keep coming across the same advice. The phrase ‘travel like a local’ [[recur:recurs]] in guide after guide, and readers are [[directive:directed]] to places where residents supposedly eat and shop. The promise of insider knowledge is appealing, but there is a [[paradoxical myth:paradox]] at its heart. The very people tourists are told to imitate are usually not on holiday. Taken literally, the advice becomes almost [[farce:farcical]].",
       },
       {
         title: "Ordinary local life",
         cue: "How do residents spend their days?",
-        passage: "Residents fold laundry and do other household [[chore:chores]] that take up their time. On crowded trains they are [[commute:commuters]] travelling from home to work. They hurry past buildings that visitors have [[gawk at:gawked at]], staring openly in awe. Locals may save their expensive meals for short [[sojourn:sojourns]] away from home, when they stay in one place for a few days as visitors. A tourist who [[stroll on:strolls on]] the waterfront can walk at a leisurely pace. Locals may be hurrying along the same path to run errands.",
+        passage: "To follow that advice, a visitor might begin with household [[chore:chores]] such as folding laundry and packing lunches. Next would come a crowded journey to work alongside other [[commute:commuters]]. The buildings tourists have stopped and [[gawk at:gawked at]] barely register with someone mentally planning a trip to the pharmacy. Residents may even save their money for short [[sojourn:sojourns]] of their own elsewhere. A visitor who [[stroll:strolls]] along the promenade at leisure is enjoying precisely the freedom that a working day rarely allows.",
       },
       {
         title: "What visitors can learn",
         cue: "Why can asking for help improve a trip?",
-        passage: "The author admits to being [[ignorance:ignorant]] of many customs in an unfamiliar place. An expert can explain practices that a visitor could not understand by [[intuit:intuition]] alone, however strong their first impressions are. Some of the author's best experiences have [[arise from:arisen from]] ordinary requests for help. The people who invited her into their home in Kyoto were [[hospitality:hospitable]] towards a stranger, welcoming her as their guest. She accepted their kindness [[gratitude:gratefully]], aware of how much they had done for her.",
+        passage: "Being [[ignorance:ignorant]] of local customs has its advantages, the writer admits. No amount of [[intuit:intuition]] could reliably tell a stranger where to find a particular shop. Some of her best experiences have [[arise from:arisen from]] asking for directions. In Kyoto, a question about ceramics led a particularly [[hospitality:hospitable]] couple to invite her home to learn how to repair broken pottery. Such kindness, she argues, should be accepted [[gratitude:gratefully]], without embarrassment.",
       },
       {
         title: "Paying attention at home",
         cue: "How can the pleasures of tourism change life at home?",
-        passage: "A different jacket will hardly make a visitor someone who [[fit in:fits in]] with local residents. Respecting what is [[custom:customary]] at a religious site is a separate matter, such as following the usual dress code. Back in her own town, the author recommends [[embrace:embracing]] the chance to explore a museum she has never visited. She could have [[cruise:cruised]] through social media posts on the couch instead. Assuming familiar sights will always be there can make residents [[apathy:apathetic]] about seeing them, so they lose interest in going.",
+        passage: "Buying the right jacket in Copenhagen hardly guarantees that a visitor [[fit in:fits in]]. Observing what is [[custom:customary]] at a religious site, however, is a matter of respect. Back home, the writer suggests [[embrace:embracing]] the curiosity that makes a tourist want to explore. Think of the museum a resident might have visited in the hours they spent [[cruise:cruising]] through social media. Knowing that a landmark will still be there tomorrow can make even a curious person [[apathy:apathetic]] about going today.",
       },
     ],
   },
@@ -301,22 +216,22 @@ const draft: Record<string, Draft> = {
       {
         title: "Learning to read the water",
         cue: "What makes the river like a book for the pilot?",
-        passage: "To passengers who cannot read the river, its marks are like texts in [[dead language:dead languages]] that no one speaks anymore. The pilot becomes [[absorbing:absorbed]] in reading the water, giving every mark his full attention. He has [[perusal:perused]] the water closely, reading its surface as though it were a page. A tiny hollow leaves part of the surface [[dimple:dimpled]], as if it had been gently pressed in. To the pilot, that mark is like a warning written in [[italicize:italics]], with slanted lettering that makes it stand out.",
+        passage: "For an untrained passenger, reading the river is like trying to decipher a book in a [[dead language:dead language]]. A pilot, by contrast, becomes so [[absorbing:absorbed]] in its ever-changing story that he cannot put it down. Even a stretch of water he has [[perusal:perused]] a hundred times can tell him something new. Where a passenger sees only a slightly [[dimple:dimpled]] surface, the pilot may read a warning of a submerged wreck. To him, that tiny mark stands out as sharply as a word printed in [[italicize:italics]].",
       },
       {
         title: "The earlier vision",
         cue: "What did Twain notice before learning to pilot a boat?",
-        passage: "After [[acquisition:acquiring]] the skills of a pilot, Twain found that he could no longer see the river as he had at first. He recalls the [[expanse:expansive]] view at sunset. Open water stretched across his whole field of vision. The setting sun [[tint:tinted]] the water nearest him a deep, even red. Farther off, the colour gave way to gold. A dark log floated [[conspicuous:conspicuously]], standing out clearly against the gold. The shifting light seemed to be [[bewitch:bewitching]] him, as if it had put him under a spell.",
+        passage: "Only after [[acquisition:acquiring]] a pilot’s skills did Twain realize what he had lost. He remembered a sunset from his early days on the river. Across a broad [[expansive:expanse]] of water, the light turned the surface blood-red. Farther away it [[tint:tinted]] the water gold, so that a solitary black log floated [[conspicuous:conspicuously]] against the brightness. The whole scene held him motionless, as if he had been [[bewitch:bewitched]].",
       },
       {
         title: "The same scene read for danger",
         cue: "How does knowledge change the meaning of the details?",
-        passage: "As a trained pilot, Twain recognizes that slanting marks may warn of [[reef:reefs]], rocky ridges near the water's surface. Boiling rings can signal a shifting sandbank and show that the river's [[channel:channels]], the routes a boat follows, may be changing. Lines in smooth water tell him where a stretch has [[shoal up:shoaled up]] and grown dangerously shallow. A thin silver line [[streak:streaked]] the dark water lengthwise beside the forest. To him, such a mark can betray one of the submerged [[snag:snags]], tree trunks or branches that can catch a steamboat.",
+        passage: "Reading the scene again as a pilot, Twain sees hazards everywhere. Slanting marks warn of dangerous [[reef:reefs]], while tumbling rings suggest that a sandbar is breaking up and the [[channel:channel]] is changing course. Lines and circles on smooth water tell him that one stretch is [[shoal up:shoaling up]] dangerously. In the shadow of the forest, a thin silver [[streak:streak]] marks a disturbance above a new [[snag:snag]], a submerged tree that could tear into a passing steamboat.",
       },
       {
         title: "The cost of knowing",
         cue: "Why does the pilot compare himself with a doctor?",
-        passage: "Once Twain had to look for hazards, he found it harder to go on [[romance:romanticizing]] the river as a place of pure beauty. Much of what had once charmed him now meant danger. A doctor's patient looks [[ruddy flush:flushed]] in the face. The doctor wonders whether the warmth and reddening are symptoms. Onlookers may dismiss such marks as [[trifling:trifles]], small details that seem unimportant. For the doctor, the face is like a field in which illness has [[sown thick with:sown]] signs the way a farmer scatters seeds. He may suspect that something inside the body is [[decay:decaying]], gradually breaking down out of sight. Twain asks what professionals lose when they learn to see this way.",
+        passage: "Once every mark on the river carried a warning, much of the [[romantic:romance]] of the scene was gone. Twain wondered whether doctors paid a similar price. Where an admirer saw a lovely [[flushed:flush]] on a woman’s cheek, a physician might suspect disease. Even the most [[trifle:trifling]] details could take on alarming significance. To the trained eye, her features might seem [[sow thick with:sown thick with]] signs of hidden [[decay:decay]]. Could the doctor still see her beauty?",
       },
     ],
   },
@@ -341,13 +256,11 @@ export const articleClozeExercises: Record<string, ClozeExercise> = Object.fromE
     const gaps: ClozeGap[] = [];
     const stages: ClozeStage[] = item.stages.map(stage => {
       const { title, cue } = stage;
-      if ("passage" in stage) return { title, cue, parts: splitAtGaps(stage.passage, gaps) };
-      const questions = stage.questions.map(({ prompt, note }) => {
-        const parts = splitAtGaps(prompt, gaps);
-        if (parts.length !== 2) throw new Error(`Expected one vocabulary gap in: ${prompt}`);
-        return { before: parts[0], after: parts[1], note };
-      });
-      return { title, cue, questions };
+      const parts = splitAtGaps(stage.passage, gaps);
+      if (parts.length !== 6) {
+        throw new Error(`Invalid cloze stage: ${articleId} / ${title}`);
+      }
+      return { title, cue, parts };
     });
     return [articleId, { title: item.title, sourceTitle: item.sourceTitle, instructions: item.instructions, gaps, stages }];
   }),
