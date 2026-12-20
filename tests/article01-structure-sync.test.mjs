@@ -50,7 +50,7 @@ test('all 80 frames share source ranges, English labels and palette with the rea
     }
   }assert.equal(count,80);
 });
-test('all 94 predicate spans share main/subordinate roles and exact letter coverage',()=>{
+test('all 95 predicate spans share main/subordinate roles and exact letter coverage',()=>{
   let count=0;for(const s of lesson.sentences){const units=flat(s.structureNodes).filter(n=>n.kind==='unit');
     for(const p of annotations[s.id].predicates){
       assert.equal(p.text,s.text.slice(p.start,p.end));
@@ -58,7 +58,9 @@ test('all 94 predicate spans share main/subordinate roles and exact letter cover
       for(let i=p.start;i<p.end;i++)if(/[A-Za-z]/.test(s.text[i])){const n=units.find(n=>n.start<=i&&i<n.end);assert.equal(n.predicateRole,p.role);assert.equal(n.syntaxColor,p.role==='main'?'#ff2500':'#feb72e');}count++;
     }
     for(const n of units.filter(n=>n.predicateRole))for(let i=n.start;i<n.end;i++)if(/[A-Za-z]/.test(s.text[i]))assert.ok(annotations[s.id].predicates.some(p=>p.start<=i&&i<p.end));
-  }assert.equal(count,94);
+  }assert.equal(count,95);
+  const quoted=lesson.sentences[35].structureNodes.find(n=>n.englishLabel==='Quoted main clause');
+  assert.ok(quoted.children.some(n=>n.text.trim()==='tell' && n.englishLabel==='Predicate' && n.predicateRole==='main'));
 });
 test('complex nesting, coordinated roots, ellipsis and fragments retain actual grammatical roles',()=>{
  assert.equal(frames(2).filter(n=>n.englishLabel==='Main clause').length,3);

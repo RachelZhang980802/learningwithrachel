@@ -1,4 +1,5 @@
-import inPageContents from './in-page-contents.js';
+import inPageContents from './in-page-contents.js?v=3';
+import {featureLinks} from './holt-feature-links.js';
 import {requestChineseTranslation} from './translation-helper.js';
 
 const narrative = document.documentElement.dataset.readerCollection === 'narrative'
@@ -118,6 +119,9 @@ function makeLeaf(page, fallbackSize) {
     return {leaf, size: fallbackSize};
   }
 
+  if (book === 'holt' && page.page >= 21 && page.page <= 29) {
+    page = {...page, links: featureLinks(page.page)};
+  }
   const label = pageLabel(page.page);
   const image = scan.querySelector('img');
   image.src = page.image || 'assets/history/' + book + '/page-' + String(page.page).padStart(3, '0') + '.jpg';
@@ -541,7 +545,11 @@ spread.addEventListener('click', event => {
   const y = (event.clientY - rect.top) / rect.height;
   const line = event.target.closest('[data-line]');
   const link = view.page.links?.find(([box]) => inBox(box, x, y));
-  const targetPage = Number(line?.dataset.targetPage) || link?.[1];
+  // A scan can receive the click between glyphs or outside the scaled text span.
+  const entries = inPageContents[book]?.[view.page.page];
+  const hit = entries && view.lines.findIndex(({box}, index) =>
+    entries[index] && inBox(box, x, y));
+  const targetPage = link?.[1] || entries?.[hit] || Number(line?.dataset.targetPage);
   if (targetPage) {
     go(targetPage);
     return;

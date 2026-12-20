@@ -24,7 +24,8 @@ import "./petal-reader.css";
 type Annotation = {
   text: string;
   predicates: { start: number; end: number; role: string; text: string }[];
-  clauses: { start: number; end: number; anchorEnd: number; kind: string; text: string }[];
+  clauses: { start: number; end: number; anchorEnd: number; kind: string; text: string; label?: string; explanation?: string; showNote?: boolean }[];
+  readingHints?: { start: number; end: number; kind: string; label: string }[];
   notes: string[];
   parenthesis?: { start: number; end: number };
 };
@@ -94,9 +95,9 @@ export function ArticleSyntaxReading({ paragraphs, onSelect, articleId, onExerci
     const valid = markedSentences.has(id) && data?.text === text;
     const verbs = valid ? data.predicates : [];
     const clauses = valid ? data.clauses.filter(c=>c.kind!=="main").map(c=>({
-      kind:c.kind,start:c.start,end:text.slice(0,c.end).replace(/[\s,.;!?]+$/,"").length
+      kind:c.kind,start:c.start,title:c.label,note:c.explanation ?? (c.showNote ? data.notes.join(" ") : undefined),end:text.slice(0,c.end).replace(/[\s,.;!?]+$/,"").length
     })) : [];
-    if (valid && articleId==="03" && id===27) clauses.push({kind:"infinitive",start:text.indexOf("what to"),end:text.length-1});
+    if (valid) for (const h of data.readingHints ?? []) clauses.push({ ...h, title:h.label, note:data.notes.join(" ") });
     const ranges = clauses.filter(c=>c.start>=0 && c.end>c.start).sort((a,b)=>a.start-b.start || b.end-a.end);
     function paint(start:number,end:number) {
       const cuts = [...new Set([start,end,...verbs.flatMap(v=>[v.start,v.end]).filter(i=>i>start && i<end)])].sort((a,b)=>a-b);
@@ -127,11 +128,11 @@ export function ArticleSyntaxReading({ paragraphs, onSelect, articleId, onExerci
         if(c.start<cursor || c.end>end) continue;
         const phrase=text.slice(c.start,c.end);
         const detail=articleId==="03" ? (examples as Record<string,string[]>)[phrase] : undefined;
-        const title=detail?.[0] ?? labels[c.kind] ?? c.kind.replace(/-/g," ");
+        const title=c.title ?? (c.note ? labels[c.kind] : undefined) ?? detail?.[0] ?? labels[c.kind] ?? c.kind.replace(/-/g," ");
         const inner=ranges.filter(r=>r.start>=c.start && r.end<=c.end && r!==c);
         const predicates=verbs.filter(v=>v.start>=c.start && v.end<=c.end && !inner.some(r=>r.start<=v.start && r.end>=v.end));
-        const body=detail?.[1] ?? [functionsByKind[c.kind],predicates.length ? "Verb forms here: "+predicates.map(v=>v.text).join(" · ") : ""].filter(Boolean).join(" ");
-        const plain=/^(reduced-|parenthetical|absolute|infinitive|quote)/.test(c.kind);
+        const body=c.note ?? detail?.[1] ?? [functionsByKind[c.kind],predicates.length ? "Verb forms here: "+predicates.map(v=>v.text).join(" · ") : ""].filter(Boolean).join(" ");
+        const plain=/^(reduced-|parenthetical|absolute|infinitive|quote|phrase)/.test(c.kind);
         result.push(run(cursor,c.start),<span key={i} tabIndex={0} data-clause={title} data-explanation={body}
           className={plain?"phrase-note":"clause-frame"}>{group(c.start,c.end,i+1)}</span>);
         cursor=c.end;

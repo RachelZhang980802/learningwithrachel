@@ -207,6 +207,29 @@ async function showTranscript(leaf, page) {
         const contentsPage = sectionContents[page]?.[lines.length];
         const targetPage = line.targetPage || contentsPage;
         const element = document.createElement(targetPage ? 'a' : 'span');
+        if (page === 15 && !targetPage && ['342', 'F iz'].includes(line.text.trim())) {
+          element.setAttribute('role', 'button');
+          element.tabIndex = 0;
+          element.title = '后记 · 当前版本缺少原书第 342 页';
+          element.setAttribute('aria-label', element.title);
+          element.style.cursor = 'pointer';
+          const explain = () => {
+            const rect = element.getBoundingClientRect();
+            translationRequest++;
+            translationSource.textContent = '后记 · 原书第 342 页';
+            translationResult.textContent = '当前版本缺少该页，暂时无法跳转。';
+            translationBox.hidden = false;
+            placeTranslation(rect.left, rect.bottom);
+          };
+          element.addEventListener('click', () => {
+            if (window.getSelection()?.isCollapsed) explain();
+          });
+          element.addEventListener('keydown', event => {
+            if (event.key !== 'Enter' && event.key !== ' ') return;
+            event.preventDefault();
+            explain();
+          });
+        }
         if (targetPage) element.href = '#/page/' + targetPage;
         if (contentsPage) {
           element.title = '返回目录';

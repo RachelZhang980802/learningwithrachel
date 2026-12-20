@@ -165,7 +165,8 @@
         "end": 61,
         "anchorEnd": 28,
         "kind": "relative",
-        "text": "that those truly in the know can find"
+        "text": "that those truly in the know can find",
+        "explanation": "That refers to the spots and is the object of find. The subject is those truly in the know. Only limits the spots in the main clause."
       }
     ],
     "notes": []
@@ -241,9 +242,9 @@
       },
       {
         "start": 174,
-        "end": 181,
+        "end": 177,
         "role": "sub",
-        "text": "are NOT"
+        "text": "are"
       }
     ],
     "clauses": [
@@ -271,9 +272,15 @@
     "predicates": [
       {
         "start": 7,
+        "end": 10,
+        "role": "main",
+        "text": "are"
+      },
+      {
+        "start": 15,
         "end": 23,
         "role": "main",
-        "text": "are not spending"
+        "text": "spending"
       }
     ],
     "clauses": [],
@@ -440,10 +447,13 @@
         "end": 80,
         "anchorEnd": 41,
         "kind": "time",
-        "text": "when they go on their own non-local sojourn"
+        "text": "when they go on their own non-local sojourn",
+        "showNote": true
       }
     ],
-    "notes": []
+    "notes": [
+      "when they go on their own non-local sojourn 是时间状语从句，说明何时去做 do so 所指的事，即去好餐厅用餐。句末的句号和右括号属于整句。"
+    ]
   },
   "24": {
     "text": "Locals pick up takeout and watch a junky TV drama in their pajamas.",
@@ -471,9 +481,15 @@
     "predicates": [
       {
         "start": 4,
+        "end": 7,
+        "role": "main",
+        "text": "'re"
+      },
+      {
+        "start": 12,
         "end": 17,
         "role": "main",
-        "text": "'re not going"
+        "text": "going"
       },
       {
         "start": 133,
@@ -482,10 +498,10 @@
         "text": "should"
       },
       {
-        "start": 151,
+        "start": 155,
         "end": 159,
         "role": "sub",
-        "text": "not miss"
+        "text": "miss"
       }
     ],
     "clauses": [
@@ -729,9 +745,15 @@
       },
       {
         "start": 95,
+        "end": 98,
+        "role": "sub",
+        "text": "did"
+      },
+      {
+        "start": 103,
         "end": 107,
         "role": "sub",
-        "text": "did not know"
+        "text": "know"
       },
       {
         "start": 119,
@@ -1002,20 +1024,29 @@
         "start": 0,
         "end": 25,
         "anchorEnd": 3,
-        "kind": "reason",
-        "text": "Now that I think about it"
+        "kind": "reflective",
+        "text": "Now that I think about it",
+        "explanation": "“Now that I think about it” signals a change of perspective. The writer pauses to reconsider everyday life at home."
       },
       {
         "start": 66,
         "end": 118,
         "anchorEnd": 72,
         "kind": "relative",
-        "text": "which, yes, I admit is also a contradiction in terms"
+        "text": "which, yes, I admit is also a contradiction in terms",
+        "showNote": true
+      },
+      {
+        "start": 78,
+        "end": 85,
+        "anchorEnd": 79,
+        "text": "I admit",
+        "kind": "parenthetical",
+        "showNote": true
       }
     ],
     "notes": [
-      "绿色括号圈出插入评注 I admit；正文与 Structure 均按这一分析展示。which 作关系从句主语，is 是其系动词；admit 是插入评注的谓语。",
-      "Now that… 按原因／反思引入处理；此处带“现在想来”的语用含义。seems 是外层系动词，like 引出表语补足。"
+      "which 回指在家乡像游客一样行动这件事，在关系从句中作主语，is 是系动词。I admit 是插入评注，有自己的主语 I 和谓语 admit。去掉 yes 和 I admit 后，关系从句为 which is also a contradiction in terms。主句的系动词为 seems。"
     ],
     "parenthesis": {
       "start": 78,
@@ -1055,9 +1086,15 @@
     "predicates": [
       {
         "start": 1,
+        "end": 4,
+        "role": "main",
+        "text": "'ve"
+      },
+      {
+        "start": 11,
         "end": 15,
         "role": "main",
-        "text": "'ve never been"
+        "text": "been"
       }
     ],
     "clauses": [],

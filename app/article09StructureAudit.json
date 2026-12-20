@@ -345,7 +345,7 @@
       }
     ],
     "extraClauses": [],
-    "note": "that 在从句中对应 find 的宾语；those 指人，truly in the know 修饰 those。不要把 spots 当成 can find 的主语。"
+    "note": "only 紧接 know，限定宾语 the spots that …。that 是 find 的宾语，those truly in the know 是从句主语。作者在转述旅行宣传的承诺，原句没有说只有内行人才找得到。"
   },
   "8": {
     "functions": [
@@ -528,8 +528,12 @@
         "you "
       ],
       [
-        "从句系动词与否定",
-        "are NOT "
+        "系动词",
+        "are "
+      ],
+      [
+        "否定副词",
+        "NOT "
       ],
       [
         "从句表语",
@@ -555,8 +559,16 @@
         "Locals "
       ],
       [
+        "助动词",
+        "are "
+      ],
+      [
+        "否定副词",
+        "not "
+      ],
+      [
         "谓语",
-        "are not spending "
+        "spending "
       ],
       [
         "宾语",
@@ -979,7 +991,7 @@
       }
     ],
     "extraClauses": [],
-    "note": "do so 回指前文在好餐厅享受大餐，不是“攒钱”本身；when 限定实现这一活动的时间。括号不改变内部主从关系。"
+    "note": "when they go on their own non-local sojourn 是时间状语从句，说明何时去做 do so 所指的事，即去好餐厅用餐。句末的句号和右括号属于整句。"
   },
   "24": {
     "functions": [
@@ -1030,11 +1042,19 @@
         "They"
       ],
       [
-        "谓语",
-        "'re not going "
+        "助动词",
+        "'re "
       ],
       [
-        "地点与活动补足",
+        "否定副词",
+        "not "
+      ],
+      [
+        "谓语",
+        "going "
+      ],
+      [
+        "介词补足语",
         "to three museums and a boat tour "
       ],
       [
@@ -1062,8 +1082,12 @@
         "definitely "
       ],
       [
-        "从句谓语与否定",
-        "not miss!"
+        "否定副词",
+        "not "
+      ],
+      [
+        "谓语",
+        "miss!"
       ]
     ],
     "mainClauses": [
@@ -1578,8 +1602,16 @@
         "I "
       ],
       [
-        "原因从句谓语",
-        "did not know "
+        "助动词",
+        "did "
+      ],
+      [
+        "否定副词",
+        "not "
+      ],
+      [
+        "谓语",
+        "know "
       ],
       [
         "从句地点表语",
@@ -1938,7 +1970,7 @@
       }
     ],
     "extraClauses": [],
-    "note": "One 决定外层 is。两个并列的 that… 表语从句说明 freedoms 的内容；第二个表语从句中，likelihood 后嵌入 that… 同位语从句。knows / is / will happen 分属这三层从句，upon 为介词；covered… 描写 you。"
+    "note": "主句以 One 为主语，系动词为 is。that no one knows you 与 that there is … 并列作表语，第二个从句中还嵌有说明 likelihood 的内容从句 that your ex-boyfriend will happen upon …。covered in dust and sweat 描写 you。"
   },
   "42": {
     "functions": [
@@ -2079,15 +2111,8 @@
         "englishLabel": "Main clause"
       }
     ],
-    "extraClauses": [
-      {
-        "start": 78,
-        "end": 85,
-        "label": "插入评注",
-        "englishLabel": "Parenthetical comment"
-      }
-    ],
-    "note": "按样板的插入语分析统一展示：Now that… 为原因／反思引入；which 回指 acting like a tourist in your hometown 这一活动，并作关系从句主语，is 为其系动词；I admit 是插入评注，有自己的主语和谓语。外层谓语是 seems，like 引出表语补足。原文亦可作嵌入报告分析，但此图不混用两套分析。"
+    "extraClauses": [],
+    "note": "which 回指在家乡像游客一样行动这件事，在关系从句中作主语，is 是系动词。I admit 是插入评注，有自己的主语 I 和谓语 admit。去掉 yes 和 I admit 后，关系从句为 which is also a contradiction in terms。主句的系动词为 seems。 Now that I think about it 表示“现在仔细想想”，为下文重新审视日常生活引入思考背景。"
   },
   "45": {
     "functions": [
@@ -2164,8 +2189,16 @@
         "I"
       ],
       [
-        "谓语",
-        "'ve never been "
+        "助动词",
+        "'ve "
+      ],
+      [
+        "否定副词",
+        "never "
+      ],
+      [
+        "系动词",
+        "been "
       ],
       [
         "介词",

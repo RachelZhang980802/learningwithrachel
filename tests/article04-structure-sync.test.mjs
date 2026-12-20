@@ -1,3 +1,4 @@
+import { expectedPractice } from './expected-practice.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -25,7 +26,8 @@ test('all 75 sentence and dialogue units retain original content, Chinese explan
   assert.equal(lesson.sentences.length,75);assert.deepEqual(lesson.vocabulary,raw['04'].vocabulary);
   for(const [i,s]of lesson.sentences.entries()){
     const original=raw['04'].sentences[i];
-    for(const f of ['id','paragraph','audioSrc','translation','classification','paraphrase','reuse','pdfNotes'])assert.deepEqual(f==='classification'?Object.fromEntries(Object.entries(s[f]).filter(([key])=>key!=='studyLevel')):s[f],original[f],`${s.id}: ${f}`);
+    const expected=expectedPractice(lesson.articleId,original);
+    for(const f of ['id','paragraph','audioSrc','translation','classification','paraphrase','reuse','pdfNotes'])assert.deepEqual(f==='classification'?Object.fromEntries(Object.entries(s[f]).filter(([key])=>key!=='studyLevel')):s[f],expected[f],`${s.id}: ${f}`);
     assert.ok(s.note.includes(original.note));
     assert.ok(["simple","long"].includes(s.classification.studyLevel));
     const {fullArticleParagraphs}=load(path.join(root,'app/suppliedArticles.ts'));

@@ -4,6 +4,7 @@ import { withArticle04Structure } from "./article04Structure";
 import { withArticle05Structure } from "./article05Structure";
 import { withArticle06Structure } from "./article06Structure";
 import { withArticle07Structure } from "./article07Structure";
+import reviewedPractice from "./reviewedPractice.json";
 import data from "./article02to05Lessons.json";
 import { withArticle08Structure } from "./article08Structure";
 import { withArticle10Structure } from "./article10Structure";
@@ -27,7 +28,7 @@ export type PdfNote = {
 export type LessonSentence = {
   id: number; text: string; paragraph: number; audioSrc: string; translation: string;
   classification: SentenceClassification; clauses: string[][]; functions: string[][]; note: string;
-  paragraphStart: number; paragraphEnd: number; paraphrase: string;
+  paragraphStart: number; paragraphEnd: number; paraphrase: string; paraphraseNote?: string;
   reuse: { pattern: string; zh: string; en: string; note?: string };
   pdfNotes: PdfNote[];
   structureNodes?: StructureNode[];
@@ -53,13 +54,22 @@ articleLessons["05"] = { ...articleLessons["05"], sentences: articleLessons["05"
 articleLessons["04"] = { ...articleLessons["04"], sentences: articleLessons["04"].sentences.map(withArticle04Structure) };
 articleLessons["03"] = { ...articleLessons["03"], sentences: articleLessons["03"].sentences.map(withArticle03Structure) };
 articleLessons["02"] = { ...articleLessons["02"], sentences: articleLessons["02"].sentences.map(withArticle02Structure) };
+type PracticeRevision = {
+  paraphraseNote: string;
+  paraphrase?: string;
+  reuse?: Partial<LessonSentence["reuse"]>;
+};
+const practiceRevisions: Record<string, PracticeRevision> = reviewedPractice;
 for (const [articleId, lesson] of Object.entries(articleLessons)) {
   articleLessons[articleId] = {
     ...lesson,
     sentences: lesson.sentences.map(sentence => {
       const studyLevel = getSentenceLearningLevel(articleId, sentence.id, sentence.classification.type);
+      const revision = practiceRevisions[`${articleId}.${sentence.id}`];
       return {
         ...sentence,
+        ...revision,
+        reuse: revision?.reuse ? { ...sentence.reuse, ...revision.reuse } : sentence.reuse,
         classification: { ...sentence.classification, studyLevel },
         ...(sentence.structureClassification ? { structureClassification: { ...sentence.structureClassification, studyLevel } } : {}),
       };

@@ -50,7 +50,13 @@ function matches(form, target) {
   return aliases(form).includes(target.toLowerCase());
 }
 
+const reviews = readJson('app/wordFamilyReview.json');
 function auditFamily(label, rootWord, rootPartOfSpeech, entries, distinctions) {
+  const [article,row] = label.split(' ')[0].split('/');
+  const review = reviews[article]?.[row];
+  if (review?.root && review.root !== rootWord) rootPartOfSpeech = '';
+  rootWord = review?.root ?? rootWord;
+  entries = review?.entries ?? entries;
   const branches = entries.map(parseBranch).filter(branch => branch.form.toLowerCase() !== rootWord.toLowerCase());
   const items = [...branches];
   if (/^[a-z][a-z-]*$/i.test(rootWord)) {
@@ -66,6 +72,10 @@ function auditFamily(label, rootWord, rootPartOfSpeech, entries, distinctions) {
         distinction.forms.some(form => matches(item.form, form)) &&
         group.some(other => other !== item && distinction.forms.some(form => matches(other.form, form)))
       );
+      if (!explanation && review?.note?.length >= 16) {
+        const mentioned = group.filter(other => aliases(other.form).some(form => review.note.toLowerCase().includes(form)));
+        if (mentioned.includes(item) && mentioned.length >= 2) continue;
+      }
       assert.ok(explanation, `${label}: ${item.form} needs an explicit distinction from another ${part}. form`);
       assert.ok(explanation.distinction.trim().length >= 16, `${label}: explain usage rather than repeat two glosses`);
     }

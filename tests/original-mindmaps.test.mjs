@@ -12,9 +12,16 @@ for (const { id, title } of catalog) {
     const map = maps[id];
     assert.equal(map.title, title);
     if (id === "04") {
-      assert.equal(map.xmind, "04-never-trust-appearances.xmind");
-      assert.equal(map.pages, undefined);
-      const file = await readFile(new URL(map.xmind, originals));
+      assert.equal(map.interactiveSvg, "04-never-trust-appearances.svg");
+      assert.deepEqual(map.pages, []);
+      assert.match(await readFile(new URL(map.interactiveSvg, originals), "utf8"), /<svg\b/);
+      assert.equal((await readFile(new URL(map.pdf, originals))).subarray(0,5).toString(), "%PDF-");
+      assert.equal(map.gaps.length,10);
+      for (const key of ["cue","answer"]) {
+        assert.ok(map.gaps.every(g => g[key].trim()));
+        assert.equal(new Set(map.gaps.map(g => g[key])).size,10);
+      }
+      const file = await readFile(new URL("04-never-trust-appearances.xmind", originals));
       const { root, pictures } = await readXmind(file.buffer.slice(file.byteOffset, file.byteOffset + file.byteLength));
       assert.equal(root.title, title);
       assert.deepEqual(root.children.attached.map(t => t.title.split("\n")[0]),

@@ -1710,11 +1710,18 @@
         "anchorEnd": 100,
         "text": "that could stretch back 70 years.",
         "antecedent": "feelings"
+      },
+      {
+        "start": 71,
+        "end": 129,
+        "text": "what to make of feelings that could stretch back 70 years.",
+        "anchorEnd": 75,
+        "kind": "infinitive",
+        "showNote": true
       }
     ],
     "notes": [
-      "两个 didn't 谓语共享主语，that 从句修饰 feelings。what to make of 表“不知如何看待／理解”，不是制作；ears 代指年幼的自己。",
-      "what to make of… 为疑问不定式补足，不增设有限定谓语的 Object clause；that 定语从句修饰 feelings。"
+      "两个以 didn’t 开头的谓语共用 My young ears 作主语。what to make of feelings … 是 know 的疑问不定式补语，意思是“如何理解这些感受”。make 为非限定形式。内部 that 从句修饰 feelings，could stretch 是该从句的谓语。"
     ],
     "predicates": [
       {
@@ -3777,8 +3784,7 @@
       }
     ],
     "notes": [
-      "what 在从句中作主语，happened 无被动。understand 与 had 共用 He；没有明说理解，却有后文实际行动。",
-      "what 引导 understand 的嵌入疑问宾语从句并作其主语；and had 在外层与 understand 并列，不能误收进 what 从句。"
+      "原文明说祖父不明白妻子出了什么事，也不体谅我的抑郁。下句 But 转向他实际做的事。He 统领 did not understand 和 had no sympathy。what 在 understand 的宾语从句内作主语，and had 回到外层。"
     ],
     "predicates": [
       {

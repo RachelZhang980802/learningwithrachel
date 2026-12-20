@@ -1,0 +1,2482 @@
+{
+  "02.1": {
+    "paraphraseNote": "用 in which 展开视频内容，proposes taxing 把被动建议换成主动表达，spreading rapidly 解释走红。"
+  },
+  "02.2": {
+    "paraphraseNote": "把 universal 展开成 for everyone，让 provide 和 tax 并列，说明同一提案的两部分。gaining ground 在这里指支持者越来越多。"
+  },
+  "02.3": {
+    "paraphraseNote": "用 At some point 保留日期的不确定性。将后置的 that states 改为紧跟 report 的 containing 短语。"
+  },
+  "02.4": {
+    "paraphraseNote": "把建议提前，条件后置。用 require 明确欧委会要求谁承担哪两种费用。",
+    "paraphrase": "The report recommends that the European Commission require robot owners to pay taxes or contribute to social security if advanced robots start replacing large numbers of human workers.",
+    "reuse": {
+      "pattern": "If ___, the report recommends that ___ [V…].",
+      "note": "recommends that 表示建议，从句主语后用动词原形。[V…] 包括动词及其后需要的成分。"
+    }
+  },
+  "02.5": {
+    "paraphraseNote": "用 Introducing 替换 The establishment of，保留建立制度这一动作。or 引出对基本收入的另一种说法。把 also 留在 is also proposed 中，说明这也是一项建议。用 to protect 点明目的。",
+    "paraphrase": "Introducing a basic income, or a guaranteed welfare program, is also proposed as a way to protect people against unemployment.",
+    "reuse": {
+      "zh": "有人建议成立同伴互助小组来帮助新生。",
+      "en": "The establishment of a peer support group is suggested as a way to help new students."
+    }
+  },
+  "02.6": {
+    "paraphraseNote": "把 I see 换成 To me，保留三项比较的程度和选择关系。",
+    "paraphrase": "To me, robots are tools that simplify a job or perform tasks much faster, much better or at much lower cost."
+  },
+  "02.7": {
+    "paraphraseNote": "将列举分成工具和动力来源，用 to transform 表达使用它们的目的。",
+    "paraphrase": "Throughout human history, we have used tools and energy sources ranging from stone and metal to water, air, wood, coal, oil and electricity to transform our lives."
+  },
+  "02.8": {
+    "paraphraseNote": "去掉 there were，让失业的人直接作主语。结合工厂取代手工业的例子，把 stay relevant 具体化为适应变化的工作要求。",
+    "paraphrase": "At each stage many people lost their jobs, while the next generation learned new skills to keep up with changing job requirements."
+  },
+  "02.9": {
+    "paraphraseNote": "把 below 的位置提示移到 example 前，用 illustrates 把例子和上文观点直接连起来。"
+  },
+  "02.10": {
+    "paraphraseNote": "把 organized 换成 shaped，突出生产方式对生活的影响。用 the way … did 补全比较，did 代替 shaped workers’ lives，much 的程度用 very 保留。",
+    "paraphrase": "Textile factories shaped workers’ lives very differently from the way craft production did.",
+    "reuse": {
+      "pattern": "___ shaped ___ very differently from the way ___ did.",
+      "zh": "铁路对城镇发展的影响与公路大不相同。",
+      "en": "Railways shaped the growth of towns very differently from the way roads did.",
+      "note": "先写第一种因素如何影响某事，再用 the way 引出第二种因素。did 代替前面的 shaped 和它的宾语。"
+    }
+  },
+  "02.11": {
+    "paraphraseNote": "先展开 Handloom，再把地点移到前面。at a pace they chose 说明节奏由织工自己决定。",
+    "reuse": {
+      "zh": "学生们按自己的节奏，用各自的笔记，在小组内开展工作。"
+    }
+  },
+  "02.12": {
+    "paraphraseNote": "用 fixed 表示厂方规定工时，用 influenced 表示机器影响工作节奏，区分 set 和 shaped 的力度。",
+    "paraphrase": "Factories fixed working hours, and the machines in them influenced how fast people worked.",
+    "reuse": {
+      "pattern": "___ set ___, and ___ shaped ___.",
+      "zh": "课程设定了学习目标，学生的问题则影响了讨论的方向。",
+      "en": "The course set the learning goals, and the students’ questions shaped the direction of the discussion.",
+      "note": "set 后写明确设定的目标，shaped 后写受影响的方面。"
+    }
+  },
+  "02.13": {
+    "paraphraseNote": "用 operate 换掉 work on，借 belonging to someone else 从所有者角度重述否定。"
+  },
+  "02.14": {
+    "paraphraseNote": "把抽象的 division of labor 展开为 divided production into more specialized jobs，点出分工细化的含义。",
+    "reuse": {
+      "pattern": "___ increased the division of labor by [V-ing…].",
+      "zh": "餐厅把备菜和烹饪分给不同的团队，进一步细化了分工。",
+      "en": "The restaurant increased the division of labor by assigning food preparation and cooking to separate teams.",
+      "note": "保留 division of labor 这一搭配，用 by 后的动名词短语说明怎样细化分工。"
+    }
+  },
+  "02.15": {
+    "paraphraseNote": "把 number 和 scope 分别改成 how many 和 how broad，保留任务数量和范围两个维度。"
+  },
+  "02.16": {
+    "paraphraseNote": "用 brought … into 表达纳入，the same 保留共同参与的含义。"
+  },
+  "02.17": {
+    "paraphraseNote": "用 Although 明确让步关系，other family members 避免把孩子重复计算。"
+  },
+  "02.18": {
+    "paraphraseNote": "用 Since 引出原因，may 保留对下一代职业的推测。",
+    "reuse": {
+      "pattern": "Now that ___, ___ might ___.",
+      "zh": "既然数据已经公开，更多学生或许会参加这项研究。",
+      "en": "Now that the data has been made public, more students might join the study.",
+      "note": "Now that 引出已经成立的前提，might 表示可能的结果。"
+    }
+  },
+  "02.19": {
+    "paraphraseNote": "用 delay 解释 lag，用被动语态保留有人被落下的意味。",
+    "paraphrase": "Yet there will always be a delay, and some people will be left behind.",
+    "reuse": {
+      "pattern": "There will be ___, and some ___ will be ___.",
+      "zh": "转型会出现延迟，一些工人会被落下。",
+      "en": "There will be a delay in the transition, and some workers will be left behind.",
+      "note": "用 in the transition 指明哪一过程出现延迟，will be left behind 是将来时的被动形式。"
+    }
+  },
+  "02.20": {
+    "paraphraseNote": "改用 affected，把自动化带来的附带影响说清楚。家庭数量和每家孩子的数量都要保留，原句没有交代增减方向。",
+    "paraphrase": "As a side effect, automation affected the number of families and the number of children in each family."
+  },
+  "02.21": {
+    "paraphraseNote": "把 muscle power 具体写成 physical strength，用 in particular 突出原文特别提到的男性人数。an indication of 与 a sign of 都表示可以看出富裕的迹象。",
+    "paraphrase": "When physical strength mattered, how many children a family had and, in particular, how many men it had gave an indication of its prosperity.",
+    "reuse": {
+      "pattern": "When ___, the number of ___ was a sign of ___.",
+      "zh": "在主要靠人力干活的年代，工人的数量是生产能力的一个标志。",
+      "en": "When most work was done by hand, the number of workers was a sign of productive capacity.",
+      "note": "用 When 交代时代背景。主语的中心词是单数 number，所以即使 workers 是复数，仍用 was。"
+    }
+  },
+  "02.22": {
+    "paraphraseNote": "将 plummeted 展开为 fell sharply。用冒号逐项列出还值得观察的社会变化。",
+    "paraphrase": "Yet as society developed, the birth rate fell sharply. Other trends also merit attention: more people staying single, lower marriage rates and more married couples without children.",
+    "reuse": {
+      "pattern": "As ___, ___, and it is worth [V-ing…].",
+      "note": "worth 后用 -ing 形式说明值得做的事。"
+    }
+  },
+  "02.23": {
+    "paraphraseNote": "将世界从观察者改为变化发生的范围，用 worldwide 修饰 change。",
+    "paraphrase": "Another worldwide change is taking place!"
+  },
+  "02.24": {
+    "paraphraseNote": "根据后句补出 It 指世界人口，ageing 概括年龄结构的变化。"
+  },
+  "02.25": {
+    "paraphraseNote": "把 may not be as bad as 转成 less harmful than，保留 may 的不确定性。"
+  },
+  "02.26": {
+    "paraphraseNote": "将 One theory 放入句首引语，保留 therefore 串起资源短缺和节约的因果关系。"
+  },
+  "02.27": {
+    "paraphraseNote": "解释 spare human capacity 指腾出来的人力，用分词短语交代教育和研究带来的共同收益。",
+    "paraphrase": "Gates argues that freed-up human effort has already been put to better use in education and research, bringing greater knowledge, better health care and more prosperity to us all."
+  },
+  "02.28": {
+    "paraphraseNote": "用 income per person 展开 per capita income，以 favoured 明确增长偏向哪一方。",
+    "reuse": {
+      "pattern": "This ___ has not been ___, as ___ has been ___."
+    }
+  },
+  "02.29": {
+    "paraphraseNote": "用 main 表达论点的重要性，concerns 直接连接论点和税收议题。"
+  },
+  "02.30": {
+    "paraphraseNote": "让政府作结果句的主语，without earning wages 交代税收下降的原因。",
+    "paraphrase": "As robots replace human workers without earning wages themselves, the government collects less tax."
+  },
+  "02.31": {
+    "paraphraseNote": "用 overlook 概括 fail to see。写成 is that this change also raises … 时，that 后直接接主语 this change。把 which pay 拆成 those companies pay，明确缴税的是公司。",
+    "reuse": {
+      "note": "把第一个空填成完整分句，紧接 that，不在两者之间加逗号。第二空说明新机会可能带来的好处，which 回指 opportunities。"
+    }
+  },
+  "02.32": {
+    "paraphraseNote": "用 involve a cost 重述 there is a cost，将制造机器人和投资相关技术一起放在句首。",
+    "paraphrase": "Building robots and investing in such technologies also involve a cost.",
+    "reuse": {
+      "pattern": "There is a cost to [V-ing…] and [V-ing…].",
+      "note": "to 是介词，后接两个并列的动名词短语。连接这两个短语的是 and。两处 [V-ing…] 分别填入表示购买设备和培训员工的短语。"
+    }
+  },
+  "02.33": {
+    "paraphraseNote": "用 with 把薪酬和税收的变化接到 work 后，保留 taxes 的宽泛含义。把 possibly 放在两种地点之前，表明不确定的是工作出现在哪里。",
+    "paraphrase": "This creates a different kind of work, with different pay levels and taxes, possibly elsewhere in the country or in other parts of the world.",
+    "reuse": {
+      "pattern": "This creates a different kind of ___, perhaps in ___.",
+      "zh": "这创造了一种不同的就业机会，可能出现在另一个行业。",
+      "en": "This creates a different kind of employment opportunity, perhaps in another industry.",
+      "note": "在 kind of 后填名词短语。用 perhaps in 补充可能出现这种机会的行业。"
+    }
+  },
+  "02.34": {
+    "paraphraseNote": "把 flashpoint 的比喻展开成 serious disagreement，用 may 保留争执可能爆发的意味。",
+    "reuse": {
+      "pattern": "___ became a flashpoint between ___ and ___.",
+      "zh": "停车费成了居民与市议会之间的争执焦点。",
+      "en": "Parking fees became a flashpoint between residents and the city council.",
+      "note": "用 a flashpoint 指可能引发冲突的问题，再用 between 点明双方。"
+    }
+  },
+  "02.35": {
+    "paraphraseNote": "用 this difficulty 点明所指，will eventually pass 保留宽慰语气。",
+    "reuse": {
+      "pattern": "This ___ too will ___.",
+      "zh": "这种不确定性也终将消退。",
+      "en": "This uncertainty too will fade.",
+      "note": "用具体名词说明 this 所指，too 表示也，will 后填动词原形。"
+    }
+  },
+  "02.36": {
+    "paraphraseNote": "用 refused to buy 解释 boycotting，将威胁明确为当时人们的看法。"
+  },
+  "02.37": {
+    "paraphraseNote": "用 indispensable 压缩 an essential part of，保留 have become，突出从过去到现在的变化。",
+    "paraphrase": "These products have now become indispensable to our daily lives."
+  },
+  "02.38": {
+    "paraphraseNote": "保留作者听到的抱怨，用两个并列成分分别交代变化速度和就业困难。",
+    "paraphrase": "I hear people complaining about how fast things are changing and saying that we cannot provide jobs or develop new skills."
+  },
+  "02.39": {
+    "paraphraseNote": "将两处被动换成主动，让取代旧交通方式的新工具作主语。"
+  },
+  "02.40": {
+    "paraphraseNote": "用 surely 表达 must have been 对过去的强烈推断，quite 对应 pretty，保留感叹语气。",
+    "paraphrase": "Those changes were surely quite dramatic back then!"
+  },
+  "02.41": {
+    "paraphraseNote": "将 destroyers 和 creators 还原为动作，保留新旧工作种类不同的对照。",
+    "reuse": {
+      "pattern": "These ___ brought both ___ and ___.",
+      "zh": "这些变化既带来了困难，也带来了机会。",
+      "en": "These changes brought both challenges and opportunities.",
+      "note": "用 brought 写出变化造成的两种结果，both 和 and 后分别填名词短语。"
+    }
+  },
+  "02.42": {
+    "paraphraseNote": "用 had lost 表示失业在先，failed to find work 写出后来未能在新行业就业的结果。保留 In every case 的范围。",
+    "paraphrase": "In every case, those who had lost their jobs failed to find work in the new industry."
+  },
+  "02.43": {
+    "paraphraseNote": "用 people with … skills 还原技能背后的劳动者，改从岗位归属说起。"
+  },
+  "02.44": {
+    "paraphraseNote": "补出过渡过程作主语，用 did not happen immediately 反向表达需要时间。",
+    "reuse": {
+      "pattern": "It took ___ to [V…].",
+      "zh": "我们花了几天时间才弄清这个问题。",
+      "en": "It took us several days to understand the problem.",
+      "note": "第一空填人和所用时间，to 后写具体任务。原句中的 it 承接上文的就业转变。"
+    }
+  },
+  "02.45": {
+    "paraphraseNote": "把 speed 展开为 spreads quickly，magnifying 保留信息传播的放大作用。"
+  },
+  "02.46": {
+    "paraphraseNote": "将 we have always been automating 换成以 automation 为主语的持续过程，保留总结口吻。"
+  },
+  "02.47": {
+    "paraphraseNote": "把系统受扰改成时间背景 after a disruption，用 restoring its balance 解释恢复均衡。"
+  },
+  "02.48": {
+    "paraphraseNote": "用 transition 承接上文的调整阶段，calls for 引出三项要求。",
+    "paraphrase": "We are living through that painful transition now, and it calls for empathy, compassion and social responsibility."
+  },
+  "03.1": {
+    "paraphraseNote": "把 came rather late to 转成 It took me a long time to，用 my own place 说明作者理解的是自己在生命历程中的位置。",
+    "reuse": {
+      "pattern": "I came rather late to [V-ing…].",
+      "note": "to 是介词，后接动名词短语。[V-ing…] 包括表示“欣赏”的动词的 -ing 形式和它的宾语。"
+    }
+  },
+  "03.2": {
+    "paraphraseNote": "把 in relation to my grandfather 展开成 In terms of my relationship with my grandfather，放到句首，说明 boy 指作者和祖父相处时的身份。把 until three years ago 移到句末，仍从叙述当下往前推三年。",
+    "paraphrase": "In terms of my relationship with my grandfather, I was still a boy until three years ago.",
+    "reuse": {
+      "zh": "直到去年，跟我的导师相比，我还算是个初学者。",
+      "en": "Until last year, I was still a beginner in relation to my mentor."
+    }
+  },
+  "03.3": {
+    "paraphraseNote": "把 lived to 展开为 reached the age of，再用 retained … abilities 说明两方面的能力一直保持到生命终点。"
+  },
+  "03.4": {
+    "paraphraseNote": "用 his last friend 压缩 the last of his friends，保留 a generation 这一时间跨度。was still able to 说他仍有能力，insisted on doing it himself 说他坚持亲自做，it 指割草。",
+    "paraphrase": "A generation after his last friend died, he was still able to cut the grass on a hot summer afternoon and insisted on doing it himself.",
+    "reuse": {
+      "pattern": "Years after ___, ___ could still ___ and insisted on doing ___.",
+      "zh": "退休多年后，他仍然会修理钟表，并坚持亲自动手。",
+      "en": "Years after he retired, he could still repair clocks and insisted on doing the work himself.",
+      "note": "Years after 后接交代时间起点的从句。could 后用原形 repair，insisted on 后用 doing，the work 指修钟表，himself 强调亲自做。"
+    }
+  },
+  "03.5": {
+    "paraphraseNote": "用 managed to 表明把机器抢了过来，后半句恢复常规语序，突出我对他精力的习以为常。",
+    "paraphrase": "I usually managed to wrest the mower out of his hands, yet I saw nothing unusual about his extraordinary energy."
+  },
+  "03.6": {
+    "paraphraseNote": "把 it 还原为上句说的活力，用 shared a room 解释 roommate。原文并列两件事，读者可以推知同住让作者熟悉祖父的状态。",
+    "paraphrase": "I had seen that energy all my life. My grandfather and I shared a room."
+  },
+  "03.7": {
+    "paraphraseNote": "把 At my birth 展开为 when 从句，he regarded 限定中年的判断属于祖父。"
+  },
+  "03.8": {
+    "paraphraseNote": "用 and 连起两处场景。保留 argued 的争辩义，第二处用 shouted 表示大声喊叫。until 限定工作持续到的年龄。",
+    "paraphrase": "He argued with other men at the synagogue and shouted at his co-workers in the bakery, where he worked until his mid-eighties."
+  },
+  "03.9": {
+    "paraphraseNote": "把 a lover of 换成 enjoyed，用 from afar 保留即使隔得远也爱看争斗的意味。",
+    "paraphrase": "He enjoyed conflict even from afar."
+  },
+  "03.10": {
+    "paraphraseNote": "把句首的 For war news 移到句末，用 to hear the war news 说清调高音量的目的。原句没有指明动作发生的频率。",
+    "paraphrase": "He turned up the TV volume to hear the war news.",
+    "reuse": {
+      "pattern": "For ___, ___ turned up ___.",
+      "zh": "为了听天气预报，她调高了收音机的音量。",
+      "en": "For the weather forecast, she turned up the volume on the radio.",
+      "note": "For 后填节目名称。用 turned up the volume 写出动作，再用 on the radio 说明是哪台设备的音量。"
+    }
+  },
+  "03.11": {
+    "paraphraseNote": "用 Neither … the other 表达相互关系，chose to 突出自愿教祖父。"
+  },
+  "03.12": {
+    "paraphraseNote": "把 came … from 改成 immigrated … from，结合祖父移居美国的经历说明移动方向。两种大战名称指同一场战争。"
+  },
+  "03.13": {
+    "paraphraseNote": "将 night school 换成 evening classes，用 was able to 表达读写能力。",
+    "reuse": {
+      "pattern": "___ went to ___ and could ___.",
+      "zh": "她上过音乐学校，能看谱演奏。",
+      "en": "She went to music school and could play from sheet music.",
+      "note": "用 and 连接求学经历和掌握的能力，could 后接原形 play。"
+    }
+  },
+  "03.14": {
+    "paraphraseNote": "用 representative 解释小学生自封的使者身份，felt obliged to 表达自认有责任。"
+  },
+  "03.15": {
+    "paraphraseNote": "让讲解作主语，用 interest 作动词，保留 not … much 的委婉语气。"
+  },
+  "03.16": {
+    "paraphraseNote": "把进入熟睡的动作换成几分钟内已经熟睡的状态，soundly 对应 deep。",
+    "reuse": {
+      "pattern": "Within ___, ___ fell into ___.",
+      "zh": "几秒钟内，整个房间陷入了沉默。",
+      "en": "Within seconds, the whole room fell into silence.",
+      "note": "Within 给出进入新状态所用时间的上限。把 fell into a deep sleep 换成 fell into silence，仍写状态变化。"
+    }
+  },
+  "03.17": {
+    "paraphraseNote": "用 soft whistle 表示低低的哨音，powerful puff of breath 写出最后呼气的力度，保留先轻后强的变化。",
+    "paraphrase": "His usual snore sounded like a soft whistle that ended with a powerful puff of breath."
+  },
+  "03.18": {
+    "paraphraseNote": "让 sleep 作主语，用 did nothing to 强调睡着也没有让他温和起来。",
+    "reuse": {
+      "pattern": "Even ___, there was nothing ___ about ___.",
+      "zh": "即使在休假期间，他也丝毫没有放松的样子。",
+      "en": "Even on holiday, there was nothing relaxed about him.",
+      "note": "Even 后给出本应让人放松的情境，nothing relaxed about him 突出反差。"
+    }
+  },
+  "03.19": {
+    "paraphraseNote": "用 particularly good at 保留 specialized in 的调侃口吻，再把 long dead 展开成过去完成时，表示早已去世。",
+    "reuse": {
+      "pattern": "___ specialized in [V-ing…], even ___.",
+      "note": "in 后填动名词短语，说明专长。even 后补充特别难修复的那类书，ones 代替 books。"
+    }
+  },
+  "03.20": {
+    "paraphraseNote": "把 exploded in anger 展开成突然发怒，保留说梦话的时间背景。",
+    "paraphrase": "While talking in his sleep, he suddenly flew into a rage."
+  },
+  "03.21": {
+    "paraphraseNote": "把 dreams 联系上一句的梦话，用 picked up 表示耳濡目染中学会。保留孩子的视角和两种语言。",
+    "paraphrase": "By listening to my grandfather talk in his sleep, I picked up swear words in English and Yiddish."
+  },
+  "03.22": {
+    "paraphraseNote": "把呼气声转成画面的声音背景，imagined scenes 说明毁灭景象来自想象。"
+  },
+  "03.23": {
+    "paraphraseNote": "用 broke out 表达 sprouted 的突然冒出，保留 boils 和生疮的部位，让画面仍然具体。",
+    "paraphrase": "Boils broke out on his enemies’ intestines."
+  },
+  "03.24": {
+    "paraphraseNote": "把 depopulated 展开为 left … almost empty，突出村庄几乎无人，避免断言所有村民都死了。",
+    "paraphrase": "Cholera left their villages almost empty."
+  },
+  "03.25": {
+    "paraphraseNote": "用 buried history 解释深藏的往事，以 recurring soundtrack 保留每晚反复听见的音乐比喻。"
+  },
+  "03.26": {
+    "paraphraseNote": "用 background interference 解释收音机的 static，保留听觉类比。"
+  },
+  "03.27": {
+    "paraphraseNote": "把 my young ears 还原为儿时的我，分开不愿听和听不懂两层意思。might 保留对情感延续时间的推测。",
+    "paraphrase": "As a boy, I did not want to hear that pent-up anger pour out, and I could not make sense of feelings that might go back seventy years."
+  },
+  "03.28": {
+    "paraphraseNote": "将 But 移入句中写成 however，用 abrupt bursts of speech 还原 staccato 的短促节奏，并保留音乐比喻。"
+  },
+  "03.29": {
+    "paraphraseNote": "用 began sharing rooms 解释换室友，of my own age 点明同龄。"
+  },
+  "03.30": {
+    "paraphraseNote": "将 old roommate 明确为祖父，把 joined me 具体化为迁入我的公寓。"
+  },
+  "03.31": {
+    "paraphraseNote": "将朋友去世写成背景，保留再次成为陌生人的反差和居住年限。",
+    "paraphrase": "With all his friends dead, he had lived so long that he was once again a stranger in the community where he had spent over fifty years."
+  },
+  "03.32": {
+    "paraphraseNote": "让双方直接作主语，用 felt most at ease 解释最合得来的陪伴者。"
+  },
+  "03.33": {
+    "paraphraseNote": "用 therefore 承接前因，结合上下文把 joined me 具体化为 came to live with me，交代两人同住。"
+  },
+  "03.34": {
+    "paraphraseNote": "将三件日常事务重新并列，most 限定承担的家务比例。",
+    "reuse": {
+      "pattern": "___ made ___, took care of ___, and did ___.",
+      "zh": "她制订了计划，照顾了妹妹，还做完了所有家庭作业。",
+      "en": "She made a plan, took care of her younger sister, and did all her homework.",
+      "note": "三个过去式共用同一主语。注意 make a plan、take care of someone 和 do homework 的搭配。"
+    }
+  },
+  "03.35": {
+    "paraphraseNote": "改由 Ann Arbor 作主语，用 shared his hatred 解释盟友，结尾留下悬念。",
+    "paraphrase": "Ann Arbor offered him plenty of people who shared his hatred of Republicans, but there was something even better.",
+    "reuse": {
+      "pattern": "In ___, ___ found allies in [V-ing…], but ___.",
+      "note": "in 后接动名词短语，指共同参与的活动。"
+    }
+  },
+  "03.36": {
+    "paraphraseNote": "把 Ideologically 展开为 from an ideological standpoint，用 no time … better 保留最高级的力度。",
+    "paraphrase": "From an ideological standpoint, no time could have been better."
+  },
+  "03.37": {
+    "paraphraseNote": "将两个看似矛盾的兴趣一起放到主语位置，用 protests against it 指反战运动。"
+  },
+  "03.38": {
+    "paraphraseNote": "用 one major 表达唯一的重大分歧，he described 保留懒惰是祖父的评价。"
+  },
+  "03.39": {
+    "paraphraseNote": "把 studying for 换成 preparing for，再把 Ph.D. 展开成 doctorate，保留 preliminary 所限定的考试阶段。"
+  },
+  "03.40": {
+    "paraphraseNote": "结合上句把 work 明确为 Studying，用 meant 引出具体姿势，保留书搁在膝上的细节。",
+    "reuse": {
+      "pattern": "My work consisted of [V-ing…] with ___.",
+      "note": "of 后用动名词短语说明工作内容，with 后补充观察时手里拿着什么。",
+      "zh": "我的工作是手拿笔记本观察鸟类。"
+    }
+  },
+  "03.41": {
+    "paraphraseNote": "把两个频率短语统一成 occasionally，用 and 连接打盹和标记段落两个动作。"
+  },
+  "03.42": {
+    "paraphraseNote": "把 would 表示的往日习惯换成 used to，用 by 引出嘲弄我的具体动作。"
+  },
+  "03.43": {
+    "paraphraseNote": "用 failed to make him accept 表达没说服他，结合沙发读书的上文补出 it。"
+  },
+  "03.44": {
+    "paraphraseNote": "用 did manage to persuade 强调我确实说服了别人，与上句没能说服祖父形成对照。根据上句补出 that it was work，说明我让别人相信了什么。",
+    "paraphrase": "However, I did manage to persuade other people that it was work.",
+    "reuse": {
+      "zh": "但我确实鼓励了其他人。",
+      "en": "But I did encourage others."
+    }
+  },
+  "03.45": {
+    "paraphraseNote": "依次替换四个动作，保留一女一子和最终定居的地点。made my home in 表达长期安家。",
+    "paraphrase": "I completed my studies, got married, had a daughter and a son, and made my home in Texas."
+  },
+  "03.46": {
+    "paraphraseNote": "将 reluctant 展开为 did not want，came to live with us 点明重聚后的居住安排。",
+    "reuse": {
+      "pattern": "Though reluctant to ___, ___ moved in with ___.",
+      "zh": "虽然不愿再次搬家，她还是搬来和家人同住。",
+      "en": "Though reluctant to move again, she moved in with her family.",
+      "note": "把 joined 的同住含义写成 moved in with。句首省去的 she was 与主句主语对应。"
+    }
+  },
+  "03.47": {
+    "paraphraseNote": "将一百年换成 a century，保留 exactly 和年龄差的方向。",
+    "paraphrase": "He was exactly a century older than my son."
+  },
+  "03.48": {
+    "paraphraseNote": "把已安定的生活写成 with 短语作背景，planned 表达当时的打算。",
+    "reuse": {
+      "pattern": "Now that I was ___, an ___ with ___, I intended to ___."
+    }
+  },
+  "03.49": {
+    "paraphraseNote": "用 Ironically 点出反讽，把 me 放在句末强调需要帮助的人竟是我。"
+  },
+  "03.50": {
+    "paraphraseNote": "将 cracked 的破裂比喻换成 fell apart，用 Within 保留变故来得很快的意味。"
+  },
+  "03.51": {
+    "paraphraseNote": "把两次 life 的平行表达转成 revolve around，说明医院成了全家生活的中心。"
+  },
+  "03.52": {
+    "paraphraseNote": "用 became disconnected 表达逐渐疏离，保留 even 引出的最后一层。"
+  },
+  "03.53": {
+    "paraphraseNote": "用 Unlike 提前引出祖父作对照，by shouting 说明释放怒气的方式。"
+  },
+  "03.54": {
+    "paraphraseNote": "将 it 还原成 anger，用 took hold 写出抑郁深入身心的过程。",
+    "paraphrase": "Instead I turned my anger inward, and it took hold deep inside me as depression."
+  },
+  "03.55": {
+    "paraphraseNote": "用 prepared for 展开备考，保留同一张沙发与再也找不到值得画线的文字之间的反差。",
+    "paraphrase": "I returned to the sofa where I had prepared for my doctoral exams, but now nothing seemed wonderful enough to underline."
+  },
+  "03.56": {
+    "paraphraseNote": "将年龄展开为时间从句，用 began actively helping 保留祖父开始分担照料的变化。",
+    "paraphrase": "When he was 103 and 104, my grandfather began actively helping me look after my children.",
+    "reuse": {
+      "pattern": "At ___, ___ began to take an active role in [V-ing…].",
+      "note": "in 引出所参与的教学活动，teach 后可接人和不定式。"
+    }
+  },
+  "03.57": {
+    "paraphraseNote": "用 neither … nor 合并两处否定，区分不了解病情和不同情我的抑郁。",
+    "reuse": {
+      "pattern": "___ did not understand what ___ and had no ___.",
+      "zh": "他不明白发生了什么，一时也想不出答案。",
+      "en": "He did not understand what had happened and had no immediate answer.",
+      "note": "had no immediate answer 表示当时没有现成答案，无法据此断定他是否开口回应。"
+    }
+  },
+  "03.58": {
+    "paraphraseNote": "用 tasks that needed doing 解释日常事务，以 as he always had 呼应祖父一贯的做法。"
+  },
+  "03.59": {
+    "paraphraseNote": "将贴身的死亡阴影与生命气息转成直白的生死对照，must have 保留推断。"
+  },
+  "03.60": {
+    "paraphraseNote": "让五个动作共用 He，保留听新闻和读报的区别以及最后割草的呼应。",
+    "paraphrase": "He listened to news broadcasts, read the newspaper, put out the rubbish, played with my children and cut the grass.",
+    "reuse": {
+      "pattern": "___ [V-past…]; ___ [V-past…]; ___ [V-past…].",
+      "zh": "她整理了书，扫了地，还给植物浇了水。",
+      "note": "[V-past…] 表示一般过去时的动词短语。三个分句重复主语，形成连续的节奏。"
+    }
+  },
+  "03.61": {
+    "paraphraseNote": "用 neither … nor 归并两种没有给予的东西，再用 continued to act 强调行动。",
+    "reuse": {
+      "pattern": "___ never offered ___; ___ just kept [V-ing…].",
+      "zh": "他从不提建议，只是一直帮我们修房子。",
+      "en": "He never offered advice; he just kept helping us repair the house.",
+      "note": "用 offered advice 和 kept helping 对照言语与行动。keep 后接动名词，help 后可接人和动词原形。"
+    }
+  },
+  "03.62": {
+    "paraphraseNote": "结合前文把 joined him 具体化为一起做事，roughly 保留约数。"
+  },
+  "03.63": {
+    "paraphraseNote": "用 These days 交代当前习惯，keep myself occupied 对应 stay busy。"
+  },
+  "03.64": {
+    "paraphraseNote": "保留两次 there is，突出总有活要干。把 to mow 展开为 that needs mowing，表示总能找到一块需要修剪的草坪。",
+    "reuse": {
+      "pattern": "There is ___ to [V…], and there is ___ to [V…].",
+      "note": "[V…] 表示动词原形及其所需的成分。不定式与名词有被动语义关系，仍可用主动形式。"
+    },
+    "paraphrase": "There is plenty of rubbish to put out, and in Texas there is always a lawn that needs mowing."
+  },
+  "03.65": {
+    "paraphraseNote": "用 if I do 代替重复的说梦话，保留即使开始也无人听见的意味。",
+    "paraphrase": "I haven’t started talking in my sleep yet, but even if I do, no one will hear me."
+  },
+  "03.66": {
+    "paraphraseNote": "把 one a century 展开为 once in a hundred years，用 exceptionally rare 点明作者夸张地称赞这位室友。"
+  },
+  "04.1": {
+    "paraphraseNote": "把 not so busy as 换成 less busy than，比较两地高峰时段的繁忙程度。Even so 引出小镇仍有很多人活动的反差。",
+    "paraphrase": "Rush hour in a provincial town is certainly less busy than rush hour in London. Even so, plenty of people are on the move.",
+    "reuse": {
+      "pattern": "___ is not so ___ as ___, but even so there are ___ [V-ing…].",
+      "note": "people 后的 -ing 短语描述正在活动的人。"
+    }
+  },
+  "04.2": {
+    "paraphraseNote": "把 queues 换成排队的人，用 patiently 写耐心，用 tired 写疲惫，保留两种状态并存的画面。",
+    "paraphrase": "Tired people wait patiently in long lines for buses."
+  },
+  "04.3": {
+    "paraphraseNote": "用 held up 表达车流受阻，turn green 写出信号变化。",
+    "reuse": {
+      "pattern": "___ are ___ while ___ changes from ___ to ___."
+    }
+  },
+  "04.4": {
+    "paraphraseNote": "先写拥挤程度，再分述男女乘客，in vain 换成 without success。",
+    "paraphrase": "Thousands of passengers are squeezed into trains. The men are absorbed in their evening papers while the women try without success to knit.",
+    "reuse": {
+      "pattern": "___ are ___, their ___ [V-ing…] while ___.",
+      "note": "their fingers 是 tapping 的逻辑主语，while 引出同时发生的事。"
+    }
+  },
+  "04.5": {
+    "paraphraseNote": "把旅程改写为 Travelling …，用 take an hour 表达用时。could easily 对应 may well，表示很可能要这么久。"
+  },
+  "04.6": {
+    "paraphraseNote": "将伴随动作与位置并列，保留一支烟的细节。",
+    "paraphrase": "James Saxon is in his familiar, comfortable corner and is quietly smoking a cigarette.",
+    "reuse": {
+      "pattern": "___ is in ___, quietly [V-ing…].",
+      "note": "quietly 修饰伴随动作，动作的执行者与主句主语一致。"
+    }
+  },
+  "04.7": {
+    "paraphraseNote": "将两个时刻都写成数字，保留车站钟表这一依据和 always 与 never 的反差。"
+  },
+  "04.8": {
+    "paraphraseNote": "把发车时间写成数字，用 to make sure 表明选这班车的目的，保留座位在角落这一细节。",
+    "paraphrase": "Instead, he takes the train that leaves at 5:24 to make sure he gets his usual corner seat."
+  },
+  "04.9": {
+    "paraphraseNote": "把地点 this train 提到主语位置，用 has 代替 There are。用 neither … nor 同时否定两项设施，reserved seating 保留预留座位的意思。",
+    "paraphrase": "This train has neither first-class compartments nor reserved seating.",
+    "reuse": {
+      "pattern": "There are no ___ or ___ on ___.",
+      "zh": "这趟列车上既没有卧铺，也没有预留座位。",
+      "en": "There are no sleeping berths or reserved seats on this train.",
+      "note": "no 同时否定 or 连接的两项。先写两种没有的设施，最后用 on 指明是哪趟车。"
+    }
+  },
+  "04.10": {
+    "paraphraseNote": "用 seems 保留旁观者的判断，pays no attention to 对应 ignores。",
+    "paraphrase": "He seems engrossed in the sports news on the back page of his paper and pays no attention to the rushing crowds."
+  },
+  "04.11": {
+    "paraphraseNote": "用 Seated opposite 表达相对的位置，把年龄与国籍合成姓名后的补充语。"
+  },
+  "04.12": {
+    "paraphraseNote": "先用 but 对照初次来访与早已相识，再结合接站情节将住宿安排单独写出。这里按到杰克逊一家做客理解 with whom。",
+    "paraphrase": "This is Matti’s first time in England, but he already knows Geoffrey, the eldest son of the Jackson family. Matti is going to stay with the Jacksons."
+  },
+  "04.13": {
+    "paraphraseNote": "用 Because 明确原因，将 see clearly 换成 has a clear view，only 仍限定 James。",
+    "reuse": {
+      "pattern": "As there are ___ [V-ing…], ___ is the only ___ I can ___.",
+      "note": "-ing 短语说明哪些人挡住了视线。"
+    }
+  },
+  "04.14": {
+    "paraphraseNote": "用 decides 交代判断者，用 probably 保留推测语气，studies him 表示仔细观察。",
+    "paraphrase": "Matti decides that James is probably a typical Englishman and studies him closely."
+  },
+  "04.15": {
+    "paraphraseNote": "用 wonders whether 把内心问句转成转述，保留 really 表达疑惑。"
+  },
+  "04.16": {
+    "paraphraseNote": "以 Matti 的视角转述，先说没有圆顶礼帽，再加强到任何帽子都没戴。",
+    "paraphrase": "Matti notices a neatly rolled umbrella but no bowler hat. In fact, the man is wearing no hat at all."
+  },
+  "04.17": {
+    "paraphraseNote": "用 takes it for granted 表达 Of course 背后的预设，分清观察和评价。",
+    "paraphrase": "Matti takes it for granted that the man is reading about cricket and considers him reserved and uninterested in others.",
+    "reuse": {
+      "pattern": "___ is [V-ing…] and ___ is ___.",
+      "note": "is 后填 -ing 形式构成现在进行时，后一个 is 引出人物状态。"
+    }
+  },
+  "04.18": {
+    "paraphraseNote": "用 To Matti 限定人物视角，保留平均身高、意大利人发色的比较、卷发和几乎看不见的发缝。",
+    "paraphrase": "Yet to Matti, the man is of average height, and his hair, far from fair, is as dark as an Italian’s. It curls and shows almost no parting."
+  },
+  "04.19": {
+    "paraphraseNote": "区分没在抽烟斗与没有烟斗，用 despite 引出外国人对胡子的预期。",
+    "paraphrase": "He isn’t smoking a pipe and is clean-shaven despite the belief Matti and other foreigners share that a true Englishman should have a moustache.",
+    "reuse": {
+      "pattern": "___ is not ___, and although we think that ___, ___.",
+      "zh": "她没穿制服。尽管我们认为导游应该穿制服，她却穿着便装。"
+    }
+  },
+  "04.20": {
+    "paraphraseNote": "从反面描述 crooked，用 not quite 否定完全笔直，保留 slightly 所表达的轻微程度。"
+  },
+  "04.21": {
+    "paraphraseNote": "用 remarkably 加强 serious，将感叹转为陈述。"
+  },
+  "04.22": {
+    "paraphraseNote": "将 frowning a little 换成 a slight frown，用 Matti reads 标明对眼神的解读。",
+    "reuse": {
+      "pattern": "___ is [V-ing…], but the ___ beneath ___ are ___.",
+      "note": "第一处 is 后写正在发生的动作，but 后写眼神形成的反差。"
+    }
+  },
+  "04.23": {
+    "paraphraseNote": "把内心独白改成第三人称，保留否定判断，clever 对应 intelligent。"
+  },
+  "04.24": {
+    "paraphraseNote": "把 anything but 换成 far from，保留强烈否定。结合衣着语境，smart 在这里取 stylish 的意思。"
+  },
+  "04.25": {
+    "paraphraseNote": "将 they 明确为衣服，展开 though 后省去的主语和被动形式。",
+    "paraphrase": "In fact, his clothes are rather old, although they have been carefully brushed."
+  },
+  "04.26": {
+    "paraphraseNote": "先写能观察到的没戴婚戒，再用 probably 和 may 区分对婚姻状况和孩子人数的猜测。后文人数变化也说明这是 Matti 的想象。",
+    "paraphrase": "Although the man is not wearing a wedding ring, Matti thinks he is probably married and may have three children."
+  },
+  "04.27": {
+    "paraphraseNote": "将 fur-lined 展开为 have a fur lining，后半句补出裤子被熨过的动作。"
+  },
+  "04.28": {
+    "paraphraseNote": "把口袋塞得太满写成原因主语，make 引出西服变形的结果。"
+  },
+  "04.29": {
+    "paraphraseNote": "把感叹句转换成 Matti 的主观评价，用 extremely 传达感叹力度，保留皮鞋的材质和过时感。"
+  },
+  "04.30": {
+    "paraphraseNote": "用 so full that 表示鼓胀到拉链无法正常闭合。",
+    "reuse": {
+      "pattern": "___ is ___, so that ___ does not ___.",
+      "zh": "门框变形了，导致门关不严。",
+      "en": "The door frame is warped, so that the door does not close tightly.",
+      "note": "so that 在这里引出实际后果。前半写门框的状态，后半写这一状态对门的影响。"
+    }
+  },
+  "04.31": {
+    "paraphraseNote": "把 There are 改成物品作主语的 bears，保留 initials，说明 J. S. 是姓名首字母。",
+    "paraphrase": "It bears the initials J. S."
+  },
+  "04.32": {
+    "paraphraseNote": "用 whether 转述猜测，those letters 接回上句的姓名首字母。"
+  },
+  "04.33": {
+    "paraphraseNote": "将 I think 和 probably 合并为 guesses，保留两种具体职业。",
+    "paraphrase": "Matti guesses that the man is an office clerk or a shop assistant."
+  },
+  "04.34": {
+    "paraphraseNote": "把句末 though 的转折移到开头，用 wonders whether 转述心中的疑问，避免加入原句没有的比较。",
+    "paraphrase": "But Matti wonders whether the man looks like a teacher."
+  },
+  "04.35": {
+    "paraphraseNote": "用 imagines 和 pictures 让家庭情况与闲暇活动都留在 Matti 的想象中。此处猜的是五个孩子，保留与前后两次猜测的差异。",
+    "paraphrase": "Matti imagines the man living with a plain-looking wife and five children in a small worker’s house with a tiny garden. He pictures the man spending his free time digging, weeding and mowing the lawn or painting the tool shed.",
+    "reuse": {
+      "pattern": "___ lives in ___ with ___, where ___ spends time [V-ing…].",
+      "note": "spends time 后用 -ing 形式说明如何度过时间。"
+    }
+  },
+  "04.36": {
+    "paraphraseNote": "用 before 串起两项安排，保留发薪日和当晚的时间背景。",
+    "paraphrase": "Matti imagines that tonight, because it is payday, the man will help his wife put the children to bed before taking her to a film.",
+    "reuse": {
+      "pattern": "First ___ is [V-ing…] and then ___ is [V-ing…] as ___.",
+      "note": "两处 is 后的 -ing 形式分别表示先后的两项安排。"
+    }
+  },
+  "04.37": {
+    "paraphraseNote": "将 Or 引出的备选问句改成带 perhaps 的猜想，nearby 对应 local。",
+    "reuse": {
+      "pattern": "Or is ___ [V-ing…]?",
+      "note": "is 提到主语前，主语后填 -ing 形式构成疑问句。"
+    }
+  },
+  "04.38": {
+    "paraphraseNote": "把括号里的看法单独归给 Matti。用 whether … or 转述选择问句，it 回指 whisky。",
+    "paraphrase": "Matti believes most Englishmen drink whisky. He wonders whether this man drinks it too or prefers beer.",
+    "reuse": {
+      "pattern": "Does ___ [V…] (I believe ___ do), or does ___ prefer ___?",
+      "note": "[V…] 表示动词原形及其所需的成分。"
+    }
+  },
+  "04.39": {
+    "paraphraseNote": "用 Matti is certain 转述 I am sure，保留 very much 的程度。"
+  },
+  "04.40": {
+    "paraphraseNote": "将 complexion 具体化为脸色，保留看似有活力与苍白消瘦的对照。",
+    "paraphrase": "He seems quite lively, yet his face is pale and he is very thin.",
+    "reuse": {
+      "pattern": "___ seems ___, but ___ is ___ and ___ is ___.",
+      "zh": "她看起来很镇定，但声音在颤抖，脸色也很苍白。",
+      "en": "She seems calm, but her voice is shaking and her face is pale.",
+      "note": "用 seems 写第一印象，but 后分别用进行时写动作、形容词写状态。"
+    }
+  },
+  "04.41": {
+    "paraphraseNote": "将 satisfy the needs of 压缩为 provide for，保留七个孩子和人物主观的怜悯。",
+    "paraphrase": "Matti wonders if the man finds it hard to provide for his miserable wife and seven unfortunate children.",
+    "reuse": {
+      "pattern": "Does ___ find it ___ to [V…]?",
+      "note": "[V…] 表示动词原形及其所需的成分。it 是形式宾语，不定式说明真正要评价的事情。"
+    }
+  },
+  "04.42": {
+    "paraphraseNote": "用 deserves pity 展开简短感叹，点明同情来自 Matti。"
+  },
+  "04.43": {
+    "paraphraseNote": "从第一人称独白转为第三人称叙述，the man 明确了 him 的所指。"
+  },
+  "04.44": {
+    "paraphraseNote": "把 a quarter past six 写成数字，用 where 把到站和立即看见 Geoffrey 连起来。",
+    "reuse": {
+      "pattern": "Shortly after ___, ___ reaches ___, and ___ sees ___ [V-ing…].",
+      "note": "sees 后先写看见的人，再用 -ing 形式描述当时的动作。"
+    }
+  },
+  "04.45": {
+    "paraphraseNote": "将 greet each other 换成 exchange greetings，保留相互问候。"
+  },
+  "04.46": {
+    "paraphraseNote": "将 At first 换成 initially，用 turns out 引出车票实际所在的位置。"
+  },
+  "04.47": {
+    "paraphraseNote": "把交票改为 After 引出的先行动作，再写两人一起找车。"
+  },
+  "04.48": {
+    "paraphraseNote": "用 Beside it 引出第二辆车，保留司机的外貌与 James 上车时的动作。",
+    "paraphrase": "Beside it is a splendid Rolls-Royce. A handsome driver in uniform holds the door open as James Saxon gets in."
+  },
+  "04.49": {
+    "paraphraseNote": "把直接问句嵌入 asks 后，who 后恢复 the man is 的陈述语序。"
+  },
+  "04.50": {
+    "paraphraseNote": "保留 why 和正在进行的动作，用 entering 换掉 getting into。"
+  },
+  "04.51": {
+    "paraphraseNote": "把地点问句换成 asks where，去掉 does 后将时态和人称放回 lives。"
+  },
+  "04.52": {
+    "paraphraseNote": "用 To Matti 标出观察视角，分别展开 clerk 和 workman 的职业含义。"
+  },
+  "04.53": {
+    "paraphraseNote": "用 as though 引出类比，点明被当作笑话的是 Matti 刚才的评论。loudly 保留笑声的音量。",
+    "paraphrase": "Geoffrey laughs loudly as though Matti’s remark were a good joke."
+  },
+  "04.54": {
+    "paraphraseNote": "用 identifies … as 转述回答，保留 Sir 这一称号。"
+  },
+  "04.55": {
+    "paraphraseNote": "用 about 表示约数，保留工厂的确数以及仅这一地区的范围。",
+    "paraphrase": "Sir James is worth about two million pounds and controls forty-two factories in this region alone."
+  },
+  "04.56": {
+    "paraphraseNote": "把 bachelor 展开为 unmarried，luxurious 描写公寓的豪华程度。if he wants to 保留出行取决于个人意愿这一条件。",
+    "paraphrase": "He is unmarried and lives in a luxurious fourth-floor apartment, so he can spend a month or two on the Riviera if he wants to."
+  },
+  "04.57": {
+    "paraphraseNote": "将 on business 换成 for work，reportedly 标出火车偏好来自传闻。",
+    "reuse": {
+      "pattern": "Next week ___ is [V-ing…], though people say ___.",
+      "note": "用现在进行时写下周已安排的行程。"
+    }
+  },
+  "04.58": {
+    "paraphraseNote": "将 He is said 转为主动报道，保留拥有的数量和总穿同一套的反差。",
+    "paraphrase": "People say he owns twenty-one suits, yet he is always seen wearing the same old one."
+  },
+  "04.59": {
+    "paraphraseNote": "将 I remember 转为事实浮上心头，用 additional 承接顺带补充的语气。"
+  },
+  "04.60": {
+    "paraphraseNote": "用 parents 合并父母，might 保留 Geoffrey 对原因的猜测。"
+  },
+  "04.61": {
+    "paraphraseNote": "保留 real name 和现用英文名的对照。用 by naturalisation 交代取得英国国籍的方式，now 限定现在的情况。",
+    "paraphrase": "His real name is Jussi Saksalainen, but he has become a British subject by naturalisation and now uses an English name."
+  },
+  "04.62": {
+    "paraphraseNote": "用 Geoffrey thinks 标明观察者，把 look 换为 appear。将 at all 后移，仍然强调完全看不出来。"
+  },
+  "04.63": {
+    "paraphraseNote": "把 Here’s 改成指出行李的动作，other piece of luggage 保留另一件的含义。"
+  },
+  "04.64": {
+    "paraphraseNote": "用 asks … to 转述祈使句，将 a minute 换成 briefly。",
+    "paraphrase": "Geoffrey asks Matti to put it down briefly while he unlocks the car.",
+    "reuse": {
+      "pattern": "Put ___ down while I ___.",
+      "zh": "先把箱子放下，等我把门锁打开。",
+      "en": "Put the case down while I unlock the door.",
+      "note": "unlock 表示开锁。while 引出开锁这段时间，句首祈使句请对方暂时把箱子放下。"
+    }
+  },
+  "04.65": {
+    "paraphraseNote": "用 whether 转述一般疑问句，把 gardening 展开为 working in a garden。",
+    "reuse": {
+      "pattern": "Do you enjoy [V-ing…]?",
+      "note": "enjoy 后用动名词，填入一个词就能表达喜欢的活动。"
+    }
+  },
+  "04.66": {
+    "paraphraseNote": "补出 If so 代指的爱好，让 help 后的三个动词保持平行。",
+    "reuse": {
+      "pattern": "If so, you can help me [V…].",
+      "note": "[V…] 表示动词原形及其所需的成分。If so 需要承接前文条件；help 后可省 to。"
+    }
+  },
+  "04.67": {
+    "paraphraseNote": "把对话改为第三人称转述，用 plans to 说明现在进行时表达已安排的计划，tomorrow 随之改成 the following day。",
+    "reuse": {
+      "pattern": "I'm [V-ing…] tomorrow.",
+      "note": "用现在进行时表示已经安排好的活动。把 [V-ing…] 整体换成动词的 -ing 形式及其宾语。"
+    }
+  },
+  "04.68": {
+    "paraphraseNote": "把转折换成让步，保留 yet 的时间限制及星期六已经安排的活动。",
+    "paraphrase": "Although Matti doesn’t yet know how to play cricket, Geoffrey is taking him to a match on Saturday."
+  },
+  "04.69": {
+    "paraphraseNote": "把 speak … better 转为口语水平是否提高，用 at all 对应 any。",
+    "paraphrase": "Geoffrey asks whether Matti’s spoken English has improved at all.",
+    "reuse": {
+      "pattern": "Can ___ [V…] any better now?",
+      "note": "[V…] 表示动词原形及其所需的成分。"
+    }
+  },
+  "04.70": {
+    "paraphraseNote": "将对话转为转述，点明 Geoffrey 在对 Matti 说话。用 can soon overcome 保留原句的语气和时间。what Geoffrey calls 表明“芬兰式拘谨”是说话人的概括。",
+    "paraphrase": "Geoffrey tells Matti that he can soon overcome what Geoffrey calls Finnish reserve."
+  },
+  "04.71": {
+    "paraphraseNote": "用 urges 转述催促，用 with him 补出同行的意思。"
+  },
+  "04.72": {
+    "paraphraseNote": "用 suggests 转述 Let’s 的共同提议，以 set off 表示动身。",
+    "reuse": {
+      "pattern": "Let's get ___!"
+    }
+  },
+  "04.73": {
+    "paraphraseNote": "用 feels 同时引出两种身体感受，转为第三人称。"
+  },
+  "04.74": {
+    "paraphraseNote": "用 recalls 转述回想，保留想象力过度活跃和不可靠两个评价。",
+    "paraphrase": "Matti sadly recalls everything his teachers say about his excessively active and unreliable imagination."
+  },
+  "04.75": {
+    "paraphraseNote": "将 they 还原为老师，用 may 保留他开始动摇又未完全肯定的语气。"
+  },
+  "05.1": {
+    "paraphraseNote": "用 in person 点明亲自登门，分词短语解释此举与惯例的冲突。",
+    "reuse": {
+      "pattern": "___ came directly, [V-ing…].",
+      "note": "逗号后的 -ing 短语说明前一动作带来的结果。"
+    }
+  },
+  "05.2": {
+    "paraphraseNote": "把简短问句转成 Chie 的自问，用 reason for her response 补出下句将讨论的原因。",
+    "reuse": {
+      "pattern": "Was ___ the reason ___?",
+      "zh": "那就是你提前离开的原因吗？",
+      "en": "Was that the reason you left early?",
+      "note": "用 Was … the reason …? 追问原因。后面补出需要解释的事情。"
+    }
+  },
+  "05.3": {
+    "paraphraseNote": "把 Had he 倒装还原成 if 条件，保留母亲、父亲、媒人这条传话路径和过去的假设。",
+    "reuse": {
+      "pattern": "Had ___ [V-ed…], would ___ have been ___?",
+      "note": "Had 提到主语前表示对过去的假设。[V-ed…] 填过去分词及相关成分，结果用 would have been。"
+    }
+  },
+  "05.4": {
+    "paraphraseNote": "把动作 came 换成事件 His visit，用 took place 连接时间，并将文学用语 eve 换成 evening。"
+  },
+  "05.5": {
+    "paraphraseNote": "用 mistook … for 重述误听，保留寒雨和敲门声同时发生。",
+    "paraphrase": "He hammered on the door as cold rain beat against the shuttered veranda. At first Chie mistook the sound for the wind."
+  },
+  "05.6": {
+    "paraphraseNote": "联系前句 Chie 把敲门声当成风声的误判，补出 knew better 的具体内容。此时女佣知道有人敲门，来客身份随后才揭晓。",
+    "paraphrase": "The maid knew it was someone at the door, not just the wind."
+  },
+  "05.7": {
+    "paraphraseNote": "把 her 明确为 the maid，把 scuttling 展开为 quick，保留脚步声和门响这两个听觉细节。",
+    "paraphrase": "Chie heard the maid’s quick, soft footsteps and then the creaking of the door."
+  },
+  "05.8": {
+    "paraphraseNote": "用 visitor’s card 解释 calling card，把接收人 Chie 紧接在 delivered 的宾语之后，最后交代地点。"
+  },
+  "05.9": {
+    "paraphraseNote": "用 hesitated 表现不情愿，possibly because 保留对原因的猜测。"
+  },
+  "05.10": {
+    "paraphraseNote": "用 with Naomi 改写并列主语，展开 brazier 说明炭火在矮桌下方。"
+  },
+  "05.11": {
+    "paraphraseNote": "用 hung down 写出厚被从桌边垂下的样子。were tucked 写两人的腿已经裹在暖处，呼应上句桌下的炭火。",
+    "paraphrase": "A thick quilt hung down over the sides of the table, and their legs were tucked underneath it in the warmth."
+  },
+  "05.12": {
+    "paraphraseNote": "用 asked who 转述疑问，so late 和 such weather 保留两重惊讶。"
+  },
+  "05.13": {
+    "paraphraseNote": "把 as she picked 改为 while taking，this 回指刚才的问题。"
+  },
+  "05.14": {
+    "paraphraseNote": "补出名片这一信息来源，将姓在前的登记顺序换成英文叙述常用的名在前。"
+  },
+  "05.15": {
+    "paraphraseNote": "承接上句补出读卡人和名片，保留学校全名。"
+  },
+  "05.16": {
+    "paraphraseNote": "用 knew whose … 展开 recognized，表明她认出了名字的主人。"
+  },
+  "05.17": {
+    "paraphraseNote": "把 intake of air 改写为 draw a breath。本句只写 Chie 听到的声音，所以用 someone。结合第16句认出名字和第36句回顾名片引起的反应，可以推知吸气的是 Naomi。",
+    "paraphrase": "Chie heard someone draw a soft breath."
+  },
+  "05.18": {
+    "paraphraseNote": "将 go 联系来客解释成 go and see the visitor，明确提出建议的人和接受建议的人。",
+    "paraphrase": "Naomi said she thought her mother should go and see the visitor."
+  },
+  "05.19": {
+    "paraphraseNote": "把地点提到句首，用 entrance hall 解释 entry。保留 was waiting 的持续感，不添加人物姿势。",
+    "paraphrase": "In the entrance hall, Akira was waiting.",
+    "reuse": {
+      "pattern": "___ was waiting in ___.",
+      "zh": "我的导师正在博物馆大厅等候。",
+      "en": "My tutor was waiting in the museum lobby.",
+      "note": "用 was waiting 表示当时正在等待，in 后填具体地点。"
+    }
+  },
+  "05.20": {
+    "paraphraseNote": "用 dressed in 说明穿着，保留二十出头、身材、神情与制服样式。",
+    "paraphrase": "He was a slim, serious student in his early twenties, dressed in a black military-style school uniform."
+  },
+  "05.21": {
+    "paraphraseNote": "把破折号里的姿态拆出，保留两件物品的颜色和 Chie 视线越过他的动作。",
+    "paraphrase": "As he bowed, Chie glanced past him. His hands hung straight down, one holding a black cap and the other a yellow oil-paper umbrella.",
+    "reuse": {
+      "pattern": "As ___ [V-past…]—___ hanging ___, ___ in one hand and ___ in the other—___.",
+      "note": "[V-past…] 表示过去的动作。破折号内补充人物姿态和手中物品，主句接在第二个破折号后。"
+    }
+  },
+  "05.22": {
+    "paraphraseNote": "让倒影作主语，用 looked to her like 保留她的视角。把 dark double 展开成第二个影子般的他，并交代石板因雨发亮。",
+    "paraphrase": "His reflection on the rain-soaked, gleaming courtyard stones looked to her like a second, shadowy version of him."
+  },
+  "05.23": {
+    "paraphraseNote": "用 respectfully 体现称呼的礼貌，将 matter of urgency 简化为 urgent business。"
+  },
+  "05.24": {
+    "paraphraseNote": "把 His voice was 换成 He spoke in a … voice，让 soft 和 refined 仍然共同描述声音。",
+    "paraphrase": "He spoke in a soft, refined voice."
+  },
+  "05.25": {
+    "paraphraseNote": "用 straightened up 写出挺直身体的动作，用 stole a brief … glance 保留悄悄一瞥的意味，respectful 对应 deferential。",
+    "paraphrase": "He straightened up and stole a brief, respectful glance at her face."
+  },
+  "05.26": {
+    "paraphraseNote": "把环境移到句末，以 conveyed honesty 表达眼神流露的真诚。"
+  },
+  "05.27": {
+    "paraphraseNote": "用 became aware 展开 felt herself，保留感情刚刚发生的阶段。"
+  },
+  "05.28": {
+    "paraphraseNote": "把两个祈使句合成一次邀请，用 away from 交代进屋可避开恶劣天气。"
+  },
+  "05.29": {
+    "paraphraseNote": "用 whatever had brought him 指来意，briefly 对应 a moment or two。"
+  },
+  "05.30": {
+    "paraphraseNote": "用 wish 和 inconvenience 转述客气的措辞，保留否定。",
+    "reuse": {
+      "pattern": "I don't want to ___ you.",
+      "zh": "我不想让你失望。",
+      "en": "I don't want to disappoint you.",
+      "note": "want 后接带 to 的不定式，在空格中填能直接接 you 的动词原形。"
+    }
+  },
+  "05.31": {
+    "paraphraseNote": "将 properly 展开成遵守礼节，换成消息作主语交代破例的背景。"
+  },
+  "05.32": {
+    "paraphraseNote": "用 chance 换掉 opportunity，以 serving 解释牙医服务的具体人群。"
+  },
+  "05.33": {
+    "paraphraseNote": "将祝贺语转为动词 congratulated，分词短语保留 Chie 觉得有趣的反应。"
+  },
+  "05.34": {
+    "paraphraseNote": "用 certainly 体现 I’m sure 的肯定，将直接评价转成转述。"
+  },
+  "05.35": {
+    "paraphraseNote": "用 what it had to do with her 追问关联，nevertheless 保留话锋一转。",
+    "reuse": {
+      "pattern": "But how am I ___?",
+      "zh": "可是，我怎么就该为这件事负责了呢？",
+      "en": "But how am I responsible for this?",
+      "note": "用 But 接住前文，再用 how am I 追问自己与此事的关系。responsible 后用 for 引出所负责的事。"
+    }
+  },
+  "05.36": {
+    "paraphraseNote": "把 Even noting 展开成 Although Chie noticed，点明注意到反应的是 Chie。沿用前一句的 How am I involved，把省略的疑问写成 how she herself was involved，改用陈述语序。",
+    "paraphrase": "Although Chie noticed Naomi’s breathless reaction to the name card, she still had no idea how she herself was involved.",
+    "reuse": {
+      "pattern": "Even after [V-ing…], ___ had no idea ___.",
+      "zh": "即使注意到他很紧张，她仍然不知道发生了什么。",
+      "en": "Even after noticing how nervous he was, she had no idea what had happened.",
+      "note": "after 后接动名词 noticing，注意到这一点的人是主句的 she。Even 突出让步，had no idea 后接 what 引出的间接疑问句。"
+    }
+  },
+  "05.37": {
+    "paraphraseNote": "让讲话方式作主语，以母亲听孩子说话的反应解释 maternal amusement。"
+  },
+  "05.38": {
+    "paraphraseNote": "将反问转为邀请读者回想，分别保留认真、急切和可爱三个特点。",
+    "paraphrase": "Think how earnestly, hurriedly and endearingly children talk about things that seem unimportant to adults.",
+    "reuse": {
+      "pattern": "You know how children ___ about things that ___?"
+    }
+  },
+  "05.39": {
+    "paraphraseNote": "还原 she 和 him 所指，把 as a child 单独放在句尾突出她的看法。"
+  },
+  "05.40": {
+    "paraphraseNote": "将 It 还原为前文看待孩子的方式，用 in the same way 连接两人。"
+  },
+  "05.41": {
+    "paraphraseNote": "结合下半句的择偶语境，用 make a good match 表达缔结合适婚姻。Although 对照女儿一直在做准备和母亲此前未曾行动。",
+    "paraphrase": "Although Naomi was eighteen and constantly practising the skills thought necessary to make a good match, Chie had made no attempt to find her a husband.",
+    "reuse": {
+      "pattern": "Even though ___ was ___ and [V-ing…], ___ had made no effort to ___.",
+      "note": "was 同时连接年龄和正在进行的准备活动。"
+    }
+  },
+  "05.42": {
+    "paraphraseNote": "用 Akira’s face 作主语，把 blushed 展开为 turned red，写出脸色的变化。原句没有交代他为何脸红，改写也保留这一点。",
+    "reuse": {
+      "pattern": "___ blushed at ___.",
+      "note": "仿写时用 at 引出让人脸红的事。at the compliment 表示听到赞美后的反应。"
+    },
+    "paraphrase": "Akira’s face turned red."
+  },
+  "05.43": {
+    "paraphraseNote": "让 Chie 的决定作主语，might 保留是否留日尚不确定。"
+  },
+  "05.44": {
+    "paraphraseNote": "把 ask for Naomi’s hand 展开成请求获准结婚，保留来访目的。"
+  },
+  "05.45": {
+    "paraphraseNote": "用 became aware of 突出突然察觉的瞬间。只写夜里的湿气，避免额外加入寒冷感。",
+    "paraphrase": "Chie suddenly became aware of the dampness in the night air."
+  },
+  "05.46": {
+    "paraphraseNote": "用 whether 转述问句，保留说出 ambitions 之前的迟疑。",
+    "paraphrase": "Hesitating before the word “ambitions,” Chie asked whether Naomi knew of his intentions."
+  },
+  "05.47": {
+    "paraphraseNote": "把 We 还原为 Akira 和 Naomi。结合求婚情节，mutual understanding 表示两人已有默契，至于具体说过什么，原文没有展开。",
+    "paraphrase": "Akira said that he and Naomi had a mutual understanding."
+  },
+  "05.48": {
+    "paraphraseNote": "把 Please don’t 转成 asked Chie not to，用 suitability 表达是否合适，保留求婚方式与本人资格的区别。"
+  },
+  "05.49": {
+    "paraphraseNote": "用 intermediary 解释媒人，保留亲自开口是为了节省时间。",
+    "paraphrase": "He explained that he was asking directly because using an intermediary took a great deal of time.",
+    "reuse": {
+      "pattern": "I ask directly because ___ takes ___.",
+      "zh": "我直接开口问，因为等书面答复要花好几天。",
+      "en": "I ask directly because waiting for a written reply takes several days.",
+      "note": "用 because 解释直接发问的原因。动名词短语 waiting for a written reply 作单数主语，谓语用 takes。"
+    }
+  },
+  "05.50": {
+    "paraphraseNote": "将 Either 换成 both 概括两种方式，用 depended on 点出共同条件。"
+  },
+  "05.51": {
+    "paraphraseNote": "将 yoshi 在本文中的含义展开，说明婚后进入女方家庭的关系，保留同意这一前提。"
+  },
+  "05.52": {
+    "paraphraseNote": "把 We 明确为 Akira 和 Naomi，用 would live 转述将来的安排。the Fuji family home 既交代住所，也呼应上句进入女方家庭的安排。",
+    "paraphrase": "Akira said that he and Naomi would live in the Fuji family home."
+  },
+  "05.53": {
+    "paraphraseNote": "将 Without 改写为 If 引出的条件，would have to 保留不得不去的语气。"
+  },
+  "05.54": {
+    "paraphraseNote": "用 Wanting 引出动机，用 directly 表达正视对方，保留持续的过去动作。",
+    "reuse": {
+      "pattern": "Eager to ___, ___ had been [V-ing…].",
+      "note": "had been 后接 -ing 形式，表示过去某个时点之前一直在做的事。"
+    }
+  },
+  "05.55": {
+    "paraphraseNote": "把 turned gentle 压缩为 softened，用 suddenly 保留声音突变的感觉。",
+    "paraphrase": "His voice suddenly softened."
+  },
+  "05.56": {
+    "paraphraseNote": "用 could see 表达他已经察觉对方的反应。had taken Chie by surprise 写出来意突然让她吃了一惊，发生在他说这句话之前。",
+    "paraphrase": "Akira said he could see that he had taken Chie by surprise."
+  },
+  "05.57": {
+    "paraphraseNote": "为省略句补出道歉人和动作，以 respectful 表达谦恭。"
+  },
+  "05.58": {
+    "paraphraseNote": "将 take 换成 occupy，用 not … any more 保留不再打扰的意思。"
+  },
+  "05.59": {
+    "paraphraseNote": "改让名片作主语，用 contained 说明卡上载有地址。"
+  },
+  "05.60": {
+    "paraphraseNote": "用 get in touch 重述联系，保留两周后由他再次主动联系的条件。"
+  },
+  "05.61": {
+    "paraphraseNote": "把道别语转述为 wished Chie good night。With that 承接刚交代的联络安排，原句 then 指上句提到的两周后。",
+    "paraphrase": "With that, Akira wished Chie good night."
+  },
+  "05.62": {
+    "paraphraseNote": "把 bowed 展开成 gave a bow，再用 departed 替换 left，动作顺序保持不变。",
+    "reuse": {
+      "pattern": "___ [V-past] and [V-past].",
+      "zh": "她微笑着挥了挥手。",
+      "en": "She smiled and waved.",
+      "note": "两处都填一般过去时动词。第二个动作仍由 she 完成，and 后无需重复主语。"
+    }
+  },
+  "05.63": {
+    "paraphraseNote": "承接上句离去的 Akira，把片段补成完整句。结合猫叼走鱼的比喻，可以把 her ease 读作被他带走的平静。这里的 her 指 Chie，与 take one’s ease 表示自己休息形成双关。",
+    "paraphrase": "He slipped away with effortless grace, taking Chie’s peace of mind with him like a cat making off with a fish.",
+    "reuse": {
+      "pattern": "___ walked away, taking ___ with ___.",
+      "zh": "他走了，也带走了我内心的平静。",
+      "en": "He walked away, taking my peace of mind with him.",
+      "note": "taking 的动作由 he 完成，my 指受到影响的人，him 回指离开的人。注意区别于 taking his ease（他在悠闲地休息）。"
+    }
+  },
+  "05.64": {
+    "paraphraseNote": "将带问号的称呼写成轻声呼唤，音量由下一句提供。"
+  },
+  "05.65": {
+    "paraphraseNote": "把听见声音换成 On hearing 引出的时间背景，突出转身这一动作。",
+    "reuse": {
+      "pattern": "___ heard ___ and turned from ___.",
+      "zh": "她听见儿子的声音，从窗前转过身来。",
+      "en": "She heard her son’s voice and turned from the window.",
+      "note": "turned from 写视线或身体转离窗户的动作，未说明她是否走开。"
+    }
+  },
+  "05.66": {
+    "paraphraseNote": "用 asked for confirmation 体现陈述语序问句的求证意味，根据前文补出求婚。"
+  },
+  "05.67": {
+    "paraphraseNote": "将 The sight of 改成 Seeing，保留眼睛和眉毛两个细节。",
+    "paraphrase": "Seeing Naomi’s clear eyes and dark eyebrows gave Chie courage."
+  },
+  "05.68": {
+    "paraphraseNote": "用 what Akira hoped for 展开 his hopes，把 preposterous 换成 absurd，保留 Perhaps 所表达的不确定性。"
+  },
+  "05.69": {
+    "paraphraseNote": "将 where 问句嵌入 asked，保留 such a fellow 带出的评价。",
+    "reuse": {
+      "pattern": "Where did you meet such an ___?"
+    }
+  },
+  "05.70": {
+    "paraphraseNote": "将感叹式祈使句解释成对这个想法表示惊讶的言语动作。"
+  },
+  "05.71": {
+    "paraphraseNote": "转述 Chie 的抗议，保留继承人身份和弹指间办妥一切的夸张。"
+  },
+  "05.72": {
+    "paraphraseNote": "用 rich, full 解释 ripe 描写笑声时的饱满感。保留 waited，避免暗示 Naomi 已经笑了。",
+    "paraphrase": "Chie waited to hear Naomi’s rich, full laugh."
+  },
+  "05.73": {
+    "paraphraseNote": "把 silent 描述的状态换成 said nothing，不推断她沉默的原因。",
+    "reuse": {
+      "pattern": "___ was silent throughout ___.",
+      "zh": "平时最爱说话的学生在整个讨论中一言不发。",
+      "en": "The most talkative student was silent throughout the discussion.",
+      "note": "用 was silent 描写状态，用 throughout 加名词短语说明持续的整个时段。"
+    }
+  },
+  "05.74": {
+    "paraphraseNote": "将半分钟换算成三十秒，full 保留时间之长，her mother 还原人物关系。",
+    "reuse": {
+      "pattern": "___ stood a full ___ [V-ing…].",
+      "note": "时间短语表示站了多久，-ing 短语说明站立时同时做的动作。"
+    }
+  },
+  "05.75": {
+    "paraphraseNote": "用 At last 接续沉默和凝视，began to speak 强调打破沉默。",
+    "reuse": {
+      "pattern": "Finally, ___ spoke about ___.",
+      "zh": "最后，一位目击者开口谈起那场事故。",
+      "en": "Finally, a witness spoke about the accident.",
+      "note": "Finally 表示经过等待终于开口，spoke 后接 about 引出话题。"
+    }
+  },
+  "05.76": {
+    "paraphraseNote": "用过去完成时标出相识早于回答，保留文学聚会的场合。",
+    "paraphrase": "Naomi said she had met him at a meeting of her literary group."
+  },
+  "05.77": {
+    "paraphraseNote": "保留先转身再停下的次序，用 paused 突出动作中断。",
+    "paraphrase": "Naomi turned to go back inside the house, then paused."
+  },
+  "05.78": {
+    "paraphraseNote": "用 once more 呼应上一次呼唤，明确称呼对象。"
+  },
+  "05.79": {
+    "paraphraseNote": "把简短回应放回母女对话，说明 Yes 在此表示正在听。",
+    "reuse": {
+      "pattern": "“___?” “Yes, ___?”",
+      "zh": "有人叫“林老师？”你是林老师，请回答“什么事，安娜？”",
+      "en": "“Ms Lin?” “Yes, Anna?”",
+      "note": "用升调的 Yes? 回应呼唤，再加上对方的名字，邀请她继续说。"
+    }
+  },
+  "05.80": {
+    "paraphraseNote": "用 intended to 表达决心，结合求婚语境把 have him 明确为嫁给他。"
+  },
+  "06.1": {
+    "paraphraseNote": "把书钱的被动去向改成 spent 的主动选择，every little sum 强调虽少却全部用来买书。"
+  },
+  "06.2": {
+    "paraphraseNote": "把 Pleased with 展开为 Because I enjoyed，明确感受者。用 my first collection consisted of 交代第一批藏书的构成。书名自带 The，改写时省去前面重复的 the。",
+    "paraphrase": "Because I enjoyed The Pilgrim’s Progress, my first collection consisted of small, separate volumes of John Bunyan’s works.",
+    "reuse": {
+      "pattern": "Pleased with ___, I ___.",
+      "zh": "对结果很满意，我决定继续这项练习。",
+      "en": "Pleased with the result, I decided to continue the exercise.",
+      "note": "用 Pleased with the result 描写自己的感受，逗号后直接接 I。展开为 Because I was pleased with the result，可以核对两部分说的是同一个人。"
+    }
+  },
+  "06.3": {
+    "paraphraseNote": "还原 them 指先前的藏书，保留书名、流动商贩和册数。",
+    "paraphrase": "I later sold those books so I could buy R. Burton’s Historical Collections, forty or fifty inexpensive little books sold by travelling vendors."
+  },
+  "06.4": {
+    "paraphraseNote": "分开书的内容、读书经历和事后遗憾，把不再当牧师的决定与选书联系起来。",
+    "paraphrase": "My father’s small library consisted mostly of books on religious disputes. I read most of them. Since it had been decided that I would not enter the clergy, I have often regretted that I did not come across more suitable books when I was so eager to learn."
+  },
+  "06.5": {
+    "paraphraseNote": "将书名倒装还原为 There was，用 well spent 表达读书时间用得值得。"
+  },
+  "06.6": {
+    "paraphraseNote": "先列两部书，再用 My reading 概括阅读经历。which 紧跟第二部书，也可结合前面并列的书目理解。用 may 保留作者对影响来源的谨慎态度。",
+    "paraphrase": "The collection also included Defoe’s An Essay on Projects and Dr. Mather’s Essays to Do Good. My reading may have encouraged a way of thinking that influenced some of the most important events of my later life.",
+    "reuse": {
+      "pattern": "There was a ___ called ___, which ___.",
+      "zh": "那里有一本叫《小王子》的书，它鼓励我换个角度思考。",
+      "en": "There was a book called The Little Prince, which encouraged me to think differently.",
+      "note": "called The Little Prince 是说明书名的过去分词短语。which 引导非限制性定语从句，指这本书，在从句中作 encouraged 的主语。"
+    }
+  },
+  "06.7": {
+    "paraphraseNote": "把 bookish inclination 换成 love of books，although 保留已有一个儿子从事印刷的让步。"
+  },
+  "06.8": {
+    "paraphraseNote": "根据印刷背景把 letters 明确为 movable type，用 to start 表明带回设备的目的。"
+  },
+  "06.9": {
+    "paraphraseNote": "结合前文补出 it 指印刷业，that 指父亲的行当。用 much preferred 保留偏爱的程度，but still 引出未减的航海渴望。",
+    "paraphrase": "I much preferred printing to my father’s trade, but I still longed for a life at sea."
+  },
+  "06.10": {
+    "paraphraseNote": "用 Fearing 点明父亲担心的结果，apprenticeship 解释当时的契约关系。"
+  },
+  "06.11": {
+    "paraphraseNote": "用 resisted 表示起初坚持拒绝，保留 was persuaded 写出别人劝服了我。only twelve 强调签约时年纪很小。",
+    "paraphrase": "I resisted for a while but was eventually persuaded and signed the apprenticeship contract when I was only twelve."
+  },
+  "06.12": {
+    "paraphraseNote": "用 contract required 表达约定义务，only in the final year 限定熟练工工资的适用时间。"
+  },
+  "06.13": {
+    "paraphraseNote": "用 soon 压缩 In a little time，点明 business 指印刷业，再用 assistant 解释 hand 指帮手。",
+    "paraphrase": "I soon became highly skilled at printing and a useful assistant to my brother."
+  },
+  "06.14": {
+    "paraphraseNote": "用 could get hold of 表达有条件弄到书，保留过去的时间背景。now 标明情况已有变化，better 说明能接触到的书比以前更好。",
+    "paraphrase": "I could now get hold of better books.",
+    "reuse": {
+      "zh": "当时，每个学生都可以使用学校图书馆。"
+    }
+  },
+  "06.15": {
+    "paraphraseNote": "用 Through 引出借书的条件，把 soon 和 clean 拆开。promptly 说明还得快，keep it clean 说明书归还时要干净。",
+    "paraphrase": "Through my acquaintance with booksellers’ apprentices, I could sometimes borrow a small book. I made sure to return it promptly and keep it clean."
+  },
+  "06.16": {
+    "paraphraseNote": "按借、读、还的次序重排，lest 展开为担心有人发现书不在或需要用书。",
+    "paraphrase": "When I borrowed a book in the evening, I often stayed up reading in my room for most of the night. I had to return it early the next morning in case anyone noticed it was missing or needed it."
+  },
+  "06.17": {
+    "paraphraseNote": "把两项背景合入人物介绍，再依次写注意、邀请和借书。",
+    "paraphrase": "After a while Matthew Adams, a clever tradesman with a fine collection of books who often visited our print shop, noticed me. He invited me to his library and kindly lent me whatever I wanted to read."
+  },
+  "06.18": {
+    "paraphraseNote": "把 turn to account 结合下文卖歌谣的经历解释为可能带来收入，保留 might，不指定钱归谁。occasional 在这里指因具体事件而作。",
+    "paraphrase": "I developed a liking for poetry and wrote a few short pieces. Thinking the poems might bring in some money, my brother encouraged me to write ballads about particular events."
+  },
+  "06.19": {
+    "paraphraseNote": "用 was titled 保留歌名，不猜测谁起的名。把 the drowning 展开为 how … drowned，保留船长和两个女儿。用 the capture of 解释 the taking of，再用 also known as 交代同一人的别名。",
+    "paraphrase": "One of my ballads was titled The Lighthouse Tragedy. It told how Captain Worthilake and his two daughters drowned. The other was a sailor’s song about the capture of the pirate Teach, also known as Blackbeard.",
+    "reuse": {
+      "pattern": "One ___; the other ___.",
+      "zh": "一篇文章讨论阅读，另一篇讨论写作。",
+      "en": "One article discusses reading; the other discusses writing.",
+      "note": "先用 One article 介绍两篇中的一篇，再用 the other 指剩下的一篇，省去重复的 article。分号连接两个完整分句。"
+    }
+  },
+  "06.20": {
+    "paraphraseNote": "用 poor 表达作者对作品的贬评，保留 Grub Street 风格和印后叫卖的顺序。",
+    "paraphrase": "They were very poor ballads in the Grub Street style. Once they were printed, my brother sent me around town to sell them."
+  },
+  "06.21": {
+    "paraphraseNote": "把独立结构展开为 because 从句，说明事件新近发生且备受关注这两个原因。"
+  },
+  "06.22": {
+    "paraphraseNote": "把 This 还原为销售成功，用 discouraged 和 by 串起父亲泼冷水的方式。",
+    "paraphrase": "My success fed my vanity, but my father discouraged me by mocking my verses and saying that poets were generally beggars."
+  },
+  "06.23": {
+    "paraphraseNote": "拆开对诗才的自嘲和对散文的评价，limited 保留自谦语气。",
+    "paraphrase": "So I escaped becoming a poet, most likely a very bad one. Since writing prose has been enormously useful to me and a major reason for my advancement, I will explain how I developed my limited skill in it under those circumstances."
+  },
+  "06.24": {
+    "paraphraseNote": "把 bookish lad 展开成 young man … who loved reading，保留年龄和爱好。用 was 引出姓名，把 was intimately acquainted with 换成 knew very well，knew 直接接宾语，所以 whom 前无需 with。",
+    "paraphrase": "Another young man in town who loved reading was John Collins, whom I knew very well.",
+    "reuse": {
+      "pattern": "There was ___ with whom I ___.",
+      "zh": "有一位同学，我经常和这位同学讨论书籍。",
+      "en": "There was a classmate with whom I often discussed books.",
+      "note": "从 I often discussed books with a classmate 出发，把 with 移到关系代词 whom 前。books 仍是 discussed 的宾语。"
+    }
+  },
+  "06.25": {
+    "paraphraseNote": "用 loved arguing 写爱好，用 were eager to 写想驳倒对方的愿望。再从谈话受损写到招致反感，最后用 may 保留结怨的可能性。",
+    "paraphrase": "We sometimes debated, loved arguing and were eager to prove each other wrong. That tendency can become a bad habit. Constantly contradicting others often makes people very unpleasant company, spoils conversation and breeds resentment. It may even create enemies where friends would be useful."
+  },
+  "06.26": {
+    "paraphraseNote": "把 caught it 具体化为 picked up this argumentative habit，保留读宗教争论书籍这一来源。"
+  },
+  "06.27": {
+    "paraphraseNote": "将插入语 I have since observed 提前，保留少见和三类例外形成的戏谑。",
+    "paraphrase": "I have since noticed that sensible people seldom fall into this habit, except for lawyers, university men and people of every kind brought up in Edinburgh."
+  },
+  "06.28": {
+    "paraphraseNote": "将两个抽象话题分别展开成是否应该受教育和是否有能力学习。",
+    "paraphrase": "Somehow Collins and I once got into a debate over whether women should receive an academic education and whether they were capable of study."
+  },
+  "06.29": {
+    "paraphraseNote": "明确判断属于 Collins，保留 naturally 表示他把差异归为天生。",
+    "paraphrase": "Collins thought it wrong to educate women and believed they were naturally incapable of such study."
+  },
+  "06.30": {
+    "paraphraseNote": "把 took the contrary side 展开为 argued for the opposite view。perhaps 和 in part 分别保留猜测语气以及动机只占一部分的限定。",
+    "paraphrase": "I argued for the opposite view, perhaps in part just for the sake of arguing."
+  },
+  "06.31": {
+    "paraphraseNote": "区分词汇丰富和论证有力，用 I felt 限定作者的主观评价。",
+    "paraphrase": "He was naturally more eloquent than I was and had plenty of words at his command. Sometimes I felt it was his fluency more than his reasoning that overwhelmed me."
+  },
+  "06.32": {
+    "paraphraseNote": "用 Since 合并两个写信缘由，copied them neatly 解释旧式用语 copied fair。"
+  },
+  "06.33": {
+    "paraphraseNote": "根据上文的书信往来，把两个回答动作具体化为回信。",
+    "reuse": {
+      "pattern": "___ answered ___, and ___ replied ___.",
+      "en": "I answered her question, and she replied with a smile.",
+      "zh": "我回答了她的问题，她报以微笑。",
+      "note": "answer 后直接接问题，reply with 引出回应的方式。两个分句各有主语。"
+    }
+  },
+  "06.34": {
+    "paraphraseNote": "用 each of us 展开 of a side，保留 happened to 表达偶然发现。"
+  },
+  "06.35": {
+    "paraphraseNote": "先区分辩论内容和写作方式，再对照两项优势与三项不足。用 By showing me several examples 点明父亲怎样让我信服。",
+    "paraphrase": "My father stayed out of the debate but took the opportunity to discuss my writing. He pointed out that my work in the print shop had given me an advantage over Collins in spelling and punctuation. By showing me several examples, he convinced me that I was far behind Collins in elegance, organization and clarity."
+  },
+  "06.36": {
+    "paraphraseNote": "用 was fair 解释 justice，再交代从此留心文风和决心改进两个结果。",
+    "paraphrase": "I realized his criticism was fair. From then on I paid closer attention to how I wrote and resolved to improve."
+  },
+  "06.37": {
+    "paraphraseNote": "用 happened upon 传达偶然遇到，single volume 说明 odd 指不成套的一卷。"
+  },
+  "06.38": {
+    "paraphraseNote": "从前句补出省略的 volume，将序数词改为卷号。",
+    "reuse": {
+      "pattern": "It was the ___ attempt."
+    }
+  },
+  "06.39": {
+    "paraphraseNote": "还原 them 指这套书的各卷，用 not previously 表达此前从未见过。"
+  },
+  "06.40": {
+    "paraphraseNote": "把第一个 it 还原为 the volume，分别用 repeatedly 和 greatly 表达反复阅读与十分喜爱，保留动作次序。"
+  },
+  "06.41": {
+    "paraphraseNote": "将评价换成 admired，把 if possible 展开成 if I could。"
+  },
+  "06.42": {
+    "paraphraseNote": "按逐句摘记、搁置数日、脱稿复写排列步骤，tried 保留尝试意味。",
+    "paraphrase": "To imitate the style, I briefly noted the idea of each sentence in several essays and set the notes aside for a few days. Without looking at the book, I then tried to recreate each essay, expressing every idea as fully as the original in whatever suitable words came to mind."
+  },
+  "06.43": {
+    "paraphraseNote": "把 my Spectator 还原为仿写稿，用 faults I found 合并发现和纠正两个步骤。"
+  },
+  "06.44": {
+    "paraphraseNote": "用 if I had kept 和 would have acquired 写出未实现的设想。选词时要保持意思相同，再按格律找长短合适的词，按押韵需要找读音合适的词。反复寻找还有助于记住并掌握这些词。",
+    "paraphrase": "I found I lacked either a stock of words or the ability to recall and use them readily. I thought I would have acquired what I lacked by then if I had kept writing poetry. I would constantly have had to find words with the same meaning but different lengths to fit the metre or different sounds to suit the rhyme. That practice would have helped me remember and master those alternatives."
+  },
+  "06.45": {
+    "paraphraseNote": "将 them back 补足为重写成散文，保留差不多忘记原措辞后才做的顺序。",
+    "reuse": {
+      "pattern": "When I had ___, I turned ___ back into ___.",
+      "zh": "等我核对完数据后，我把图表重新转换成了表格。",
+      "en": "When I had checked the data, I turned the chart back into a table.",
+      "note": "had checked 标出先完成的步骤，turned A back into B 表示把 A 恢复为原来的 B 形式。"
+    }
+  },
+  "06.46": {
+    "paraphraseNote": "按打乱、等待、尝试排序、成句成篇四步改写，保留 sometimes 表示频率。",
+    "paraphrase": "Sometimes I also shuffled my notes. Several weeks later I tried to put them in the best possible order before expanding them into full sentences and completing the essay."
+  },
+  "06.47": {
+    "paraphraseNote": "将 method in the arrangement of thoughts 简化为 organize my ideas，用 was meant to 说明训练目的。",
+    "paraphrase": "This exercise was meant to teach me how to organize my ideas."
+  },
+  "06.48": {
+    "paraphraseNote": "分开纠错、小处自得与长远愿望，保留主观猜测和成为称职作者的谦逊目标。",
+    "paraphrase": "Comparing my version with the original revealed many mistakes, which I corrected. Occasionally I enjoyed thinking I had improved the organization or wording in some minor respect. That gave me hope that in time I might become a reasonably good writer of English, something I very much wanted."
+  },
+  "06.49": {
+    "paraphraseNote": "分别写出工作日和周日的安排。用 stayed away … whenever I could 表示尽可能避开礼拜，再用 though 保留认同义务却觉得抽不出时间的矛盾。",
+    "paraphrase": "I read and practised writing at night after work, in the morning before work or on Sundays. On Sundays I arranged to be alone in the print shop and stayed away from public worship whenever I could. My father had required me to attend when I was under his care. I still considered it a duty, though I felt I could not spare the time."
+  },
+  "07.1": {
+    "paraphraseNote": "分开作者的类比和居住方式，保留六百万年中的大部分、早期人类与低密度分布。",
+    "paraphrase": "For most of the six million years of human evolution, all humans and their early ancestors lived, in the author’s comparison, much like slightly more sophisticated chimpanzees. They were sparsely distributed in families or small groups.",
+    "reuse": {
+      "pattern": "For most of ___, ___ lived ___, scattered ___.",
+      "zh": "在那个世纪的大部分时间里，这个家族的成员分散在沿海各地生活。",
+      "en": "For most of that century, members of the family lived far apart, scattered along the coast.",
+      "note": "用 members of the family 作主语，scattered 描述这些成员分散居住的状态，along the coast 交代分布范围。"
+    }
+  },
+  "07.2": {
+    "paraphraseNote": "把 Only 移回时间短语前，恢复陈述语序，保留六千年所占比例很小这一对照。",
+    "paraphrase": "Some of our ancestors began living together in cities only in the last six thousand years, a tiny part of human history.",
+    "reuse": {
+      "pattern": "Only within ___ did ___ [V…].",
+      "zh": "研究人员直到最近十年才开始认真研究这个问题。"
+    }
+  },
+  "07.3": {
+    "paraphraseNote": "将 new settings 还原为城市，保留超过一半和数千万人两个不同尺度。",
+    "paraphrase": "Yet more than half the world’s population now lives in cities, some of which have tens of millions of residents."
+  },
+  "07.4": {
+    "paraphraseNote": "把 Urban life 展开成 Living in a city，再把 trade-offs 解释为在得失之间权衡。"
+  },
+  "07.5": {
+    "paraphraseNote": "把代价放到前面，用 in exchange for 连接收益。保留 may，避免把可能的交换写成必然结果。",
+    "paraphrase": "We may have to put up with major disadvantages in exchange for substantial benefits.",
+    "reuse": {
+      "pattern": "___ may gain ___ in return for [V-ing…].",
+      "note": "gain 后写所得，in return for 后用动名词短语写为此付出的行动。"
+    }
+  },
+  "07.6": {
+    "paraphraseNote": "把两次 trade-off 展开为两个平行问题，逐一对照个人与社会的不同需求。",
+    "paraphrase": "Consider two trade-offs: how to balance individual freedom against community interests and how to balance social ties against anonymity."
+  },
+  "07.7": {
+    "paraphraseNote": "沿用句首目的状语，把 To understand the issue of freedom 换成 To examine individual freedom。用 let’s start with 邀请读者先看新加坡这个例子。",
+    "paraphrase": "To examine individual freedom, let’s start with Singapore, a city that is effectively one of the world’s most densely populated small nations."
+  },
+  "07.8": {
+    "paraphraseNote": "把破折号后的省略信息补成独立句，明确 230 倍比较的是人口密度。nearly 和 about 分别限定人口和面积。",
+    "paraphrase": "Nearly six million people live in just about 250 square miles in Singapore. Its population density is 230 times the U.S. average."
+  },
+  "07.9": {
+    "paraphraseNote": "拆成经济职能与地理位置两句，保留海峡繁忙程度、土地价值与两国名称。",
+    "paraphrase": "Singapore is a financial hub in Asia and a major port on one of the world’s busiest shipping straits. Its small, highly valuable territory sits between two large and powerful neighbours, Indonesia and Malaysia."
+  },
+  "07.10": {
+    "paraphraseNote": "将 when 引出的原因直接写成主语，保留分离时间和两类紧张关系。",
+    "paraphrase": "Singapore belonged to Malaysia until economic and racial tensions prompted the two to separate in 1965.",
+    "reuse": {
+      "pattern": "___ remained ___ until ___.",
+      "zh": "这支团队一直规模不大，直到网购订单增加促使它扩大规模。",
+      "en": "The team remained small until a rise in online orders prompted it to expand.",
+      "note": "remained small 表示持续的状态，until 后交代转折点。prompted it to expand 说明订单增长带来的变化。"
+    }
+  },
+  "07.11": {
+    "paraphraseNote": "明确水和食物都来自马来西亚，分别保留 most 和 much 的不同范围。",
+    "paraphrase": "Yet Singapore relies on Malaysia for most of its water and a large share of its food. It cannot afford mistakes or risk provoking its neighbours."
+  },
+  "07.12": {
+    "paraphraseNote": "把目的换成 to prevent，明确监督者、被监督者和所保护的群体。",
+    "paraphrase": "Singapore’s government therefore watches its citizens closely to prevent individuals from harming the community.",
+    "reuse": {
+      "pattern": "The teacher ___ to make sure that ___."
+    }
+  },
+  "07.13": {
+    "paraphraseNote": "把 water standing 换成 stagnant water，用 to prevent 展开 lest 所引出的预防目的。",
+    "paraphrase": "Inspectors look for stagnant water in pots at every home to prevent the pots from becoming breeding grounds for mosquitoes that spread disease.",
+    "reuse": {
+      "pattern": "___ check ___, lest ___ become ___.",
+      "zh": "检查员检查这些水箱，以免水箱成为蚊虫滋生地。",
+      "en": "Inspectors check these tanks, lest they become breeding sites for mosquitoes.",
+      "note": "复数主语 Inspectors 搭配 check。lest 表示“以免”，they 回指这些水箱。"
+    }
+  },
+  "07.14": {
+    "paraphrase": "Smart sensors measure, or will measure, traffic on every street, the movements of each car, the temperatures of buildings and the shadows they cast.",
+    "paraphraseNote": "把括号中的 or will measure 展开，保留已在进行或将来进行两种可能。末尾分清建筑本身的温度与它投下的影子。"
+  },
+  "07.15": {
+    "paraphraseNote": "将 They 还原为传感器，分别展开资源用量与每次冲水的时间。",
+    "paraphrase": "The sensors will also track how much water and electricity each household uses and record the time of every toilet flush in the home."
+  },
+  "07.16": {
+    "paraphraseNote": "把措施移到主语位置，用 horrify 表达它们可能引发的强烈反应。might 保留原句的推测语气。",
+    "paraphrase": "Such measures might horrify Americans."
+  },
+  "07.17": {
+    "paraphraseNote": "用 exchange 展开公民与政府的约定，保留换取的生活水平、健康和安全三方面。",
+    "paraphrase": "But Singaporeans see this as a deal with their government. They give up some personal freedom in exchange for excellent living standards, health and security."
+  },
+  "07.18": {
+    "paraphraseNote": "用 let’s look at 保留邀请读者换一个例子的语气，把 also densely populated 展开为定语从句。",
+    "paraphrase": "Next, let’s look at German cities, which are also densely populated."
+  },
+  "07.19": {
+    "paraphrase": "In Germany, local authorities regulate the shapes and colours of roof tiles. They also use tree size and age to determine which trees owners may or may not cut down on their land.",
+    "paraphraseNote": "按管理对象拆句，先列屋瓦的形状和颜色，再说明树木大小和树龄怎样影响砍伐许可。"
+  },
+  "07.20": {
+    "paraphraseNote": "用时间顺序重组领证条件。must 同时约束上课和通过考试，then 保留先后，containing 60 questions 展开复合形容词。",
+    "paraphrase": "According to the author, Germans must take many hours of fishing lessons and then pass a test containing 60 questions to obtain a fishing license."
+  },
+  "07.21": {
+    "paraphraseNote": "用 The majority of 保留 Most 的数量范围，用 react angrily to 解释 bristle at，would 继续表达假设中的反应。",
+    "paraphrase": "The majority of Americans would react angrily to restrictions like these."
+  },
+  "07.22": {
+    "paraphraseNote": "让受益者 German communities 作主语，用 benefit from 串起四项好处。保留政府这一支持主体和鱼群的健康状况。",
+    "paraphrase": "But German communities benefit from beautiful local architecture, green cities, government support for the arts, and healthy fish populations."
+  },
+  "07.23": {
+    "paraphraseNote": "将倒装恢复为地点主语，保留作者居住地和 sacred 的强烈评价。",
+    "paraphrase": "My own city, Los Angeles, is at the opposite extreme. There, individual property owners’ rights are treated as sacred."
+  },
+  "07.24": {
+    "paraphraseNote": "把 free-for-all 展开为缺少约束、各自争利的局面。保留 many，明确受损的既有个人，也有社区。",
+    "paraphrase": "The result is a scramble in which people pursue their own interests with few restraints, and many individuals and communities suffer as a result."
+  },
+  "07.25": {
+    "paraphraseNote": "用 almost any 保留许可范围，以 no 保留对地方特色的完全否定。",
+    "paraphrase": "Houses can be built in almost any style. There is no distinctive local architecture."
+  },
+  "07.26": {
+    "paraphraseNote": "把 tree cover 展开成树木覆盖的面积，写出面积缩小和气温上升。第二句分别交代泥土和农药的来源，再合写它们的去向。",
+    "paraphrase": "The area covered by trees is shrinking, and temperatures are rising. Soil that landowners dig up and pesticides they spray end up on neighbouring properties."
+  },
+  "07.27": {
+    "paraphraseNote": "把插语 no questions asked 展开成买证时无须回答任何问题。联系前文德国的考试要求，naturally 保留作者评说鱼群减少的语气。",
+    "paraphrase": "Anyone can buy a licence to fish in the local bay without having to answer any questions, so naturally fish numbers fall."
+  },
+  "07.28": {
+    "paraphraseNote": "依次交代地理历史、习俗和取舍结果，保留三地比较。",
+    "paraphrase": "Geography and history have shaped different customs in Singapore, Germany and Los Angeles, so the trade-offs have different outcomes in each place."
+  },
+  "07.29": {
+    "paraphraseNote": "把三个地名分别提到主语位置，改用 has 和 ranks 表示排序。Of the three 限定比较范围，the lowest 后省略重复的 population density，括号仍说明美国包括加利福尼亚州。",
+    "paraphrase": "Of the three, Singapore has the highest population density, Germany ranks in the middle, and the United States (including California) has the lowest.",
+    "reuse": {
+      "pattern": "In this study, the ___ is highest in ___, intermediate in ___, and lowest in ___.",
+      "zh": "这项研究中，噪声水平在中心区最高，在郊区居中，在农村地区最低。",
+      "en": "In this study, the noise level is highest in the centre, intermediate in the suburbs, and lowest in rural areas.",
+      "note": "先给出单数指标，再按高、中、低排列三个地区。后两项共用 the noise level is，最后一项前加 and。"
+    }
+  },
+  "07.30": {
+    "paraphraseNote": "把 millennia 换算成年，用三项时间长短对照，保留新加坡人口的祖籍信息。",
+    "paraphrase": "China, where the ancestors of most Singaporeans came from, has had cities for five thousand years. Germany has had them for two thousand years and the United States for only a few centuries."
+  },
+  "07.31": {
+    "paraphraseNote": "让三地与各自的农业和居住方式逐项对应，保留美国边疆生活的过去时。",
+    "paraphrase": "Traditional Chinese farming is collective. German farms are individually held but close together. On the American frontier, families lived far apart and provided for themselves."
+  },
+  "07.32": {
+    "paraphraseNote": "把 cultural legacies 展开为对文化的持久影响，用 still 表达这种影响延续至今。",
+    "paraphrase": "Those differences still influence culture today."
+  },
+  "07.33": {
+    "paraphraseNote": "把 trade-off 展开为 weigh … against，明确城市生活中需要权衡的是社会联系与匿名性。",
+    "paraphrase": "Another challenge of city life is how to weigh social connections against anonymity."
+  },
+  "07.34": {
+    "paraphraseNote": "单独交代作者从何时开始在当地工作，再对照今天的乡村与城市出现前的西方社会。",
+    "paraphrase": "I have worked in New Guinea since the 1960s. Traditional ways of living still found in its rural areas resemble those of Western societies before cities developed.",
+    "reuse": {
+      "pattern": "___ still practised on ___, where ___, resemble those formerly practised in ___.",
+      "zh": "那座岛上至今保留的习俗与这座城市从前的习俗相似。我曾在那座岛上生活。"
+    }
+  },
+  "07.35": {
+    "paraphraseNote": "将 where they were born 换成 birthplace，保留终身的朋友与持续的支持。",
+    "paraphrase": "New Guinea villagers spend their lives in their birthplace, always surrounded by lifelong friends and social support."
+  },
+  "07.36": {
+    "paraphraseNote": "用 find … heartwarming 转述感叹，保留许多孤独的美国城市居民这一范围。",
+    "paraphrase": "Many lonely Americans living in cities initially find this picture wonderfully heartwarming."
+  },
+  "07.37": {
+    "paraphraseNote": "把 their friends 后的三项分别展开为朋友少、相识不久、分散在全城各处。用 or 保留三种可能，不额外判断彼此距离。",
+    "paraphrase": "When New Guinea villagers move to cities, they find strangers all around them. They may have few friends, have only recently made those friends or have friends scattered across the city."
+  },
+  "07.38": {
+    "paraphraseNote": "把 frequent 换成修饰 include 的 often，让频率说明覆盖三项结果。用 painful 保留孤立带来的痛苦，再用 a decline 和 a rise 对照社会支持减少与城市犯罪增加。",
+    "paraphrase": "The consequences often include painful isolation, a decline in social support, and a rise in urban crime.",
+    "reuse": {
+      "zh": "常见的结果是疲劳、注意力不集中和焦虑加重。"
+    }
+  },
+  "07.39": {
+    "paraphraseNote": "用 idealize 解释 romanticize，保留作者把自己也包含在 we 之中的口吻。",
+    "paraphrase": "Even so, those of us who live in American cities should not idealize traditional village life."
+  },
+  "07.40": {
+    "paraphraseNote": "保留 tell me that 标明评价来自朋友。用 are socially stifling 直接转述压迫感，restrict 再写出个人潜能受到的限制。",
+    "paraphrase": "My friends from New Guinea tell me that these arrangements are also socially stifling and restrict people’s ability to fulfil their potential.",
+    "reuse": {
+      "pattern": "___ tell me that ___ are ___ and limit ___ ability to [V…].",
+      "note": "are 和 limit 共用主语。[V…] 是动词原形及其相关成分，与 to 一起说明 ability 的内容。"
+    }
+  },
+  "07.41": {
+    "paraphraseNote": "让居民作共同主语，保留知道、监视和议论三个层次。",
+    "paraphrase": "In New Guinea villages, everyone knows what the others are doing, watches them constantly and talks about their activities without end."
+  },
+  "07.42": {
+    "paraphraseNote": "把匿名带来的自在放回咖啡馆场景，用 without being recognized 表示不被认出。asking 和 complaining 分别交代族人讨钱与诉苦两种打扰。",
+    "paraphrase": "That is why a friend from New Guinea loved the American city where she lived for years. She told me she could sit alone at a sidewalk café and read a newspaper in peace without being recognized or bothered by members of her clan asking for money and complaining about their troubles.",
+    "reuse": {
+      "pattern": "___ who ___ loved ___ because she could ___ without being ___ by ___ [V-ing…].",
+      "note": "末尾的 -ing 短语描写 vendors 的动作，注意它与前面的被动结构不同。"
+    }
+  },
+  "07.43": {
+    "paraphraseNote": "用 bags you cannot see through 解释 opaque，写清隐藏物品与免受议论之间的联系。",
+    "paraphrase": "New Guineans have come to value two modern urban inventions: bags you cannot see through and trouser pockets. These let them hide purchases from neighbours and enjoy small luxuries without becoming the subject of village gossip."
+  },
+  "07.44": {
+    "paraphraseNote": "用 both … and 并列利弊，保留 New Guineans 这一特定人群以及 Thus 的推论关系。",
+    "paraphrase": "So people in New Guinea see both the drawbacks and the heartwarming advantages of village life."
+  },
+  "07.45": {
+    "paraphraseNote": "用 both … and 展开 not just，保留对城市匿名生活利弊的双向认识。",
+    "paraphrase": "They also see both the advantages and the pain of being anonymous in a city."
+  },
+  "07.46": {
+    "paraphraseNote": "把 comes down to 换成 ultimately … a matter of，保留作者将多种取舍归结为妥协的总结语气。",
+    "paraphrase": "Ultimately, it is all a matter of compromise."
+  },
+  "07.47": {
+    "paraphraseNote": "用 urbanisation 概括城市化过程，保留被迫与更多两项限定。",
+    "paraphrase": "Will growing urbanisation force us all to adopt more of Singapore’s solutions?"
+  },
+  "07.48": {
+    "paraphraseNote": "将长条件拆成设想和提问，保留冲水计量、四项生活条件和读者自己选择的空间。",
+    "paraphrase": "Imagine that living in safety, health, prosperity and beautiful surroundings meant accepting a government meter that recorded every time you flushed your toilet. What would you choose?"
+  },
+  "08.1": {
+    "paraphraseNote": "用 many 替换 a lot of，说明看过的节目数量多。用 in which 引出比赛内容，把 competitive 展开成 people compete to see who cooks best。",
+    "paraphrase": "I watch many TV shows in which people compete to see who cooks best.",
+    "reuse": {
+      "zh": "我看很多历史纪录片。"
+    }
+  },
+  "08.2": {
+    "paraphraseNote": "用 It seems to me 限定个人观察，保留带引号的标签和两样童年食物。",
+    "paraphrase": "It seems to me that whenever an ingredient is labelled “bizarre” or “exotic,” it is linked to foods I grew up with in my culture, such as century eggs or stinky tofu."
+  },
+  "08.3": {
+    "paraphraseNote": "用 spectacles 表达猎奇式展示。把标签放进 described as 短语，保留作者见到的厨师和菜品，不指定是谁取的名字。",
+    "paraphrase": "Mainstream media have turned foods from supposedly exotic places into spectacles. I have also seen many White chefs create dishes described as “Asian-inspired.”",
+    "reuse": {
+      "pattern": "___ has made a spectacle out of ___, and I've observed ___ [V…]."
+    }
+  },
+  "08.4": {
+    "paraphraseNote": "将 where 从句拆成独立句，保留外出就餐的观察、亚洲内部的多样性及随意混搭的批评。",
+    "paraphrase": "When I eat out, I see many restaurants with an “Asian-fusion” theme. Their chefs lump together flavours from across the vast and diverse continent of Asia, both on the plate and on the menu.",
+    "reuse": {
+      "pattern": "When [V-ing…], I notice ___ where ___ and ___.",
+      "note": "When 后的动作由主句的 I 完成。where 引出店内发生的事。"
+    }
+  },
+  "08.5": {
+    "paraphraseNote": "把 What is 换成 What do … mean，明确问题针对标签含义。保留两个引号内的说法，方便比较。",
+    "paraphrase": "What do the labels “Asian-inspired” and “Asian-fusion” mean?"
+  },
+  "08.6": {
+    "paraphraseNote": "用 uneasy feeling 保留不安的猜测，different from 表示有区别。把比较对象写成母亲做寿司的方式，保留三种配料。",
+    "paraphrase": "I have an uneasy feeling that this is different from the way my mother made sushi for me with cucumber, lunch meat and eggs."
+  },
+  "08.7": {
+    "paraphraseNote": "从上句补出母亲这一人物，用 pork floss 解释肉松，保留 Or 的接续。"
+  },
+  "08.8": {
+    "paraphraseNote": "用 once 和 suddenly 对照过去的嘲笑和现在的高价，保留具体菜名与价格。",
+    "paraphrase": "People once mocked the food I eat. Suddenly a trendy new restaurant is selling dishes like Spam fried rice for $16."
+  },
+  "08.9": {
+    "paraphraseNote": "用 I feel frustrated 直接写出感受。两个 as 短语并列，分别对应追逐潮流和旅游消费。",
+    "paraphrase": "I feel frustrated when people consume and appropriate my culture both as a trend and as a form of tourism."
+  },
+  "08.10": {
+    "paraphraseNote": "用 draw the line 表达难以划分界限，保留 Yet 的转折。",
+    "paraphrase": "Yet with food it can be hard to draw the line between appropriation and what falls outside it."
+  },
+  "08.11": {
+    "paraphraseNote": "用 takes elements from 解释 adopts parts，明确谁曾压迫谁。",
+    "paraphrase": "In the author’s definition, cultural appropriation occurs when a dominant culture takes elements from the culture of people it has oppressed."
+  },
+  "08.12": {
+    "paraphraseNote": "把 dominant culture 具体化为其中的人，保留从尝试到喜爱的两个动作。without ever having to 强调他们可以免于受压迫。",
+    "paraphrase": "People in the dominant culture can taste the food and come to love it without ever having to endure oppression."
+  },
+  "08.13": {
+    "paraphraseNote": "把 isn’t just 换成 involves more than，突出单凭吃另一种文化的食物还不足以界定文化挪用。",
+    "paraphrase": "Yet food appropriation involves more than simply eating food from another culture.",
+    "reuse": {
+      "pattern": "[V-ing…] isn't just [V-ing…].",
+      "note": "第一处动名词短语作主语，第二处作表语。用 isn't just 表示前一项活动包含的内容更多。"
+    }
+  },
+  "08.14": {
+    "paraphraseNote": "用 need not 保留不一定的判断，保留饺子和手拉面两个例子。",
+    "paraphrase": "If you are white, loving dumplings and hand-pulled noodles need not amount to cultural appropriation."
+  },
+  "08.15": {
+    "paraphraseNote": "把 Enjoying food from another culture 改成不定式短语 to enjoy food from another culture，放到句末，句首用 It 作形式主语。perfectly acceptable 保留充分肯定的语气。",
+    "paraphrase": "It is perfectly acceptable to enjoy food from another culture.",
+    "reuse": {
+      "pattern": "[V-ing…] is perfectly fine.",
+      "note": "动名词短语作主语，表示一项活动，谓语用 is。"
+    }
+  },
+  "08.16": {
+    "paraphraseNote": "保留两个 when，分别写出对食物的猎奇或商业化，以及垄断获取渠道。第一处用 or 连接两种做法，第二处 it 回指这种食物。",
+    "paraphrase": "But food appropriation occurs when people from the dominant culture begin to fetishize or commercialize a food, and when they monopolize access to it."
+  },
+  "08.17": {
+    "paraphraseNote": "用 Problems arise 领起两组情境。第一个 when 中主导文化做了两件事，第二个 when 换成 people 作主语，突出尝一口就能懂文化的想当然。",
+    "paraphrase": "Problems arise when a dominant culture reduces another community to its cuisine and turns its histories and stories into menu items, and when people assume that a single bite is enough to understand a culture.",
+    "reuse": {
+      "pattern": "When ___ reduces ___ to ___ and when people think ___, that's where ___."
+    }
+  },
+  "08.18": {
+    "paraphraseNote": "用 financial and physical 展开资源类型，保留自己消费与获利两个目的。",
+    "paraphrase": "It is also harmful for the dominant group to control the financial and physical resources needed to make the food for its own consumption and profit."
+  },
+  "08.19": {
+    "paraphraseNote": "将 Here are 的引介功能转为 The following examples，说明下文列举的是饮食行为。"
+  },
+  "08.20": {
+    "paraphraseNote": "把 Often 移到主句中，用 don’t mean 替换 are not referring to。保留 ethnic 的引号和三个具体例子，否定的是这三种菜系，不加 only。",
+    "paraphrase": "When we talk about “ethnic” food, we often don’t mean French, German or Italian cooking.",
+    "reuse": {
+      "pattern": "Often, when we talk about ___, we're not referring to ___.",
+      "zh": "通常，我们谈到智力时，指的并不是考试成绩。",
+      "en": "Often, when we talk about intelligence, we're not referring to exam scores.",
+      "note": "在 talk about 后填讨论的概念，在 referring to 后填要排除的内容。加入 only 会变成“不仅仅指”，改变原意。"
+    }
+  },
+  "08.21": {
+    "paraphraseNote": "先列五种菜系，再将破折号后的概括明确归于作者，保留引号的批判语气。",
+    "paraphrase": "We usually mean Thai, Vietnamese, Indian, Ethiopian or Mexican food, from places where the cooks are, in the author’s words, the “brownest” people."
+  },
+  "08.22": {
+    "paraphraseNote": "用 Although 保留让步，把标签所指写清为 cuisines。that 后点出谁在看待这些群体，区分旁人的印象与文化本身。",
+    "paraphrase": "Although Western European food also has ethnic roots, the label “ethnic food” is now reserved for the cuisines of groups that White people perceive as exotic and foreign."
+  },
+  "08.23": {
+    "paraphraseNote": "用 yet 引出反差，保留拉近人与人距离和了解其他文化两种作用。",
+    "paraphrase": "Food can bring us together and help us learn about other cultures. Yet for some places it becomes the only symbol people recognize."
+  },
+  "08.24": {
+    "paraphraseNote": "将重复的 is reduced to 改为 people reduce，保留国家和食物的逐项对应。",
+    "paraphrase": "People reduce Japan to ramen and sushi, Mexico to tacos and India to curry, and the list goes on."
+  },
+  "08.25": {
+    "paraphraseNote": "把 become reduced to 展开为 are treated as nothing more than，再用 overlooked 表达不同社群被忽略的后果。",
+    "paraphrase": "Whole regions are treated as nothing more than menu choices and ingredients, while the many different communities there are overlooked."
+  },
+  "08.26": {
+    "paraphraseNote": "用 made to seem alike 解释 homogenized，保留复杂性消失的结果。",
+    "paraphrase": "Complexity is lost and cultures are made to seem alike."
+  },
+  "08.27": {
+    "paraphraseNote": "把 In seeking 展开成 When we look for，保留寻求者的愿望，用 immerse ourselves 表达亲身沉浸其中。",
+    "paraphrase": "When we look for “authentic” food, we hope to immerse ourselves fully in another culture."
+  },
+  "08.28": {
+    "paraphraseNote": "展开 whether 的两种地点，保留一顿饭被当成更大范围文化经验的含义。",
+    "paraphrase": "Whether we eat at a restaurant in our own city or on a trip elsewhere, the meal comes to stand for a wider experience of that culture and community."
+  },
+  "08.29": {
+    "paraphraseNote": "用 stories we already accept 解释 preconceived，保留异域叙事对正宗观念的影响。",
+    "paraphrase": "Our ideas about what counts as “authentic” come from the “exotic” stories we already accept about a culture and its communities."
+  },
+  "08.30": {
+    "paraphraseNote": "把 not uncommon 换成语气较克制的 fairly common。用 some dish or other 表示菜名可以随意填入，保留旅行者声称最正宗的口吻。",
+    "paraphrase": "For example, it is fairly common to hear people say that on a trip to Asia they had the most authentic version of some dish or other.",
+    "reuse": {
+      "pattern": "It's not uncommon to hear someone say: \"___.\""
+    }
+  },
+  "08.31": {
+    "paraphraseNote": "用 spread 表达传播，保留过程的纷乱与复杂。",
+    "paraphrase": "Food traditions have spread around the world along tangled and complex paths."
+  },
+  "08.32": {
+    "paraphraseNote": "分开殖民造成的伤害和菜系的历史联系，保留持续至今的时间维度。",
+    "paraphrase": "Both past and ongoing colonization have devastating effects on many cultures. Many cuisines called “authentic” and “ethnic” are tied to colonial histories."
+  },
+  "08.33": {
+    "paraphraseNote": "把原来的结果陈述换成 The author directly attributes A to B，明确这是作者的归因。A 包含使用午餐肉的地区和两种吃法，B 是美国殖民活动。若保留 the use 作主语，规范形式用 is。",
+    "paraphrase": "The author directly attributes the use of Spam in parts of Asia and the Pacific Islands, including Spam musubi and Spam in hot pot, to U.S. colonization.",
+    "reuse": {
+      "pattern": "The use of ___ in ___ is a result of ___.",
+      "zh": "学校开始使用电子教材，是新政策带来的结果。",
+      "en": "The use of digital textbooks in the school is a result of a new policy.",
+      "note": "先写 The use … is a result，再补 of digital textbooks 和 in the school。textbooks 虽是复数，主语中心仍是 use。网页保留原来的 are，仿写用 is。"
+    }
+  },
+  "08.34": {
+    "paraphraseNote": "用 need not 保留不一定的限定，保留对读者喜欢美食的热情回应。",
+    "paraphrase": "Of course, that need not be a bad thing in itself. If you love a dish because it tastes delicious, wonderful!"
+  },
+  "08.35": {
+    "paraphraseNote": "把省略的评价补成完整句，particular 仍表示特定的一道菜。",
+    "paraphrase": "It’s also great to look for a place that serves a particular dish!"
+  },
+  "08.36": {
+    "paraphraseNote": "用 doesn’t necessarily 表达 does not always 的部分否定，保留被尊重的具体对象。",
+    "paraphrase": "However, looking for “authenticity” doesn’t necessarily mean respecting another culture’s food."
+  },
+  "08.37": {
+    "paraphraseNote": "把 The idea of 改写成 What we imagine，保留原句肯定的判断以及给 authentic 加引号的距离感。",
+    "paraphrase": "What we imagine an “authentic” food experience to be is disconnected from reality."
+  },
+  "08.38": {
+    "paraphraseNote": "用 as if it were fixed 展开 freezes 的比喻，说明这种看法把文化定格在某个历史时刻。",
+    "paraphrase": "It also treats a culture as if it were fixed at one moment in history."
+  },
+  "08.39": {
+    "paraphraseNote": "把被动分离转成 When people separate，保留社群、地点和所受压迫。",
+    "paraphrase": "When people separate food from its communities and places of origin, they begin to forget the oppression those communities have faced."
+  },
+  "08.40": {
+    "paraphraseNote": "用 yet 对照口味喜好与漠不关心，保留墨西哥饮食和两个现实议题。",
+    "paraphrase": "People may love Mexican food yet be indifferent to issues affecting that community, such as labour rights and immigration policy."
+  },
+  "08.41": {
+    "paraphraseNote": "展开刻板印象的两种伤害，保留作者批评的具体侮辱性标签。",
+    "paraphrase": "Some deeply hurtful food stereotypes reduce people of colour to what they eat or lead others to call them “smelly” because of it."
+  },
+  "08.42": {
+    "paraphraseNote": "用 If 展开句首活动，保留历史与当下两个时间层面。",
+    "paraphrase": "If we eat another culture’s food while ignoring its history and current concerns, we are borrowing only the parts we enjoy.",
+    "reuse": {
+      "pattern": "[V-ing…] in isolation from ___ means that we're ___ that ___.",
+      "note": "开头的动名词短语作主语，means 引出这样做的含义。"
+    }
+  },
+  "08.43": {
+    "paraphraseNote": "将两条食物线索拆开，分别保留中国移民史和南亚文化被同质化的背景。",
+    "paraphrase": "We may not realize that Kung Pao chicken also tells a story of Chinese immigration. We may also miss the complex colonial history of curry and the way South Asian cultures have been made to seem alike.",
+    "reuse": {
+      "pattern": "We might not know how ___ reflects ___ or know the history behind ___.",
+      "zh": "我们可能不知道这首歌如何反映移民经历，也不知道这个节日背后的历史。",
+      "en": "We might not know how this song reflects the experience of migration or know the history behind this festival.",
+      "note": "重复 know，让 how 从句和 the history 分别接在各自的动词后，避免把节日史误读成歌曲反映的另一项内容。"
+    }
+  },
+  "08.44": {
+    "paraphraseNote": "用 increasingly 压缩 More and more now，保留 travel 的培训背景。用 so they can 引出旅行目的，列出烹饪技法和食材。",
+    "paraphrase": "Chefs increasingly travel as part of their training so they can learn about different cooking techniques and ingredients."
+  },
+  "08.45": {
+    "paraphraseNote": "用 As a result 承接前因，保留平价本地食材与高档餐厅的反差。",
+    "paraphrase": "As a result, these chefs are opening upscale restaurants that reinvent “cheap” dishes from working-class and poor communities that depend on affordable local produce and ingredients."
+  },
+  "08.46": {
+    "paraphraseNote": "用 By 引出厨师的做法，保留作者用再次殖民表达的批评。",
+    "paraphrase": "In the author’s view, by trying to refine the “authentic” street food they sampled, chefs are colonizing food culture all over again."
+  },
+  "08.47": {
+    "paraphraseNote": "把受影响的社群提到句首，whose 说明饮食传统属于谁。句末重提 those restaurants，保留 often，不限定无法光顾的原因。",
+    "paraphrase": "The very communities whose food traditions these restaurants appropriate often cannot access those restaurants."
+  },
+  "08.48": {
+    "paraphraseNote": "用 members themselves 强调改造食物的人来自社群内部。",
+    "paraphrase": "It is a different matter when community members themselves reinvent their traditional dishes."
+  },
+  "08.49": {
+    "paraphraseNote": "把笼统的 questions 展开为两个并列疑问，保留厨师与食客的自问。",
+    "paraphrase": "Chefs and diners alike should ask themselves who is doing the work and who is making the profit."
+  },
+  "08.50": {
+    "paraphraseNote": "用 originate 追问来源，保持问句形式。",
+    "paraphrase": "Where did these recipes originate?"
+  },
+  "08.51": {
+    "paraphraseNote": "把口语中的 profit off 换成 make a profit from。把 from 提到句首时，用宾格 whom 询问利润来自谁。结合上下文，还可以进一步思考利益分配是否公平。",
+    "paraphrase": "From whom is this cuisine making a profit?"
+  },
+  "08.52": {
+    "paraphraseNote": "将 historically and currently 分成过去与现在，保持追问对象为群体。",
+    "paraphrase": "Is this a group that has faced oppression in the past and still faces it today?"
+  },
+  "08.53": {
+    "paraphraseNote": "用 another concern 表达又一个问题，保留原料被再次挪用的含义。",
+    "paraphrase": "The reappropriation of ingredients is another concern."
+  },
+  "08.54": {
+    "paraphraseNote": "结合上下文，按食物来自这些社群来理解。用 where the food originated 替换容易引起歧义的 they’re from，明确来源。用 leave … unable to access it 写出重新包装的后果，it 回指 local food。",
+    "paraphrase": "Companies have now repackaged local food from various places in ways that leave the communities where the food originated unable to access it.",
+    "reuse": {
+      "pattern": "___ has repackaged ___ in ways that make it inaccessible to ___ it comes from.",
+      "zh": "这家公司重新包装了本土艺术，让它所来自的社群反而无法接触到它。",
+      "en": "The company has repackaged local art in ways that make it inaccessible to the community it comes from.",
+      "note": "先核对 local art comes from the community，再把 community 提到前面写成 the community it comes from。两处 it 都指 local art，分别作 make 的宾语和 comes 的主语。"
+    }
+  },
+  "08.55": {
+    "paraphraseNote": "把 which 从句中的产地信息改为第一分句，用 yet 引出价格带来的反差。can no longer afford it 从当地社群的角度表达买不起，it 指 quinoa。",
+    "paraphrase": "Quinoa, for instance, is native to Bolivia, yet local communities there can no longer afford it.",
+    "reuse": {
+      "note": "先写 The plant is now too expensive for many families，再把 which is native to the region 放到 plant 后，用一对逗号隔开。第二个 is 要留在右逗号之后。"
+    }
+  },
+  "08.56": {
+    "paraphraseNote": "把 declared 后的宾语和称谓展开成 said 引出的完整陈述。保留去年这个时间和“新羽衣甘蓝”的流行趋势比喻。",
+    "paraphrase": "Last year, Whole Foods said that collard greens were the “new kale.”"
+  },
+  "08.57": {
+    "paraphraseNote": "用 coconut water 明确实际产品，以 marketed as 表达商业包装，保留现在完成时和高端定位。",
+    "paraphrase": "Coconut water has now been marketed as a luxury beverage."
+  },
+  "08.58": {
+    "paraphraseNote": "保留三种食品的列举，将 staples 展开为常备的主要商品，同时保留有机和健康两个市场特征。",
+    "paraphrase": "Tofu, soy, and tempeh are now among the main products regularly stocked by markets selling organic, healthy foods."
+  },
+  "08.59": {
+    "paraphraseNote": "把 where 的解释改成定义，保留买不起本地食物和无法延续传统两种后果。",
+    "paraphrase": "Food gentrification occurs when communities can no longer afford their own cuisine or keep their traditions alive.",
+    "reuse": {
+      "pattern": "This is ___, where ___ can no longer ___ or ___.",
+      "zh": "这是一种孤立状态，人们既无法再获得支持，也无法再维持联系。",
+      "en": "This is isolation, where people can no longer find support or maintain connections.",
+      "note": "where 引出这种处境下的情况。用 or 连接两个动词短语，让 can no longer 的否定覆盖两项。"
+    }
+  },
+  "08.60": {
+    "paraphraseNote": "用 This link 承接食物与文化的联系，保留 can 表示可能被用作压迫工具。",
+    "paraphrase": "Food plays a major role in communities and cultures. This link between food and culture also makes it possible to use food as a means of oppression."
+  },
+  "08.61": {
+    "paraphraseNote": "用三个平行动作保留工作地点旁的小吃车、寿司和在家试菜谱的例子。",
+    "paraphrase": "It’s perfectly fine to love the taco truck outside your workplace, enjoy sushi or try different recipes at home.",
+    "reuse": {
+      "pattern": "It's okay if you ___, ___, or enjoy [V-ing…].",
+      "zh": "喜欢画画、喜欢写诗，或者享受尝试新事物的乐趣，这些都没有问题。",
+      "en": "It's okay if you like painting, like writing poems, or enjoy trying new things.",
+      "note": "前两项分别用 like 表达喜好，第三项在 enjoy 后接 trying new things。三个谓语共用主语 you。"
+    }
+  },
+  "08.62": {
+    "paraphraseNote": "保留第一人称，从不反对推进到自己也喜欢，兼顾尝试和烹饪。",
+    "paraphrase": "I have no objection to tasting and preparing food from other cultures. I love doing it myself."
+  },
+  "08.63": {
+    "paraphraseNote": "将 critical 换为 essential，保留对文化认知及食物、人与权力关系的双重反思。",
+    "paraphrase": "Yet it is essential to examine how we view the cultures we consume and how food, people and power are connected."
+  },
+  "08.64": {
+    "paraphraseNote": "把 are directly related to 转为作者主动建立联系。调换两端顺序，仍只说明相关性，没有推断因果。"
+  },
+  "08.65": {
+    "paraphraseNote": "用 start learning 展开 begin educating ourselves，保留主动了解社群问题的要求。",
+    "paraphrase": "We need to start learning about issues that affect the communities our meals come from."
+  },
+  "09.1": {
+    "paraphraseNote": "把两处旅行画面移到第二句。golden-hued 描写咖啡馆泛着的金色，保留维也纳的糕点与柬埔寨丛林中的遗迹。",
+    "paraphrase": "Throughout my travels, I have relied on advice distilled from the experience of people who knew each place well to guide my short visits. That was true whether I was breaking off bits of pastry in Vienna’s golden-hued cafés or stumbling among jungle-covered temple ruins in Cambodia."
+  },
+  "09.2": {
+    "paraphraseNote": "用 intruder 保留 interloper 自嘲像个闯入者的口吻。through and through 强调十足的游客身份，unique to each place 对应 only-here。",
+    "paraphrase": "I plan my trips like an intruder in another culture. A tourist through and through, I make sure to see the top attractions unique to each place."
+  },
+  "09.3": {
+    "paraphraseNote": "用 widely accepted view 解释 going wisdom，把 these days 压缩成 today，保留对当下流行观点的否定。",
+    "paraphrase": "This is not the widely accepted view today."
+  },
+  "09.4": {
+    "paraphraseNote": "保留大致年限和 may 的推测，把 directive 展开为反复听到的命令。",
+    "paraphrase": "If you have looked into a trip in roughly the last five to ten years, you may have encountered the same insistent order again and again: “Travel like a local!”"
+  },
+  "09.5": {
+    "paraphraseNote": "用三个平行动词保留从外表、举止到身份的递进，并写出劝告中的羞辱意味。",
+    "paraphrase": "You’ve probably also seen appeals that try to shame you, telling you how to avoid looking like a tourist, acting like one or even being one."
+  },
+  "09.6": {
+    "paraphraseNote": "用 At first glance 保留表面上的吸引力，具体交代餐饮、购物与旅游陷阱。",
+    "paraphrase": "At first glance the offer sounds appealing. You get insider tips on the best places to eat and shop while avoiding every tourist trap."
+  },
+  "09.7": {
+    "paraphraseNote": "把 only 放在 places 前，保留对你所知道的地点范围的限定。用 genuine insiders 解释 those truly in the know，原文没有再加一个 only 限定寻找者。",
+    "paraphrase": "The only places you know are those that genuine insiders can find.",
+    "reuse": {
+      "pattern": "You know the ___ that only ___ can ___.",
+      "zh": "你知道只有经验丰富的读者才能发现的细节。",
+      "en": "You know the details that only experienced readers can find.",
+      "note": "这次把 only 放在 experienced readers 前，限定能发现细节的人。对照原句 only the spots，留意位置改变带来的意义差别。"
+    }
+  },
+  "09.8": {
+    "paraphraseNote": "用 the whole thing 承接上文，再用 utterly ridiculous 传达 complete farce 的强烈嘲讽。",
+    "paraphrase": "But the whole thing is utterly ridiculous.",
+    "reuse": {
+      "pattern": "It was all a complete ___.",
+      "zh": "这一切完全是一场误会。",
+      "en": "It was all a complete misunderstanding.",
+      "note": "用 it 概括整个事件。complete 加强语气，a 后接单数可数名词短语。"
+    }
+  },
+  "09.9": {
+    "paraphraseNote": "保留 at best 与 at worst 的对照，把 paradoxical 展开为自相矛盾。",
+    "paraphrase": "At best, “Travel like a Local” is a foolish myth that contradicts itself. At worst, it is awful advice for a holiday."
+  },
+  "09.10": {
+    "paraphraseNote": "保留第一条理由的提示，用 on a trip 重述 traveling。",
+    "paraphrase": "For a start, the people who live there aren’t on a trip."
+  },
+  "09.11": {
+    "paraphraseNote": "把 working 展开为 doing their jobs，保留正在忙工作的状态。"
+  },
+  "09.12": {
+    "paraphraseNote": "接上句补全主语，保留家务列举、夸张数量和不在度假这一限定。",
+    "paraphrase": "Or they’re folding clothes, cleaning bathrooms, packing lunches or tackling a million other mindless chores that somehow swallow every spare minute when you’re NOT on holiday.",
+    "reuse": {
+      "note": "doing chores 表示做家务。that 修饰 chores，when 引出时间背景。"
+    }
+  },
+  "09.13": {
+    "paraphraseNote": "保留否定统领下的闲逛与观景，用 craning their necks 解释建筑物高得令人仰头。",
+    "paraphrase": "Locals don’t spend leisurely days walking along magnificent promenades, craning their necks to stare at towering Art Deco buildings or admiring sparkling turquoise water washing over beaches of fine white sand.",
+    "reuse": {
+      "pattern": "___ spend ___ [V-ing…] or [V-ing…].",
+      "note": "spend 后先填时间，两项活动都用 -ing 形式，以 or 连接。"
+    }
+  },
+  "09.14": {
+    "paraphraseNote": "分述通勤时列清单和匆忙跑腿，保留三处地点及疲惫就寝的结尾。",
+    "paraphrase": "On crowded morning commutes they mentally list what needs doing. Or they rush between the grocery store, dry cleaner and pharmacy, trying to get enough done before collapsing into bed."
+  },
+  "09.15": {
+    "paraphraseNote": "用 The very purpose 保留 the whole point 对根本目的的强调。monotony 写出日常生活单调乏味的一面。",
+    "paraphrase": "The very purpose of travel is to escape the monotony of everyday life."
+  },
+  "09.16": {
+    "paraphraseNote": "把 It 还原为上句的旅行目的，用 precisely 强调 not。保留 local 这一身份词，为下文指出旅行与当地人身份的矛盾做准备。",
+    "paraphrase": "The point is precisely not to be a local."
+  },
+  "09.17": {
+    "paraphraseNote": "以 To put it simply 转述引导语，保留对读者直接说话和强烈否定。",
+    "paraphrase": "To put it simply, you cannot travel the way a local lives."
+  },
+  "09.18": {
+    "paraphraseNote": "把 It 还原为上文的说法，用 ideas that conflict with each other 展开 contradiction，说明冲突发生在表达本身。",
+    "reuse": {
+      "zh": "“方形的圆”是一个自相矛盾的说法。",
+      "en": "A square circle is a contradiction in terms."
+    }
+  },
+  "09.19": {
+    "paraphraseNote": "用 Even if 重组让步关系，保留 Roma 和 Airbnb 的具体场景，并把 Chilango 解释为墨西哥城当地人。",
+    "paraphrase": "Even if you stay in an Airbnb in Mexico City’s Roma neighborhood, that doesn’t make you a Mexico City local.",
+    "reuse": {
+      "pattern": "[V-ing…] doesn't make you ___.",
+      "note": "句首动名词短语表示一件事，后接 doesn't。最后一空填表示身份的名词短语，作 you 的宾语补足语。"
+    }
+  },
+  "09.20": {
+    "paraphraseNote": "把 every day 转到 a daily breakfast ritual，否定的是这种画面天天出现的想象。保留糕点和塞纳河景。",
+    "paraphrase": "Nibbling on buttery pastries while gazing out over the Seine isn’t a daily breakfast ritual for Parisians.",
+    "reuse": {
+      "pattern": "___ don't ___ while [V-ing…].",
+      "note": "主句和 while 后的动作由同一群人完成。while they are driving 可简化为 while driving，这里的 [V-ing…] 只需一个词。",
+      "zh": "他们开车时不看消息。"
+    }
+  },
+  "09.21": {
+    "paraphraseNote": "将 rarely 移回主语之后，保留三个小时、品鉴菜单和周二晚上。",
+    "paraphrase": "New Yorkers rarely sit down to a three-hour tasting menu on a Tuesday evening."
+  },
+  "09.22": {
+    "paraphraseNote": "保留一周十七餐这一夸张数字，用 sometimes 限定价格最高的说法。",
+    "paraphrase": "Locals certainly don’t have seventeen meals in a single week at some of the best and sometimes most expensive restaurants in town."
+  },
+  "09.23": {
+    "paraphraseNote": "把 do so 还原为享用上文的大餐，保留括号中的玩笑和猜测。",
+    "paraphrase": "(Perhaps they’re saving up for meals like those when they go away and become outsiders themselves.)"
+  },
+  "09.24": {
+    "paraphraseNote": "用 local residents 指当地人，用 collect 替换 pick up。low-quality 保留 junky 的贬义，in their pajamas 保留穿睡衣看剧的生活细节。",
+    "paraphrase": "Local residents collect their takeout and watch a low-quality TV drama in their pajamas.",
+    "reuse": {
+      "zh": "我们通常买好晚饭，再看一部电影。",
+      "en": "We usually pick up dinner and watch a film.",
+      "pattern": "___ usually pick up ___ and watch ___.",
+      "note": "usually 表示日常习惯。pick up 和 watch 共用主语 We，都用一般现在时。"
+    }
+  },
+  "09.25": {
+    "paraphraseNote": "拆出对游客的插话，保留三座博物馆、游船和买纺织品花光积蓄的夸张。",
+    "paraphrase": "They don’t visit three museums and take a boat tour before spending every penny on local textiles. As a visitor, you definitely shouldn’t miss those textiles!",
+    "reuse": {
+      "pattern": "There's ___ here that you shouldn't miss if ___.",
+      "note": "There's 和 shouldn't 分别是 There is 和 should not 的缩写。if 引出条件。"
+    }
+  },
+  "09.26": {
+    "paraphraseNote": "把 Neither do locals 恢复成主语在前的 Locals don’t，用句末 either 承接前文的否定。用 a newcomer’s sense of discovery 解释 fresh eyes。",
+    "paraphrase": "Locals don’t wander around a city with a newcomer’s sense of discovery until their feet ache either."
+  },
+  "09.27": {
+    "paraphraseNote": "用 specifically 表明这些乐趣为游客所独有，These 承接上文活动。"
+  },
+  "09.28": {
+    "paraphraseNote": "将开头动名词改为目的短语，保留承认无知、脆弱和需要帮助三个层次。",
+    "paraphrase": "To make the most of a visit, you must admit your ignorance and vulnerability, recognizing how little you know and that you need help."
+  },
+  "09.29": {
+    "paraphraseNote": "让 That 回指需要帮助，保留学习既有趣又必要的并列评价。",
+    "paraphrase": "There’s nothing wrong with needing help. Catching up on the basics of a culture is both enjoyable and necessary."
+  },
+  "09.30": {
+    "paraphraseNote": "用 packed with 表达 chock-full，保留两种活动和作者调侃围裙的语气。",
+    "paraphrase": "I love taking cooking classes, usually packed with inexperienced tourists in goofy aprons, and touring markets in different cities.",
+    "reuse": {
+      "pattern": "I love attending ___, typically ___, and ___.",
+      "zh": "我喜欢参加写作课和读书会，写作课上通常坐满了初学者。",
+      "en": "I love attending writing classes, typically full of beginners, and book club meetings.",
+      "note": "attending 可以同时搭配 classes 和 meetings。两个逗号之间的短语只补充说明写作课。"
+    }
+  },
+  "09.31": {
+    "paraphraseNote": "先承认自己能独游且享受过，再写专家如何帮助理解食材与做法。",
+    "paraphrase": "Of course I can explore markets on my own, and I’ve enjoyed doing so. But the visit is richer when a real expert explains ingredients and practices I couldn’t work out for myself."
+  },
+  "09.32": {
+    "paraphraseNote": "用 sometimes 保留偶然性，说明受到特别关照的人是陌生而需要帮助的游客。",
+    "paraphrase": "What’s more, being an outsider who knows little and feels vulnerable sometimes earns you special treatment."
+  },
+  "09.33": {
+    "paraphraseNote": "把 ineptitude 与当地人的善意并列为原因，保留 some of my best 的范围。",
+    "paraphrase": "Some of my finest travel experiences came from my obvious clumsiness as an outsider and the kindness and hospitality of the people who actually lived there."
+  },
+  "09.34": {
+    "paraphraseNote": "先写仅仅问路，再写店主关店送人的回应，保留作者劝阻和交通方式。",
+    "paraphrase": "In a small northern Thai village I once asked a woman only for directions to a rice noodle factory. Although I begged her not to, she closed her coffee shop and took me there on her motorbike.",
+    "reuse": {
+      "pattern": "Despite my pleas not to, ___ [V-past…] to [V…].",
+      "zh": "尽管我劝朋友不必如此，他还是提早下班来帮我。",
+      "en": "Despite my pleas not to, my friend left work early to help me.",
+      "note": "not to 后省略的动作可从上下文推知。这个例子要读到后面的 left work early 才能补出 leave work early，to help me 表目的。"
+    }
+  },
+  "09.35": {
+    "paraphraseNote": "依次重述京都问路、受邀到家和学习金缮，保留自嘲以及用金银修补陶器的解释。",
+    "paraphrase": "In a little Kyoto café I asked where the pottery shops were because, clueless tourist that I was, I didn’t know. A couple invited me to their home to learn kintsugi, the Japanese art of mending broken pottery with gold or silver.",
+    "reuse": {
+      "pattern": "When I asked ___ because ___, ___ gave me ___.",
+      "zh": "因为楼里的指示牌被撤走了，我打听办公室在哪儿，一位接待员给了我一张地图。",
+      "en": "When I asked where the office was because the signs in the building had been removed, a receptionist gave me a map.",
+      "note": "where the office was 用陈述语序。because 解释问路的原因，had been removed 表示指示牌在问路之前已被撤走。"
+    }
+  },
+  "09.36": {
+    "paraphraseNote": "把 by friends 提到主语位置，保留现在完成时。用 rushed 和 cheerful enthusiasm 分别表现速度与朋友的热情。",
+    "paraphrase": "In Paris, friends have rushed me from an artisan bread bakery to a macaroon shop with cheerful enthusiasm."
+  },
+  "09.37": {
+    "paraphraseNote": "保留礼物比喻，将 embrace 展开为接受款待时的态度。",
+    "paraphrase": "The welcome offered to visitors is a gift. Accept it gratefully, without feeling ashamed."
+  },
+  "09.38": {
+    "paraphraseNote": "将破折号中的两条建议单独展开，保留怕显得像外国人和中学生式从众的讽刺。",
+    "paraphrase": "The campaign to “Travel like a Local” strikes me as a bit like middle school. It tells you to buy the obligatory anorak in Copenhagen and check maps on your phone so you won’t stand out as a foreigner."
+  },
+  "09.39": {
+    "paraphraseNote": "用 If 提出年龄判断的依据，保留作者对读者的直接劝说。",
+    "paraphrase": "If you’re old enough to arrange your own trip abroad, you’re old enough to stop worrying about fitting in."
+  },
+  "09.40": {
+    "paraphraseNote": "用 a separate matter 表达 distinct from，保留插入说明的语气，点明宗教和文化两方面的着装习俗。",
+    "paraphrase": "(Of course, respecting local customs about religious and cultural dress is a separate matter.)"
+  },
+  "09.41": {
+    "paraphraseNote": "先点出匿名的自由，再保留偶遇前男友的低概率与满身尘汗的幽默细节。",
+    "paraphrase": "One delightful freedom of travel is being unknown. After half a day hiking among temple ruins, dusty and sweaty, you’re very unlikely to run into your ex-boyfriend."
+  },
+  "09.42": {
+    "paraphraseNote": "保留腰包与不怕沾泥的鞋两个具体选择，用 getting muddy 表达弄脏。",
+    "paraphrase": "You can wear a waist pack or put on shoes you don’t mind getting muddy."
+  },
+  "09.43": {
+    "paraphraseNote": "用 someone you don’t know 展开 stranger，保留 can 的可能性。",
+    "paraphrase": "You can ask someone you don’t know how to get where you’re going."
+  },
+  "09.44": {
+    "paraphraseNote": "保留 acting like 表示模仿游客的行为方式。把插入的自我调侃单独成句，用 seems 保留试探性的建议口吻。",
+    "paraphrase": "On reflection, acting like a tourist in your own town seems a better way to live from day to day, too. I admit that this phrase also contradicts itself.",
+    "reuse": {
+      "pattern": "Now that I think about it, [V-ing…] seems like ___.",
+      "note": "用动名词短语作主语，seems 表示重新思考后得出的看法。"
+    }
+  },
+  "09.45": {
+    "paraphraseNote": "保留乘巴士游览的具体方式和 will 的肯定语气。",
+    "paraphrase": "A sightseeing bus ride around town will let you see it from an entirely new angle.",
+    "reuse": {
+      "pattern": "[V-ing…] will give you ___.",
+      "note": "句首的动名词短语表示带来某种结果的活动，will give 后接双宾语。"
+    }
+  },
+  "09.46": {
+    "paraphraseNote": "保留真正去做与只打算做的对照，再比较逛博物馆与刷社交媒体的满足感。",
+    "paraphrase": "Actually going to a museum, instead of just planning to, is far more rewarding than sitting on the sofa scrolling through Twitter and Instagram.",
+    "reuse": {
+      "pattern": "Actually [V-ing…], instead of meaning to, is more ___ than ___.",
+      "note": "比较实际行动与等待，meaning to 后省略了前面出现过的动词。"
+    }
+  },
+  "09.47": {
+    "paraphraseNote": "用 neither … nor 保留两处从未到访的地点和作者与家乡的联系。",
+    "paraphrase": "I have visited neither New York’s Statue of Liberty nor Emily Dickinson’s house in Massachusetts, my home state."
+  },
+  "09.48": {
+    "paraphraseNote": "分别对应多年和几个月两个跨度，保留山脉离童年住所仅十五分钟的反差。",
+    "paraphrase": "I last visited the Cloisters in Upper Manhattan years ago. It has been many months since I hiked the Mount Holyoke range, just fifteen minutes from my childhood home."
+  },
+  "09.49": {
+    "paraphraseNote": "用 all kinds of things 保留活动的多样性。far better 强调评价的力度，把熟悉的地方总会在那里的想法写成冷淡的缘由。",
+    "paraphrase": "A tourist’s eagerness to see and do all kinds of things is far better than the indifference that comes from assuming a place will always be there."
+  },
+  "09.50": {
+    "paraphraseNote": "用 Perhaps 保留建议语气，把 not just … but … too 换成 and … too。第二处用 one 代替 tourist，呼应从旅行方式到生活方式的递进。",
+    "paraphrase": "Perhaps the best approach is to travel like a tourist and live like one too."
+  },
+  "10.1": {
+    "paraphraseNote": "保留书和语言两层比喻，对照乘客读不懂与我听得如同有人说话一般清楚。",
+    "paraphrase": "In time the surface of the river became a marvellous book. To a passenger untrained in reading it, the language was unintelligible. To me it spoke freely, revealing its most precious secrets as clearly as if it had a voice."
+  },
+  "10.2": {
+    "paraphraseNote": "将每天都有新故事提前作原因，保留读一次就丢开的书本比喻。",
+    "paraphrase": "The river had a fresh story to tell each day, so it was no book to read once and discard."
+  },
+  "10.3": {
+    "paraphraseNote": "先将第一重否定转为肯定，再分别保留跳读的损失与不愿跳读，明确一千二百英里是所述航段。",
+    "paraphrase": "Every page along those twelve hundred miles was fascinating. You would lose something by leaving any page unread, and you would never want to skip one in search of greater pleasure elsewhere."
+  },
+  "10.4": {
+    "paraphraseNote": "把 written by man 的被动关系改为人作主语。第二句重提 No other book，明确比较的是书，保留吸引力持久和常读常新的两层意思。",
+    "paraphrase": "No human author ever wrote such a wonderful book. No other book held the reader’s interest so completely and so steadily or renewed it so brilliantly with every rereading."
+  },
+  "10.5": {
+    "paraphraseNote": "从乘客偶尔看到的浅凹写到领航员读出的危险，依次保留斜体、大写和感叹号的递进。",
+    "paraphrase": "On the rare occasions when an untrained passenger noticed the faint dimple on the water, it delighted him. To a pilot it was like a passage in italics, or rather a warning in huge capital letters followed by a row of shouting exclamation marks. It signalled a submerged wreck or rock capable of destroying even the strongest vessel afloat."
+  },
+  "10.6": {
+    "paraphraseNote": "用 yet 对照最微弱的信号和最可怕的景象。结合上句暗礁或沉船的危险，把 hideous 写成领航员眼中最不愿看到的景象。",
+    "paraphrase": "It is the faintest and simplest signal the water gives, yet to a pilot it is the most dreadful sight."
+  },
+  "10.7": {
+    "paraphraseNote": "用两句对照同一画面的两种读法，保留阳光作画、云层添影的意象。",
+    "paraphrase": "Passengers unable to read this book saw only lovely pictures painted by sunlight and shaded by clouds. To trained eyes these were no pictures at all, but grim messages to be read with the utmost seriousness."
+  },
+  "10.8": {
+    "paraphraseNote": "把掌握水的语言和熟悉沿岸细节并列，保留字母表的类比，再说明所得。",
+    "paraphrase": "Once I could read the language of the water and knew every tiny feature along the great river as well as I knew the alphabet, I had gained something valuable."
+  },
+  "10.9": {
+    "paraphraseNote": "用 gain 与 cost 对照，保留 something 的悬念。",
+    "paraphrase": "Yet that gain had also cost me something."
+  },
+  "10.10": {
+    "paraphraseNote": "用 for the rest of my life 展开时间范围，保留下文才会揭晓的损失。",
+    "paraphrase": "For the rest of my life, I could never recover what I had lost."
+  },
+  "10.11": {
+    "paraphraseNote": "结合上文作者学会读懂水面信号后的失落，用 To me 标出欣赏者的视角。保留三项并列、all 和感叹号。",
+    "paraphrase": "To me, the majestic river had lost all its grace, beauty and poetry!"
+  },
+  "10.12": {
+    "paraphraseNote": "用 still remember 表达记忆犹新，将 steamboating was new 改成刚开始在汽船上工作的阶段。",
+    "paraphrase": "I still remember one magnificent sunset I saw when I was new to working on steamboats."
+  },
+  "10.13": {
+    "paraphraseNote": "按视线移动分句，依次写霞光、漂木、斜纹、翻滚的水环、细线与圆圈、银迹、枯树。保留枝条只有一根的细节，便于与第19句对读。",
+    "paraphrase": "A wide stretch of river turned blood-red. Farther out, the red brightened to gold, against which a single black log floated in sharp relief. Here a long diagonal streak glittered on the water. There, churning rings broke the surface in as many colours as an opal. Where the red was palest, delicate circles and lines spreading out from their centres traced graceful patterns on smooth water. Dense woods lined our left bank. A long ripple shining like silver cut through their dark shadow. High above the trees a bare-trunked dead tree waved one leafy branch, glowing like a flame in the full light of the sun."
+  },
+  "10.14": {
+    "paraphraseNote": "先列曲线、倒影、林木高地和朦胧远景，再让光线作主语写出颜色不断变化。",
+    "paraphrase": "I could see graceful curves, reflections, wooded heights and hazy distances. Over everything near and far, the fading light drifted steadily, bringing fresh wonders of colour at every moment."
+  },
+  "10.15": {
+    "paraphraseNote": "把 like one bewitched 的比喻压缩成 spellbound，描写站着时看得入迷的状态，保留原句的简短节奏。",
+    "paraphrase": "I stood there spellbound."
+  },
+  "10.16": {
+    "paraphraseNote": "把 drank it in 的比喻换成 took in the scene，用 too … to speak 写出欣喜得说不出话的状态。",
+    "paraphrase": "I took in the scene, too delighted to speak."
+  },
+  "10.17": {
+    "paraphraseNote": "先写整个世界带来的新鲜感，再以故乡的经验作比较。",
+    "paraphrase": "Everything seemed new to me. Back home I had never seen anything like it."
+  },
+  "10.18": {
+    "paraphraseNote": "把两次 a day came 分成开始忽略与彻底不再留意两个阶段。分别保留月光、日光和暮色在河面上营造的美景。",
+    "paraphrase": "As I mentioned, one day I began to pay less attention to the beauty that moonlight, sunlight and twilight created on the river. Later I stopped noticing it completely."
+  },
+  "10.19": {
+    "paraphraseNote": "用 if … had 和 would have 保留对过去的假设。按第13句顺序将景物换成风、水位、暗礁、航道、浅滩、水下障碍和夜航地标，保留讽刺与最后的担心。",
+    "paraphrase": "By then, if I had seen that sunset again, I would have felt no delight. I would have thought to myself: That sun promises wind tomorrow. The floating log tells me the river is rising, much good that does us! The diagonal streak marks a reef that will wreck someone’s steamboat one night if it keeps extending that way. Those swirling boils mean a sandbar is breaking up and the channel is shifting. The lines and circles in the smooth water warn me that a difficult spot is becoming dangerously shallow. The silver ripple in the forest’s shadow betrays a new submerged snag, perfectly placed to catch steamboats. That tall dead tree with its one living branch won’t last long. How will anyone navigate this hard-to-see stretch at night without that familiar, helpful landmark?"
+  },
+  "10.20": {
+    "paraphraseNote": "让 the river 作主语，用 had lost all 保留彻底消失的意味。句首 No 延续作者否定先前想法的语气。",
+    "paraphrase": "No, the river had lost all its romance and beauty."
+  },
+  "10.21": {
+    "paraphraseNote": "用 solely 限定唯一的衡量标准，展开 safe piloting 说明怎样安全驾驶汽船。",
+    "paraphrase": "I now judged each feature of the river solely by how much it helped me steer a steamboat safely."
+  },
+  "10.22": {
+    "paraphraseNote": "用 ever since 保留持续至今的时间，用 genuine sympathy 表达发自内心。",
+    "paraphrase": "Ever since then I have felt genuine sympathy for doctors.",
+    "reuse": {
+      "pattern": "Since ___, I have ___ wholeheartedly.",
+      "zh": "从那天起，我一直全心全意地支持他们。",
+      "en": "Since that day, I have supported them wholeheartedly.",
+      "note": "Since 引出过去的起点，主句用现在完成时表示持续至今。用 wholeheartedly 修饰 supported，表达全心全意的态度。"
+    }
+  },
+  "10.23": {
+    "paraphraseNote": "用 what else … but 保留反问，照应水面波纹与隐藏危险的比喻。",
+    "paraphrase": "To a doctor, what else can the lovely blush on a beautiful woman’s cheek be but a ripple on the surface warning of a deadly disease beneath?"
+  },
+  "10.24": {
+    "paraphraseNote": "以否定问句保留预期回答，covered in signs 重现 sown thick 的密集感。",
+    "paraphrase": "To him, aren’t all her outward charms covered in signs of hidden deterioration?",
+    "reuse": {
+      "pattern": "Aren't ___ filled with what are to ___ the most precious ___?",
+      "zh": "这些旧照片里难道不满是对她而言最珍贵的回忆吗？",
+      "en": "Aren't these old photographs filled with what are to her the most precious memories?",
+      "note": "外层 Aren’t these …? 是否定疑问句，期待对方认同。what 从句作 with 的宾语，what 指多段回忆，故用 are。把评价角度 to her 后移，可读作 what are the most precious memories to her。"
+    }
+  },
+  "10.25": {
+    "paraphraseNote": "保留 or 后的否定疑问 doesn’t he，传达作者倾向于后一种解释。through a doctor’s eyes 表示职业视角，silently 点明评价只在心里进行。",
+    "paraphrase": "Does he ever see her beauty at all, or doesn’t he simply look at her through a doctor’s eyes and silently comment on her poor health?"
+  },
+  "10.26": {
+    "paraphraseNote": "让 he 继续指医生，保留 sometimes 和得失比较，把答案留给读者。",
+    "paraphrase": "Doesn’t he sometimes ask himself whether learning his profession has brought him more gains than losses, or the reverse?"
+  }
+}

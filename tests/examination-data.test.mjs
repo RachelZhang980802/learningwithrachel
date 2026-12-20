@@ -59,7 +59,9 @@ test("grammar source numbers, article groups and the two final review questions 
   assert.deepEqual(grammar.map(q => q.sourceNumber), Array.from({ length: 260 }, (_, i) => i + 1));
   assert.deepEqual(["01", "02", "03", "04", "05", "06", "07", "08", "09", "10"].map(a => grammar.filter(q => q.article === a).length), [19, 27, 25, 28, 31, 26, 26, 26, 26, 26]);
   assert.deepEqual(grammar.slice(128, 130).map(q => [q.article, q.mixedReview]), [["05", true], ["05", true]]);
-  assert.equal(grammar[128].connection.article, "02");
+  assert.equal(grammar[128].connection.article, "05");
+  assert.equal(grammar[128].connection.sentenceId, 3);
+  assert.deepEqual(grammar[128].sourceFocus.supportingRows, [105, 128]);
   assert.equal(grammar[129].connection.article, "05");
   for (const question of grammar) {
     assert.equal(question.options.length, 4);
@@ -124,4 +126,23 @@ test("difficulty review covers every question and preserves its original focus m
     assert.deepEqual(entry.unresolved, []);
   }
   assert.deepEqual(review.unresolved, []);
+});
+
+test("quiz links stay in their own article and include the full local grammar index", () => {
+  const rows = new Set();
+  for (const item of grammar) {
+    assert.equal(item.connection.article, item.article, item.id);
+    assert.ok(item.relatedArticles.includes(item.article), item.id);
+    const { row, supportingRows = [] } = item.sourceFocus;
+    if (row != null) rows.add(row);
+    for (const n of supportingRows) rows.add(n);
+    assert.equal(new Set(item.optionExplanations).size, 4, item.id);
+  }
+  assert.deepEqual([...rows].sort((a, b) => a - b), Array.from({ length: 285 }, (_, i) => i + 5));
+  for (const [number, sentence] of [[189, 18], [212, 15], [213, 20]]) {
+    assert.equal(grammar[number - 1].connection.sentenceId, sentence);
+  }
+  assert.ok(grammar[172].connection.exerciseIds.includes("b2-u3-Vocabulary 3-8"));
+  assert.ok(grammar[231].connection.exerciseIds.includes("b2-u8-Grammar 3-passage"));
+  assert.ok(grammar[231].connection.exerciseIds.includes("b2-u8-Grammar 4-5"));
 });

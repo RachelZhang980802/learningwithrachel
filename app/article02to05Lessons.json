@@ -1009,7 +1009,7 @@
         "paragraph": 3,
         "id": 15,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio-robots-sentences/robot-sentence-15.mp3?v=20260827-robots",
-        "translation": "它们减少了任务的数量，也缩小了任务范围。",
+        "translation": "工厂让每个工人承担的任务更少，范围也更窄。",
         "paraphrase": "They reduced both how many tasks workers performed and how broad those tasks were.",
         "classification": {
           "type": "simple",
@@ -1320,7 +1320,7 @@
         "paragraph": 5,
         "id": 20,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio-robots-sentences/robot-sentence-20.mp3?v=20260827-robots",
-        "translation": "自动化的一项附带影响，体现在家庭的数量和家庭中子女的数量上。",
+        "translation": "自动化还带来了一项附带影响，涉及家庭的数量和每个家庭的孩子数。",
         "paraphrase": "One consequence of automation was a change in family patterns, including the number of children.",
         "classification": {
           "type": "simple",
@@ -1834,7 +1834,7 @@
             "articleId": "02",
             "entry": "grammar",
             "title": "as 的三种作用",
-            "text": "As Bill Gates argues 是援引观点的评注；as the…growth… 与 As machines… 在语境中说明原因。判断 as 要看实际逻辑；倒装的 adjective + as 也不能脱离语境一律判为让步。",
+            "text": "As Bill Gates argues 是援引观点的评注；第28句 as the … growth … 说明原因。第30句 As machines … 交代变化过程，同时引出后文的因果推理。判断 as 要看实际逻辑；倒装的 adjective + as 也不能脱离语境一律判为让步。",
             "pages": [
               12,
               13
@@ -1903,7 +1903,7 @@
             "articleId": "02",
             "entry": "grammar",
             "title": "as 的三种作用",
-            "text": "As Bill Gates argues 是援引观点的评注；as the…growth… 与 As machines… 在语境中说明原因。判断 as 要看实际逻辑；倒装的 adjective + as 也不能脱离语境一律判为让步。",
+            "text": "As Bill Gates argues 是援引观点的评注；第28句 as the … growth … 说明原因。第30句 As machines … 交代变化过程，同时引出后文的因果推理。判断 as 要看实际逻辑；倒装的 adjective + as 也不能脱离语境一律判为让步。",
             "pages": [
               12,
               13
@@ -2038,7 +2038,7 @@
             "articleId": "02",
             "entry": "grammar",
             "title": "as 的三种作用",
-            "text": "As Bill Gates argues 是援引观点的评注；as the…growth… 与 As machines… 在语境中说明原因。判断 as 要看实际逻辑；倒装的 adjective + as 也不能脱离语境一律判为让步。",
+            "text": "As Bill Gates argues 是援引观点的评注；第28句 as the … growth … 说明原因。第30句 As machines … 交代变化过程，同时引出后文的因果推理。判断 as 要看实际逻辑；倒装的 adjective + as 也不能脱离语境一律判为让步。",
             "pages": [
               12,
               13
@@ -2102,7 +2102,7 @@
             "which pay higher taxes."
           ]
         ],
-        "note": "what 兼作 see 的宾语；that 不作从句成分，只引导表语从句。which 指 corporations。删除 that 后的逗号。",
+        "note": "what we fail to see 整体作主语，what 是 see 的宾语。is 后的 that 从句作表语，which 指 corporations。原文为 that, this also leads …。规范写法为 that this also leads …，引导词与从句主语之间无需逗号。",
         "paragraphStart": 178,
         "paragraphEnd": 285,
         "reuse": {
@@ -2791,7 +2791,7 @@
         "paragraph": 9,
         "id": 43,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio-robots-sentences/robot-sentence-43.mp3?v=20260827-robots",
-        "translation": "真正带来这些就业机会的，是一类新的技能。",
+        "translation": "真正找到这些工作的，是掌握了新一类技能的人。",
         "paraphrase": "The new jobs went to people with a new set of skills.",
         "classification": {
           "type": "complex",
@@ -2799,7 +2799,7 @@
           "label": "主从复合句",
           "priorityLabel": "重点讲解",
           "reason": "主句包含或附带限定从句；先找主句骨架，再逐层识别从属关系。",
-          "note": "It was … that … 是强调句。去掉框架可还原 a new breed of skills found these jobs；skills found jobs 属转喻，实际是掌握新技能的人找到工作。"
+          "note": "It was … that … 聚焦 a new breed of skills。还原为 A new breed of skills found these jobs。skills 在这里借指掌握新技能的人。承接上句的失业者，作者强调谁找到了工作，found 的宾语是 these jobs。"
         },
         "clauses": [
           [
@@ -2821,7 +2821,7 @@
             "that found these jobs."
           ]
         ],
-        "note": "It was … that … 是强调句。去掉框架可还原 a new breed of skills found these jobs；skills found jobs 属转喻，实际是掌握新技能的人找到工作。",
+        "note": "It was … that … 聚焦 a new breed of skills。还原为 A new breed of skills found these jobs。skills 在这里借指掌握新技能的人。承接上句的失业者，作者强调谁找到了工作，found 的宾语是 these jobs。",
         "paragraphStart": 493,
         "paragraphEnd": 543,
         "reuse": {
@@ -4978,7 +4978,7 @@
         "paragraph": 1,
         "id": 6,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio-roommates-sentences-v6/roommates-sentence-06.mp3?v=20260828-forced-alignment",
-        "translation": "他一生如此，我早已习惯；他一直是我的室友。",
+        "translation": "从我记事起，我就一直见识着他那股惊人的精力。他可是我的室友。",
         "paraphrase": "His vitality had always been familiar to me, since we shared a room.",
         "classification": {
           "type": "compound",
@@ -5335,7 +5335,7 @@
         "paragraph": 3,
         "id": 11,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio-roommates-sentences-v6/roommates-sentence-11.mp3?v=20260828-forced-alignment",
-        "translation": "我们原本从不需要互相照顾；但我学会读书后，便自愿当起了他的老师。",
+        "translation": "我们从来不需要彼此照料。不过，随着我开始识字读书，我自告奋勇地当起了他的老师。",
         "paraphrase": "Neither of us needed the other's care, but once I started learning to read, I chose to teach him.",
         "classification": {
           "type": "compound-complex",
@@ -5926,7 +5926,7 @@
         "paragraph": 4,
         "id": 20,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio-roommates-sentences-v6/roommates-sentence-20.mp3?v=20260828-forced-alignment",
-        "translation": "他一说梦话，就会勃然大怒。",
+        "translation": "他说着梦话时，会突然大发雷霆。",
         "paraphrase": "His sleep-talk would burst into furious speech.",
         "classification": {
           "type": "complex",
@@ -6359,7 +6359,7 @@
         "paragraph": 4,
         "id": 27,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio-roommates-sentences-v6/roommates-sentence-27.mp3?v=20260828-forced-alignment",
-        "translation": "我年幼的耳朵不愿听那些喷涌的怒气，也不懂如何理解延绵了七十年的情绪。",
+        "translation": "年幼的我不愿听那喷涌而出的怒火，也不懂该如何理解那些或许可以追溯到七十年前的情感。",
         "paraphrase": "As a boy, I did not want to hear that released anger and could not understand emotions surviving for seventy years.",
         "classification": {
           "type": "complex",
@@ -6367,7 +6367,7 @@
           "label": "主从复合句",
           "priorityLabel": "重点讲解",
           "reason": "主句包含或附带限定从句；先找主句骨架，再逐层识别从属关系。",
-          "note": "两个 didn't 谓语共享主语，that 从句修饰 feelings。what to make of 表“不知如何看待／理解”，不是制作；ears 代指年幼的自己。"
+          "note": "两个以 didn’t 开头的谓语共用 My young ears 作主语。what to make of feelings … 是 know 的疑问不定式补语，意思是“如何理解这些感受”。make 为非限定形式。内部 that 从句修饰 feelings，could stretch 是该从句的谓语。"
         },
         "clauses": [
           [
@@ -6409,7 +6409,7 @@
             "that could stretch back 70 years."
           ]
         ],
-        "note": "两个 didn't 谓语共享主语，that 从句修饰 feelings。what to make of 表“不知如何看待／理解”，不是制作；ears 代指年幼的自己。",
+        "note": "两个以 didn’t 开头的谓语共用 My young ears 作主语。what to make of feelings … 是 know 的疑问不定式补语，意思是“如何理解这些感受”。make 为非限定形式。内部 that 从句修饰 feelings，could stretch 是该从句的谓语。",
         "paragraphStart": 718,
         "paragraphEnd": 846,
         "reuse": {
@@ -6940,7 +6940,7 @@
         "paragraph": 6,
         "id": 35,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio-roommates-sentences-v6/roommates-sentence-35.mp3?v=20260828-forced-alignment",
-        "translation": "在安娜堡，他找到不少同样讨厌共和党的人，而情况还不止如此。",
+        "translation": "在安娜堡，他找到了不少和他一样讨厌共和党的人。更合他心意的还在后头。",
         "paraphrase": "Ann Arbor offered him many people who shared his dislike of Republicans, and it offered even more than that.",
         "classification": {
           "type": "compound",
@@ -8452,7 +8452,7 @@
           "label": "主从复合句",
           "priorityLabel": "重点讲解",
           "reason": "主句包含或附带限定从句；先找主句骨架，再逐层识别从属关系。",
-          "note": "what 在从句中作主语，happened 无被动。understand 与 had 共用 He；没有明说理解，却有后文实际行动。"
+          "note": "原文明说祖父不明白妻子出了什么事，也不体谅我的抑郁。下句 But 转向他实际做的事。He 统领 did not understand 和 had no sympathy。what 在 understand 的宾语从句内作主语，and had 回到外层。"
         },
         "clauses": [
           [
@@ -8494,7 +8494,7 @@
             "for my depression."
           ]
         ],
-        "note": "what 在从句中作主语，happened 无被动。understand 与 had 共用 He；没有明说理解，却有后文实际行动。",
+        "note": "原文明说祖父不明白妻子出了什么事，也不体谅我的抑郁。下句 But 转向他实际做的事。He 统领 did not understand 和 had no sympathy。what 在 understand 的宾语从句内作主语，and had 回到外层。",
         "paragraphStart": 96,
         "paragraphEnd": 184,
         "reuse": {
@@ -9061,7 +9061,7 @@
         "paragraph": 11,
         "id": 65,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio-roommates-sentences-v6/roommates-sentence-65.mp3?v=20260828-forced-alignment",
-        "translation": "我还不会说梦话，但即使开始了，也不会有人听见。",
+        "translation": "我还没有说梦话的习惯，不过就算有一天开始说了，也不会有人听见。",
         "paraphrase": "I have not begun talking in my sleep, but if I do, there will be no one there to listen.",
         "classification": {
           "type": "compound-complex",
@@ -11806,7 +11806,7 @@
           "label": "主从复合句",
           "priorityLabel": "重点讲解",
           "reason": "主句包含或附带限定从句；先找主句骨架，再逐层识别从属关系。",
-          "note": "with whom 对应 stay with Geoffrey，形式上指 Geoffrey，语境中是到其家中借住。不能因最近有 family 就机械把 whom 指成整个名词短语。"
+          "note": "stay with 的 with 移到 whom 前。可理解为与 Geoffrey 同住，实际也就是住在 Jackson 家。仅凭这一句无需排除家庭这一指向。关系从句位于 though 从句内，is going to stay 表将来安排。"
         },
         "clauses": [
           [
@@ -11848,7 +11848,7 @@
             "with whom he is going to stay."
           ]
         ],
-        "note": "with whom 形式上最自然地回指 Geoffrey；也可以在“到 Jackson family 家中借住”的语境下理解为与家庭相关。单凭本句不能绝对排除后一种关联。",
+        "note": "stay with 的 with 移到 whom 前。可理解为与 Geoffrey 同住，实际也就是住在 Jackson 家。仅凭这一句无需排除家庭这一指向。关系从句位于 though 从句内，is going to stay 表将来安排。",
         "paragraphStart": 76,
         "paragraphEnd": 213,
         "reuse": {
@@ -12556,7 +12556,7 @@
           "label": "并列句",
           "priorityLabel": "重点讲解",
           "reason": "两个或以上并列主句，包括省略重复谓语的并列分句。",
-          "note": "beneath… 修饰 eyes，主句谓语为 are。sincere 与 honest 并列作表语；作者呈现的是 Matti 的观感。"
+          "note": "but 连接两个主句。第一句 He is frowning 用现在进行时。第二句主语中心为 eyes，beneath … 修饰 eyes，are 是系动词，sincere 和 honest 并列作表语。这是 Matti 的观感。"
         },
         "clauses": [
           [
@@ -12598,7 +12598,7 @@
             "sincere and honest."
           ]
         ],
-        "note": "beneath… 修饰 eyes，主句谓语为 are。sincere 与 honest 并列作表语；作者呈现的是 Matti 的观感。",
+        "note": "but 连接两个主句。第一句 He is frowning 用现在进行时。第二句主语中心为 eyes，beneath … 修饰 eyes，are 是系动词，sincere 和 honest 并列作表语。这是 Matti 的观感。",
         "paragraphStart": 528,
         "paragraphEnd": 625,
         "reuse": {
@@ -13048,7 +13048,7 @@
         "paragraph": 6,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-04/a04-p06-s06.mp3",
         "id": 29,
-        "translation": "他穿的皮鞋多么沉闷老气！",
+        "translation": "他穿的皮鞋多么不起眼，又多么老气！",
         "paraphrase": "His leather shoes strike Matti as extremely dull and outdated.",
         "classification": {
           "type": "simple",
@@ -14206,7 +14206,7 @@
         "paragraph": 8,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-04/a04-p08-s03.mp3",
         "id": 46,
-        "translation": "起初马蒂找不到车票，随后却在自己鼓鼓的外套口袋里发现了它。",
+        "translation": "起初马蒂找不到车票，后来票却在他鼓鼓的外套口袋里找到了。",
         "paraphrase": "Matti initially fails to locate his ticket; it turns out to be in his overfilled coat pocket.",
         "classification": {
           "type": "compound",
@@ -14725,7 +14725,7 @@
         "paragraph": 10,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-04/a04-p10-s01.mp3",
         "id": 53,
-        "translation": "杰弗里大笑起来，仿佛听到了一个很有趣的笑话。",
+        "translation": "杰弗里哈哈大笑，仿佛这是什么特别好笑的事。",
         "paraphrase": "Geoffrey bursts into laughter as though he has heard something very funny.",
         "classification": {
           "type": "complex",
@@ -19616,7 +19616,7 @@
         "paragraph": 14,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-05/a05-p14-s01.mp3",
         "id": 33,
-        "translation": "“恭喜，”千惠觉得有趣地说道。",
+        "translation": "“恭喜，”千惠觉得有趣，笑着说道。",
         "paraphrase": "Chie congratulated him, finding the situation amusing.",
         "classification": {
           "type": "speech",
@@ -19842,7 +19842,7 @@
         "paragraph": 15,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-05/a05-p15-s02.mp3",
         "id": 37,
-        "translation": "阿基拉的话像正式演说般说出，让她生出母亲看孩子时那种觉得有趣的心情。",
+        "translation": "阿基拉像发表正式演说那样道明来意，千惠听了，像母亲看着孩子似的，不禁觉得好笑。",
         "paraphrase": "The formal way Akira delivered his news amused Chie as a child's earnestness might amuse a mother.",
         "classification": {
           "type": "simple",
@@ -21388,7 +21388,7 @@
         "paragraph": 22,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-05/a05-p22-s08.mp3",
         "id": 61,
-        "translation": "在那之前，晚安。”",
+        "translation": "那就到时再见，晚安。”",
         "paraphrase": "He said good night until their next contact.",
         "classification": {
           "type": "fragment",
@@ -21515,7 +21515,7 @@
           "label": "片段／省略表达",
           "priorityLabel": "重点讲解",
           "reason": "独立呈现的短语或非谓语片段；结合对话或前句理解，不能硬套完整主谓句。",
-          "note": "全文语境支持 Taking 承接前句 He（Akira），her 指 Chie：他带走她的安宁，像猫叼走鱼。讲义把它当作 Chie 悠闲休息会错置主体。此为文学断句，没有限定谓语，解释属基于上下文的阅读判断。"
+          "note": "Taking 承接前句离开的 Akira，her ease 可理解为 Chie 原有的安宁。猫叼走鱼的比喻支持这种解读，属于根据上下文作出的文学推断。Taking 和 making off 都是非谓语，片段中没有限定动词。"
         },
         "clauses": [
           [
@@ -21553,7 +21553,7 @@
             "making off with a fish."
           ]
         ],
-        "note": "全文语境支持 Taking 承接前句 He（Akira），her 指 Chie：他带走她的安宁，像猫叼走鱼。讲义把它当作 Chie 悠闲休息会错置主体。此为文学断句，没有限定谓语，解释属基于上下文的阅读判断。",
+        "note": "Taking 承接前句离开的 Akira，her ease 可理解为 Chie 原有的安宁。猫叼走鱼的比喻支持这种解读，属于根据上下文作出的文学推断。Taking 和 making off 都是非谓语，片段中没有限定动词。",
         "paragraphStart": 19,
         "paragraphEnd": 92,
         "reuse": {
@@ -21819,7 +21819,7 @@
         "paragraph": 25,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-05/a05-p25-s02.mp3",
         "id": 68,
-        "translation": "也许他的奢望真是荒唐。",
+        "translation": "也许他的念头确实很荒唐。",
         "paraphrase": "Perhaps what Akira hoped for was simply absurd.",
         "classification": {
           "type": "simple",

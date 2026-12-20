@@ -200,8 +200,7 @@
       }
     ],
     "notes": [
-      "三个并列主句分别以 It、the fact、the following personal experience 为主语。that 从句说明 fact 的内容，不是定语从句；however small 可展开为 however small that proportion may be。do get 中的 do 不承载时态，放在实义动词 get 前作强调：这里强调“确实有一小部分学生开始了这种学习”。I have to offer 修饰 experience；省略的关系词 that 已在图中以括号补出，experience 对应 offer 的宾语。how to get around 是 shows 的疑问不定式补语。原文在长主语与 proves 之间有逗号，属于原文标点，现代仿写通常不加。",
-      "英文结构区分三个并列主句、说明 fact 内容的 Appositive clause、however small 省略让步结构和修饰 experience 的 Relative clause。补充更正：强调助动词 do 同时具有现在时形式，并非完全不承载时态；此处 I have to offer 按“我有可提供的经历”分析，have 是限定谓语，to offer 为不定式，区别于表示义务的 have to。"
+      "do get 中 do 是表示强调的限定助动词，承担现在时，get 用原形，意为“确实开始”。三个并列主句的主语依次为 It、the fact 和 the following personal experience。that 从句说明 fact 的内容，however small 可补为 however small that proportion may be。I have to offer 修饰 experience，意为“我能提供的”，不表示义务。how to get around … 补足 shows。原文 proves 前的逗号在现代仿写中通常省去。"
     ],
     "predicates": [
       {
@@ -239,6 +238,14 @@
         "end": 240,
         "text": "shows",
         "role": "main"
+      }
+    ],
+    "readingHints": [
+      {
+        "start": 96,
+        "end": 102,
+        "kind": "phrase",
+        "label": "Emphatic do + base form"
       }
     ]
   },
@@ -2304,7 +2311,7 @@
       }
     ],
     "notes": [
-      "一个系表主句，not ... but ... 对照两个表语。a field for research 是 but 后的第二个表语，系动词 was 在这里省略；它与前面的 a science 对应。其后的 a field for me ... 是对这个 field 的同位语式扩展，不是另起一个与前项不对应的表语。for 分别引出逻辑主语 me 和 any young man，二者不应与 for 合并成一个词块。field 分别对应 explore 的宾语、in 的宾语、about 的宾语，后两项的介词不能省。作者在语境中反对把历史当作定论全集，不宜把这句话教成学科分类的普遍断言。"
+      "was 后的 not a science 和 but a field for research 构成对照，可按共享同一系动词的并列表语理解。为帮助阅读也可在第二项前补出 was。后一个 a field 是同位扩展。for 引出 me 和 any young man，field 分别对应 explore、in、about 的宾语。作者强调历史仍待探索。"
     ],
     "predicates": [
       {
@@ -3125,7 +3132,7 @@
         "Steffens, "
       ],
       [
-        "Subject",
+        "Predicate",
         "tell "
       ],
       [
@@ -3157,8 +3164,7 @@
       }
     ],
     "notes": [
-      "would 表过去反复发生的习惯，不是此处的条件句虚拟语气。直接引语是祈使句，省略的主语为 you；Steffens 是称呼语，不是 tell 的主语。them 指同学，it 指待解释的问题。",
-      "报告句与直接引语分别标 Reporting clause、Quoted main clause；tell 为祈使主句谓语，Steffens 是 Vocative，you 只列在 Ellipsis。"
+      "报告句中 would say 表过去习惯。引语是祈使句，tell 是谓语，省略的主语为 you。Well 是话语标记，Steffens 是称呼语。them 指同学，it 指要解释的问题。"
     ],
     "predicates": [
       {
@@ -3166,6 +3172,20 @@
         "end": 30,
         "text": "would say",
         "role": "main"
+      },
+      {
+        "start": 49,
+        "end": 53,
+        "text": "tell",
+        "role": "main"
+      }
+    ],
+    "readingHints": [
+      {
+        "start": 49,
+        "end": 67,
+        "kind": "phrase",
+        "label": "Quoted imperative"
       }
     ]
   },
@@ -3396,7 +3416,7 @@
         "something "
       ],
       [
-        "Infinitival complement",
+        "Infinitival subject marker",
         "for "
       ],
       [
@@ -3404,7 +3424,7 @@
         "Youth "
       ],
       [
-        "Infinitival complement",
+        "Infinitival verb phrase",
         "to do."
       ]
     ],

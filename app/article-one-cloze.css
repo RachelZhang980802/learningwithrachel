@@ -63,6 +63,14 @@
 .cloze-turn:not(:last-child) svg { transform: rotate(180deg); }
 .cloze-turn:disabled { visibility: hidden; }
 .cloze-stage button:not(:disabled):hover { background-color:#ffffff87; }
+.cloze-card:has(> .article-cloze-header) {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.cloze-card > .article-cloze-header { flex: none; margin-block-start: auto; }
+.cloze-card > .article-cloze-bank { flex: none; margin-block-end: auto; }
+.cloze-card > .article-cloze-bank div { justify-content: center; }
 .article-cloze-header p, .article-cloze-bank h2 { color:var(--wine); font-size:.76em; letter-spacing:.13em; font-weight:600; text-transform:uppercase; }
 .article-cloze-header h1 { font-size:clamp(32px,4.25vw,76px); line-height:1.1; margin:.3em 0 .45em; font-weight:500; }
 .article-cloze-header { padding-bottom:1.2em; margin-bottom:1em; border-bottom:1px solid #fffc; }
@@ -95,6 +103,7 @@
 .article-cloze-page dialog > div { padding:clamp(20px,4vw,48px); }
 .article-cloze-page dialog button { float:right; width:36px; height:36px; font-size:25px; }
 @media(max-width:720px) {
+  .cloze-card:has(> .article-cloze-header) { padding-block:22px; }
   .cloze-card { inset:0 5%; padding:22px 20px 38px; }
   .article-cloze-page { grid-template-rows:48px 1fr 60px; }
   .cloze-heading { display:grid; grid-template-columns:1fr auto; gap:12px; margin-bottom:1em; }

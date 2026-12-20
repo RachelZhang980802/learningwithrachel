@@ -1,7 +1,7 @@
 // Sentence-aligned content reviewed with the original text.
 export const article01Translations: Record<string, string> = {
   "It is possible to get an education at a university.": "在大学里能够获得真正的教育。",
-  "It has been done; not often, but the fact that a proportion, however small, of college students do get a start in interested, methodical study, proves my thesis, and the following personal experience I have to offer illustrates it and shows how to get around the faculty, the other students, and the whole college system of mind-fixing.": "虽然不是经常如此，但的确有一部分大学生，即使比例很小，在大学里找到了自己的学术兴趣，并展开系统学习。这就证明了我的看法，大学的确是一个受教育的地方。下面我要讲的个人经历就是一个例证，而且可以告诉大家如何绕过教师、学生和大学教育系统，以避免思想僵化。",
+  "It has been done; not often, but the fact that a proportion, however small, of college students do get a start in interested, methodical study, proves my thesis, and the following personal experience I have to offer illustrates it and shows how to get around the faculty, the other students, and the whole college system of mind-fixing.": "确实有人做到了，尽管这样的情况并不多见。大学生中确有一部分人，哪怕比例很小，开始饶有兴趣、有条不紊地钻研学问。这就证明了我的看法。下面这段亲身经历既是例证，也说明怎样绕开教师、其他学生以及整套把人思想定死的大学体制。",
   "My method might lose a boy his degree, but a degree is not worth so much as the capacity and the drive to learn.": "我的方法也许会让一个年轻人拿不到学位，但学位的价值不及学习的能力和求知的动力。",
   "My method was hit on by accident and some instinct.": "这个方法是我偶然摸索出来的，也有几分出于直觉。",
   "I specialized.": "我的办法是集中精力，专门钻研。",
@@ -10,7 +10,7 @@ export const article01Translations: Record<string, string> = {
   "At the beginning of my junior year I had several cinches in history.": "大三刚开始时，我有几门比较容易过的历史课。",
   "Now I liked history; I had neglected it partly because I rebelled at the way it was taught, as positive knowledge unrelated to politics, art, life, or anything else.": "其实，我是喜欢历史的。此前之所以疏于学习，部分是因为我反感当时的教法：历史被当成一套确定无疑的知识，仿佛与政治、艺术、生活以及其他一切都毫无关联。",
   "The professors gave us chapters out of a few books to read and be quizzed on.": "教授们从几本书里指定一些章节，叫我们读，然后就这些内容测验我们。",
-  "Blessed as I was with a \"bad memory,\" I could not commit to it anything that I did not understand and intellectually need.": "好在我记性不好，记不住那些无法理解也并不需要的知识。",
+  "Blessed as I was with a \"bad memory,\" I could not commit to it anything that I did not understand and intellectually need.": "亏得我有副“坏记性”，凡是我不理解、求知时也用不着的东西，我都记不住。",
   "The bare record of the story of man, with names, dates, and irrelative events, bored me.": "那种只罗列人名、年代和孤立事件的人类历史，读来实在乏味。",
   "But I had discovered in my readings of literature, philosophy, and political economy that history had light to throw upon unhistorical questions.": "我在阅读文学、哲学和政治经济学著作时发现，历史可以为许多非历史问题带来启发。",
   "So I proposed in my junior and senior years to specialize in history, taking all the courses required and those also that I had failed.": "于是，我打算在大三、大四两年专攻历史，修完全部必修课，也补修此前未通过的课程。",
@@ -24,7 +24,7 @@ export const article01Translations: Record<string, string> = {
   "He was astonished, invited me in, and began to approve my industry, which astonished me.": "他很吃惊，请我进屋，夸起我的勤奋来，这倒让我吃了一惊。",
   "I was not trying to be a good boy; I was better than that: I was a curious boy.": "我并不是要做个乖孩子；我比那还强些：我是个好奇的孩子。",
   "He lent me a couple of his books, and I went off to my club to read them.": "他借给我两本自己的书，我便去俱乐部读这些书。",
-  "They only deepened the mystery, clearing up the historical question, but leaving the answer to be dug for and written.": "这（些书）更加深了我的困惑，解释了许多历史性问题的同时，留下了更多问题有待挖掘与书写。",
+  "They only deepened the mystery, clearing up the historical question, but leaving the answer to be dug for and written.": "这些书反倒使谜团更深了。它们厘清了所要研究的那个历史问题，答案却还有待人去发掘并写出来。",
   "The historians did not know!": "原来，历史学家也不知道！",
   "History was not a science, but a field for research, a field for me, for any young man, to explore, to make discoveries in and write a scientific report about.": "历史不是一门已有定论的科学，而是一片有待研究的天地。我，以及任何一个年轻人，都可以在这里探索，有所发现，再写出科学的研究报告。",
   "I was fascinated.": "我入迷了。",
@@ -38,6 +38,6 @@ export const article01Translations: Record<string, string> = {
   "Then Professor Jones would say, \"Well, Steffens, tell them about it.\"": "这时，琼斯教授就会说：“好吧，斯蒂芬斯，给大家讲讲。”",
   "Fine.": "这当然好。",
   "But vanity wasn't my ruling passion then.": "不过，那时占据我内心的并不是虚荣。",
-  "What I had was a quickening sense that I was learning a method of studying history and that every chapter of it, from the beginning of the world to the end, is crying out to be rewritten.": "我有一种强烈的感觉，感觉自己正在学习研究历史的方法。历史书上的一章一节，从天地之初到世界末日，无不呼喊着、渴望着被重新书写。",
+  "What I had was a quickening sense that I was learning a method of studying history and that every chapter of it, from the beginning of the world to the end, is crying out to be rewritten.": "我越来越清楚地感到，自己正在学会一种研究历史的方法，而从世界之初到世界之末，历史的每一章都在呼唤人们重新书写。",
   "There was something for Youth to do.": "年轻人有可做的事了。"
 };

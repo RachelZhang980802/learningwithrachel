@@ -1,3 +1,4 @@
+import { expectedPractice } from './expected-practice.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -25,7 +26,8 @@ test('all 65 sentences retain original content, Chinese explanations and vocabul
   assert.equal(lesson.sentences.length,65);assert.deepEqual(lesson.vocabulary,raw['08'].vocabulary);
   for(const [i,s]of lesson.sentences.entries()){
     const original=raw['08'].sentences[i];
-    for(const f of ['id','paragraph','audioSrc','translation','classification','paraphrase','reuse','pdfNotes'])assert.deepEqual(f==='classification'?Object.fromEntries(Object.entries(s[f]).filter(([key])=>key!=='studyLevel')):s[f],original[f],`${s.id}: ${f}`);
+    const expected=expectedPractice(lesson.articleId,original);
+    for(const f of ['id','paragraph','audioSrc','translation','classification','paraphrase','reuse','pdfNotes'])assert.deepEqual(f==='classification'?Object.fromEntries(Object.entries(s[f]).filter(([key])=>key!=='studyLevel')):s[f],expected[f],`${s.id}: ${f}`);
     assert.ok(s.note.includes(original.note));
     assert.ok(["simple","long"].includes(s.classification.studyLevel));
     const {fullArticleParagraphs}=load(path.join(root,'app/suppliedArticles.ts'));
@@ -69,8 +71,9 @@ test('fragment, quotation, reduced clauses, nested relatives and coordinated com
   const r41=frames(41).find(n=>n.antecedent==='the food');assert.equal(r41.text.trim(),'they eat');
   assert.ok(!flat(r41.children).some(n=>n.text.includes('are called')));
   assert.equal(frames(43).find(n=>n.englishLabel==='Object clause').text.trim(),'how Kung Pao chicken also reflects a story about Chinese immigration');
+  assert.ok(frames(29).some(n=>n.englishLabel==='Interrogative clause after “of”'));
   assert.ok(!annotations[63].predicates.some(p=>/reflect|think/.test(p.text)));
-  assert.ok(frames(63).find(n=>n.englishLabel==='Object clause').text.trim().endsWith("we're consuming"));
+  assert.ok(frames(63).find(n=>n.englishLabel==='Interrogative clause after “on”').text.trim().endsWith("we're consuming"));
   const c39=frames(39).find(n=>n.englishLabel==='Time clause');assert.ok(flat(c39.children).some(n=>n.englishLabel==='Relative clause'));
   assert.ok(!annotations[3].predicates.some(p=>p.text.includes('create')));
   assert.ok(frames(28).some(n=>n.englishLabel==='Reduced concessive clause'));assert.deepEqual(annotations[28].predicates.map(p=>p.text),['comes']);

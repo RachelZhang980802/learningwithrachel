@@ -1070,7 +1070,8 @@
         "start": 0,
         "end": 31,
         "anchorEnd": 5,
-        "text": "While weavers lost their jobs, "
+        "text": "While weavers lost their jobs, ",
+        "explanation": "While contrasts the weavers losing their jobs with their families finding work. The verb in this clause is lost."
       }
     ],
     "notes": [
@@ -2040,7 +2041,8 @@
         "start": 0,
         "end": 41,
         "anchorEnd": 2,
-        "text": "As machines are replacing human workers, "
+        "text": "As machines are replacing human workers, ",
+        "explanation": "As presents the ongoing replacement of workers as the background to the argument about tax revenue. The verb phrase is are replacing."
       },
       {
         "kind": "main",
@@ -2162,7 +2164,8 @@
         "start": 27,
         "end": 108,
         "anchorEnd": 31,
-        "text": "that, this also leads to higher profits for corporations, which pay higher taxes."
+        "text": "that, this also leads to higher profits for corporations, which pay higher taxes.",
+        "showNote": true
       },
       {
         "kind": "relative",
@@ -2174,8 +2177,8 @@
       }
     ],
     "notes": [
-      "what 兼作 see 的宾语；that 不作从句成分，只引导表语从句。which 指 corporations。删除 that 后的逗号。",
-      "正文原有 that 后的逗号予以保留，Structure 同步显示；原中文说明中的删逗号建议仍保留作为语法修订建议，不在本次修改原文。what we fail to see 为融合关系结构，整体作 Subject clause；that 表语从句内嵌 which 定语从句，which 指 corporations。"
+      "what we fail to see 整体作主语，what 是 see 的宾语。is 后的 that 从句作表语，which 指 corporations。原文为 that, this also leads …。规范写法为 that this also leads …，引导词与从句主语之间无需逗号。",
+      "先读出主干 What we fail to see is that this also leads to higher profits。that 仅引出内容，this 才是 leads 的主语。后面的逗号另有作用，它引出对 corporations 的补充说明。"
     ],
     "predicates": [
       {
@@ -2877,7 +2880,8 @@
       }
     ],
     "notes": [
-      "those 指人，who 作从句主语。原文作了 all cases 的强概括，阅读时应区分作者论断与已经逐一证实的事实。"
+      "those 指人，who 作从句主语。原文作了 all cases 的强概括，阅读时应区分作者论断与已经逐一证实的事实。",
+      "In all cases 限定前文列举的转型情境。区分作者的概括和现实中每位工人的实际经历。"
     ],
     "predicates": [
       {
@@ -2944,12 +2948,12 @@
         "start": 29,
         "end": 51,
         "anchorEnd": 33,
-        "text": "that found these jobs."
+        "text": "that found these jobs.",
+        "explanation": "The focus is a new breed of skills, standing for people with new skills. They found the jobs mentioned in the previous sentence."
       }
     ],
     "notes": [
-      "It was … that … 是强调句。去掉框架可还原 a new breed of skills found these jobs；skills found jobs 属转喻，实际是掌握新技能的人找到工作。",
-      "该句使用 Cleft clause 中性标签，区分于普通定语从句；was 为外层系动词，found 为强调从句谓语，a new breed of skills 为 Cleft focus。"
+      "It was … that … 聚焦 a new breed of skills。还原为 A new breed of skills found these jobs。skills 在这里借指掌握新技能的人。承接上句的失业者，作者强调谁找到了工作，found 的宾语是 these jobs。"
     ],
     "predicates": [
       {

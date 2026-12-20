@@ -88,7 +88,7 @@
         ],
         "note": "两个关系从句都修饰 book，不因第二个用 which 就变成主句。uneducated 在这里指未受水面解读训练；dead language 是难以读懂的比喻，不是断言乘客文盲。as if 用拟人情景说明清楚程度。",
         "paragraphStart": 0,
-        "paragraphEnd": 247,
+        "paragraphEnd": 248,
         "paraphrase": "The river became a readable source of information for the trained pilot, though ordinary passengers could not understand its language.",
         "reuse": {
           "pattern": "___ became ___—a ___ that ___, but which ___.",
@@ -195,7 +195,7 @@
         ],
         "note": "for 在这里作为并列连词补充原因；read 与 thrown 共用 to be。story to tell 用主动形式表达待讲述内容，不能因此一律改 to be told。",
         "paragraphStart": 249,
-        "paragraphEnd": 345,
+        "paragraphEnd": 346,
         "paraphrase": "The river offered fresh information every day, so it could never be read once and dismissed.",
         "reuse": {
           "pattern": "It was not a ___ to ___, for ___.",
@@ -310,7 +310,7 @@
         ],
         "note": "one 替代 page；后两组压缩重复的 there was，形成排比。leave 的宾语由 that 对应 page，unread 为宾补；thinking 的人是 you，不是 page。",
         "paragraphStart": 347,
-        "paragraphEnd": 589,
+        "paragraphEnd": 590,
         "paraphrase": "Every part of the river held interest, and skipping any part meant missing something worthwhile.",
         "reuse": {
           "pattern": "There was never a ___ that ___, never one that ___.",
@@ -417,7 +417,7 @@
         ],
         "note": "so + 形容词 + a + 单数名词：so wonderful a book。whose 表所属，interest 是从句主语。sparkingly 的版本拼写与所核电子原书一致，保留并释为鲜活焕新，不把它作为普通现代副词强行背记。",
         "paragraphStart": 591,
-        "paragraphEnd": 744,
+        "paragraphEnd": 745,
         "paraphrase": "No human-written book offered such absorbing and endlessly renewed interest.",
         "reuse": {
           "pattern": "There never was so ___ a ___ as ___.",
@@ -429,7 +429,7 @@
           {
             "entry": "grammar",
             "title": "so wonderful a book 与 whose",
-            "text": "so 修饰形容词时可用 so + adjective + a/an + 单数名词；不要机械改为 so a wonderful book。分号后省略 there never was；whose 说明 book 与 interest 的所属关系，interest 作从句主语。",
+            "text": "so 修饰形容词时可用 so + adjective + a/an + 单数名词；不要机械改为 so a wonderful book。分号后已有 never，补出 there 和 was 可还原为 there never was one …；whose 说明 book 与 interest 的所属关系，interest 作从句主语。",
             "pages": [
               1
             ],
@@ -466,7 +466,7 @@
           "label": "并列复合句",
           "priorityLabel": "重点讲解",
           "reason": "同时包含主句之间的并列以及内部或附加的限定从句。",
-          "note": "警示的升级链是 italicized passage → legend in capitals → shouting exclamation points。there 后的 that 从句因较长而后移，修饰 wreck/rock，不修饰 there；末尾 that 才修饰 vessel。文学并置的逗号不作为现代正式写作任意连接主句的通用规则。"
+          "note": "who 指 passenger，when 回指 occasions。后移的 that could tear … 修饰 a wreck or a rock，最后的 that ever floated 只修饰 vessel。水面的细纹在领航员眼里从斜体字升级为大写警告和感叹号。was charmed 与 was buried 采用被动分析，for 引出解释原因的并列分句。"
         },
         "clauses": [
           [
@@ -620,9 +620,9 @@
             "that ever floated."
           ]
         ],
-        "note": "警示的升级链是 italicized passage → legend in capitals → shouting exclamation points。there 后的 that 从句因较长而后移，修饰 wreck/rock，不修饰 there；末尾 that 才修饰 vessel。文学并置的逗号不作为现代正式写作任意连接主句的通用规则。",
+        "note": "who 指 passenger，when 回指 occasions。后移的 that could tear … 修饰 a wreck or a rock，最后的 that ever floated 只修饰 vessel。水面的细纹在领航员眼里从斜体字升级为大写警告和感叹号。was charmed 与 was buried 采用被动分析，for 引出解释原因的并列分句。",
         "paragraphStart": 746,
-        "paragraphEnd": 1217,
+        "paragraphEnd": 1218,
         "paraphrase": "A tiny surface mark charmed passengers but warned pilots of a deadly underwater obstacle.",
         "reuse": {
           "pattern": "To ___, it was ___; to ___, it was ___.",
@@ -715,7 +715,7 @@
         ],
         "note": "定语从句缺 makes 的宾语，因此省略的是关系词 that。and 后省略 expression；最微弱的迹象也可能传达最大的危险。",
         "paragraphStart": 1219,
-        "paragraphEnd": 1321,
+        "paragraphEnd": 1322,
         "paraphrase": "The smallest water signal could also be the most alarming to a pilot.",
         "reuse": {
           "pattern": "It is the ___ that ___, and the most ___ to ___.",
@@ -830,7 +830,7 @@
         ],
         "note": "nothing but 表“只有”；whereas 引出对照，教学按从属对照从句分析。trained eye 借眼睛指专业观察者；reading matter 是阅读材料，matter 不译为“问题”。",
         "paragraphStart": 1323,
-        "paragraphEnd": 1589,
+        "paragraphEnd": 1590,
         "paraphrase": "Passengers enjoyed attractive images, whereas pilots read serious practical warnings.",
         "reuse": {
           "pattern": "___ saw nothing but ___, whereas to ___ these were ___.",
@@ -957,7 +957,7 @@
         ],
         "note": "定语从句止于 that bordered the great river。as familiarly as … 修饰 had come to know，其中比较从句为 as I knew the letters of the alphabet。",
         "paragraphStart": 0,
-        "paragraphEnd": 211,
+        "paragraphEnd": 212,
         "paraphrase": "Knowing the river as intimately as the alphabet gave the narrator a valuable skill.",
         "reuse": {
           "pattern": "When I had learned ___ as well as I knew ___, I had gained ___.",
@@ -1032,7 +1032,7 @@
         ],
         "note": "had lost 为过去完成时，承接掌握本领后的反思；too 放句末，表示有所得同时有所失。",
         "paragraphStart": 213,
-        "paragraphEnd": 242,
+        "paragraphEnd": 243,
         "paraphrase": "The new skill came with a loss.",
         "reuse": {
           "pattern": "But I had lost ___, too.",
@@ -1113,7 +1113,7 @@
         ],
         "note": "which 作被动从句主语，指失去的东西；restore something to someone。while I lived 意为在余生，不是“虽然我活着”的让步。",
         "paragraphStart": 244,
-        "paragraphEnd": 314,
+        "paragraphEnd": 315,
         "paraphrase": "The narrator felt that the lost response to beauty could never return during his lifetime.",
         "reuse": {
           "pattern": "I had lost ___ which could never be ___ while ___.",
@@ -1180,7 +1180,7 @@
         ],
         "note": "三个抽象名词排比，未用 and，是文学修辞。这里“消失”指作者感受的变化；河本身仍被称为 majestic。",
         "paragraphStart": 316,
-        "paragraphEnd": 388,
+        "paragraphEnd": 389,
         "paraphrase": "The river no longer evoked grace, beauty and poetry for him.",
         "reuse": {
           "pattern": "All the ___, the ___, the ___ had gone out of ___.",
@@ -1269,7 +1269,7 @@
         ],
         "note": "keep something in mind 把较长的宾语放到 in mind 后，仍是“记住某事”。when 修饰 witnessed 的时间；steamboating 作名词性活动主语。",
         "paragraphStart": 390,
-        "paragraphEnd": 487,
+        "paragraphEnd": 488,
         "paraphrase": "He vividly remembers a sunset seen before river work became familiar.",
         "reuse": {
           "pattern": "I still keep in mind ___ which I ___ when ___.",
@@ -1295,7 +1295,7 @@
         "text": "A broad expanse of the river was turned to blood; in the middle distance the red hue brightened into gold, through which a solitary log came floating, black and conspicuous; in one place a long, slanting mark lay sparkling upon the water; in another the surface was broken by boiling, tumbling rings, that were as many-tinted as an opal; where the ruddy flush was faintest, was a smooth spot that was covered with graceful circles and radiating lines, ever so delicately traced; the shore on our left was densely wooded, and the somber shadow that fell from this forest was broken in one place by a long, ruffled trail that shone like silver; and high above the forest wall a clean-stemmed dead tree waved a single leafy bough that glowed like a flame in the unobstructed splendor that was flowing from the sun.",
         "paragraph": 2,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-10-aligned-v4/a10-p02-s06-v4.mp3?v=20260828-article10-user-confirmed-v4",
-        "translation": "宽阔河面染成血红；中景的红色转为金色，一根孤零零的木头从中漂来，黑而显眼；一处细长的斜纹在水上闪光；另一处水面被翻滚的环纹打破，色彩像欧泊般变幻；红晕最淡处是一片平滑水面，优美圆纹和放射线被极细致地勾勒其上；左岸林木茂密，投下的阴影中有一道皱褶般的长水痕闪着银光；林墙高处，一株光秃的枯树挥动唯一带叶的大枝，在太阳无遮无挡的灿烂光辉中像火焰般发亮。",
+        "translation": "宽阔河面染成血红；中景的红色转为金色，一根孤零零的木头从中漂来，黑而显眼；一处细长的斜纹在水上闪光；另一处水面被翻滚的环纹打破，色彩像欧泊般变幻；红晕最淡处是一片平滑水面，优美圆纹和放射线被极细致地勾勒其上；左岸林木茂密，投下的阴影中有一道皱褶般的长水痕闪着银光；林墙高处，一株树干光洁、少有枝杈的枯树挥动唯一带叶的大枝，在太阳无遮无挡的灿烂光辉中像火焰般发亮。",
         "classification": {
           "type": "compound-complex",
           "badge": "complex",
@@ -1542,7 +1542,7 @@
         ],
         "note": "全句先分八幅并列画面，再沿各自关系从句向内读。where the ruddy flush was faintest 是前置地点从句，内部主语为 the ruddy flush、系动词为 was、表语为 faintest；外层完全倒装主语为 a smooth spot。",
         "paragraphStart": 489,
-        "paragraphEnd": 1299,
+        "paragraphEnd": 1300,
         "paraphrase": "The remembered sunset is a sequence of vivid colours, patterns, reflections and glowing branches.",
         "reuse": {
           "pattern": "In ___ stood ___; where ___, there was ___.",
@@ -1684,7 +1684,7 @@
         ],
         "note": "enrich A with B：以 B 丰富 A。it 指 whole scene；enriching 不另立限定主句。dissolving 形容光影渐变交融，而非物质溶解。",
         "paragraphStart": 1301,
-        "paragraphEnd": 1522,
+        "paragraphEnd": 1523,
         "paraphrase": "Changing light continually added new colour to the whole scene.",
         "reuse": {
           "pattern": "___ drifted through ___, enriching ___ with ___.",
@@ -1755,7 +1755,7 @@
         ],
         "note": "one 指一个人，bewitched 为被动意义后置分词。无需仅因能补出 who was 就把原句标成展开的主从句。",
         "paragraphStart": 0,
-        "paragraphEnd": 26,
+        "paragraphEnd": 27,
         "paraphrase": "The scene held him motionless in fascination.",
         "reuse": {
           "pattern": "I stood like one ___.",
@@ -1824,7 +1824,7 @@
         ],
         "note": "drink in 为尽情欣赏、吸收；代词放中间 drink it in。紧接的第二个 in 开始介词短语，不是排版重复。",
         "paragraphStart": 28,
-        "paragraphEnd": 66,
+        "paragraphEnd": 67,
         "paraphrase": "He silently absorbed the scene with intense delight.",
         "reuse": {
           "pattern": "I drank ___ in, in ___.",
@@ -1909,7 +1909,7 @@
         ],
         "note": "两套主谓由 and 连接。was 描写当时感受，had never seen 回顾此前经历，时间层次不同。",
         "paragraphStart": 68,
-        "paragraphEnd": 140,
+        "paragraphEnd": 141,
         "paraphrase": "The scene felt wholly new compared with anything he had previously seen at home.",
         "reuse": {
           "pattern": "___ was new to me, and I had never ___.",
@@ -1935,7 +1935,7 @@
         "text": "But as I have said, a day came when I began to cease from noting the glories and the charms which the moon and the sun and the twilight wrought upon the river's face; another day came when I ceased altogether to note them.",
         "paragraph": 3,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-10-aligned-v4/a10-p03-s04-v4.mp3?v=20260828-article10-user-confirmed-v4",
-        "translation": "然而，正如我说过的，有一天，我开始不再留意日月暮光在河面造就的光彩与魅力；又过了一天，我便完全不再注意它们。",
+        "translation": "然而，正如我说过的，终于有一天，我开始不再留意月亮、太阳和暮光在河面上造就的光彩与魅力。后来又有一天，我完全不再注意这些景象了。",
         "classification": {
           "type": "compound-complex",
           "badge": "complex",
@@ -2034,7 +2034,7 @@
         ],
         "note": "when 两次修饰 day，不是 came 的宾语。which 作 wrought 的宾语；wrought 是 work 的旧式过去形式。cease from doing 较旧，cease to do 更常见；as I have said 是评注，不强调动作方式。",
         "paragraphStart": 142,
-        "paragraphEnd": 363,
+        "paragraphEnd": 364,
         "paraphrase": "He gradually stopped noticing the river's beauty and eventually ceased to notice it at all.",
         "reuse": {
           "pattern": "A day came when I began to ___; another day came when I ___.",
@@ -2076,7 +2076,7 @@
         "text": "Then, if that sunset scene had been repeated, I should have looked upon it without rapture, and should have commented upon it, inwardly, after this fashion: This sun means that we are going to have wind tomorrow; that floating log means that the river is rising, small thanks to it; that slanting mark on the water refers to a bluff reef which is going to kill somebody's steamboat one of these nights, if it keeps on stretching out like that; those tumbling \"boils\" show a dissolving bar and a changing channel there; the lines and circles in the slick water over yonder are a warning that that troublesome place is shoaling up dangerously; that silver streak in the shadow of the forest is the \"break\" from a new snag, and he has located himself in the very best place he could have found to fish for steamboats; that tall dead tree, with a single living branch, is not going to last long, and then how is a body ever going to get through this blind place at night without the friendly old landmark.",
         "paragraph": 3,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-10-aligned-v4/a10-p03-s05-v4.mp3?v=20260828-article10-user-confirmed-v4",
-        "translation": "那时，如果那场落日重现，我也不会再陶醉，只会在心里这样评论：这太阳说明明天有风；漂木说明涨水，真没什么可高兴的；水上斜纹提示有陡直沙脊，如果继续延伸，哪天夜里就会毁掉一艘汽船；翻涌的“沸泡”说明沙洲在被冲散、航道在改变；那边平滑水上的线圈警告那处麻烦地方正危险地变浅；林影中的银纹是新枯木激起的水面扰动，它简直选中了捕捉汽船的最佳位置；那棵只剩一根活枝的高枯树也撑不了多久，到时少了这位友善的老地标，夜里还怎么驶过这段难辨的水路呢。",
+        "translation": "那时，如果那场落日重现，我也不会再陶醉，只会在心里这样评论：这太阳说明明天有风；漂木说明涨水，真没什么可高兴的；水上斜纹提示有陡峭的暗礁，如果继续延伸，哪天夜里就会毁掉一艘汽船；翻涌的“沸泡”说明沙洲在被冲散、航道在改变；那边平滑水上的线圈警告那处麻烦地方正危险地变浅；林影中的银纹是新枯木激起的水面扰动，它简直选中了捕捉汽船的最佳位置；那棵只剩一根活枝的高枯树也撑不了多久，到时少了这位友善的老地标，夜里还怎么驶过这段难辨的水路呢。",
         "classification": {
           "type": "speech",
           "badge": "complex",
@@ -2351,7 +2351,7 @@
         ],
         "note": "外层 had been + should have 为过去反事实；这里 should 是旧式第一人称 would，不是“应该批评”。冒号后按直接呈现的内心话读，保留 now/tomorrow 的内部视点。a warning that that … 中前 that 引导内容，后 that 限定 place；he 指拟人化的 snag，a body 是旧式“一个人”。",
         "paragraphStart": 365,
-        "paragraphEnd": 1365,
+        "paragraphEnd": 1366,
         "paraphrase": "With expertise, the same sunset would have prompted practical predictions and warnings instead of delight.",
         "reuse": {
           "pattern": "If ___ had been ___, I would have ___ and ___.",
@@ -2479,7 +2479,7 @@
         ],
         "note": "were gone 表“已经不在”的状态，不是把不及物 go 硬分析成被动。romance 在此指诗意和神秘情趣，而非恋情。",
         "paragraphStart": 0,
-        "paragraphEnd": 59,
+        "paragraphEnd": 60,
         "paraphrase": "The river had lost its imaginative and aesthetic appeal for the narrator.",
         "reuse": {
           "pattern": "The ___ and the ___ were all gone from ___.",
@@ -2505,7 +2505,7 @@
         "text": "All the value any feature of it had for me now was the amount of usefulness it could furnish toward compassing the safe piloting of a steamboat.",
         "paragraph": 4,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-10-aligned-v4/a10-p04-s02-v4.mp3?v=20260828-article10-full-align-v4",
-        "translation": "如今，河流任何特征对我的全部价值，都只在于它能为实现汽船安全领航提供多少实际帮助。",
+        "translation": "如今，河上的任何一处特征对我有多少价值，全看它对我安全驾驶汽船有多大用处。",
         "classification": {
           "type": "complex",
           "badge": "complex",
@@ -2572,7 +2572,7 @@
         ],
         "note": "两个关系词都作宾语而省略；外层主干不是 any feature had …，要跨到 was。前 it 指 river，后 it 指 any feature；compass 是旧式“实现”，toward 后接 -ing。",
         "paragraphStart": 61,
-        "paragraphEnd": 204,
+        "paragraphEnd": 205,
         "paraphrase": "He now valued river features only for their practical contribution to safe navigation.",
         "reuse": {
           "pattern": "All the value ___ had for me was the ___ it could ___.",
@@ -2657,7 +2657,7 @@
         ],
         "note": "Since 后接名词短语，不构成从句；主句现在完成时连接过去到叙述当下。后文用医生作类比，非职业事实调查。",
         "paragraphStart": 206,
-        "paragraphEnd": 259,
+        "paragraphEnd": 260,
         "paraphrase": "This experience made him feel sincere sympathy for doctors.",
         "reuse": {
           "pattern": "Since ___, I have ___ from my heart.",
@@ -2683,7 +2683,7 @@
         "text": "What does the lovely flush in a beauty's cheek mean to a doctor but a \"break\" that ripples above some deadly disease?",
         "paragraph": 4,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-10-aligned-v4/a10-p04-s04-v4.mp3?v=20260828-article10-full-align-v4",
-        "translation": "美人脸颊上可爱的红晕，对医生来说，除了像水下致命危险之上的一道水纹，还能意味着什么呢？",
+        "translation": "美人脸颊上那一抹动人的红晕，在医生眼里，除了是某种致命疾病在表面激起的一道“波纹”，还能意味着什么呢？",
         "classification": {
           "type": "complex",
           "badge": "complex",
@@ -2734,7 +2734,7 @@
         ],
         "note": "What … but …? 为“除了……还能是什么”的反问。break 承接上文枯木激起的表面扰动，比喻表象下的危险；不是休息时间。专用 PDF 漏句末标点，网页保留问号便于阅读。",
         "paragraphStart": 261,
-        "paragraphEnd": 377,
+        "paragraphEnd": 378,
         "paraphrase": "He imagines a doctor reading a beautiful blush as a warning of hidden illness.",
         "reuse": {
           "pattern": "What does ___ mean to ___ but ___?",
@@ -2849,7 +2849,7 @@
         ],
         "note": "with 后的 what 结构整体作介词宾语，what 内部对应多种 signs and symbols，故可用 are。sown thick 是“密布”的比喻；不由 are 就推断 what 必须单数。",
         "paragraphStart": 379,
-        "paragraphEnd": 479,
+        "paragraphEnd": 480,
         "paraphrase": "He asks whether a doctor sees apparent beauty as a collection of diagnostic signs.",
         "reuse": {
           "pattern": "Aren't ___ filled with what are to ___ the most precious ___?",
@@ -2976,7 +2976,7 @@
         ],
         "note": "or 连接两套反问；第二问里的 and 只并列 view、comment。to himself 表在心里，并不真的对病人说出这些话；否定问式带作者倾向，不是已证明的普遍结论。",
         "paragraphStart": 481,
-        "paragraphEnd": 620,
+        "paragraphEnd": 621,
         "paraphrase": "He wonders whether professional examination has displaced the doctor's appreciation of beauty.",
         "reuse": {
           "pattern": "Does ___ ever ___, or doesn't ___ simply ___?",
@@ -3091,7 +3091,7 @@
         ],
         "note": "whether 从句用陈述语序；lost 前可补 has。原文用 most 对举所得所失，现代转述可写 gained more or lost more；不要把 most 生硬译成“所有人中最多”。结尾保留得失之问。",
         "paragraphStart": 622,
-        "paragraphEnd": 715,
+        "paragraphEnd": 716,
         "paraphrase": "He leaves open the question of whether learning a profession brings more gain or more loss.",
         "reuse": {
           "pattern": "Doesn't ___ sometimes wonder whether ___ has ___ or ___?",
@@ -4989,7 +4989,7 @@
             "in separate little volumes."
           ]
         ],
-        "note": "删除书名前重复的 the，并改写悬垂分词：Pleased with 的语义主体为 I。",
+        "note": "原文保留 the The Pilgrim’s Progress 的两个冠词。Pleased with … 在意义上描述作者，主句主语却是 my first collection，形成悬垂修饰。was 是主句系动词。现代改写示例：Pleased with The Pilgrim’s Progress, I began collecting John Bunyan’s works in separate little volumes.",
         "paragraphStart": 113,
         "paragraphEnd": 227,
         "paraphrase": "Because I enjoyed The Pilgrim's Progress, I began by collecting small editions of Bunyan's works.",
@@ -5003,7 +5003,7 @@
           {
             "entry": "grammar",
             "title": "Pleased 的逻辑主体与书名重复",
-            "text": "Pleased with… 表达“我”读书后的感受，但形式主语是 my first collection，存在逻辑主体不一致的宽松接续。正式仿写可改成 Pleased with the book, I began collecting…，不要让 collection 成为感到高兴的人。网页与 PDF 的 the The 重复属于文本问题，书名 The Pilgrim's Progress 前无需再加 the。",
+            "text": "Pleased with… 表达“我”读书后的感受，但主句的语法主语是 my first collection，存在逻辑主体不一致的宽松接续。正式仿写可改成 Pleased with the book, I began collecting…，不要让 collection 成为感到高兴的人。网页与 PDF 的 the The 重复属于文本问题，书名 The Pilgrim's Progress 前无需再加 the。",
             "pages": [
               4,
               5,
@@ -5365,7 +5365,7 @@
           "label": "主从复合句",
           "priorityLabel": "重点讲解",
           "reason": "主句带有限定从句；按主干、从属关系和内部成分逐层拆解。",
-          "note": "two called 短语只命名书，不是独立限定从句。which 按邻近关系与后文思想影响指向 Mather 的书，perhaps 保留推测；a book of Defoe's 是双重属格。"
+          "note": "两处 called 分别引出书名。按就近理解，which 可以指马瑟的书，亦可理解为前述两本书共同带来的影响。译文采用前一种读法。perhaps 保留推测语气。内层 that 修饰 a turn of thinking，a book of Defoe’s 为双重属格。"
         },
         "clauses": [
           [
@@ -5423,7 +5423,7 @@
             "that had an influence on some of the principal future events of my life."
           ]
         ],
-        "note": "two called 短语只命名书，不是独立限定从句。which 按邻近关系与后文思想影响指向 Mather 的书，perhaps 保留推测；a book of Defoe's 是双重属格。",
+        "note": "两处 called 分别引出书名。按就近理解，which 可以指马瑟的书，亦可理解为前述两本书共同带来的影响。译文采用前一种读法。perhaps 保留推测语气。内层 that 修饰 a turn of thinking，a book of Defoe’s 为双重属格。",
         "paragraphStart": 759,
         "paragraphEnd": 989,
         "paraphrase": "Books by Defoe and Mather were also available; Mather's may have helped shape a way of thinking that influenced important events in my later life.",
@@ -5754,7 +5754,7 @@
         "text": "I stood out some time, but at last was persuaded, and signed the indentures when I was yet but twelve years old.",
         "paragraph": 1,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-06-batch-v3/a06-p01-s011-v3.mp3?v=20260828-a06-release-v4",
-        "translation": "我起初坚持了一阵，最后还是被说服了，才十二岁就签了学徒契约。",
+        "translation": "我坚持了一阵不肯答应，最后还是被说服了，才十二岁就签了学徒契约。",
         "classification": {
           "type": "complex",
           "badge": "complex",
@@ -6080,7 +6080,7 @@
         "text": "An acquaintance with the apprentices of booksellers enabled me sometimes to borrow a small one, which I was careful to return soon and clean.",
         "paragraph": 1,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-06-batch-v3/a06-p01-s015-v3.mp3?v=20260828-a06-release-v4",
-        "translation": "因为结识了一些书商的学徒，我有时能借到一本小书，总是小心地尽快、干净地归还。",
+        "translation": "结识了几位书商的学徒，我有时能借到一本小书。我总是尽快归还，还特别留心让书在归还时依然干干净净。",
         "classification": {
           "type": "complex",
           "badge": "complex",
@@ -6190,7 +6190,7 @@
         "text": "Often I sat up in my room reading the greatest part of the night, when the book was borrowed in the evening and to be returned early in the morning, lest it should be missed or wanted.",
         "paragraph": 1,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-06-batch-v3/a06-p01-s016-v3.mp3?v=20260828-a06-release-v4",
-        "translation": "若傍晚借的书必须次日清早归还，我常在房里读到深夜，以免书主发现书不在，或要用时找不到。",
+        "translation": "每逢傍晚借了书，次日一早就得归还，我常在房里坐着读上大半夜，免得书主发现书不在，或要用时找不到。",
         "classification": {
           "type": "complex",
           "badge": "complex",
@@ -6515,7 +6515,7 @@
           "label": "并列句",
           "priorityLabel": "重点讲解",
           "reason": "两个或以上并列主句，各自具有主语与限定谓语。",
-          "note": "one…the other 对应两首歌，分号连两个主句；with two daughters 不是增加一个并列主语。原文家属身份与历史资料有差别，详见 Context 的核对说明。"
+          "note": "one…the other 对应两首歌，分号连两个主句；with two daughters 不是增加一个并列主语。原文家属身份与历史资料有差别，详见 Translation 下的讲义补充。"
         },
         "clauses": [
           [
@@ -6577,7 +6577,7 @@
             "on the taking of Teach (or Blackbeard) the pirate."
           ]
         ],
-        "note": "one…the other 对应两首歌，分号连两个主句；with two daughters 不是增加一个并列主语。原文家属身份与历史资料有差别，详见 Context 的核对说明。",
+        "note": "one…the other 对应两首歌，分号连两个主句；with two daughters 不是增加一个并列主语。原文家属身份与历史资料有差别，详见 Translation 下的讲义补充。",
         "paragraphStart": 406,
         "paragraphEnd": 613,
         "paraphrase": "One ballad described the drowning as Franklin remembered it; the other concerned the defeat of the pirate Blackbeard.",
@@ -7627,7 +7627,7 @@
         "text": "He was naturally more eloquent, had a ready plenty of words; and sometimes, as I thought, bore me down more by his fluency than by the strength of his reasons.",
         "paragraph": 4,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-06-batch-v3/a06-p04-s031-v3.mp3?v=20260828-a06-release-v4",
-        "translation": "他天生口才更好，词语也随时有得用；有时在我看来，他压倒我靠的是说得流利，而非理由更强。",
+        "translation": "他天生比我善辩，词汇丰富，张口就来。有时依我看，他能压倒我，靠的更多是口齿流利，而非论据有力。",
         "classification": {
           "type": "complex",
           "badge": "complex",
@@ -8171,7 +8171,7 @@
         "text": "About this time I met with an odd volume of The Spectator.",
         "paragraph": 5,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-06-batch-v3/a06-p05-s037-v3.mp3?v=20260828-a06-release-v4",
-        "translation": "大约这时，我偶然遇到一卷零散的《旁观者》。",
+        "translation": "大约就在这时，我偶然见到了一册不成套的《旁观者》。",
         "classification": {
           "type": "simple",
           "badge": "simple",
@@ -12005,7 +12005,7 @@
         "text": "For most of the six million years of human evolution, all humans and protohumans lived like somewhat glorified chimpanzees, at low population densities, scattered over the landscape as families or small bands.",
         "paragraph": 1,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-07-aligned-v4/a07-p01-s01-v4.mp3?v=20260828-article07-full-align-v4",
-        "translation": "在人类六百万年演化史的大部分时间里，人类和早期类人祖先过着仿佛稍加升级的黑猩猩般的生活：人口稀疏，以家庭或小群体分散在各地。",
+        "translation": "在人类六百万年演化史的大部分时间里，人类和早期人类祖先过得不过像是稍微体面些的黑猩猩，人口稀疏，以家庭或小群体为单位散居各地。",
         "classification": {
           "type": "simple",
           "badge": "simple",
@@ -14151,14 +14151,14 @@
         "text": "To fish in the local bay waters, anyone can buy a fishing license—no questions asked—so of course fish populations decline.",
         "paragraph": 6,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-07-aligned-v4/a07-p06-s05-v4.mp3?v=20260828-article07-full-align-v4",
-        "translation": "要在本地海湾钓鱼，任何人都能买一张钓鱼许可证——不必接受盘问——于是，作者说，鱼类种群当然会减少。",
+        "translation": "要在本地海湾钓鱼，谁都能买到一张钓鱼许可证，无须接受额外询问或考核。这样一来，鱼自然就少了。",
         "classification": {
           "type": "compound",
           "badge": "complex",
           "label": "并列句",
           "priorityLabel": "重点讲解",
           "reason": "两个或以上并列主句，各自具有主语与限定谓语。",
-          "note": "no questions asked 是名词加过去分词的独立结构，隐含没有问题被问，并非缺少主语的主句。so 连接两套主谓；of course 是作者的修辞判断，不是证实单一因果关系的证据。买得到许可证不等于捕捞没有限制。"
+          "note": "no questions asked 是独立主格结构，由名词短语与过去分词组成，没有显式限定动词。与前文德国钓鱼考试对照，强调买证容易。so 连接两个主句，of course 表达作者的判断，不能据此推断捕捞完全不受限制。"
         },
         "clauses": [
           [
@@ -14216,7 +14216,7 @@
             "decline."
           ]
         ],
-        "note": "no questions asked 是名词加过去分词的独立结构，隐含没有问题被问，并非缺少主语的主句。so 连接两套主谓；of course 是作者的修辞判断，不是证实单一因果关系的证据。买得到许可证不等于捕捞没有限制。",
+        "note": "no questions asked 是独立主格结构，由名词短语与过去分词组成，没有显式限定动词。与前文德国钓鱼考试对照，强调买证容易。so 连接两个主句，of course 表达作者的判断，不能据此推断捕捞完全不受限制。",
         "paragraphStart": 443,
         "paragraphEnd": 565,
         "paraphrase": "The author connects easy access to fishing licences with declining fish populations.",
@@ -14350,7 +14350,7 @@
           "label": "简单句",
           "priorityLabel": "快速核对",
           "reason": "一个展开的限定主句；共用主语的并列谓语、非谓语或缩略表达另作提示。",
-          "note": "同一主语与 is 后并列三组“程度 + 地点”，后两组省略重复的 population density is。highest / lowest 限于列举三者，不能扩大为全世界最高、最低；也不要把美国全国密度等同于洛杉矶市密度。"
+          "note": "可按一个主语和系动词统领三组并列表语来读，也可在后两组前分别补出 population density is 来理解。比较范围仅限所列三国，美国全国平均密度不能代替洛杉矶市密度。"
         },
         "clauses": [
           [
@@ -14392,7 +14392,7 @@
             "in the United States (including California)."
           ]
         ],
-        "note": "同一主语与 is 后并列三组“程度 + 地点”，后两组省略重复的 population density is。highest / lowest 限于列举三者，不能扩大为全世界最高、最低；也不要把美国全国密度等同于洛杉矶市密度。",
+        "note": "可按一个主语和系动词统领三组并列表语来读，也可在后两组前分别补出 population density is 来理解。比较范围仅限所列三国，美国全国平均密度不能代替洛杉矶市密度。",
         "paragraphStart": 142,
         "paragraphEnd": 260,
         "paraphrase": "Among the three countries mentioned, Singapore is densest, Germany is in between, and the U.S. is least dense.",
@@ -15408,7 +15408,7 @@
         "text": "As a result, a New Guinea friend who spent years living in a U.S. city loved it—because (as she told me) she could sit alone and read a newspaper in peaceful anonymity in a sidewalk café, without being importuned by fellow clan members asking her for money and bewailing their troubles.",
         "paragraph": 11,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-07-aligned-v4/a07-p11-s01-v4.mp3?v=20260828-article07-full-align-v4",
-        "translation": "因此，我一位在美国城市生活过多年的新几内亚朋友很喜欢那里：据她说，她能独自在路边咖啡馆安静地读报，无人知晓她的身份，也不会有族人缠着她要钱、诉说烦恼。",
+        "translation": "正因如此，我有位在美国一座城市住过多年的新几内亚朋友很喜欢那里。她告诉我，她可以独自坐在街边咖啡馆里，享受着没人认识自己的自在，安安静静地读报，不会有族人缠着她要钱、诉苦。",
         "classification": {
           "type": "complex",
           "badge": "complex",
@@ -17901,7 +17901,7 @@
         "text": "Mainstream media has made a spectacle out of foods from seemingly exotic places, and I've also observed a lot of White chefs create \"Asian-inspired\" dishes.",
         "paragraph": 2,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-08-aligned-v4/a08-p02-s01-v4.mp3?v=20260828-article08-full-align-v4",
-        "translation": "主流媒体把那些看似来自异域的食物当成猎奇看点，我也看到许多白人厨师制作所谓“亚洲风味启发”的菜。",
+        "translation": "主流媒体把那些看似来自异域的食物变成了猎奇的看点。我也看到许多白人厨师制作所谓“受亚洲饮食启发的”菜肴。",
         "classification": {
           "type": "compound",
           "badge": "complex",
@@ -18118,7 +18118,7 @@
         "text": "What is \"Asian-inspired\" or \"Asian-fusion?\"",
         "paragraph": 3,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-08-aligned-v4/a08-p03-s01-v4.mp3?v=20260828-article08-full-align-v4",
-        "translation": "什么叫“亚洲风味启发”或“亚洲融合菜”？",
+        "translation": "什么叫“受亚洲饮食启发的”，又什么叫“亚洲融合式的”？",
         "classification": {
           "type": "simple",
           "badge": "simple",
@@ -18711,7 +18711,7 @@
           "label": "简单句",
           "priorityLabel": "快速核对",
           "reason": "一个展开的限定主句；共用主语的并列谓语、非谓语或缩略表达另作提示。",
-          "note": "love 共用 can；without 后的 having to do 表不必承担某种经历，having to 不是完成式 having done。dominant culture 以文化代指其中的人群。"
+          "note": "can 同时支配 try 和 love。having to experience 表示必须经历，否定意义来自介词 without，ever 加强语气。having to 后接原形，区别于完成式 having done。"
         },
         "clauses": [
           [
@@ -18753,7 +18753,7 @@
             "without ever having to experience oppression."
           ]
         ],
-        "note": "love 共用 can；without 后的 having to do 表不必承担某种经历，having to 不是完成式 having done。dominant culture 以文化代指其中的人群。",
+        "note": "can 同时支配 try 和 love。having to experience 表示必须经历，否定意义来自介词 without，ever 加强语气。having to 后接原形，区别于完成式 having done。",
         "paragraphStart": 117,
         "paragraphEnd": 217,
         "paraphrase": "A powerful group can enjoy the food without suffering the oppression linked to it.",
@@ -19253,7 +19253,7 @@
         "text": "It's also harmful when the dominant culture controls the economic and material resources to produce that food for their own consumption and profit.",
         "paragraph": 5,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-08-aligned-v4/a08-p05-s02-v4.mp3?v=20260828-article08-full-align-v4",
-        "translation": "当主导文化控制生产这种食物的经济与物质资源，只为自身消费和获利服务时，这同样有害。",
+        "translation": "当主导文化掌控生产这种食物所需的经济与物质资源，供自身消费和获利时，这同样有害。",
         "classification": {
           "type": "complex",
           "badge": "complex",
@@ -19499,7 +19499,7 @@
         "text": "Usually, we're talking about Thai, Vietnamese, Indian, Ethiopian, and Mexican food—places where food is cooked by the \"brownest\" people.",
         "paragraph": 7,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-08-aligned-v4/a08-p07-s02-v4.mp3?v=20260828-article08-full-align-v4",
-        "translation": "通常，我们说的是泰国、越南、印度、埃塞俄比亚和墨西哥食物——那些由被视作肤色最深的人们烹饪食物的地方。",
+        "translation": "通常，我们说的是泰国、越南、印度、埃塞俄比亚和墨西哥的食物。在这些地方，做饭的是那些被视为肤色“最深”的人。",
         "classification": {
           "type": "complex",
           "badge": "complex",
@@ -20148,7 +20148,7 @@
           "label": "主从复合句",
           "priorityLabel": "重点讲解",
           "reason": "主句带有限定从句；按主干、从属关系和内部成分逐层拆解。",
-          "note": "主语中心是 perceptions，故用 stem，不受内层 what is 干扰。stem from 中主语是结果，from 后是来源；原文 culture and communities 指文化及其相关社群。"
+          "note": "what is “authentic” 是嵌入式疑问从句，整体作介词 of 的补足语。what 作从句主语，is 是系动词。主句主语中心为复数 perceptions，谓语为 stem，from 引出来源。"
         },
         "clauses": [
           [
@@ -20182,7 +20182,7 @@
             "from preconceived \"exotic narratives\" of that culture and communities."
           ]
         ],
-        "note": "主语中心是 perceptions，故用 stem，不受内层 what is 干扰。stem from 中主语是结果，from 后是来源；原文 culture and communities 指文化及其相关社群。",
+        "note": "what is “authentic” 是嵌入式疑问从句，整体作介词 of 的补足语。what 作从句主语，is 是系动词。主句主语中心为复数 perceptions，谓语为 stem，from 引出来源。",
         "paragraphStart": 274,
         "paragraphEnd": 387,
         "paraphrase": "Assumptions about authenticity come from stories people already believe about a culture.",
@@ -20488,7 +20488,7 @@
             "a direct result of U.S. colonization."
           ]
         ],
-        "note": "主语中心 use 是单数，因此使用 is。",
+        "note": "原文使用 are。主语中心是单数 use，of Spam … 是主语内部的介词短语，like … 只补充举例。按标准主谓一致，应写为 the use of Spam … is a direct result of U.S. colonization。",
         "paragraphStart": 246,
         "paragraphEnd": 404,
         "paraphrase": "The author links the use of Spam in parts of Asia and the Pacific to U.S. colonial influence.",
@@ -21452,7 +21452,7 @@
           "label": "主从复合句",
           "priorityLabel": "重点讲解",
           "reason": "主句带有限定从句；按主干、从属关系和内部成分逐层拆解。",
-          "note": "because of 后是 this 名词性代词，不是 because 引导的从句。第一个 that 的主语是餐厅，第二个是 communities；eats 在这里是口语名词食物，不是第三人称动词。"
+          "note": "两处 that 都是关系代词，在各自从句中作主语，均不可直接省略。第一处的先行词是 restaurants，谓语是 repurpose。第二处的先行词是 communities，谓语是 rely。Because of this 是介词短语，eats 在这里是名词。"
         },
         "clauses": [
           [
@@ -21518,7 +21518,7 @@
             "on affordable, local products and ingredients."
           ]
         ],
-        "note": "because of 后是 this 名词性代词，不是 because 引导的从句。第一个 that 的主语是餐厅，第二个是 communities；eats 在这里是口语名词食物，不是第三人称动词。",
+        "note": "两处 that 都是关系代词，在各自从句中作主语，均不可直接省略。第一处的先行词是 restaurants，谓语是 repurpose。第二处的先行词是 communities，谓语是 rely。Because of this 是介词短语，eats 在这里是名词。",
         "paragraphStart": 134,
         "paragraphEnd": 310,
         "paraphrase": "Some chefs turn inexpensive community foods into products for upscale restaurants.",
@@ -21637,7 +21637,7 @@
         "text": "Often, these restaurants are inaccessible to the communities they're appropriating from.",
         "paragraph": 13,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-08-aligned-v4/a08-p13-s04-v4.mp3?v=20260828-article08-full-align-v4",
-        "translation": "这些餐厅往往让那些被它们挪用饮食文化的原社群难以进入或负担。",
+        "translation": "这些餐厅挪用了某些社群的饮食文化，而这些社群的人却往往进不去，或根本消费不起。",
         "classification": {
           "type": "complex",
           "badge": "complex",
@@ -22220,7 +22220,7 @@
             "the food comes from."
           ]
         ],
-        "note": "make + it + accessible 是宾语补足结构，it 指 food。末尾改为 the communities the food comes from，明确来源指向。",
+        "note": "that 引导的关系从句修饰 ways。make 的宾语 it 指 local food，no longer accessible … 作宾补。末尾 they’re from 是修饰 communities 的关系从句，from 后省去的宾语对应 communities。they 的指代不够明确。若指食物的来源，可改写为 the local communities the food comes from。",
         "paragraphStart": 56,
         "paragraphEnd": 201,
         "paraphrase": "Corporate repackaging can make foods unaffordable to their original communities.",
@@ -22255,7 +22255,7 @@
           "label": "主从复合句",
           "priorityLabel": "重点讲解",
           "reason": "主句带有限定从句；按主干、从属关系和内部成分逐层拆解。",
-          "note": "原文在 Bolivia 后缺少结束非限制性从句的逗号，应补作 quinoa, which … Bolivia, is …。两个 is 各属一层。now 指原文叙述时，不是当前价格证明；native to Bolivia 也不等于只原产这一国。"
+          "note": "which is native to Bolivia 是补充说明 quinoa 的非限制性关系从句，止于 Bolivia。第一个 is 属于从句，第二个 is 属于主句。原文缺少右侧逗号。规范写法为 quinoa, which is native to Bolivia, is now too expensive for communities there."
         },
         "clauses": [
           [
@@ -22305,7 +22305,7 @@
             "for communities there."
           ]
         ],
-        "note": "原文在 Bolivia 后缺少结束非限制性从句的逗号，应补作 quinoa, which … Bolivia, is …。两个 is 各属一层。now 指原文叙述时，不是当前价格证明；native to Bolivia 也不等于只原产这一国。",
+        "note": "which is native to Bolivia 是补充说明 quinoa 的非限制性关系从句，止于 Bolivia。第一个 is 属于从句，第二个 is 属于主句。原文缺少右侧逗号。规范写法为 quinoa, which is native to Bolivia, is now too expensive for communities there.",
         "paragraphStart": 203,
         "paragraphEnd": 293,
         "paraphrase": "The author gives quinoa prices as an example of restricted local access.",
@@ -22434,7 +22434,7 @@
         "text": "Coconuts have now been packaged as high-end, luxury water.",
         "paragraph": 15,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-08-aligned-v4/a08-p15-s05-v4.mp3?v=20260828-article08-full-align-v4",
-        "translation": "椰子如今也被包装成高档奢侈饮水。",
+        "translation": "椰子水如今也被包装成了高端奢侈饮品。",
         "classification": {
           "type": "simple",
           "badge": "simple",
@@ -23024,7 +23024,7 @@
             "about the relationships between food, people, and power."
           ]
         ],
-        "note": "本处采用 think 与 reflect 并列的解析：to reflect … and [to] think …。how 从句内为 perceive，cultures 后有 that 从句；这是一种清晰的教学切分，不排除语义上产生的另一种联想。",
+        "note": "how we perceive the cultures that we’re consuming 是嵌入式疑问从句，作介词 on 的补足语。perceive 是疑问从句的谓语，that we’re consuming 修饰 cultures。这里把 think 与 reflect 并列，共用 to。主句系动词为 ’s（is）。",
         "paragraphStart": 0,
         "paragraphEnd": 159,
         "paraphrase": "We should examine both our perceptions of other cultures and the power relations surrounding food.",
@@ -25079,7 +25079,7 @@
         ],
         "note": "先跨过长状语找 I have relied on。from … to … 中的 to 是介词，后接 stumbling；to find 才是不定式目的。who 的先行词 those 指人，不能把整段长前缀当主语。",
         "paragraphStart": 0,
-        "paragraphEnd": 275,
+        "paragraphEnd": 276,
         "paraphrase": "Throughout my travels, I have used experienced people's practical knowledge to make the most of short stays.",
         "reuse": {
           "pattern": "I have relied on ___ to ___.",
@@ -25091,7 +25091,7 @@
           {
             "entry": "grammar",
             "title": "长状语之后再找主干",
-            "text": "主干是 I have relied on the condensed wisdom …；from twisting … to stumbling … 列举旅行经历，两个 to 中后一个在 from … to … 里是介词。who knew … 修饰 those，to find … 表作者借助经验的目的。",
+            "text": "主干是 I have relied on the condensed wisdom …；from twisting … to stumbling … 列举旅行经历，第一个 to 在 from … to … 中作介词，后接 stumbling。who knew … 修饰 those，to find … 表作者借助经验的目的。",
             "pages": [
               1
             ],
@@ -25170,7 +25170,7 @@
         ],
         "note": "making 不是第二个限定谓语。关系词 that 对应 am 后的表语位置：I am the tourist。greatest hits 借音乐“精选金曲”比喻经典景点体验。",
         "paragraphStart": 277,
-        "paragraphEnd": 406,
+        "paragraphEnd": 407,
         "paraphrase": "I openly travel as an outsider and make sure I experience the place's signature attractions.",
         "reuse": {
           "pattern": "I ___, making sure to ___.",
@@ -25241,7 +25241,7 @@
         ],
         "note": "going 在这里修饰 wisdom，指当前流行或被普遍接受的观点；不是 is going 的进行时。This 回指前文坦然以游客身份旅行。",
         "paragraphStart": 408,
-        "paragraphEnd": 447,
+        "paragraphEnd": 448,
         "paraphrase": "That is not the view currently promoted by travel advice.",
         "reuse": {
           "pattern": "This is not the ___ these days.",
@@ -25314,7 +25314,7 @@
         ],
         "note": "if 从句用现在完成时；may have noticed 对已有经历作可能性判断，不是第三类虚拟条件句。say 是插入的“比方说”，or so 表大约；年限依作者发表时点理解。",
         "paragraphStart": 0,
-        "paragraphEnd": 151,
+        "paragraphEnd": 152,
         "paraphrase": "Recent trip research often turns up forceful instructions to behave like a local.",
         "reuse": {
           "pattern": "If you have ___, you may have noticed ___.",
@@ -25387,7 +25387,7 @@
         ],
         "note": "三个 how + 不定式短语是标题，不是需用助动词倒装的完整疑问句。to Not 属分裂不定式，不能仅凭这一点判为错误。",
         "paragraphStart": 153,
-        "paragraphEnd": 292,
+        "paragraphEnd": 293,
         "paraphrase": "You have probably encountered several headlines that shame people for being tourists.",
         "reuse": {
           "pattern": "You have probably also seen ___.",
@@ -25476,7 +25476,7 @@
         ],
         "note": "one 替代 promise；to eat and shop 修饰 places。冒号后有自己的主语与限定谓语，所以是两套主句，而不是 promise 的定语从句。",
         "paragraphStart": 0,
-        "paragraphEnd": 148,
+        "paragraphEnd": 149,
         "paraphrase": "The appealing promise is access to local knowledge without tourist traps.",
         "reuse": {
           "pattern": "On the surface, ___: ___.",
@@ -25502,14 +25502,14 @@
         "text": "You know only the spots that those truly in the know can find.",
         "paragraph": 3,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-09-aligned-v4/a09-p03-s02-v4.mp3?v=20260828-article09-full-align-v4",
-        "translation": "你会知道那些只有真正内行的人才能找到的地方。",
+        "translation": "你知道的尽是那些真正的内行人能找到的去处。",
         "classification": {
           "type": "complex",
           "badge": "complex",
           "label": "主从复合句",
           "priorityLabel": "重点讲解",
           "reason": "主句带有限定从句；按主干、从属关系和内部成分逐层拆解。",
-          "note": "that 在从句中对应 find 的宾语；those 指人，truly in the know 修饰 those。不要把 spots 当成 can find 的主语。"
+          "note": "only 紧接 know，限定宾语 the spots that …。that 是 find 的宾语，those truly in the know 是从句主语。作者在转述旅行宣传的承诺，原句没有说只有内行人才找得到。"
         },
         "clauses": [
           [
@@ -25547,9 +25547,9 @@
             "can find."
           ]
         ],
-        "note": "that 在从句中对应 find 的宾语；those 指人，truly in the know 修饰 those。不要把 spots 当成 can find 的主语。",
+        "note": "only 紧接 know，限定宾语 the spots that …。that 是 find 的宾语，those truly in the know 是从句主语。作者在转述旅行宣传的承诺，原句没有说只有内行人才找得到。",
         "paragraphStart": 150,
-        "paragraphEnd": 211,
+        "paragraphEnd": 212,
         "paraphrase": "You are promised access to places only knowledgeable insiders can discover.",
         "reuse": {
           "pattern": "You know the ___ that ___ can ___.",
@@ -25614,7 +25614,7 @@
         ],
         "note": "all 总括前面整套承诺，不能因此把 it 改成 they。complete 修饰 farce，强化作者否定口吻。",
         "paragraphStart": 213,
-        "paragraphEnd": 242,
+        "paragraphEnd": 243,
         "paraphrase": "The writer dismisses the whole promise as absurd.",
         "reuse": {
           "pattern": "It is all a complete ___.",
@@ -25699,7 +25699,7 @@
         ],
         "note": "引号内整个口号作单数主语。advice 为不可数，不能改成 a terrible advice。两种评价是作者的论证，不是两种旅行时间。",
         "paragraphStart": 244,
-        "paragraphEnd": 343,
+        "paragraphEnd": 344,
         "paraphrase": "The slogan is at best contradictory and at worst harmful advice for a holiday.",
         "reuse": {
           "pattern": "At best, ___; at worst, ___.",
@@ -25756,7 +25756,7 @@
         ],
         "note": "For one thing 用于提出一个理由。进行时描绘所谈日常状态，不是说当地人一生从不旅行。",
         "paragraphStart": 0,
-        "paragraphEnd": 38,
+        "paragraphEnd": 39,
         "paraphrase": "Residents are occupied with daily life rather than being on a trip.",
         "reuse": {
           "pattern": "For one thing, ___ aren't ___.",
@@ -25809,7 +25809,7 @@
         ],
         "note": "They 指 locals；后句用 Or 开头接着列举他们可能正在做的事。",
         "paragraphStart": 40,
-        "paragraphEnd": 56,
+        "paragraphEnd": 57,
         "paraphrase": "They are busy doing their jobs.",
         "reuse": {
           "pattern": "They are ___.",
@@ -25842,7 +25842,7 @@
           "label": "片段／省略表达",
           "priorityLabel": "重点讲解",
           "reason": "独立呈现的短语或省略片段，需要前后文补足。",
-          "note": "这是承接上一句的片段含从句，仍需重点拆解。仅补 They are 不足以解释最后的名词 chores，还要理解 doing。eight zillion 是夸张，并无固定数值。"
+          "note": "承接 They are working，folding / cleaning / packing 共享省略的 They are；最后的名词项 any of the… chores 还省略 doing。that 作定语从句主语，先行词为 chores；when… 是其中的时间状语从句。"
         },
         "clauses": [
           [
@@ -25900,9 +25900,9 @@
             "when you are NOT on vacation."
           ]
         ],
-        "note": "这是承接上一句的片段含从句，仍需重点拆解。仅补 They are 不足以解释最后的名词 chores，还要理解 doing。eight zillion 是夸张，并无固定数值。",
+        "note": "承接 They are working，folding / cleaning / packing 共享省略的 They are；最后的名词项 any of the… chores 还省略 doing。that 作定语从句主语，先行词为 chores；when… 是其中的时间状语从句。",
         "paragraphStart": 58,
-        "paragraphEnd": 251,
+        "paragraphEnd": 252,
         "paraphrase": "Their spare time is consumed by countless ordinary household tasks.",
         "reuse": {
           "pattern": "They are doing ___ that ___ when ___.",
@@ -26009,7 +26009,7 @@
         ],
         "note": "spend time doing；strolling 和 gawking 非谓语并列，gawking at 同时支配 buildings、waters。crank-your-neck-tall 为临时夸张构词，不作为现代固定表达背。",
         "paragraphStart": 253,
-        "paragraphEnd": 445,
+        "paragraphEnd": 446,
         "paraphrase": "Residents do not fill their days with relaxed walks and admiring the sights.",
         "reuse": {
           "pattern": "___ spend ___ doing ___ or doing ___.",
@@ -26102,7 +26102,7 @@
         ],
         "note": "making 与 scurrying 共用 are；trying 另作伴随目的性说明，不是第三个限定谓语。before 后的 falling 与 They 同主语。",
         "paragraphStart": 447,
-        "paragraphEnd": 648,
+        "paragraphEnd": 649,
         "paraphrase": "They plan and run errands while trying to finish the day's tasks.",
         "reuse": {
           "pattern": "They are ___ or ___, trying to ___.",
@@ -26169,7 +26169,7 @@
         ],
         "note": "不定式说明 point 的具体内容。the humdrum 在这里为名词，指单调的日常；get away from 是摆脱、暂时远离。",
         "paragraphStart": 650,
-        "paragraphEnd": 724,
+        "paragraphEnd": 725,
         "paraphrase": "Travel is meant to provide a break from ordinary routine.",
         "reuse": {
           "pattern": "The whole point of ___ is to ___.",
@@ -26236,7 +26236,7 @@
         ],
         "note": "It 回指上句的旅行目的，不是形式主语。to 与 be 之间放 very much not 以强调否定；分裂不定式可以成立。",
         "paragraphStart": 726,
-        "paragraphEnd": 759,
+        "paragraphEnd": 760,
         "paraphrase": "Its purpose is precisely to avoid living like a resident.",
         "reuse": {
           "pattern": "It is to ___.",
@@ -26315,7 +26315,7 @@
         ],
         "note": "冒号前祈使句省略 you，后面另有完整主句。cannot 这里表示概念上做不到，不是“不获准旅行”。",
         "paragraphStart": 0,
-        "paragraphEnd": 54,
+        "paragraphEnd": 55,
         "paraphrase": "In the writer's view, travelling and being a local cannot mean the same thing.",
         "reuse": {
           "pattern": "Put it this way: ___.",
@@ -26372,7 +26372,7 @@
         ],
         "note": "in terms 在 contradiction in terms 这个表达中指用词或概念自相矛盾；不要拆成常见 in terms of（就……而言）。",
         "paragraphStart": 56,
-        "paragraphEnd": 86,
+        "paragraphEnd": 87,
         "paraphrase": "The expression combines ideas that conflict with each other.",
         "reuse": {
           "pattern": "___ is a contradiction in terms.",
@@ -26441,7 +26441,7 @@
         ],
         "note": "长 -ing 结构整体作单数主语，用 doesn't。make + 宾语 + 名词宾补；Chilango 指墨西哥城人，Roma 是这里的地名。",
         "paragraphStart": 88,
-        "paragraphEnd": 170,
+        "paragraphEnd": 171,
         "paraphrase": "A short stay in a residential district does not make someone a native of the city.",
         "reuse": {
           "pattern": "Doing ___ doesn't make you ___.",
@@ -26510,7 +26510,7 @@
         ],
         "note": "while 后省略的观看者是 Parisians；overlooking 不修饰 pastries。作者用概括对照日常和旅游体验，不主张没有巴黎人这么吃早餐。",
         "paragraphStart": 172,
-        "paragraphEnd": 266,
+        "paragraphEnd": 267,
         "paraphrase": "The imagined scenic Parisian breakfast is not every resident's daily routine.",
         "reuse": {
           "pattern": "___ don't ___ while doing ___.",
@@ -26587,7 +26587,7 @@
         ],
         "note": "rarely 前置触发部分倒装，do 后用 tuck 原形。three-hour 是复合定语，hour 不加 s；tasting menu 是多道少量的品鉴套餐。",
         "paragraphStart": 268,
-        "paragraphEnd": 348,
+        "paragraphEnd": 349,
         "paraphrase": "An elaborate multi-hour meal is not an ordinary Tuesday evening for New Yorkers.",
         "reuse": {
           "pattern": "Rarely do ___ ___.",
@@ -26660,7 +26660,7 @@
         ],
         "note": "破折号中是并列形容词修饰，并无额外限定从句。best 与 most expensive 不保证永远重合；at times 表有时。",
         "paragraphStart": 350,
-        "paragraphEnd": 469,
+        "paragraphEnd": 470,
         "paraphrase": "Residents do not spend the entire week dining at the city's finest restaurants.",
         "reuse": {
           "pattern": "___ don't ___ at some of the ___ in ___.",
@@ -26693,7 +26693,7 @@
           "label": "主从复合句",
           "priorityLabel": "重点讲解",
           "reason": "主句带有限定从句；按主干、从属关系和内部成分逐层拆解。",
-          "note": "do so 回指前文在好餐厅享受大餐，不是“攒钱”本身；when 限定实现这一活动的时间。括号不改变内部主从关系。"
+          "note": "when they go on their own non-local sojourn 是时间状语从句，说明何时去做 do so 所指的事，即去好餐厅用餐。句末的句号和右括号属于整句。"
         },
         "clauses": [
           [
@@ -26727,9 +26727,9 @@
             "when they go on their own non-local sojourn.)"
           ]
         ],
-        "note": "do so 回指前文在好餐厅享受大餐，不是“攒钱”本身；when 限定实现这一活动的时间。括号不改变内部主从关系。",
-        "paragraphStart": 472,
-        "paragraphEnd": 551,
+        "note": "when they go on their own non-local sojourn 是时间状语从句，说明何时去做 do so 所指的事，即去好餐厅用餐。句末的句号和右括号属于整句。",
+        "paragraphStart": 471,
+        "paragraphEnd": 553,
         "paraphrase": "They may be saving money for special meals during a trip of their own.",
         "reuse": {
           "pattern": "Perhaps ___ are saving up to ___ when ___.",
@@ -26806,7 +26806,7 @@
         ],
         "note": "一个主语配两个并列谓语，仍按简单句整理。pajamas 为复数形式；junky 是形容词，不是 junkie。",
         "paragraphStart": 0,
-        "paragraphEnd": 66,
+        "paragraphEnd": 67,
         "paraphrase": "An ordinary evening may simply involve takeaway food, casual clothes and television.",
         "reuse": {
           "pattern": "___ pick up ___ and watch ___.",
@@ -26891,7 +26891,7 @@
         ],
         "note": "此处 going to 后为名词短语，不是 be going to do 的将来结构。which 回指 regional textiles，作 miss 的宾语；drain 为消费夸张。",
         "paragraphStart": 68,
-        "paragraphEnd": 227,
+        "paragraphEnd": 228,
         "paraphrase": "The packed sightseeing and shopping programme is a tourist experience, not residents' routine.",
         "reuse": {
           "pattern": "There is ___ here that you should not miss if ___.",
@@ -26927,7 +26927,7 @@
         "text": "Neither do locals wander around a city with fresh eyes until their feet are sore.",
         "paragraph": 6,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-09-aligned-v4/a09-p06-s03-v4.mp3?v=20260828-article09-full-align-v4",
-        "translation": "当地人也不会带着初见的眼光在城里四处走，直到双脚酸痛。",
+        "translation": "当地人也不会像初来乍到的游客那样，用新奇的眼光在城里四处逛，一直走到双脚酸痛。",
         "classification": {
           "type": "complex",
           "badge": "complex",
@@ -26978,7 +26978,7 @@
         ],
         "note": "Neither 放句首承接前文否定，采用助动词 + 主语 + 动词原形。until 是时间界限；fresh eyes 比喻新鲜的眼光。",
         "paragraphStart": 229,
-        "paragraphEnd": 309,
+        "paragraphEnd": 310,
         "paraphrase": "Residents do not normally explore until their feet hurt as first-time visitors do.",
         "reuse": {
           "pattern": "Neither do ___ ___ until ___.",
@@ -27045,7 +27045,7 @@
         ],
         "note": "These 回指前文逛博物馆、赏景等经历；of 后 being 是 -ing 结构，不能用 to be 直接替换成 of to be。",
         "paragraphStart": 311,
-        "paragraphEnd": 360,
+        "paragraphEnd": 361,
         "paraphrase": "These enjoyable experiences belong specifically to being a visitor.",
         "reuse": {
           "pattern": "These are the unique pleasures of ___.",
@@ -27135,7 +27135,7 @@
         ],
         "note": "requires 与单数长主语一致。acknowledge 可接名词与内容从句；形式不完全同类，但这里是列举、再展开所承认的内容。don't 的否定不延伸到肯定的 need。",
         "paragraphStart": 0,
-        "paragraphEnd": 149,
+        "paragraphEnd": 150,
         "paraphrase": "A rewarding visit starts with accepting limited knowledge and the need for help.",
         "reuse": {
           "pattern": "Getting the most out of ___ requires acknowledging that ___.",
@@ -27204,7 +27204,7 @@
         ],
         "note": "冒号后解释前一评价；wrong 后置修饰 nothing。both … and … 连接两个表语，不是两个从句。",
         "paragraphStart": 151,
-        "paragraphEnd": 236,
+        "paragraphEnd": 237,
         "paraphrase": "Needing basic cultural guidance is nothing to be ashamed of.",
         "reuse": {
           "pattern": "There is nothing wrong with ___: ___.",
@@ -27285,7 +27285,7 @@
         ],
         "note": "长插语不要切断 cooking classes 与 market tours 的并列；in dorky aprons 修饰 tourists，非 classes。没有额外限定从句。",
         "paragraphStart": 238,
-        "paragraphEnd": 361,
+        "paragraphEnd": 362,
         "paraphrase": "The writer enjoys guided food activities even if participants look inexperienced or uncool.",
         "reuse": {
           "pattern": "I love taking ___, typically ___, and ___.",
@@ -27318,7 +27318,7 @@
           "label": "并列复合句",
           "priorityLabel": "重点讲解",
           "reason": "同时包含主句之间的并列以及内部或附加的限定从句。",
-          "note": "having … on my own 整段才是 makes 的主语，不能只圈 expert。can 后需还原 visit 原形，have 后用 visited；共享压缩不是 can visited 的规则。all the richer 是更加丰富。"
+          "note": "前半句 can 后省略 visit 原形，have visited 与 (have) enjoyed 并列；后半句的完整主语是 having an actual expert to explain ingredients and practices I couldn’t intuit on my own，谓语到 makes 才出现。省略关系词 (that / which) 的定语从句修饰 ingredients and practices。"
         },
         "clauses": [
           [
@@ -27396,9 +27396,9 @@
             "all the richer."
           ]
         ],
-        "note": "having … on my own 整段才是 makes 的主语，不能只圈 expert。can 后需还原 visit 原形，have 后用 visited；共享压缩不是 can visited 的规则。all the richer 是更加丰富。",
+        "note": "前半句 can 后省略 visit 原形，have visited 与 (have) enjoyed 并列；后半句的完整主语是 having an actual expert to explain ingredients and practices I couldn’t intuit on my own，谓语到 makes 才出现。省略关系词 (that / which) 的定语从句修饰 ingredients and practices。",
         "paragraphStart": 363,
-        "paragraphEnd": 559,
+        "paragraphEnd": 560,
         "paraphrase": "Expert explanations add depth beyond the writer's unaided market visits.",
         "reuse": {
           "pattern": "Having ___ to ___ makes ___ all the ___.",
@@ -27434,7 +27434,7 @@
         "text": "More than that, being that vulnerable, ignorant non-local sometimes gets you special treatment.",
         "paragraph": 8,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-09-aligned-v4/a09-p08-s01-v4.mp3?v=20260828-article09-user-confirmed-v4",
-        "translation": "不止如此，身为那个生疏、对当地不了解的外来者，有时反而能让你得到特别的照顾。",
+        "translation": "不止如此，作为一个对当地所知甚少、容易陷入困境的外来者，你有时反而会得到特别照顾。",
         "classification": {
           "type": "simple",
           "badge": "simple",
@@ -27485,7 +27485,7 @@
         ],
         "note": "being 短语作主语，谓语 gets 单数；you 是得到特别照顾的人，不是“变得特别”的宾补关系。",
         "paragraphStart": 0,
-        "paragraphEnd": 94,
+        "paragraphEnd": 95,
         "paraphrase": "Being open about not knowing the place can bring extra kindness.",
         "reuse": {
           "pattern": "Being ___ sometimes gets you ___.",
@@ -27511,7 +27511,7 @@
         "text": "Some of my best travel experiences arose from a very un-local ineptitude and the kindness and hospitality shown by actual locals.",
         "paragraph": 8,
         "audioSrc": "https://assets.negentropylearning.com.cn/media/audio/article-09-aligned-v4/a09-p08-s02-v4.mp3?v=20260828-article09-full-align-v4",
-        "translation": "我一些最美好的旅行经历，恰恰源于不像当地人那样熟练的笨拙，以及真正当地人展现出的善意和好客。",
+        "translation": "我旅行中一些最美好的经历，恰恰源于我这个外地人的笨拙和不熟门熟路，以及真正的当地人表现出的善意与好客。",
         "classification": {
           "type": "simple",
           "badge": "simple",
@@ -27558,7 +27558,7 @@
         ],
         "note": "arose 是 arise 的过去式；shown 是被动意义的后置分词，不是第二个限定谓语。un-local 为作者呼应口号的临时构词。",
         "paragraphStart": 96,
-        "paragraphEnd": 224,
+        "paragraphEnd": 225,
         "paraphrase": "Local people's generous response to the writer's uncertainty produced memorable experiences.",
         "reuse": {
           "pattern": "Some of my best ___ arose from ___.",
@@ -27647,7 +27647,7 @@
         ],
         "note": "not to 后省略关店动作，后一个 to drive 独立引出她关店的目的。despite 接名词短语，不能当作 because 类从句连接词；when 情景形成“只是问路却亲送”的反差。",
         "paragraphStart": 226,
-        "paragraphEnd": 426,
+        "paragraphEnd": 427,
         "paraphrase": "A Thai café owner went far beyond giving directions and personally drove the writer to the destination.",
         "reuse": {
           "pattern": "Despite my pleas not to, ___ ___ to ___.",
@@ -27760,7 +27760,7 @@
         ],
         "note": "主干跨过两层插入才到 I got。where they were 为间接问句，不倒装成 where were they。讲义中的补充有助定位，dumb 是作者自嘲。",
         "paragraphStart": 428,
-        "paragraphEnd": 672,
+        "paragraphEnd": 673,
         "paraphrase": "An uninformed question in Kyoto led to a personal invitation to learn a traditional craft.",
         "reuse": {
           "pattern": "When I asked ___ because ___, ___ gave me ___.",
@@ -27833,7 +27833,7 @@
         ],
         "note": "动作执行者是 friends。Cambridge 的 macaroon 既可指椰蓉或杏仁饼，也收录夹心 macaron 义；保留原文，不凭巴黎地点判拼写错误。",
         "paragraphStart": 674,
-        "paragraphEnd": 777,
+        "paragraphEnd": 778,
         "paraphrase": "Friends enthusiastically took the writer from one Parisian food shop to another.",
         "reuse": {
           "pattern": "I've been whisked from ___ to ___ by ___.",
@@ -27912,7 +27912,7 @@
         ],
         "note": "分号连接陈述和祈使两主句；it 指款待。not shame 是同一介词下的否定对照，非第三个主句。",
         "paragraphStart": 779,
-        "paragraphEnd": 850,
+        "paragraphEnd": 851,
         "paraphrase": "Welcome other people's hospitality with appreciation instead of embarrassment.",
         "reuse": {
           "pattern": "___ is a gift; embrace it with ___, not ___.",
@@ -28003,7 +28003,7 @@
         ],
         "note": "先找单数 bid 与 seems；all 总括整件事，不是复数主语。lest 表“以免”，不是讲义所标的原因从句。middle-schoolish 为带讽刺的临时比喻。",
         "paragraphStart": 0,
-        "paragraphEnd": 191,
+        "paragraphEnd": 192,
         "paraphrase": "Trying hard not to look foreign resembles adolescent anxiety about belonging.",
         "reuse": {
           "pattern": "Trying to ___ can be ___, especially when ___.",
@@ -28097,7 +28097,7 @@
         ],
         "note": "when 在 stage 后是关系副词。enough 放形容词后；worry about 后接 fitting。to not worry 为可行的分裂不定式，不应机械判错。",
         "paragraphStart": 193,
-        "paragraphEnd": 301,
+        "paragraphEnd": 302,
         "paraphrase": "An adult able to arrange overseas travel need not fear looking different.",
         "reuse": {
           "pattern": "At the stage when ___, you are ___ enough to ___.",
@@ -28172,8 +28172,8 @@
           ]
         ],
         "note": "distinct from 后用 respecting；This 指不必为游客身份羞耻。作者保留尊重当地习俗的要求，不能把这句省去后曲解为无须尊重当地文化。",
-        "paragraphStart": 304,
-        "paragraphEnd": 394,
+        "paragraphStart": 303,
+        "paragraphEnd": 396,
         "paraphrase": "Being comfortable as a tourist still leaves room for respecting local dress customs.",
         "reuse": {
           "pattern": "This is distinct from ___.",
@@ -28207,7 +28207,7 @@
           "label": "主从复合句",
           "priorityLabel": "重点讲解",
           "reason": "主句带有限定从句；按主干、从属关系和内部成分逐层拆解。",
-          "note": "One 决定 is，freedoms 不决定主谓一致。第二个表语内容进一步解释不被认识的自由；likelihood 后 that 说明内容，不作从句成分。covered 描写 you，非 ex-boyfriend。"
+          "note": "主句以 One 为主语，系动词为 is。that no one knows you 与 that there is … 并列作表语，第二个从句中还嵌有说明 likelihood 的内容从句 that your ex-boyfriend will happen upon …。covered in dust and sweat 描写 you。"
         },
         "clauses": [
           [
@@ -28281,9 +28281,9 @@
             "after a half day of hiking around temple ruins."
           ]
         ],
-        "note": "One 决定 is，freedoms 不决定主谓一致。第二个表语内容进一步解释不被认识的自由；likelihood 后 that 说明内容，不作从句成分。covered 描写 you，非 ex-boyfriend。",
+        "note": "主句以 One 为主语，系动词为 is。that no one knows you 与 that there is … 并列作表语，第二个从句中还嵌有说明 likelihood 的内容从句 that your ex-boyfriend will happen upon …。covered in dust and sweat 描写 you。",
         "paragraphStart": 397,
-        "paragraphEnd": 618,
+        "paragraphEnd": 619,
         "paraphrase": "Anonymity allows travellers to stop worrying about being seen by people they know.",
         "reuse": {
           "pattern": "One of the freedoms in ___ is that ___.",
@@ -28360,7 +28360,7 @@
         ],
         "note": "that 对应 muddying up 的对象 shoes，而不是 mind 的主语；mind + doing。fanny pack 为美式“腰包”，英式常用 bum bag。",
         "paragraphStart": 620,
-        "paragraphEnd": 686,
+        "paragraphEnd": 687,
         "paraphrase": "Travellers can choose practical clothes without worrying about looking stylish.",
         "reuse": {
           "pattern": "You can wear ___ that you don't mind ___.",
@@ -28421,7 +28421,7 @@
         ],
         "note": "ask someone for something；directions 在“路线指引”义通常复数，区别于 direction 的“方向”。",
         "paragraphStart": 688,
-        "paragraphEnd": 725,
+        "paragraphEnd": 726,
         "paraphrase": "There is no shame in asking someone you do not know to help you find the way.",
         "reuse": {
           "pattern": "You can ask ___ for ___.",
@@ -28454,7 +28454,7 @@
           "label": "主从复合句",
           "priorityLabel": "重点讲解",
           "reason": "主句带有限定从句；按主干、从属关系和内部成分逐层拆解。",
-          "note": "which 回指 acting … 整个想法。I admit 可按嵌入报告分析，也可加逗号作插入语；讲义补逗号是一种整理，不证明原文必错。Now that 此处带“现在想来”的话语功能。"
+          "note": "which 回指在家乡像游客一样行动这件事，在关系从句中作主语，is 是系动词。I admit 是插入评注，有自己的主语 I 和谓语 admit。去掉 yes 和 I admit 后，关系从句为 which is also a contradiction in terms。主句的系动词为 seems。 Now that I think about it 表示“现在仔细想想”，为下文重新审视日常生活引入思考背景。"
         },
         "clauses": [
           [
@@ -28520,9 +28520,9 @@
             "to approach your everyday life too."
           ]
         ],
-        "note": "which 回指 acting … 整个想法。I admit 可按嵌入报告分析，也可加逗号作插入语；讲义补逗号是一种整理，不证明原文必错。Now that 此处带“现在想来”的话语功能。",
+        "note": "which 回指在家乡像游客一样行动这件事，在关系从句中作主语，is 是系动词。I admit 是插入评注，有自己的主语 I 和谓语 admit。去掉 yes 和 I admit 后，关系从句为 which is also a contradiction in terms。主句的系动词为 seems。 Now that I think about it 表示“现在仔细想想”，为下文重新审视日常生活引入思考背景。",
         "paragraphStart": 0,
-        "paragraphEnd": 177,
+        "paragraphEnd": 178,
         "paraphrase": "The writer now sees value in bringing a tourist's curiosity to life at home.",
         "reuse": {
           "pattern": "Now that I think about it, doing ___ seems like ___.",
@@ -28597,7 +28597,7 @@
         ],
         "note": "长主语的中心是 Taking 这个活动；give you a perspective 也可展开 give a perspective to you，但前者更自然。",
         "paragraphStart": 179,
-        "paragraphEnd": 258,
+        "paragraphEnd": 259,
         "paraphrase": "A local sightseeing tour can reveal a new way of seeing a familiar town.",
         "reuse": {
           "pattern": "Doing ___ will give you ___.",
@@ -28674,7 +28674,7 @@
         ],
         "note": "meaning to 后省略参观动作；way 为口语程度副词，强化 more。cruising 的人是 sitting 的隐含主语，不修饰 couch；比较两种活动，不存在新的限定从句。",
         "paragraphStart": 260,
-        "paragraphEnd": 389,
+        "paragraphEnd": 390,
         "paraphrase": "Going somewhere in person is more satisfying than staying home and scrolling.",
         "reuse": {
           "pattern": "Actually doing ___, instead of meaning to, is more ___ than ___.",
@@ -28743,7 +28743,7 @@
         ],
         "note": "have been to 表去过某地；never 的否定覆盖两个并列目的地。作者报告自身经历，不能从地点列表推出两处景点相邻。",
         "paragraphStart": 391,
-        "paragraphEnd": 506,
+        "paragraphEnd": 507,
         "paraphrase": "The writer has not visited several famous places close to her own background.",
         "reuse": {
           "pattern": "I've never been to ___ or ___.",
@@ -28782,7 +28782,7 @@
           "label": "并列复合句",
           "priorityLabel": "重点讲解",
           "reason": "同时包含主句之间的并列以及内部或附加的限定从句。",
-          "note": "and 后省略 it's been。Cambridge 收录 It’s been years since I’ve …，无需一律改为过去完成时；主动写作也可用 since I last visited。15 minutes 未说明交通方式，译文不擅加“车程”。"
+          "note": "第一个主句是 It’s been years since…；and 后省略 it’s been，many months 为第二个主句的表语。两处 since… 分别归属各自的主句；where I grew up 嵌在第二个时间从句内，修饰 house。保留原文的现在完成时，不擅改时间表达或添加交通方式。"
         },
         "clauses": [
           [
@@ -28832,9 +28832,9 @@
             "where I grew up."
           ]
         ],
-        "note": "and 后省略 it's been。Cambridge 收录 It’s been years since I’ve …，无需一律改为过去完成时；主动写作也可用 since I last visited。15 minutes 未说明交通方式，译文不擅加“车程”。",
+        "note": "第一个主句是 It’s been years since…；and 后省略 it’s been，many months 为第二个主句的表语。两处 since… 分别归属各自的主句；where I grew up 嵌在第二个时间从句内，修饰 house。保留原文的现在完成时，不擅改时间表达或添加交通方式。",
         "paragraphStart": 508,
-        "paragraphEnd": 680,
+        "paragraphEnd": 681,
         "paraphrase": "Years or months have passed since the writer last visited familiar nearby attractions.",
         "reuse": {
           "pattern": "It's been ___ since I last ___, and ___ since I last ___.",
@@ -28925,7 +28925,7 @@
         ],
         "note": "superior 固定搭配 to，不用 than 或 more superior；far 可加强。knowing 后 that 可省略，something 是内层从句主语。",
         "paragraphStart": 682,
-        "paragraphEnd": 814,
+        "paragraphEnd": 815,
         "paraphrase": "Eager exploration is better than taking familiar opportunities for granted.",
         "reuse": {
           "pattern": "___ is far superior to ___.",
@@ -28998,7 +28998,7 @@
         ],
         "note": "形式主语 it 后置两个并列不定式；one 替代 tourist，too 呼应“不仅……也……”。两种活动并列，不是两个限定主句。",
         "paragraphStart": 816,
-        "paragraphEnd": 891,
+        "paragraphEnd": 892,
         "paraphrase": "The writer recommends carrying a tourist's curiosity into everyday life.",
         "reuse": {
           "pattern": "Maybe it's best not just to ___, but to ___ too.",

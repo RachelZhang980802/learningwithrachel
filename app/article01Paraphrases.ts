@@ -18,14 +18,91 @@ export const article01Paraphrases: Record<string, { segments: { text: string; ch
   "It has been done; not often, but the fact that a proportion, however small, of college students do get a start in interested, methodical study, proves my thesis, and the following personal experience I have to offer illustrates it and shows how to get around the faculty, the other students, and the whole college system of mind-fixing.": {
     "segments": [
       {
-        "text": "The following personal experience I will provide explains it and shows how the teachers, the other students, and the whole college system could avoid having a fixed mind.",
+        "text": "A "
+      },
+      {
+        "text": "university education ",
         "changed": true
       },
       {
-        "text": ""
+        "text": "of "
+      },
+      {
+        "text": "this kind is rare, ",
+        "changed": true
+      },
+      {
+        "text": "but it "
+      },
+      {
+        "text": "does happen. Even if only ",
+        "changed": true
+      },
+      {
+        "text": "a "
+      },
+      {
+        "text": "few ",
+        "changed": true
+      },
+      {
+        "text": "college students "
+      },
+      {
+        "text": "begin studying systematically ",
+        "changed": true
+      },
+      {
+        "text": "and "
+      },
+      {
+        "text": "with genuine interest, ",
+        "changed": true
+      },
+      {
+        "text": "that fact proves my "
+      },
+      {
+        "text": "point. ",
+        "changed": true
+      },
+      {
+        "text": "My "
+      },
+      {
+        "text": "own ",
+        "changed": true
+      },
+      {
+        "text": "experience illustrates it and shows how to "
+      },
+      {
+        "text": "work ",
+        "changed": true
+      },
+      {
+        "text": "around the faculty, "
+      },
+      {
+        "text": "fellow ",
+        "changed": true
+      },
+      {
+        "text": "students and the "
+      },
+      {
+        "text": "entire ",
+        "changed": true
+      },
+      {
+        "text": "college system that "
+      },
+      {
+        "text": "moulds people’s thinking.",
+        "changed": true
       }
     ],
-    "note": "教材标准改写：以个人经历为主语，重述其解释作用以及避免思想僵化的目标。"
+    "note": "先用 it does happen 回应上句的可能性，再还原少数学生的学习事实怎样证明论点。最后让 my own experience 引出例证。work around 的宾语是教师、同学和学校体系，设法绕开这些影响的是求学者。"
   },
   "My method might lose a boy his degree, but a degree is not worth so much as the capacity and the drive to learn.": {
     "segments": [
@@ -54,14 +131,14 @@ export const article01Paraphrases: Record<string, { segments: { text: string; ch
   "I specialized.": {
     "segments": [
       {
-        "text": "I chose to concentrate my studies",
-        "changed": true
+        "text": "I "
       },
       {
-        "text": "."
+        "text": "focused my studies on particular subjects.",
+        "changed": true
       }
     ],
-    "note": "短句本就简洁，改写只明确“集中学习”的意思，不额外添加学习成果或动机。"
+    "note": "把 specialized 展开为 focused my studies on，说明集中学习某些学科。具体选了哪些课由下文交代。"
   },
   "With several courses prescribed, I concentrated on the one or two that interested me most and worked intensively on my favorites.": {
     "segments": [
@@ -96,26 +173,105 @@ export const article01Paraphrases: Record<string, { segments: { text: string; ch
   "Now I liked history; I had neglected it partly because I rebelled at the way it was taught, as positive knowledge unrelated to politics, art, life, or anything else.": {
     "segments": [
       {
-        "text": "My neglect of history did not mean I disliked it",
+        "text": "I "
+      },
+      {
+        "text": "did like",
         "changed": true
       },
       {
-        "text": ". Part of the problem was how it was taught: as a collection of unquestionable facts with no connection to politics, art, everyday life, or anything else."
+        "text": " history"
+      },
+      {
+        "text": ".",
+        "changed": true
+      },
+      {
+        "text": " I had neglected it partly because I "
+      },
+      {
+        "text": "objected",
+        "changed": true
+      },
+      {
+        "text": " "
+      },
+      {
+        "text": "to",
+        "changed": true
+      },
+      {
+        "text": " the way it was taught"
+      },
+      {
+        "text": "—",
+        "changed": true
+      },
+      {
+        "text": "as "
+      },
+      {
+        "text": "a",
+        "changed": true
+      },
+      {
+        "text": " "
+      },
+      {
+        "text": "body",
+        "changed": true
+      },
+      {
+        "text": " "
+      },
+      {
+        "text": "of",
+        "changed": true
+      },
+      {
+        "text": " "
+      },
+      {
+        "text": "established facts disconnected from",
+        "changed": true
+      },
+      {
+        "text": " politics, art, life"
+      },
+      {
+        "text": " or anything else."
       }
     ],
-    "note": "先澄清“忽视不等于不喜欢”，再解释教学方式造成的抵触，保留 partly 的非唯一原因含义。"
+    "note": "用 did like 肯定喜爱之情，再用 objected to 点明抵触的是教法。partly 保留原因不止一个的余地。"
   },
   "The professors gave us chapters out of a few books to read and be quizzed on.": {
     "segments": [
       {
-        "text": "Our task was to read assigned passages from a handful of books and answer questions about them",
+        "text": "The professors "
+      },
+      {
+        "text": "assigned ",
         "changed": true
       },
       {
-        "text": "."
+        "text": "us chapters "
+      },
+      {
+        "text": "from ",
+        "changed": true
+      },
+      {
+        "text": "a few books to read and "
+      },
+      {
+        "text": "then answer questions ",
+        "changed": true
+      },
+      {
+        "text": "on."
       }
     ],
-    "note": "从教授布置任务转为学生承担的阅读与答题任务，保持教学过程的原意。"
+    "note": "把 gave us 换成 assigned us，保留教授布置章节的动作。把 be quizzed on 转成学生主动回答相关问题。"
   },
   "Blessed as I was with a \"bad memory,\" I could not commit to it anything that I did not understand and intellectually need.": {
     "segments": [
@@ -156,23 +312,109 @@ export const article01Paraphrases: Record<string, { segments: { text: string; ch
   "So I proposed in my junior and senior years to specialize in history, taking all the courses required and those also that I had failed.": {
     "segments": [
       {
-        "text": "I planned to focus on history in my third and fourth year in college. That means I would take all the required courses and some previously failed ones.",
+        "text": "So I "
+      },
+      {
+        "text": "planned ",
         "changed": true
+      },
+      {
+        "text": "to "
+      },
+      {
+        "text": "concentrate on ",
+        "changed": true
+      },
+      {
+        "text": "history "
+      },
+      {
+        "text": "during ",
+        "changed": true
+      },
+      {
+        "text": "my "
+      },
+      {
+        "text": "third ",
+        "changed": true
+      },
+      {
+        "text": "and "
+      },
+      {
+        "text": "fourth ",
+        "changed": true
+      },
+      {
+        "text": "years "
+      },
+      {
+        "text": "at college, ",
+        "changed": true
+      },
+      {
+        "text": "taking "
+      },
+      {
+        "text": "every ",
+        "changed": true
+      },
+      {
+        "text": "required "
+      },
+      {
+        "text": "course as well as ",
+        "changed": true
+      },
+      {
+        "text": "the "
+      },
+      {
+        "text": "ones ",
+        "changed": true
+      },
+      {
+        "text": "I had failed."
       }
     ],
-    "note": "教材标准改写：将专攻历史展开为学习计划及课程安排。"
+    "note": "把 junior and senior years 展开为大学第三、四年。用 as well as 连接全部必修课和此前未通过的课程，保留计划的时间视角。"
   },
   "With this in mind I listened attentively to the first introductory talk of Professor William Cary Jones on American constitutional history.": {
     "segments": [
       {
-        "text": "Remembering this, I listened carefully to Professor William Cary Jones’ first class on American constitutional history.",
+        "text": "With "
+      },
+      {
+        "text": "that plan ",
         "changed": true
       },
       {
-        "text": ""
+        "text": "in mind, I listened "
+      },
+      {
+        "text": "closely ",
+        "changed": true
+      },
+      {
+        "text": "to Professor William Cary "
+      },
+      {
+        "text": "Jones’s ",
+        "changed": true
+      },
+      {
+        "text": "first introductory "
+      },
+      {
+        "text": "lecture ",
+        "changed": true
+      },
+      {
+        "text": "on American constitutional history."
       }
     ],
-    "note": "教材标准改写：用 Remembering this 承接前文，并保留教授与课程信息。"
+    "note": "把 this 还原成上句的学习计划，用 listened closely 表达专心听讲，保留教授姓名、课程和首次导论课的背景。"
   },
   "He was a dull lecturer, but I noticed that, after telling us what pages of what books we must be prepared in, he listed off some other references \"for those that may care to dig deeper.\"": {
     "segments": [
@@ -204,14 +446,24 @@ export const article01Paraphrases: Record<string, { segments: { text: string; ch
   "He gave it to me.": {
     "segments": [
       {
-        "text": "He handed over the list",
+        "text": "He "
+      },
+      {
+        "text": "handed",
+        "changed": true
+      },
+      {
+        "text": " me"
+      },
+      {
+        "text": " the reading list",
         "changed": true
       },
       {
         "text": "."
       }
     ],
-    "note": "依照前文明确 it 指书目；短句不必为了改写而刻意拉长。"
+    "note": "用 handed 同时带出接收者 me 和交付物 the reading list。根据上文的 memorandum 把 it 具体化。"
   },
   "Up in the library I ran through the required chapters in the two different books, and they differed on several points.": {
     "segments": [
@@ -240,25 +492,103 @@ export const article01Paraphrases: Record<string, { segments: { text: string; ch
   "The librarian, appealed to, helped me search the bookshelves till the library closed, and then I called on Professor Jones for more references.": {
     "segments": [
       {
-        "text": "With the librarian's help, I kept searching the shelves until closing time",
+        "text": "When",
         "changed": true
       },
       {
-        "text": ". Then I went to see Professor Jones to ask what else I could consult."
+        "text": " "
+      },
+      {
+        "text": "I",
+        "changed": true
+      },
+      {
+        "text": " "
+      },
+      {
+        "text": "asked",
+        "changed": true
+      },
+      {
+        "text": " the "
+      },
+      {
+        "text": "librarian",
+        "changed": true
+      },
+      {
+        "text": " "
+      },
+      {
+        "text": "for help, we searched the shelves together until",
+        "changed": true
+      },
+      {
+        "text": " the library closed"
+      },
+      {
+        "text": ".",
+        "changed": true
+      },
+      {
+        "text": " "
+      },
+      {
+        "text": "Then",
+        "changed": true
+      },
+      {
+        "text": " I "
+      },
+      {
+        "text": "visited",
+        "changed": true
+      },
+      {
+        "text": " Professor Jones"
+      },
+      {
+        "text": " to ask",
+        "changed": true
+      },
+      {
+        "text": " for more references."
       }
     ],
-    "note": "先写借助管理员持续查找至闭馆，再写拜访教授求取资料，保留动作顺序。"
+    "note": "把 appealed to 展开成我主动向管理员求助，再按一起查找、闭馆、拜访教授的顺序写。until 标明查找到何时为止。"
   },
   "He was astonished, invited me in, and began to approve my industry, which astonished me.": {
     "segments": [
       {
-        "text": "He was astonished, invited me in, and began to recognize my hard work, which surprised me."
+        "text": "He was "
       },
       {
-        "text": ""
+        "text": "surprised, asked ",
+        "changed": true
+      },
+      {
+        "text": "me in and began to "
+      },
+      {
+        "text": "praise ",
+        "changed": true
+      },
+      {
+        "text": "my "
+      },
+      {
+        "text": "diligence. His approval took ",
+        "changed": true
+      },
+      {
+        "text": "me "
+      },
+      {
+        "text": "by surprise.",
+        "changed": true
       }
     ],
-    "note": "教材标准改写：recognize my hard work 对应 approve my industry，保留两次惊讶。"
+    "note": "分清两次惊讶的主体。第一次是教授惊讶，第二次是我意外地听到他称赞我勤奋。用 praise my diligence 表达对用功的赞许。"
   },
   "I was not trying to be a good boy; I was better than that: I was a curious boy.": {
     "segments": [
@@ -308,14 +638,42 @@ export const article01Paraphrases: Record<string, { segments: { text: string; ch
   "History was not a science, but a field for research, a field for me, for any young man, to explore, to make discoveries in and write a scientific report about.": {
     "segments": [
       {
-        "text": "History was not a definite and unchanging knowledge, but a field for continuous research. I was attracted by the course.",
+        "text": "History was not a science but "
+      },
+      {
+        "text": "an area of ",
         "changed": true
       },
       {
-        "text": ""
+        "text": "research. "
+      },
+      {
+        "text": "I, like ",
+        "changed": true
+      },
+      {
+        "text": "any young man, "
+      },
+      {
+        "text": "could ",
+        "changed": true
+      },
+      {
+        "text": "explore "
+      },
+      {
+        "text": "it, ",
+        "changed": true
+      },
+      {
+        "text": "make discoveries and write a scientific report "
+      },
+      {
+        "text": "on what I found.",
+        "changed": true
       }
     ],
-    "note": "教材标准改写：强调历史不是固定知识，而是持续研究的领域。"
+    "note": "保留作者对 science 与 field for research 的对照。用 could 带出探索、发现和撰写科学报告三步，把 for me, for any young man 的范围也写出来。"
   },
   "I was fascinated.": {
     "segments": [
@@ -368,26 +726,117 @@ export const article01Paraphrases: Record<string, { segments: { text: string; ch
   "I found other events, men, and eras waiting for students.": {
     "segments": [
       {
-        "text": "There was no shortage of other subjects awaiting investigation",
+        "text": "I found"
+      },
+      {
+        "text": " that",
         "changed": true
       },
       {
-        "text": ": events, individuals, and whole periods of history."
+        "text": " other events, "
+      },
+      {
+        "text": "people",
+        "changed": true
+      },
+      {
+        "text": " and "
+      },
+      {
+        "text": "periods of history were still",
+        "changed": true
+      },
+      {
+        "text": " waiting for students"
+      },
+      {
+        "text": " to study them",
+        "changed": true
+      },
+      {
+        "text": "."
       }
     ],
-    "note": "把等待研究的人物、事件和时代组织为仍有大量课题的发现，不把学生写成已完成研究的专家。"
+    "note": "把 found 后的内容展开成 that 从句。用 students to study them 点明谁来探索，保留 waiting 的拟人意味。"
   },
   "In all my other courses, in ancient, in European, and in modern history, the disagreeing authorities carried me back to the need of a fresh search for the original documents or other clinching evidence.": {
     "segments": [
       {
-        "text": "The same problem followed me through ancient, European, and modern history",
+        "text": "In all my other "
+      },
+      {
+        "text": "history ",
         "changed": true
       },
       {
-        "text": ". Whenever the authorities disagreed, I was driven back to the original documents or other evidence that might settle the matter."
+        "text": "courses"
+      },
+      {
+        "text": "—",
+        "changed": true
+      },
+      {
+        "text": "ancient, "
+      },
+      {
+        "text": "European"
+      },
+      {
+        "text": " and "
+      },
+      {
+        "text": "modern—disagreements",
+        "changed": true
+      },
+      {
+        "text": " "
+      },
+      {
+        "text": "among",
+        "changed": true
+      },
+      {
+        "text": " the "
+      },
+      {
+        "text": "authorities "
+      },
+      {
+        "text": "reminded",
+        "changed": true
+      },
+      {
+        "text": " me "
+      },
+      {
+        "text": "that I needed",
+        "changed": true
+      },
+      {
+        "text": " to "
+      },
+      {
+        "text": "search "
+      },
+      {
+        "text": "afresh ",
+        "changed": true
+      },
+      {
+        "text": "for"
+      },
+      {
+        "text": " original documents or other "
+      },
+      {
+        "text": "decisive",
+        "changed": true
+      },
+      {
+        "text": " evidence."
       }
     ],
-    "note": "先概括其他课程中的共同问题，再说明权威分歧如何把作者带回原始资料与确凿证据。"
+    "note": "让权威之间的分歧作主语。needed to search afresh 强调需要重新查找，decisive 说明证据应足以解决争议。"
   },
   "Of course I did well in my classes.": {
     "segments": [
@@ -435,7 +884,7 @@ export const article01Paraphrases: Record<string, { segments: { text: string; ch
         "text": "."
       }
     ],
-    "note": "简短承接被教授认可的好处，并为下一句“不受虚荣支配”的转折留出空间。"
+    "note": "把 Fine 展开成 That was all very well。That 回指上文提到的好处，all very well 表示先认可这一点，为下一句 But 引出的转折作铺垫。"
   },
   "But vanity wasn't my ruling passion then.": {
     "segments": [

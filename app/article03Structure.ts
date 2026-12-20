@@ -16,6 +16,7 @@ export const article03SyntaxKey: Record<string, { label: string; color: string }
  concessive: { label: "Concessive clause", color: syntaxColors.neutral },
  "reduced-concessive": { label: "Reduced concessive clause", color: syntaxColors.neutral },
  subject: { label: "Subject clause", color: syntaxColors.neutral },
+ infinitive: { label: "Interrogative infinitival clause", color: syntaxColors.neutral },
  comparative: { label: "Comparative clause", color: syntaxColors.predicative },
 };
 

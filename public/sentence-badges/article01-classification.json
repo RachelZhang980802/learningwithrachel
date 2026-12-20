@@ -2,8 +2,8 @@
   "article": "01",
   "title": "I Become a Student",
   "version": "2026-09-19-workbook-sync",
-  "convention": "句型分类按本课工作表统一为简单句、复杂句、并列句；第 37 句以星号标注其简短回应特性。非谓语与嵌套结构另行说明。",
-  "badgePolicy": "图一用于简单句，第 37 句的“简单句*”保留星号，提示它是没有完整主谓结构的简短回应。图二用于复杂句和并列句。两图是课堂分流标记，具体语法说明以文字批注为准。",
+  "convention": "按主句数量和从属关系区分简单句、并列句、主从复合句与并列复合句。第36句为直接引语，第37句为片段。",
+  "badgePolicy": "图标用于课堂分流，句型以具体标签为准。",
   "references": [
     {
       "title": "Cambridge Grammar · Clauses: finite and non-finite",
@@ -29,19 +29,19 @@
       "priority": "selective",
       "priorityLabel": "保留结构重点",
       "reason": "It is possible 是主句；to get… 是不定式结构。",
-      "note": "保留形式主语 it 与后置不定式的讲解。"
+      "note": "It 是形式主语；不定式 to get an education at a university 是后置的真正主语。传统教学语法称不定式短语，本页归入非限定结构，不与有时态的主语从句混为一类。get 的宾语是 an education；at a university 是地点状语。"
     },
     {
       "id": 2,
       "text": "It has been done; not often, but the fact that a proportion, however small, of college students do get a start in interested, methodical study, proves my thesis, and the following personal experience I have to offer illustrates it and shows how to get around the faculty, the other students, and the whole college system of mind-fixing.",
       "paragraph": 1,
-      "type": "complex",
-      "label": "复杂句",
+      "type": "compound-complex",
+      "label": "并列复合句",
       "badge": "complex",
       "priority": "focus",
       "priorityLabel": "重点讲解",
       "reason": "本句含 that 内容从句、省略关系词的 I have to offer 及 how to… 非谓语结构；主干由分号、but 和 and 展开。",
-      "note": "先分出主句，再处理插入语、名词后的从句及 how to… 非谓语结构。"
+      "note": "do get 中 do 是表示强调的限定助动词，承担现在时，get 用原形，意为“确实开始”。三个并列主句的主语依次为 It、the fact 和 the following personal experience。that 从句说明 fact 的内容，however small 可补为 however small that proportion may be。I have to offer 修饰 experience，意为“我能提供的”，不表示义务。how to get around … 补足 shows。原文 proves 前的逗号在现代仿写中通常省去。"
     },
     {
       "id": 3,
@@ -53,7 +53,7 @@
       "priority": "brief",
       "priorityLabel": "简要点拨",
       "reason": "but 连接 My method might lose… 与 a degree is not worth…。",
-      "note": "两个完整主句形成转折；to learn 为不定式，比较部分按短语处理。"
+      "note": "lose sb sth 是双宾语结构，表示使某人失去某物。第二主句比较学位与学习能力、动力的价值；not worth so much as 相当于 not worth as much as。to learn 与 capacity 和 drive 都有语义联系。不应按“甚至连……都不”的 not so much as + 动词解释。"
     },
     {
       "id": 4,
@@ -65,7 +65,7 @@
       "priority": "brief",
       "priorityLabel": "简要点拨",
       "reason": "单一主句 My method was hit on…；and 连接介词后的名词。",
-      "note": "was hit on 是短语动词的被动式。"
+      "note": "原句 was hit on 是被动式，on 属于 hit on，须保留；意思是这个方法被偶然想到。Oxford 对现代“想到主意”义标注为不用于被动，故此处按作者原文分析，现代仿写优先用主动式。by accident and some instinct 交代偶然性与直觉的作用，不是人物施事者，也不是另一分句。"
     },
     {
       "id": 5,
@@ -77,7 +77,7 @@
       "priority": "skip",
       "priorityLabel": "句法可略读",
       "reason": "I + specialized，单一主句。",
-      "note": "可略过句法，保留词义。"
+      "note": "只有主语与一般过去时谓语；specialized 在这里独立使用。语义可由上下文理解为专门钻研，不能在句法卡片中补出原句不存在的宾语。"
     },
     {
       "id": 6,
@@ -89,7 +89,7 @@
       "priority": "focus",
       "priorityLabel": "重点讲解",
       "reason": "that interested me most 修饰 the one or two；I 的两个谓语共用主语。",
-      "note": "with + 名词 + 过去分词是非谓语附加结构。"
+      "note": "一个限定主句，concentrated 与 worked 共用 I。with 结构内部 courses 与 prescribed 是被动关系，没有限定动词。the one or two 省略 courses；that 在其定语从句中作主语，不可省略。with 本身不固定等于 although，语境可带必修课与个人兴趣的对照。 With several courses prescribed 为非谓语背景结构，prescribed 不染限定谓语色；that 从句只到 most，worked 回到主句层级。"
     },
     {
       "id": 7,
@@ -101,7 +101,7 @@
       "priority": "brief",
       "priorityLabel": "简要点拨",
       "reason": "I 共用谓语 worked 与 read；and 没有引出新的主句。",
-      "note": "区分并列谓语与并列句。"
+      "note": "worked 与 read 共用主语 I；English and political economy 是介词 at 的并列宾语。read 是过去式，读 /red/。时间短语和 for example 都不是从句。"
     },
     {
       "id": 8,
@@ -113,19 +113,19 @@
       "priority": "skip",
       "priorityLabel": "句法可略读",
       "reason": "I had several cinches…，句首是时间介词短语。",
-      "note": "句法可略读；cinches 在本文的含义另看词汇。"
+      "note": "主干是 I had several cinches；时间短语不是从句，in history 说明所属学科。这里的 cinches 是早期美国大学俚语，指容易通过、要求不高的课程或宽松教师，不是“学业警告”。本句说他在历史课上有几门容易的课；后文讨论他仍不喜欢被灌输式地教授的历史。"
     },
     {
       "id": 9,
       "text": "Now I liked history; I had neglected it partly because I rebelled at the way it was taught, as positive knowledge unrelated to politics, art, life, or anything else.",
       "paragraph": 2,
-      "type": "complex",
-      "label": "复杂句",
+      "type": "compound-complex",
+      "label": "并列复合句",
       "badge": "complex",
       "priority": "focus",
       "priorityLabel": "重点讲解",
       "reason": "because 引出原因，其中又含 it was taught；分号连接前置背景陈述。",
-      "note": "the way 后的从句修饰 way；as positive knowledge 为介词短语。"
+      "note": "分号分隔两个主句；because 从句说明第二主句的部分原因。the way 后是零标记定语从句，可用 that 或 in which 引入，不能写 the way how。as positive knowledge 说明历史被当作什么来教；unrelated 是形容词，不是另一限定从句。 because 原因从句内嵌修饰 the way 的零关系词定语从句；as positive knowledge… 是 taught 的补足，仍属该从句范围。"
     },
     {
       "id": 10,
@@ -137,7 +137,7 @@
       "priority": "selective",
       "priorityLabel": "保留结构重点",
       "reason": "The professors gave us chapters… 是唯一主句；to read and be quizzed on 是并列不定式。",
-      "note": "保留 chapters 与 read／be quizzed on 的关系；on 不可漏读。"
+      "note": "gave 带双宾语。to read 与 be quizzed on 并列、共用 to，逻辑主语为学生 us。chapters 对应 read 的宾语以及 on 的介词宾语；be quizzed 是被动，on 不能丢。"
     },
     {
       "id": 11,
@@ -149,7 +149,7 @@
       "priority": "focus",
       "priorityLabel": "重点讲解",
       "reason": "Blessed as I was… 是 as 从句；that I did not understand… 修饰 anything。",
-      "note": "先还原前置的 Blessed；understand 与 need 共用 I 和否定助动词。"
+      "note": "这是让步状语从句中的“前置表语＋as”结构：正常语序是 I was blessed with a bad memory；为让步、强调而把 blessed 前置成 Blessed as I was ...。它不是 I was 的主谓倒装。类似形式有 Tired as he was, he continued; Child as she is, she understands; Try as I might, I could not remember。to it 指 to memory，是 commit 的介词补语；较长的 anything + 定语从句后置。关系词 that 同时对应 understand 与 need 的宾语；intellectually 只修饰 need，did not 管辖后面的并列动词。 Blessed as… 使用 Concessive clause，Blessed 是前置表语，was 才是系动词；that 从句内 did not 的否定范围包括 understand 和 need。"
     },
     {
       "id": 12,
@@ -161,7 +161,7 @@
       "priority": "brief",
       "priorityLabel": "简要点拨",
       "reason": "The bare record… bored me；with… 插入补充说明。",
-      "note": "长主语不等于复合句；先找 record 与 bored。"
+      "note": "主语中心词是 record，of the story of man 和 with ... 都不能误当主语。with 后只是并列名词，没有“名词＋非谓语”的独立主谓关系，不与第 6 句 with 复合结构混同。irrelative 在这里是旧式的“互不相干的”。"
     },
     {
       "id": 13,
@@ -173,7 +173,7 @@
       "priority": "focus",
       "priorityLabel": "重点讲解",
       "reason": "that history had light… 是 discovered 后的内容从句。",
-      "note": "从句内的 to throw 是不定式；throw light upon 要连读理解。"
+      "note": "that 从句是 discovered 的内容宾语。to throw ... 修饰 light，light 对应 throw 的逻辑宾语，逻辑主语为 history；不是 have to do 的“必须”。整句相当于 history could throw light upon ...，unhistorical 指历史领域以外的。"
     },
     {
       "id": 14,
@@ -185,7 +185,7 @@
       "priority": "focus",
       "priorityLabel": "重点讲解",
       "reason": "that I had failed 修饰 those；主句是 I proposed…。",
-      "note": "taking… 是补充性的分词结构；required 为后置过去分词。"
+      "note": "proposed 表示打算，其补语是 to specialize；时间短语插在两者之间。taking 的逻辑主语是 I，补充学习计划的具体内容，不表示计划已经执行完毕。required 后置修饰 courses；those 代指课程，that 在定语从句中作 failed 的宾语。"
     },
     {
       "id": 15,
@@ -197,19 +197,19 @@
       "priority": "skip",
       "priorityLabel": "句法可略读",
       "reason": "I listened attentively… 是唯一主句；其余主要为介词短语。",
-      "note": "with this in mind 不含限定谓语。"
+      "note": "With this in mind 中 this 是逻辑主体，in mind 说明其状态，整组作背景状语。listen 后以 to 引出所听内容；on ... 说明 talk 的主题，不是修饰 Jones 的定语从句。"
     },
     {
       "id": 16,
       "text": "He was a dull lecturer, but I noticed that, after telling us what pages of what books we must be prepared in, he listed off some other references \"for those that may care to dig deeper.\"",
       "paragraph": 2,
-      "type": "complex",
-      "label": "复杂句",
+      "type": "compound-complex",
+      "label": "并列复合句",
       "badge": "complex",
       "priority": "focus",
       "priorityLabel": "重点讲解",
       "reason": "noticed 后有 that 内容从句，内含 what…we must… 与 that may care…；but 形成转折。",
-      "note": "区分主句转折、内容从句、嵌入的疑问内容和关系从句。"
+      "note": "after telling ... 没有限定动词，是非限定时间结构，其逻辑主语为 he。what pages of what books we must be prepared in 是 tell 的嵌入式 wh-疑问从句，意思是“我们必须准备哪些书中的哪些页”；内部用 we must ... 的陈述语序。what pages of what books 同时是介词 in 的前置补语。for those ... 表示参考资料供哪些人使用；that 修饰 those，作 may care 的主语。be prepared in 在本文指对指定内容做好准备，现代可直接说 prepare the assigned pages。 that 宾语从句包含 telling 后的嵌入疑问 Object clause 和修饰 those 的 Relative clause。after telling 为非谓语时间结构，不标出虚构限定谓语；must be prepared 采用系表状态分析。"
     },
     {
       "id": 17,
@@ -221,7 +221,7 @@
       "priority": "focus",
       "priorityLabel": "重点讲解",
       "reason": "When the rest… rushed out… 为时间从句；I went up… and asked… 为主句。",
-      "note": "went 与 asked 共用主语 I；to his surprise 为插入语。"
+      "note": "went up 与 asked 共用主语 I，是一个主句的并列谓语。to his surprise 是插入性评价，表示向教授索要书目这件事令他惊讶。the rest of the class 指其余同学，不是“课堂休息”。"
     },
     {
       "id": 18,
@@ -233,7 +233,7 @@
       "priority": "skip",
       "priorityLabel": "句法可略读",
       "reason": "He gave it to me，单一主句。",
-      "note": "可略过句法。"
+      "note": "give sth to sb 中 to me 是接受者介词补语；可改为 He gave me the list。这里不是 gave 后直接带两个宾语的表面结构；it 回指前句的书面参考资料。"
     },
     {
       "id": 19,
@@ -245,7 +245,7 @@
       "priority": "brief",
       "priorityLabel": "简要点拨",
       "reason": "and 连接 I ran through… 与 they differed…。",
-      "note": "required 是过去分词修饰语，不是第二个谓语。"
+      "note": "and 连接两个有各自主语的主句。ran through 指快速浏览；they 指所读的两本书／其中的记载，不指作者。on several points 说明分歧涉及的方面；required 在宾语内部作定语。"
     },
     {
       "id": 20,
@@ -257,19 +257,19 @@
       "priority": "focus",
       "priorityLabel": "重点讲解",
       "reason": "that they disagreed… 为 saw 后的内容从句。",
-      "note": "Turning… 的逻辑主语是 I。"
+      "note": "Turning 的逻辑主语是 I；作者转而查阅其他权威著作。they 指 authorities，即这些权威记载；others 代指 other facts。两个 on 短语并列，不是两个完整从句。"
     },
     {
       "id": 21,
       "text": "The librarian, appealed to, helped me search the bookshelves till the library closed, and then I called on Professor Jones for more references.",
       "paragraph": 3,
-      "type": "complex",
-      "label": "复杂句",
+      "type": "compound-complex",
+      "label": "并列复合句",
       "badge": "complex",
       "priority": "focus",
       "priorityLabel": "重点讲解",
       "reason": "till the library closed 为时间从句；and then 延续后续动作。",
-      "note": "appealed to 是被动分词补充语；helped me search 中 search 不带 to。"
+      "note": "appealed to 与 librarian 构成被动关系，是补充说明，可释为“在我向他求助后”；to 属于 appeal to，不可删。help sb (to) do 中 to 可省，search 的逻辑主语为 me。till ... 修饰查找过程。第二主句 called on 指拜访，for ... 表目的。 appealed to 是 librarian 的补充性分词，不是限定谓语；helped 是主句谓语，search 是省 to 不定式，till 后 closed 是时间从句谓语。"
     },
     {
       "id": 22,
@@ -281,7 +281,7 @@
       "priority": "focus",
       "priorityLabel": "重点讲解",
       "reason": "which astonished me 是非限制性关系从句；前面三个谓语共用 He。",
-      "note": "which 回指教授表示赞许这件事；不能把共用主语的谓语逐个算主句。"
+      "note": "He 支配 was、invited、began 三个并列谓语；不要把 invited me in 与 was 合并成被动。which 承接前面的事件，语境重点是教授赞许他的勤奋，which 作 astonished 的主语，me 是宾语。industry 为“勤奋”，不是“工业”。 was astonished 按状态性系表分析；末尾 which 指前文教授赞许我的用功这一情况，不把 industry 当作使我吃惊的单独先行词。"
     },
     {
       "id": 23,
@@ -293,7 +293,7 @@
       "priority": "brief",
       "priorityLabel": "简要点拨",
       "reason": "分号和冒号连接三个 I was… 主句。",
-      "note": "冒号后进一步解释 better than that；to be 是非谓语结构。"
+      "note": "分号、冒号分别组织三个独立主句；冒号后的内容解释 better than that 的具体含义。第一个 was 与 trying 构成进行时；后两个 was 是系动词。比较的是求知动机，不是学习成绩。"
     },
     {
       "id": 24,
@@ -305,7 +305,7 @@
       "priority": "brief",
       "priorityLabel": "简要点拨",
       "reason": "and 连接 He lent… 与 I went off…。",
-      "note": "to read them 表目的，逻辑主语为 I。"
+      "note": "lend sb sth 是双宾语结构。to my club 是介词短语，to read them 是目的不定式；后者说明离开的目的，原句没有用谓语直接断言“已经开始读”。them 回指借来的书。"
     },
     {
       "id": 25,
@@ -317,7 +317,7 @@
       "priority": "selective",
       "priorityLabel": "保留结构重点",
       "reason": "唯一主句是 They only deepened the mystery；clearing 与 leaving 均为分词。",
-      "note": "保留分词逻辑主语 They，以及 leave + 宾语 + 被动不定式的讲解。"
+      "note": "clearing 与 leaving 的逻辑主语都是 They（那些书），说明阅读后的结果。clear up 的对象是 question（问题是什么），未解决的是 answer，所以并不矛盾。to be dug for and written 为并列被动不定式，共用 to be；answer 对应 for 的宾语及 write 的宾语，for 不可省。 clearing up 与 leaving 都是非谓语补充；唯一限定谓语为 deepened，to be dug for and written 为被动不定式宾补。"
     },
     {
       "id": 26,
@@ -329,7 +329,7 @@
       "priority": "skip",
       "priorityLabel": "句法可略读",
       "reason": "The historians did not know，单一主句。",
-      "note": "感叹号不改变句子结构。"
+      "note": "这是完整主句；know 的具体内容由上下文补足，不能在原文词块里凭空添加宾语。感叹号强调作者发现权威也没有现成答案时的惊讶。"
     },
     {
       "id": 27,
@@ -341,7 +341,7 @@
       "priority": "selective",
       "priorityLabel": "保留结构重点",
       "reason": "History was… 是唯一主句；not… but… 连接两个表语名词短语。",
-      "note": "for me／for any young man 提示不定式的逻辑主语；in 与 about 对应 field。"
+      "note": "was 后的 not a science 和 but a field for research 构成对照，可按共享同一系动词的并列表语理解。为帮助阅读也可在第二项前补出 was。后一个 a field 是同位扩展。for 引出 me 和 any young man，field 分别对应 explore、in、about 的宾语。作者强调历史仍待探索。"
     },
     {
       "id": 28,
@@ -353,7 +353,7 @@
       "priority": "skip",
       "priorityLabel": "句法可略读",
       "reason": "I was fascinated，单一主句。",
-      "note": "被动／形容词性表语的分析不影响本次分组。"
+      "note": "本句描述作者的感受，可按系表结构理解。fascinated 是“着迷的”；fascinating 才是“令人着迷的”。语境中的吸引来源是开放的历史研究空间。"
     },
     {
       "id": 29,
@@ -365,19 +365,19 @@
       "priority": "focus",
       "priorityLabel": "重点讲解",
       "reason": "As I went on… 为时间从句；I saw… 为主句。",
-      "note": "finding… 为非谓语补充；as 在这里表示随着／当……时。"
+      "note": "As 表示“随着／在……过程中”；finding 的逻辑主语为 I，补充阅读中不断发现分歧的过程。of opinion 与 of fact 并列修饰 differences。to do 修饰 work，work 是 do 的逻辑宾语；主动不定式在此不表示工作自己做事。 finding… 是 As 时间从句内部的伴随分词结构，时间从句一直延伸到 fact 后的逗号，外层主句从 I saw 开始。"
     },
     {
       "id": 30,
       "text": "In this course, American constitutional history, I hunted far enough to suspect that the Fathers of the Republic who wrote our sacred Constitution of the United States not only did not, but did not want to, establish a democratic government, and I dreamed for a while—as I used as a child to play I was Napoleon or a trapper—I promised myself to write a true history of the making of the American Constitution.",
       "paragraph": 4,
-      "type": "complex",
-      "label": "复杂句",
+      "type": "compound-complex",
+      "label": "并列复合句",
       "badge": "complex",
       "priority": "focus",
       "priorityLabel": "重点讲解",
       "reason": "本句含 that 内容从句、who 关系从句、as 从句和 I was… 内容从句，叙述由多个动作展开。",
-      "note": "先理清 I hunted／I dreamed／I promised 的叙述线；not only did not… 不是主谓倒装。"
+      "note": "主干依次是 I hunted、I dreamed、I promised；最后一项以解释性重启的方式具体说明梦想，原文标点较松散，不宜整句照搬为现代模板。not only did not ... but did not want to ... 共用后面的 establish a democratic government，可展开为“没有建立，而且不想建立”；从句主语在谓语前，不是 not only 前置造成的主谓倒装。as I used ... 是插入比较从句；as a child 插在 used 与 to play 之间。play 后的 I was ... 是省略 that 的内容从句，意为幻想自己是……。suspect 保留推测语气；to write 的逻辑主语仍是 I。 三条主句保留原文的重启结构。that 内容从句内嵌 who 定语从句；establish 被 did not 与 did not want to 共同支配，只显示原文一次，按共享动词使用从句谓语色。as 比较从句内嵌 play 后的零 that 内容从句；补全只在省略提示出现。"
     },
     {
       "id": 31,
@@ -389,7 +389,7 @@
       "priority": "brief",
       "priorityLabel": "简要点拨",
       "reason": "分号连接 I did not do it 与 that chapter has been…；冒号后是两个人名。",
-      "note": "done 与 well begun 共用 has been，不能误算为两个完整主句。"
+      "note": "分号连接两个主句。done 与 begun 共用 has been；well 修饰 begun。since 在这里独立作副词，指自那以后，不是引导原因从句的连词。冒号后两个人名说明 two men。chapter 在语境中指那项研究／写史工作。 两个主句独立；has been done 与 begun 共享完成时被动助动链，or 与 well 分开，不将连接词和副词染成谓语。"
     },
     {
       "id": 32,
@@ -401,7 +401,7 @@
       "priority": "selective",
       "priorityLabel": "保留结构重点",
       "reason": "主句是 I found other events, men, and eras…；waiting 为非谓语结构。",
-      "note": "保留 find + 宾语 + doing 的分析；不把 waiting 当成过去时谓语。"
+      "note": "find + 宾语 + doing：waiting 的逻辑主语是前面的事件、人物和时代，并非 I。此处为拟人化表达，意为仍有许多研究对象等待人去探索；students 指认真求学、研究的人。"
     },
     {
       "id": 33,
@@ -413,7 +413,7 @@
       "priority": "brief",
       "priorityLabel": "简要点拨",
       "reason": "the disagreeing authorities carried me back… 是唯一主句。",
-      "note": "主要难点是介词短语层层修饰；disagreeing 与 clinching 为修饰语。"
+      "note": "disagreeing 前置修饰 authorities；这里以权威著作指其中相互矛盾的记载。in ancient 和 in European 都省略了 history。carry me back to ... 是比喻地把作者带回某种认识。need of 在这段旧式行文中表示对……的需要；现代仿写通常用 the need for。for ... 依附 search，不是另一个主句。"
     },
     {
       "id": 34,
@@ -425,7 +425,7 @@
       "priority": "skip",
       "priorityLabel": "句法可略读",
       "reason": "I did well in my classes，单一主句。",
-      "note": "可略过句法。"
+      "note": "do well 是“表现好”；这里 did 是实义动词，不是后接动词原形的助动词。Of course 对整句作评价；well 是副词，不能改成 I did good 来表达本句的标准书面含义。"
     },
     {
       "id": 35,
@@ -437,31 +437,31 @@
       "priority": "focus",
       "priorityLabel": "重点讲解",
       "reason": "except when the class didn’t know… 含时间从句；knew 与 put 共用主语。",
-      "note": "except 限定例外情形；不要把 and 两边误判成两个独立主句。"
+      "note": "knew 与 put 共用主语 professors；seldom 是修饰 put 的副词，不是谓语动词的一部分。except 后接 when 时间从句，限定“很少提问”的例外情形。class 指全班同学；a student 在本文含认真求学者之意。"
     },
     {
       "id": 36,
       "text": "Then Professor Jones would say, \"Well, Steffens, tell them about it.\"",
       "paragraph": 4,
-      "type": "simple",
-      "label": "简单句",
-      "badge": "simple",
-      "priority": "brief",
-      "priorityLabel": "简要点拨",
-      "reason": "主句为 Professor Jones would say；引号内是直接引语，其中 tell them… 是祈使表达。",
-      "note": "本课按主句归为简单句；Steffens 是称呼语，祈使句主语 you 通常不明说。"
+      "type": "speech",
+      "label": "报告句与直接引语",
+      "badge": "complex",
+      "priority": "focus",
+      "priorityLabel": "重点讲解",
+      "reason": "报告句和直接引语各有自己的谓语。",
+      "note": "报告句中 would say 表过去习惯。引语是祈使句，tell 是谓语，省略的主语为 you。Well 是话语标记，Steffens 是称呼语。them 指同学，it 指要解释的问题。"
     },
     {
       "id": 37,
       "text": "Fine.",
       "paragraph": 5,
-      "type": "simple",
-      "label": "简单句*",
+      "type": "fragment",
+      "label": "片段句",
       "badge": "simple",
       "priority": "skip",
       "priorityLabel": "句法可略读",
       "reason": "Fine. 是独立的简短回应，没有完整的主谓结构。",
-      "note": "星号提示它是小句／非完整句；不硬补出唯一的省略原句。"
+      "note": "Fine 是独立的评价性片段，没有显式主语和限定谓语；可理解为“这当然不错”。它承接受到教授认可的情形，并引出后面的转折，不是名词“罚款”。 Fine. 保留原文及原中文说明，使用中性 Sentence fragment；不补造主语、系动词或谓语色。"
     },
     {
       "id": 38,
@@ -473,7 +473,7 @@
       "priority": "skip",
       "priorityLabel": "句法可略读",
       "reason": "vanity wasn’t my ruling passion then，单一主句。",
-      "note": "句首 But 连接上下文，不会自动使本句成为并列句。"
+      "note": "ruling 是修饰 passion 的分词形容词，不与 was 构成进行时；中心表语为名词短语 my ruling passion。then 限定当时的动机，不要删去后推成作者一生没有虚荣。"
     },
     {
       "id": 39,
@@ -485,7 +485,7 @@
       "priority": "focus",
       "priorityLabel": "重点讲解",
       "reason": "What I had 为融合关系结构作主语；sense 后两个并列 that 从句说明内容。",
-      "note": "两个 that 从句并列于名词内部，不等于两个主句；注意原文时态由 was 到 is。"
+      "note": "What I had 整体作主语，what 同时代表“……的东西”并作 had 的宾语，可释为 the thing that I had；常称主语从句，现代语法也称融合关系结构。两个并列 that 从句都说明 sense 的内容，不是定语从句。studying history 是介词 of 的动名词补语。is 是原文主动转用现在时，强调作者认为当下仍存在的重写需求，不应擅自改成 was。to be rewritten 为被动不定式，逻辑主语是 every chapter。 What I had 为融合关系主语结构，使用 Subject clause；两个 that 内容从句并列解释 sense，使用 Appositive clause，不误标为定语从句。"
     },
     {
       "id": 40,
@@ -497,7 +497,7 @@
       "priority": "selective",
       "priorityLabel": "保留结构重点",
       "reason": "There was something… 为存在句；for Youth to do 是非谓语结构。",
-      "note": "保留 Youth 作为 do 的逻辑主语、something 作为 do 的逻辑宾语的说明。"
+      "note": "there 是存现结构的形式成分；something 是后置名词成分，传统教学常称真正主语。for Youth to do 整体后置修饰 something；for 是引导词，Youth 才是 do 的逻辑主语，something 对应 do 的逻辑宾语。Youth 大写突出年轻一代，不是人名，也不是一个独立的对象状语。 There 为存在标记，was 为主句系动词；for Youth to do 为 something 的不定式修饰，Youth 是不定式逻辑主语。"
     }
   ]
 }

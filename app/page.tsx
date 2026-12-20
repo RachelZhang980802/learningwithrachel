@@ -49,7 +49,7 @@ import { railroadWorkersArticle } from "./inquire-railroad-workers-article";
 import { chinaClimateLeaderArticle } from "./inquire-china-climate-article";
 import { ChinaClimateVocabularyArticleBody } from "./ChinaClimateVocabularyNotes";
 import { ArticleSyntaxReading, type ReadingArticleId } from "./ArticleSyntaxReading";
-import { AnalysisReadingWords, AnalysisTitleWords, readingWordHref } from "./ArticleReadingWords";
+import { AnalysisReadingWords, AnalysisTitleWords, readingWordHref, readingWordId } from "./ArticleReadingWords";
 import { H1BVisaArticleBody } from "./H1BVisaArticleBody";
 import { malaysiaHistoryTranscript, singaporeExpulsionTranscript, singaporeHistoryTranscript } from "./inquire-urban-history-transcripts";
 import { chinaTransitPolicyTranscript, shanghaiTransitVlogTranscript, threeCupChickenTranscript } from "./inquire-video-transcripts";
@@ -1753,7 +1753,7 @@ function ReadingPage({ article, index, showMuckRakeIntro, onOpenMuckRakeIntro, o
     return <AuthorProfilePage articleId={article.number} onBackToText={() => { setAuthorProfileOpen(false); window.requestAnimationFrame(() => window.scrollTo(0, 0)); }} />;
   }
 
-  const titleWord = markedSentences.size > 0 && article.number === "08"
+  const titleWord = article.number === "08"
     ? getLesson(article.number)?.vocabulary.find(word => word.titleOnly) : undefined;
   const titleIndex = titleWord ? article.title.toLowerCase().indexOf(titleWord.word.toLowerCase()) : -1;
   const sourceLink = (text: string) => <a href={articleSourceLinks[article.number]} target="_blank" rel="noopener noreferrer">{text}</a>;
@@ -1765,7 +1765,7 @@ function ReadingPage({ article, index, showMuckRakeIntro, onOpenMuckRakeIntro, o
       <article id="text" key={article.number}>
         <header><h1>{titleWord && titleIndex >= 0 ? <>
           {sourceLink(article.title.slice(0, titleIndex))}
-          <button type="button" className="petal-title-word" aria-label={`查看标题词 ${titleWord.word} 的词汇卡`}
+          <button type="button" id={readingWordId(article.number, 0, { ...titleWord, start: titleIndex, end: titleIndex + titleWord.word.length })} className="petal-title-word" aria-label={`查看标题词 ${titleWord.word} 的词汇卡`}
             onClick={() => {
               setVocabularyTarget({ sentence: titleWord.occurrences[0], sourceRow: titleWord.sourceRow });
               setAnalysisMode(true);

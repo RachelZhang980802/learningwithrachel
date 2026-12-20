@@ -2323,7 +2323,7 @@ export const article01StructureData = {
     },
     {
       "key": "It has been done; not often, but the fact that a proportion, however small, of college students do get a start in interested, methodical study, proves my thesis, and the following personal experience I have to offer illustrates it and shows how to get around the faculty, the other students, and the whole college system of mind-fixing.",
-      "note": "三个并列主句分别以 It、the fact、the following personal experience 为主语。that 从句说明 fact 的内容，不是定语从句；however small 可展开为 however small that proportion may be。do get 中的 do 不承载时态，放在实义动词 get 前作强调：这里强调“确实有一小部分学生开始了这种学习”。I have to offer 修饰 experience；省略的关系词 that 已在图中以括号补出，experience 对应 offer 的宾语。how to get around 是 shows 的疑问不定式补语。原文在长主语与 proves 之间有逗号，属于原文标点，现代仿写通常不加。"
+      "note": "do get 中 do 是表示强调的限定助动词，承担现在时，get 用原形，意为“确实开始”。三个并列主句的主语依次为 It、the fact 和 the following personal experience。that 从句说明 fact 的内容，however small 可补为 however small that proportion may be。I have to offer 修饰 experience，意为“我能提供的”，不表示义务。how to get around … 补足 shows。原文 proves 前的逗号在现代仿写中通常省去。"
     },
     {
       "key": "My method might lose a boy his degree, but a degree is not worth so much as the capacity and the drive to learn.",
@@ -2423,7 +2423,7 @@ export const article01StructureData = {
     },
     {
       "key": "History was not a science, but a field for research, a field for me, for any young man, to explore, to make discoveries in and write a scientific report about.",
-      "note": "一个系表主句，not ... but ... 对照两个表语。a field for research 是 but 后的第二个表语，系动词 was 在这里省略；它与前面的 a science 对应。其后的 a field for me ... 是对这个 field 的同位语式扩展，不是另起一个与前项不对应的表语。for 分别引出逻辑主语 me 和 any young man，二者不应与 for 合并成一个词块。field 分别对应 explore 的宾语、in 的宾语、about 的宾语，后两项的介词不能省。作者在语境中反对把历史当作定论全集，不宜把这句话教成学科分类的普遍断言。"
+      "note": "was 后的 not a science 和 but a field for research 构成对照，可按共享同一系动词的并列表语理解。为帮助阅读也可在第二项前补出 was。后一个 a field 是同位扩展。for 引出 me 和 any young man，field 分别对应 explore、in、about 的宾语。作者强调历史仍待探索。"
     },
     {
       "key": "I was fascinated.",
@@ -2459,7 +2459,7 @@ export const article01StructureData = {
     },
     {
       "key": "Then Professor Jones would say, \"Well, Steffens, tell them about it.\"",
-      "note": "would 表过去反复发生的习惯，不是此处的条件句虚拟语气。直接引语是祈使句，省略的主语为 you；Steffens 是称呼语，不是 tell 的主语。them 指同学，it 指待解释的问题。"
+      "note": "报告句中 would say 表过去习惯。引语是祈使句，tell 是谓语，省略的主语为 you。Well 是话语标记，Steffens 是称呼语。them 指同学，it 指要解释的问题。"
     },
     {
       "key": "Fine.",

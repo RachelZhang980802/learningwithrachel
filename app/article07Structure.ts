@@ -56,7 +56,11 @@ export function withArticle07Structure(sentence: LessonSentence): LessonSentence
     function append(from: number, to: number) {
       for (const unit of units) {
         const a = Math.max(from, unit.start), b = Math.min(to, unit.end);
-        if (a < b) result.push({ ...unit, id: `${unit.id}-${a}`, start: a, end: b, text: text.slice(a, b) });
+        if (a >= b) continue;
+        const part = text.slice(a, b);
+        const punctuation = /^[\s\p{P}]+$/u.test(part);
+        result.push({ ...unit, id: unit.id + "-" + a, start: a, end: b, text: part,
+          ...(punctuation ? { label: "标点", englishLabel: "Punctuation", predicateRole: undefined, functionClass: undefined, syntaxColor: "#746958" } : {}) });
       }
     }
     for (const child of children) {

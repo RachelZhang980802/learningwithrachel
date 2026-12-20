@@ -114,7 +114,7 @@ export function ArticleOneNotebook({ sentences, selected, paragraph, ranges, pan
             </div>
           </> : <>
             <header className="notebook-back-header"><button type="button" onClick={() => onPanel(null)}><Icon name="arrow-left"/>Back</button><span>{tabs.find(tab => tab.id === category(visiblePanel))?.label}</span></header>
-            {visiblePanel !== "words" && <div className="notebook-context">{showClassificationBadge && <SentenceBadge sentence={selected + 1} entry={sentenceClassification} compact hideClassificationLabel={suppressClassificationLabel}/>}<p lang="en">{original}</p>{titleVocabulary}</div>}
+            {visiblePanel === "words" ? titleVocabulary : <div className="notebook-context">{showClassificationBadge && <SentenceBadge sentence={selected + 1} entry={sentenceClassification} compact hideClassificationLabel={suppressClassificationLabel}/>}<p lang="en">{original}</p>{titleVocabulary}</div>}
             <div className="notebook-content">{children}</div>
           </>}
         </div>

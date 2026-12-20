@@ -149,8 +149,8 @@
       }
     ],
     "notes": [
-      "删除书名前重复的 the，并改写悬垂分词：Pleased with 的语义主体为 I。",
-      "正文与 Structure 均保留现有原句 Pleased with the The… my first collection was…；原解释中的删除重复 the、改写为 I began collecting 是现代修订建议，不替换原文。Pleased 的语义主体仍是作者，与表面主语 collection 不一致；这里只给原文有限定形式的 was 标谓语色。"
+      "原文保留 the The Pilgrim’s Progress 的两个冠词。Pleased with … 在意义上描述作者，主句主语却是 my first collection，形成悬垂修饰。was 是主句系动词。现代改写示例：Pleased with The Pilgrim’s Progress, I began collecting John Bunyan’s works in separate little volumes.",
+      "检验时可问“谁喜欢这本书？”如果保留句首 Pleased with …，逗号后直接写 I，就能让感受者和主句主语一致。"
     ],
     "predicates": [
       {
@@ -158,6 +158,14 @@
         "end": 64,
         "text": "was",
         "role": "main"
+      }
+    ],
+    "readingHints": [
+      {
+        "start": 0,
+        "end": 39,
+        "kind": "phrase",
+        "label": "Dangling modifier"
       }
     ]
   },
@@ -703,8 +711,7 @@
       }
     ],
     "notes": [
-      "two called 短语只命名书，不是独立限定从句。which 按邻近关系与后文思想影响指向 Mather 的书，perhaps 保留推测；a book of Defoe's 是双重属格。",
-      "which 从句修饰 Mather 的书，其中 that 从句继续修饰 a turn of thinking；两个层级分别保留。"
+      "两处 called 分别引出书名。按就近理解，which 可以指马瑟的书，亦可理解为前述两本书共同带来的影响。译文采用前一种读法。perhaps 保留推测语气。内层 that 修饰 a turn of thinking，a book of Defoe’s 为双重属格。"
     ],
     "predicates": [
       {
@@ -1373,7 +1380,8 @@
         "end": 141,
         "anchorEnd": 101,
         "text": "which I was careful to return soon and clean.",
-        "antecedent": "a small one"
+        "antecedent": "a small one",
+        "explanation": "Which stands for the book and is the object of return. Soon tells us when it was returned. Clean describes the book on its return."
       }
     ],
     "notes": [
@@ -1927,7 +1935,7 @@
       }
     ],
     "notes": [
-      "one…the other 对应两首歌，分号连两个主句；with two daughters 不是增加一个并列主语。原文家属身份与历史资料有差别，详见 Context 的核对说明。"
+      "one…the other 对应两首歌，分号连两个主句；with two daughters 不是增加一个并列主语。原文家属身份与历史资料有差别，详见 Translation 下的讲义补充。"
     ],
     "predicates": [
       {

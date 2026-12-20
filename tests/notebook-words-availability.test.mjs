@@ -48,7 +48,7 @@ const { ArticleSyntaxReading } = load(path.join(root, 'app/ArticleSyntaxReading.
 const { AnalysisReadingWords, AnalysisTitleWords } = load(path.join(root, 'app/ArticleReadingWords.tsx'));
 const { fullArticleParagraphs } = load(path.join(root, 'app/suppliedArticles.ts'));
 
-const fullPanels = ['words', 'structure', 'translation', 'paraphrase'];
+const fullPanels = ['words', 'structure', 'translation', 'paraphrase', 'reuse'];
 const primaryTabs = html => {
   const nav = html.match(/<nav class="notebook-tabs"[^>]*>(.*?)<\/nav>/s)?.[1];
   assert.ok(nav, 'notebook tabs rendered');
@@ -73,6 +73,10 @@ test('all ten articles show Words when the sentence has a clickable word or an a
       assert.equal(available.includes('words'), hasWordCard, label + ': Words must reflect a reachable word card');
       assert.ok(available.includes('structure'), label + ': Structure remains');
       assert.ok(available.includes('translation'), label + ': Translation remains');
+      assert.ok(available.includes('paraphrase') && available.includes('reuse'), label + ': both Practice tabs');
+      if (articleId !== '01') {
+        assert.ok(sentence.paraphrase && sentence.reuse.en && sentence.reuse.zh);
+      }
       if (!hasWordCard) {
         emptySentences++;
         assert.ok(available.includes('paraphrase'), label + ': Practice remains');
@@ -179,7 +183,7 @@ test('every highlighted vocabulary occurrence in all ten Analysis notebooks has 
   for (const [articleId, lesson] of Object.entries(lessons)) {
     const index = Number(articleId) - 1;
     const paragraphs = [earlyText.get('steffensParagraphs'), earlyText.get('robotsParagraphs')][index] ?? fullArticleParagraphs[index];
-    const text = renderToStaticMarkup(React.createElement(ArticleSyntaxReading, { articleId, paragraphs, onSelect: noOp }));
+    const text = renderToStaticMarkup(React.createElement(ArticleSyntaxReading, { articleId, paragraphs, onSelect: noOp, markedSentences: new Set(lesson.sentences.map(s => s.id)), onToggleSentence: noOp }));
     const title = index >= 5 ? renderToStaticMarkup(React.createElement(LessonVocabularyTitle, {
       articleId, text: lesson.title, onSelect: noOp,
     })) : '';
@@ -197,8 +201,9 @@ test('every highlighted vocabulary occurrence in all ten Analysis notebooks has 
     assert.ok(links.length > 0, articleId);
     assert.equal(destinations.size, ids.length, `No duplicate Text anchors in article ${articleId}`);
     assert.ok(links.every(id => destinations.has(id)), `All links reach their exact word in article ${articleId}`);
+    // The standalone lose touch with dialog has no corresponding notebook link.
     assert.equal(new Set(links.filter(id => !id.startsWith(`text-word-${articleId}-0-`))).size,
-      ids.filter(id => !id.startsWith(`text-word-${articleId}-0-`)).length, `No body highlights missed in article ${articleId}`);
+      ids.filter(id => id !== 'text-word-03-52--1-2' && !id.startsWith(`text-word-${articleId}-0-`)).length, `No body highlights missed in article ${articleId}`);
     if (articleId === '08') assert.ok(links.includes(ids.find(id => id.startsWith('text-word-08-0-1-'))), 'foodie links to the title');
   }
 });
@@ -212,4 +217,54 @@ test('Courage keeps the yoshi word card without an empty In the press button', (
   assert.match(yoshi, /word-file-tab word-file-meaning/);
   assert.doesNotMatch(yoshi, /word-file-tab word-file-press/);
   assert.match(render(57), /word-file-tab word-file-press/);
+});
+
+test('reviewed additions appear once with their PDF links in Translation', () => {
+  const { LessonActivities } = load(path.join(root, 'app/ArticleLessonContent.tsx'));
+  const additions = JSON.parse(fs.readFileSync(path.join(root, 'app/readingSupplements.json'), 'utf8'));
+  const hits = [];
+  for (const lesson of Object.values(articleLessons)) for (const sentence of lesson.sentences) {
+    const html = renderToStaticMarkup(React.createElement(LessonActivities, { lesson, sentence, panel:'translation', onPanel(){} }));
+    for (const [title, item] of Object.entries(additions)) {
+      if (!html.includes(item.title + '<') && !html.includes(item.title + '&')) continue;
+      assert.equal(item.article, lesson.articleId);
+      assert.equal(item.sentence, sentence.id);
+      const source = sentence.pdfNotes.find(n => n.title === title);
+      assert.ok(source && source.pages.length);
+      for (const page of source.pages) assert.ok(html.includes('article'+item.article+'.pdf#page='+page));
+      hits.push(title);
+    }
+  }
+  assert.equal(hits.length, 42);
+  assert.deepEqual(hits.sort(), Object.keys(additions).sort());
+});
+
+test('all 547 Practice entries have independent notes and reusable models matching the visible slots', () => {
+  const { article01Paraphrases } = load(path.join(root, 'app/article01Paraphrases.ts'));
+  const { article01Reuse } = load(path.join(root, 'app/article01Reuse.ts'));
+  const { article01ReuseExamples } = load(path.join(root, 'app/article01ReuseExamples.ts'));
+  const notes = new Set();
+  let count = 0;
+  for (const [id, lesson] of Object.entries({ '01': article01ReadingLesson, ...articleLessons })) {
+    for (const sentence of lesson.sentences) {
+      const label = id + '/' + sentence.id;
+      const first = id === '01';
+      const entry = first ? article01Paraphrases[sentence.text] : null;
+      const rewrite = first ? entry.segments.map(s => s.text).join('') : sentence.paraphrase;
+      const note = first ? entry.note : sentence.paraphraseNote;
+      const pattern = first ? article01Reuse[sentence.text] : sentence.reuse.pattern;
+      const model = first ? article01ReuseExamples[sentence.text] : sentence.reuse;
+      assert.ok(rewrite.trim() && note.trim() && model.zh.trim() && model.en.trim(), label);
+      assert.notEqual(note, sentence.note, label);
+      assert.notEqual(model.en, sentence.text, label);
+      assert.ok(!notes.has(note), label);
+      notes.add(note);
+      const parts = pattern.split(/_{3,}|\[V(?:(?:-ing|-past|-ed)?…|-past)\]/u);
+      assert.ok(parts.length > 1, label);
+      const literal = parts.map(part => part.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+      assert.match(model.en, new RegExp('^' + literal.join('.+') + '$', 'i'), label);
+      count++;
+    }
+  }
+  assert.equal(count, 547);
 });

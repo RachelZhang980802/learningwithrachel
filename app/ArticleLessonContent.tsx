@@ -8,6 +8,7 @@ import type { VocabularyTarget } from "./ArticleVocabulary";
 import { getLesson, paragraphSegments, vocabularyMatches, type Lesson, type LessonSentence, type PdfNote } from "./articleLessons";
 import { readingWordId, titleWordMatches } from "./ArticleReadingWords";
 import "./article-lessons.css";
+import supplements from "./readingSupplements.json";
 import { grammarRole } from "./GrammarLegend";
 import { StructureDiagram } from "./ClauseMemo";
 import { ClauseEntry } from "./ClauseEntry";
@@ -108,8 +109,18 @@ function LessonParaphraseText({ original, paraphrase }: { original: string; para
   })}</>;
 }
 
-export function LessonPdfNotes({ sentence, entry }: { sentence: LessonSentence; entry: PdfNote["entry"] }) {
-  const notes = sentence.pdfNotes.filter(note => note.entry === entry);
+// The source notes may span several sentences. Show only the reviewed addition
+// at its teaching sentence, retaining the source pages and reference links.
+const additions: Record<string, { article: string; sentence: number; title: string; text: string; extraPages?: number[] }> = supplements;
+
+export function LessonPdfNotes({ sentence, entry }: { sentence: LessonSentence; entry: PdfNote["entry"] | "translation" }) {
+  const notes = entry === "translation" ? sentence.pdfNotes.flatMap(note => {
+    const item = additions[note.title];
+    if (!item || item.article !== note.articleId || item.sentence !== sentence.id) return [];
+    const pages = [...new Set([...note.pages, ...(item.extraPages ?? [])])].sort((a, b) => a - b);
+    return [{ ...note, pages, title: item.title, text: item.text }];
+  }) : sentence.pdfNotes.filter(note => note.entry === entry);
+
   if (!notes.length) return null;
   return <section className="lesson-pdf-notes" aria-label="讲义补充与核对">
     <h3>From your notes · 讲义补充</h3>
@@ -336,8 +347,9 @@ export function LessonActivities({ lesson, sentence, panel, onPanel }: { lesson:
       : panel === "meaning" ? <><p className="analysis-kicker">MEANING · 读懂本句</p><p className="student-sentence-translation" lang="zh-CN">{sentence.translation}</p><p className="notebook-analysis-note">{sentence.note}</p></>
       : panel === "voice" ? <><p className="analysis-kicker">VOICE &amp; EFFECT · 表达与语气</p><p>{articleVoices[lesson.articleId]}</p><div className="lesson-reading-cue"><span>{sentence.classification.label}</span><p>{sentence.note}</p></div></>
       : panel === "context" ? <><p className="analysis-kicker">CONTEXT · 放回原段</p><p>Para {String(sentence.paragraph).padStart(2, "0")} · 当前句加深显示</p><div className="lesson-context-paragraph">{lesson.sentences.filter(item => item.paragraph === sentence.paragraph).map(item => <p key={item.id} lang="en" aria-current={item.id === sentence.id ? "true" : undefined}><small>{String(item.id).padStart(2, "0")}</small>{item.text}</p>)}</div></>
-      : panel === "paraphrase" ? <div className="student-paraphrase"><p className="student-paraphrase-sentence" lang="en"><LessonParaphraseText original={sentence.text} paraphrase={sentence.paraphrase}/></p><section className="student-paraphrase-comparison"><h3>改写思路 · 高亮为重点重组的表达</h3><p className="student-paraphrase-note" lang="zh-CN">{sentence.note}</p></section></div>
+      : panel === "paraphrase" ? <div className="student-paraphrase"><p className="student-paraphrase-sentence" lang="en"><LessonParaphraseText original={sentence.text} paraphrase={sentence.paraphrase}/></p><section className="student-paraphrase-comparison"><h3>{sentence.paraphraseNote ? "改写思路" : "原句分析"} · 高亮为原句未出现的词形</h3><p className="student-paraphrase-note" lang="zh-CN">{sentence.paraphraseNote ?? sentence.note}</p></section></div>
       : <LessonReuse key={`${lesson.articleId}-${sentence.id}`} sentence={sentence}/>}
+    {panel === "translation" && <LessonPdfNotes sentence={sentence} entry="translation"/>}
     {(panel === "meaning" || panel === "voice" || panel === "context") && <LessonPdfNotes sentence={sentence} entry={panel}/>}
   </div>;
 }

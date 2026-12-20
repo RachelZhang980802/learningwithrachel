@@ -19,13 +19,14 @@ export const article01ReuseExamples: Record<string, { zh: string; en: string; no
     "note": "by chance 表起因／方式，不是人物施事者；对应原文 by accident。"
   },
   "I specialized.": {
-    "zh": "我开始自己带午饭了。",
-    "en": "I started bringing my own lunch."
+    "zh": "我犹豫了。",
+    "en": "I hesitated.",
+    "note": "在 I 后填一个能独立使用的过去式动词。hesitate 和 specialize 在这里都不需要宾语。"
   },
   "With several courses prescribed, I concentrated on the one or two that interested me most and worked intensively on my favorites.": {
     "zh": "碗洗好后，我集中精力写完报告，把洗衣服留到以后再做。",
     "en": "With the dishes washed, I concentrated on finishing my report and left the laundry for later.",
-    "note": "with + 名词 + 过去分词表示背景状态；名词与分词之间有被动关系。"
+    "note": "[V-ed…] 表示过去分词或过去分词短语。with 后写已经完成的准备工作，再写接下来的活动。"
   },
   "In my first two years, for example, I worked at English and political economy and read philosophy.": {
     "zh": "比如说，周末我会买菜，也会给家里打电话。",
@@ -42,7 +43,7 @@ export const article01ReuseExamples: Record<string, { zh: string; en: string; no
   "The professors gave us chapters out of a few books to read and be quizzed on.": {
     "zh": "老师给了我们一篇文章，让我们阅读并接受相关测验。",
     "en": "The teacher gave us a passage to read and be tested on.",
-    "note": "两个不定式共用 to；第一项主动，第二项被动，on 仍指向 passage。"
+    "note": "第一空填阅读材料，第二空用动词原形，be 后用过去分词。句末 on 的宾语指前面的阅读材料。"
   },
   "Blessed as I was with a \"bad memory,\" I could not commit to it anything that I did not understand and intellectually need.": {
     "zh": "因为找不到眼镜，我看不清任何用小号字体印出的内容。",
@@ -159,8 +160,9 @@ export const article01ReuseExamples: Record<string, { zh: string; en: string; no
     "en": "Then Dad would say, “Let's see what's in the fridge first.”"
   },
   "Fine.": {
-    "zh": "好呀。",
-    "en": "Sure."
+    "zh": "那固然不错，但我更想弄清真相。",
+    "en": "That was all very well, but I was more interested in getting to the truth.",
+    "note": "先用 That 回指对方提到的好处，再用 but 引出自己更在意的事。"
   },
   "But vanity wasn't my ruling passion then.": {
     "zh": "不过，那时候省钱并不是我最在意的事。",

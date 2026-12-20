@@ -2089,6 +2089,7 @@
     },
     "22": {
       "word": "ballad",
+      "wordFamilyDistinctions": [{"forms": ["ballad", "balladeer"], "distinction": "ballad 指叙事歌或叙事诗，如 a traditional ballad。balladeer 指演唱或创作这类歌曲的人，如 a folk balladeer。"}],
       "sourceRow": 22,
       "english": "a song or poem that tells a story",
       "chinese": "叙事诗；民谣",

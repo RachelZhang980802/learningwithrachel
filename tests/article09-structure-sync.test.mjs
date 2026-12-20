@@ -1,3 +1,4 @@
+import { expectedPractice } from './expected-practice.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -30,7 +31,8 @@ test('all 50 sentences retain source, paragraph, audio, translation and vocabula
   assert.deepEqual(lesson.vocabulary,raw['09'].vocabulary);
   for(const [i,sentence]of lesson.sentences.entries()){
     const before=raw['09'].sentences[i];
-    for(const key of ['id','text','paragraph','audioSrc','translation','paraphrase','reuse','pdfNotes'])assert.deepEqual(sentence[key],before[key],`${sentence.id}: ${key}`);
+    const expected=expectedPractice(lesson.articleId,before);
+    for(const key of ['id','text','paragraph','audioSrc','translation','paraphrase','reuse','pdfNotes'])assert.deepEqual(sentence[key],expected[key],`${sentence.id}: ${key}`);
     assert.deepEqual(vocabularyMatches(lesson,sentence.id,sentence.text),vocabularyMatches(raw['09'],before.id,before.text));
     assert.equal(inline[sentence.id].text,sentence.text);
   }
@@ -51,7 +53,7 @@ test('every Structure tree covers its source exactly once and has strictly neste
   }
 });
 
-test('all 27 inline subordinate labels have exactly one matching Structure frame',()=>{
+test('all 28 inline subordinate labels have exactly one matching Structure frame',()=>{
   let count=0;
   for(const s of lesson.sentences)for(const clause of inline[s.id].clauses){
     const matches=frames(s.id).filter(n=>n.start===clause.start&&n.end>=clause.end&&n.englishLabel===clauseLabels[clause.kind]);
@@ -59,7 +61,7 @@ test('all 27 inline subordinate labels have exactly one matching Structure frame
     assert.match(s.text.slice(clause.end,matches[0].end),/^[\s,;:.!?)]*$/);
     count++;
   }
-  assert.equal(count,27);
+  assert.equal(count,28);
 });
 
 test('predicate highlighting and Structure constituents agree in both directions',()=>{
@@ -90,7 +92,8 @@ test('audited difficult clauses retain their grammatical parent and interpretati
   const relative=frames(44).find(n=>n.englishLabel==='Relative clause');
   const comment=flatten(relative.children).find(n=>n.englishLabel==='Parenthetical comment');
   assert.equal(comment.text.trim(),'I admit');
-  assert.ok(frames(44).some(n=>n.englishLabel==='Reason clause'));
+  assert.ok(frames(44).some(n=>n.englishLabel==='Reflective comment' && n.text.startsWith('Now that I think about it')));
+  assert.match(inline[44].clauses[0].explanation, /change of perspective/);
   const roots48=lesson.sentences[47].structureNodes.filter(n=>n.kind==='clause');
   assert.equal(roots48.length,2);
   for(const main of roots48)assert.equal(flatten(main.children).filter(n=>n.englishLabel==='Time clause').length,1);

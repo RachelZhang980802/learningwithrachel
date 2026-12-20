@@ -17,6 +17,7 @@ const antecedents: Record<number, string> = {
 /** Use the local grammatical role, rather than the first keyword in a Chinese label. */
 function functionEnglish(label: string, text: string) {
   if (/^(and|but|or|yet|nor)[,;:]?$/i.test(text.trim())) return "Coordinating conjunction";
+  if (label === "否定副词") return "Negation";
   if (/连接|引导/.test(label)) return text.trim() === "that" ? "Complementizer" : /^(If|when|since|until|lest|because|Now that)$/i.test(text.trim()) ? "Subordinator" : "Connective";
   if (/关系副词/.test(label)) return "Relative adverb";
   if (/^介词$/.test(label)) return "Preposition";
@@ -73,7 +74,7 @@ export function withArticle09Structure(sentence: LessonSentence): LessonSentence
   const nodes: StructureNode[] = ranges.map((range, index): StructureNode => {
     let end = range.end;
     // Include adjacent punctuation without swallowing a following clause or dash.
-    while (end < text.length && /[\s,;:.!?)]/.test(text[end])) end++;
+    while (!(sentence.id === 23 && range.englishLabel === "Time clause") && end < text.length && /[\s,;:.!?)]/.test(text[end])) end++;
     return {
       id: `clause-a09-${sentence.id}-${index}`, kind: "clause", label: range.label,
       englishLabel: range.englishLabel, antecedent: range.antecedent, syntaxColor: range.syntaxColor,
@@ -99,7 +100,11 @@ export function withArticle09Structure(sentence: LessonSentence): LessonSentence
     function appendUnits(from: number, to: number) {
       for (const unit of units) {
         const a = Math.max(from, unit.start), b = Math.min(to, unit.end);
-        if (a < b) result.push({ ...unit, id: `${unit.id}-${a}`, start: a, end: b, text: text.slice(a, b) });
+        if (a >= b) continue;
+        const part = text.slice(a, b);
+        const punctuation = /^[\s\p{P}]+$/u.test(part);
+        result.push({ ...unit, id: unit.id + "-" + a, start: a, end: b, text: part,
+          ...(punctuation ? { label: "标点", englishLabel: "Punctuation", predicateRole: undefined, functionClass: undefined, syntaxColor: "#746958" } : {}) });
       }
     }
     for (const child of children) {

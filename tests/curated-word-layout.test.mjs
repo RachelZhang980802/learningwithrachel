@@ -143,7 +143,7 @@ test('02–10 curated cards omit editorial caveats and keep teachable content co
   assert.equal(checked, 758);
 });
 
-test('word families hide empty trees and reveal a same-part-of-speech distinction from a red flag', () => {
+test('word families explain empty trees and reveal a same-part-of-speech distinction from a red flag', () => {
   const { WordFamilyTreeGame } = load(path.join(root, 'app/WordFamilyTreeGame.tsx'));
   const props = {
     root: 'history',
@@ -152,7 +152,9 @@ test('word families hide empty trees and reveal a same-part-of-speech distinctio
   };
   states = [];
   cursor = 0;
-  assert.equal(WordFamilyTreeGame({ root: 'history', entries: [] }), null);
+  const empty = WordFamilyTreeGame({ root: 'history', entries: [] });
+  assert.equal(find(empty, node => node.props?.className === 'study-pending').props.children, '本卡暂未收录其他常用词族词形。');
+  assert.equal(find(empty, node => node.type === 'button'), undefined);
   states = [];
   cursor = 0;
   let tree = WordFamilyTreeGame(props);

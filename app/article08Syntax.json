@@ -803,7 +803,9 @@
         "start": 4,
         "end": 27,
         "anchorEnd": 8,
-        "text": "when it comes to food, "
+        "text": "when it comes to food, ",
+        "explanation": "“When it comes to food” means “as far as food is concerned.” It sets the topic of the discussion. The verb is comes.",
+        "label": "Topic-setting clause"
       },
       {
         "kind": "subject",
@@ -992,7 +994,7 @@
       }
     ],
     "notes": [
-      "love 共用 can；without 后的 having to do 表不必承担某种经历，having to 不是完成式 having done。dominant culture 以文化代指其中的人群。"
+      "can 同时支配 try 和 love。having to experience 表示必须经历，否定意义来自介词 without，ever 加强语气。having to 后接原形，区别于完成式 having done。"
     ],
     "predicates": [
       {
@@ -1624,7 +1626,9 @@
         "start": 65,
         "end": 87,
         "anchorEnd": 69,
-        "text": "when it comes to food."
+        "text": "when it comes to food.",
+        "explanation": "“When it comes to food” means “as far as food is concerned.” It sets the topic of the discussion. The verb is comes.",
+        "label": "Topic-setting clause"
       }
     ],
     "notes": [
@@ -2424,12 +2428,13 @@
         "start": 19,
         "end": 39,
         "anchorEnd": 23,
-        "text": "what is \"authentic\" "
+        "text": "what is \"authentic\" ",
+        "showNote": true,
+        "label": "Interrogative clause after “of”"
       }
     ],
     "notes": [
-      "主语中心是 perceptions，故用 stem，不受内层 what is 干扰。stem from 中主语是结果，from 后是来源；原文 culture and communities 指文化及其相关社群。",
-      "what is authentic 按嵌入疑问内容分析，整体作 of 的宾语；不是修饰 perceptions 的定语从句。"
+      "what is “authentic” 是嵌入式疑问从句，整体作介词 of 的补足语。what 作从句主语，is 是系动词。主句主语中心为复数 perceptions，谓语为 stem，from 引出来源。"
     ],
     "predicates": [
       {
@@ -2656,7 +2661,7 @@
         "the use "
       ],
       [
-        "Subject",
+        "Postmodifier of “use”",
         "of Spam in different parts of Asia and the Pacific Islands, "
       ],
       [
@@ -2682,8 +2687,8 @@
       }
     ],
     "notes": [
-      "主语中心 use 是单数，因此使用 is。",
-      "正文与 Structure 均保留原文 are；前述 is 是针对主语中心 use 的主谓一致修订建议，不作为原文替换。"
+      "原文使用 are。主语中心是单数 use，of Spam … 是主语内部的介词短语，like … 只补充举例。按标准主谓一致，应写为 the use of Spam … is a direct result of U.S. colonization。",
+      "判断谓语前先问“什么是直接结果？”答案是使用午餐肉这一现象。若把主语换成复数 These dishes，才相应写 These dishes are …。"
     ],
     "predicates": [
       {
@@ -2691,6 +2696,14 @@
         "end": 121,
         "text": "are",
         "role": "main"
+      }
+    ],
+    "readingHints": [
+      {
+        "start": 118,
+        "end": 137,
+        "kind": "phrase",
+        "label": "Subject–verb agreement"
       }
     ]
   },
@@ -3693,7 +3706,8 @@
         "end": 177,
         "anchorEnd": 57,
         "text": "that repurpose \"cheap\" eats from working class and poor communities that rely on affordable, local products and ingredients.",
-        "antecedent": "fancy restaurants"
+        "antecedent": "fancy restaurants",
+        "explanation": "The first “that” refers to restaurants and is the subject of repurpose."
       },
       {
         "kind": "relative",
@@ -3701,11 +3715,12 @@
         "end": 177,
         "anchorEnd": 125,
         "text": "that rely on affordable, local products and ingredients.",
-        "antecedent": "working class and poor communities"
+        "antecedent": "working class and poor communities",
+        "explanation": "The second “that” refers to communities and is the subject of rely."
       }
     ],
     "notes": [
-      "because of 后是 this 名词性代词，不是 because 引导的从句。第一个 that 的主语是餐厅，第二个是 communities；eats 在这里是口语名词食物，不是第三人称动词。"
+      "两处 that 都是关系代词，在各自从句中作主语，均不可直接省略。第一处的先行词是 restaurants，谓语是 repurpose。第二处的先行词是 communities，谓语是 rely。Because of this 是介词短语，eats 在这里是名词。"
     ],
     "predicates": [
       {
@@ -4366,7 +4381,8 @@
         "end": 146,
         "anchorEnd": 78,
         "text": "that make it no longer accessible to the local communities they're from.",
-        "antecedent": "ways"
+        "antecedent": "ways",
+        "showNote": true
       },
       {
         "kind": "relative",
@@ -4375,12 +4391,13 @@
         "anchorEnd": 137,
         "text": "they're from.",
         "antecedent": "the local communities",
-        "restoration": "that"
+        "restoration": "that",
+        "showNote": true
       }
     ],
     "notes": [
-      "make + it + accessible 是宾语补足结构，it 指 food。末尾改为 the communities the food comes from，明确来源指向。",
-      "正文与 Structure 均保留原文 they’re from；they 的指代存在含混。前述 the food comes from 作为澄清来源指向的改写示例保留，不作为原文替换。"
+      "that 引导的关系从句修饰 ways。make 的宾语 it 指 local food，no longer accessible … 作宾补。末尾 they’re from 是修饰 communities 的关系从句，from 后省去的宾语对应 communities。they 的指代不够明确。若指食物的来源，可改写为 the local communities the food comes from。",
+      "将末尾从句还原为 They are from those communities。they 是主语，those communities 对应 from 的宾语。即使补上关系代词 that，仍需从语境判断 they 指谁。"
     ],
     "predicates": [
       {
@@ -4466,12 +4483,14 @@
         "end": 48,
         "anchorEnd": 26,
         "text": "which is native to Bolivia ",
-        "antecedent": "quinoa"
+        "antecedent": "quinoa",
+        "showNote": true,
+        "label": "Non-defining relative clause"
       }
     ],
     "notes": [
-      "原文在 Bolivia 后缺少结束非限制性从句的逗号，应补作 quinoa, which … Bolivia, is …。两个 is 各属一层。now 指原文叙述时，不是当前价格证明；native to Bolivia 也不等于只原产这一国。",
-      "正文与 Structure 保留原文在 Bolivia 后缺少逗号的写法；该关系从句范围仍在 Bolivia 结束，补逗号只是修订建议。"
+      "which is native to Bolivia 是补充说明 quinoa 的非限制性关系从句，止于 Bolivia。第一个 is 属于从句，第二个 is 属于主句。原文缺少右侧逗号。规范写法为 quinoa, which is native to Bolivia, is now too expensive for communities there.",
+      "暂时拿掉补充说明，主干就是 Quinoa is now too expensive for communities there。把说明放回去时，左逗号放在 quinoa 后，右逗号放在 Bolivia 后。"
     ],
     "predicates": [
       {
@@ -5096,7 +5115,9 @@
         "start": 44,
         "end": 94,
         "anchorEnd": 47,
-        "text": "how we perceive the cultures that we're consuming "
+        "text": "how we perceive the cultures that we're consuming ",
+        "showNote": true,
+        "label": "Interrogative clause after “on”"
       },
       {
         "kind": "relative",
@@ -5108,8 +5129,7 @@
       }
     ],
     "notes": [
-      "本处采用 think 与 reflect 并列的解析：to reflect … and [to] think …。how 从句内为 perceive，cultures 后有 that 从句；这是一种清晰的教学切分，不排除语义上产生的另一种联想。",
-      "to reflect 和省略 to 的 think 并列，均为非谓语；how 从句的范围在 consuming 后结束。"
+      "how we perceive the cultures that we’re consuming 是嵌入式疑问从句，作介词 on 的补足语。perceive 是疑问从句的谓语，that we’re consuming 修饰 cultures。这里把 think 与 reflect 并列，共用 to。主句系动词为 ’s（is）。"
     ],
     "predicates": [
       {

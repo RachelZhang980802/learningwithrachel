@@ -1,3 +1,4 @@
+import { expectedPractice } from './expected-practice.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -25,7 +26,8 @@ test('all 66 sentence and dialogue units retain original content, Chinese explan
   assert.equal(lesson.sentences.length,66);assert.deepEqual(lesson.vocabulary,raw['03'].vocabulary);
   for(const [i,s]of lesson.sentences.entries()){
     const original=raw['03'].sentences[i];
-    for(const f of ['id','paragraph','audioSrc','translation','classification','paraphrase','reuse','pdfNotes'])assert.deepEqual(f==='classification'?Object.fromEntries(Object.entries(s[f]).filter(([key])=>key!=='studyLevel')):s[f],original[f],`${s.id}: ${f}`);
+    const expected=expectedPractice(lesson.articleId,original);
+    for(const f of ['id','paragraph','audioSrc','translation','classification','paraphrase','reuse','pdfNotes'])assert.deepEqual(f==='classification'?Object.fromEntries(Object.entries(s[f]).filter(([key])=>key!=='studyLevel')):s[f],expected[f],`${s.id}: ${f}`);
     assert.ok(s.note.includes(original.note));
     assert.ok(["simple","long"].includes(s.classification.studyLevel));
     const {fullArticleParagraphs}=load(path.join(root,'app/suppliedArticles.ts'));
@@ -41,7 +43,7 @@ test('exact ranges partition every sentence once with valid nested structures',(
     visit(s.structureNodes,0,s.text.length);
   }
 });
-test('all 114 frames share source ranges, English labels and palette with the reading annotations',()=>{
+test('all 115 frames share source ranges, English labels and palette with the reading annotations',()=>{
   let count=0;for(const s of lesson.sentences){
     assert.equal(s.structureEnglishOnly,true);assert.doesNotMatch(s.structureClassification.label+s.structureClassification.priorityLabel,/[\u3400-\u9fff]/);
     for(const n of flat(s.structureNodes))assert.doesNotMatch(n.englishLabel,/[\u3400-\u9fff]/);
@@ -49,7 +51,7 @@ test('all 114 frames share source ranges, English labels and palette with the re
       const found=frames(s.id).filter(n=>n.start===c.start&&n.end===c.end&&n.englishLabel===(c.label??key[c.kind].label));
       assert.equal(found.length,1);assert.equal(found[0].syntaxColor,c.color??key[c.kind].color);count++;
     }
-  }assert.equal(count,114);
+  }assert.equal(count,115);
 });
 test('all 129 predicate spans share main/subordinate roles and exact letter coverage',()=>{
   let count=0;for(const s of lesson.sentences){const units=flat(s.structureNodes).filter(n=>n.kind==='unit');
