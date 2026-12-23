@@ -48,6 +48,7 @@ await cp(publicRoot,resolve(bundle,'public'),{recursive:true,filter:async p=>{
   // The Narrative Writing bookshelf uses this texture across the entire page.
   if(rel==='quiz-paper-fiber.png')return true;
   if(rel.startsWith('narrative-writing/final-exam-'))return true;
+  if(rel==='narrative-writing/song-03-high-res.png')return true;
   // Keep assets already served by the active release. A legacy redirect must
   // not remove files that a previous incremental release restored locally.
   if(baseline?.files[`public/${rel}`])return true;
