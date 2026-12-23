@@ -15,7 +15,7 @@ previous=$(readlink -f "$current")
 release_dir="$base/releases/$(date -u +%Y%m%dT%H%M%SZ)"
 [[ ! -e "$release_dir" ]] || { echo "Release already exists: $release_dir" >&2; exit 1; }
 if [[ -f "$bundle_dir/incremental.json" ]]; then
-  node "$bundle_dir/incremental-release.mjs" "$bundle_dir" "$previous" "$release_dir"
+  node "$bundle_dir/force-incremental-release.mjs" "$bundle_dir" "$previous" "$release_dir"
 else
   [[ -d "$bundle_dir/server" && -d "$bundle_dir/public" ]] || {
     echo 'New release files are missing.' >&2; exit 1;

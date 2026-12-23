@@ -87,6 +87,7 @@ if (baseline) {
     }
     await cp(join(bundle, 'deployment.json'), join(delta, 'deployment.json'));
     await cp(join(bundle, 'update-release.sh'), join(delta, 'update-release.sh'));
+    await cp(resolve(root, 'deploy/aliyun/force-incremental-release.mjs'), join(delta, 'force-incremental-release.mjs'));
     await cp(resolve(root, 'deploy/aliyun/incremental-release.mjs'), join(delta, 'incremental-release.mjs'));
     await writeFile(join(delta, 'incremental.json'), JSON.stringify({
       format: 1, baseCommit: baseline.sourceCommit, baseFingerprint: manifestFingerprint(baseline), target,
