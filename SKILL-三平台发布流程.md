@@ -1,303 +1,319 @@
-# 三平台发布流程
+# 三平台发布 Skill
 
-## 适用范围
+## 目标
 
-适用于 NegentropyLearning 网站的同一版本发布到 GitHub、阿里云 ECS 和 Cloudflare 媒体存储。
+把同一份网站版本安全发布到三个位置。
 
-## 之前遇到的问题与规避方法
+- GitHub 保存源码、提交历史和发布基线
+- Cloudflare R2 保存媒体资源
+- 阿里云 ECS 运行网站服务和必须本地提供的静态文件
 
-### 把完整包当成增量包
+发布完成的判断标准是三个版本号一致，图片和页面都通过线上检查，旧版本仍可回滚。
 
-完整包包含整个网站的历史资源，通常超过 1 GB。增量包只包含基线之后变化的文件。
+## 资源归属规则
 
-规避方式是先读取线上版本：
+| 资源 | 唯一归属 | 阿里云包 | Cloudflare |
+|---|---|---:|---:|
+| 源码、组件、样式、脚本 | GitHub | 构建后需要的文件 | 不上传 |
+| 大型媒体、共享图片、音频、视频 | Cloudflare R2 | 不上传 | 上传一次 |
+| 必须由阿里云直接服务的页面图片 | 阿里云 | 上传 | 不重复上传 |
+| 构建缓存、旧压缩包、备份目录、日志 | 不发布 | 不上传 | 不上传 |
 
-```bash
-cat /opt/learningwithrachel/current/deployment.json
-```
+同一个文件只能选择一个媒体归属。代码中的 URL 必须和归属一致。不要让代码引用 Cloudflare URL，却只把文件放进阿里云，也不要让阿里云路由把本地文件重定向到不存在的 Cloudflare 对象。
 
-使用其中的 `sourceCommit` 对应的本地 manifest 生成增量包。不要用完整包的文件名去执行增量包命令。
+## 发布前的固定顺序
 
-### 增量包基线不匹配
+每次发布严格按照这个顺序执行。
 
-服务器的 `sourceCommit` 相同，也可能因为服务器文件被手动修改、旧发布包来自不同构建环境或本地 manifest 不完整而拒绝增量更新。
+1. 整理源码并提交 GitHub
+2. 建立媒体清单并同步 Cloudflare
+3. 读取阿里云当前版本
+4. 根据当前版本生成唯一增量包
+5. 上传包和校验文件到阿里云同一目录
+6. 校验、发布、检查图片和服务
+7. 清理重复文件和旧 release
+8. 记录三个平台的版本号
 
-出现下面的错误时停止重复执行：
+任何一步失败都停止后续发布。不要重复执行一个已经报错的旧包。
 
-```text
-The active release does not match the incremental base
-```
+## 1. GitHub
 
-先核对线上文件和 manifest。无法确认基线时，生成完整包，或者生成经过验证的强制增量包。强制增量包必须保留服务器现有文件，只覆盖明确列出的 payload 文件。
-
-### 校验文件不在 `/root`
-
-Workbench 上传完成只代表任务完成，文件可能被放到 `/` 或其他目录。执行发布前确认：
-
-```bash
-find / -maxdepth 3 -type f \( -name 'SHA256SUMS*' -o -name 'learningwithrachel-*.tar.gz' \) 2>/dev/null
-```
-
-将匹配的文件复制到同一个目录，再运行 `sha256sum -c`。校验清单中的文件名必须和压缩包文件名完全一致。
-
-### macOS 压缩包扩展属性警告
-
-下面的警告来自 macOS 压缩包扩展属性，不代表解压失败：
-
-```text
-Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
-```
-
-以校验结果、发布脚本最后的 `UPDATE_READY` 和服务健康检查为准。
-
-### 图片显示破损
-
-旧的 `/narrative-writing/*` 路由会把图片重定向到 Cloudflare。新增图片如果没有上传到 Cloudflare，就会出现 404。新增媒体必须选择一种方式：
-
-- 上传到 Cloudflare，并确认代码使用对应媒体 URL
-- 在阿里云打包规则中保留文件，并确认路由不会把它重定向出去
-
-每次发布前检查增量包是否真的包含图片：
-
-```bash
-tar -tzf dist/aliyun/learningwithrachel-incremental.tar.gz | grep 'final-exam'
-```
-
-### 只更新 GitHub 没有更新阿里云
-
-GitHub push 只更新代码仓库。阿里云仍然需要上传发布包并执行 `update-release.sh`。Cloudflare 对象也需要单独同步，除非资源由阿里云本地提供。
-
-## 优化后的发布顺序
-
-### 1. 固定发布版本
+进入唯一源码目录：
 
 ```bash
 cd "/Users/mac/Downloads/20261219/01-最新网站/github-latest"
 git status --short
-git rev-parse HEAD
+git diff --stat
 ```
 
-处理未提交改动，只保留本次确认过的文件。
-
-### 2. 构建和本地验证
-
-```bash
-NITRO_PRESET=node-server bash scripts/sites-env.sh -- node_modules/.bin/vinext build
-node scripts/verify-narrative-package.mjs
-```
-
-打开本地预览，检查文字、图片、媒体链接和移动端布局。
-
-### 3. 推送 GitHub
+只提交确认过的源码和必要静态资源。不要提交 `node_modules`、`.output`、缓存、密钥、旧压缩包和临时目录。
 
 ```bash
 git add <confirmed-files>
 git commit -m "Describe the release"
+git rev-parse HEAD
+```
+
+推送：
+
+```bash
 git push origin main
+```
+
+确认远程确实收到当前提交：
+
+```bash
 git rev-parse HEAD
 git ls-remote origin refs/heads/main
 ```
 
-本地 SHA 和远程 SHA 一致后再继续部署。
+两个 SHA 必须一致。GitHub Desktop 的登录状态不一定会被终端 Git 复用。终端出现 `could not read Username` 时，用 GitHub Desktop 的 **Push origin**，然后重新执行上面的 SHA 检查。
 
-### 4. 同步 Cloudflare 媒体
+## 2. Cloudflare R2 媒体
 
-只上传新增或变更的媒体文件。记录对象路径和公开 URL。检查每个 URL 的状态码和 MIME 类型。不要上传整个 `public` 目录。
+先列出本次新增或变更的媒体。只上传这些文件，不上传整个 `public` 目录。
 
-### 5. 读取阿里云线上基线
+每个媒体必须记录以下三项：
+
+```text
+本地路径
+R2 对象路径
+代码中使用的公开 URL
+```
+
+上传后逐个检查：
+
+```bash
+curl -I "https://assets.negentropylearning.com.cn/<object-path>"
+```
+
+需要看到正确的状态码和 MIME 类型，例如图片是 `Content-Type: image/png`。
+
+Cloudflare 侧常见错误：
+
+- 代码使用了 `/narrative-writing/...` 本地路径，但文件实际只在 R2
+- 代码使用了 `assets.negentropylearning.com.cn`，但对象没有上传
+- 对象路径改名，导致旧页面 404
+- 把整个网站或历史备份误上传到 R2
+
+解决方法是先决定资源归属，再统一代码 URL、Vercel 路由和阿里云打包规则。
+
+## 3. 构建和本地验证
+
+```bash
+cd "/Users/mac/Downloads/20261219/01-最新网站/github-latest"
+NITRO_PRESET=node-server bash scripts/sites-env.sh -- node_modules/.bin/vinext build
+node scripts/verify-narrative-package.mjs
+```
+
+对本次修改的页面逐一检查。图片入口必须实际点击测试，不只检查 HTML 是否存在。
+
+## 4. 读取阿里云线上基线
+
+登录 ECS 后执行：
 
 ```bash
 cat /opt/learningwithrachel/current/deployment.json
+readlink -f /opt/learningwithrachel/current
 ```
 
-找到 `sourceCommit` 后，在本地确认对应 manifest 存在：
+记录 `sourceCommit`。在本地确认对应 manifest 存在：
 
 ```bash
-test -f "dist/aliyun-manifests/<sourceCommit>.json"
+test -f "dist/aliyun-manifests/<sourceCommit>.json" \
+  && echo "BASELINE_EXISTS" \
+  || echo "BASELINE_MISSING"
 ```
 
-### 6. 生成并检查增量包
+必须使用当前 `sourceCommit` 生成增量包。不要使用上一次本地生成的包。
+
+## 5. 生成唯一增量包
 
 ```bash
 node scripts/package-aliyun.mjs \
   --base "dist/aliyun-manifests/<sourceCommit>.json"
-
-ls -lh dist/aliyun/learningwithrachel-incremental.tar.gz
-cat dist/aliyun/SHA256SUMS
-tar -tzf dist/aliyun/learningwithrachel-incremental.tar.gz | grep -E 'payload/(server|public)/' | head
 ```
 
-如果图片是本地托管，确认它们出现在 payload 中。
+检查包名、大小、校验值和内容：
 
-### 7. 上传到阿里云
+```bash
+ls -lh dist/aliyun/learningwithrachel-incremental.tar.gz
+grep -F "learningwithrachel-incremental.tar.gz" dist/aliyun/SHA256SUMS
+tar -tzf dist/aliyun/learningwithrachel-incremental.tar.gz | \
+  grep -E 'payload/public/.*(png|jpg|jpeg|webp|svg|mp3|mp4)$'
+```
 
-将压缩包和对应的 `SHA256SUMS` 上传到同一个服务器目录。上传完成后先执行 `find` 确认实际位置，再执行校验。
+发布包必须只包含当前差异和必要运行文件。完整包可能超过 1 GB，不能当作普通增量包上传。
 
-### 8. 执行发布和验证
+对页面必须本地提供的图片，发布前强制检查：
+
+```bash
+tar -tzf dist/aliyun/learningwithrachel-incremental.tar.gz | \
+  grep -E 'final-exam|song-03-high-res'
+```
+
+## 6. 上传到阿里云
+
+Workbench 上传任务完成不代表文件在 `/root`。上传后先定位：
+
+```bash
+find / /root -maxdepth 3 -type f \
+  \( -name 'SHA256SUMS' -o -name 'learningwithrachel-incremental.tar.gz' \) \
+  2>/dev/null
+```
+
+把两个文件放在同一个目录，并清除同名旧包后再运行。文件名必须完全一致，不能把 `SHA256SUMS-force` 和普通包混用。
 
 ```bash
 cd /root
 sha256sum -c SHA256SUMS
+```
+
+必须看到：
+
+```text
+learningwithrachel-incremental.tar.gz: OK
+```
+
+## 7. 发布阿里云
+
+```bash
+cd /root
 stage=$(mktemp -d /tmp/rachel-release.XXXXXX)
 tar -xzf learningwithrachel-incremental.tar.gz -C "$stage"
 bash "$stage/learningwithrachel/update-release.sh"
 ```
 
-只有看到下面两项才算完成：
+成功的唯一标志是同时出现：
 
 ```text
-UPDATE_READY: ...
-ROLLBACK_RELEASE: ...
+UPDATE_READY: /opt/learningwithrachel/releases/...
+ROLLBACK_RELEASE: /opt/learningwithrachel/releases/...
 ```
 
-### 9. 清理旧文件
+`nginx.conf syntax is ok` 只代表配置语法正确，不代表发布成功。
 
-先运行仓库中的清理脚本预览当前版本、回滚版本和待删除目录：
+`curl: (7) Failed to connect to 127.0.0.1 port 3000` 可能是服务重启中的瞬时探测失败。最终仍以 `UPDATE_READY` 和后续健康检查为准。
+
+## 8. 图片和权限验证
+
+先确认当前 release 的文件存在：
+
+```bash
+for f in \
+final-exam-01.png \
+final-exam-character.png \
+final-exam-setting.png \
+final-exam-point-of-view.png \
+final-exam-picture-sequence.png \
+song-03-high-res.png
+do
+  test -f "/opt/learningwithrachel/current/public/narrative-writing/$f" \
+    && echo "FOUND $f" \
+    || echo "MISSING $f"
+done
+```
+
+检查权限。Nginx 读取图片至少需要目录可进入、文件可读：
+
+```bash
+namei -l /opt/learningwithrachel/current/public/narrative-writing/final-exam-character.png
+ls -l /opt/learningwithrachel/current/public/narrative-writing/final-exam-character.png
+```
+
+macOS 压缩包可能带入 `501 staff` 和 `600` 权限。发布后统一规范化：
+
+```bash
+chown -R root:root /opt/learningwithrachel/current
+chmod -R u=rwX,go=rX /opt/learningwithrachel/current
+nginx -t
+systemctl reload nginx
+```
+
+检查本机静态服务：
+
+```bash
+curl -I http://127.0.0.1:8080/narrative-writing/final-exam-character.png
+curl -I http://127.0.0.1:8080/narrative-writing/song-03-high-res.png
+```
+
+图片必须返回 `200 OK` 和正确的 `Content-Type`。`403` 通常是权限问题，`404` 通常是包内容或路径问题，浏览器显示 alt 文字通常表示图片请求失败。
+
+## 9. 清理阿里云重复文件
+
+清理前保留两项：
+
+- `/opt/learningwithrachel/current` 指向的当前 release
+- `ROLLBACK_RELEASE` 指向的上一版本
+
+先预览，不要直接删除：
 
 ```bash
 bash /root/cleanup-old-releases.sh
 ```
 
-确认列表后输入 `CLEAN`。清理后再次检查：
+确认列表无误后才输入：
 
-```bash
-systemctl is-active learningwithrachel
-systemctl is-active nginx
-readlink -f /opt/learningwithrachel/current
+```text
+CLEAN
 ```
 
-### 10. 三平台最终核对
+清理范围只包括旧 release、临时解压目录和已完成上传的旧包。不要删除当前 release、回滚 release、运行日志、Nginx 配置和 Cloudflare 对象。
 
-记录 GitHub commit、阿里云 `deployment.json` 的 `sourceCommit`、Cloudflare 媒体 URL 以及线上页面检查结果。四项记录指向同一份发布版本后，发布流程结束。
+## 10. 三平台最终记录
 
-## 发布前检查
+发布结束必须保存以下记录：
 
-1. 只在 `01-最新网站/github-latest` 修改源码。
-2. 确认本地预览通过，并检查用户要求的页面入口。
-3. 运行构建和发布包校验。
-
-```bash
-cd "/Users/mac/Downloads/20261219/01-最新网站/github-latest"
-NITRO_PRESET=node-server bash scripts/sites-env.sh -- node_modules/.bin/vinext build
-node scripts/verify-narrative-package.mjs
+```text
+GitHub commit: <sha>
+Aliyun sourceCommit: <sha>
+Aliyun current release: <path>
+Cloudflare objects: <paths and URLs>
+Image checks: 200 OK
 ```
 
-4. 检查 Git 工作区，确认没有把缓存、密钥、备份目录或无关文件加入发布。
+GitHub SHA 和阿里云 `sourceCommit` 应该一致。Cloudflare URL 必须逐个可访问。页面和图片都通过检查后，才可以宣布发布完成。
 
-```bash
-git status --short
-git diff --stat
+## 之前踩过的坑
+
+### 增量基线不匹配
+
+错误：`The active release does not match the incremental base`。
+
+原因是包基于旧版本生成，或者线上文件被手动修改。这个错误是保护机制，重复运行同一个包没有意义。重新读取线上 `sourceCommit`，使用对应 manifest 生成新包。
+
+### 上传到了错误目录
+
+包曾经被传到 `/`，命令却在 `/root` 执行。始终用 `find` 定位并把两个文件放在同一目录。
+
+### 上传了旧包
+
+同名文件容易让 Workbench 保留旧内容。上传前删除旧包，上传后检查 SHA256，再执行发布。
+
+### 1.93 GB 完整包
+
+完整包包含历史资源和全部构建产物。正常改动应生成增量包。只有没有可靠基线时才使用完整包。
+
+### 图片被路由到 Cloudflare
+
+页面使用本地 URL，但旧重定向规则将其发送到 R2，或者 R2 没有对应对象。每张新增图片都要在包清单、路由和线上 URL 三处核对。
+
+### 图片文件存在但返回 403
+
+压缩包保留了 macOS 的 `0600` 权限。发布脚本必须在切换 release 前执行 `chown` 和 `chmod`。
+
+### 只看到 Nginx 成功
+
+`nginx -t` 只是配置检查。必须继续看到 `UPDATE_READY`，并完成图片 `200 OK` 检查。
+
+### GitHub Desktop 和终端登录不一致
+
+Desktop 已登录不代表终端 Git 有凭据。终端推送失败时用 Desktop 的 **Push origin**，然后用 `git ls-remote` 验证远程 SHA。
+
+### macOS tar 扩展属性警告
+
+```text
+Ignoring unknown extended header keyword LIBARCHIVE.xattr.com.apple.provenance
 ```
 
-## GitHub
-
-1. 提交本次确认过的源码和需要随网站发布的静态资源。
-2. 推送 `main`。
-3. 记录提交 SHA。
-4. 用远程分支确认 SHA 与本地一致。
-
-```bash
-git add <confirmed-files>
-git commit -m "Describe the release"
-git push origin main
-git rev-parse HEAD
-git ls-remote origin refs/heads/main
-```
-
-## Cloudflare 媒体资源
-
-1. 只上传代码中实际引用且尚未存在于媒体桶的文件。
-2. 保留原有对象路径，避免修改旧文章的媒体地址。
-3. 上传后用媒体域名检查 HTTP 状态和 MIME 类型。
-4. 不上传整个 `public` 目录，也不上传密钥、历史备份或构建缓存。
-5. 如果新资源随阿里云包本地提供，就不重复上传到 Cloudflare。只有代码改成 Cloudflare 媒体 URL 时才需要同步对象。
-
-## 阿里云 ECS
-
-### 生成完整包
-
-```bash
-node scripts/package-aliyun.mjs
-```
-
-### 生成增量包
-
-使用当前线上版本保存的 manifest。
-
-```bash
-node scripts/package-aliyun.mjs \
-  --base dist/aliyun-manifests/<active-source-commit>.json
-```
-
-上传增量包和对应的 `SHA256SUMS` 到 ECS。服务器端执行：
-
-```bash
-cd /root
-sha256sum -c SHA256SUMS
-stage=$(mktemp -d /tmp/rachel-release.XXXXXX)
-tar -xzf learningwithrachel-incremental.tar.gz -C "$stage"
-bash "$stage/learningwithrachel/update-release.sh"
-```
-
-如果出现 `active release does not match the incremental base`，停止继续重试。读取：
-
-```bash
-cat /opt/learningwithrachel/current/deployment.json
-```
-
-核对线上 `sourceCommit` 和本地 manifest。文件内容存在漂移时，重新生成基线或使用完整包。
-
-### 发布验证
-
-确认输出包含 `UPDATE_READY` 和 `ROLLBACK_RELEASE`，再检查：
-
-```bash
-systemctl is-active learningwithrachel
-systemctl is-active nginx
-curl --noproxy '*' -I http://127.0.0.1:8080/
-cat /opt/learningwithrachel/current/deployment.json
-```
-
-## 清理 ECS 旧文件
-
-先保留当前版本和一个可回滚版本。执行清理前确认 `current` 指向正确版本。
-
-```bash
-base=/opt/learningwithrachel
-current=$(readlink -f "$base/current")
-previous=$(readlink -f "$base/current.rollback" 2>/dev/null || true)
-printf 'current=%s\nprevious=%s\n' "$current" "$previous"
-find "$base/releases" -mindepth 1 -maxdepth 1 -type d -print | sort
-```
-
-确认列表后，再删除其余旧 release：
-
-```bash
-for release in "$base"/releases/*; do
-  [ -d "$release" ] || continue
-  [ "$release" = "$current" ] && continue
-  [ -n "$previous" ] && [ "$release" = "$previous" ] && continue
-  rm -rf -- "$release"
-done
-find /tmp -maxdepth 1 -type d -name 'rachel-release.*' -exec rm -rf -- {} +
-```
-
-删除上传到系统根目录的临时包前，确认网站已发布成功：
-
-```bash
-rm -f /learningwithrachel-incremental*.tar.gz /SHA256SUMS*
-rm -f /root/learningwithrachel-incremental*.tar.gz /root/SHA256SUMS*
-```
-
-不要删除 `$base/current`、当前 release、保留的回滚 release、Cloudflare 对象或 Nginx 配置。
-
-## 三个平台最终核对
-
-记录以下四项：
-
-- GitHub `main` 的 commit SHA
-- 阿里云 `deployment.json` 的 `sourceCommit`
-- Cloudflare 新增对象的 URL 和 HTTP 状态
-- 线上页面的版本检查结果
-
-三项平台发布必须指向同一份确认过的源码版本。发现版本不一致时先停止清理，再按回滚流程恢复。
+这是压缩包扩展属性提示。只要 SHA256 校验通过、发布脚本完成，就可以忽略。
