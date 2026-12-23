@@ -1085,7 +1085,7 @@
       "statusCode": 307
     },
     {
-      "source": "/narrative-writing/:path((?!.*\\.html$).+)",
+      "source": "/narrative-writing/:path((?!.*\\.html$)(?!final-exam(?:/|$)).+)",
       "destination": "https://assets.negentropylearning.com.cn/releases/2026-10-22/narrative-writing/:path",
       "statusCode": 307
     },
