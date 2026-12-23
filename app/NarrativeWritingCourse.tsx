@@ -34,6 +34,7 @@ type NarrativeView =
   | "unit-six"
   | "unit-six-knowledge"
   | "assessment"
+  | "final-examination"
   | "writing-storybook"
   | "reading"
   | "reading-necklace"
@@ -68,6 +69,7 @@ const viewHashes: Partial<Record<NarrativeView, string>> = {
   "unit-six": "#unit-six",
   "unit-six-knowledge": "#unit-six-knowledge",
   assessment: "#assessment",
+  "final-examination": "#final-examination",
   "writing-storybook": "#writing-storybook",
   reading: "#reading",
   "reading-necklace": "#reading-necklace",
@@ -112,6 +114,7 @@ function routeForHash(hash = ""): NarrativeView | null {
   if (value === "#unit-six") return "unit-six";
   if (value === "#unit-six-knowledge") return "unit-six-knowledge";
   if (value === "#assessment") return "assessment";
+  if (value === "#final-examination") return "final-examination";
   if (value === "#writing-storybook") return "writing-storybook";
   if (value === "#reading-necklace") return "reading-necklace";
   if (value === "#reading-fat") return "reading-fat";
@@ -133,7 +136,7 @@ function routeForHash(hash = ""): NarrativeView | null {
 }
 
 export function isNarrativeCourseHash(hash = "") {
-  return /^#(?:cover|intro|objectives|instructor|units|unit-(?:one|two|three|four|five|six)(?:-knowledge)?|assessment|writing-storybook|reading(?:-.+)?|other-information|practice|sample)$/i.test(hash);
+  return /^#(?:cover|intro|objectives|instructor|units|unit-(?:one|two|three|four|five|six)(?:-knowledge)?|assessment|final-examination|writing-storybook|reading(?:-.+)?|other-information|practice|sample)$/i.test(hash);
 }
 
 export function NarrativeWritingCourse({ onHome }: { onHome: () => void }) {
@@ -176,6 +179,7 @@ export function NarrativeWritingCourse({ onHome }: { onHome: () => void }) {
         "unit-five-knowledge": "#unit-five-knowledge",
         "unit-six": "#unit-six",
         "unit-six-knowledge": "#unit-six-knowledge",
+        "final-examination": "#final-examination",
         "writing-storybook": "#writing-storybook",
         reading: "#reading",
         "reading-necklace": "#reading-detail-necklace",
@@ -202,7 +206,7 @@ export function NarrativeWritingCourse({ onHome }: { onHome: () => void }) {
       slide.classList.toggle("view-hidden", !activeSlides.has(slide));
     });
     root.querySelectorAll<HTMLAnchorElement>("[data-nav-link]").forEach((link) => {
-      const active = link.dataset.navLink === route.view || (route.view.startsWith("unit-") && link.dataset.navLink === "units");
+      const active = link.dataset.navLink === route.view || (route.view === "final-examination" && link.dataset.navLink === "assessment") || (route.view.startsWith("unit-") && link.dataset.navLink === "units");
       link.classList.toggle("active", active);
       if (active) link.setAttribute("aria-current", "page");
       else link.removeAttribute("aria-current");
@@ -651,6 +655,117 @@ export function NarrativeWritingCourse({ onHome }: { onHome: () => void }) {
     };
     document.addEventListener("keydown", handleEscape);
     cleanup.push(() => document.removeEventListener("keydown", handleEscape));
+
+    const finalExamStage = root.querySelector<HTMLElement>("[data-final-exam-stage]");
+    if (finalExamStage) {
+      const cards = Array.from(finalExamStage.querySelectorAll<HTMLButtonElement>("[data-final-exam-index]"));
+      const previous = finalExamStage.querySelector<HTMLButtonElement>("[data-final-exam-prev]");
+      const next = finalExamStage.querySelector<HTMLButtonElement>("[data-final-exam-next]");
+      const current = finalExamStage.querySelector<HTMLElement>("[data-final-exam-current]");
+      const dots = finalExamStage.querySelector<HTMLElement>("[data-final-exam-dots]");
+      let activeIndex = 0;
+      const wrap = (value: number) => (value + cards.length) % cards.length;
+      const render = () => {
+        cards.forEach((card, index) => {
+          let offset = index - activeIndex;
+          if (offset > cards.length / 2) offset -= cards.length;
+          if (offset < -cards.length / 2) offset += cards.length;
+          card.dataset.position = String(offset);
+          card.setAttribute("aria-hidden", offset === 0 ? "false" : "true");
+          card.setAttribute("aria-expanded", offset === 0 && card.classList.contains("is-open") ? "true" : "false");
+          card.tabIndex = offset === 0 ? 0 : -1;
+        });
+        if (current) current.textContent = String(activeIndex + 1).padStart(2, "0");
+        dots?.querySelectorAll<HTMLButtonElement>("button").forEach((dot, index) => {
+          dot.classList.toggle("is-active", index === activeIndex);
+          dot.setAttribute("aria-current", index === activeIndex ? "true" : "false");
+        });
+      };
+      const goTo = (index: number) => {
+        cards.forEach((card) => {
+          card.classList.remove("is-open");
+          card.querySelector<HTMLElement>("[data-support-image]")?.setAttribute("hidden", "");
+        });
+        finalExamStage.classList.remove("is-open");
+        activeIndex = wrap(index);
+        render();
+      };
+      const move = (step: number) => goTo(activeIndex + step);
+      previous?.addEventListener("click", () => move(-1));
+      next?.addEventListener("click", () => move(1));
+      cleanup.push(() => previous?.removeEventListener("click", () => move(-1)));
+      cleanup.push(() => next?.removeEventListener("click", () => move(1)));
+      cards.forEach((card, index) => {
+        const sampleToggle = card.querySelector<HTMLElement>("[data-sample-toggle]");
+        const sampleAnswer = card.querySelector<HTMLElement>("[data-sample-answer]");
+        const supportToggle = card.querySelector<HTMLElement>("[data-support-toggle]");
+        const supportImage = card.querySelector<HTMLElement>("[data-support-image]");
+        const toggleSample = (event: Event) => {
+          event.stopPropagation();
+          if (!sampleToggle || !sampleAnswer) return;
+          const isHidden = sampleAnswer.hasAttribute("hidden");
+          sampleAnswer.toggleAttribute("hidden", !isHidden);
+          sampleToggle.setAttribute("aria-expanded", String(isHidden));
+        };
+        sampleToggle?.addEventListener("click", toggleSample);
+        sampleToggle?.addEventListener("keydown", (event) => {
+          if (event instanceof KeyboardEvent && (event.key === "Enter" || event.key === " ")) {
+            event.preventDefault();
+            toggleSample(event);
+          }
+        });
+        cleanup.push(() => sampleToggle?.removeEventListener("click", toggleSample));
+        const toggleSupportImage = (event: Event) => {
+          event.stopPropagation();
+          if (!supportToggle || !supportImage) return;
+          const isHidden = supportImage.hasAttribute("hidden");
+          supportImage.toggleAttribute("hidden", !isHidden);
+          supportToggle.setAttribute("aria-expanded", String(isHidden));
+        };
+        supportToggle?.addEventListener("click", toggleSupportImage);
+        supportToggle?.addEventListener("keydown", (event) => {
+          if (event instanceof KeyboardEvent && (event.key === "Enter" || event.key === " ")) {
+            event.preventDefault();
+            toggleSupportImage(event);
+          }
+        });
+        cleanup.push(() => supportToggle?.removeEventListener("click", toggleSupportImage));
+        const handleClick = (event: MouseEvent) => {
+          if (index !== activeIndex) {
+            goTo(index);
+            return;
+          }
+          const supportImage = card.querySelector<HTMLElement>("[data-support-image]");
+          if (card.classList.contains("is-open") && supportImage && event.target !== sampleToggle) {
+            supportImage.toggleAttribute("hidden");
+            return;
+          }
+          card.classList.toggle("is-open");
+          finalExamStage.classList.toggle("is-open", card.classList.contains("is-open"));
+          card.querySelector<HTMLElement>(".final-exam-card-detail")?.scrollTo({ top: 0, behavior: "auto" });
+          render();
+        };
+        card.addEventListener("click", handleClick);
+        cleanup.push(() => card.removeEventListener("click", handleClick));
+      });
+      if (dots) {
+        cards.forEach((card, index) => {
+          const dot = document.createElement("button");
+          dot.type = "button";
+          dot.className = "final-exam-dot";
+          dot.setAttribute("aria-label", `Show examination task ${index + 1}`);
+          dot.addEventListener("click", () => goTo(index));
+          dots.append(dot);
+        });
+      }
+      const handleExamKeys = (event: KeyboardEvent) => {
+        if (event.key === "ArrowLeft") { event.preventDefault(); move(-1); }
+        if (event.key === "ArrowRight") { event.preventDefault(); move(1); }
+      };
+      finalExamStage.addEventListener("keydown", handleExamKeys);
+      cleanup.push(() => finalExamStage.removeEventListener("keydown", handleExamKeys));
+      render();
+    }
 
     const initialHash = window.location.hash;
     const initialView = routeForHash(initialHash) || "cover";
