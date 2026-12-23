@@ -26,6 +26,10 @@ else
   chown -R root:root "$release_dir"
   chmod -R u=rwX,go=rX "$release_dir"
 fi
+# Archives created on macOS may carry 0600 permissions and a foreign uid.
+# Normalize the release before Nginx starts serving it.
+chown -R root:root "$release_dir"
+chmod -R u=rwX,go=rX "$release_dir"
 switched=0
 rollback() {
   if [[ "$switched" == 1 ]]; then
