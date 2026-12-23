@@ -9,6 +9,7 @@ export const dataDirectory = '/narrative-course/books/library';
 
 const translationRequests = new Map();
 const extraAnswersByPage = new Map();
+const collegeAnswersByPage = new Map();
 const supplementaryBook = 'english-grammar-in-use-supplementary-exercises';
 const grammarBooks = new Set(['english-grammar-in-use', supplementaryBook]);
 let grammarAnswers = {};
@@ -18,6 +19,8 @@ const translationKey = value => value.normalize('NFKC')
 const measure = document.createElement('canvas').getContext('2d');
 let openAnswer;
 let answerPopup;
+let hintPopup;
+let hintHideTimer;
 
 function getJson(url) {
   return fetch(url).then(response => {
@@ -29,6 +32,15 @@ function getJson(url) {
 export async function prepare(book) {
   if (grammarBooks.has(book)) {
     grammarAnswers = await getJson(dataDirectory + '/' + book + '/exercise-answers.json');
+    return;
+  }
+  if (book === 'college-writing') {
+    const items = await getJson(dataDirectory + '/college-writing/college-writing-answers.json?v=5');
+    for (const item of items) {
+      const answers = collegeAnswersByPage.get(item.libraryPage) || [];
+      answers.push(item);
+      collegeAnswersByPage.set(item.libraryPage, answers);
+    }
     return;
   }
   if (book !== 'writing-1') return;
@@ -69,11 +81,33 @@ export async function translationForText(book, sentence) {
   return epubTranslations.get(translationKey(sentence)) || null;
 }
 
+function showHintPopup(item, flag) {
+  clearTimeout(hintHideTimer);
+  if (!hintPopup) {
+    hintPopup = document.createElement('aside');
+    hintPopup.className = 'teacher-hint-popup';
+    hintPopup.setAttribute('role', 'tooltip');
+    document.getElementById('reader').after(hintPopup);
+  }
+  hintPopup.textContent = item.hint || '';
+  hintPopup.hidden = false;
+  const rect = flag.getBoundingClientRect();
+  const width = hintPopup.offsetWidth;
+  const left = Math.max(8, Math.min(innerWidth - width - 8, rect.right + 10));
+  hintPopup.style.left = left + 'px';
+  hintPopup.style.top = Math.max(8, Math.min(innerHeight - hintPopup.offsetHeight - 8, rect.top)) + 'px';
+}
+function hideHintPopup() {
+  clearTimeout(hintHideTimer);
+  hintHideTimer = setTimeout(() => { if (hintPopup) hintPopup.hidden = true; }, 120);
+}
+
 export function closeAnswers(restoreFocus = false) {
   if (!openAnswer) return;
   const {flag, layer} = openAnswer;
   flag.setAttribute('aria-expanded', 'false');
   layer.querySelectorAll('.fixed-answer-line').forEach(line => line.remove());
+  layer.querySelectorAll('.fixed-answer-annotation').forEach(annotation => annotation.remove());
   hideAnswerDetails();
   openAnswer = null;
   if (restoreFocus && flag.isConnected) flag.focus();
@@ -119,6 +153,13 @@ function showPopup({item, flag, book}) {
     original.textContent = '查看参考答案原件';
     header.append(label, close);
     answerPopup.append(header, content, original);
+    // A displayed answer is a temporary teaching overlay. Clicking its text
+    // closes it so the teacher can return to the original blank line without
+    // needing to find the small marker underneath the overlay.
+    answerPopup.addEventListener('click', event => {
+      if (event.target.closest('button, a')) return;
+      closeAnswers();
+    });
     document.getElementById('reader').after(answerPopup);
   }
   answerPopup.querySelector('strong').textContent = item.label;
@@ -151,18 +192,70 @@ export function layoutAnswers() {
     ? [[item.box[0] * 100, (item.box[1] + item.box[3] * (supplementaryBlank ? .80 : .85)) * 100, item.box[2] * 100]]
     : answerPlacements[item.id]?.rows ?? [];
   layer.querySelectorAll('.fixed-answer-line').forEach(line => line.remove());
-  if (item.choice) {
-    const [x, y, width, height] = item.box;
-    const mark = document.createElement('span');
-    mark.className = 'fixed-answer-line fixed-answer-choice-mark';
-    mark.id = 'reader-inline-answer';
-    mark.setAttribute('aria-label', item.answer);
-    Object.assign(mark.style, {
-      left: x * 100 + '%', top: y * 100 + '%',
-      width: width * 100 + '%', height: height * 100 + '%',
+  layer.querySelectorAll('.fixed-answer-annotation').forEach(annotation => annotation.remove());
+  if (item.annotationImage && item.annotationBox) {
+    const annotation = document.createElement('img');
+    annotation.className = 'fixed-answer-annotation';
+    annotation.src = item.annotationImage;
+    annotation.alt = '教师版答案标注';
+    const [left, top, width, height] = item.annotationBox;
+    Object.assign(annotation.style, {
+      left: left * 100 + '%',
+      top: top * 100 + '%',
+      width: width * 100 + '%',
+      height: height * 100 + '%',
     });
-    layer.append(mark);
-    flag.setAttribute('aria-controls', mark.id);
+    layer.append(annotation);
+    hideAnswerDetails();
+    flag.setAttribute('aria-controls', 'reader-teacher-annotation');
+    annotation.id = 'reader-teacher-annotation';
+    return;
+  }
+  const choiceBoxes = item.choices || (item.choice ? [item.choice] : []);
+  if (choiceBoxes.length) {
+    choiceBoxes.forEach((box, index) => {
+      const [x, y, width, height] = box;
+      const mark = document.createElement('span');
+      mark.className = 'fixed-answer-line fixed-answer-choice-mark';
+      mark.id = 'reader-inline-answer-' + index;
+      mark.setAttribute('aria-label', item.answer);
+      Object.assign(mark.style, {
+        left: x * 100 + '%', top: y * 100 + '%',
+        width: width * 100 + '%', height: height * 100 + '%',
+      });
+      layer.append(mark);
+      if (index === 0) flag.setAttribute('aria-controls', mark.id);
+    });
+    return;
+  }
+  if (item.answerRows?.length && item.answerLines?.length) {
+    const ids = [];
+    item.answerRows.forEach((row, index) => {
+      const [left, top, width, height] = row;
+      const text = document.createElement('span');
+      text.className = 'fixed-answer-line fixed-answer-centered';
+      text.id = 'reader-inline-answer-' + index;
+      text.textContent = item.answerLines[index] || '';
+      const idealSize = 8;
+      measure.font = '600 ' + idealSize + 'px Georgia, serif';
+      const measured = measure.measureText(text.textContent).width;
+      const availableWidth = layer.clientWidth * width;
+      const scaleX = Math.min(1, availableWidth / Math.max(1, measured));
+      Object.assign(text.style, {
+        left: left * 100 + '%',
+        top: (top + height * .92) * 100 + '%',
+        fontSize: idealSize + 'px',
+        transform: 'translateY(-100%) scaleX(' + scaleX + ')',
+        transformOrigin: 'left bottom',
+        whiteSpace: 'nowrap',
+        width: 'max-content',
+        height: 'auto',
+      });
+      layer.append(text);
+      ids.push(text.id);
+    });
+    hideAnswerDetails();
+    flag.setAttribute('aria-controls', ids.join(' '));
     return;
   }
   const inlineBlank = item.box && !item.check;
@@ -179,7 +272,10 @@ export function layoutAnswers() {
     const measured = measure.measureText(answer).width;
     const availableWidth = pageWidth * width / 100 - (supplementaryBlank ? 2 : .5);
     const size = Math.min(idealSize, idealSize * Math.max(1, availableWidth) / Math.max(1, measured));
-    if (inlineBlank || size >= 8) {
+    // Keep short answers on the original answer line. Longer teacher answers
+    // stay readable in the anchored answer card instead of being compressed
+    // into unreadably small type.
+    if (size >= 8) {
       hideAnswerDetails();
       const text = document.createElement('span');
       text.className = 'fixed-answer-line';
@@ -202,9 +298,18 @@ export function layoutAnswers() {
 }
 
 export function decoratePage(book, page, scan) {
+  document.body.dataset.readerBook = book;
   const answers = grammarBooks.has(book) ? grammarAnswers[page] || [] :
-    book === 'writing-1' ? [...(answersByPage.get(page) || []), ...(extraAnswersByPage.get(page) || [])] : [];
+    book === 'writing-1' ? [...(answersByPage.get(page) || []), ...(extraAnswersByPage.get(page) || [])] :
+    book === 'college-writing' ? collegeAnswersByPage.get(page) || [] : [];
   if (!answers.length) return;
+  if (book === 'college-writing') {
+    const sensory = answers.find(item => item.id === 'cw-p2-ch08-p212-q5');
+    if (sensory) {
+      sensory.annotationImage ||= '/narrative-course/books/library/college-writing/teacher-q5-magenta-hd.png';
+      sensory.annotationBox ||= [0.220339, 0.48849, 0.64936, 0.337];
+    }
+  }
   const layer = document.createElement('div');
   layer.className = 'fixed-answer-layer';
   if (book === supplementaryBook) layer.classList.add('supplementary-answer-layer');
@@ -216,6 +321,10 @@ export function decoratePage(book, page, scan) {
     flag.title = item.label;
     flag.setAttribute('aria-label', '参考答案 · ' + item.label);
     flag.setAttribute('aria-expanded', 'false');
+    if (item.marker) {
+      flag.classList.add('fixed-answer-label');
+      flag.textContent = item.marker;
+    }
     if (item.box) {
       const [x, y, width, height] = item.choice || item.box;
       flag.classList.add('fixed-answer-blank');
@@ -242,6 +351,20 @@ export function decoratePage(book, page, scan) {
       layoutAnswers();
     });
     layer.append(flag);
+    if (item.hint) {
+      const hint = document.createElement('button');
+      hint.type = 'button';
+      hint.className = 'teacher-hint-flag';
+      hint.textContent = '💡';
+      hint.setAttribute('aria-label', '教师提醒');
+      hint.style.left = (item.flag[0] + 4.2) + '%';
+      hint.style.top = item.flag[1] + '%';
+      hint.addEventListener('pointerenter', () => showHintPopup(item, hint));
+      hint.addEventListener('pointerleave', hideHintPopup);
+      hint.addEventListener('focus', () => showHintPopup(item, hint));
+      hint.addEventListener('blur', hideHintPopup);
+      layer.append(hint);
+    }
   }
   scan.append(layer);
 }

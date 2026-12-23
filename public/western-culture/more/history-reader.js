@@ -3,7 +3,7 @@ import {featureLinks} from './holt-feature-links.js';
 import {requestChineseTranslation} from './translation-helper.js';
 
 const narrative = document.documentElement.dataset.readerCollection === 'narrative'
-  ? await import('/narrative-course/books/narrative-reader-adapter.js?v=12')
+  ? await import('/narrative-course/books/narrative-reader-adapter.js?v=31')
   : null;
 const query = new URLSearchParams(location.search);
 const available = narrative?.books || ['holt', 'mcdougal', 'mythology'];
