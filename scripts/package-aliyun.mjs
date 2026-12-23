@@ -78,7 +78,16 @@ if (baseline) {
   try {
     const delta = join(stage, 'learningwithrachel');
     await mkdir(delta);
-    const changed = Object.entries(target.files).filter(([path, file]) => !sameFile(baseline.files[path], file));
+    // These interactive page images must be shipped even when an older
+    // manifest claims they already exist. A previous release could have
+    // omitted them because of redirect rules while retaining their hashes.
+    const forceLocalAssets = new Set([
+      ...Object.keys(target.files).filter(path => path.startsWith('public/narrative-writing/final-exam-')),
+      'public/narrative-writing/song-03-high-res.png',
+    ]);
+    const changed = Object.entries(target.files).filter(([path, file]) =>
+      forceLocalAssets.has(path) || !sameFile(baseline.files[path], file)
+    );
     changedFiles = changed.length;
     for (const [path] of changed) {
       const destination = join(delta, 'payload', path);
