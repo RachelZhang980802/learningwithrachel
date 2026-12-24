@@ -1,5 +1,5 @@
 import { execFileSync } from 'node:child_process';
-import { readFile, stat, writeFile } from 'node:fs/promises';
+import { readFile, stat, writeFile, rename } from 'node:fs/promises';
 import { resolve, basename } from 'node:path';
 
 const root = process.cwd();
@@ -39,8 +39,14 @@ const bucket = required('CLOUDFLARE_R2_BUCKET');
 const mediaBase = required('CLOUDFLARE_MEDIA_BASE_URL').replace(/\/$/, '');
 const manifestPath = resolve(root, 'dist/media-manifest.json');
 const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));
+const publishedManifestPath = resolve(root, 'dist/.published-media-manifest.json');
 let previous = {};
-try { previous = JSON.parse(await readFile(resolve(root, 'dist/.published-media-manifest.json'), 'utf8')).files || {}; } catch {}
+try { previous = JSON.parse(await readFile(publishedManifestPath, 'utf8')).files || {}; } catch {}
+const persistPublishedMedia = async () => {
+  const temporaryPath = `${publishedManifestPath}.tmp`;
+  await writeFile(temporaryPath, JSON.stringify({ files: previous }, null, 2) + '\n');
+  await rename(temporaryPath, publishedManifestPath);
+};
 for (const key of Object.keys(manifest.files)) {
   if (previous[key]?.sha256 === manifest.files[key].sha256) continue;
   run('npx', ['wrangler', 'r2', 'object', 'put', `${bucket}/${key}`, `--file=${resolve(root, 'public', key)}`, '--remote']);
@@ -52,8 +58,10 @@ for (const key of Object.keys(manifest.files)) {
     '--retry', '5', '--retry-delay', '2', '--retry-all-errors',
     `${mediaBase}/${key}`,
   ]);
+  previous[key] = manifest.files[key];
+  await persistPublishedMedia();
 }
-await writeFile(resolve(root, 'dist/.published-media-manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
+await persistPublishedMedia();
 
 const baseManifest = process.env.ALIYUN_BASE_MANIFEST;
 let archive;
