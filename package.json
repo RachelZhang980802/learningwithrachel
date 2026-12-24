@@ -22,6 +22,8 @@
     "dev:vercel": "NITRO_PRESET=vercel vite",
     "preview:vercel": "node scripts/preview-vercel.mjs",
     "build:aliyun": "node scripts/verify-reading.cjs && NITRO_PRESET=node-server vinext build && node scripts/verify-reading.cjs",
+    "media:manifest": "node scripts/media-manifest.mjs",
+    "publish:three": "node scripts/publish-three-platforms.mjs",
     "dev:local": "NITRO_PRESET=vercel vite --host 127.0.0.1 --port 5173 --strictPort",
     "build:local": "node scripts/verify-reading.cjs && NITRO_PRESET=node-server vinext build && node scripts/verify-reading.cjs",
     "preview:local": "node scripts/preview-standalone.mjs"

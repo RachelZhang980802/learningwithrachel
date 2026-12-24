@@ -91,6 +91,17 @@ export function CourseSearch({ onOpenChange }: { onOpenChange: (open: boolean) =
     setError("");
   }
 
+  function openHit(url: string) {
+    // Use a full location navigation so query-string and hash targets work
+    // consistently in the local preview, the deployed site, and embedded browsers.
+    window.location.assign(new URL(url, window.location.href).href);
+  }
+
+  function openFirstHit() {
+    const first = box.current?.querySelector<HTMLAnchorElement>(".hit");
+    if (first) openHit(first.getAttribute("href") || first.href);
+  }
+
   useEffect(() => {
     onOpenChange(open);
   }, [open, onOpenChange]);
@@ -174,7 +185,7 @@ export function CourseSearch({ onOpenChange }: { onOpenChange: (open: boolean) =
         const hits = Array.from(e.currentTarget.querySelectorAll<HTMLElement>(choosing ? ".opt" : ".hit"));
         if (e.key === "Enter" && e.target === input.current) {
           e.preventDefault();
-          hits[0]?.click();
+          openFirstHit();
         }
         if (hits.length && (e.key === "ArrowDown" || e.key === "ArrowUp")) {
           e.preventDefault();
@@ -188,7 +199,14 @@ export function CourseSearch({ onOpenChange }: { onOpenChange: (open: boolean) =
         }
       }}
     >
-      <div className="bar">
+      <form
+        className="bar"
+        action={preview?.hits[0]?.url || undefined}
+        onSubmit={(e) => {
+          e.preventDefault();
+          openFirstHit();
+        }}
+      >
         <svg viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="10.5" cy="10.5" r="7.6" />
           <path d="m16.4 16.4 5 5" />
@@ -204,6 +222,11 @@ export function CourseSearch({ onOpenChange }: { onOpenChange: (open: boolean) =
           onChange={(e) => edit(e.target.value)}
           onFocus={() => setOpen(true)}
           onClick={() => setOpen(true)}
+          onKeyDown={(e) => {
+            if (e.nativeEvent.isComposing || e.key !== "Enter") return;
+            e.preventDefault();
+            openFirstHit();
+          }}
         />
         {value ? (
           <button
@@ -220,7 +243,7 @@ export function CourseSearch({ onOpenChange }: { onOpenChange: (open: boolean) =
         ) : (
           <kbd>/</kbd>
         )}
-      </div>
+      </form>
       {open && (
         <section
           className="pop reveal"
@@ -337,6 +360,10 @@ export function CourseSearch({ onOpenChange }: { onOpenChange: (open: boolean) =
                       key={hit.url}
                       style={tone(hit.course)}
                       title={hit.title + " · " + hit.snippet}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        openHit(hit.url);
+                      }}
                     >
                       <Emblem index={hit.course} />
                       <span className="lines">

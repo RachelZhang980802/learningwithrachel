@@ -36,6 +36,7 @@ yarn-error.log*
 # typescript
 next-env.d.ts
 /dist/
+/dist/.published-media-manifest.json
 /.pnpm-store/
 *.tsbuildinfo
 /.wrangler/
