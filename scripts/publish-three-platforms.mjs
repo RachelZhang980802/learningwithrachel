@@ -4,9 +4,21 @@ import { resolve, basename } from 'node:path';
 
 const root = process.cwd();
 const apply = process.argv.includes('--apply');
+const resumeMedia = process.argv.includes('--resume-media');
 const messageIndex = process.argv.indexOf('--message');
 const message = messageIndex >= 0 ? process.argv[messageIndex + 1] : '';
 const run = (command, args, options = {}) => execFileSync(command, args, { cwd: root, stdio: 'inherit', ...options });
+const runWithRetry = (command, args, attempts = 5) => {
+  let lastError;
+  for (let attempt = 1; attempt <= attempts; attempt += 1) {
+    try { return run(command, args); } catch (error) {
+      lastError = error;
+      if (attempt === attempts) throw error;
+      console.warn(`Retrying ${command} (${attempt}/${attempts - 1}) after failure...`);
+    }
+  }
+  throw lastError;
+};
 const capture = (command, args) => execFileSync(command, args, { cwd: root, encoding: 'utf8' }).trim();
 const required = (name) => process.env[name] || (() => { throw new Error(`Missing ${name}`); })();
 
@@ -21,19 +33,22 @@ if (!apply) {
 if (status && !message) throw new Error('Working tree has changes. Re-run with --message after reviewing the list.');
 if (branch !== 'main') throw new Error(`Refusing to publish branch ${branch}`);
 
-run('npm', ['run', 'typecheck']);
-// The deployment artifact must be the Node-server build used by Aliyun.
-// `npm run build` is a bounded CI helper that requires GNU timeout on macOS.
-run('npm', ['run', 'build:aliyun']);
-run('node', ['scripts/media-manifest.mjs']);
-if (status) {
-  run('git', ['add', '-A']);
-  run('git', ['commit', '-m', message]);
+let commit = capture('git', ['rev-parse', 'HEAD']);
+if (!resumeMedia) {
+  run('npm', ['run', 'typecheck']);
+  // The deployment artifact must be the Node-server build used by Aliyun.
+  // `npm run build` is a bounded CI helper that requires GNU timeout on macOS.
+  run('npm', ['run', 'build:aliyun']);
+  run('node', ['scripts/media-manifest.mjs']);
+  if (status) {
+    run('git', ['add', '-A']);
+    run('git', ['commit', '-m', message]);
+    commit = capture('git', ['rev-parse', 'HEAD']);
+  }
+  run('git', ['push', 'origin', branch]);
+  const remoteCommit = capture('git', ['ls-remote', 'origin', `refs/heads/${branch}`]).split(/\s+/)[0];
+  if (commit !== remoteCommit) throw new Error(`GitHub SHA mismatch. local=${commit} remote=${remoteCommit}`);
 }
-run('git', ['push', 'origin', branch]);
-const commit = capture('git', ['rev-parse', 'HEAD']);
-const remoteCommit = capture('git', ['ls-remote', 'origin', `refs/heads/${branch}`]).split(/\s+/)[0];
-if (commit !== remoteCommit) throw new Error(`GitHub SHA mismatch. local=${commit} remote=${remoteCommit}`);
 
 const bucket = required('CLOUDFLARE_R2_BUCKET');
 const mediaBase = required('CLOUDFLARE_MEDIA_BASE_URL').replace(/\/$/, '');
@@ -49,7 +64,7 @@ const persistPublishedMedia = async () => {
 };
 for (const key of Object.keys(manifest.files)) {
   if (previous[key]?.sha256 === manifest.files[key].sha256) continue;
-  run('npx', ['wrangler', 'r2', 'object', 'put', `${bucket}/${key}`, `--file=${resolve(root, 'public', key)}`, '--remote']);
+  runWithRetry('npx', ['wrangler', 'r2', 'object', 'put', `${bucket}/${key}`, `--file=${resolve(root, 'public', key)}`, '--remote']);
   // Cloudflare edge TLS connections can fail transiently during a large upload.
   // Retry the verification before aborting the release.
   run('curl', [
