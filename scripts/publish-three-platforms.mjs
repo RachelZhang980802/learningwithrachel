@@ -126,12 +126,14 @@ if (incrementalArchive) {
 }
 const target = required('ALIYUN_SSH_TARGET');
 const remoteDir = process.env.ALIYUN_UPLOAD_DIR || '/root/lwr-upload';
-run('scp', [archive, `${target}:${remoteDir}/`]);
-run('scp', [resolve(root, 'dist/aliyun/SHA256SUMS'), `${target}:${remoteDir}/`]);
+const sshKey = process.env.ALIYUN_SSH_KEY;
+const sshArgs = sshKey ? ['-i', sshKey] : [];
+run('scp', [...sshArgs, archive, `${target}:${remoteDir}/`]);
+run('scp', [...sshArgs, resolve(root, 'dist/aliyun/SHA256SUMS'), `${target}:${remoteDir}/`]);
 if (incrementalArchive) {
-  run('scp', [incrementalArchive, `${target}:${remoteDir}/`]);
-  run('ssh', [target, `set -Eeuo pipefail; cd ${remoteDir}; sha256sum -c SHA256SUMS; rm -rf /tmp/lwr-incremental /tmp/lwr-full; mkdir -p /tmp/lwr-incremental /tmp/lwr-full; tar -xzf ${basename(incrementalArchive)} -C /tmp/lwr-incremental; tar -xzf ${basename(archive)} -C /tmp/lwr-full; if ! bash /tmp/lwr-incremental/learningwithrachel/update-release.sh; then bash /tmp/lwr-full/learningwithrachel/update-release.sh; fi; rm -f ${basename(archive)} ${basename(incrementalArchive)} SHA256SUMS`]);
+  run('scp', [...sshArgs, incrementalArchive, `${target}:${remoteDir}/`]);
+  run('ssh', [...sshArgs, target, `set -Eeuo pipefail; cd ${remoteDir}; sha256sum -c SHA256SUMS; rm -rf /tmp/lwr-incremental /tmp/lwr-full; mkdir -p /tmp/lwr-incremental /tmp/lwr-full; tar -xzf ${basename(incrementalArchive)} -C /tmp/lwr-incremental; tar -xzf ${basename(archive)} -C /tmp/lwr-full; if ! bash /tmp/lwr-incremental/learningwithrachel/update-release.sh; then bash /tmp/lwr-full/learningwithrachel/update-release.sh; fi; rm -f ${basename(archive)} ${basename(incrementalArchive)} SHA256SUMS`]);
 } else {
-  run('ssh', [target, `set -Eeuo pipefail; cd ${remoteDir}; sha256sum -c SHA256SUMS; rm -rf /tmp/lwr-release-stage; mkdir -p /tmp/lwr-release-stage; tar -xzf ${basename(archive)} -C /tmp/lwr-release-stage; bash /tmp/lwr-release-stage/learningwithrachel/update-release.sh; rm -f ${basename(archive)} SHA256SUMS`]);
+  run('ssh', [...sshArgs, target, `set -Eeuo pipefail; cd ${remoteDir}; sha256sum -c SHA256SUMS; rm -rf /tmp/lwr-release-stage; mkdir -p /tmp/lwr-release-stage; tar -xzf ${basename(archive)} -C /tmp/lwr-release-stage; bash /tmp/lwr-release-stage/learningwithrachel/update-release.sh; rm -f ${basename(archive)} SHA256SUMS`]);
 }
 console.log(JSON.stringify({ published: true, commit, archive, target }));
