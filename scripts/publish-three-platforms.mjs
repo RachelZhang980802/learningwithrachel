@@ -1,4 +1,4 @@
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawn } from 'node:child_process';
 import { readFile, stat, writeFile, rename } from 'node:fs/promises';
 import { resolve, basename } from 'node:path';
 
@@ -8,10 +8,29 @@ const resumeMedia = process.argv.includes('--resume-media');
 const messageIndex = process.argv.indexOf('--message');
 const message = messageIndex >= 0 ? process.argv[messageIndex + 1] : '';
 const run = (command, args, options = {}) => execFileSync(command, args, { cwd: root, stdio: 'inherit', ...options });
+const runAsync = (command, args) => new Promise((resolveRun, rejectRun) => {
+  const child = spawn(command, args, { cwd: root, stdio: 'inherit' });
+  child.on('error', rejectRun);
+  child.on('exit', (code, signal) => {
+    if (code === 0) resolveRun();
+    else rejectRun(new Error(`${command} exited with ${code ?? signal}`));
+  });
+});
 const runWithRetry = (command, args, attempts = 5) => {
   let lastError;
   for (let attempt = 1; attempt <= attempts; attempt += 1) {
     try { return run(command, args); } catch (error) {
+      lastError = error;
+      if (attempt === attempts) throw error;
+      console.warn(`Retrying ${command} (${attempt}/${attempts - 1}) after failure...`);
+    }
+  }
+  throw lastError;
+};
+const runWithRetryAsync = async (command, args, attempts = 5) => {
+  let lastError;
+  for (let attempt = 1; attempt <= attempts; attempt += 1) {
+    try { return await runAsync(command, args); } catch (error) {
       lastError = error;
       if (attempt === attempts) throw error;
       console.warn(`Retrying ${command} (${attempt}/${attempts - 1}) after failure...`);
@@ -62,20 +81,31 @@ const persistPublishedMedia = async () => {
   await writeFile(temporaryPath, JSON.stringify({ files: previous }, null, 2) + '\n');
   await rename(temporaryPath, publishedManifestPath);
 };
-for (const key of Object.keys(manifest.files)) {
-  if (previous[key]?.sha256 === manifest.files[key].sha256) continue;
-  runWithRetry('npx', ['wrangler', 'r2', 'object', 'put', `${bucket}/${key}`, `--file=${resolve(root, 'public', key)}`, '--remote']);
-  // Cloudflare edge TLS connections can fail transiently during a large upload.
-  // Retry the verification before aborting the release.
-  run('curl', [
-    '--fail', '--silent', '--show-error', '--head',
-    '--connect-timeout', '15', '--max-time', '30',
-    '--retry', '5', '--retry-delay', '2', '--retry-all-errors',
-    `${mediaBase}/${key}`,
-  ]);
-  previous[key] = manifest.files[key];
-  await persistPublishedMedia();
-}
+const pendingKeys = Object.keys(manifest.files).filter((key) => previous[key]?.sha256 !== manifest.files[key].sha256);
+const concurrency = Math.max(1, Number(process.env.MEDIA_UPLOAD_CONCURRENCY || 6));
+let nextKey = 0;
+let persistQueue = Promise.resolve();
+const persistSafely = () => {
+  persistQueue = persistQueue.then(persistPublishedMedia);
+  return persistQueue;
+};
+const uploadWorker = async () => {
+  while (true) {
+    const key = pendingKeys[nextKey++];
+    if (!key) return;
+    await runWithRetryAsync('npx', ['wrangler', 'r2', 'object', 'put', `${bucket}/${key}`, `--file=${resolve(root, 'public', key)}`, '--remote']);
+    await runWithRetryAsync('curl', [
+      '--fail', '--silent', '--show-error', '--head',
+      '--connect-timeout', '15', '--max-time', '30',
+      '--retry', '5', '--retry-delay', '2', '--retry-all-errors',
+      `${mediaBase}/${key}`,
+    ]);
+    previous[key] = manifest.files[key];
+    await persistSafely();
+    console.log(`MEDIA_PROGRESS ${Object.keys(previous).length}/${Object.keys(manifest.files).length} ${key}`);
+  }
+};
+await Promise.all(Array.from({ length: Math.min(concurrency, pendingKeys.length || 1) }, uploadWorker));
 await persistPublishedMedia();
 
 const baseManifest = process.env.ALIYUN_BASE_MANIFEST;
