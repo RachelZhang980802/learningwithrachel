@@ -44,7 +44,14 @@ try { previous = JSON.parse(await readFile(resolve(root, 'dist/.published-media-
 for (const key of Object.keys(manifest.files)) {
   if (previous[key]?.sha256 === manifest.files[key].sha256) continue;
   run('npx', ['wrangler', 'r2', 'object', 'put', `${bucket}/${key}`, `--file=${resolve(root, 'public', key)}`, '--remote']);
-  run('curl', ['--fail', '--silent', '--show-error', '--head', `${mediaBase}/${key}`]);
+  // Cloudflare edge TLS connections can fail transiently during a large upload.
+  // Retry the verification before aborting the release.
+  run('curl', [
+    '--fail', '--silent', '--show-error', '--head',
+    '--connect-timeout', '15', '--max-time', '30',
+    '--retry', '5', '--retry-delay', '2', '--retry-all-errors',
+    `${mediaBase}/${key}`,
+  ]);
 }
 await writeFile(resolve(root, 'dist/.published-media-manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
 
