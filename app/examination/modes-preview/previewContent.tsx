@@ -75,7 +75,7 @@ export function ModePreviewGroup({ group, activeLevel = "one", basePath = "/exam
       <nav className="mode-level-nav" aria-label="Vocabulary levels">{levels.map((level, index) => <a key={level} className={index === levelIndex ? "is-current" : ""} href={`${basePath}/${group.range}?level=${level}`}>Level {index + 1}</a>)}</nav>
       <div className="mode-question-nav"><a href={reroll} aria-label="Previous random item">←</a><span>Random item</span><a href={reroll} aria-label="Next random item">→</a></div>
       <div className="mode-level-note">Choose a level inside this entry. Every level uses the same range-specific vocabulary pool.</div>
-      <div className="mode-group-grid mode-active-level"><ModeCard level={["Level one", "Level two", "Level three"][levelIndex]} card={activeCard} /></div>
+      <div className="mode-active-level"><ModeCard level={["Level one", "Level two", "Level three"][levelIndex]} card={activeCard} /></div>
     </section>
   </main>;
 }
