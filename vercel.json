@@ -5,6 +5,26 @@
   "buildCommand": "npm run build:vercel",
   "redirects": [
     {
+      "source": "/course-introductions/term-one/assets/:path(.*\\.webp)",
+      "destination": "https://assets.negentropylearning.com.cn/course-introductions/term-one/assets/:path",
+      "statusCode": 307
+    },
+    {
+      "source": "/course-introductions/term-two/assets/:path(.*\\.webp)",
+      "destination": "https://assets.negentropylearning.com.cn/course-introductions/term-two/assets/:path",
+      "statusCode": 307
+    },
+    {
+      "source": "/examination/modes/:path(.*\\.png)",
+      "destination": "https://assets.negentropylearning.com.cn/examination/modes/:path",
+      "statusCode": 307
+    },
+    {
+      "source": "/narrative-course/books/library/college-writing/teacher-q5-hd-composite.png",
+      "destination": "https://assets.negentropylearning.com.cn/narrative-course/books/library/college-writing/teacher-q5-hd-composite.png",
+      "statusCode": 307
+    },
+    {
       "source": "/media/article-themes/article06-reading-cat-v3%202.png",
       "destination": "https://assets.negentropylearning.com.cn/media/article-themes/article06-reading-cat-v3.png",
       "statusCode": 307

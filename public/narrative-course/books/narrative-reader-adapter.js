@@ -35,7 +35,7 @@ export async function prepare(book) {
     return;
   }
   if (book === 'college-writing') {
-    const items = await getJson(dataDirectory + '/college-writing/college-writing-answers.json?v=5');
+    const items = await getJson(dataDirectory + '/college-writing/college-writing-answers.json?v=9');
     for (const item of items) {
       const answers = collegeAnswersByPage.get(item.libraryPage) || [];
       answers.push(item);
@@ -230,13 +230,15 @@ export function layoutAnswers() {
   }
   if (item.answerRows?.length && item.answerLines?.length) {
     const ids = [];
+    const verticalGaps = item.answerRows.slice(1).map((row, index) => row[1] - item.answerRows[index][1]).filter(gap => gap > 0);
+    const minimumVerticalGap = verticalGaps.length ? Math.min(...verticalGaps) * layer.clientHeight : 0;
+    const idealSize = minimumVerticalGap ? Math.min(8, Math.max(6.5, minimumVerticalGap * .5)) : 6;
     item.answerRows.forEach((row, index) => {
       const [left, top, width, height] = row;
       const text = document.createElement('span');
       text.className = 'fixed-answer-line fixed-answer-centered';
       text.id = 'reader-inline-answer-' + index;
       text.textContent = item.answerLines[index] || '';
-      const idealSize = 8;
       measure.font = '600 ' + idealSize + 'px Georgia, serif';
       const measured = measure.measureText(text.textContent).width;
       const availableWidth = layer.clientWidth * width;
@@ -250,6 +252,11 @@ export function layoutAnswers() {
         whiteSpace: 'nowrap',
         width: 'max-content',
         height: 'auto',
+        lineHeight: '1',
+        padding: '0 .08em',
+        borderRadius: '2px',
+        background: '#fff',
+        zIndex: '3',
       });
       layer.append(text);
       ids.push(text.id);
@@ -303,13 +310,6 @@ export function decoratePage(book, page, scan) {
     book === 'writing-1' ? [...(answersByPage.get(page) || []), ...(extraAnswersByPage.get(page) || [])] :
     book === 'college-writing' ? collegeAnswersByPage.get(page) || [] : [];
   if (!answers.length) return;
-  if (book === 'college-writing') {
-    const sensory = answers.find(item => item.id === 'cw-p2-ch08-p212-q5');
-    if (sensory) {
-      sensory.annotationImage ||= '/narrative-course/books/library/college-writing/teacher-q5-magenta-hd.png';
-      sensory.annotationBox ||= [0.220339, 0.48849, 0.64936, 0.337];
-    }
-  }
   const layer = document.createElement('div');
   layer.className = 'fixed-answer-layer';
   if (book === supplementaryBook) layer.classList.add('supplementary-answer-layer');
@@ -321,6 +321,8 @@ export function decoratePage(book, page, scan) {
     flag.title = item.label;
     flag.setAttribute('aria-label', '参考答案 · ' + item.label);
     flag.setAttribute('aria-expanded', 'false');
+    flag.addEventListener('pointerdown', event => event.stopPropagation());
+    if (item.answerRows?.length) flag.classList.add('fixed-answer-multiline');
     if (item.marker) {
       flag.classList.add('fixed-answer-label');
       flag.textContent = item.marker;

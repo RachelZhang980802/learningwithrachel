@@ -58,6 +58,7 @@ export function ArticleSyntaxReading({ paragraphs, onSelect, articleId, onExerci
   const source: Record<string, Annotation> = annotatedSource ? Object.fromEntries(Object.entries(annotatedSource).map(([id, a]) => [id, { ...a, clauses: a.clauses.filter(c => c.kind !== "main") }])) : annotations;
   const extraWord = useRef<HTMLDialogElement>(null);
   const [tip, setTip] = useState<{title:string; body:string; left:number; top:number; above:boolean}>();
+  const [showAllNotes, setShowAllNotes] = useState(false);
   useEffect(() => {
     const close = () => setTip(undefined);
     const escape = (event: KeyboardEvent) => { if (event.key === "Escape") close(); };
@@ -92,7 +93,9 @@ export function ArticleSyntaxReading({ paragraphs, onSelect, articleId, onExerci
       const start=text.indexOf("lost touch with");
       if(start>=0) words.push({word:"lose touch with",sourceRow:-1,start,end:start+15});
     }
-    const valid = markedSentences.has(id) && data?.text === text;
+    // NOTE reveals every sentence annotation for this article without changing
+    // the individually saved sentence selections.
+    const valid = (showAllNotes || markedSentences.has(id)) && data?.text === text;
     const verbs = valid ? data.predicates : [];
     const clauses = valid ? data.clauses.filter(c=>c.kind!=="main").map(c=>({
       kind:c.kind,start:c.start,title:c.label,note:c.explanation ?? (c.showNote ? data.notes.join(" ") : undefined),end:text.slice(0,c.end).replace(/[\s,.;!?]+$/,"").length
@@ -146,6 +149,10 @@ export function ArticleSyntaxReading({ paragraphs, onSelect, articleId, onExerci
   return <>
     <div className="petal-key">
       <span>Vocabulary</span><span>Main predicate</span><span>Subordinate predicate</span><span>Clause</span>
+      <button type="button" className="petal-note-toggle" aria-pressed={showAllNotes}
+        aria-label={showAllNotes ? "Hide notes for all sentences" : "Show notes for all sentences"}
+        title={showAllNotes ? "Hide notes for all sentences" : "Show notes for all sentences"}
+        onClick={() => { setTip(undefined); setShowAllNotes(previous => !previous); }}>NOTE</button>
       <button aria-label="Open a 20-gap vocabulary exercise for this text" onClick={onExercise}>☺︎</button>
     </div>
     <div className="petal-text" onMouseOver={e=>reveal(e.target)} onMouseLeave={()=>setTip(undefined)}

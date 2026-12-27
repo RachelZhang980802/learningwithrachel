@@ -3,6 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    (function () {
+      var target = location.hash === '#term-two'
+        ? '/course-introductions/term-two/index.html'
+        : '/course-introductions/term-one/index.html';
+      location.replace(target);
+    }());
+  </script>
   <title>Integrated English Course Introduction</title>
   <link rel="stylesheet" href="/narrative-course/unit-five-theme/style.css">
   <link rel="stylesheet" href="../layout.css">

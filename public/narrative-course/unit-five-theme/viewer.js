@@ -334,20 +334,39 @@ document.addEventListener('keydown', event => {
   }
   if (event.altKey || event.metaKey || event.ctrlKey || event.target.closest('input')) return;
   if (event.key === ' ' && event.target.closest('button') && event.target !== stage) return;
+  // USB presentation remotes normally identify themselves as a keyboard.
+  // Different models use different keys for the same two buttons, so accept
+  // the common browser, PowerPoint, and media-key names here.
+  const key = event.key && event.key !== 'Unidentified' ? event.key : event.code;
   const shortcuts = {
     ' ': advance,
     ArrowRight: advance,
+    PageDown: advance,
+    Enter: advance,
+    N: advance,
+    n: advance,
+    MediaTrackNext: advance,
+    BrowserForward: advance,
+    Next: advance,
     ArrowLeft: reverse,
-    ArrowUp: () => showPage(page - 1),
-    ArrowDown: () => showPage(page + 1, { forward: true }),
-    PageUp: () => showPage(page - 1),
-    PageDown: () => showPage(page + 1, { forward: true }),
+    PageUp: reverse,
+    Backspace: reverse,
+    P: reverse,
+    p: reverse,
+    MediaTrackPrevious: reverse,
+    BrowserBack: reverse,
+    Previous: reverse,
+    // Some USB remotes report their previous/next buttons as vertical arrows.
+    // Route them through the animation-aware controls instead of jumping over
+    // the remaining reveal groups on the current slide.
+    ArrowUp: reverse,
+    ArrowDown: advance,
     Home: () => showPage(0),
     End: () => showPage(deck.length - 1),
     r: () => showPage(page, { historyMode: 'none' }),
     f: fullscreen
   };
-  const action = shortcuts[event.key];
+  const action = shortcuts[key];
   if (action) {
     event.preventDefault();
     if (!event.repeat) action();

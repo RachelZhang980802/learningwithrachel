@@ -69,6 +69,9 @@
 .exam-source { font-size: 14px; line-height: 1.5; color: #34566a; margin: 0; }
 .exam-pager { display: flex; justify-content: center; align-items: center; gap: 25px; margin: 25px auto 0; color: var(--exam-cream); }
 .exam-pager button { min-height: 46px; min-width: 130px; padding: 9px 17px; border-radius: 30px; color: var(--exam-ink); font-size: 18px; }
+.exam-pager .exam-random-entry, .exam-pager .exam-full-list-entry { min-width: 150px; border-color: #7a243966; background: linear-gradient(115deg, #fff0d9ee, #e4c4c9e8); color: #70253c; }
+.exam-pager .exam-random-entry { font-weight: 600; }
+.exam-pager .exam-random-entry:first-letter { font-size: 1.2em; }
 .exam-pager output { background: #e8eff2d9; color: var(--exam-ink); border-radius: 25px; padding: 8px 10px; min-width: 80px; text-align: center; font-size: 20px; line-height: 1.3; font-variant-numeric: tabular-nums;  }
 .exam-grammar-workspace { width: min(1180px, 100%); margin: clamp(45px, 5svh, 60px) auto 0; text-align: center; position: relative; }
 .exam-grammar-header > p:first-child { margin: 0 0 17px; font-size: 23px; letter-spacing: 1.2px; }
@@ -96,6 +99,66 @@
 .exam-connection a { color: #1f586c; }
 .exam-coming-soon { width: min(790px, 100%); margin: 20svh auto; text-align: center; }
 .exam-coming-soon h1 { font-size: clamp(38px, 5vw, 66px); font-weight: 400; line-height: 1.2; }
+
+/* Random 20-word batches. Each article gets its own layout treatment while
+   the data source remains scoped to that article's vocabulary array. */
+.exam-batch-workspace { width: min(1360px, 100%); margin: clamp(70px, 11svh, 130px) auto 0; position: relative; }
+.exam-batch-card { color: var(--exam-batch-ink, var(--exam-ink)); border-radius: 35px; padding: 30px 38px 28px; min-height: 0; background: var(--exam-batch-panel, linear-gradient(150deg,#e2f5ffab,#cfeafa86 37%,#a3cde831 86%)); border-color: var(--exam-batch-border,#f0f8fa8c); }
+.exam-batch-card header { display:flex; justify-content:space-between; align-items:flex-start; gap:18px; border-bottom:1px solid var(--exam-batch-rule,#fbf7eebd); padding-bottom:15px; }
+.exam-batch-card header h1 { margin:0; font-size:34px; line-height:1.2; font-weight:400; }
+.exam-batch-card header p { margin:7px 0 0; font-size:15px; letter-spacing:.08em; opacity:.76; }
+.exam-batch-card header>span { font-size:25px; white-space:nowrap; }
+.exam-batch-instruction { margin:16px 0 4px; font-size:15px; letter-spacing:.04em; opacity:.82; }
+.exam-batch-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin-top:14px; }
+.exam-batch-item { min-width:0; min-height:72px; display:flex; align-items:center; gap:10px; padding:12px 13px; border:1px solid var(--exam-batch-item-border,#ffffff8c); border-radius:999px; background:linear-gradient(135deg,#ffffff70,#ffffff2e); box-shadow:inset 0 1px 1px #ffffff8a,0 8px 18px #183d4e12; -webkit-backdrop-filter:blur(12px) saturate(120%); backdrop-filter:blur(12px) saturate(120%); }
+.exam-batch-number { flex:none; display:grid; place-items:center; width:28px; height:28px; border-radius:50%; background:var(--exam-batch-number-bg,#e9f3f8b8); color:var(--exam-batch-number-ink,var(--exam-ink)); font-size:12px; font-weight:700; }
+.exam-batch-word { min-width:0; display:flex; align-items:center; flex-wrap:wrap; gap:0; font-size:clamp(19px,1.8vw,29px); font-weight:500; letter-spacing:.045em; line-height:1.2; overflow-wrap:anywhere; }
+.exam-batch-space { display:block; flex:0 0 .55em; width:.55em; height:1em; }
+.exam-batch-blank { width:.62em; height:1.08em; flex:none; margin:0 .035em; padding:0; border:0; border-bottom:2px solid currentColor; border-radius:0; color:inherit; background:transparent; font:inherit; line-height:1; }
+.exam-batch-blank:hover { background:#ffffff35; }
+.exam-batch-blank.is-revealed { color:var(--exam-batch-reveal,#8e3045); border-bottom-color:currentColor; }
+.exam-batch-actions { display:flex; justify-content:center; padding-top:20px; }
+.exam-batch-actions .exam-flip { min-width:230px; font-size:20px; }
+.exam-batch-workspace .exam-pager { margin-top:24px; }
+
+/* 01 · the original blue glass style */
+.exam-batch-workspace.layout-01 { --exam-batch-ink:#123449; --exam-batch-panel:linear-gradient(150deg,#e2f5ffab,#cfeafa86 37%,#a3cde831 86%); --exam-batch-item-bg:#ffffff35; --exam-batch-reveal:#7a2439; }
+/* 02 · warm technology desk, two wide columns */
+.exam-batch-workspace.layout-02 { --exam-batch-ink:#332716; --exam-batch-panel:linear-gradient(145deg,#fff2c8e8,#e7c77a99); --exam-batch-rule:#7e5b2d88; --exam-batch-item-bg:#fff8dfb5; --exam-batch-item-border:#8d6b3a66; --exam-batch-reveal:#9a5322; }
+.exam-batch-workspace.layout-02 .exam-batch-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.exam-batch-workspace.layout-02 .exam-batch-item { border-radius:999px; border-left:5px solid #c28a36; }
+/* 03 · coral family scrapbook, three columns */
+.exam-batch-workspace.layout-03 { --exam-batch-ink:#3b2431; --exam-batch-panel:linear-gradient(145deg,#ffe9e2e8,#f3b6aa9e); --exam-batch-rule:#8e485c7a; --exam-batch-item-bg:#fff7f0a8; --exam-batch-reveal:#b34352; }
+.exam-batch-workspace.layout-03 .exam-batch-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.exam-batch-workspace.layout-03 .exam-batch-item { border-radius:999px; transform:rotate(-.35deg); }
+.exam-batch-workspace.layout-03 .exam-batch-item:nth-child(even) { transform:rotate(.35deg); }
+/* 04 · monochrome newspaper, five columns and square cells */
+.exam-batch-workspace.layout-04 { --exam-batch-ink:#202020; --exam-batch-panel:#f2eee5ed; --exam-batch-rule:#20202099; --exam-batch-item-bg:#ffffff99; --exam-batch-item-border:#20202055; --exam-batch-reveal:#8e2222; }
+.exam-batch-workspace.layout-04 .exam-batch-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+.exam-batch-workspace.layout-04 .exam-batch-item { border-radius:999px; box-shadow:inset 0 1px 1px #ffffff8a,0 8px 18px #183d4e12; padding:10px; }
+.exam-batch-workspace.layout-04 .exam-batch-number { border-radius:0; background:#202020; color:#fff; }
+/* 05 · night cinema, dark navy with burgundy accents */
+.exam-batch-workspace.layout-05 { --exam-batch-ink:#f3e6e0; --exam-batch-panel:linear-gradient(145deg,#17283bdc,#4b1d2ccd); --exam-batch-rule:#e8baa877; --exam-batch-item-bg:#0f1c2caa; --exam-batch-item-border:#dfb28c66; --exam-batch-number-bg:#8b344b; --exam-batch-number-ink:#fff; --exam-batch-reveal:#ffc58a; }
+.exam-batch-workspace.layout-05 .exam-batch-item { border-radius:999px; }
+/* 06 · reading room paper, two columns */
+.exam-batch-workspace.layout-06 { --exam-batch-ink:#382d24; --exam-batch-panel:#f9f1dfed; --exam-batch-rule:#92764d77; --exam-batch-item-bg:#fffdf5b8; --exam-batch-item-border:#9e81574d; --exam-batch-reveal:#a24a33; }
+.exam-batch-workspace.layout-06 .exam-batch-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.exam-batch-workspace.layout-06 .exam-batch-item { border-radius:999px; box-shadow:inset 0 1px 1px #ffffff8a,0 8px 18px #a17b4b22; }
+/* 07 · urban atlas, four cool slate columns */
+.exam-batch-workspace.layout-07 { --exam-batch-ink:#102c41; --exam-batch-panel:linear-gradient(145deg,#dbe8e9e8,#93b1b8c4); --exam-batch-rule:#31586e77; --exam-batch-item-bg:#edf6f4a5; --exam-batch-item-border:#31586e55; --exam-batch-reveal:#ce6139; }
+.exam-batch-workspace.layout-07 .exam-batch-item { border-radius:999px; }
+/* 08 · food magazine, three warm columns */
+.exam-batch-workspace.layout-08 { --exam-batch-ink:#4a201d; --exam-batch-panel:linear-gradient(145deg,#fff0d6ed,#e8aa77b0); --exam-batch-rule:#a949327a; --exam-batch-item-bg:#fff8e8b0; --exam-batch-item-border:#a949324d; --exam-batch-reveal:#b13d25; }
+.exam-batch-workspace.layout-08 .exam-batch-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.exam-batch-workspace.layout-08 .exam-batch-item { border-radius:999px; }
+/* 09 · travel journal, four teal columns */
+.exam-batch-workspace.layout-09 { --exam-batch-ink:#103b42; --exam-batch-panel:linear-gradient(145deg,#d8f0eadf,#84c7c1b5); --exam-batch-rule:#1d667075; --exam-batch-item-bg:#effbf3ad; --exam-batch-item-border:#1d667052; --exam-batch-reveal:#bd5b37; }
+.exam-batch-workspace.layout-09 .exam-batch-item { border-radius:999px; border-style:dashed; }
+/* 10 · river perspective, five sage columns */
+.exam-batch-workspace.layout-10 { --exam-batch-ink:#1f3831; --exam-batch-panel:linear-gradient(145deg,#e8f1d9e8,#a9c29aa8); --exam-batch-rule:#52705277; --exam-batch-item-bg:#f5fae9a8; --exam-batch-item-border:#52705255; --exam-batch-reveal:#9c4d32; }
+.exam-batch-workspace.layout-10 .exam-batch-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+.exam-batch-workspace.layout-10 .exam-batch-item { border-radius:999px; }
+
 @media (max-width: 900px) {
   .examination-page { padding-bottom: 220px; }
   .exam-backdrop { background-color: transparent; }
@@ -105,6 +168,9 @@
   .exam-grammar-workspace { margin-top: 48px; }
   .exam-prompt { font-size: 29px; }
   .exam-option { font-size: 21px; padding: 16px 19px; }
+  .exam-batch-workspace { margin-top: 82px; }
+  .exam-batch-grid, .exam-batch-workspace.layout-04 .exam-batch-grid, .exam-batch-workspace.layout-10 .exam-batch-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .exam-batch-card { padding:24px; }
 }
 @media (max-width: 560px) {
   .examination-page { padding: 24px 16px 210px; }
@@ -118,6 +184,7 @@
   .exam-word-back blockquote { font-size: 20px; line-height: 1.55; }
   .exam-pager { gap: 14px; margin-top: 22px; }
   .exam-pager button { min-width: 97px; padding-inline: 11px; font-size: 16px; }
+  .exam-pager .exam-random-entry, .exam-pager .exam-full-list-entry { min-width: 97px; }
   .exam-pager output { min-width: 54px; font-size: 18px; }
   .exam-grammar-header > p:first-child { font-size: 18px; }
   .exam-grammar-workspace { margin-top: 38px; }
@@ -127,6 +194,17 @@
   .exam-option { border-radius: 22px; min-height: 60px; padding: 15px 18px; font-size: 20px; }
   .exam-feedback { padding: 20px 18px; font-size: 16px; }
   .exam-coming-soon { margin: 22svh auto; }
+  .exam-batch-workspace { margin-top:70px; }
+  .exam-batch-card { padding:22px 18px 25px; border-radius:26px; }
+  .exam-batch-card header h1 { font-size:25px; }
+  .exam-batch-card header>span { font-size:18px; }
+  .exam-batch-card header p { font-size:12px; }
+  .exam-batch-grid, .exam-batch-workspace.layout-02 .exam-batch-grid, .exam-batch-workspace.layout-03 .exam-batch-grid, .exam-batch-workspace.layout-06 .exam-batch-grid, .exam-batch-workspace.layout-08 .exam-batch-grid, .exam-batch-workspace.layout-10 .exam-batch-grid { grid-template-columns:1fr; }
+  .exam-batch-item { min-height:60px; }
+  .exam-batch-word { font-size:22px; }
+  .exam-batch-workspace .exam-pager { gap:10px; }
+  .exam-batch-workspace .exam-pager button { min-width:110px; font-size:14px; }
+  .exam-batch-workspace .exam-pager output { min-width:120px; font-size:14px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .examination-page * { scroll-behavior: auto; }
@@ -142,6 +220,8 @@
 @media (max-width: 560px) {
   .exam-pager { gap: 10px; }
   .exam-pager output { min-width: 68px; }
+  .exam-pager .exam-random-entry span, .exam-pager .exam-full-list-entry span { display: none; }
+  .exam-pager .exam-random-entry, .exam-pager .exam-full-list-entry { min-width: 52px; padding-inline: 9px; }
 }
 @media (max-width: 360px) {
 }

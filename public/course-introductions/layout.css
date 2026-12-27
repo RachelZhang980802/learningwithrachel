@@ -111,3 +111,27 @@
   outline: 2px solid #fff;
   outline-offset: 2px;
 }
+
+.full-slide .native-deck {
+  position: absolute;
+  z-index: 1;
+  top: max(12px, env(safe-area-inset-top));
+  right: max(12px, env(safe-area-inset-right));
+  padding: 8px 12px;
+  border: 1px solid rgb(255 255 255 / 42%);
+  border-radius: 7px;
+  color: #fff;
+  background: rgb(0 0 0 / 70%);
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.full-slide .native-deck:hover,
+.full-slide .native-deck:focus-visible { background: rgb(0 0 0 / 88%); }
+.full-slide:has(.viewer:fullscreen) .native-deck { display: none; }
+
+.full-slide .native-note {
+  position: absolute; z-index: 2; top: max(52px, calc(env(safe-area-inset-top) + 52px)); right: max(12px, env(safe-area-inset-right));
+  margin: 0; padding: 7px 10px; border-radius: 6px; color: #fff; background: rgb(0 0 0 / 64%); font-size: 12px;
+}
+.full-slide:has(.viewer:fullscreen) .native-note { display: none; }

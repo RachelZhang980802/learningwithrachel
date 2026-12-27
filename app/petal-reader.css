@@ -26,6 +26,8 @@
 .petal-key span:nth-child(3)::before{background:#ac7900}
 .petal-key span:nth-child(4)::before{height:10px;vertical-align:1px;border:1px solid #84919e;background:none}
 .petal-key button:last-child{margin-left:auto;color:#922f38;font:34px/1 Georgia,serif}
+.petal-key .petal-note-toggle{margin-left:auto;padding:5px 10px;border:1px solid #9a6b73;border-radius:999px;background:#fffaf8;color:#922f38;font:600 12px/1 Arial,sans-serif;letter-spacing:.14em;cursor:pointer}
+.petal-key .petal-note-toggle[aria-pressed=true]{background:#922f38;color:#fffaf8}
 .petal-paragraph,.petal-line{display:grid;grid-template-columns:31px minmax(0,1fr)}
 .petal-paragraph{font-size:clamp(20px,1.95vw,25px);line-height:2.04;margin-bottom:42px}
 .petal-line{grid-template-columns:45px minmax(0,1fr);margin-bottom:14px}

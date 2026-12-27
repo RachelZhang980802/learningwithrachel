@@ -358,7 +358,13 @@ function Header({ view, onNavigate, onHome }: { view: View; onNavigate: (view: V
           <a key={href} href={href} className={label === "Writing" ? "is-current" : undefined}>{label}</a>
         )) : <>
         <button onClick={onHome ?? (() => onNavigate("library"))}>Home</button>
-        <a href="/course-introductions/integrated/index.html">Course Introduction</a>
+        <details className="course-term-menu">
+          <summary>Course Introduction</summary>
+          <div className="course-term-menu-list" role="menu" aria-label="Course terms">
+            <a href="/course-introductions/term-one/index.html" role="menuitem">Term One</a>
+            <a href="/course-introductions/term-two/index.html" role="menuitem">Term Two</a>
+          </div>
+        </details>
         {(["library", "guide", "index", "about"] as View[]).map((item) => (
           <button key={item} className={view === item ? "is-current" : ""} onClick={() => item === "about" ? window.location.assign("/examination") : onNavigate(item)}>
             {item === "about" ? "Examination" : item === "guide" ? "Inquire Lab" : item === "index" ? "Writing" : item[0].toUpperCase() + item.slice(1)}
@@ -650,7 +656,10 @@ export default function Home() {
             <button onClick={previous} aria-label="Previous text"><Arrow direction="left" /></button>
             <div aria-live={playing ? "off" : "polite"} aria-atomic="true">
               <span>{current.number} / 10</span>
-              <button className="lily-title" data-long={current.title.length > 18} onClick={() => openReading(active)}>{current.title}</button>
+              <div className="lily-title-row">
+                <button className="lily-title" data-long={current.title.length > 18} onClick={() => openReading(active)}>{current.title}</button>
+                <a className="lily-quiz-mark" href={`/examination?mode=word&article=${current.number}`} aria-label={`Open Article ${current.number} random word quiz`}>〄</a>
+              </div>
               <em>{current.author}</em>
             </div>
             <button onClick={next} aria-label="Next text"><Arrow direction="right" /></button>

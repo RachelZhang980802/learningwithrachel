@@ -32,17 +32,19 @@
   flex:1 1 auto;
   justify-content:space-between;
   gap:4px;
-  overflow-x:auto;
+  overflow:visible;
   scrollbar-width:none;
 }
-.library-page.library-art .site-header nav :is(a,button) {
+.library-page.library-art .site-header nav :is(a,button),
+.library-page.library-art .site-header nav .course-term-menu>summary {
   flex:none;
   white-space:nowrap;
   color:inherit;
   font-size:clamp(12px,1.6vw,14px);
   padding:10px 8px;
 }
-.library-page.library-art .site-header nav :is(a,button):is(:hover,.is-current,:focus-visible) {color:var(--ice);background:transparent}
+.library-page.library-art .site-header nav :is(a,button):is(:hover,.is-current,:focus-visible),
+.library-page.library-art .site-header nav .course-term-menu>summary:is(:hover,:focus-visible) {color:var(--ice);background:transparent}
 .library-art .site-header nav :is(a,button)::after {background:var(--ice);box-shadow:none}
 @media(max-width:850px) {
   .library-page.library-art > .site-header {padding:0 12px;gap:8px}
@@ -95,6 +97,9 @@
 .lily-controls div>span {font:400 max(11px,.9cqw) LibraryCinzel,serif;color:#9ebddb;letter-spacing:.2em}
 .lily-controls .lily-title {display:block;margin:.4cqw auto;color:#e8f1ff;font:400 3.55cqw/1.1 LibraryCinzel,serif;text-wrap:balance}
 .lily-controls .lily-title[data-long=true] {font-size:max(15px,1.5cqw)}
+.lily-title-row {display:flex;align-items:center;justify-content:center;gap:1cqw}
+.lily-quiz-mark {display:inline-grid;place-items:center;width:max(28px,2.6cqw);height:max(28px,2.6cqw);border:1px solid #c4dcf57a;border-radius:50%;color:var(--ice);font:400 max(16px,1.8cqw)/1 Arial,sans-serif;text-decoration:none;transition:background .2s,transform .2s}
+.lily-quiz-mark:hover,.lily-quiz-mark:focus-visible {background:#c2d6ee25;transform:scale(1.08)}
 .lily-controls em {display:block;color:#adc2d7;font:italic max(17px,1.75cqw)/1.2 LibraryItalic,serif}
 .lily-dots .lily-playback {width:32px;color:var(--ice)}
 .lily-dots {display:flex;justify-content:center;position:relative;margin-top:.6cqw}
