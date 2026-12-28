@@ -42,6 +42,19 @@ for (const { id, title } of catalog) {
       assert.ok(questions.every(t => t.children?.attached?.length), "Every blank is a branch with visible supporting details");
       return;
     }
+    if (id === "05") {
+      assert.equal(map.interactiveSvg, "05-Courage-interactive.svg");
+      assert.deepEqual(map.pages, []);
+      assert.match(await readFile(new URL(map.interactiveSvg, originals), "utf8"), /<svg\b/);
+      assert.equal(map.gaps.length, 10);
+      assert.equal(map.details.length, 53);
+      for (const gap of map.gaps) {
+        assert.ok(gap.cue && gap.answer && gap.answerImage);
+        await access(new URL(gap.answerImage, originals));
+      }
+      assert.equal(new Set(map.gaps.map(g => g.answer)).size, 10);
+      return;
+    }
     assert.equal(map.pages.length, id === "07" ? 2 : 1);
     for (const page of map.pages) await access(new URL(page.file, originals));
     assert.equal(map.gaps.length, 10);
@@ -62,7 +75,7 @@ test("each multiline source topic has one answer box from its first line through
     "01": [[655, 126], [814, 178]],
     "02": [[654, 682], [728, 694]],
     "03": [[640, 359], [705, 373]],
-    "05": [[507, 490], [720, 548]],
+    "05": [[520, 450], [730, 510]],
     "06": [[700, 19], [776, 32]],
     "07": [[866, 2993], [1192, 3164]],
     "08": [[1410, 562], [2140, 930]],

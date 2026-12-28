@@ -4459,1055 +4459,668 @@
   },
   "05": {
     "title": "Courage",
-    "width": 3586,
-    "height": 3122,
+    "width": 4083,
+    "height": 3183,
     "paper": "#effff8",
     "markerSize": 35,
-    "pages": [
-      {
-        "file": "05.png",
-        "box": [
-          0.0,
-          0.0,
-          3586.0,
-          3122.0
-        ]
-      }
-    ],
     "gaps": [
       {
         "box": [
-          484,
-          456,
-          308,
-          119
+          505.0,
+          442.5,
+          250.0,
+          80.0
         ],
-        "answer": "Akira’s arrival (paras. 1–2)",
-        "cue": "Which event opens the story and interrupts the household’s quiet evening?",
-        "labels": [
-          {
-            "box": [
-              504.08,
-              472.5,
-              253.19,
-              40.0
-            ],
-            "paper": "#8ede99",
-            "ink": "#101b13",
-            "font": "bold 36.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Akira’s arrival"
-          },
-          {
-            "box": [
-              534.85,
-              517.41,
-              207.29,
-              54.5
-            ],
-            "paper": "#8ede99",
-            "ink": "#101b13",
-            "font": "bold 33.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "(paras. 1–2)"
-          }
-        ]
+        "answer": "Part I · Arrival (paras. 1–2)",
+        "cue": "Which section introduces Akira’s arrival and the Fuji household?",
+        "target": "Part I · Arrival (paras. 1–2)",
+        "answerImage": "05-Courage-answer-0.png"
       },
       {
         "box": [
-          2456,
-          192,
-          287,
-          80.52
+          2200.0,
+          190.0,
+          637.5,
+          60.0
         ],
-        "answer": "A break with tradition He comes in person.",
-        "cue": "What does Akira’s decision to come in person represent?",
-        "labels": [
-          {
-            "box": [
-              2456,
-              192,
-              287,
-              42
-            ],
-            "paper": "#f2f7d0",
-            "ink": "#101b13",
-            "font": "bold 25.8px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "A break with tradition"
-          },
-          {
-            "box": [
-              2484.72,
-              238.25,
-              232.34,
-              34.27
-            ],
-            "paper": "#f2f7d0",
-            "ink": "#101b13",
-            "font": "bold 23.1px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "He comes in person."
-          }
-        ]
+        "answer": "breaks with convention by coming in person",
+        "cue": "What does Akira’s direct visit break?",
+        "target": "breaks with convention by coming in person",
+        "answerImage": "05-Courage-answer-1.png"
       },
       {
         "box": [
-          484,
-          1730,
-          430,
-          120
+          505.0,
+          1607.5,
+          372.5,
+          77.5
         ],
-        "answer": "The proposal (paras. 3–23)",
+        "answer": "Part II · The Proposal (paras. 3–23)",
         "cue": "What is the central event of paragraphs 3–23?",
-        "labels": [
-          {
-            "box": [
-              498.87,
-              1744.5,
-              383.49,
-              50.0
-            ],
-            "paper": "#2cd551",
-            "ink": "#101b13",
-            "font": "bold 36.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "The proposal"
-          },
-          {
-            "box": [
-              571.84,
-              1791.43,
-              268.82,
-              50.07
-            ],
-            "paper": "#2cd551",
-            "ink": "#101b13",
-            "font": "bold 34.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "(paras. 3–23)"
-          }
-        ]
+        "target": "Part II · The Proposal (paras. 3–23)",
+        "answerImage": "05-Courage-answer-2.png"
       },
       {
         "box": [
-          2239.33,
-          1142.07,
-          368.83,
-          44.69
+          2187.5,
+          880.0,
+          555.0,
+          60.0
         ],
-        "answer": "Chie’s reluctance",
-        "cue": "What attitude does Naomi challenge when she urges her mother to see the visitor?",
-        "labels": [
-          {
-            "box": [
-              2239.33,
-              1142.07,
-              368.83,
-              44.69
-            ],
-            "paper": "#e4f4cf",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Chie’s reluctance"
-          }
-        ]
+        "answer": "read together at a low table warmed by a charcoal brazier",
+        "cue": "What are Chie and Naomi doing before Akira enters?",
+        "target": "read together at a low table warmed by a charcoal brazier",
+        "answerImage": "05-Courage-answer-3.png"
       },
       {
         "box": [
-          2494.65,
-          1572.03,
-          129.09,
-          35.27
+          2160.0,
+          1240.0,
+          265.0,
+          30.0
         ],
-        "answer": "Urgency",
-        "cue": "What accounts for Akira’s decision to bypass the usual go-between?"
+        "answer": "Akira’s Appearance",
+        "cue": "How is Akira presented when Chie meets him?",
+        "target": "Akira’s Appearance",
+        "answerImage": "05-Courage-answer-4.png"
       },
       {
         "box": [
-          2677.07,
-          1688.98,
-          363.78,
-          46.34
+          2160.0,
+          1652.5,
+          215.0,
+          32.5
         ],
-        "answer": "Parental approval",
-        "cue": "What does Akira still seek from Chie despite his unconventional approach?",
-        "labels": [
-          {
-            "box": [
-              2677.07,
-              1688.98,
-              363.78,
-              46.34
-            ],
-            "paper": "#e4f4cf",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Parental approval"
-          }
-        ]
+        "answer": "Akira’s Purpose",
+        "cue": "What two purposes bring Akira to the Fuji residence?",
+        "target": "Akira’s Purpose",
+        "answerImage": "05-Courage-answer-5.png"
       },
       {
         "box": [
-          2307.51,
-          2104.16,
-          581.56,
-          107.34
+          1935.0,
+          1937.5,
+          440.0,
+          45.0
         ],
-        "answer": "Maternal amusement",
-        "cue": "How does Chie initially interpret his earnest speech before she understands what he wants?",
-        "labels": [
-          {
-            "box": [
-              2307.51,
-              2104.16,
-              581.56,
-              107.34
-            ],
-            "paper": "#e4f4cf",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Maternal amusement"
-          }
-        ]
+        "answer": "Chie’s Changing Response",
+        "cue": "How does Chie’s attitude change during the proposal?",
+        "target": "Chie’s Changing Response",
+        "answerImage": "05-Courage-answer-6.png"
       },
       {
         "box": [
-          484,
-          2711,
-          462,
-          167
+          1580.0,
+          2350.0,
+          470.0,
+          60.0
         ],
-        "answer": "After the visit Confrontation (paras. 24–32)",
-        "cue": "What follows the proposal when mother and daughter finally face each other?",
-        "labels": [
-          {
-            "box": [
-              498.87,
-              2719.17,
-              419.98,
-              50.33
-            ],
-            "paper": "#00a99d",
-            "ink": "#101b13",
-            "font": "bold 37.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "After the visit"
-          },
-          {
-            "box": [
-              592.69,
-              2771.29,
-              247.97,
-              39.48
-            ],
-            "paper": "#00a99d",
-            "ink": "#101b13",
-            "font": "bold 32.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Confrontation"
-          },
-          {
-            "box": [
-              577.06,
-              2818.2,
-              279.25,
-              50.3
-            ],
-            "paper": "#00a99d",
-            "ink": "#101b13",
-            "font": "bold 32.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "(paras. 24–32)"
-          }
-        ]
+        "answer": "After Akira’s Departure",
+        "cue": "What follows Akira’s departure?",
+        "target": "After Akira’s Departure",
+        "answerImage": "05-Courage-answer-7.png"
       },
       {
         "box": [
-          1629.56,
-          2599.46,
-          472.78,
-          75.81
+          505.0,
+          2587.5,
+          370.0,
+          120.0
         ],
-        "answer": "Chie’s disbelief",
-        "cue": "What makes Chie expect her daughter to laugh at the idea of the marriage?",
-        "labels": [
-          {
-            "box": [
-              1629.56,
-              2599.46,
-              472.78,
-              75.81
-            ],
-            "paper": "#f2eef1",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Chie’s disbelief"
-          }
-        ]
+        "answer": "Part III · Aftermath / Confrontation (paras. 24–32)",
+        "cue": "What does the final section show?",
+        "target": "Part III · Aftermath / Confrontation (paras. 24–32)",
+        "answerImage": "05-Courage-answer-8.png"
       },
       {
         "box": [
-          1869.68,
-          2906.5,
-          440.83,
-          40.0
+          1817.5,
+          2777.5,
+          432.5,
+          30.0
         ],
-        "answer": "Naomi’s resolve",
-        "cue": "What does Naomi reveal when she tells her mother that she intends to marry him?",
-        "labels": [
-          {
-            "box": [
-              1869.68,
-              2906.5,
-              440.83,
-              40.0
-            ],
-            "paper": "#f2eef1",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Naomi’s resolve"
-          }
-        ]
+        "answer": "insists that she will marry Akira",
+        "cue": "What does Naomi finally declare?",
+        "target": "insists that she will marry Akira",
+        "answerImage": "05-Courage-answer-9.png"
       }
     ],
     "details": [
       {
         "box": [
-          2047.7,
-          218.6,
-          194.25,
-          26.7
+          140.0,
+          1532.5,
+          242.5,
+          65.0
         ],
-        "answer": "Akira Shinoda"
+        "answer": "Courage",
+        "answerImage": "05-Courage-answer-10.png"
       },
       {
         "box": [
-          1838.38,
-          348.08,
-          154.32,
-          36.02
+          847.5,
+          450.0,
+          265.0,
+          62.5
         ],
-        "answer": "characters"
+        "answer": "Setting the Scene",
+        "answerImage": "05-Courage-answer-11.png"
       },
       {
         "box": [
-          2234.54,
-          363.34,
-          341.79,
-          71.29
+          1112.5,
+          450.0,
+          565.0,
+          62.5
         ],
-        "answer": "She reads the calling card. Wary but curious",
-        "labels": [
-          {
-            "box": [
-              2234.54,
-              363.34,
-              341.79,
-              34.27
-            ],
-            "paper": "#f2f7d0",
-            "ink": "#101b13",
-            "font": "bold 25.2px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "She reads the calling card."
-          },
-          {
-            "box": [
-              2291.34,
-              395.02,
-              228.3,
-              39.61
-            ],
-            "paper": "#f2f7d0",
-            "ink": "#101b13",
-            "font": "bold 26.6px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Wary but curious"
-          }
-        ]
+        "answer": "Akira arrives at the Fuji household on a winter’s eve",
+        "answerImage": "05-Courage-answer-12.png"
       },
       {
         "box": [
-          2042.49,
-          379.7,
-          136.92,
-          32.6
+          1732.5,
+          340.0,
+          150.0,
+          32.5
         ],
-        "answer": "Chie Fuji"
+        "answer": "Characters",
+        "answerImage": "05-Courage-answer-13.png"
       },
       {
         "box": [
-          2239.75,
-          457.16,
-          560.71,
-          75.97
+          1937.5,
+          190.0,
+          262.5,
+          60.0
         ],
-        "answer": "She brings the card and observes the formalities.",
-        "labels": [
-          {
-            "box": [
-              2239.75,
-              457.16,
-              560.71,
-              75.97
-            ],
-            "paper": "#f2f7d0",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "She brings the card and observes\nthe formalities."
-          }
-        ]
+        "answer": "Akira Shinoda",
+        "answerImage": "05-Courage-answer-14.png"
       },
       {
         "box": [
-          1150.4,
-          478.01,
-          623.25,
-          77.49
+          1937.5,
+          340.0,
+          200.0,
+          32.5
         ],
-        "answer": "Akira visits the Fuji household on a winter evening.",
-        "labels": [
-          {
-            "box": [
-              1150.4,
-              478.01,
-              623.25,
-              77.49
-            ],
-            "paper": "#f2f7d0",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Akira visits the Fuji household\non a winter evening."
-          }
-        ]
+        "answer": "The maid",
+        "answerImage": "05-Courage-answer-15.png"
       },
       {
         "box": [
-          2047.53,
-          478.52,
-          126.83,
-          33.24
+          2137.5,
+          340.0,
+          307.5,
+          32.5
         ],
-        "answer": "The maid"
+        "answer": "delivers the calling card",
+        "answerImage": "05-Courage-answer-16.png"
       },
       {
         "box": [
-          843.68,
-          499.7,
-          288.07,
-          37.6
+          1937.5,
+          422.5,
+          125.0,
+          30.0
         ],
-        "answer": "Setting the scene"
+        "answer": "Chie Fuji",
+        "answerImage": "05-Courage-answer-17.png"
       },
       {
         "box": [
-          2244.96,
-          634.37,
-          571.13,
-          71.13
+          2115.0,
+          395.0,
+          327.5,
+          30.0
         ],
-        "answer": "Cold rain outside, warmth inside: the meeting takes place at the threshold.",
-        "labels": [
-          {
-            "box": [
-              2244.96,
-              634.37,
-              571.13,
-              71.13
-            ],
-            "paper": "#f2f7d0",
-            "ink": "#101b13",
-            "font": "bold 27.5px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Cold rain outside, warmth inside:\nthe meeting takes place at the threshold."
-          }
-        ]
+        "answer": "receives his calling card",
+        "answerImage": "05-Courage-answer-18.png"
       },
       {
         "box": [
-          1839.21,
-          656.41,
-          100.43,
-          31.87
+          2115.0,
+          450.0,
+          405.0,
+          30.0
         ],
-        "answer": "setting"
+        "answer": "reacts with cautious curiosity",
+        "answerImage": "05-Courage-answer-19.png"
       },
       {
         "box": [
-          2239.75,
-          973.15,
-          519.01,
-          39.48
+          1732.5,
+          595.0,
+          167.5,
+          30.0
         ],
-        "answer": "Reading together by the brazier",
-        "labels": [
-          {
-            "box": [
-              2239.75,
-              973.15,
-              519.01,
-              39.48
-            ],
-            "paper": "#e4f4cf",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Reading together by the brazier"
-          }
-        ]
+        "answer": "Setting",
+        "answerImage": "05-Courage-answer-20.png"
       },
       {
         "box": [
-          1959.09,
-          974.35,
-          220.31,
-          31.95
+          1900.0,
+          595.0,
+          550.0,
+          30.0
         ],
-        "answer": "Chie and Naomi"
+        "answer": "a cold, rainy winter’s eve",
+        "answerImage": "05-Courage-answer-21.png"
       },
       {
         "box": [
-          1603.86,
-          1093.02,
-          300.1,
-          29.48
+          947.5,
+          1615.0,
+          555.0,
+          60.0
         ],
-        "answer": "Before the meeting",
-        "labels": [
-          {
-            "box": [
-              1603.86,
-              1093.02,
-              300.1,
-              29.48
-            ],
-            "paper": "#ffffff",
-            "ink": "#101b13",
-            "font": "bold 27.1px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Before the meeting"
-          }
-        ]
+        "answer": "Akira makes a direct proposal at the Fuji residence",
+        "answerImage": "05-Courage-answer-22.png"
       },
       {
         "box": [
-          1959.09,
-          1151.56,
-          220.31,
-          26.74
+          1580.0,
+          880.0,
+          320.0,
+          60.0
         ],
-        "answer": "Chie's response"
+        "answer": "Before Akira Arrives",
+        "answerImage": "05-Courage-answer-23.png"
       },
       {
         "box": [
-          2105.03,
-          1208.7,
-          324.56,
-          37.6
+          1900.0,
+          880.0,
+          287.5,
+          60.0
         ],
-        "answer": "urges her mother to go"
+        "answer": "Chie and Naomi",
+        "answerImage": "05-Courage-answer-24.png"
       },
       {
         "box": [
-          1959.09,
-          1214.1,
-          90.01,
-          26.66
+          1580.0,
+          1575.0,
+          280.0,
+          32.5
         ],
-        "answer": "Naomi"
+        "answer": "Chie Invites Akira In",
+        "answerImage": "05-Courage-answer-25.png"
       },
       {
         "box": [
-          2541.55,
-          1312.7,
-          238.66,
-          100.06
+          1935.0,
+          1075.0,
+          390.0,
+          32.5
         ],
-        "answer": "neatly dressed Student uniform serious",
-        "labels": [
-          {
-            "box": [
-              2541.55,
-              1344.22,
-              238.66,
-              38.97
-            ],
-            "paper": "#e4f4cf",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Student uniform"
-          }
-        ]
+        "answer": "Chie’s Initial Response",
+        "answerImage": "05-Courage-answer-26.png"
       },
       {
         "box": [
-          2224.06,
-          1346.93,
-          263.49,
-          39.28
+          2325.0,
+          1075.0,
+          527.5,
+          32.5
         ],
-        "answer": "Akira's appearance"
+        "answer": "hesitates to meet a guest in such weather",
+        "answerImage": "05-Courage-answer-27.png"
       },
       {
         "box": [
-          2032.06,
-          1386.1,
-          79.58,
-          26.66
+          1935.0,
+          1130.0,
+          390.0,
+          30.0
         ],
-        "answer": "Akira"
+        "answer": "Naomi’s Initial Response",
+        "answerImage": "05-Courage-answer-28.png"
       },
       {
         "box": [
-          2495.15,
-          1447.44,
-          404.34,
-          34.27
+          2325.0,
+          1130.0,
+          440.0,
+          30.0
         ],
-        "answer": "Soft-spoken and deferential",
-        "labels": [
-          {
-            "box": [
-              2495.15,
-              1447.44,
-              404.34,
-              34.27
-            ],
-            "paper": "#e4f4cf",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Soft-spoken and deferential"
-          }
-        ]
+        "answer": "urges her mother to receive him",
+        "answerImage": "05-Courage-answer-29.png"
       },
       {
         "box": [
-          2209.28,
-          1474.7,
-          225.53,
-          31.87
+          1935.0,
+          1330.0,
+          77.5,
+          32.5
         ],
-        "answer": "Akira’s manner"
+        "answer": "Akira",
+        "answerImage": "05-Courage-answer-30.png"
       },
       {
         "box": [
-          2500.36,
-          1504.5,
-          404.34,
-          40.0
+          2480.0,
+          1205.0,
+          222.5,
+          30.0
         ],
-        "answer": "He apologizes for the intrusion.",
-        "labels": [
-          {
-            "box": [
-              2500.36,
-              1504.5,
-              404.34,
-              40.0
-            ],
-            "paper": "#e4f4cf",
-            "ink": "#101b13",
-            "font": "bold 25.8px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "He apologizes for the intrusion."
-          }
-        ]
+        "answer": "slim and serious",
+        "answerImage": "05-Courage-answer-31.png"
       },
       {
         "box": [
-          2656.45,
-          1562.18,
-          514.47,
-          46.1
+          2480.0,
+          1260.0,
+          525.0,
+          60.0
         ],
-        "answer": "A job offer in Seattle",
-        "labels": [
-          {
-            "box": [
-              2656.45,
-              1562.18,
-              514.47,
-              46.1
-            ],
-            "paper": "#e4f4cf",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "A job offer in Seattle"
-          }
-        ]
+        "answer": "neatly dressed in a black military-style student uniform",
+        "answerImage": "05-Courage-answer-32.png"
       },
       {
         "box": [
-          2218.59,
-          1611.53,
-          227.49,
-          45.73
+          2160.0,
+          1425.0,
+          210.0,
+          30.0
         ],
-        "answer": "Akira's purpose"
+        "answer": "Akira’s Manner",
+        "answerImage": "05-Courage-answer-33.png"
       },
       {
         "box": [
-          101,
-          1587,
-          327,
-          139
+          2425.0,
+          1345.0,
+          160.0,
+          30.0
         ],
-        "answer": "Courage"
+        "answer": "soft-spoken",
+        "answerImage": "05-Courage-answer-34.png"
       },
       {
         "box": [
-          2661.94,
-          1629.5,
-          341.79,
-          35.0
+          2425.0,
+          1397.5,
+          100.0,
+          32.5
         ],
-        "answer": "He asks to marry Naomi.",
-        "labels": [
-          {
-            "box": [
-              2661.94,
-              1629.5,
-              341.79,
-              35.0
-            ],
-            "paper": "#e4f4cf",
-            "ink": "#101b13",
-            "font": "bold 27.3px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "He asks to marry Naomi."
-          }
-        ]
+        "answer": "refined",
+        "answerImage": "05-Courage-answer-35.png"
       },
       {
         "box": [
-          2501.16,
-          1662.33,
-          121.28,
-          31.87
+          2425.0,
+          1452.5,
+          150.0,
+          30.0
         ],
-        "answer": "Proposal"
+        "answer": "deferential",
+        "answerImage": "05-Courage-answer-36.png"
       },
       {
         "box": [
-          941.91,
-          1754.5,
-          591.98,
-          71.21
+          2425.0,
+          1507.5,
+          390.0,
+          30.0
         ],
-        "answer": "Akira explains why he has come and asks for Naomi’s hand.",
-        "labels": [
-          {
-            "box": [
-              941.91,
-              1754.5,
-              591.98,
-              71.21
-            ],
-            "paper": "#effff8",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Akira explains why he has come\nand asks for Naomi’s hand."
-          }
-        ]
+        "answer": "apologizes for the disruption",
+        "answerImage": "05-Courage-answer-37.png"
       },
       {
         "box": [
-          1603.86,
-          1770.5,
-          289.67,
-          34.36
+          2430.0,
+          1562.5,
+          320.0,
+          60.0
         ],
-        "answer": "Chie invites Akira inside",
-        "labels": [
-          {
-            "box": [
-              1603.86,
-              1770.5,
-              289.67,
-              34.36
-            ],
-            "paper": "#effff8",
-            "ink": "#101b13",
-            "font": "bold 24.3px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Chie invites Akira inside"
-          }
-        ]
+        "answer": "Career Opportunity",
+        "answerImage": "05-Courage-answer-38.png"
       },
       {
         "box": [
-          1994.78,
-          1781.01,
-          477.31,
-          34.49
+          2750.0,
+          1562.5,
+          525.0,
+          60.0
         ],
-        "answer": "Chie sees him as a child",
-        "labels": [
-          {
-            "box": [
-              1994.78,
-              1781.01,
-              477.31,
-              34.49
-            ],
-            "paper": "#b7c82b",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Chie sees him as a child"
-          }
-        ]
+        "answer": "has received an offer to serve Seattle’s Japanese community as a dentist",
+        "answerImage": "05-Courage-answer-39.png"
       },
       {
         "box": [
-          2312.72,
-          1848.5,
-          331.37,
-          40.0
+          2430.0,
+          1730.0,
+          122.5,
+          32.5
         ],
-        "answer": "She notices his reflection.",
-        "labels": [
-          {
-            "box": [
-              2312.72,
-              1848.5,
-              331.37,
-              40.0
-            ],
-            "paper": "#e4f4cf",
-            "ink": "#101b13",
-            "font": "bold 25.2px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "She notices his reflection."
-          }
-        ]
+        "answer": "Proposal",
+        "answerImage": "05-Courage-answer-40.png"
       },
       {
         "box": [
-          2307.51,
-          1911.31,
-          576.34,
-          80.35
+          2630.0,
+          1705.0,
+          300.0,
+          30.0
         ],
-        "answer": "His sincerity begins to win her over.",
-        "labels": [
-          {
-            "box": [
-              2307.51,
-              1911.31,
-              576.34,
-              80.35
-            ],
-            "paper": "#e4f4cf",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "His sincerity begins\nto win her over."
-          }
-        ]
+        "answer": "asks for Naomi’s hand",
+        "answerImage": "05-Courage-answer-41.png"
       },
       {
         "box": [
-          2000.79,
-          1917.7,
-          220.31,
-          31.9
+          2630.0,
+          1757.5,
+          397.5,
+          32.5
         ],
-        "answer": "Chie's response"
+        "answer": "seeks Chie’s parental consent",
+        "answerImage": "05-Courage-answer-42.png"
       },
       {
         "box": [
-          2307.51,
-          2010.34,
-          550.28,
-          71.16
+          3155.0,
+          1730.0,
+          217.5,
+          32.5
         ],
-        "answer": "She congratulates him but wonders what the job has to do with her.",
-        "labels": [
-          {
-            "box": [
-              2307.51,
-              2010.34,
-              550.28,
-              71.16
-            ],
-            "paper": "#e4f4cf",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "She congratulates him but wonders\nwhat the job has to do with her."
-          }
-        ]
+        "answer": "possible results",
+        "answerImage": "05-Courage-answer-43.png"
       },
       {
         "box": [
-          2306.5,
-          2239.5,
-          590.0,
-          113.47
+          3435.0,
+          1652.5,
+          517.5,
+          90.0
         ],
-        "answer": "She suddenly feels the cold when he asks to marry Naomi.",
-        "labels": [
-          {
-            "box": [
-              2306.5,
-              2239.5,
-              590.0,
-              113.47
-            ],
-            "paper": "#e4f4cf",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "She suddenly feels the cold\nwhen he asks to marry Naomi."
-          }
-        ]
+        "answer": "with Chie’s consent, he will become Naomi’s yoshi and they will live in the House of Fuji",
+        "answerImage": "05-Courage-answer-44.png"
       },
       {
         "box": [
-          2938.5,
-          2265.5,
-          503.0,
-          81.0
+          3435.0,
+          1765.0,
+          525.0,
+          62.5
         ],
-        "answer": "She doubts that the marriage is possible.",
-        "labels": [
-          {
-            "box": [
-              2938.5,
-              2265.5,
-              503.0,
-              81.0
-            ],
-            "paper": "#e4f4cf",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "She doubts that the\nmarriage is possible."
-          }
-        ]
+        "answer": "without Chie’s consent, he will go to America to secure a home for his bride",
+        "answerImage": "05-Courage-answer-45.png"
       },
       {
         "box": [
-          2156.35,
-          2411.43,
-          602.4,
-          107.47
+          2375.0,
+          1937.5,
+          517.5,
+          45.0
         ],
-        "answer": "Akira leaves as gracefully as a cat, taking Chie’s peace of mind with him.",
-        "labels": [
-          {
-            "box": [
-              2156.35,
-              2411.43,
-              602.4,
-              107.47
-            ],
-            "paper": "#e4f4cf",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Akira leaves as gracefully as a cat,\ntaking Chie’s peace of mind with him."
-          }
-        ]
+        "answer": "notices Akira’s appearance and sincerity",
+        "answerImage": "05-Courage-answer-46.png"
       },
       {
         "box": [
-          1608.5,
-          2448.74,
-          243.0,
-          39.94
+          2347.5,
+          2007.5,
+          762.5,
+          30.0
         ],
-        "answer": "After Akira leaves",
-        "labels": [
-          {
-            "box": [
-              1608.5,
-              2448.74,
-              243.0,
-              39.94
-            ],
-            "paper": "#ffffff",
-            "ink": "#101b13",
-            "font": "bold 26.1px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "After Akira leaves"
-          }
-        ]
+        "answer": "begins to like him because of his sincerity and politeness",
+        "answerImage": "05-Courage-answer-47.png"
       },
       {
         "box": [
-          1879.3,
-          2449.7,
-          216.4,
-          37.6
+          2347.5,
+          2060.0,
+          945.0,
+          62.5
         ],
-        "answer": "Chie’s response"
+        "answer": "regards his earnest formal speech as a child’s concern with an “adult” matter",
+        "answerImage": "05-Courage-answer-48.png"
       },
       {
         "box": [
-          1500.42,
-          2673.47,
-          69.16,
-          26.66
+          2347.5,
+          2145.0,
+          790.0,
+          32.5
         ],
-        "answer": "Chie"
+        "answer": "takes his urgent announcement with maternal amusement",
+        "answerImage": "05-Courage-answer-49.png"
       },
       {
         "box": [
-          1629.92,
-          2703.5,
-          534.65,
-          72.5
+          2347.5,
+          2200.0,
+          820.0,
+          30.0
         ],
-        "answer": "She dismisses the match as preposterous.",
-        "labels": [
-          {
-            "box": [
-              1629.92,
-              2703.5,
-              534.65,
-              72.5
-            ],
-            "paper": "#f2eef1",
-            "ink": "#101b13",
-            "font": "bold 28.0px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "She dismisses the match\nas preposterous."
-          }
-        ]
+        "answer": "feels the damp chill of the night when he reveals his proposal",
+        "answerImage": "05-Courage-answer-50.png"
       },
       {
         "box": [
-          983.61,
-          2776.5,
-          461.67,
-          34.28
+          2347.5,
+          2255.0,
+          632.5,
+          30.0
         ],
-        "answer": "Mother and daughter face each other",
-        "labels": [
-          {
-            "box": [
-              983.61,
-              2776.5,
-              461.67,
-              34.28
-            ],
-            "paper": "#ffffff",
-            "ink": "#101b13",
-            "font": "bold 24.6px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Mother and daughter face each other"
-          }
-        ]
+        "answer": "interprets the proposal as an unrealistic match",
+        "answerImage": "05-Courage-answer-51.png"
       },
       {
         "box": [
-          1879.76,
-          2847.78,
-          149.63,
-          37.66
+          2050.0,
+          2350.0,
+          400.0,
+          60.0
         ],
-        "answer": "Calm and firm",
-        "labels": [
-          {
-            "box": [
-              1879.76,
-              2847.78,
-              149.63,
-              37.66
-            ],
-            "paper": "#f2eef1",
-            "ink": "#101b13",
-            "font": "bold 21.3px/1.05 \"Comic Sans MS\", sans-serif",
-            "text": "Calm and firm"
-          }
-        ]
+        "answer": "Akira’s Departure",
+        "answerImage": "05-Courage-answer-52.png"
       },
       {
         "box": [
-          1708.9,
-          2881.95,
-          95.22,
-          26.66
+          2450.0,
+          2350.0,
+          200.0,
+          60.0
         ],
-        "answer": "Naomi"
+        "answer": "bows and leaves",
+        "answerImage": "05-Courage-answer-53.png"
+      },
+      {
+        "box": [
+          2650.0,
+          2350.0,
+          402.5,
+          60.0
+        ],
+        "answer": "with effortless grace, like a cat making off with a stolen fish",
+        "answerImage": "05-Courage-answer-54.png"
+      },
+      {
+        "box": [
+          967.5,
+          2630.0,
+          447.5,
+          32.5
+        ],
+        "answer": "Mother–Daughter Confrontation",
+        "answerImage": "05-Courage-answer-55.png"
+      },
+      {
+        "box": [
+          1470.0,
+          2540.0,
+          62.5,
+          30.0
+        ],
+        "answer": "Chie",
+        "answerImage": "05-Courage-answer-56.png"
+      },
+      {
+        "box": [
+          1590.0,
+          2485.0,
+          715.0,
+          30.0
+        ],
+        "answer": "waits for Naomi’s laughter, but Naomi remains silent",
+        "answerImage": "05-Courage-answer-57.png"
+      },
+      {
+        "box": [
+          1590.0,
+          2540.0,
+          655.0,
+          30.0
+        ],
+        "answer": "dismisses the proposal with doubt and contempt",
+        "answerImage": "05-Courage-answer-58.png"
+      },
+      {
+        "box": [
+          1590.0,
+          2592.5,
+          1140.0,
+          32.5
+        ],
+        "answer": "draws confidence from Naomi’s steady gaze and assumes his hopes are preposterous",
+        "answerImage": "05-Courage-answer-59.png"
+      },
+      {
+        "box": [
+          1670.0,
+          2722.5,
+          90.0,
+          32.5
+        ],
+        "answer": "Naomi",
+        "answerImage": "05-Courage-answer-60.png"
+      },
+      {
+        "box": [
+          1817.5,
+          2667.5,
+          662.5,
+          32.5
+        ],
+        "answer": "reveals that she met Akira at her literary meeting",
+        "answerImage": "05-Courage-answer-61.png"
+      },
+      {
+        "box": [
+          1817.5,
+          2722.5,
+          357.5,
+          32.5
+        ],
+        "answer": "answers calmly and firmly",
+        "answerImage": "05-Courage-answer-62.png"
       }
-    ]
+    ],
+    "author": "Lydia Minatoya",
+    "xmind": "05-Courage-latest.xmind",
+    "pages": [],
+    "interactiveSvg": "05-Courage-interactive.svg"
   },
   "06": {
     "title": "Reading",

@@ -70,3 +70,29 @@ body:has(#xmind-download:not([hidden])) #feedback { max-width: min(570px, calc(1
   .interactive-pdf :is(#all-answers,#hide-answers) { width: auto; padding-inline: 5px; }
 }
 .interactive-pdf #viewport { bottom: 60px; }
+
+/* Courage-only presentation refinements. Other articles keep the original styles. */
+.interactive-pdf.xmind-thumbnail .detail-gap,
+.interactive-pdf.xmind-thumbnail .detail-gap[aria-pressed="false"] {
+  background: rgba(255,255,255,.88);
+  border: 0;
+  border-bottom: max(1px, calc(.8 * var(--screen-pixel, 1px))) solid #a47e50;
+  box-shadow: none;
+}
+.interactive-pdf.xmind-thumbnail .detail-gap[aria-pressed="true"] {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+.interactive-pdf.xmind-thumbnail .gap:not(.detail-gap)[aria-pressed="false"] {
+  background: #fff1cb;
+  color: #65420f;
+  box-shadow: inset 0 0 0 .085em #a87930;
+}
+.interactive-pdf.xmind-thumbnail .gap:not(.detail-gap)[aria-pressed="true"] {
+  background: transparent;
+  color: transparent;
+  box-shadow: none;
+  border: 0;
+}
+.answer-image { position:absolute; display:block; max-width:none; pointer-events:none; z-index:3; }

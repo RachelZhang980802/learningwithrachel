@@ -1,4 +1,6 @@
-const id = new URLSearchParams(location.search).get("article") || "01";
+const params = new URLSearchParams(location.search);
+const id = params.get("article") || "01";
+const mapRevision = params.get("rev") || "latest";
 const viewport = document.getElementById("viewport");
 const sheet = document.getElementById("sheet");
 const feedback = document.getElementById("feedback");
@@ -20,12 +22,14 @@ function display(map) {
   document.title = map.title + " · Mindmap";
   viewport.setAttribute("aria-label", map.title + " — interactive mind map");
   document.body.style.setProperty("--paper", map.paper);
+  if (map.title === "Courage" || map.pages?.some(page => page.file === "05-Courage-latest.png")) document.body.classList.add("xmind-thumbnail");
   if (window.parent !== window) window.parent.postMessage({ type: "mindmap-paper", paper: map.paper }, location.origin);
   sheet.style.width = width + "px";
   sheet.style.height = height + "px";
   let scale = 1, x = 0, y = 0, fitted = true;
   let size = [viewport.clientWidth, viewport.clientHeight];
-  const fitScale = () => Math.min((size[0] - 14) / width, (size[1] - 14) / height);
+  const fitBoost = map.title === "Courage" ? 1.28 : 1;
+  const fitScale = () => Math.min((size[0] - 14) / width, (size[1] - 14) / height) * fitBoost;
   const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
   function position() {
     // A small map stays centered. At reading scale its outer edges remain reachable.
@@ -97,7 +101,20 @@ function display(map) {
     button.append(marker);
     button.style.fontSize = Math.min(gap.box[3] * .75, gap.box[2] * .44, map.markerSize) + "px";
     const revealLabel = gap.cue ? `Reveal blank ${number}. ${gap.cue}` : `Reveal answer box ${number - gaps.length}`;
-    const answerNodes = gap.answerNodes ?? (gap.labels ?? []).map(addLabel);
+    const useNativeAnswerImage = map.title === "Courage" && gap.answerImage;
+    let answerNodes;
+    if (useNativeAnswerImage) {
+      const answerImage = document.createElement("img");
+      answerImage.className = "answer-image";
+      answerImage.alt = gap.answer;
+      answerImage.draggable = false;
+      answerImage.src = `./originals/${gap.answerImage}`;
+      place(answerImage, gap.box);
+      sheet.append(answerImage);
+      answerNodes = [answerImage];
+    } else {
+      answerNodes = gap.answerNodes ?? (gap.labels ?? []).map(addLabel);
+    }
     function setRevealed(revealed) {
       button.setAttribute("aria-pressed", String(revealed));
       button.setAttribute("aria-label", revealed ? `Hide ${gap.answer}` : revealLabel);
@@ -216,7 +233,7 @@ function display(map) {
 }
 
 try {
-  const response = await fetch("./originals/maps.json");
+  const response = await fetch(`./originals/maps.json?rev=${encodeURIComponent(mapRevision)}`);
   if (!response.ok) throw Error();
   const maps = await response.json();
   if (!Object.hasOwn(maps, id)) throw Error();
@@ -242,7 +259,7 @@ try {
     download.setAttribute("aria-label", download.title);
     download.hidden = false;
   }
-  if (map.xmind) {
+  if (map.xmind && !map.pages?.length && !map.interactiveSvg) {
     const sourceUrl = new URL("./originals/" + map.xmind, location.href);
     const download = document.getElementById("xmind-download");
     download.href = sourceUrl.href;
@@ -252,7 +269,18 @@ try {
     const source = await fetch(sourceUrl);
     if (!source.ok) throw new Error("Could not load the XMind document");
     const topics = await readXmind(await source.arrayBuffer());
-    display({ ...map, ...drawXmind(topics) });
+    const drawn = drawXmind(topics);
+    // Anchor the curated questions to the matching nodes in the latest XMind.
+    // The remaining nodes stay independently interactive as detail boxes.
+    const normalize = value => String(value || "").replace(/\s+/g, " ").trim();
+    const drawnNodes = [...drawn.gaps, ...drawn.details];
+    const alignedGaps = map.gaps.map(gap => {
+      const target = drawnNodes.find(node => normalize(node.answer) === normalize(gap.target || gap.answer));
+      return target ? { ...gap, box: target.box } : gap;
+    });
+    const anchored = new Set(alignedGaps.map(gap => normalize(gap.target || gap.answer)));
+    const remainingDetails = drawn.details.filter(detail => !anchored.has(normalize(detail.answer)));
+    display({ ...map, ...drawn, gaps: alignedGaps, details: remainingDetails });
   } else display(map);
 } catch {
   feedback.textContent = "This map could not be loaded. Please reload or return to the text.";

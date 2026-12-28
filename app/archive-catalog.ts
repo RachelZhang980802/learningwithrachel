@@ -4,6 +4,7 @@ import { aprilSeptemberMoreArticles } from "./april-september-more-articles";
 import { octoberNovemberMoreArticles } from "./october-november-more-articles";
 import { novemberNewHandouts } from "./november-new-handouts";
 import { late2026Handouts } from "./late-2026-handouts";
+import { decemberMoreArticles } from "./december-more-articles";
 import archive2020 from "./inquire-2020-archive.json";
 import archive2021 from "./inquire-2021-archive.json";
 import archive2022 from "./inquire-2022-archive.json";
@@ -42,5 +43,5 @@ export function topicFor(title: string) {
 
 export const allMoreArticles: readonly JanuaryMoreArticle[] = [
   ...januaryMoreArticles, ...februaryMarchMoreArticles, ...aprilSeptemberMoreArticles,
-  ...octoberNovemberMoreArticles, ...novemberNewHandouts, ...late2026Handouts,
+  ...octoberNovemberMoreArticles, ...novemberNewHandouts, ...late2026Handouts, ...decemberMoreArticles,
 ];

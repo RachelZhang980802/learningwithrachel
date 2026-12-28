@@ -1429,7 +1429,7 @@ function JanuaryExternalArticleBody({ article }: { article: JanuaryMoreArticle }
       idPrefix={`${article.key}-note`}
       unicodeWordBoundaries
     />
-    <section className="january-exercises" aria-labelledby={`${article.key}-exercises-title`}>
+    {(article.exerciseVocabularyPrompts.length > 0 || article.exerciseChoicePrompt.length > 0 || article.exerciseTranslationPrompt.length > 0) && <section className="january-exercises" aria-labelledby={`${article.key}-exercises-title`}>
       <h2 id={`${article.key}-exercises-title`}>Exercises</h2>
       <section className="january-exercises-question">
         <h3>1. Vocabulary in Context</h3>
@@ -1448,7 +1448,7 @@ function JanuaryExternalArticleBody({ article }: { article: JanuaryMoreArticle }
         <p lang="zh-CN">{article.exerciseTranslationPrompt}</p>
         <AnswerBlank variant="translation" label="第 3 题参考译文" answer={article.answerTranslation} />
       </section>
-    </section>
+    </section>}
   </div>;
 }
 
