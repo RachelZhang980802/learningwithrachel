@@ -65,3 +65,10 @@ next-env.d.ts
 /.output/
 /mindmap-audit/
 /public/qa/
+
+# Reader media published through the R2 manifest.
+/public/ielts/books/*/pages/*.jpg
+/public/ielts/assets/*.jpg
+/public/ielts/assets/*.png
+/public/ielts/assets/*.svg
+/public/narrative-course/books/library/college-writing/teacher-ink/*.png

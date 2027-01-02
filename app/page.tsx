@@ -343,7 +343,7 @@ function Header({ view, onNavigate, onHome }: { view: View; onNavigate: (view: V
   const Brand = view === "index" ? "a" : "button";
   const writingNav = [
     ["Home", "/"], ["Library", "/?open=library"], ["Inquire Lab", "/?open=inquire"],
-    ["Writing", "/writing-tasks"], ["Examination", "/examination"],
+    ["Writing", "/writing-tasks"], ["Examination", "/examination"], ["The Book", "/ielts/the-book.html"],
   ];
   return (
     <header className="site-header">
@@ -370,6 +370,7 @@ function Header({ view, onNavigate, onHome }: { view: View; onNavigate: (view: V
             {item === "about" ? "Examination" : item === "guide" ? "Inquire Lab" : item === "index" ? "Writing" : item[0].toUpperCase() + item.slice(1)}
           </button>
         ))}
+        <a href="/ielts/the-book.html">The Book</a>
         </>}
       </nav>
     </header>

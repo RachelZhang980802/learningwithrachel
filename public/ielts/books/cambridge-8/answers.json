@@ -1,0 +1,5682 @@
+{
+  "book": "8",
+  "answers": [
+    {
+      "pdfPage": 9,
+      "number": "Test 1 · Listening · Q1",
+      "answer": "C",
+      "box": [
+        0.1221239,
+        0.509375,
+        0.020354,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 151,
+      "choices": [
+        [
+          0.1690265,
+          0.57125,
+          0.020354,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 9,
+      "number": "Test 1 · Listening · Q2",
+      "answer": "B",
+      "box": [
+        0.1230088,
+        0.59875,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 151,
+      "choices": [
+        [
+          0.1699115,
+          0.643125,
+          0.0212389,
+          0.015625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 10,
+      "number": "Test 1 · Listening · Q3",
+      "answer": "48 North Avenue",
+      "box": [
+        0.419469,
+        0.346875,
+        0.1362832,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 10,
+      "number": "Test 1 · Listening · Q4",
+      "answer": "WS6 2YH",
+      "box": [
+        0.419469,
+        0.3825,
+        0.1309735,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 10,
+      "number": "Test 1 · Listening · Q5",
+      "answer": "01674 553242",
+      "box": [
+        0.420354,
+        0.418125,
+        0.1300885,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 10,
+      "number": "Test 1 · Listening · Q6",
+      "answer": "(free) drink(s)/refreshment(s)",
+      "box": [
+        0.3353982,
+        0.605625,
+        0.1300885,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 10,
+      "number": "Test 1 · Listening · Q7",
+      "answer": "(the/a) pianist/piano player",
+      "box": [
+        0.3353982,
+        0.681875,
+        0.1309735,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 10,
+      "number": "Test 1 · Listening · Q8",
+      "answer": "10.50",
+      "box": [
+        0.5610619,
+        0.75875,
+        0.1318584,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 10,
+      "number": "Test 1 · Listening · Q9",
+      "answer": "4",
+      "box": [
+        0.7495575,
+        0.75875,
+        0.1265487,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 10,
+      "number": "Test 1 · Listening · Q10",
+      "answer": "50%",
+      "box": [
+        0.5672566,
+        0.838125,
+        0.1318584,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 11,
+      "number": "Test 1 · Listening · Q11",
+      "answer": "1.30",
+      "box": [
+        0.3840708,
+        0.315,
+        0.1300885,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 11,
+      "number": "Test 1 · Listening · Q12",
+      "answer": "25 December/Christmas Day",
+      "box": [
+        0.4309735,
+        0.341875,
+        0.1460177,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 11,
+      "number": "Test 1 · Listening · Q13",
+      "answer": "car-park/parking lot",
+      "box": [
+        0.5690265,
+        0.369375,
+        0.1469027,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 11,
+      "number": "Test 1 · Listening · Q14",
+      "answer": "45",
+      "box": [
+        0.5610619,
+        0.39625,
+        0.1362832,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 11,
+      "number": "Test 1 · Listening · Q15",
+      "answer": "(some) tables",
+      "box": [
+        0.2699115,
+        0.44,
+        0.1318584,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 11,
+      "number": "Test 1 · Listening · Q16–18",
+      "answer": "C, F, G",
+      "box": [
+        0.1061947,
+        0.52125,
+        0.1769912,
+        0.01625
+      ],
+      "kind": "number",
+      "keyPage": 151,
+      "count": 3,
+      "choices": [
+        [
+          0.1522124,
+          0.664375,
+          0.0212389,
+          0.01625
+        ],
+        [
+          0.1530973,
+          0.718125,
+          0.0185841,
+          0.01625
+        ],
+        [
+          0.1530973,
+          0.73625,
+          0.0221239,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 12,
+      "number": "Test 1 · Listening · Q19–20",
+      "answer": "B, E",
+      "box": [
+        0.0973451,
+        0.110625,
+        0.2132743,
+        0.016875
+      ],
+      "kind": "number",
+      "keyPage": 151,
+      "count": 2,
+      "choices": [
+        [
+          0.1433628,
+          0.228125,
+          0.0212389,
+          0.01625
+        ],
+        [
+          0.1433628,
+          0.2825,
+          0.020354,
+          0.015625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 13,
+      "number": "Test 1 · Listening · Q21",
+      "answer": "A",
+      "box": [
+        0.1433628,
+        0.285,
+        0.0300885,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 151,
+      "choices": [
+        [
+          0.1876106,
+          0.31125,
+          0.0230088,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 13,
+      "number": "Test 1 · Listening · Q22",
+      "answer": "C",
+      "box": [
+        0.1433628,
+        0.374375,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 151,
+      "choices": [
+        [
+          0.1902655,
+          0.436875,
+          0.0212389,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 13,
+      "number": "Test 1 · Listening · Q23",
+      "answer": "A",
+      "box": [
+        0.1442478,
+        0.465625,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 151,
+      "choices": [
+        [
+          0.1893805,
+          0.491875,
+          0.0230088,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 13,
+      "number": "Test 1 · Listening · Q24",
+      "answer": "B",
+      "box": [
+        0.1451327,
+        0.555,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 151,
+      "choices": [
+        [
+          0.1911504,
+          0.599375,
+          0.0212389,
+          0.015625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 14,
+      "number": "Test 1 · Listening · Q25–27",
+      "answer": "B, C, E",
+      "box": [
+        0.099115,
+        0.114375,
+        0.1769912,
+        0.016875
+      ],
+      "kind": "number",
+      "keyPage": 151,
+      "count": 3,
+      "choices": [
+        [
+          0.1451327,
+          0.23125,
+          0.020354,
+          0.01625
+        ],
+        [
+          0.1451327,
+          0.249375,
+          0.020354,
+          0.01625
+        ],
+        [
+          0.1451327,
+          0.285,
+          0.019469,
+          0.016875
+        ]
+      ]
+    },
+    {
+      "pdfPage": 14,
+      "number": "Test 1 · Listening · Q28",
+      "answer": "12,000",
+      "box": [
+        0.3486726,
+        0.463125,
+        0.1362832,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 14,
+      "number": "Test 1 · Listening · Q29",
+      "answer": "horses",
+      "box": [
+        0.4778761,
+        0.49,
+        0.1300885,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 14,
+      "number": "Test 1 · Listening · Q30",
+      "answer": "caves",
+      "box": [
+        0.5292035,
+        0.516875,
+        0.1477876,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 15,
+      "number": "Test 1 · Listening · Q31",
+      "answer": "surface",
+      "box": [
+        0.5814159,
+        0.35,
+        0.1371681,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 15,
+      "number": "Test 1 · Listening · Q32",
+      "answer": "environment",
+      "box": [
+        0.420354,
+        0.375625,
+        0.1415929,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 15,
+      "number": "Test 1 · Listening · Q33",
+      "answer": "impact(s)/effect(s)",
+      "box": [
+        0.459292,
+        0.48875,
+        0.1362832,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 15,
+      "number": "Test 1 · Listening · Q34",
+      "answer": "urban",
+      "box": [
+        0.3017699,
+        0.55875,
+        0.1380531,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 15,
+      "number": "Test 1 · Listening · Q35",
+      "answer": "problems",
+      "box": [
+        0.280531,
+        0.62875,
+        0.1318584,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 15,
+      "number": "Test 1 · Listening · Q36",
+      "answer": "images",
+      "box": [
+        0.2265487,
+        0.733125,
+        0.1309735,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 15,
+      "number": "Test 1 · Listening · Q37",
+      "answer": "patterns",
+      "box": [
+        0.4336283,
+        0.759375,
+        0.1362832,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 16,
+      "number": "Test 1 · Listening · Q38",
+      "answer": "distortion(s)",
+      "box": [
+        0.7017699,
+        0.215,
+        0.1371681,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 16,
+      "number": "Test 1 · Listening · Q39",
+      "answer": "traffic",
+      "box": [
+        0.5238938,
+        0.284375,
+        0.1415929,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 16,
+      "number": "Test 1 · Listening · Q40",
+      "answer": "weather",
+      "box": [
+        0.419469,
+        0.356875,
+        0.1362832,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 151
+    },
+    {
+      "pdfPage": 19,
+      "number": "Test 1 · Reading · Q1",
+      "answer": "D",
+      "box": [
+        0.0929204,
+        0.263125,
+        0.0185841,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 19,
+      "number": "Test 1 · Reading · Q2",
+      "answer": "B",
+      "box": [
+        0.0920354,
+        0.289375,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 19,
+      "number": "Test 1 · Reading · Q3",
+      "answer": "F",
+      "box": [
+        0.0929204,
+        0.334375,
+        0.0212389,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 19,
+      "number": "Test 1 · Reading · Q4",
+      "answer": "E",
+      "box": [
+        0.0920354,
+        0.360625,
+        0.0230088,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 19,
+      "number": "Test 1 · Reading · Q5",
+      "answer": "B",
+      "box": [
+        0.0938053,
+        0.556875,
+        0.0212389,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 19,
+      "number": "Test 1 · Reading · Q6",
+      "answer": "F",
+      "box": [
+        0.0938053,
+        0.58375,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 19,
+      "number": "Test 1 · Reading · Q7",
+      "answer": "D",
+      "box": [
+        0.0938053,
+        0.610625,
+        0.0212389,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 19,
+      "number": "Test 1 · Reading · Q8",
+      "answer": "A",
+      "box": [
+        0.0938053,
+        0.6375,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 20,
+      "number": "Test 1 · Reading · Q9",
+      "answer": "(ship’s) anchor/(an/the) anchor",
+      "box": [
+        0.6451327,
+        0.324375,
+        0.1424779,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 20,
+      "number": "Test 1 · Reading · Q10",
+      "answer": "(escape) wheel",
+      "box": [
+        0.7973451,
+        0.438125,
+        0.1451327,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 20,
+      "number": "Test 1 · Reading · Q11",
+      "answer": "tooth",
+      "box": [
+        0.719469,
+        0.54,
+        0.1415929,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 20,
+      "number": "Test 1 · Reading · Q12",
+      "answer": "(long) pendulum",
+      "box": [
+        0.1530973,
+        0.579375,
+        0.1415929,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 20,
+      "number": "Test 1 · Reading · Q13",
+      "answer": "second",
+      "box": [
+        0.1362832,
+        0.615625,
+        0.1415929,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 21,
+      "number": "Test 1 · Reading · Q14",
+      "answer": "ii",
+      "box": [
+        0.1097345,
+        0.6625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 21,
+      "number": "Test 1 · Reading · Q15",
+      "answer": "iii",
+      "box": [
+        0.1097345,
+        0.789375,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 21,
+      "number": "Test 1 · Reading · Q16",
+      "answer": "v",
+      "box": [
+        0.1106195,
+        0.81625,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 21,
+      "number": "Test 1 · Reading · Q17",
+      "answer": "iv",
+      "box": [
+        0.1106195,
+        0.843125,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 21,
+      "number": "Test 1 · Reading · Q18",
+      "answer": "viii",
+      "box": [
+        0.1106195,
+        0.87,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 21,
+      "number": "Test 1 · Reading · Q19",
+      "answer": "vii",
+      "box": [
+        0.1106195,
+        0.89625,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 24,
+      "number": "Test 1 · Reading · Q20",
+      "answer": "FALSE",
+      "box": [
+        0.0946903,
+        0.295,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 24,
+      "number": "Test 1 · Reading · Q21",
+      "answer": "FALSE",
+      "box": [
+        0.0955752,
+        0.321875,
+        0.0309735,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 24,
+      "number": "Test 1 · Reading · Q22",
+      "answer": "NOT GIVEN",
+      "box": [
+        0.0955752,
+        0.348125,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 24,
+      "number": "Test 1 · Reading · Q23",
+      "answer": "TRUE",
+      "box": [
+        0.0955752,
+        0.375625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 24,
+      "number": "Test 1 · Reading · Q24",
+      "answer": "TRUE",
+      "box": [
+        0.0955752,
+        0.401875,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 24,
+      "number": "Test 1 · Reading · Q25",
+      "answer": "FALSE",
+      "box": [
+        0.0955752,
+        0.429375,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 24,
+      "number": "Test 1 · Reading · Q26",
+      "answer": "TRUE",
+      "box": [
+        0.0955752,
+        0.455625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 27,
+      "number": "Test 1 · Reading · Q27",
+      "answer": "E",
+      "box": [
+        0.1185841,
+        0.224375,
+        0.0353982,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 27,
+      "number": "Test 1 · Reading · Q28",
+      "answer": "B",
+      "box": [
+        0.1185841,
+        0.25125,
+        0.0353982,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 27,
+      "number": "Test 1 · Reading · Q29",
+      "answer": "A",
+      "box": [
+        0.1185841,
+        0.278125,
+        0.0353982,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 27,
+      "number": "Test 1 · Reading · Q30",
+      "answer": "F",
+      "box": [
+        0.119469,
+        0.305,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 152,
+      "choices": [
+        [
+          0.2424779,
+          0.46,
+          0.019469,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 28,
+      "number": "Test 1 · Reading · Q31",
+      "answer": "sender",
+      "box": [
+        0.3061947,
+        0.395625,
+        0.1079646,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 28,
+      "number": "Test 1 · Reading · Q32",
+      "answer": "picture/image",
+      "box": [
+        0.3079646,
+        0.43125,
+        0.0982301,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 28,
+      "number": "Test 1 · Reading · Q33",
+      "answer": "receiver",
+      "box": [
+        0.3088496,
+        0.485,
+        0.1088496,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 28,
+      "number": "Test 1 · Reading · Q34",
+      "answer": "sensory leakage",
+      "box": [
+        0.7256637,
+        0.41375,
+        0.0973451,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 152,
+      "either": "sensory leakage / (outright) fraud"
+    },
+    {
+      "pdfPage": 28,
+      "number": "Test 1 · Reading · Q35",
+      "answer": "(outright) fraud",
+      "box": [
+        0.7256637,
+        0.43125,
+        0.1088496,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 152,
+      "either": "sensory leakage / (outright) fraud"
+    },
+    {
+      "pdfPage": 28,
+      "number": "Test 1 · Reading · Q36",
+      "answer": "computers",
+      "box": [
+        0.3088496,
+        0.563125,
+        0.0982301,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 28,
+      "number": "Test 1 · Reading · Q37",
+      "answer": "human involvement",
+      "box": [
+        0.3088496,
+        0.634375,
+        0.1044248,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 28,
+      "number": "Test 1 · Reading · Q38",
+      "answer": "meta-analysis",
+      "box": [
+        0.5345133,
+        0.598125,
+        0.1097345,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 28,
+      "number": "Test 1 · Reading · Q39",
+      "answer": "lack of consistency",
+      "box": [
+        0.7663717,
+        0.563125,
+        0.0982301,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 28,
+      "number": "Test 1 · Reading · Q40",
+      "answer": "big/large enough",
+      "box": [
+        0.7274336,
+        0.67,
+        0.0982301,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 152
+    },
+    {
+      "pdfPage": 32,
+      "number": "Test 2 · Listening · Q1",
+      "answer": "Milperra",
+      "box": [
+        0.5230088,
+        0.558125,
+        0.1451327,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 32,
+      "number": "Test 2 · Listening · Q2",
+      "answer": "First Class Movers",
+      "box": [
+        0.3867257,
+        0.604375,
+        0.1274336,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 32,
+      "number": "Test 2 · Listening · Q3",
+      "answer": "28 November",
+      "box": [
+        0.3876106,
+        0.696875,
+        0.1274336,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 33,
+      "number": "Test 2 · Listening · Q4",
+      "answer": "screen",
+      "box": [
+        0.4415929,
+        0.3,
+        0.1274336,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 33,
+      "number": "Test 2 · Listening · Q5",
+      "answer": "bathroom",
+      "box": [
+        0.179646,
+        0.361875,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 33,
+      "number": "Test 2 · Listening · Q6",
+      "answer": "door",
+      "box": [
+        0.4415929,
+        0.361875,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 33,
+      "number": "Test 2 · Listening · Q7",
+      "answer": "140",
+      "box": [
+        0.6823009,
+        0.361875,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 33,
+      "number": "Test 2 · Listening · Q8",
+      "answer": "leg",
+      "box": [
+        0.420354,
+        0.42375,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 33,
+      "number": "Test 2 · Listening · Q9",
+      "answer": "plates",
+      "box": [
+        0.4371681,
+        0.484375,
+        0.1274336,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 33,
+      "number": "Test 2 · Listening · Q10",
+      "answer": "60",
+      "box": [
+        0.6938053,
+        0.5,
+        0.0946903,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 34,
+      "number": "Test 2 · Listening · Q11",
+      "answer": "B",
+      "box": [
+        0.0929204,
+        0.2225,
+        0.0300885,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.139823,
+          0.266875,
+          0.020354,
+          0.015625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 34,
+      "number": "Test 2 · Listening · Q12",
+      "answer": "(the) Forest",
+      "box": [
+        0.559292,
+        0.53125,
+        0.1292035,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 34,
+      "number": "Test 2 · Listening · Q13",
+      "answer": "Fish Farm(s)",
+      "box": [
+        0.3309735,
+        0.78125,
+        0.1283186,
+        0.0125
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 34,
+      "number": "Test 2 · Listening · Q14",
+      "answer": "Market Garden",
+      "box": [
+        0.5433628,
+        0.833125,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 35,
+      "number": "Test 2 · Listening · Q15",
+      "answer": "C",
+      "box": [
+        0.1150442,
+        0.18875,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.160177,
+          0.25,
+          0.0212389,
+          0.016875
+        ]
+      ]
+    },
+    {
+      "pdfPage": 35,
+      "number": "Test 2 · Listening · Q16",
+      "answer": "A",
+      "box": [
+        0.1150442,
+        0.2775,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.160177,
+          0.30375,
+          0.0221239,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 35,
+      "number": "Test 2 · Listening · Q17",
+      "answer": "C",
+      "box": [
+        0.1150442,
+        0.366875,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.1610619,
+          0.42875,
+          0.020354,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 35,
+      "number": "Test 2 · Listening · Q18",
+      "answer": "B",
+      "box": [
+        0.1159292,
+        0.455625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.1619469,
+          0.5,
+          0.020354,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 35,
+      "number": "Test 2 · Listening · Q19",
+      "answer": "C",
+      "box": [
+        0.1159292,
+        0.545,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.1619469,
+          0.6075,
+          0.020354,
+          0.015625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 35,
+      "number": "Test 2 · Listening · Q20",
+      "answer": "A",
+      "box": [
+        0.1159292,
+        0.634375,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.1619469,
+          0.660625,
+          0.0221239,
+          0.015625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 36,
+      "number": "Test 2 · Listening · Q21",
+      "answer": "A",
+      "box": [
+        0.0946903,
+        0.291875,
+        0.0318584,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.1433628,
+          0.316875,
+          0.0230088,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 36,
+      "number": "Test 2 · Listening · Q22",
+      "answer": "B",
+      "box": [
+        0.0946903,
+        0.38125,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.1442478,
+          0.424375,
+          0.0212389,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 36,
+      "number": "Test 2 · Listening · Q23",
+      "answer": "C",
+      "box": [
+        0.0955752,
+        0.470625,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.1451327,
+          0.531875,
+          0.0212389,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 36,
+      "number": "Test 2 · Listening · Q24",
+      "answer": "A",
+      "box": [
+        0.0964602,
+        0.56,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.1442478,
+          0.585625,
+          0.0230088,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 37,
+      "number": "Test 2 · Listening · Q25",
+      "answer": "insects",
+      "box": [
+        0.5433628,
+        0.29625,
+        0.139823,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 37,
+      "number": "Test 2 · Listening · Q26",
+      "answer": "feeding/eating",
+      "box": [
+        0.7168142,
+        0.356875,
+        0.1389381,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 37,
+      "number": "Test 2 · Listening · Q27",
+      "answer": "laboratory",
+      "box": [
+        0.5522124,
+        0.383125,
+        0.1274336,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 37,
+      "number": "Test 2 · Listening · Q28",
+      "answer": "water",
+      "box": [
+        0.219469,
+        0.409375,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 37,
+      "number": "Test 2 · Listening · Q29",
+      "answer": "wings",
+      "box": [
+        0.1707965,
+        0.435625,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 37,
+      "number": "Test 2 · Listening · Q30",
+      "answer": "reliable/accurate",
+      "box": [
+        0.6380531,
+        0.470625,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 38,
+      "number": "Test 2 · Listening · Q31",
+      "answer": "B",
+      "box": [
+        0.0902655,
+        0.31125,
+        0.0309735,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.1380531,
+          0.355625,
+          0.0212389,
+          0.015625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 38,
+      "number": "Test 2 · Listening · Q32",
+      "answer": "B",
+      "box": [
+        0.0902655,
+        0.400625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.1380531,
+          0.445,
+          0.0212389,
+          0.015625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 38,
+      "number": "Test 2 · Listening · Q33",
+      "answer": "A",
+      "box": [
+        0.0911504,
+        0.49,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.1371681,
+          0.516875,
+          0.0230088,
+          0.015625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 38,
+      "number": "Test 2 · Listening · Q34",
+      "answer": "A",
+      "box": [
+        0.0911504,
+        0.579375,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.1380531,
+          0.605625,
+          0.0230088,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 38,
+      "number": "Test 2 · Listening · Q35",
+      "answer": "C",
+      "box": [
+        0.0920354,
+        0.66875,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.1389381,
+          0.73125,
+          0.0212389,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 38,
+      "number": "Test 2 · Listening · Q36",
+      "answer": "C",
+      "box": [
+        0.0929204,
+        0.758125,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 153,
+      "choices": [
+        [
+          0.139823,
+          0.820625,
+          0.0212389,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 39,
+      "number": "Test 2 · Listening · Q37",
+      "answer": "B",
+      "box": [
+        0.5168142,
+        0.444375,
+        0.0460177,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 39,
+      "number": "Test 2 · Listening · Q38",
+      "answer": "F",
+      "box": [
+        0.5168142,
+        0.471875,
+        0.0469027,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 39,
+      "number": "Test 2 · Listening · Q39",
+      "answer": "D",
+      "box": [
+        0.5168142,
+        0.498125,
+        0.0469027,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 39,
+      "number": "Test 2 · Listening · Q40",
+      "answer": "C",
+      "box": [
+        0.5176991,
+        0.525,
+        0.0460177,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 153
+    },
+    {
+      "pdfPage": 42,
+      "number": "Test 2 · Reading · Q1",
+      "answer": "spinning",
+      "box": [
+        0.1318584,
+        0.36,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 42,
+      "number": "Test 2 · Reading · Q2",
+      "answer": "(perfectly) unblemished",
+      "box": [
+        0.3389381,
+        0.37625,
+        0.1061947,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 42,
+      "number": "Test 2 · Reading · Q3",
+      "answer": "labour/labor-intensive",
+      "box": [
+        0.6415929,
+        0.380625,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 42,
+      "number": "Test 2 · Reading · Q4",
+      "answer": "thickness",
+      "box": [
+        0.4327434,
+        0.44125,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 42,
+      "number": "Test 2 · Reading · Q5",
+      "answer": "marked",
+      "box": [
+        0.739823,
+        0.424375,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 42,
+      "number": "Test 2 · Reading · Q6",
+      "answer": "(molten) glass",
+      "box": [
+        0.1504425,
+        0.6875,
+        0.0663717,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 42,
+      "number": "Test 2 · Reading · Q7",
+      "answer": "(molten) tin/metal",
+      "box": [
+        0.3752212,
+        0.74,
+        0.0663717,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 42,
+      "number": "Test 2 · Reading · Q8",
+      "answer": "rollers",
+      "box": [
+        0.7911504,
+        0.63375,
+        0.0672566,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 43,
+      "number": "Test 2 · Reading · Q9",
+      "answer": "TRUE",
+      "box": [
+        0.1238938,
+        0.295,
+        0.0230088,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 43,
+      "number": "Test 2 · Reading · Q10",
+      "answer": "NOT GIVEN",
+      "box": [
+        0.1141593,
+        0.32125,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 43,
+      "number": "Test 2 · Reading · Q11",
+      "answer": "FALSE",
+      "box": [
+        0.1141593,
+        0.348125,
+        0.0318584,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 43,
+      "number": "Test 2 · Reading · Q12",
+      "answer": "TRUE",
+      "box": [
+        0.1141593,
+        0.375,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 43,
+      "number": "Test 2 · Reading · Q13",
+      "answer": "TRUE",
+      "box": [
+        0.1150442,
+        0.401875,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 44,
+      "number": "Test 2 · Reading · Q14",
+      "answer": "ii",
+      "box": [
+        0.0982301,
+        0.715,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 44,
+      "number": "Test 2 · Reading · Q15",
+      "answer": "vii",
+      "box": [
+        0.099115,
+        0.834375,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 44,
+      "number": "Test 2 · Reading · Q16",
+      "answer": "ix",
+      "box": [
+        0.1,
+        0.86125,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 44,
+      "number": "Test 2 · Reading · Q17",
+      "answer": "iv",
+      "box": [
+        0.1,
+        0.88625,
+        0.0336283,
+        0.018125
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 47,
+      "number": "Test 2 · Reading · Q18",
+      "answer": "C",
+      "box": [
+        0.4920354,
+        0.304375,
+        0.1274336,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154,
+      "either": "C / B"
+    },
+    {
+      "pdfPage": 47,
+      "number": "Test 2 · Reading · Q19",
+      "answer": "B",
+      "box": [
+        0.6955752,
+        0.304375,
+        0.139823,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154,
+      "either": "C / B"
+    },
+    {
+      "pdfPage": 47,
+      "number": "Test 2 · Reading · Q20",
+      "answer": "A",
+      "box": [
+        0.5973451,
+        0.3325,
+        0.140708,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 47,
+      "number": "Test 2 · Reading · Q21",
+      "answer": "H",
+      "box": [
+        0.1725664,
+        0.3875,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 47,
+      "number": "Test 2 · Reading · Q22",
+      "answer": "G",
+      "box": [
+        0.6893805,
+        0.3875,
+        0.1292035,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 47,
+      "number": "Test 2 · Reading · Q23",
+      "answer": "C",
+      "box": [
+        0.1176991,
+        0.74625,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 47,
+      "number": "Test 2 · Reading · Q24",
+      "answer": "C",
+      "box": [
+        0.1185841,
+        0.773125,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 47,
+      "number": "Test 2 · Reading · Q25",
+      "answer": "A",
+      "box": [
+        0.1185841,
+        0.8,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 47,
+      "number": "Test 2 · Reading · Q26",
+      "answer": "B",
+      "box": [
+        0.1185841,
+        0.826875,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 48,
+      "number": "Test 2 · Reading · Q27",
+      "answer": "viii",
+      "box": [
+        0.1,
+        0.66,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 48,
+      "number": "Test 2 · Reading · Q28",
+      "answer": "ii",
+      "box": [
+        0.1,
+        0.686875,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 48,
+      "number": "Test 2 · Reading · Q29",
+      "answer": "vi",
+      "box": [
+        0.1,
+        0.71375,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 48,
+      "number": "Test 2 · Reading · Q30",
+      "answer": "i",
+      "box": [
+        0.100885,
+        0.740625,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 48,
+      "number": "Test 2 · Reading · Q31",
+      "answer": "iii",
+      "box": [
+        0.100885,
+        0.7675,
+        0.0309735,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 48,
+      "number": "Test 2 · Reading · Q32",
+      "answer": "v",
+      "box": [
+        0.100885,
+        0.795,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 50,
+      "number": "Test 2 · Reading · Q33",
+      "answer": "C",
+      "box": [
+        0.099115,
+        0.615,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154,
+      "choices": [
+        [
+          0.1460177,
+          0.6775,
+          0.0212389,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 50,
+      "number": "Test 2 · Reading · Q34",
+      "answer": "A",
+      "box": [
+        0.1,
+        0.7225,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154,
+      "choices": [
+        [
+          0.1460177,
+          0.74875,
+          0.0230088,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 51,
+      "number": "Test 2 · Reading · Q35",
+      "answer": "C",
+      "box": [
+        0.1115044,
+        0.1175,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154,
+      "choices": [
+        [
+          0.1575221,
+          0.179375,
+          0.0212389,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 51,
+      "number": "Test 2 · Reading · Q36",
+      "answer": "D",
+      "box": [
+        0.1115044,
+        0.225,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 154,
+      "choices": [
+        [
+          0.1584071,
+          0.3225,
+          0.0212389,
+          0.015625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 51,
+      "number": "Test 2 · Reading · Q37",
+      "answer": "clothing",
+      "box": [
+        0.7123894,
+        0.499375,
+        0.1309735,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 51,
+      "number": "Test 2 · Reading · Q38",
+      "answer": "vocabulary",
+      "box": [
+        0.2725664,
+        0.5625,
+        0.1424779,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 51,
+      "number": "Test 2 · Reading · Q39",
+      "answer": "chemicals",
+      "box": [
+        0.5619469,
+        0.58875,
+        0.1309735,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 51,
+      "number": "Test 2 · Reading · Q40",
+      "answer": "cultures",
+      "box": [
+        0.5415929,
+        0.63375,
+        0.1309735,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 154
+    },
+    {
+      "pdfPage": 55,
+      "number": "Test 3 · Listening · Q1",
+      "answer": "central",
+      "box": [
+        0.5265487,
+        0.560625,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 55,
+      "number": "Test 3 · Listening · Q2",
+      "answer": "600",
+      "box": [
+        0.4893805,
+        0.59875,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 55,
+      "number": "Test 3 · Listening · Q3",
+      "answer": "2 year(s)",
+      "box": [
+        0.4716814,
+        0.636875,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 56,
+      "number": "Test 3 · Listening · Q4",
+      "answer": "garage",
+      "box": [
+        0.7415929,
+        0.28875,
+        0.1318584,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 56,
+      "number": "Test 3 · Listening · Q5",
+      "answer": "garden",
+      "box": [
+        0.7477876,
+        0.349375,
+        0.1318584,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 56,
+      "number": "Test 3 · Listening · Q6",
+      "answer": "study",
+      "box": [
+        0.3132743,
+        0.450625,
+        0.1327434,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 56,
+      "number": "Test 3 · Listening · Q7",
+      "answer": "noisy",
+      "box": [
+        0.7486726,
+        0.435,
+        0.1318584,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 56,
+      "number": "Test 3 · Listening · Q8",
+      "answer": "595",
+      "box": [
+        0.5725664,
+        0.503125,
+        0.0973451,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 57,
+      "number": "Test 3 · Listening · Q9–10",
+      "answer": "B, E",
+      "box": [
+        0.1061947,
+        0.113125,
+        0.2017699,
+        0.018125
+      ],
+      "kind": "number",
+      "keyPage": 155,
+      "count": 2,
+      "choices": [
+        [
+          0.1522124,
+          0.239375,
+          0.019469,
+          0.01625
+        ],
+        [
+          0.1522124,
+          0.293125,
+          0.019469,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 58,
+      "number": "Test 3 · Listening · Q11",
+      "answer": "classical music/(classical/music) concerts",
+      "box": [
+        0.4424779,
+        0.36,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 58,
+      "number": "Test 3 · Listening · Q12",
+      "answer": "bookshop/bookstore",
+      "box": [
+        0.460177,
+        0.600625,
+        0.1292035,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 58,
+      "number": "Test 3 · Listening · Q13",
+      "answer": "planned",
+      "box": [
+        0.6911504,
+        0.669375,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 58,
+      "number": "Test 3 · Listening · Q14",
+      "answer": "1983/(the) 1980s",
+      "box": [
+        0.4654867,
+        0.721875,
+        0.1460177,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 58,
+      "number": "Test 3 · Listening · Q15",
+      "answer": "City Council",
+      "box": [
+        0.4787611,
+        0.75625,
+        0.1292035,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 58,
+      "number": "Test 3 · Listening · Q16",
+      "answer": "363",
+      "box": [
+        0.4451327,
+        0.79125,
+        0.1292035,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 59,
+      "number": "Test 3 · Listening · Q17",
+      "answer": "(the) Garden Hall",
+      "box": [
+        0.6247788,
+        0.281875,
+        0.1035398,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 59,
+      "number": "Test 3 · Listening · Q18",
+      "answer": "Three Lives",
+      "box": [
+        0.4238938,
+        0.3425,
+        0.1309735,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 59,
+      "number": "Test 3 · Listening · Q19",
+      "answer": "4.50",
+      "box": [
+        0.7982301,
+        0.3425,
+        0.0946903,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 59,
+      "number": "Test 3 · Listening · Q20",
+      "answer": "Faces of China",
+      "box": [
+        0.4238938,
+        0.404375,
+        0.1309735,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 60,
+      "number": "Test 3 · Listening · Q21",
+      "answer": "C",
+      "box": [
+        0.0831858,
+        0.31375,
+        0.0318584,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 155,
+      "choices": [
+        [
+          0.1318584,
+          0.375,
+          0.0221239,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 60,
+      "number": "Test 3 · Listening · Q22",
+      "answer": "C",
+      "box": [
+        0.0840708,
+        0.405,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 155,
+      "choices": [
+        [
+          0.1318584,
+          0.46625,
+          0.0221239,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 60,
+      "number": "Test 3 · Listening · Q23",
+      "answer": "A",
+      "box": [
+        0.0849558,
+        0.494375,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 155,
+      "choices": [
+        [
+          0.1318584,
+          0.52,
+          0.0238938,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 60,
+      "number": "Test 3 · Listening · Q24",
+      "answer": "B",
+      "box": [
+        0.0858407,
+        0.58375,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 155,
+      "choices": [
+        [
+          0.1336283,
+          0.6275,
+          0.0221239,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 60,
+      "number": "Test 3 · Listening · Q25",
+      "answer": "C",
+      "box": [
+        0.0867257,
+        0.673125,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 155,
+      "choices": [
+        [
+          0.1345133,
+          0.734375,
+          0.0221239,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 60,
+      "number": "Test 3 · Listening · Q26",
+      "answer": "A",
+      "box": [
+        0.0884956,
+        0.7625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 155,
+      "choices": [
+        [
+          0.1345133,
+          0.78875,
+          0.0230088,
+          0.015625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 61,
+      "number": "Test 3 · Listening · Q27",
+      "answer": "C",
+      "box": [
+        0.5168142,
+        0.35375,
+        0.0469027,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 61,
+      "number": "Test 3 · Listening · Q28",
+      "answer": "A",
+      "box": [
+        0.5168142,
+        0.380625,
+        0.0469027,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 61,
+      "number": "Test 3 · Listening · Q29",
+      "answer": "B",
+      "box": [
+        0.5168142,
+        0.4075,
+        0.0469027,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 61,
+      "number": "Test 3 · Listening · Q30",
+      "answer": "C",
+      "box": [
+        0.5168142,
+        0.434375,
+        0.0477876,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 62,
+      "number": "Test 3 · Listening · Q31",
+      "answer": "B",
+      "box": [
+        0.0938053,
+        0.296875,
+        0.0318584,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 155,
+      "choices": [
+        [
+          0.1424779,
+          0.35875,
+          0.020354,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 62,
+      "number": "Test 3 · Listening · Q32",
+      "answer": "B",
+      "box": [
+        0.0946903,
+        0.404375,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 155,
+      "choices": [
+        [
+          0.1424779,
+          0.448125,
+          0.020354,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 62,
+      "number": "Test 3 · Listening · Q33",
+      "answer": "B",
+      "box": [
+        0.0946903,
+        0.49375,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 155,
+      "choices": [
+        [
+          0.1424779,
+          0.538125,
+          0.0212389,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 62,
+      "number": "Test 3 · Listening · Q34",
+      "answer": "A",
+      "box": [
+        0.0946903,
+        0.583125,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 155,
+      "choices": [
+        [
+          0.1415929,
+          0.609375,
+          0.0221239,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 63,
+      "number": "Test 3 · Listening · Q35",
+      "answer": "combination/system",
+      "box": [
+        0.3292035,
+        0.36125,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 63,
+      "number": "Test 3 · Listening · Q36",
+      "answer": "safety",
+      "box": [
+        0.7115044,
+        0.495625,
+        0.1292035,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 63,
+      "number": "Test 3 · Listening · Q37",
+      "answer": "attitude(s)",
+      "box": [
+        0.2646018,
+        0.575625,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 63,
+      "number": "Test 3 · Listening · Q38",
+      "answer": "control(s)",
+      "box": [
+        0.3424779,
+        0.6025,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 63,
+      "number": "Test 3 · Listening · Q39",
+      "answer": "factory/factories",
+      "box": [
+        0.4362832,
+        0.65625,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 63,
+      "number": "Test 3 · Listening · Q40",
+      "answer": "skills",
+      "box": [
+        0.2575221,
+        0.6825,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 155
+    },
+    {
+      "pdfPage": 66,
+      "number": "Test 3 · Reading · Q1",
+      "answer": "D",
+      "box": [
+        0.1017699,
+        0.219375,
+        0.0185841,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156,
+      "choices": [
+        [
+          0.1477876,
+          0.3,
+          0.0212389,
+          0.015625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 66,
+      "number": "Test 3 · Reading · Q2",
+      "answer": "A",
+      "box": [
+        0.1,
+        0.3275,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156,
+      "choices": [
+        [
+          0.1469027,
+          0.35375,
+          0.0221239,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 66,
+      "number": "Test 3 · Reading · Q3",
+      "answer": "A",
+      "box": [
+        0.100885,
+        0.435,
+        0.0212389,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156,
+      "choices": [
+        [
+          0.1469027,
+          0.46125,
+          0.0221239,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 66,
+      "number": "Test 3 · Reading · Q4",
+      "answer": "power companies",
+      "box": [
+        0.4840708,
+        0.6925,
+        0.1433628,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 66,
+      "number": "Test 3 · Reading · Q5",
+      "answer": "safely",
+      "box": [
+        0.2017699,
+        0.7375,
+        0.1433628,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 66,
+      "number": "Test 3 · Reading · Q6",
+      "answer": "size",
+      "box": [
+        0.1778761,
+        0.7825,
+        0.1442478,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 67,
+      "number": "Test 3 · Reading · Q7",
+      "answer": "B",
+      "box": [
+        0.2,
+        0.261875,
+        0.140708,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 67,
+      "number": "Test 3 · Reading · Q8",
+      "answer": "C",
+      "box": [
+        0.6230088,
+        0.261875,
+        0.1318584,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 67,
+      "number": "Test 3 · Reading · Q9",
+      "answer": "G",
+      "box": [
+        0.1548673,
+        0.32,
+        0.139823,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 67,
+      "number": "Test 3 · Reading · Q10",
+      "answer": "D",
+      "box": [
+        0.1654867,
+        0.34875,
+        0.140708,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 68,
+      "number": "Test 3 · Reading · Q11",
+      "answer": "NO",
+      "box": [
+        0.0929204,
+        0.298125,
+        0.0300885,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 68,
+      "number": "Test 3 · Reading · Q12",
+      "answer": "YES",
+      "box": [
+        0.0929204,
+        0.325,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 68,
+      "number": "Test 3 · Reading · Q13",
+      "answer": "NOT GIVEN",
+      "box": [
+        0.0938053,
+        0.351875,
+        0.0318584,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 71,
+      "number": "Test 3 · Reading · Q14–18",
+      "answer": "B, C, F, H, J",
+      "box": [
+        0.1115044,
+        0.116875,
+        0.1761062,
+        0.016875
+      ],
+      "kind": "number",
+      "keyPage": 156,
+      "count": 5,
+      "choices": [
+        [
+          0.1575221,
+          0.350625,
+          0.0212389,
+          0.015625
+        ],
+        [
+          0.1575221,
+          0.368125,
+          0.0212389,
+          0.01625
+        ],
+        [
+          0.1584071,
+          0.421875,
+          0.0185841,
+          0.01625
+        ],
+        [
+          0.1584071,
+          0.4575,
+          0.020354,
+          0.01625
+        ],
+        [
+          0.1575221,
+          0.493125,
+          0.0176991,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 72,
+      "number": "Test 3 · Reading · Q19",
+      "answer": "TRUE",
+      "box": [
+        0.0884956,
+        0.293125,
+        0.0318584,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 72,
+      "number": "Test 3 · Reading · Q20",
+      "answer": "TRUE",
+      "box": [
+        0.0876106,
+        0.338125,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 72,
+      "number": "Test 3 · Reading · Q21",
+      "answer": "FALSE",
+      "box": [
+        0.0876106,
+        0.383125,
+        0.0309735,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 72,
+      "number": "Test 3 · Reading · Q22",
+      "answer": "TRUE",
+      "box": [
+        0.0884956,
+        0.41,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 72,
+      "number": "Test 3 · Reading · Q23",
+      "answer": "TRUE",
+      "box": [
+        0.0884956,
+        0.43625,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 72,
+      "number": "Test 3 · Reading · Q24",
+      "answer": "NOT GIVEN",
+      "box": [
+        0.0884956,
+        0.48125,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 72,
+      "number": "Test 3 · Reading · Q25",
+      "answer": "TRUE",
+      "box": [
+        0.0884956,
+        0.52625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 72,
+      "number": "Test 3 · Reading · Q26",
+      "answer": "NOT GIVEN",
+      "box": [
+        0.0884956,
+        0.5525,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 73,
+      "number": "Test 3 · Reading · Q27",
+      "answer": "ix",
+      "box": [
+        0.1150442,
+        0.771875,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 73,
+      "number": "Test 3 · Reading · Q28",
+      "answer": "iii",
+      "box": [
+        0.1150442,
+        0.799375,
+        0.0353982,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 73,
+      "number": "Test 3 · Reading · Q29",
+      "answer": "vii",
+      "box": [
+        0.1150442,
+        0.82625,
+        0.0353982,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 73,
+      "number": "Test 3 · Reading · Q30",
+      "answer": "i",
+      "box": [
+        0.1159292,
+        0.853125,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 73,
+      "number": "Test 3 · Reading · Q31",
+      "answer": "viii",
+      "box": [
+        0.1159292,
+        0.88,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 73,
+      "number": "Test 3 · Reading · Q32",
+      "answer": "iv",
+      "box": [
+        0.1159292,
+        0.906875,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 76,
+      "number": "Test 3 · Reading · Q33",
+      "answer": "physical chemistry",
+      "box": [
+        0.5318584,
+        0.256875,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 156,
+      "either": "physical chemistry / thermodynamics"
+    },
+    {
+      "pdfPage": 76,
+      "number": "Test 3 · Reading · Q34",
+      "answer": "thermodynamics",
+      "box": [
+        0.7539823,
+        0.256875,
+        0.1309735,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 156,
+      "either": "physical chemistry / thermodynamics"
+    },
+    {
+      "pdfPage": 76,
+      "number": "Test 3 · Reading · Q35",
+      "answer": "adapt",
+      "box": [
+        0.4637168,
+        0.28375,
+        0.1318584,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 76,
+      "number": "Test 3 · Reading · Q36",
+      "answer": "immortality",
+      "box": [
+        0.1504425,
+        0.310625,
+        0.1309735,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 76,
+      "number": "Test 3 · Reading · Q37",
+      "answer": "NO",
+      "box": [
+        0.0955752,
+        0.526875,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 76,
+      "number": "Test 3 · Reading · Q38",
+      "answer": "YES",
+      "box": [
+        0.0955752,
+        0.55375,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 76,
+      "number": "Test 3 · Reading · Q39",
+      "answer": "NOT GIVEN",
+      "box": [
+        0.0964602,
+        0.580625,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 76,
+      "number": "Test 3 · Reading · Q40",
+      "answer": "YES",
+      "box": [
+        0.0955752,
+        0.6075,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 156
+    },
+    {
+      "pdfPage": 80,
+      "number": "Test 4 · Listening · Q1",
+      "answer": "waiter(s)",
+      "box": [
+        0.2849558,
+        0.54125,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 80,
+      "number": "Test 4 · Listening · Q2",
+      "answer": "day off",
+      "box": [
+        0.3159292,
+        0.594375,
+        0.1274336,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 80,
+      "number": "Test 4 · Listening · Q3",
+      "answer": "break",
+      "box": [
+        0.4477876,
+        0.621875,
+        0.1274336,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 80,
+      "number": "Test 4 · Listening · Q4",
+      "answer": "(free) meal",
+      "box": [
+        0.1769912,
+        0.64875,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 80,
+      "number": "Test 4 · Listening · Q5",
+      "answer": "dark (coloured/colored)",
+      "box": [
+        0.3743363,
+        0.701875,
+        0.1274336,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 80,
+      "number": "Test 4 · Listening · Q6",
+      "answer": "jacket",
+      "box": [
+        0.2353982,
+        0.729375,
+        0.1274336,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 80,
+      "number": "Test 4 · Listening · Q7",
+      "answer": "28 June",
+      "box": [
+        0.2849558,
+        0.755625,
+        0.1274336,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 80,
+      "number": "Test 4 · Listening · Q8",
+      "answer": "Urwin",
+      "box": [
+        0.2486726,
+        0.783125,
+        0.1283186,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 80,
+      "number": "Test 4 · Listening · Q9",
+      "answer": "12.00 (pm)/noon/mid-day",
+      "box": [
+        0.6336283,
+        0.783125,
+        0.1274336,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 80,
+      "number": "Test 4 · Listening · Q10",
+      "answer": "reference",
+      "box": [
+        0.3106195,
+        0.828125,
+        0.1274336,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 81,
+      "number": "Test 4 · Listening · Q11",
+      "answer": "A",
+      "box": [
+        0.1097345,
+        0.299375,
+        0.0318584,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 157,
+      "choices": [
+        [
+          0.1539823,
+          0.32625,
+          0.0230088,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 81,
+      "number": "Test 4 · Listening · Q12",
+      "answer": "B",
+      "box": [
+        0.1106195,
+        0.38875,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 157,
+      "choices": [
+        [
+          0.1566372,
+          0.43375,
+          0.0212389,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 81,
+      "number": "Test 4 · Listening · Q13",
+      "answer": "B",
+      "box": [
+        0.1115044,
+        0.478125,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 157,
+      "choices": [
+        [
+          0.1575221,
+          0.523125,
+          0.0212389,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 82,
+      "number": "Test 4 · Listening · Q14",
+      "answer": "C",
+      "box": [
+        0.4283186,
+        0.595,
+        0.0477876,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 82,
+      "number": "Test 4 · Listening · Q15",
+      "answer": "D",
+      "box": [
+        0.4292035,
+        0.62125,
+        0.0469027,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 82,
+      "number": "Test 4 · Listening · Q16",
+      "answer": "G",
+      "box": [
+        0.4292035,
+        0.648125,
+        0.0469027,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 82,
+      "number": "Test 4 · Listening · Q17",
+      "answer": "B",
+      "box": [
+        0.4292035,
+        0.675,
+        0.0477876,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 82,
+      "number": "Test 4 · Listening · Q18",
+      "answer": "F",
+      "box": [
+        0.4292035,
+        0.701875,
+        0.0477876,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 82,
+      "number": "Test 4 · Listening · Q19",
+      "answer": "A",
+      "box": [
+        0.4300885,
+        0.72875,
+        0.0469027,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 82,
+      "number": "Test 4 · Listening · Q20",
+      "answer": "E",
+      "box": [
+        0.4300885,
+        0.75625,
+        0.0469027,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 83,
+      "number": "Test 4 · Listening · Q21–22",
+      "answer": "B, E",
+      "box": [
+        0.1097345,
+        0.154375,
+        0.2123894,
+        0.016875
+      ],
+      "kind": "number",
+      "keyPage": 157,
+      "count": 2,
+      "choices": [
+        [
+          0.1557522,
+          0.280625,
+          0.020354,
+          0.01625
+        ],
+        [
+          0.1557522,
+          0.334375,
+          0.019469,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 83,
+      "number": "Test 4 · Listening · Q23–24",
+      "answer": "A, C",
+      "box": [
+        0.1097345,
+        0.369375,
+        0.2132743,
+        0.016875
+      ],
+      "kind": "number",
+      "keyPage": 157,
+      "count": 2,
+      "choices": [
+        [
+          0.1557522,
+          0.4775,
+          0.0230088,
+          0.01625
+        ],
+        [
+          0.1566372,
+          0.5125,
+          0.020354,
+          0.016875
+        ]
+      ]
+    },
+    {
+      "pdfPage": 83,
+      "number": "Test 4 · Listening · Q25",
+      "answer": "B",
+      "box": [
+        0.1106195,
+        0.655625,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 157,
+      "choices": [
+        [
+          0.1584071,
+          0.700625,
+          0.0212389,
+          0.015625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 83,
+      "number": "Test 4 · Listening · Q26",
+      "answer": "C",
+      "box": [
+        0.1115044,
+        0.745625,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 157,
+      "choices": [
+        [
+          0.1584071,
+          0.808125,
+          0.0212389,
+          0.016875
+        ]
+      ]
+    },
+    {
+      "pdfPage": 84,
+      "number": "Test 4 · Listening · Q27",
+      "answer": "priorities",
+      "box": [
+        0.4460177,
+        0.4025,
+        0.1371681,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 84,
+      "number": "Test 4 · Listening · Q28",
+      "answer": "timetable",
+      "box": [
+        0.3778761,
+        0.48125,
+        0.1371681,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 84,
+      "number": "Test 4 · Listening · Q29",
+      "answer": "(small) tasks",
+      "box": [
+        0.4637168,
+        0.546875,
+        0.1327434,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 84,
+      "number": "Test 4 · Listening · Q30",
+      "answer": "(single) paragraph",
+      "box": [
+        0.3902655,
+        0.6125,
+        0.1575221,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 85,
+      "number": "Test 4 · Listening · Q31",
+      "answer": "C",
+      "box": [
+        0.4477876,
+        0.480625,
+        0.0469027,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 85,
+      "number": "Test 4 · Listening · Q32",
+      "answer": "B",
+      "box": [
+        0.4477876,
+        0.506875,
+        0.0469027,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 85,
+      "number": "Test 4 · Listening · Q33",
+      "answer": "C",
+      "box": [
+        0.4477876,
+        0.534375,
+        0.0469027,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 85,
+      "number": "Test 4 · Listening · Q34",
+      "answer": "A",
+      "box": [
+        0.4477876,
+        0.560625,
+        0.0469027,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 85,
+      "number": "Test 4 · Listening · Q35",
+      "answer": "B",
+      "box": [
+        0.4486726,
+        0.5875,
+        0.0469027,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 85,
+      "number": "Test 4 · Listening · Q36",
+      "answer": "B",
+      "box": [
+        0.4486726,
+        0.614375,
+        0.0469027,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 86,
+      "number": "Test 4 · Listening · Q37",
+      "answer": "animal/creature",
+      "box": [
+        0.4247788,
+        0.29125,
+        0.1309735,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 86,
+      "number": "Test 4 · Listening · Q38",
+      "answer": "sea/water level(s)",
+      "box": [
+        0.499115,
+        0.37125,
+        0.1309735,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 86,
+      "number": "Test 4 · Listening · Q39",
+      "answer": "hunting",
+      "box": [
+        0.5699115,
+        0.39875,
+        0.1318584,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 86,
+      "number": "Test 4 · Listening · Q40",
+      "answer": "creation",
+      "box": [
+        0.2734513,
+        0.51375,
+        0.1327434,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 157
+    },
+    {
+      "pdfPage": 87,
+      "number": "Test 4 · Reading · Q1",
+      "answer": "vii",
+      "box": [
+        0.1115044,
+        0.7825,
+        0.019469,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 87,
+      "number": "Test 4 · Reading · Q2",
+      "answer": "i",
+      "box": [
+        0.1115044,
+        0.809375,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 87,
+      "number": "Test 4 · Reading · Q3",
+      "answer": "v",
+      "box": [
+        0.1123894,
+        0.836875,
+        0.0212389,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 87,
+      "number": "Test 4 · Reading · Q4",
+      "answer": "ii",
+      "box": [
+        0.1115044,
+        0.863125,
+        0.0230088,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 87,
+      "number": "Test 4 · Reading · Q5",
+      "answer": "viii",
+      "box": [
+        0.1132743,
+        0.89,
+        0.0212389,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 90,
+      "number": "Test 4 · Reading · Q6",
+      "answer": "YES",
+      "box": [
+        0.0849558,
+        0.294375,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 90,
+      "number": "Test 4 · Reading · Q7",
+      "answer": "NO",
+      "box": [
+        0.0858407,
+        0.339375,
+        0.0212389,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 90,
+      "number": "Test 4 · Reading · Q8",
+      "answer": "NOT GIVEN",
+      "box": [
+        0.0858407,
+        0.384375,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 90,
+      "number": "Test 4 · Reading · Q9",
+      "answer": "NO",
+      "box": [
+        0.0858407,
+        0.42875,
+        0.0230088,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 91,
+      "number": "Test 4 · Reading · Q10",
+      "answer": "B",
+      "box": [
+        0.1097345,
+        0.216875,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158,
+      "choices": [
+        [
+          0.1557522,
+          0.26125,
+          0.0212389,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 91,
+      "number": "Test 4 · Reading · Q11",
+      "answer": "C",
+      "box": [
+        0.1106195,
+        0.324375,
+        0.0318584,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158,
+      "choices": [
+        [
+          0.1566372,
+          0.386875,
+          0.0221239,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 91,
+      "number": "Test 4 · Reading · Q12",
+      "answer": "A",
+      "box": [
+        0.1115044,
+        0.440625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158,
+      "choices": [
+        [
+          0.1566372,
+          0.4675,
+          0.0230088,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 91,
+      "number": "Test 4 · Reading · Q13",
+      "answer": "C",
+      "box": [
+        0.1132743,
+        0.548125,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158,
+      "choices": [
+        [
+          0.159292,
+          0.6275,
+          0.0212389,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 94,
+      "number": "Test 4 · Reading · Q14",
+      "answer": "B",
+      "box": [
+        0.0867257,
+        0.219375,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158,
+      "choices": [
+        [
+          0.1345133,
+          0.263125,
+          0.0212389,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 94,
+      "number": "Test 4 · Reading · Q15",
+      "answer": "A",
+      "box": [
+        0.0876106,
+        0.326875,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158,
+      "choices": [
+        [
+          0.1345133,
+          0.370625,
+          0.0230088,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 94,
+      "number": "Test 4 · Reading · Q16",
+      "answer": "D",
+      "box": [
+        0.0884956,
+        0.451875,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158,
+      "choices": [
+        [
+          0.1371681,
+          0.531875,
+          0.020354,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 94,
+      "number": "Test 4 · Reading · Q17",
+      "answer": "D",
+      "box": [
+        0.0902655,
+        0.559375,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158,
+      "choices": [
+        [
+          0.1380531,
+          0.639375,
+          0.020354,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 95,
+      "number": "Test 4 · Reading · Q18",
+      "answer": "NOT GIVEN",
+      "box": [
+        0.1079646,
+        0.29375,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 95,
+      "number": "Test 4 · Reading · Q19",
+      "answer": "YES",
+      "box": [
+        0.1079646,
+        0.33875,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 95,
+      "number": "Test 4 · Reading · Q20",
+      "answer": "NO",
+      "box": [
+        0.1079646,
+        0.365,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 95,
+      "number": "Test 4 · Reading · Q21",
+      "answer": "YES",
+      "box": [
+        0.1079646,
+        0.41,
+        0.0318584,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 95,
+      "number": "Test 4 · Reading · Q22",
+      "answer": "D",
+      "box": [
+        0.1097345,
+        0.5525,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 95,
+      "number": "Test 4 · Reading · Q23",
+      "answer": "H",
+      "box": [
+        0.1097345,
+        0.579375,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 95,
+      "number": "Test 4 · Reading · Q24",
+      "answer": "C",
+      "box": [
+        0.1097345,
+        0.60625,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 95,
+      "number": "Test 4 · Reading · Q25",
+      "answer": "E",
+      "box": [
+        0.1106195,
+        0.633125,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 95,
+      "number": "Test 4 · Reading · Q26",
+      "answer": "B",
+      "box": [
+        0.1106195,
+        0.66,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 98,
+      "number": "Test 4 · Reading · Q27",
+      "answer": "TRUE",
+      "box": [
+        0.0849558,
+        0.29625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 98,
+      "number": "Test 4 · Reading · Q28",
+      "answer": "NOT GIVEN",
+      "box": [
+        0.0849558,
+        0.323125,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 98,
+      "number": "Test 4 · Reading · Q29",
+      "answer": "TRUE",
+      "box": [
+        0.0849558,
+        0.35,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 98,
+      "number": "Test 4 · Reading · Q30",
+      "answer": "FALSE",
+      "box": [
+        0.0858407,
+        0.376875,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 98,
+      "number": "Test 4 · Reading · Q31",
+      "answer": "A",
+      "box": [
+        0.0884956,
+        0.618125,
+        0.0309735,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 98,
+      "number": "Test 4 · Reading · Q32",
+      "answer": "C",
+      "box": [
+        0.0884956,
+        0.645,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 98,
+      "number": "Test 4 · Reading · Q33",
+      "answer": "B",
+      "box": [
+        0.0893805,
+        0.671875,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 98,
+      "number": "Test 4 · Reading · Q34",
+      "answer": "D",
+      "box": [
+        0.0893805,
+        0.69875,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 98,
+      "number": "Test 4 · Reading · Q35",
+      "answer": "A",
+      "box": [
+        0.0893805,
+        0.725625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 98,
+      "number": "Test 4 · Reading · Q36",
+      "answer": "D",
+      "box": [
+        0.0902655,
+        0.7525,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 99,
+      "number": "Test 4 · Reading · Q37",
+      "answer": "heat",
+      "box": [
+        0.7469027,
+        0.318125,
+        0.1442478,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 99,
+      "number": "Test 4 · Reading · Q38",
+      "answer": "leaf litter",
+      "box": [
+        0.1283186,
+        0.404375,
+        0.1433628,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 99,
+      "number": "Test 4 · Reading · Q39",
+      "answer": "screen",
+      "box": [
+        0.7221239,
+        0.415625,
+        0.1433628,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 99,
+      "number": "Test 4 · Reading · Q40",
+      "answer": "alcohol",
+      "box": [
+        0.699115,
+        0.605,
+        0.1424779,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 158
+    },
+    {
+      "pdfPage": 104,
+      "number": "General Training A · Reading · Q1",
+      "answer": "C",
+      "box": [
+        0.0858407,
+        0.254375,
+        0.019469,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 104,
+      "number": "General Training A · Reading · Q2",
+      "answer": "B",
+      "box": [
+        0.0858407,
+        0.28125,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 104,
+      "number": "General Training A · Reading · Q3",
+      "answer": "A",
+      "box": [
+        0.0858407,
+        0.308125,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 104,
+      "number": "General Training A · Reading · Q4",
+      "answer": "(for/in) May",
+      "box": [
+        0.0867257,
+        0.486875,
+        0.0230088,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 104,
+      "number": "General Training A · Reading · Q5",
+      "answer": "canoeing & tennis",
+      "box": [
+        0.0876106,
+        0.51375,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 104,
+      "number": "General Training A · Reading · Q6",
+      "answer": "(by) (self-drive) auto(mobile)",
+      "box": [
+        0.0876106,
+        0.540625,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 106,
+      "number": "General Training A · Reading · Q7",
+      "answer": "A",
+      "box": [
+        0.1,
+        0.30875,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 106,
+      "number": "General Training A · Reading · Q8",
+      "answer": "B",
+      "box": [
+        0.1,
+        0.335625,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 106,
+      "number": "General Training A · Reading · Q9",
+      "answer": "D",
+      "box": [
+        0.1,
+        0.3625,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 106,
+      "number": "General Training A · Reading · Q10",
+      "answer": "D",
+      "box": [
+        0.0911504,
+        0.389375,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 106,
+      "number": "General Training A · Reading · Q11",
+      "answer": "C",
+      "box": [
+        0.0911504,
+        0.41375,
+        0.0353982,
+        0.018125
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 106,
+      "number": "General Training A · Reading · Q12",
+      "answer": "B",
+      "box": [
+        0.0911504,
+        0.443125,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 106,
+      "number": "General Training A · Reading · Q13",
+      "answer": "D",
+      "box": [
+        0.0920354,
+        0.47,
+        0.0318584,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 106,
+      "number": "General Training A · Reading · Q14",
+      "answer": "C",
+      "box": [
+        0.0920354,
+        0.496875,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 108,
+      "number": "General Training A · Reading · Q15",
+      "answer": "senior",
+      "box": [
+        0.6318584,
+        0.25375,
+        0.1318584,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 108,
+      "number": "General Training A · Reading · Q16",
+      "answer": "(to) search",
+      "box": [
+        0.4752212,
+        0.28125,
+        0.1309735,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 108,
+      "number": "General Training A · Reading · Q17",
+      "answer": "disciplinary action",
+      "box": [
+        0.1362832,
+        0.32625,
+        0.1424779,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 108,
+      "number": "General Training A · Reading · Q18",
+      "answer": "contractors",
+      "box": [
+        0.1761062,
+        0.3525,
+        0.1433628,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 108,
+      "number": "General Training A · Reading · Q19",
+      "answer": "outsiders",
+      "box": [
+        0.5716814,
+        0.379375,
+        0.1486726,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 108,
+      "number": "General Training A · Reading · Q20",
+      "answer": "(private) notes",
+      "box": [
+        0.5911504,
+        0.406875,
+        0.1318584,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 110,
+      "number": "General Training A · Reading · Q21",
+      "answer": "(in) 2003",
+      "box": [
+        0.0876106,
+        0.275625,
+        0.0309735,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 110,
+      "number": "General Training A · Reading · Q22",
+      "answer": "4 weeks (a year)",
+      "box": [
+        0.0876106,
+        0.320625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 110,
+      "number": "General Training A · Reading · Q23",
+      "answer": "one twelfth (of annual holiday(s))",
+      "box": [
+        0.0884956,
+        0.3475,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 110,
+      "number": "General Training A · Reading · Q24",
+      "answer": "(equal) counter-notice",
+      "box": [
+        0.0884956,
+        0.391875,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 110,
+      "number": "General Training A · Reading · Q25",
+      "answer": "(the) (annual) shutdown/(a) shutdown",
+      "box": [
+        0.0893805,
+        0.436875,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 110,
+      "number": "General Training A · Reading · Q26",
+      "answer": "(a) (holiday) payment/outstanding holiday payment",
+      "box": [
+        0.0893805,
+        0.48125,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 110,
+      "number": "General Training A · Reading · Q27",
+      "answer": "(a) collective agreement",
+      "box": [
+        0.0902655,
+        0.52625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 111,
+      "number": "General Training A · Reading · Q28",
+      "answer": "v",
+      "box": [
+        0.1150442,
+        0.760625,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 111,
+      "number": "General Training A · Reading · Q29",
+      "answer": "vii",
+      "box": [
+        0.1150442,
+        0.7875,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 111,
+      "number": "General Training A · Reading · Q30",
+      "answer": "ix",
+      "box": [
+        0.1159292,
+        0.814375,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 111,
+      "number": "General Training A · Reading · Q31",
+      "answer": "x",
+      "box": [
+        0.1168142,
+        0.841875,
+        0.0309735,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 111,
+      "number": "General Training A · Reading · Q32",
+      "answer": "iii",
+      "box": [
+        0.1168142,
+        0.868125,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 111,
+      "number": "General Training A · Reading · Q33",
+      "answer": "iv",
+      "box": [
+        0.1168142,
+        0.895,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 114,
+      "number": "General Training A · Reading · Q34",
+      "answer": "FALSE",
+      "box": [
+        0.0909091,
+        0.29375,
+        0.0344219,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 114,
+      "number": "General Training A · Reading · Q35",
+      "answer": "NOT GIVEN",
+      "box": [
+        0.0909091,
+        0.32,
+        0.0335393,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 114,
+      "number": "General Training A · Reading · Q36",
+      "answer": "TRUE",
+      "box": [
+        0.0909091,
+        0.346875,
+        0.0335393,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 114,
+      "number": "General Training A · Reading · Q37",
+      "answer": "FALSE",
+      "box": [
+        0.0909091,
+        0.374375,
+        0.0335393,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 114,
+      "number": "General Training A · Reading · Q38",
+      "answer": "TRUE",
+      "box": [
+        0.0909091,
+        0.400625,
+        0.0335393,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 114,
+      "number": "General Training A · Reading · Q39",
+      "answer": "NOT GIVEN",
+      "box": [
+        0.0909091,
+        0.4275,
+        0.0335393,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 114,
+      "number": "General Training A · Reading · Q40",
+      "answer": "TRUE",
+      "box": [
+        0.0900265,
+        0.454375,
+        0.0344219,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 159
+    },
+    {
+      "pdfPage": 117,
+      "number": "General Training B · Reading · Q1",
+      "answer": "TRUE",
+      "box": [
+        0.1132743,
+        0.293125,
+        0.019469,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 117,
+      "number": "General Training B · Reading · Q2",
+      "answer": "FALSE",
+      "box": [
+        0.1123894,
+        0.338125,
+        0.0238938,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 117,
+      "number": "General Training B · Reading · Q3",
+      "answer": "FALSE",
+      "box": [
+        0.1132743,
+        0.365,
+        0.0230088,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 117,
+      "number": "General Training B · Reading · Q4",
+      "answer": "FALSE",
+      "box": [
+        0.1132743,
+        0.391875,
+        0.0230088,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 117,
+      "number": "General Training B · Reading · Q5",
+      "answer": "NOT GIVEN",
+      "box": [
+        0.1141593,
+        0.41875,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 117,
+      "number": "General Training B · Reading · Q6",
+      "answer": "TRUE",
+      "box": [
+        0.1141593,
+        0.445625,
+        0.0230088,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 117,
+      "number": "General Training B · Reading · Q7",
+      "answer": "NOT GIVEN",
+      "box": [
+        0.1141593,
+        0.471875,
+        0.0230088,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 117,
+      "number": "General Training B · Reading · Q8",
+      "answer": "TRUE",
+      "box": [
+        0.1150442,
+        0.49875,
+        0.0221239,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 119,
+      "number": "General Training B · Reading · Q9",
+      "answer": "D",
+      "box": [
+        0.1141593,
+        0.221875,
+        0.0230088,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160,
+      "choices": [
+        [
+          0.1513274,
+          0.3025,
+          0.020354,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 119,
+      "number": "General Training B · Reading · Q10",
+      "answer": "B",
+      "box": [
+        0.1053097,
+        0.329375,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160,
+      "choices": [
+        [
+          0.1522124,
+          0.37375,
+          0.020354,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 119,
+      "number": "General Training B · Reading · Q11",
+      "answer": "B",
+      "box": [
+        0.1061947,
+        0.435625,
+        0.0345133,
+        0.018125
+      ],
+      "kind": "number",
+      "keyPage": 160,
+      "choices": [
+        [
+          0.1530973,
+          0.480625,
+          0.0212389,
+          0.016875
+        ]
+      ]
+    },
+    {
+      "pdfPage": 119,
+      "number": "General Training B · Reading · Q12",
+      "answer": "B",
+      "box": [
+        0.1070796,
+        0.543125,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160,
+      "choices": [
+        [
+          0.1548673,
+          0.5875,
+          0.020354,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 119,
+      "number": "General Training B · Reading · Q13",
+      "answer": "C",
+      "box": [
+        0.1088496,
+        0.650625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160,
+      "choices": [
+        [
+          0.1557522,
+          0.713125,
+          0.0212389,
+          0.01625
+        ]
+      ]
+    },
+    {
+      "pdfPage": 119,
+      "number": "General Training B · Reading · Q14",
+      "answer": "C",
+      "box": [
+        0.1106195,
+        0.758125,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160,
+      "choices": [
+        [
+          0.1566372,
+          0.820625,
+          0.0212389,
+          0.016875
+        ]
+      ]
+    },
+    {
+      "pdfPage": 121,
+      "number": "General Training B · Reading · Q15",
+      "answer": "(an) audit/(waste) audit",
+      "box": [
+        0.1088496,
+        0.62125,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 121,
+      "number": "General Training B · Reading · Q16",
+      "answer": "(duplex) printers",
+      "box": [
+        0.1097345,
+        0.66625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 121,
+      "number": "General Training B · Reading · Q17",
+      "answer": "(educational) posters",
+      "box": [
+        0.1097345,
+        0.693125,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 121,
+      "number": "General Training B · Reading · Q18",
+      "answer": "(regular) newsletters",
+      "box": [
+        0.1106195,
+        0.72,
+        0.0327434,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 121,
+      "number": "General Training B · Reading · Q19",
+      "answer": "(writing) notes",
+      "box": [
+        0.1106195,
+        0.746875,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 121,
+      "number": "General Training B · Reading · Q20",
+      "answer": "(ceramic) mugs",
+      "box": [
+        0.1106195,
+        0.77375,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 121,
+      "number": "General Training B · Reading · Q21",
+      "answer": "(to) charities",
+      "box": [
+        0.1106195,
+        0.8,
+        0.0318584,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 123,
+      "number": "General Training B · Reading · Q22",
+      "answer": "(some) politicians",
+      "box": [
+        0.6469027,
+        0.254375,
+        0.1292035,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 123,
+      "number": "General Training B · Reading · Q23",
+      "answer": "formula",
+      "box": [
+        0.6044248,
+        0.299375,
+        0.1292035,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 123,
+      "number": "General Training B · Reading · Q24",
+      "answer": "(company) employees",
+      "box": [
+        0.7327434,
+        0.344375,
+        0.1292035,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 123,
+      "number": "General Training B · Reading · Q25",
+      "answer": "shareholder reports",
+      "box": [
+        0.6893805,
+        0.38875,
+        0.139823,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 123,
+      "number": "General Training B · Reading · Q26",
+      "answer": "lies",
+      "box": [
+        0.7663717,
+        0.415625,
+        0.1309735,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 123,
+      "number": "General Training B · Reading · Q27",
+      "answer": "benefited/benefitted",
+      "box": [
+        0.6628319,
+        0.4425,
+        0.1300885,
+        0.015625
+      ],
+      "kind": "blank",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 126,
+      "number": "General Training B · Reading · Q28",
+      "answer": "TRUE",
+      "box": [
+        0.0823009,
+        0.290625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 126,
+      "number": "General Training B · Reading · Q29",
+      "answer": "NOT GIVEN",
+      "box": [
+        0.0823009,
+        0.335625,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 126,
+      "number": "General Training B · Reading · Q30",
+      "answer": "NOT GIVEN",
+      "box": [
+        0.0831858,
+        0.3625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 126,
+      "number": "General Training B · Reading · Q31",
+      "answer": "FALSE",
+      "box": [
+        0.0831858,
+        0.389375,
+        0.0318584,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 126,
+      "number": "General Training B · Reading · Q32",
+      "answer": "A",
+      "box": [
+        0.0858407,
+        0.60375,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 126,
+      "number": "General Training B · Reading · Q33",
+      "answer": "C",
+      "box": [
+        0.0858407,
+        0.630625,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 126,
+      "number": "General Training B · Reading · Q34",
+      "answer": "C",
+      "box": [
+        0.0867257,
+        0.6575,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 126,
+      "number": "General Training B · Reading · Q35",
+      "answer": "B",
+      "box": [
+        0.0867257,
+        0.684375,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 126,
+      "number": "General Training B · Reading · Q36",
+      "answer": "A",
+      "box": [
+        0.0876106,
+        0.71125,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 126,
+      "number": "General Training B · Reading · Q37",
+      "answer": "D",
+      "box": [
+        0.0876106,
+        0.738125,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 126,
+      "number": "General Training B · Reading · Q38",
+      "answer": "E",
+      "box": [
+        0.0884956,
+        0.765,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 127,
+      "number": "General Training B · Reading · Q39",
+      "answer": "A & C",
+      "box": [
+        0.1070796,
+        0.221875,
+        0.0336283,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    },
+    {
+      "pdfPage": 127,
+      "number": "General Training B · Reading · Q40",
+      "answer": "B & F",
+      "box": [
+        0.1088496,
+        0.48125,
+        0.0345133,
+        0.015
+      ],
+      "kind": "number",
+      "keyPage": 160
+    }
+  ],
+  "keyPages": [
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160
+  ]
+}

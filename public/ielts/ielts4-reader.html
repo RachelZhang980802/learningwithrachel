@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cambridge IELTS 4 · Original Reader</title>
+  <link rel="stylesheet" href="reader.css?v=room5">
+  <link rel="stylesheet" href="word-cards.css?v=cards6">
+  <script src="word-cards.js?v=cards6" defer></script>
+  <script src="reader.js?v=cards6" defer></script>
+</head>
+<body data-book="cambridge-4">
+  <main class="reader" aria-label="Cambridge IELTS 4 original pages">
+    <nav class="toolbar" aria-label="Book controls">
+      <a href="/ielts/the-book.html#books">Back</a>
+      <button type="button" id="highlight">Highlight</button>
+      <button type="button" id="search">Search</button>
+      <label class="page-control">Page <input id="page" type="number" min="1" max="178" value="1" inputmode="numeric"></label>
+      <button type="button" id="go">Go</button>
+      <button type="button" id="content">Content</button>
+    </nav>
+    <button class="edge-nav edge-prev" id="prev" type="button" aria-label="Previous spread">‹</button>
+    <button class="edge-nav edge-next" id="next" type="button" aria-label="Next spread">›</button>
+    <section class="spread" aria-label="Original PDF pages">
+      <figure id="left-page" class="page-shell"><img id="left" alt="Original PDF page"></figure>
+      <figure id="right-page" class="page-shell"><img id="right" alt="Original PDF page"></figure>
+    </section>
+    <aside id="answer-popover" class="answer-popover" hidden role="dialog" aria-live="polite"><button id="answer-close" type="button" aria-label="Close answer">×</button><strong id="answer-label"></strong><p id="answer-text"></p></aside>
+  </main>
+</body>
+</html>

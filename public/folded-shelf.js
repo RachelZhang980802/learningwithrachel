@@ -25,6 +25,19 @@ const bindings = {
   'just-enough-grammar': {ratio: 0.59056, color: '#fcfcf6', ink: '#145793', trim: '#25a96b', style: 'sans illustrated', credit: 'Gabriele Stobbe', crop: [16, 133, 146, 83]},
 };
 
+for (let n = 4; n <= 21; n++) {
+  const palette = ['#24384a', '#283343', '#34303f', '#3d2c2e', '#263b43'];
+  bindings['cambridge-' + n] = {
+    ratio: 0.66667,
+    color: palette[(n - 4) % palette.length],
+    ink: '#f7f0dc',
+    trim: '#d5ae62',
+    style: 'cambridge sans',
+    credit: 'Cambridge University Press & Assessment',
+    spine: 'CAMBRIDGE IELTS ' + n
+  };
+}
+
 const root = document.querySelector('.folded-shelf');
 const catalog = document.querySelector('[data-shelf-catalog]');
 const books = [...catalog.querySelectorAll('.book-card')].map(card => {
@@ -133,6 +146,16 @@ function makeBook(book, i) {
   el.setAttribute('aria-label', book.title);
   el.querySelector('img').src = book.url;
   bindBook(el, book);
+  if (book.id.startsWith('cambridge-')) {
+    const texture = document.createElement('span');
+    texture.className = 'texture';
+    const textureImage = new Image();
+    textureImage.src = book.url;
+    textureImage.alt = '';
+    textureImage.draggable = false;
+    texture.append(textureImage);
+    spine.prepend(texture);
+  }
   el.onclick = event => {
     if (!event.detail || !drag?.moved) choose(i);
   };

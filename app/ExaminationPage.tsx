@@ -52,6 +52,7 @@ function ExamHeader({ selection, onChoose }: { selection: Selection; onChoose: (
           const bottom = event.currentTarget.closest("header")!.getBoundingClientRect().bottom;
           menu.current?.style.setProperty("--exam-top", bottom + 8 + "px");
         }}>Examination</button>
+      <a href="/ielts/the-book.html">The Book</a>
     </nav>
     <div id="exam-articles" popover="auto" ref={menu}>
       {(["word", "grammar"] as const).map(mode => {

@@ -5,6 +5,21 @@
   "buildCommand": "npm run build:vercel",
   "redirects": [
     {
+      "source": "/ielts/books/:path(.*\\.(?:jpg))",
+      "destination": "https://assets.negentropylearning.com.cn/ielts/books/:path",
+      "statusCode": 307
+    },
+    {
+      "source": "/ielts/assets/:path(.*\\.(?:jpg|svg|png))",
+      "destination": "https://assets.negentropylearning.com.cn/ielts/assets/:path",
+      "statusCode": 307
+    },
+    {
+      "source": "/narrative-course/books/library/college-writing/teacher-ink/:path(.*\\.(?:png))",
+      "destination": "https://assets.negentropylearning.com.cn/narrative-course/books/library/college-writing/teacher-ink/:path",
+      "statusCode": 307
+    },
+    {
       "source": "/course-introductions/term-one/assets/:path(.*\\.webp)",
       "destination": "https://assets.negentropylearning.com.cn/course-introductions/term-one/assets/:path",
       "statusCode": 307

@@ -1,3 +1,8 @@
+---
+name: three-platform-publish
+description: Publish Learning with Rachel across GitHub, Cloudflare R2, and Alibaba Cloud ECS with media verification, immutable releases, health checks, and rollback handling.
+---
+
 # Three-Platform Website Publishing
 
 Use this workflow for every production update of Learning with Rachel.

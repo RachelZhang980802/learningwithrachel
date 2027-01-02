@@ -12,6 +12,7 @@ const extraAnswersByPage = new Map();
 const collegeAnswersByPage = new Map();
 const supplementaryBook = 'english-grammar-in-use-supplementary-exercises';
 const grammarBooks = new Set(['english-grammar-in-use', supplementaryBook]);
+let collegeOverlay;
 let grammarAnswers = {};
 let epubTranslations;
 const translationKey = value => value.normalize('NFKC')
@@ -35,7 +36,9 @@ export async function prepare(book) {
     return;
   }
   if (book === 'college-writing') {
-    const items = await getJson(dataDirectory + '/college-writing/college-writing-answers.json?v=9');
+    collegeOverlay = await import('./college-writing-overlay.js?v=4');
+    const items = await getJson(dataDirectory + '/college-writing/college-writing-answers.json?v=15');
+    collegeAnswersByPage.clear();
     for (const item of items) {
       const answers = collegeAnswersByPage.get(item.libraryPage) || [];
       answers.push(item);
@@ -104,8 +107,10 @@ function hideHintPopup() {
 
 export function closeAnswers(restoreFocus = false) {
   if (!openAnswer) return;
-  const {flag, layer} = openAnswer;
+  const {flag, layer, item} = openAnswer;
+  if (item.work && openAnswer.book === 'college-writing') document.getElementById('solution-' + item.id)?.remove();
   flag.setAttribute('aria-expanded', 'false');
+  if (openAnswer.book === 'college-writing') flag.removeAttribute('aria-controls');
   layer.querySelectorAll('.fixed-answer-line').forEach(line => line.remove());
   layer.querySelectorAll('.fixed-answer-annotation').forEach(annotation => annotation.remove());
   hideAnswerDetails();
@@ -187,12 +192,17 @@ function showPopup({item, flag, book}) {
 export function layoutAnswers() {
   if (!openAnswer) return;
   const {item, layer, flag, book} = openAnswer;
+  if (book === 'college-writing' && item.work && document.getElementById('solution-' + item.id)) return;
   const supplementaryBlank = book === supplementaryBook && item.box && !item.check;
   const rows = item.box
     ? [[item.box[0] * 100, (item.box[1] + item.box[3] * (supplementaryBlank ? .80 : .85)) * 100, item.box[2] * 100]]
     : answerPlacements[item.id]?.rows ?? [];
   layer.querySelectorAll('.fixed-answer-line').forEach(line => line.remove());
   layer.querySelectorAll('.fixed-answer-annotation').forEach(annotation => annotation.remove());
+  if (book === 'college-writing') {
+    collegeOverlay.drawCollegeAnswer(openAnswer);
+    return;
+  }
   if (item.annotationImage && item.annotationBox) {
     const annotation = document.createElement('img');
     annotation.className = 'fixed-answer-annotation';
@@ -327,7 +337,10 @@ export function decoratePage(book, page, scan) {
       flag.classList.add('fixed-answer-label');
       flag.textContent = item.marker;
     }
-    if (item.box) {
+    if (book === 'college-writing') {
+      if (item.options) collegeOverlay.addInventory(layer, item, closeAnswers);
+      collegeOverlay.collegeFlag(flag, item);
+    } else if (item.box) {
       const [x, y, width, height] = item.choice || item.box;
       flag.classList.add('fixed-answer-blank');
       if (item.choice) flag.classList.add('fixed-answer-choice');
@@ -352,7 +365,7 @@ export function decoratePage(book, page, scan) {
       flag.setAttribute('aria-expanded', 'true');
       layoutAnswers();
     });
-    layer.append(flag);
+    if (book !== 'college-writing' || !item.tipOnly) layer.append(flag);
     if (item.hint) {
       const hint = document.createElement('button');
       hint.type = 'button';
@@ -375,5 +388,5 @@ document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && openAnswer) closeAnswers(true);
 });
 document.addEventListener('pointerdown', event => {
-  if (openAnswer && !event.target.closest('.fixed-answer-layer, .reference-answer-popup')) closeAnswers();
+  if (openAnswer && !event.target.closest('.fixed-answer-layer, .reference-answer-popup, .college-work')) closeAnswers();
 });
